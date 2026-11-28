@@ -1,4 +1,4 @@
-/* core play v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -63,13 +63,14 @@ window.makePlay = function(A){
   const SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
   function quiet(){ if (synth) try { synth.cancel(); } catch (e) {} if (AEL) try { AEL.onended = AEL.onerror = null; AEL.pause(); } catch (e) {} const f = CUR_END; CUR_END = null; if (f) f(); }
   const gap = ms => new Promise(r => setTimeout(r, ms));
-  /* keep the playing line in view (JeyCampus v1.19.24 way, for both apps since play v1.0, RYU 2026-11-28): the TOP of the playing
-     line lands at ~30% of the space under the sticky menu bar, so it is never hidden under it; it moves only when the line
-     goes above that space, below 70% of it, or is cut off at the bottom */
+  /* keep the playing line in view (play v1.1, RYU 2026-11-28: centred, no longer at ~30%): the playing line sits in the MIDDLE of
+     the space between the bottom of the sticky menu bar and the top of the player bar, for every new line; a line taller than
+     that space shows its top just under the menu bar instead, so its start is never cut off */
   function follow(el){
     const r = el.getBoundingClientRect(), pl = $("player"), ph = pl && !pl.hidden ? pl.getBoundingClientRect().height + 16 : 0, H = innerHeight - ph;
     const sk = $("stick"), t0 = sk && !sk.hidden ? Math.max(0, sk.getBoundingClientRect().bottom) : 0, AH = H - t0;
-    if (r.top < t0 + 4 || r.top > t0 + AH * .7 || (r.bottom > H && r.height < AH * .7)) window.scrollBy({top: r.top - (t0 + AH * .3), behavior: "smooth"});
+    const to = r.height <= AH - 24 ? t0 + (AH - r.height) / 2 : t0 + 8, d = r.top - to;
+    if (Math.abs(d) > 12) window.scrollBy({top: d, behavior: "smooth"});
   }
   function mark(el){
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
