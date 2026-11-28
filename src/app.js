@@ -718,6 +718,53 @@ KBD.init({busy: () => !!query, playing: () => !!P.mode, stop: stopPlay, voice: (
     lab(); try { mq.addEventListener("change", lab); } catch (e) {} }
 $("repSel").addEventListener("change", ev => { S.rep = ev.target.value; save(); });
 $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save(); const a = PL.aud(); if (a) try { a.playbackRate = +S.rate || 1; } catch (e) {} });
+/* v1.33.27 RYU (as SpeakWorld v0.10.2): 횟수·속도 on phone/pad = a dial you roll up and down; PC keeps the dropdown list */
+{ const DIH = 44, DN = 5, PCF = matchMedia("(hover:hover) and (pointer:fine)"), H = document.documentElement;
+  const st = document.createElement("style");
+  st.textContent = 'html.rdial #repSel,html.rdial #rateSel{pointer-events:none}' +
+    '.dlbg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.18)}' +
+    '.dlw{position:fixed;z-index:61;overflow:hidden;background:var(--sheet,var(--bg));color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.25);perspective:420px}' +
+    '.dlw .dsc{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;padding:' + (DIH * 2) + 'px 0;box-sizing:border-box;outline:0;-webkit-mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent);mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent)}.dlw .dsc::-webkit-scrollbar{display:none}' +
+    '.dlw .dit{height:' + DIH + 'px;line-height:' + DIH + 'px;text-align:center;scroll-snap-align:center;font-size:21px;font-weight:600;font-variant-numeric:tabular-nums;cursor:pointer;user-select:none;-webkit-user-select:none}' +
+    '.dlw .dit[aria-selected=true]{color:var(--accent)}' +
+    '.dlw .dwin{position:absolute;left:8px;right:8px;top:50%;height:' + DIH + 'px;transform:translateY(-50%);border-radius:12px;background:var(--accent-soft,rgba(0,0,0,.06));border:1.5px solid var(--accent);box-sizing:border-box;pointer-events:none}';
+  document.head.appendChild(st);
+  const mode = () => H.classList.toggle("rdial", !PCF.matches);
+  mode(); try { PCF.addEventListener("change", mode); } catch (e) {}
+  let fol = null;
+  const close = () => { fol = null; document.querySelectorAll(".dlbg,.dlw").forEach(x => x.remove()); };
+  const dial = sel => {
+    close(); const r = sel.getBoundingClientRect(), os = sel.options, n = os.length, ix = Math.max(0, sel.selectedIndex);
+    const bg = document.createElement("div"); bg.className = "dlbg"; bg.onclick = close;
+    const l = document.createElement("div"); l.className = "dlw"; l.style.fontFamily = getComputedStyle(sel).fontFamily;
+    l.innerHTML = '<div class="dwin" aria-hidden="true"></div>';
+    const sc = document.createElement("div"); sc.className = "dsc"; sc.setAttribute("role", "listbox"); sc.tabIndex = 0;
+    sc.setAttribute("aria-label", sel.id === "repSel" ? "Times 횟수" : "Speed 속도");
+    const its = Array.prototype.map.call(os, (o, i) => { const b = document.createElement("div"); b.className = "dit"; b.setAttribute("role", "option");
+      b.textContent = o.textContent.replace(/^x /, "×");
+      b.onclick = () => { if (Math.round(sc.scrollTop / DIH) === i) { close(); return; } sc.scrollTo({top: i * DIH, behavior: "smooth"}); };
+      sc.appendChild(b); return b; });
+    l.appendChild(sc); document.body.appendChild(bg); document.body.appendChild(l);
+    const vw = H.clientWidth, vh = innerHeight, m = 8, HH = DIH * DN, w = Math.max(r.width, 104);
+    l.style.width = w + "px"; l.style.height = HH + "px"; l.style.left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), vw - m - w) + "px";
+    const top = Math.min(Math.max(m, (r.top + r.bottom) / 2 - HH / 2), vh - m - HH); l.style.top = top + "px";
+    const paint = () => { const c = sc.scrollTop / DIH; for (let i = 0; i < n; i++) { const d = Math.min(2.5, Math.abs(i - c)), b = its[i];
+      b.style.opacity = String(1 - d * .32); b.style.transform = "scale(" + (1 - d * .1) + ") rotateX(" + ((i - c) * -18) + "deg)"; b.setAttribute("aria-selected", Math.round(c) === i ? "true" : "false"); } };
+    let tm = 0, last = ix;
+    const settle = () => { const i = Math.max(0, Math.min(n - 1, Math.round(sc.scrollTop / DIH))); if (i === last) return; last = i;
+      sel.value = os[i].value; sel.dispatchEvent(new Event("change", {bubbles: true})); };
+    sc.addEventListener("scroll", () => { paint(); clearTimeout(tm); tm = setTimeout(settle, 110); }, {passive: true});
+    sc.addEventListener("keydown", e => { if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopPropagation();
+        const i = Math.round(sc.scrollTop / DIH) + (e.key === "ArrowDown" ? 1 : -1); sc.scrollTo({top: Math.max(0, Math.min(n - 1, i)) * DIH, behavior: "smooth"}); }
+      else if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } });
+    sc.scrollTop = ix * DIH; paint(); try { sc.focus({preventScroll: true}); } catch (e) {}
+    const y0 = r.top; fol = () => { const nr = sel.getBoundingClientRect(); if (!nr.height || nr.bottom < 0 || nr.top > innerHeight) { close(); return; } l.style.top = (top + nr.top - y0) + "px"; };
+  };
+  addEventListener("scroll", () => { if (fol) fol(); }, {passive: true});
+  addEventListener("resize", close);
+  ["repSel", "rateSel"].forEach(id => { const sel = $(id), lb = sel.closest("label") || sel.parentNode;
+    lb.addEventListener("click", e => { if (PCF.matches) return; e.preventDefault(); dial(sel); }); });
+}
 $("pstop").addEventListener("click", stopPlay);
 $("ppause").addEventListener("click", togglePause);
 $("view").addEventListener("click", ev => {
