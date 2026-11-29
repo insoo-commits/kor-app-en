@@ -65,3 +65,9 @@ html.tab #app .search input{font-size:17px}
 
 
 /* v1.31.12 (RYU 2026-11-27): the wide left-column layout (v1.31.0–1.31.11) is withdrawn; landscape screens show the same page as portrait. */
+
+/* RYU 2026-11-30 (same as SpeakWorld v1.2.5): when the one row does not fit (PC window ~1100px, iPad), the two play buttons go down to a second row, centred;
+   tabs · times · speed · ⌨ · meaning voice stay on the first row (class "two" set in app.js, "play row fit") */
+@media (min-width:761px){
+  #app .controls.two #ctlrep{order:9;flex:1 0 100%;width:100%;justify-content:center}
+}
