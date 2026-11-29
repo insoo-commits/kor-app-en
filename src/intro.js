@@ -11,7 +11,7 @@ const T = {
 en:{hello:"Welcome to Jeonju University",h1:"Your Korean starts here, on JeyCampus.",lead:"Learn conversation, Hangeul, grammar, vocabulary, listening and TOPIK with Jey, plus everything you need for university life, part-time jobs and Jeonju.",
  st:["Words","Sentences","Learners","Languages"],s1:"Choose your language",s1n:"Korean stays Korean. Meanings, tips and help are shown in your language.",
  s2:"Set up how you listen",s2n:"You can change these any time inside a lesson.",pass:"My learning setup",rep:"Repeat each line",spd:"Speed",vol:"Volume",voice:"Hear meanings in English",voiceN:"Korean, then your language, then Korean again.",
- theme:"Theme",th:["Auto","Light","Dark"],fz:"Text size",sample:"Hello. I'm Jey.",listen:"Listen to a sample",start:"Start Learning",how:"How to use",inside:"What's inside",learn:"Learn Korean",live:"Life in Korea",
+ theme:"Theme",th:["Auto","Light","Dark"],fz:"Text size",sample:"Hello. I'm Jey.",listen:"Listen to a sample",start:"Start learning Korean",how:"How to use",inside:"What's inside",learn:"Learn Korean",live:"Life in Korea",
  mn:{K2:"Basic Conversation",K1:"Hangeul",K6:"Grammar",K7:"Vocabulary",LS:"Listening Practice",TP:"TOPIK",K4:"University Life",K5:"Part-time Jobs",KR:"About Korea",JB:"Jeonju",HP:"Help"},
  it:"Put JeyCampus on your home screen",itn:"It works like an app: full screen, and it keeps working offline once the audio is saved. No app store needed.",det:"Looks like you're using",other:"Other devices",
  dlt:"Downloads",dla:"Install the app",dlad:"Opens full screen, like any app.",inst:"Install",seehow:"See how",dlv:"Save all audio",dlvd:"Korean voice + {L} voice, for use without internet. Use Wi‑Fi.",save:"Save",dlp:"Poster to share",dlpd:"Tell your friends about JeyCampus.",dl:"Download",
@@ -24,7 +24,7 @@ en:{hello:"Welcome to Jeonju University",h1:"Your Korean starts here, on JeyCamp
 zh:{hello:"欢迎来到全州大学",h1:"你的韩语，从 JeyCampus 开始。",lead:"和 Jey 一起学习会话、韩文、语法、词汇、听力和 TOPIK，还有大学生活、打工和全州所需要的一切。",
  st:["单词","句子","学习者","语言"],s1:"选择你的语言",s1n:"韩语保持韩语。意思、提示和帮助用你的语言显示。",
  s2:"设置听的方式",s2n:"在课程中随时可以更改。",pass:"我的学习设置",rep:"每句重复",spd:"速度",vol:"音量",voice:"用中文听意思",voiceN:"先韩语，再你的语言，然后再韩语。",
- theme:"主题",th:["自动","浅色","深色"],fz:"字体大小",sample:"你好。我是 Jey。",listen:"听示例",start:"开始学习",how:"使用方法",inside:"内容",learn:"学习韩语",live:"在韩国生活",
+ theme:"主题",th:["自动","浅色","深色"],fz:"字体大小",sample:"你好。我是 Jey。",listen:"听示例",start:"开始学习韩语",how:"使用方法",inside:"内容",learn:"学习韩语",live:"在韩国生活",
  mn:{K2:"基础会话",K1:"韩文",K6:"语法",K7:"词汇",LS:"听力练习",TP:"TOPIK",K4:"大学生活",K5:"打工",KR:"关于韩国",JB:"全州",HP:"帮助"},
  it:"把 JeyCampus 添加到主屏幕",itn:"用起来像应用一样：全屏显示，保存音频后没有网络也能用。不需要应用商店。",det:"你好像在使用",other:"其他设备",
  dlt:"下载",dla:"安装应用",dlad:"像普通应用一样全屏打开。",inst:"安装",seehow:"查看方法",dlv:"保存全部音频",dlvd:"韩语语音 + {L}语音，没有网络也能用。请使用 Wi‑Fi。",save:"保存",dlp:"分享海报",dlpd:"告诉朋友们 JeyCampus。",dl:"下载",
@@ -37,7 +37,7 @@ zh:{hello:"欢迎来到全州大学",h1:"你的韩语，从 JeyCampus 开始。"
 uz:{hello:"Chonju universitetiga xush kelibsiz",h1:"Koreys tilingiz shu yerda, JeyCampusda boshlanadi.",lead:"Jey bilan suhbat, Hangeul, grammatika, lugʻat, tinglash va TOPIKni oʻrganing, shuningdek universitet hayoti, qoʻshimcha ish va Chonju uchun kerak boʻlgan hamma narsani.",
  st:["Soʻz","Gap","Oʻquvchi","Til"],s1:"Tilingizni tanlang",s1n:"Koreyscha koreyscha qoladi. Maʼno, maslahat va yordam sizning tilingizda koʻrsatiladi.",
  s2:"Tinglash usulini sozlang",s2n:"Darsda istalgan vaqtda oʻzgartirish mumkin.",pass:"Mening oʻqish sozlamalarim",rep:"Har bir gapni takrorlash",spd:"Tezlik",vol:"Ovoz balandligi",voice:"Maʼnosini oʻzbekcha tinglash",voiceN:"Koreyscha, keyin sizning tilingiz, keyin yana koreyscha.",
- theme:"Mavzu",th:["Avto","Yorugʻ","Qorongʻi"],fz:"Matn oʻlchami",sample:"Salom. Men Jeyman.",listen:"Namunani tinglash",start:"Oʻqishni boshlash",how:"Qanday ishlaydi",inside:"Ichida nima bor",learn:"Koreys tilini oʻrganish",live:"Koreyada yashash",
+ theme:"Mavzu",th:["Avto","Yorugʻ","Qorongʻi"],fz:"Matn oʻlchami",sample:"Salom. Men Jeyman.",listen:"Namunani tinglash",start:"Koreys tilini oʻrganishni boshlash",how:"Qanday ishlaydi",inside:"Ichida nima bor",learn:"Koreys tilini oʻrganish",live:"Koreyada yashash",
  mn:{K2:"Asosiy suhbat",K1:"Hangeul",K6:"Grammatika",K7:"Lugʻat",LS:"Tinglash mashqi",TP:"TOPIK",K4:"Universitet hayoti",K5:"Qoʻshimcha ish",KR:"Koreya haqida",JB:"Chonju",HP:"Yordam"},
  it:"JeyCampusni bosh ekranga qoʻshing",itn:"Ilova kabi ishlaydi: toʻliq ekran, audioni saqlaganingizdan keyin internetsiz ham ishlaydi. Ilovalar doʻkoni kerak emas.",det:"Siz foydalanayotganga oʻxshaysiz",other:"Boshqa qurilmalar",
  dlt:"Yuklab olish",dla:"Ilovani oʻrnatish",dlad:"Oddiy ilova kabi toʻliq ekranda ochiladi.",inst:"Oʻrnatish",seehow:"Qanday qilishni koʻrish",dlv:"Barcha audioni saqlash",dlvd:"Koreyscha ovoz + {L} ovoz, internetsiz ham ishlaydi. Wi‑Fi dan foydalaning.",save:"Saqlash",dlp:"Plakatni ulashish",dlpd:"Doʻstlaringizga JeyCampus haqida ayting.",dl:"Yuklab olish",
@@ -50,7 +50,7 @@ uz:{hello:"Chonju universitetiga xush kelibsiz",h1:"Koreys tilingiz shu yerda, J
 bn:{hello:"জনজু বিশ্ববিদ্যালয়ে স্বাগতম",h1:"আপনার কোরিয়ান শুরু হয় এখানেই, JeyCampus-এ।",lead:"Jey-এর সঙ্গে কথোপকথন, হাঙ্গুল, ব্যাকরণ, শব্দভান্ডার, শোনা ও TOPIK শিখুন, সঙ্গে বিশ্ববিদ্যালয় জীবন, পার্ট-টাইম কাজ আর জনজুতে যা যা দরকার।",
  st:["শব্দ","বাক্য","শিক্ষার্থী","ভাষা"],s1:"আপনার ভাষা বেছে নিন",s1n:"কোরিয়ান কোরিয়ানই থাকবে। অর্থ, টিপস ও সাহায্য আপনার ভাষায় দেখানো হবে।",
  s2:"শোনার ধরন ঠিক করুন",s2n:"পাঠের মধ্যে যেকোনো সময় বদলাতে পারবেন।",pass:"আমার শেখার সেটিংস",rep:"প্রতিটি বাক্য পুনরাবৃত্তি",spd:"গতি",vol:"শব্দের মাত্রা",voice:"অর্থ বাংলায় শুনুন",voiceN:"কোরিয়ান, তারপর আপনার ভাষা, তারপর আবার কোরিয়ান।",
- theme:"থিম",th:["স্বয়ংক্রিয়","উজ্জ্বল","অন্ধকার"],fz:"লেখার আকার",sample:"হ্যালো। আমি Jey।",listen:"নমুনা শুনুন",start:"শেখা শুরু করুন",how:"কীভাবে কাজ করে",inside:"ভেতরে কী আছে",learn:"কোরিয়ান শেখা",live:"কোরিয়ায় জীবন",
+ theme:"থিম",th:["স্বয়ংক্রিয়","উজ্জ্বল","অন্ধকার"],fz:"লেখার আকার",sample:"হ্যালো। আমি Jey।",listen:"নমুনা শুনুন",start:"কোরিয়ান শেখা শুরু করুন",how:"কীভাবে কাজ করে",inside:"ভেতরে কী আছে",learn:"কোরিয়ান শেখা",live:"কোরিয়ায় জীবন",
  mn:{K2:"প্রাথমিক কথোপকথন",K1:"হাঙ্গুল",K6:"ব্যাকরণ",K7:"শব্দভান্ডার",LS:"শোনার অনুশীলন",TP:"TOPIK",K4:"বিশ্ববিদ্যালয় জীবন",K5:"পার্ট-টাইম কাজ",KR:"কোরিয়া পরিচিতি",JB:"জনজু",HP:"সাহায্য"},
  it:"JeyCampus হোম স্ক্রিনে যোগ করুন",itn:"অ্যাপের মতোই চলে: পুরো স্ক্রিনে খোলে, আর অডিও সংরক্ষণের পর ইন্টারনেট ছাড়াও চলে। কোনো অ্যাপ স্টোর লাগে না।",det:"মনে হচ্ছে আপনি ব্যবহার করছেন",other:"অন্য ডিভাইস",
  dlt:"ডাউনলোড",dla:"অ্যাপ ইনস্টল করুন",dlad:"সাধারণ অ্যাপের মতো পুরো স্ক্রিনে খোলে।",inst:"ইনস্টল",seehow:"কীভাবে করবেন দেখুন",dlv:"সব অডিও সংরক্ষণ করুন",dlvd:"কোরিয়ান কণ্ঠ + {L} কণ্ঠ, ইন্টারনেট ছাড়াও চলে। Wi‑Fi ব্যবহার করুন।",save:"সংরক্ষণ",dlp:"শেয়ার করার পোস্টার",dlpd:"বন্ধুদের JeyCampus-এর কথা বলুন।",dl:"ডাউনলোড",
@@ -63,7 +63,7 @@ bn:{hello:"জনজু বিশ্ববিদ্যালয়ে স্ব�
 vi:{hello:"Chào mừng đến Đại học Jeonju",h1:"Tiếng Hàn của bạn bắt đầu từ đây, tại JeyCampus.",lead:"Học hội thoại, Hangeul, ngữ pháp, từ vựng, luyện nghe và TOPIK cùng Jey, cùng mọi điều cần cho đời sống đại học, việc làm thêm và Jeonju.",
  st:["Từ","Câu","Người học","Ngôn ngữ"],s1:"Chọn ngôn ngữ",s1n:"Tiếng Hàn giữ nguyên. Nghĩa, mẹo và hướng dẫn hiện bằng ngôn ngữ của bạn.",
  s2:"Cài đặt cách nghe",s2n:"Bạn có thể đổi bất cứ lúc nào trong bài học.",pass:"Cài đặt học của tôi",rep:"Lặp lại mỗi câu",spd:"Tốc độ",vol:"Âm lượng",voice:"Nghe nghĩa bằng tiếng Việt",voiceN:"Tiếng Hàn, rồi tiếng của bạn, rồi lại tiếng Hàn.",
- theme:"Giao diện",th:["Tự động","Sáng","Tối"],fz:"Cỡ chữ",sample:"Xin chào. Mình là Jey.",listen:"Nghe thử",start:"Bắt đầu học",how:"Cách dùng",inside:"Có gì bên trong",learn:"Học tiếng Hàn",live:"Cuộc sống ở Hàn",
+ theme:"Giao diện",th:["Tự động","Sáng","Tối"],fz:"Cỡ chữ",sample:"Xin chào. Mình là Jey.",listen:"Nghe thử",start:"Bắt đầu học tiếng Hàn",how:"Cách dùng",inside:"Có gì bên trong",learn:"Học tiếng Hàn",live:"Cuộc sống ở Hàn",
  mn:{K2:"Hội thoại cơ bản",K1:"Chữ Hangeul",K6:"Ngữ pháp",K7:"Từ vựng",LS:"Luyện nghe",TP:"TOPIK",K4:"Đời sống đại học",K5:"Việc làm thêm",KR:"Về Hàn Quốc",JB:"Jeonju",HP:"Hướng dẫn"},
  it:"Thêm JeyCampus vào màn hình chính",itn:"Dùng như một ứng dụng: mở toàn màn hình và vẫn chạy khi không có mạng sau khi lưu âm thanh. Không cần kho ứng dụng.",det:"Có vẻ bạn đang dùng",other:"Thiết bị khác",
  dlt:"Tải về",dla:"Cài ứng dụng",dlad:"Mở toàn màn hình như ứng dụng.",inst:"Cài đặt",seehow:"Xem cách làm",dlv:"Lưu toàn bộ âm thanh",dlvd:"Giọng Hàn + giọng {L}, dùng khi không có mạng. Hãy dùng Wi‑Fi.",save:"Lưu",dlp:"Áp phích để chia sẻ",dlpd:"Giới thiệu JeyCampus cho bạn bè.",dl:"Tải về",
@@ -76,7 +76,7 @@ vi:{hello:"Chào mừng đến Đại học Jeonju",h1:"Tiếng Hàn của bạn
 ne:{hello:"जोन्जु विश्वविद्यालयमा स्वागत छ",h1:"तपाईंको कोरियाली यहीँ, JeyCampus बाटै सुरु हुन्छ।",lead:"जेसँग कुराकानी, हाङ्गुल, व्याकरण, शब्दावली, सुन्ने अभ्यास र TOPIK सिक्नुहोस्, साथै विश्वविद्यालय जीवन, अंशकालीन काम र जोन्जुका लागि चाहिने सबै कुरा।",
  st:["शब्द","वाक्य","सिकारु","भाषा"],s1:"भाषा छान्नुहोस्",s1n:"कोरियाली कोरियालीमै रहन्छ। अर्थ, सुझाव र सहायता तपाईंको भाषामा देखिन्छ।",
  s2:"सुन्ने तरिका मिलाउनुहोस्",s2n:"यी कुरा पाठभित्र जुनसुकै बेला बदल्न सकिन्छ।",pass:"मेरो सिकाइ सेटिङ",rep:"हरेक वाक्य दोहोर्याउने",spd:"गति",vol:"आवाज",voice:"अर्थ नेपालीमा सुन्ने",voiceN:"पहिले कोरियाली, त्यसपछि तपाईंको भाषा, फेरि कोरियाली।",
- theme:"थिम",th:["स्वचालित","उज्यालो","अँध्यारो"],fz:"अक्षरको आकार",sample:"नमस्ते। म जे हुँ।",listen:"नमुना सुन्नुहोस्",start:"सिक्न सुरु गर्नुहोस्",how:"कसरी प्रयोग गर्ने",inside:"भित्र के छ",learn:"कोरियाली सिक्नुहोस्",live:"कोरियामा जीवन",
+ theme:"थिम",th:["स्वचालित","उज्यालो","अँध्यारो"],fz:"अक्षरको आकार",sample:"नमस्ते। म जे हुँ।",listen:"नमुना सुन्नुहोस्",start:"कोरियाली सिक्न सुरु गर्नुहोस्",how:"कसरी प्रयोग गर्ने",inside:"भित्र के छ",learn:"कोरियाली सिक्नुहोस्",live:"कोरियामा जीवन",
  mn:{K2:"आधारभूत कुराकानी",K1:"हाङ्गुल",K6:"व्याकरण",K7:"शब्दावली",LS:"सुन्ने अभ्यास",TP:"TOPIK",K4:"विश्वविद्यालय जीवन",K5:"अंशकालीन काम",KR:"कोरियाको परिचय",JB:"जोन्जु",HP:"सहायता"},
  it:"JeyCampus लाई होम स्क्रिनमा राख्नुहोस्",itn:"यो एप जस्तै चल्छ: पूरा स्क्रिनमा खुल्छ, अडियो सेभ गरेपछि इन्टरनेट बिना पनि चल्छ। एप स्टोर चाहिँदैन।",det:"तपाईं यो प्रयोग गर्दै हुनुहुन्छ जस्तो छ",other:"अरू उपकरण",
  dlt:"डाउनलोड",dla:"एप इन्स्टल",dlad:"अरू एपजस्तै पूरा स्क्रिनमा खुल्छ।",inst:"इन्स्टल",seehow:"तरिका हेर्नुहोस्",dlv:"सबै अडियो सेभ गर्नुहोस्",dlvd:"कोरियाली आवाज + {L} आवाज, इन्टरनेट बिना प्रयोगका लागि। Wi‑Fi प्रयोग गर्नुहोस्।",save:"सेभ",dlp:"बाँड्ने पोस्टर",dlpd:"साथीहरूलाई JeyCampus बारे बताउनुहोस्।",dl:"डाउनलोड",
@@ -89,7 +89,7 @@ ne:{hello:"जोन्जु विश्वविद्यालयमा स�
 my:{hello:"ဂျွန်ဂျူ တက္ကသိုလ်မှ ကြိုဆိုပါတယ်",h1:"သင့်ကိုရီးယားစာ JeyCampus မှာ စတင်ပါပြီ။",lead:"Jey နဲ့အတူ စကားပြော၊ ဟန်ဂူးလ်၊ သဒ္ဒါ၊ ဝေါဟာရ၊ နားထောင်ခြင်းနဲ့ TOPIK ကို လေ့လာပါ။ တက္ကသိုလ်ဘဝ၊ အချိန်ပိုင်းအလုပ်နဲ့ ဂျွန်ဂျူအတွက် လိုအပ်တာတွေလည်း ပါပါတယ်။",
  st:["စကားလုံး","ဝါကျ","သင်ယူသူ","ဘာသာစကား"],s1:"ဘာသာစကား ရွေးပါ",s1n:"ကိုရီးယားစာက ကိုရီးယားလိုပဲ ရှိနေမယ်။ အဓိပ္ပာယ်၊ အကြံပြုချက်နဲ့ အကူအညီတွေကို သင့်ဘာသာစကားနဲ့ ပြပါမယ်။",
  s2:"နားထောင်ပုံ သတ်မှတ်ပါ",s2n:"သင်ခန်းစာထဲမှာ အချိန်မရွေး ပြောင်းနိုင်ပါတယ်။",pass:"ကျွန်ုပ်ရဲ့ လေ့လာမှု ဆက်တင်",rep:"စာကြောင်းတိုင်း ထပ်ခါ",spd:"အမြန်နှုန်း",vol:"အသံ",voice:"အဓိပ္ပာယ်ကို မြန်မာလို နားထောင်ရန်",voiceN:"ကိုရီးယားလို အရင်၊ ပြီးရင် သင့်ဘာသာစကား၊ ပြီးတော့ ကိုရီးယားလို ထပ်။",
- theme:"မျက်နှာပြင်",th:["အလိုအလျောက်","အလင်း","အမှောင်"],fz:"စာလုံးအရွယ်အစား",sample:"မင်္ဂလာပါ။ ကျွန်တော် Jey ပါ။",listen:"နမူနာ နားထောင်ရန်",start:"စတင်လေ့လာမယ်",how:"အသုံးပြုနည်း",inside:"ဘာတွေ ပါလဲ",learn:"ကိုရီးယားစာ လေ့လာရန်",live:"ကိုရီးယားမှာ နေထိုင်ခြင်း",
+ theme:"မျက်နှာပြင်",th:["အလိုအလျောက်","အလင်း","အမှောင်"],fz:"စာလုံးအရွယ်အစား",sample:"မင်္ဂလာပါ။ ကျွန်တော် Jey ပါ။",listen:"နမူနာ နားထောင်ရန်",start:"ကိုရီးယားစာ စတင်လေ့လာမယ်",how:"အသုံးပြုနည်း",inside:"ဘာတွေ ပါလဲ",learn:"ကိုရီးယားစာ လေ့လာရန်",live:"ကိုရီးယားမှာ နေထိုင်ခြင်း",
  mn:{K2:"အခြေခံ စကားပြော",K1:"ဟန်ဂူးလ်",K6:"သဒ္ဒါ",K7:"ဝေါဟာရ",LS:"နားထောင်ခြင်း လေ့ကျင့်ရန်",TP:"TOPIK",K4:"တက္ကသိုလ်ဘဝ",K5:"အချိန်ပိုင်းအလုပ်",KR:"ကိုရီးယားအကြောင်း",JB:"ဂျွန်ဂျူ",HP:"အကူအညီ"},
  it:"JeyCampus ကို ပင်မမျက်နှာပြင်မှာ ထည့်ပါ",itn:"အက်ပ်လိုပဲ သုံးနိုင်ပါတယ်။ မျက်နှာပြင်အပြည့် ဖွင့်ပြီး အသံတွေ သိမ်းပြီးရင် အင်တာနက်မရှိလည်း သုံးနိုင်ပါတယ်။ App Store မလိုပါ။",det:"သင်သုံးနေတာ",other:"အခြား စက်များ",
  dlt:"ဒေါင်းလုဒ်",dla:"အက်ပ် ထည့်သွင်းရန်",dlad:"အက်ပ်တွေလိုပဲ မျက်နှာပြင်အပြည့် ပွင့်ပါတယ်။",inst:"ထည့်သွင်းရန်",seehow:"နည်းလမ်း ကြည့်ရန်",dlv:"အသံအားလုံး သိမ်းရန်",dlvd:"ကိုရီးယား အသံ + {L} အသံ၊ အင်တာနက်မရှိဘဲ သုံးရန်။ Wi‑Fi သုံးပါ။",save:"သိမ်းရန်",dlp:"မျှဝေရန် ပိုစတာ",dlpd:"သူငယ်ချင်းတွေကို JeyCampus အကြောင်း ပြောပြပါ။",dl:"ဒေါင်းလုဒ်",
@@ -102,7 +102,7 @@ my:{hello:"ဂျွန်ဂျူ တက္ကသိုလ်မှ ကြိ�
 lo:{hello:"ຍິນດີຕ້ອນຮັບສູ່ມະຫາວິທະຍາໄລ ຈອນຈູ",h1:"ພາສາເກົາຫຼີຂອງເຈົ້າ ເລີ່ມຕົ້ນທີ່ນີ້ ທີ່ JeyCampus.",lead:"ຮຽນການສົນທະນາ, ຮັນກຶນ, ໄວຍາກອນ, ຄຳສັບ, ການຟັງ ແລະ TOPIK ກັບ Jey, ພ້ອມທຸກຢ່າງທີ່ຕ້ອງການສຳລັບຊີວິດມະຫາວິທະຍາໄລ, ວຽກພິເສດ ແລະ ຈອນຈູ.",
  st:["ຄຳສັບ","ປະໂຫຍກ","ຜູ້ຮຽນ","ພາສາ"],s1:"ເລືອກພາສາ",s1n:"ພາສາເກົາຫຼີຍັງເປັນພາສາເກົາຫຼີ. ຄວາມໝາຍ, ຄຳແນະນຳ ແລະ ການຊ່ວຍເຫຼືອ ຈະສະແດງເປັນພາສາຂອງເຈົ້າ.",
  s2:"ຕັ້ງຄ່າການຟັງ",s2n:"ປ່ຽນໄດ້ທຸກເວລາໃນບົດຮຽນ.",pass:"ການຕັ້ງຄ່າການຮຽນຂອງຂ້ອຍ",rep:"ຫຼິ້ນຊ້ຳແຕ່ລະປະໂຫຍກ",spd:"ຄວາມໄວ",vol:"ລະດັບສຽງ",voice:"ຟັງຄວາມໝາຍເປັນພາສາລາວ",voiceN:"ເກົາຫຼີກ່ອນ, ແລ້ວພາສາຂອງເຈົ້າ, ແລ້ວເກົາຫຼີອີກ.",
- theme:"ໜ້າຈໍ",th:["ອັດຕະໂນມັດ","ແຈ້ງ","ມືດ"],fz:"ຂະໜາດຕົວອັກສອນ",sample:"ສະບາຍດີ. ຂ້ອຍແມ່ນ Jey.",listen:"ຟັງຕົວຢ່າງ",start:"ເລີ່ມຮຽນ",how:"ວິທີໃຊ້",inside:"ມີຫຍັງແດ່",learn:"ຮຽນພາສາເກົາຫຼີ",live:"ຊີວິດໃນເກົາຫຼີ",
+ theme:"ໜ້າຈໍ",th:["ອັດຕະໂນມັດ","ແຈ້ງ","ມືດ"],fz:"ຂະໜາດຕົວອັກສອນ",sample:"ສະບາຍດີ. ຂ້ອຍແມ່ນ Jey.",listen:"ຟັງຕົວຢ່າງ",start:"ເລີ່ມຮຽນພາສາເກົາຫຼີ",how:"ວິທີໃຊ້",inside:"ມີຫຍັງແດ່",learn:"ຮຽນພາສາເກົາຫຼີ",live:"ຊີວິດໃນເກົາຫຼີ",
  mn:{K2:"ການສົນທະນາພື້ນຖານ",K1:"ຮັນກຶນ",K6:"ໄວຍາກອນ",K7:"ຄຳສັບ",LS:"ຝຶກຟັງ",TP:"TOPIK",K4:"ຊີວິດມະຫາວິທະຍາໄລ",K5:"ວຽກພິເສດ",KR:"ກ່ຽວກັບເກົາຫຼີ",JB:"ຈອນຈູ",HP:"ຄູ່ມື"},
  it:"ເພີ່ມ JeyCampus ໃສ່ໜ້າຈໍຫຼັກ",itn:"ໃຊ້ໄດ້ຄືແອັບ: ເປີດເຕັມຈໍ ແລະ ໃຊ້ໄດ້ໂດຍບໍ່ມີອິນເຕີເນັດ ຫຼັງຈາກບັນທຶກສຽງແລ້ວ. ບໍ່ຕ້ອງໃຊ້ App Store.",det:"ເບິ່ງຄືເຈົ້າກຳລັງໃຊ້",other:"ອຸປະກອນອື່ນ",
  dlt:"ດາວໂຫຼດ",dla:"ຕິດຕັ້ງແອັບ",dlad:"ເປີດເຕັມຈໍຄືແອັບທົ່ວໄປ.",inst:"ຕິດຕັ້ງ",seehow:"ເບິ່ງວິທີ",dlv:"ບັນທຶກສຽງທັງໝົດ",dlvd:"ສຽງເກົາຫຼີ + ສຽງ{L}, ສຳລັບໃຊ້ໂດຍບໍ່ມີອິນເຕີເນັດ. ໃຊ້ Wi‑Fi.",save:"ບັນທຶກ",dlp:"ໂປສເຕີສຳລັບແບ່ງປັນ",dlpd:"ບອກໝູ່ກ່ຽວກັບ JeyCampus.",dl:"ດາວໂຫຼດ",
@@ -174,15 +174,15 @@ function seg(name, opts, cur, cls){ return `<div class="seg${cls ? " " + cls : "
 function pass(withLangs, withCta){ const x = t();
   return `<div class="pass">
   <div class="passhead"><span class="ph"><img src="img/jey/jey.webp" alt=""></span><div><div class="pt">JEY PASS</div><div class="pn">${esc(x.pass)}</div></div><div class="pid">JJU · ${lang.toUpperCase()}<br>${new Date().getFullYear()}</div></div>
-  ${withLangs ? langChips("lgrid") : ""}
+  <div class="tear" aria-hidden="true"></div>
   <div class="passbody">
    <div class="row"><div class="lab">${esc(x.rep)}<small>${KO.rep}</small></div>${seg("rep", [1,2,3,4,5].map(n => [n, n + "×"]), rep())}</div>
    <div class="row full"><div class="rate"><div class="lab">${esc(x.spd)}<small>${KO.spd}</small></div><div class="rtrack"><input type="range" min="0.7" max="2" step="0.1" value="${rate()}" data-rate aria-label="${esc(x.spd)}"><div class="ticks" aria-hidden="true">${[0.7, 1, 1.5, 2].map(v => `<span style="left:${((v - 0.7) / 1.3 * 100).toFixed(2)}%">${v.toFixed(1)}</span>`).join("")}</div></div><output>×${(+rate()).toFixed(1)}</output></div></div>
    <div class="row full">${window.AVOL && AVOL.row ? AVOL.row(x.vol) : ""}</div>
    <div class="row"><div class="lab">${esc(x.voice)}<small>${KO.voice} · ${esc(x.voiceN)}</small></div><button type="button" class="sw${voice() ? " on" : ""}" data-voice role="switch" aria-checked="${voice()}" aria-label="${esc(x.voice)}"></button></div>
+   <div class="sample"><button type="button" class="play" data-act="sample" aria-label="${esc(x.listen)}">${playing ? ICON.stop : ICON.play}</button><div><div class="s1">${SAMPLE_KO}</div><div class="s2">${esc(sampleM())}</div></div><div class="s3">${rep()}× · ×${(+rate()).toFixed(1)}<br>${esc(x.listen)}</div></div>
    <div class="row"><div class="lab">${esc(x.theme)}<small>${KO.theme}</small></div>${seg("theme", [["auto", x.th[0]], ["light", x.th[1]], ["dark", x.th[2]]], theme(), "txt")}</div>
    <div class="row"><div class="lab">${esc(x.fz)}<small>${KO.fz}</small></div>${seg("fz", [[0.9, "A−"], [1, "A"], [1.15, "A+"], [1.3, "A++"]], fz())}</div>
-   <div class="sample"><button type="button" class="play" data-act="sample" aria-label="${esc(x.listen)}">${playing ? ICON.stop : ICON.play}</button><div><div class="s1">${SAMPLE_KO}</div><div class="s2">${esc(sampleM())}</div></div><div class="s3">${rep()}× · ×${(+rate()).toFixed(1)}<br>${esc(x.listen)}</div></div>
   </div>
   ${withCta ? `<div class="passcta">${cta()}</div>` : ""}
   <div class="passfoot"><span>${esc(x.s2n)}</span><span class="barcode" aria-hidden="true"></span></div>
@@ -224,7 +224,7 @@ function phone(){ const x = t(); return `
   <div class="top">${brand()}${langPill()}</div>
   <div class="copy">${heroCopy()}</div></div>
  ${video()}
- <div class="sec">${step(1, "s1", "s1n")}${langChips("lchips")}</div>
+ <div class="sec">${step(1, "s1", "s1n")}${langList()}</div>
  <div class="sec">${step(2, "s2")}${pass(false)}</div>
  <div class="sec"><div class="sh"><div><h2>${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2></div></div>${menus()}</div>
  <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
@@ -234,7 +234,7 @@ function phone(){ const x = t(); return `
  <div class="sticky">${cta()}</div>`; }
 function pad(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_jey_rapeseed.jpg" alt="">
-  <div class="top">${brand()}${langPill()}</div>
+  <div class="top">${brand()}<div class="topr">${langPill()}${cta()}</div></div>
   <div class="copy">${heroCopy()}</div></div>
  <div class="wrap">
   <div class="duo">
@@ -252,9 +252,9 @@ function pad(){ const x = t(); return `
  <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>`; }
 function pc(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_aerial.jpg" alt="">
-  <div class="nav">${brand()}${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}${langPill()}${cta()}</div>
+  <div class="nav">${brand()}<div class="links">${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}</div>${langPill()}${cta()}</div>
   <div class="hgrid">
-   <div class="copy">${heroCopy()}<div class="cta">${cta()}<button type="button" class="btn ghost" data-act="how">${esc(x.how)}</button></div></div>
+   <div class="copy">${heroCopy()}<div class="lcard">${step(1, "s1", "s1n")}${langList()}</div><div class="cta">${cta()}<button type="button" class="btn ghost" data-act="how">${esc(x.how)}</button></div></div>
    <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true, true)}</div>
   </div></div>
  <div class="band">
