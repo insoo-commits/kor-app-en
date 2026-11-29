@@ -1,8 +1,11 @@
-const SHELL="koen-shell-2026-11-30-v1.37.3";
+const SHELL="koen-shell-2026-11-30-v1.37.4";
 const FILES=["./","index.html","app.js","audio/index.js","audio/index-en.js","audio/index-bn.js","audio/index-lo.js","audio/index-my.js","audio/index-ne.js","audio/index-uz.js","audio/index-vi.js","audio/index-zh.js","manifest.webmanifest","icon.svg","data/K2.json","data/K1.json","data/K6.json","data/K7.json","data/LS.json","data/TP.json","data/K4.json","data/K5.json","data/KR.json","data/JB.json","data/HP.json"];
 /* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones */
 const LG=new URL(location).searchParams.get("lang");if(["bn","lo","my","ne","uz","vi","zh"].includes(LG))FILES.push(["K2","K1","K6","K7","LS","TP","K4","K5","KR","JB","HP"].map(a=>"data/"+LG+"/"+a+".json"));
-self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL).then(c=>Promise.all(FILES.map(f=>fetch(new Request(f,{cache:"reload"})).then(r=>{if(r.ok)return c.put(f,r)}).catch(()=>{})))).then(()=>self.skipWaiting()))});
+/* v1.37.4 (RYU 2026-11-30): the intro sample's meaning clips (audio/sample/<lang>.mp3, 8 files, ~40 KB) are kept at install, so the sample works offline in every language */
+const SAMPLES=["bn","en","lo","my","ne","uz","vi","zh"];
+self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL).then(c=>Promise.all(FILES.map(f=>fetch(new Request(f,{cache:"reload"})).then(r=>{if(r.ok)return c.put(f,r)}).catch(()=>{}))
+  .concat(SAMPLES.map(l=>fetch("audio/sample/"+l+".mp3",{cache:"reload"}).then(r=>r.ok?r.arrayBuffer().then(b=>aput(l,b)):0).catch(()=>{}))))).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith("koen-shell-")&&k!==SHELL).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 /* Audio clips are kept in IndexedDB ("koen-audio" / store "c", key = clip name), not CacheStorage: with thousands of entries iPhone is slow to open CacheStorage (lesson from the Lao app). */
 let _db;const ADB=()=>_db||(_db=new Promise((res,rej)=>{const r=indexedDB.open("koen-audio",1);r.onupgradeneeded=()=>r.result.createObjectStore("c");r.onsuccess=()=>res(r.result);r.onerror=()=>{_db=null;rej(r.error)}}));
