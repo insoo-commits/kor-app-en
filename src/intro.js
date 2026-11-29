@@ -392,12 +392,13 @@ document.addEventListener("click", ev => {
 
 /* v1.25.6 (RYU 2026-11-27): footer on tablet/PC: JJU logo and version at the left; theme, text size, 🌐 and the intro button
    at the right, the two buttons on one line (CSS .footbar in src/intro.css; on phones the order stays as before) */
-{ const pf = document.getElementById("prefs"), jf = document.querySelector(".jjufoot"), ver = document.getElementById("ver");
+{ const pf = document.getElementById("prefs"), jf = document.querySelector(".jjufoot"), ver = document.getElementById("ver"), pv = document.querySelector(".jcpriv"), dl = document.getElementById("dlbox");
+  /* v1.34.2 (RYU 2026-11-29, after SpeakWorld): one centred row (theme, text size, HOME, save audio), the privacy line, then the JJU logo and version small */
   if (pf && jf && ver){
     const lines = [...document.querySelectorAll(".langline")];
-    const bar = document.createElement("div"), L = document.createElement("div"), R = document.createElement("div"), B = document.createElement("div");
-    bar.className = "footbar"; L.className = "fbl"; R.className = "fbr"; B.className = "fbbtns";
-    pf.before(bar); L.append(jf, ver); lines.forEach(l => B.appendChild(l)); R.append(pf, B); bar.append(L, R);
+    const bar = document.createElement("div"), R = document.createElement("div"), B = document.createElement("div"), L = document.createElement("div");
+    bar.className = "footbar jcfoot"; R.className = "fbr"; B.className = "fbbtns"; L.className = "fbl";
+    pf.before(bar); lines.forEach(l => B.appendChild(l)); if (dl) B.appendChild(dl); R.append(pf, B); L.append(jf, ver); bar.append(R); if (pv) bar.append(pv); bar.append(L);
   } }
 /* open: no lesson link in the address, and not yet shown in this visit */
 /* refresh keeps whichever screen was showing: the intro stays open until Start is pressed */
