@@ -1,4 +1,4 @@
-/* core look v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
+/* core look v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The look of the lesson screens that both apps share rule for rule (word cards, sentence lines, dialogues, quizzes, player, info pages …),
    taken out of each app's src/app.css on 2026-11-28 (RYU: "메인 콘텐츠에서도 동일한 유형으로 보여주는 방법 등은 공통으로").
@@ -701,7 +701,11 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 .ddi[aria-selected="true"]{background:var(--rev);color:var(--ink)}
 /* repeat buttons back to plain pills; only the one pressed or playing is shown in reverse */
 .wrep:active,.word.playing .wrep,.sec:has(.letters.playing) .hrep,.sec:has(.rows.playing) .hrep,.sec.playing>h3 .hrep,
-#ctlrep[data-on="chain"] .tbtn:first-of-type,#ctlrep[data-on="bundle"] .tbtn:last-of-type{background:var(--rev);border-color:var(--accent);color:var(--ink)}
+/* v1.4 RYU 2026-11-29 (A안): at rest both play buttons are outlined; only the one playing is filled */
+#ctlrep[data-on="chain"] .tbtn:first-of-type,#ctlrep[data-on="bundle"] .tbtn:last-of-type{background:var(--accent);border-color:var(--accent);color:#fff}
+#ctlrep[data-on="chain"] .tbtn:first-of-type .kc,#ctlrep[data-on="bundle"] .tbtn:last-of-type .kc{color:#fff;border-color:rgba(255,255,255,.7);background:transparent}
+/* lesson first, then all (G before C) */
+#ctlrep .tbtn:last-of-type{order:-1}#ctlrep #loLbl{order:-2}
 /* lesson title box a bit smaller and flatter (RYU 2026-11-18, v1.95) */
 .band #bsel .bsel{height:36px;font-size:17px}
 @media (max-width:759px){ .band #bsel .bsel{height:34px;font-size:16px} }

@@ -50,7 +50,7 @@ html.tab .stick{-webkit-backdrop-filter:none!important;backdrop-filter:none!impo
 body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);background:var(--bg);z-index:24;pointer-events:none}
 html.introon body::before{background:var(--intro-deep,#000);z-index:2147483000}
 
-/* core look v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
+/* core look v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The look of the lesson screens that both apps share rule for rule (word cards, sentence lines, dialogues, quizzes, player, info pages …),
    taken out of each app's src/app.css on 2026-11-28 (RYU: "메인 콘텐츠에서도 동일한 유형으로 보여주는 방법 등은 공통으로").
@@ -753,7 +753,11 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 .ddi[aria-selected="true"]{background:var(--rev);color:var(--ink)}
 /* repeat buttons back to plain pills; only the one pressed or playing is shown in reverse */
 .wrep:active,.word.playing .wrep,.sec:has(.letters.playing) .hrep,.sec:has(.rows.playing) .hrep,.sec.playing>h3 .hrep,
-#ctlrep[data-on="chain"] .tbtn:first-of-type,#ctlrep[data-on="bundle"] .tbtn:last-of-type{background:var(--rev);border-color:var(--accent);color:var(--ink)}
+/* v1.4 RYU 2026-11-29 (A안): at rest both play buttons are outlined; only the one playing is filled */
+#ctlrep[data-on="chain"] .tbtn:first-of-type,#ctlrep[data-on="bundle"] .tbtn:last-of-type{background:var(--accent);border-color:var(--accent);color:#fff}
+#ctlrep[data-on="chain"] .tbtn:first-of-type .kc,#ctlrep[data-on="bundle"] .tbtn:last-of-type .kc{color:#fff;border-color:rgba(255,255,255,.7);background:transparent}
+/* lesson first, then all (G before C) */
+#ctlrep .tbtn:last-of-type{order:-1}#ctlrep #loLbl{order:-2}
 /* lesson title box a bit smaller and flatter (RYU 2026-11-18, v1.95) */
 .band #bsel .bsel{height:36px;font-size:17px}
 @media (max-width:759px){ .band #bsel .bsel{height:34px;font-size:16px} }
@@ -2007,7 +2011,8 @@ html.lsopen,html.lsopen body{overflow:hidden}
 /* v1.31.0 layout (RYU 2026-11-27 design review, artifact ReQpX8Ri6W4FFYE22UHUiz). Loaded after skin.css.
    2 sizes that were out of step (sub-menu line, pad chips, PC lesson intro)
    3 phones: a one-line title bar and the progress cards in one row
-   4 PC and pad: the play tools in one row, the key list behind one ⌨ button */
+   4 PC and pad: the play tools in one row, the key list behind one ⌨ button
+   v1.37.2 (RYU 2026-11-29, A안): Play lesson is no longer filled at rest; core look v1.4 fills only the button that is playing */
 
 #side{display:contents}
 
@@ -2031,9 +2036,6 @@ html.tab #app .search input{font-size:17px}
   #app .controls .opts{order:3;margin-left:auto;display:flex;flex:0 0 auto;align-items:center;gap:6px}
   #app .controls .kbinfo{order:4;flex:0 0 auto;width:auto;margin:0;gap:6px;align-items:center}
   #app .controls .kbinfo>span{display:none!important}
-  #app .controls #ctlrep .tbtn:last-of-type{order:-1}
-  #app #ctlrep:not([data-on="bundle"]) .tbtn:last-of-type{background:var(--accent);border-color:var(--accent);color:#fff}
-  #app #ctlrep:not([data-on="bundle"]) .tbtn:last-of-type .kc{color:#fff}
   #app .controls .kbinfo label{border:1px solid var(--line2);border-radius:999px;padding:4px 10px;background:var(--sheet)}
   #app .controls .kbinfo .lfull{display:none}
   #app .controls .kbinfo .lshort{display:inline}
@@ -2661,8 +2663,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(sn&&sn.h&&sn.sig===["2026-11-29 v1.37.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.37.1","audio/index-"+L+".js?v=2026-11-29%20v1.37.1","app.js?v=2026-11-29%20v1.37.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(sn&&sn.h&&sn.sig===["2026-11-29 v1.37.2",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.37.2","audio/index-"+L+".js?v=2026-11-29%20v1.37.2","app.js?v=2026-11-29%20v1.37.2"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
