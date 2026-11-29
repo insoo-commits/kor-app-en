@@ -94,7 +94,7 @@ function drawMine(){
     h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st)), h("span", null, st === 1 ? "day in a row" : "days in a row"), h("small", {class: "ko"}, "연속 학습")),
     h("div", {class: "mn mn-pr"}, h("b", null, pct + "%"), h("span", null, n + " / " + L.length + " lessons"), h("small", {class: "ko"}, "내 진도"), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
     h("div", {class: "mn mn-td"}, h("b", null, String(td.l)), h("span", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")), h("small", {class: "ko"}, "오늘 공부")),
-    nbRows().length ? h("button", {class: "mn mn-wb", type: "button", onclick: wbReview}, h("small", null, "Mistakes & ☆ ", h("span", {class: "ko"}, "오답·별표 복습")), h("span", null, nbRows().length + " words"), h("i", {"aria-hidden": "true"}, "→")) : null,
+    null,   // v1.37.0 RYU 2026-11-29: no Mistakes & ☆ review (a quiz ends as a quiz; ☆ is only a mark)
     nx ? h("button", {class: "mn mn-nx", type: "button", onclick: () => { go(nx[0]); scrollTo({top: 0, behavior: "smooth"}); }}, h("small", null, "Next new lesson ", h("span", {class: "ko"}, "다음 새 묶음")), h("span", {class: "ko"}, nx[1]), h("i", {"aria-hidden": "true"}, "→"), jeyPic("jey_side", "nxjey")) : null].filter(Boolean));   // replaceChildren would print a null as text
 }
 function drawStats(){
@@ -362,7 +362,7 @@ function makeQuiz(b){
    "Review my mistakes" asks them again in one quiz; a right answer there takes the question out of the list. */
 /* the saved data rules: the shared part src/core/wbook.js (2026-11-28) */
 const wbKey = WB.key;
-function wbAdd(qz){ WB.add(S, qz); }
+function wbAdd(qz){}   // v1.37.0 RYU 2026-11-29: wrong answers are no longer collected (saved ones stay in storage, unused)
 function wbDrop(q){ WB.drop(S, q); }
 /* ☆ save a word and the Mistake notebook list, as PhasaLAO / PhasaKAO v2.99 (RYU 2026-11-28, v1.33): a ☆ on each word card keeps the word
    (S.star: "code::ko" -> [ko, romanization, meaning, lesson]); the review shows one list of the wrong words and the ☆ words, each with a ✕.
@@ -431,7 +431,6 @@ function quizEnd(){
     wrong.length ? h("div", {class: "qwrong"}, h("h3", null, "Check these again ", h("span", {class: "ko"}, "다시 볼 문제")),
       wrong.map(q => h("div", {class: "qw"}, h("span", {class: q.toLo ? "ko" : ""}, qText(q)), h("b", {class: q.toLo ? "" : "ko"}, q.a)))) : null,
     h("div", {class: "rowbtns", style: "justify-content:center"},
-      !quiz.review && nbRows().length ? h("button", {class: "btn", type: "button", onclick: wbReview}, "Mistakes & ☆ ", h("span", {class: "ko"}, "오답·별표 복습"), " · " + nbRows().length) : null,
       wrong.length && wrong.length < N ? h("button", {class: "btn primary", type: "button", onclick: () => { stopPlay(); quiz = {code: quiz.code, review: quiz.review, again: 1, qs: wrong.map(q => Object.assign({}, q, {picked: null})), at: 0, right: 0}; render(); }}, "Only the wrong ones ", h("span", {class: "ko"}, "틀린 것만")) : null,
       h("button", {class: "btn" + (wrong.length && wrong.length < N ? "" : " primary"), type: "button", onclick: () => { stopPlay(); quiz = null; render(); }}, T.again))];
 }
