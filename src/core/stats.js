@@ -1,4 +1,4 @@
-/* core stats v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -8,7 +8,9 @@
    img {done, head} (survey pictures, or none), t (all words shown on the page and survey).
    build.js shows the 학습 통계 page only when app-config.js has  statsPublic: true.
    v1.2 (RYU 2026-11-30): optional lang() = the explanation language now in use; the page then asks Code.gs for that language only
-   (?stats=1&el=en) and keeps it under -statspage-en. Without lang() (PhasaKAO) nothing changes. */
+   (?stats=1&el=en) and keeps it under -statspage-en. Without lang() (PhasaKAO) nothing changes.
+   v1.3 (RYU 2026-11-30): with one language, the "Explanation language" chart (it covers every learner) is gone, and each card's
+   title carries that language's name, so it is clear that 많이 본 묶음, 영역별, 기기, 운영체제, 공부하는 시간 are its learners only. */
 var STATS_C = (window.APPCFG && window.APPCFG.stats) || {}, STATS_T = STATS_C.t || {};
 var STATS_URL = STATS_C.url || "";
 var ST = (() => {
@@ -82,7 +84,8 @@ var STP = (() => {
   function svg(w, hgt, kids){ const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 " + w + " " + hgt); s.setAttribute("class", "stsvg"); s.setAttribute("role", "img");
     for (const k of kids.flat()) if (k) s.appendChild(k); return s; }
   function sv(tag, at, text){ const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (text != null) e.textContent = text; return e; }
-  const card = (title, ko, body, wide) => el("section", {class: "stcard" + (wide ? " wide" : "")}, el("h3", null, title, " ", el("span", {class: "ko"}, ko)), body);
+  let TAG = "";   // v1.3: the chosen language's own name on every card title (set by draw)
+  const card = (title, ko, body, wide) => el("section", {class: "stcard" + (wide ? " wide" : "")}, el("h3", null, title, " ", el("span", {class: "ko"}, ko), TAG ? el("small", {class: "sttag", style: "margin-left:6px;padding:1px 8px;border-radius:9px;font-size:11.5px;font-weight:600;vertical-align:2px;white-space:nowrap;background:color-mix(in srgb,var(--k1) 14%,transparent);color:var(--k1)"}, TAG) : null), body);
   /* bars over time + a line (two series), labels every few columns */
   function timeChart(rows, aName, bName){
     const W = CW, H = Math.round(Math.min(260, Math.max(200, CW * .3))), L = 34, B = 26, T = 12, n = rows.length || 1, bw = (W - L - 8) / n;
@@ -127,6 +130,7 @@ var STP = (() => {
     if (d.areas){ const m = new Map(); for (const [k, v] of d.areas){ const a = AL[k] || k; m.set(a, (m.get(a) || 0) + v); } d.areas = [...m].sort((x, y) => y[1] - x[1]); }
     const tile = (v, en, ko, sub) => el("div", {class: "sttile"}, el("b", null, v), el("span", null, en), el("span", {class: "ko"}, ko), sub ? el("small", null, sub) : null);
     const LN = d.el && STATS_C.langs ? String(STATS_C.langs[d.el] || d.el) : "";   // v1.2: one explanation language's numbers
+    TAG = LN ? LN.split(" ").slice(0, -1).join(" ") || LN : "";
     const kids = [
       LN ? el("p", {class: "stnote stlang"}, (TX.onlyLang || "Learners who use") + " " + LN + (d.allDevices ? " · " + (TX.allLangs || "all languages") + " " + fmt(d.allDevices) : "") + " ",
         el("span", {class: "ko"}, LN.split(" ").pop() + "로 공부하는 학습자만" + (d.allDevices ? " · 전체 " + fmt(d.allDevices) + "명" : ""))) : null,
@@ -142,7 +146,7 @@ var STP = (() => {
       d.areas && d.areas.length ? card(TX.areas, "영역별 열람", hbars(d.areas.map(r => [areaName.get(r[0]) || r[0], r[1], AC[r[0]]]))) : null,
       d.devices && d.devices.length ? card(TX.devices, "기기", donut(d.devices)) : null,
       d.os && d.os.length ? card(TX.os, "운영체제", hbars(d.os)) : null,
-      STATS_C.langs && d.langs && d.langs.length ? card(TX.langs, "설명 언어", hbars(d.langs.map(r => [STATS_C.langs[r[0]] || r[0], r[1]]))) : null,
+      STATS_C.langs && !LN && d.langs && d.langs.length ? card(TX.langs, "설명 언어", hbars(d.langs.map(r => [STATS_C.langs[r[0]] || r[0], r[1]]))) : null,
       d.survey && d.survey.n ? card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"}, tile(fmt(d.survey.n), TX.sAnswers, "응답"), tile(d.survey.avg == null ? "–" : d.survey.avg + " ★", TX.sAvg, "평균 별점"), tile(d.survey.recPct == null ? "–" : d.survey.recPct + "%", TX.sRec, "추천 의향")), vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, d.survey.dist[i] || 0]), "var(--k5)"))) : null,
       d.quizHist && d.quizHist.some(Boolean) ? card(TX.quizHist, "퀴즈 점수 분포", vbars(["0–19%", "20–39%", "40–59%", "60–79%", "80–100%"].map((l, i) => [l, d.quizHist[i] || 0]), "var(--good)")) : null,
       d.hours && d.hours.some(Boolean) ? card(TX.hours, "공부하는 시간", vbars(d.hours.map((v, i) => [String(i), v]), "var(--k6)"), true) : null,
