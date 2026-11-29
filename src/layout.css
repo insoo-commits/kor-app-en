@@ -1,7 +1,8 @@
 /* v1.31.0 layout (RYU 2026-11-27 design review, artifact ReQpX8Ri6W4FFYE22UHUiz). Loaded after skin.css.
    2 sizes that were out of step (sub-menu line, pad chips, PC lesson intro)
    3 phones: a one-line title bar and the progress cards in one row
-   4 PC and pad: the play tools in one row, the key list behind one ⌨ button */
+   4 PC and pad: the play tools in one row, the key list behind one ⌨ button
+   v1.37.2 (RYU 2026-11-29, A안): Play lesson is no longer filled at rest; core look v1.4 fills only the button that is playing */
 
 #side{display:contents}
 
@@ -25,9 +26,6 @@ html.tab #app .search input{font-size:17px}
   #app .controls .opts{order:3;margin-left:auto;display:flex;flex:0 0 auto;align-items:center;gap:6px}
   #app .controls .kbinfo{order:4;flex:0 0 auto;width:auto;margin:0;gap:6px;align-items:center}
   #app .controls .kbinfo>span{display:none!important}
-  #app .controls #ctlrep .tbtn:last-of-type{order:-1}
-  #app #ctlrep:not([data-on="bundle"]) .tbtn:last-of-type{background:var(--accent);border-color:var(--accent);color:#fff}
-  #app #ctlrep:not([data-on="bundle"]) .tbtn:last-of-type .kc{color:#fff}
   #app .controls .kbinfo label{border:1px solid var(--line2);border-radius:999px;padding:4px 10px;background:var(--sheet)}
   #app .controls .kbinfo .lfull{display:none}
   #app .controls .kbinfo .lshort{display:inline}
