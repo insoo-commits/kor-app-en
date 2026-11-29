@@ -102,6 +102,19 @@ function drawStats(){
   $("stats").replaceChildren(h("span", null, h("b", null, n(IDX.filter(r => r[3] !== "info").length)), T.lessons), h("span", null, h("b", null, n(META.nWords)), T.words), h("span", null, h("b", null, n(META.nSents)), T.sents));
 }
 /* areas: lesson count after the Korean name; subs: "N ບົດ · N ຄຳ" on its own line (RYU 2026-11-15) */
+/* bring the chosen menu button into view INSIDE its own scrolling list only (RYU 2026-11-29): scrollIntoView also moved the
+   page, so the redraw 10 s after a lesson opens (stats count) pulled the page from the bottom up and hid the lesson list under the menu */
+function showIn(el){
+  if (!el) return;
+  for (let p = el.parentElement; p && p !== document.body && p !== document.documentElement; p = p.parentElement){
+    const cs = getComputedStyle(p), sx = /auto|scroll/.test(cs.overflowX) && p.scrollWidth > p.clientWidth, sy = /auto|scroll/.test(cs.overflowY) && p.scrollHeight > p.clientHeight;
+    if (!sx && !sy) continue;
+    const r = el.getBoundingClientRect(), q = p.getBoundingClientRect();
+    if (sx){ if (r.left < q.left) p.scrollLeft += r.left - q.left; else if (r.right > q.right) p.scrollLeft += r.right - q.right; }
+    if (sy){ if (r.top < q.top) p.scrollTop += r.top - q.top; else if (r.bottom > q.bottom) p.scrollTop += r.bottom - q.bottom; }
+    return;
+  }
+}
 function drawGroups(){
   const cur = areaOf(S.code);
   $("app").setAttribute("data-g", cur);
@@ -112,7 +125,7 @@ function drawGroups(){
       h("span", {class: "gn ko"}, a[1].replace(/\s+/g, "")));   // menus in Korean, no spaces, like lao-app (RYU 2026-11-19, v2.13)
   }), ...HID.map(c => { const rows = IDX.filter(r => areaOf(r[0]) === c), a = AREAS.find(x => x[0] === c);
     return h("button", {class: "group ghelp" + ((META.seps || []).includes(c) ? " msep" : ""), type: "button", "data-g": c, "aria-pressed": c === cur ? "true" : "false", "aria-label": a[2], title: a[2] + " " + a[1], onclick: () => go(lastIn(S.lastA, c, rows))}, h("span", {class: "gn"}, "?")); }));
-  const on = $("groups").querySelector('[aria-pressed="true"]'); if (on && on.scrollIntoView) on.scrollIntoView({block: "nearest", inline: "nearest"});
+  showIn($("groups").querySelector('[aria-pressed="true"]'));
 }
 /* progress marks (v1.4): a thin line under each sub-group button (lessons opened / lessons), a check in the lesson list */
 function subProg(rows){ const L = rows.filter(r => r[3] !== "info"); if (!L.length) return null; const n = L.filter(r => (S.seen || {})[r[0]]).length; if (!n) return null;
@@ -131,7 +144,7 @@ function drawSubs(){
   /* line under the sub tabs, like lao-app: [1-01] name · N묶음 N단어 N문장 */
   const sr = IDX.filter(r => subOf(r[0]) === cur), ai = AREAS.findIndex(x => x[0] === a) + 1, sn = SUBS[cur] || [cur];
   $("sinfo").replaceChildren(h("b", {class: "ko"}, "[" + ai + "-" + String(ids.indexOf(cur) + 1).padStart(2, "0") + "]"), h("span", {class: "ko"}, " " + sn[0] + " · " + sr.length + "묶음" + (sr[0] && sr[0][3] === "info" ? "" : " " + sr.reduce((t, r) => t + (r[5] || 0), 0) + "단어 " + sr.reduce((t, r) => t + (r[6] || 0), 0) + "문장")));
-  const on = $("subs").querySelector('[aria-selected="true"]'); if (on && on.scrollIntoView) on.scrollIntoView({block: "nearest", inline: "nearest"});
+  showIn($("subs").querySelector('[aria-selected="true"]'));
 }
 /* lesson order number in app order: ["7-01-", "02"] for [7-01-02] */
 const ordTag = code => { const [o, l] = ordParts(code); return ["[", h("span", {class: "ord-ab"}, o), l + "]"]; };   // phones show only [01] (RYU 2026-11-19, v2.04)
