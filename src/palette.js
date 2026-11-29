@@ -57,4 +57,22 @@ function recolor(css){
 }
 /* main colour of each language (for the browser bar colour and the contrast check) */
 function main(lg){ const base = [0x00, 0x55, 0x95]; return hex(HUES[lg] ? turn(base, HUES[lg]) : base); }
-module.exports = {recolor, main, HUES, turn, hex};
+/* v1.34.1 (RYU 2026-11-29): every language row, chip and menu item shows its own colour (code badge, chosen outline), whatever language the page is in */
+function langCss(langs){
+  const h = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16));
+  const c = (lg, x) => lg === "en" || !HUES[lg] ? x : hex(turn(h(x), HUES[lg]));
+  let out = "";
+  for (const lg of langs){
+    const sel = n => '#intro [data-lang="' + lg + '"]' + n, dk = n => '#intro.m.dk [data-lang="' + lg + '"]' + n;
+    const m = c(lg, "#005595"), m2 = c(lg, "#0072B1"), soft = c(lg, "#E6F0FA"), lt = c(lg, "#4EA3E0"), dsoft = c(lg, "#18293D");
+    out += sel(" .code") + "," + sel(" b") + "{background:" + soft + "!important;color:" + m + "!important}\n";
+    out += sel(".on .code") + "," + sel(".on b") + "{background:" + m2 + "!important;color:#fff!important}\n";
+    out += sel(".on") + "{border-color:" + m2 + "!important;background:" + soft + "!important}\n";
+    out += sel(".on .ck") + "{background:" + m2 + "!important;border-color:" + m2 + "!important}\n";
+    out += dk(" .code") + "," + dk(" b") + "{background:" + dsoft + "!important;color:" + lt + "!important}\n";
+    out += dk(".on") + "{background:" + dsoft + "!important;border-color:" + lt + "!important}\n";
+    out += dk(".on .code") + "," + dk(".on b") + "," + dk(".on .ck") + "{background:" + lt + "!important;border-color:" + lt + "!important;color:#0C141F!important}\n";
+  }
+  return out;
+}
+module.exports = {recolor, main, HUES, turn, hex, langCss};
