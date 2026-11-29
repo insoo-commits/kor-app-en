@@ -50,3 +50,16 @@
 /* 9. quiz answers: two even columns */
 @media (min-width:700px){#app .choices{grid-template-columns:1fr 1fr!important;gap:12px}}
 #app .choice{border-radius:14px;min-height:64px;display:flex;align-items:center}
+
+/* v1.36 review: after a right answer, remove the word from the list or keep it (learner's choice) */
+.rvkeep{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;margin:14px auto 4px;padding:12px 14px;border:1px solid #CFE0F0;border-radius:14px;background:#F3F8FD;max-width:560px}
+.rvok{font-weight:700;color:#1E7B46}
+.rvseg{display:inline-flex;border:1px solid #9DBFDF;border-radius:999px;overflow:hidden;background:#fff}
+.rvseg button{border:0;background:transparent;color:#005595;font:inherit;font-size:.92em;padding:8px 14px;min-height:38px;cursor:pointer}
+.rvseg button+button{border-left:1px solid #9DBFDF}
+.rvseg button.on{background:#005595;color:#fff;font-weight:600}
+:root[data-theme="dark"] .rvkeep{background:#18293D;border-color:#2C4560}:root[data-theme="dark"] .rvseg{background:#0F1A27;border-color:#3A5A7C}:root[data-theme="dark"] .rvseg button{color:#9CC8EE}:root[data-theme="dark"] .rvseg button+button{border-color:#3A5A7C}:root[data-theme="dark"] .rvseg button.on{background:#4EA3E0;color:#0C141F}:root[data-theme="dark"] .rvok{color:#6BD49A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rvkeep{background:#18293D;border-color:#2C4560}:root:not([data-theme="light"]) .rvseg{background:#0F1A27;border-color:#3A5A7C}:root:not([data-theme="light"]) .rvseg button{color:#9CC8EE}:root:not([data-theme="light"]) .rvseg button+button{border-color:#3A5A7C}:root:not([data-theme="light"]) .rvseg button.on{background:#4EA3E0;color:#0C141F}:root:not([data-theme="light"]) .rvok{color:#6BD49A}}
+/* v1.36 (RYU 2026-11-29): the Mistakes & ☆ bar much lower */
+#app .mine .mn-wb{min-height:0!important;padding:4px 14px!important;border-radius:12px;gap:8px}
+#app .mine .mn-wb > span{font-size:13px;line-height:1.2}#app .mine .mn-wb i{font-size:15px;line-height:1}
