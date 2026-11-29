@@ -2359,6 +2359,72 @@ html.introon{overflow:hidden}
 #intro.m.T,#intro.m.D{font-size:calc(17.5px * var(--fz,1))}
 #intro.T .row .lab small,#intro.D .row .lab small,#intro.T .lopt .nm small,#intro.T .mt .t small,#intro.D .mt .t small,#intro.T .kosub,#intro.D .kosub{font-size:.84em}
 #intro.D .lgrid .lchip{font-size:.72em}
+
+/* v1.33.29 (RYU 2026-11-29, after SpeakWorld): header in one even line, language list as its own card (portrait 1 column,
+   landscape 2 columns), learning setup in the order repeat → speed → volume → meaning voice → sample → theme → text size */
+#intro .btn{white-space:nowrap}
+#intro.D .nav{gap:22px;min-height:52px}
+#intro.D .nav .links{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;height:1.8em;overflow:hidden;line-height:1.8em}   /* links that do not fit drop out whole, never wrap */
+#intro.D .nav .links a{white-space:nowrap}
+#intro.D .nav .lpwrap{margin-left:0}
+#intro.D .copy{max-width:640px;gap:16px}
+#intro.D .hgrid{align-items:start;margin-top:40px}
+#intro.D .lcard,#intro.P .lcard{background:var(--ms);color:var(--mi);border-radius:20px;padding:16px;border:1px solid var(--ml);box-shadow:0 18px 40px rgba(0,20,50,.25);display:grid;gap:12px;text-shadow:none}
+#intro.D .lcard .langs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#intro.D .copy>*{min-width:0}
+#intro.D .lcard .lopt{padding:8px 12px}
+#intro.D .lcard .sh .n{display:none}
+#intro.D .lcard .sh h2{font-size:1.05em}
+#intro.D .lcard .lopt .nm{min-width:0;line-height:1.4}
+#intro.D .lcard .lopt .nm small{display:block;margin-left:0}
+@media (max-width:1359px){#intro.D .passwrap .jeyp{display:none}}
+#intro.T .hero .top .topr{display:flex;align-items:center;gap:12px}
+#intro.T .hero .top .btn{padding:10px 16px;font-size:.88em;border-radius:12px}
+@media (orientation:landscape){#intro.T .duo{grid-template-columns:1fr 1fr}#intro.T .lcard .langs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}}
+/* pass: ticket edge under the head, rows on soft panels, chosen button outlined */
+#intro .tear{height:8px;background:radial-gradient(circle,var(--star) 1.6px,transparent 2.2px) 0 50%/12px 8px repeat-x,var(--blue)}
+#intro .passbody{padding:10px 16px 14px;gap:8px}
+#intro .row{border-bottom:0;padding:6px 0}
+#intro .row+.row{border-top:1px dashed var(--ml);padding-top:12px}
+#intro .seg button.on{background:var(--tint);box-shadow:inset 0 0 0 1.5px var(--blue2)}
+#intro .seg{background:color-mix(in srgb,var(--tint) 60%,var(--ms))}
+#intro.m.dk .seg button.on{background:var(--blue2);color:#0C141F;box-shadow:none}
+#intro .sample{margin:4px 0 4px}
+#intro .sample+.row{border-top:0}
+/* v1.33.29 (RYU 2026-11-29 21:10): logo name and line under it close together, as tall as the buttons on the right */
+#intro .brand{gap:10px;align-items:center}
+#intro .brand img{width:40px;height:40px}
+#intro .brand b{display:block;line-height:1.05}
+#intro .brand span{line-height:1.15;margin-top:3px}
+/* phone: 2 columns, the Korean name under the language name */
+#intro.P .langs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#intro.P .langs .lopt{padding:9px 10px;gap:9px;border-radius:14px}
+#intro.P .langs .lopt .ck{display:none}
+#intro.P .langs .lopt .nm{min-width:0;line-height:1.35}
+#intro.P .langs .lopt .nm small{display:block;margin-left:0}
+#intro.P .langs .lopt .code{width:32px;height:32px}
+/* learning setup as SpeakWorld: one label column, controls filling the rest, chosen button filled and outlined */
+#intro .pass{--labw:6.4em}
+#intro .row{grid-template-columns:var(--labw) minmax(0,1fr)}
+#intro .row .lab{font-size:.95em}
+#intro .row>.seg{display:flex;width:100%}
+#intro .row>.seg button{flex:1;padding:7px 4px}
+#intro .seg{border-radius:12px;padding:4px;gap:4px;background:var(--tint)}
+#intro .seg button{border:1.5px solid transparent;border-radius:9px}
+#intro .seg button.on{background:color-mix(in srgb,var(--blue2) 22%,var(--ms));border-color:var(--blue);color:var(--deep);box-shadow:none}
+#intro.m.dk .seg button.on{background:color-mix(in srgb,var(--blue2) 35%,var(--ms));border-color:var(--blue2);color:#fff}
+#intro .row .sw{justify-self:end}
+#intro .row:has(.sw){grid-template-columns:minmax(0,1fr) auto}
+#intro .rate .lab{flex:0 0 var(--labw)}
+#intro .rate input[type=range]{-webkit-appearance:none;appearance:none;height:22px;background:none}
+#intro .rate input[type=range]::-webkit-slider-runnable-track{height:7px;border-radius:99px;background:var(--mi);opacity:.9}
+#intro .rate input[type=range]::-moz-range-track{height:7px;border-radius:99px;background:var(--mi)}
+#intro .rate input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-6.5px;border-radius:50%;background:var(--blue2);border:3px solid var(--ms);box-shadow:0 1px 4px rgba(0,30,70,.35)}
+#intro .rate input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--blue2);border:3px solid var(--ms)}
+#intro .sample{border-radius:16px;padding:14px}
+#intro .sample .play{width:46px;height:46px}
+#intro .lopt[data-lang="my"] .nm{line-height:1.7}
+#intro.D .pass,#intro.T .pass{--labw:7.6em}
 </style></head>
 <body>
 <div class="wrap" id="app" data-g="K1">
@@ -2440,8 +2506,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(sn&&sn.h&&sn.sig===["2026-11-29 v1.33.28",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.33.28","audio/index-"+L+".js?v=2026-11-29%20v1.33.28","app.js?v=2026-11-29%20v1.33.28"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(sn&&sn.h&&sn.sig===["2026-11-29 v1.33.29",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.33.29","audio/index-"+L+".js?v=2026-11-29%20v1.33.29","app.js?v=2026-11-29%20v1.33.29"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
