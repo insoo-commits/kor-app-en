@@ -378,3 +378,6 @@ html.introon{overflow:hidden}
 #app .jcfoot .langline .pb,#app .jcfoot .dlline a{min-height:36px;box-sizing:border-box}
 #app .jcfoot .jcpriv{max-width:960px}
 #app .jcfoot .fbl{flex-wrap:wrap;row-gap:4px}
+/* RYU 2026-11-29 21:41: only theme, text size, HOME and the privacy line. The save-audio link and the JJU logo/version stay in the page, out of sight
+   (the intro's download card still uses the save-audio link) */
+#app .jcfoot .dlline,#app .jcfoot .fbl{display:none!important}
