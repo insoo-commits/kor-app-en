@@ -1,4 +1,4 @@
-/* core stats v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -6,7 +6,9 @@
    Per-app values from window.APPCFG.stats (src/app-config.js): url (empty = nothing recorded), key (storage prefix, e.g. kolearn-lo),
    openCode() (what goes in the code column of "open"), AC (menu colours), langs (names of explanation languages, or none),
    img {done, head} (survey pictures, or none), t (all words shown on the page and survey).
-   build.js shows the 학습 통계 page only when app-config.js has  statsPublic: true. */
+   build.js shows the 학습 통계 page only when app-config.js has  statsPublic: true.
+   v1.2 (RYU 2026-11-30): optional lang() = the explanation language now in use; the page then asks Code.gs for that language only
+   (?stats=1&el=en) and keeps it under -statspage-en. Without lang() (PhasaKAO) nothing changes. */
 var STATS_C = (window.APPCFG && window.APPCFG.stats) || {}, STATS_T = STATS_C.t || {};
 var STATS_URL = STATS_C.url || "";
 var ST = (() => {
@@ -68,7 +70,8 @@ var ST = (() => {
    Only totals that the sheet's Apps Script adds up (doGet ?stats=1): no device ids, no single person's scores.
    Charts are drawn here as SVG (works offline, follows the light / dark colors). The last numbers are kept on the device. */
 var STP = (() => {
-  const CK = STATS_C.key + "-statspage", TX = STATS_T, NS = "http://www.w3.org/2000/svg";
+  const EL = () => { try { return STATS_C.lang ? String(STATS_C.lang() || "") : ""; } catch (e) { return ""; } };
+  const ckey = () => STATS_C.key + "-statspage" + (EL() ? "-" + EL() : ""), TX = STATS_T, NS = "http://www.w3.org/2000/svg";
   const AC = STATS_C.AC || {};
   const PAL = ["var(--k1)", "var(--k2)", "var(--k3)", "var(--k4)", "var(--k6)", "var(--k7)", "var(--k5)", "var(--k8)"];
   const fmt = n => n == null || n === "" ? "–" : Number(n).toLocaleString("en-US");
@@ -123,7 +126,10 @@ var STP = (() => {
     const t = d.totals || {}, KM = window.KO_META, titles = new Map(KM.idx.map(r => [r[0], [r[1], r[4]]])), areaName = new Map(KM.areas.map(a => [a[0], a[1]])), AL = KM.alias || {};
     if (d.areas){ const m = new Map(); for (const [k, v] of d.areas){ const a = AL[k] || k; m.set(a, (m.get(a) || 0) + v); } d.areas = [...m].sort((x, y) => y[1] - x[1]); }
     const tile = (v, en, ko, sub) => el("div", {class: "sttile"}, el("b", null, v), el("span", null, en), el("span", {class: "ko"}, ko), sub ? el("small", null, sub) : null);
+    const LN = d.el && STATS_C.langs ? String(STATS_C.langs[d.el] || d.el) : "";   // v1.2: one explanation language's numbers
     const kids = [
+      LN ? el("p", {class: "stnote stlang"}, (TX.onlyLang || "Learners who use") + " " + LN + (d.allDevices ? " · " + (TX.allLangs || "all languages") + " " + fmt(d.allDevices) : "") + " ",
+        el("span", {class: "ko"}, LN.split(" ").pop() + "로 공부하는 학습자만" + (d.allDevices ? " · 전체 " + fmt(d.allDevices) + "명" : ""))) : null,
       el("div", {class: "sttiles"},
         tile(fmt(t.devices), TX.tDevices, "학습자", TX.tDevicesSub), tile(fmt(t.returning), TX.tBack, "다시 온 학습자", TX.tBackSub),
         tile(fmt(t.lessons), TX.tLessons, "묶음 열람"), tile(t.perLearner == null ? "–" : t.perLearner, TX.tPer, "1인당 묶음"),
@@ -145,11 +151,11 @@ var STP = (() => {
   }
   function page(box){ requestAnimationFrame(() => page2(box)); }   // after the page is on screen, so the cards have their width
   function page2(box){
-    let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {}
+    const CK = ckey(), lg = EL(); let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {}
     if (window.__STATS_DEMO){ draw(box, window.__STATS_DEMO); return; }   // screenshots and tests only
     if (old) draw(box, old); else box.replaceChildren(el("p", {class: "empty"}, TX.loading));
     if (!STATS_URL) return;
-    fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) throw 0; try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} if (box.isConnected) draw(box, d); })
+    fetch(STATS_URL + "?stats=1" + (lg ? "&el=" + lg : ""), {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) throw 0; try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} if (box.isConnected) draw(box, d); })
       .catch(() => { if (!old && box.isConnected) box.replaceChildren(el("p", {class: "empty"}, TX.loadFail)); });
   }
   return {page};

@@ -9,6 +9,8 @@ window.APPCFG = {
     url: "https://script.google.com/macros/s/AKfycbzvzWxwoiKKui7T0CPud3mNIoTLaBNLEmjZTJlgqQTCtfrT4SHWZOhJOW0H3c8B_skQeQ/exec",   // RYU 2026-11-25
     key: "kolearn-en",          /* storage: kolearn-en-stats, -id, -statspage, -survey, -svq (unchanged) */
     /* v1.31.20 (RYU): the explanation language picked in the app goes in the code column of "open" */
+    /* v1.37.5 (RYU 2026-11-30): 사용 통계 shows only the learners of the explanation language in use (core stats v1.2, Code.gs &el=) */
+    lang: function(){ try { return String(JSON.parse(localStorage.getItem("kolearn-en-v1") || "{}").lang || "en"); } catch (e) { return "en"; } },
     openCode: function(){ try { return String(JSON.parse(localStorage.getItem("kolearn-en-v1") || "{}").lang || ""); } catch (e) { return ""; } },
     AC: {K1: "var(--k1)", K2: "var(--k2)", K4: "var(--k4)", K5: "var(--k5)", K6: "var(--k6)", K7: "var(--k7)", K8: "var(--k8)", K9: "var(--k9)", LS: "var(--k7)", TP: "var(--k3)", KR: "var(--k5)", JB: "var(--k4)", HP: "var(--muted)"},
     langs: {en: "English 영어", zh: "中文 중국어", vi: "Tiếng Việt 베트남어", my: "မြန်မာ 미얀마어", uz: "Oʻzbekcha 우즈베크어", bn: "বাংলা 벵골어", ne: "नेपाली 네팔어", lo: "ລາວ 라오스어"},
@@ -16,7 +18,7 @@ window.APPCFG = {
     t: { scale: "right scale, max", learners: "learners", tDevices: "Learners", tDevicesSub: "devices", tBack: "Came back", tBackSub: "2+ days",
       tLessons: "Lessons opened", tPer: "Lessons per learner", tQuiz: "Quizzes finished", tQuizAvg: "Quiz average", tTopik: "TOPIK sets", tPlays: "Audio plays",
       tSpeak: "Sentences spoken", avg: "average", daily: "Every day", monthly: "Every month", cLearners: "learners", cLessons: "lessons opened", top: "Most opened lessons",
-      areas: "By area", devices: "Devices", os: "Systems", langs: "Explanation language", survey: "Satisfaction", sAnswers: "Answers", sAvg: "Average", sRec: "Would recommend",
+      areas: "By area", onlyLang: "Learners who use", allLangs: "all languages", devices: "Devices", os: "Systems", langs: "Explanation language", survey: "Satisfaction", sAnswers: "Answers", sAvg: "Average", sRec: "Would recommend",
       quizHist: "Quiz scores", hours: "Time of day (Korea)", updated: "Updated", since: "counting since", dwell: "Since 2026-11-28 a lesson counts only after 10 seconds on screen, so numbers are lower than before.", totals: "Totals only: no names and no single person's results.",
       loading: "Loading statistics…", loadFail: "The statistics could not be loaded. Please try again with the internet on.",
       thanks: "Thank you for your answer!", stars: "Stars", nStars: "stars", yes: "Yes", maybe: "Maybe", no: "No", wish: "Anything to make the app better? (optional)",

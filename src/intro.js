@@ -162,12 +162,14 @@ function heroCopy(){ const x = t(); return `
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>`; }
 /* v1.31.31 (RYU 2026-11-28): "Menus" out, "Learners" last = devices counted by the anonymous stats (same number as 도움말 > 사용 통계),
    from the saved copy at once, then refreshed once per visit */
-let LRN = null;
-function learners(){ if (LRN == null){ try { const d = JSON.parse(localStorage.getItem("kolearn-en-statspage") || "null"); if (d && d.totals && d.totals.devices) LRN = +d.totals.devices; } catch (e) {} getLearners(); } return LRN ? fmt(LRN) : "–"; }
-let LRNF = false;
-function getLearners(){ if (LRNF) return; LRNF = true; try { if (typeof STATS_URL === "undefined" || !STATS_URL || !navigator.onLine) return;
-  fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) return; try { localStorage.setItem("kolearn-en-statspage", JSON.stringify(d)); } catch (e) {}
-    if (d.totals.devices){ LRN = +d.totals.devices; document.querySelectorAll("#intro [data-learners]").forEach(b => { b.textContent = fmt(LRN); }); } }).catch(() => {}); } catch (e) {} }
+/* v1.37.5 (RYU 2026-11-30): only the learners of the explanation language picked here (Code.gs ?stats=1&el=en), like SpeakWorld;
+   each language is saved under kolearn-en-statspage-<code> and asked for once per visit */
+const LRN = {}, LRNF = {};
+const lkey = l => "kolearn-en-statspage-" + l;
+function learners(){ const l = lang; if (LRN[l] == null){ try { const d = JSON.parse(localStorage.getItem(lkey(l)) || "null"); if (d && d.totals && d.totals.devices) LRN[l] = +d.totals.devices; } catch (e) {} getLearners(l); } return LRN[l] ? fmt(LRN[l]) : "–"; }
+function getLearners(l){ if (LRNF[l]) return; LRNF[l] = true; try { if (typeof STATS_URL === "undefined" || !STATS_URL || !navigator.onLine) return;
+  fetch(STATS_URL + "?stats=1&el=" + l, {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals || d.el !== l) return; try { localStorage.setItem(lkey(l), JSON.stringify(d)); } catch (e) {}
+    LRN[l] = +d.totals.devices || 0; if (lang === l) document.querySelectorAll("#intro [data-learners]").forEach(b => { b.textContent = LRN[l] ? fmt(LRN[l]) : "–"; }); }).catch(() => {}); } catch (e) {} }
 function brand(){ return `<div class="brand"><img src="icon-192.png" alt=""><div><b>JeyCampus</b><span>Korean for JJ Campus Life</span></div></div>`; }
 function step(n, k, note){ const x = t(); return `<div class="sh"><span class="n">${n}</span><div><h2>${esc(x[k])} <span class="kosub">${KO[k]}</span></h2>${note ? `<p>${esc(x[note])}</p>` : ""}</div></div>`; }
 const dis = ok => ok ? "" : " disabled";
