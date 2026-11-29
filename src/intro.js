@@ -140,6 +140,10 @@ const standalone = (window.matchMedia && matchMedia("(display-mode: standalone)"
 let bip = null;   // Chrome/Edge/Android install prompt
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); bip = e; });
 
+/* v1.34 (RYU 2026-11-29): the page takes the colours of the chosen language at once (sets in src/palette.js, built into the CSS) */
+function setC(l){ const r = document.documentElement; if (l && l !== "en") r.setAttribute("data-c", l); else r.removeAttribute("data-c");
+  const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = (window.KO_PAL || {})[l] || "#005595"; }
+setC(lang);
 const t = () => T[lang];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kb = s => esc(s).replace(/\{(share|inst|dots)\}/g, (m, k) => '<span class="kbd">' + ICON[k] + '</span>');
@@ -350,7 +354,7 @@ document.addEventListener("click", ev => {
   if (lmenu && (!b || !b.closest(".lpwrap"))){ lmenu = false; render(); if (!b) return; }
   if (!b || b.disabled) return;
   if (b.dataset.act === "lmenu"){ lmenu = !lmenu; render(); return; }
-  if (b.dataset.lang){ stopSample(); lmenu = false; lang = b.dataset.lang; S.lang = lang; JC.save(); render(); return; }
+  if (b.dataset.lang){ stopSample(); lmenu = false; lang = b.dataset.lang; S.lang = lang; JC.save(); setC(lang); render(); return; }
   if (b.dataset.rep){ setRep(b.dataset.rep); render(); return; }
   if (b.dataset.theme){ S.theme = b.dataset.theme; JC.save(); JC.applyPrefs(); render(); return; }
   if (b.dataset.fz){ S.fz = +b.dataset.fz; JC.save(); JC.applyPrefs(); render(); return; }
