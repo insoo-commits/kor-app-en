@@ -2391,6 +2391,40 @@ html.introon{overflow:hidden}
 #intro.m.dk .seg button.on{background:var(--blue2);color:#0C141F;box-shadow:none}
 #intro .sample{margin:4px 0 4px}
 #intro .sample+.row{border-top:0}
+/* v1.33.29 (RYU 2026-11-29 21:10): logo name and line under it close together, as tall as the buttons on the right */
+#intro .brand{gap:10px;align-items:center}
+#intro .brand img{width:40px;height:40px}
+#intro .brand b{display:block;line-height:1.05}
+#intro .brand span{line-height:1.15;margin-top:3px}
+/* phone: 2 columns, the Korean name under the language name */
+#intro.P .langs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#intro.P .langs .lopt{padding:9px 10px;gap:9px;border-radius:14px}
+#intro.P .langs .lopt .ck{display:none}
+#intro.P .langs .lopt .nm{min-width:0;line-height:1.35}
+#intro.P .langs .lopt .nm small{display:block;margin-left:0}
+#intro.P .langs .lopt .code{width:32px;height:32px}
+/* learning setup as SpeakWorld: one label column, controls filling the rest, chosen button filled and outlined */
+#intro .pass{--labw:6.4em}
+#intro .row{grid-template-columns:var(--labw) minmax(0,1fr)}
+#intro .row .lab{font-size:.95em}
+#intro .row>.seg{display:flex;width:100%}
+#intro .row>.seg button{flex:1;padding:7px 4px}
+#intro .seg{border-radius:12px;padding:4px;gap:4px;background:var(--tint)}
+#intro .seg button{border:1.5px solid transparent;border-radius:9px}
+#intro .seg button.on{background:color-mix(in srgb,var(--blue2) 22%,var(--ms));border-color:var(--blue);color:var(--deep);box-shadow:none}
+#intro.m.dk .seg button.on{background:color-mix(in srgb,var(--blue2) 35%,var(--ms));border-color:var(--blue2);color:#fff}
+#intro .row .sw{justify-self:end}
+#intro .row:has(.sw){grid-template-columns:minmax(0,1fr) auto}
+#intro .rate .lab{flex:0 0 var(--labw)}
+#intro .rate input[type=range]{-webkit-appearance:none;appearance:none;height:22px;background:none}
+#intro .rate input[type=range]::-webkit-slider-runnable-track{height:7px;border-radius:99px;background:var(--mi);opacity:.9}
+#intro .rate input[type=range]::-moz-range-track{height:7px;border-radius:99px;background:var(--mi)}
+#intro .rate input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-6.5px;border-radius:50%;background:var(--blue2);border:3px solid var(--ms);box-shadow:0 1px 4px rgba(0,30,70,.35)}
+#intro .rate input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--blue2);border:3px solid var(--ms)}
+#intro .sample{border-radius:16px;padding:14px}
+#intro .sample .play{width:46px;height:46px}
+#intro .lopt[data-lang="my"] .nm{line-height:1.7}
+#intro.D .pass,#intro.T .pass{--labw:7.6em}
 </style></head>
 <body>
 <div class="wrap" id="app" data-g="K1">
