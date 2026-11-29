@@ -392,7 +392,7 @@ async function wbReview(stay){
     const r = nbRows().find(x => x.k === r0.k) || r0, b = bundle(r.code), near = b ? (cache.get(areaOf(r.code)) || []).filter(o => subOf(o.code) === subOf(r.code)).flatMap(items).map(x => x.lo) : [];
     const seen = new Set([r.lo]), wrong = [];
     for (const o of shuffle(los).concat(shuffle(near))){ if (wrong.length === 3) break; if (o && !seen.has(o)){ seen.add(o); wrong.push(o); } }
-    if (wrong.length === 3) qs.push({kind: "mean", q: r.ko, say: r.ko, toLo: true, a: r.lo, opts: shuffle([r.lo].concat(wrong)), picked: null, w: [r.ko, r.pr, r.lo]});
+    if (wrong.length === 3) qs.push({kind: "mean", q: r.ko, say: r.ko, toLo: true, a: r.lo, opts: shuffle([r.lo].concat(wrong)), picked: null, w: [r.ko, r.pr, r.lo], st: r.k});
   }
   if (!qs.length) return;
   quiz = {code: S.code, review: true, qs: shuffle(qs), at: 0, right: 0};
@@ -410,7 +410,7 @@ function wbBook(){
       h("span", {class: "src"}, r.wrong ? h("span", null, "wrong") : "", r.wrong && r.star ? " · " : "", r.star ? "★" : ""),
       byCode.has(r.code) ? h("button", {class: "wbgo ko notr", type: "button", title: IDX[byCode.get(r.code)][1], onclick: () => go(r.code)}, ...ordTag(r.code)) : null,
       h("button", {class: "wbdel", type: "button", "aria-label": "Remove from the list", title: "Remove from the list", onclick: () => wbDel(r.k)}, "✕")))),
-    h("p", {class: "wbhint"}, h("span", null, "Words you got wrong in quizzes and words you starred ☆ in Words. A right answer in the review takes a word off the wrong list. Press ✕ to remove a word."),
+    h("p", {class: "wbhint"}, h("span", null, "Words you got wrong in quizzes and words you starred ☆ in Words. After a right answer in the review, choose to remove the word or keep it. Press ✕ to remove a word."),
       h("br"), h("span", {class: "ko"}, "퀴즈에서 틀린 단어와 단어에서 ☆를 누른 단어예요. 복습에서 맞히면 틀린 목록에서 빠지고, ✕로 하나씩 뺄 수 있어요.")));
   d.open = WBOPEN; d.addEventListener("toggle", () => { WBOPEN = d.open; });
   return d;
@@ -448,8 +448,19 @@ function quizBody(b){
   return [h("div", null, head, h("p", {class: "quizp"}, lab + " · " + (quiz.at + 1) + " / " + quiz.qs.length)),
     q.say && q.kind === "mean" || q.picked != null && q.say ? h("div", {class: "rowbtns", style: "justify-content:center", "data-say": q.say}, spk()) : null,
     h("div", {class: "choices"}, q.opts.map(o => h("button", {class: "choice" + (q.toLo ? "" : " ko") + (q.picked != null ? (o === q.a ? " right" : o === q.picked ? " wrong" : "") : ""), type: "button", disabled: q.picked != null,
-      onclick: () => { q.picked = o; if (o === q.a){ quiz.right++; if (quiz.review) wbDrop(q); } render(); if (!q.toLo){ stopPlay(); const tok = ++P.tok; say(tok, q.kind === "blank" ? q.blank.full : q.a); } }}, o))),
-    q.picked != null ? h("div", {class: "rowbtns", style: "justify-content:flex-end"}, h("button", {class: "btn primary", type: "button", onclick: () => { stopPlay(); quiz.at++; if (quiz.at === quiz.qs.length){ if (!quiz.review){ if (!quiz.again) ST.log("quiz", quiz.code, quiz.right, quiz.qs.length); wbAdd(quiz); } else save(); S.td = MINE.quiz(S.td, d => ({d: d, l: 0, q: 0})); save(); drawMine(); } render(); const nq = quiz.qs[quiz.at], el = document.querySelector(".quizq.listen"); if (nq && nq.kind === "listen" && el) playSingle(el); }}, T.nextCard)) : null];
+      onclick: () => { q.picked = o; if (o === q.a){ quiz.right++; if (quiz.review) q.rm = !q.st; } render(); if (!q.toLo){ stopPlay(); const tok = ++P.tok; say(tok, q.kind === "blank" ? q.blank.full : q.a); } }}, o))),
+    quiz.review && q.picked === q.a ? rvKeep(q) : null,
+    q.picked != null ? h("div", {class: "rowbtns", style: "justify-content:flex-end"}, h("button", {class: "btn primary", type: "button", onclick: () => { stopPlay(); if (quiz.review && q.picked === q.a && q.rm){ if (q.st){ if (S.star) delete S.star[q.st]; } else wbDrop(q); save(); } quiz.at++; if (quiz.at === quiz.qs.length){ if (!quiz.review){ if (!quiz.again) ST.log("quiz", quiz.code, quiz.right, quiz.qs.length); wbAdd(quiz); } else save(); S.td = MINE.quiz(S.td, d => ({d: d, l: 0, q: 0})); save(); drawMine(); } render(); const nq = quiz.qs[quiz.at], el = document.querySelector(".quizq.listen"); if (nq && nq.kind === "listen" && el) playSingle(el); }}, T.nextCard)) : null];
+}
+
+/* v1.36 (RYU 2026-11-29): after a right answer in the review the learner chooses: take the word off the list, or keep it.
+   Preselected: a wrong-list question = Remove (as before), a ☆ word = Keep (as before). Applied when Next is pressed. */
+function rvKeep(q){
+  const pick = v => () => { q.rm = v; render(); };
+  return h("div", {class: "rvkeep"}, h("span", {class: "rvok"}, "✓ Correct!"),
+    h("div", {class: "rvseg", role: "group"},
+      h("button", {type: "button", class: q.rm ? "on" : "", "aria-pressed": q.rm ? "true" : "false", onclick: pick(true)}, "Remove from the list"),
+      h("button", {type: "button", class: q.rm ? "" : "on", "aria-pressed": q.rm ? "false" : "true", onclick: pick(false)}, "Keep in the list")));
 }
 
 /* ---------- search ---------- */
