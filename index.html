@@ -2458,6 +2458,59 @@ html.introon{overflow:hidden}
    (the intro's download card still uses the save-audio link) */
 #app .jcfoot .dlline,#app .jcfoot .fbl{display:none!important}
 
+/* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
+   Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
+
+/* 1. search: a real rounded box, text from the left */
+#app .search{display:flex;align-items:center;margin:10px 4px 0}
+#app .search input{border:1px solid var(--line)!important;border-radius:999px!important;background:var(--sheet)!important;padding:9px 96px 9px 40px!important;text-align:left!important;box-shadow:none!important;height:42px}
+#app .search input:focus{outline:2px solid var(--a2);outline-offset:1px}
+#app .search svg{left:16px}
+#app .search .langbtn{position:absolute;right:5px;top:50%;transform:translateY(-50%)}
+
+/* 2. my-learning cards: equal columns; the mistakes card goes to its own row under them */
+@media (min-width:700px){
+  #app .mine{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px}
+  #app .mine .mn{min-height:84px;padding:12px 14px;border-radius:16px}
+  #app .mine .mn-wb{order:5;grid-column:1/-1;min-height:0;padding:10px 16px;flex-direction:row;align-items:center}
+  #app .mine .mn-nx{grid-column:auto}
+}
+
+/* 3. control bar: one height, one shape */
+#app .controls .seg,#app .controls .ctl,#app .controls .tbtn,#app .controls #loLbl,#app .controls .kbtn,#app .controls .rowbtns>button{height:38px;box-sizing:border-box;border-radius:999px!important}
+
+#app .controls #loLbl{display:inline-flex;align-items:center;gap:6px;padding:0 12px;border:1px solid var(--line);background:var(--sheet)}
+
+/* 4. a word and its example sentences read as one group: one card, thin lines between sentences */
+#app .sec .word{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--sheet);margin-top:14px}
+#app .sec .word>.line.head{border-radius:0!important;border:0!important;margin:0!important}
+#app .sec .word .exs{gap:0!important;margin-top:0!important}
+#app .sec .word .exs .line.ex{border-radius:0!important;background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;padding:14px 16px!important}
+#app .sec .word .exs .line.ex.now{background:var(--now)!important}
+
+/* 5. review questions: same rounded rows as above, a little more air */
+#app .qa{border-radius:14px;padding:8px 14px}
+#app .qa+.qa{margin-top:8px}
+
+/* 6. related lessons: a quiet list, code as a small tag */
+#app .relbox{border-left-width:1px!important;border-radius:16px!important;padding:14px 16px!important;margin-top:20px}
+#app .relrow{display:flex;align-items:baseline;gap:8px;padding:6px 8px;border-radius:10px;cursor:pointer}
+#app .relrow:hover{background:var(--tint)}
+
+/* 7. previous / next: two equal cards */
+#app .pnrow{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+#app .pnrow .pn{width:100%;max-width:none;border-radius:16px;padding:12px 16px;display:grid;gap:2px}
+#app .pnrow .pn.nx{text-align:right;justify-items:end}
+#app .pnrow .pn.pv{text-align:left;justify-items:start}
+#app .pnrow .pn small{font-size:14px;color:var(--ink)}
+
+/* 8. word cards: softer corners (rows stay centred as before) */
+#app .wcard{border-radius:16px;min-height:140px}
+
+/* 9. quiz answers: two even columns */
+@media (min-width:700px){#app .choices{grid-template-columns:1fr 1fr!important;gap:12px}}
+#app .choice{border-radius:14px;min-height:64px;display:flex;align-items:center}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -2595,8 +2648,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(sn&&sn.h&&sn.sig===["2026-11-29 v1.34.4",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.34.4","audio/index-"+L+".js?v=2026-11-29%20v1.34.4","app.js?v=2026-11-29%20v1.34.4"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(sn&&sn.h&&sn.sig===["2026-11-29 v1.35.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-11-29%20v1.35.0","audio/index-"+L+".js?v=2026-11-29%20v1.35.0","app.js?v=2026-11-29%20v1.35.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
