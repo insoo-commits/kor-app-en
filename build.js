@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-11-29 v1.33.27";
+const VER = "2026-11-29 v1.33.28";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -172,8 +172,18 @@ let _db;const ADB=()=>_db||(_db=new Promise((res,rej)=>{const r=indexedDB.open("
 const aget=k=>ADB().then(db=>new Promise(res=>{const q=db.transaction("c").objectStore("c").get(k);q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)})).catch(()=>null);
 const aput=(k,v)=>ADB().then(db=>new Promise(res=>{const tx=db.transaction("c","readwrite");tx.objectStore("c").put(v,k);tx.oncomplete=()=>res(true);tx.onerror=tx.onabort=()=>res(false)})).catch(()=>false);
 const mp3=b=>new Response(b,{headers:{"Content-Type":"audio/mpeg","Content-Length":String(b.byteLength)}});
+/* v1.33.28 (RYU 2026-11-29, as SpeakWorld v0.11.2): pictures, Google fonts and files whose address carries the version (app.js?v=…) are shown
+   from the phone at once; pictures and fonts are fetched again quietly behind, so a changed one shows on the next visit.
+   The page itself and the lesson data stay network first (below), so updates still show right away. */
+const swr=(e,cn)=>{const c=caches.open(cn),m=c.then(x=>x.match(e.request)).catch(()=>null);
+  const net=fetch(e.request).then(r=>{if(r&&(r.ok||r.type==="opaque")){const cl=r.clone();return c.then(x=>x.put(e.request,cl)).catch(()=>{}).then(()=>r)}return r});
+  e.respondWith(m.then(h=>h||net));e.waitUntil(net.catch(()=>{}))};
 /* app files: network first so updates show right away; when offline, answer from the cache */
-self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;
+self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET")return;
+  if(u.hostname==="fonts.googleapis.com"||u.hostname==="fonts.gstatic.com"){swr(e,"koen-font");return}
+  if(u.origin!==location.origin)return;
+  if(/\\.(png|jpe?g|webp|svg|gif|ico)$/i.test(u.pathname)&&!u.pathname.includes("/audio/")){swr(e,"koen-img");return}
+  if(/[?&]v=/.test(u.search)&&!e.request.mode.startsWith("nav")){e.respondWith(caches.match(e.request).then(m=>m||fetch(e.request).then(r=>{if(r.ok){const cl=r.clone();e.waitUntil(caches.open(SHELL).then(c=>c.put(e.request,cl)).catch(()=>{}))}return r}).catch(()=>caches.match(e.request,{ignoreSearch:true}).then(m=>m||Response.error()))));return}
   if(u.pathname.includes("/audio/p/"))return;   /* lesson packs: the app keeps them in IndexedDB itself (v0.5) */
   if(u.pathname.includes("/audio/")&&u.pathname.endsWith(".mp3")){const k=u.pathname.split("/").pop().slice(0,-4);
     e.respondWith(aget(k).then(b=>b?mp3(b):fetch(e.request.url).then(r=>{if(r.ok){const cl=r.clone();e.waitUntil(cl.arrayBuffer().then(b=>aput(k,b)).catch(()=>{}))}return r})));return}
