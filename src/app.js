@@ -252,6 +252,8 @@ function pnRow(code){
 /* 듣기연습: the text is blurred until the learner has listened and taps 본문 보기 (RYU 2026-11-24) */
 const veilLbl = on => on ? ["Show text ", h("span", {class: "ko"}, "본문 보기")] : ["Hide text ", h("span", {class: "ko"}, "본문 가리기")];
 const veilBar = () => h("div", {class: "veilbar"}, h("button", {class: "btn veilbtn", type: "button", onclick: ev => { const r = ev.currentTarget.closest(".sec").querySelector(".dlg"); ev.currentTarget.replaceChildren(...veilLbl(r.classList.toggle("veil"))); }}, ...veilLbl(true)), h("span", {class: "veilhint"}, "Listen first, then show the text.", " ", h("span", {class: "ko"}, "먼저 듣고 나서 본문을 보세요.")));
+/* 확인 문제 통일 (RYU 2026-11-30, same as SpeakWorld v1.2.5): a quoted word ("…" '…' ‘…’) shows bold in the app colour with ‘ ’ marks; the stored text is not changed */
+const qfmt = t => { const out = []; let i = 0; String(t).replace(/(^|[\s(])(?:‘([^’]+)’|“([^”]+)”|"([^"]+)"|'([^']+)')(?=[가-힣\s?.,)]|$)/g, (m, p, a, b, c, d, off) => { out.push(t.slice(i, off) + p + "‘", h("b", {class: "qk"}, a || b || c || d), "’"); i = off + m.length; return m; }); out.push(t.slice(i)); return out.filter(x => x !== ""); };
 function renderLearn(b){
   const dl = b.dl || [], lis = b.type === "듣기";
   const dlSec = sec("dl", dl.length ? [
@@ -273,7 +275,7 @@ function renderLearn(b){
     lis ? null : dlSec,
     sec("sm", b.sm && b.sm.length ? h("div", {class: "tip"}, note(b.sm)) : null),
     sec("qz", (b.qz || []).map((q, n) => { const a = h("div", {class: "a", hidden: true}, q[1]);
-      return h("div", {class: "qa"}, h("div", {class: "qq"}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), h("div", {class: "ko"}, q[0])), h("div", {class: "qr"}, a, h("button", {class: "btn", type: "button", onclick: ev => { a.hidden = !a.hidden; ev.currentTarget.textContent = a.hidden ? T.showAns : T.hideAns; }}, T.showAns))); })),   // tap again hides the answer (v1.80)
+      return h("div", {class: "qa"}, h("div", {class: "qq"}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), h("div", {class: "ko"}, ...qfmt(q[0]))), h("div", {class: "qr"}, a, h("button", {class: "btn", type: "button", onclick: ev => { a.hidden = !a.hidden; ev.currentTarget.textContent = a.hidden ? T.showAns : T.hideAns; }}, T.showAns))); })),   // tap again hides the answer (v1.80)
     /* related lessons, like lao-app (RYU 2026-11-18, v1.80): lessons that use this lesson's words; tap to go there */
     /* related lessons box and prev / next buttons, in the shape RYU showed (2026-11-19, v2.02) */
     (() => { const rel = (META.rel && META.rel[b.code] || []).filter(k => byCode.has(k)); if (!rel.length) return null;
@@ -951,3 +953,12 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
 }
 
 // 당겨서 새로고침 (RYU 2026-11-27): the shared part core/ptr.js
+
+/* play row fit (RYU 2026-11-30, same as SpeakWorld v1.2.5): on PC/iPad, if the one row wraps, class "two" puts the play buttons on their own centred row (CSS) */
+(() => { const c = document.getElementById("controls"), r = document.getElementById("ctlrep"); if (!c || !r || !window.ResizeObserver) return;
+  const fit = () => { c.classList.remove("two"); if (innerWidth < 761 || c.hidden) return;
+    const t = [...c.children].filter(e => e.offsetParent && e.offsetWidth).map(e => e.offsetTop);
+    if (t.length && Math.max(...t) - Math.min(...t) > 8) c.classList.add("two"); };
+  new ResizeObserver(() => requestAnimationFrame(fit)).observe(c.parentNode || c);
+  new MutationObserver(() => requestAnimationFrame(fit)).observe(r, {childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"]});
+  addEventListener("resize", fit); fit(); })();

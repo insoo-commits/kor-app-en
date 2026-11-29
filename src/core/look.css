@@ -1,4 +1,4 @@
-/* core look v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
+/* core look v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The look of the lesson screens that both apps share rule for rule (word cards, sentence lines, dialogues, quizzes, player, info pages …),
    taken out of each app's src/app.css on 2026-11-28 (RYU: "메인 콘텐츠에서도 동일한 유형으로 보여주는 방법 등은 공통으로").
@@ -1150,3 +1150,6 @@ html.tab .kbinfo>span{display:inline-flex}
   #view .word>.line.head .p{font-size:14.5px}
   #view .word>.line.head .m{font-size:15.5px}
 }
+
+/* v1.5 RYU 2026-11-30 (확인 문제 통일, same as SpeakWorld v1.2.5): the quoted word in a question, bold in the app colour */
+.qa .qq b.qk{font-weight:700;color:var(--accent)}
