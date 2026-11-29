@@ -182,11 +182,11 @@ function pass(withLangs, withCta){ const x = t();
   <div class="passhead"><span class="ph"><img src="img/jey/jey.webp" alt=""></span><div><div class="pt">JEY PASS</div><div class="pn">${esc(x.pass)}</div></div><div class="pid">JJU · ${lang.toUpperCase()}<br>${new Date().getFullYear()}</div></div>
   <div class="tear" aria-hidden="true"></div>
   <div class="passbody">
-   <div class="row"><div class="lab">${esc(x.rep)}<small>${KO.rep}</small></div>${seg("rep", [1,2,3,4,5].map(n => [n, n + "×"]), rep())}</div>
+   <div class="row"><div class="lab">${esc(x.rep)}<small>${KO.rep}</small></div>${seg("rep", [1,2,3,4,5,0].map(n => [n, n ? n + "×" : "∞"]), rep())}</div>
    <div class="row full"><div class="rate"><div class="lab">${esc(x.spd)}<small>${KO.spd}</small></div><div class="rtrack"><input type="range" min="0.7" max="2" step="0.1" value="${rate()}" data-rate aria-label="${esc(x.spd)}"><div class="ticks" aria-hidden="true">${[0.7, 1, 1.5, 2].map(v => `<span style="left:${((v - 0.7) / 1.3 * 100).toFixed(2)}%">${v.toFixed(1)}</span>`).join("")}</div></div><output>×${(+rate()).toFixed(1)}</output></div></div>
    <div class="row full">${window.AVOL && AVOL.row ? AVOL.row(x.vol) : ""}</div>
    <div class="row"><div class="lab">${esc(x.voice)}<small>${KO.voice} · ${esc(x.voiceN)}</small></div><button type="button" class="sw${voice() ? " on" : ""}" data-voice role="switch" aria-checked="${voice()}" aria-label="${esc(x.voice)}"></button></div>
-   <div class="sample"><button type="button" class="play" data-act="sample" aria-label="${esc(x.listen)}">${playing ? ICON.stop : ICON.play}</button><div><div class="s1">${SAMPLE_KO}</div><div class="s2">${esc(sampleM())}</div></div><div class="s3">${rep()}× · ×${(+rate()).toFixed(1)}<br>${esc(x.listen)}</div></div>
+   <div class="sample"><button type="button" class="play" data-act="sample" aria-label="${esc(x.listen)}">${playing ? ICON.stop : ICON.play}</button><div><div class="s1">${SAMPLE_KO}</div><div class="s2">${esc(sampleM())}</div></div><div class="s3">${+rep() ? rep() + "×" : "∞"} · ×${(+rate()).toFixed(1)}<br>${esc(x.listen)}</div></div>
    <div class="row"><div class="lab">${esc(x.theme)}<small>${KO.theme}</small></div>${seg("theme", [["auto", x.th[0]], ["light", x.th[1]], ["dark", x.th[2]]], theme(), "txt")}</div>
    <div class="row"><div class="lab">${esc(x.fz)}<small>${KO.fz}</small></div>${seg("fz", [[0.9, "A−"], [1, "A"], [1.15, "A+"], [1.3, "A++"]], fz())}</div>
   </div>
@@ -334,11 +334,11 @@ async function sample(){
   const me = ++RUN, on = () => playing && RUN === me;
   playing = true; sampleBtn();
   if (!SEL) try { SEL = new Audio(); SEL.src = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA="; const pr = SEL.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {}   // unlock audio while this is still the tap (iPhone)
-  const n = +rep() || 1;   // v1.30.6 (RYU 2026-11-27): the repeat setting above; the meaning only after the first Korean
+  const n = +rep() || Infinity;   /* RYU 2026-11-30: 0 = ∞, until stopped */   // v1.30.6 (RYU 2026-11-27): the repeat setting above; the meaning only after the first Korean
   for (let i = 0; i < n && on(); i++){
     await JC.speak(SAMPLE_KO, false);
     if (i === 0 && voice() && on()) await (lang === JC.LG ? JC.speak(sampleM(), true) : playClip(lang));
-    if (on()) await new Promise(r => setTimeout(r, 350));
+    if (on()) await new Promise(r => setTimeout(r, 175));   // pause halved (RYU 2026-11-30)
   }
   if (RUN === me){ playing = false; sampleBtn(); }
 }

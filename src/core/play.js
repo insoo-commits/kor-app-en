@@ -1,9 +1,11 @@
-/* core play v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
    one 🔊 / a tapped card: that line over and over · bundle / all-bundle repeat (G / C) · word, dialogue and section repeat ·
-   횟수 (S.rep) and speed (S.rate) · Enter = this line ∞ · ← → line before / after · pause · lock-screen buttons.
+   횟수 (S.rep) and speed (S.rate) · Enter = this line ∞ ·
+   v1.2 (RYU 2026-11-30, as SpeakWorld v1.3.0): 횟수 1–5 or ∞ (S.rep "0"). One 🔊 / a tapped card plays the chosen count, then stops
+   (∞ = until tapped again); the list plays (bundle, all, word, dialogue, section) take ∞ as 5 and go on. Every pause halved. · ← → line before / after · pause · lock-screen buttons.
    The app gives once:  const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg, ordParts, loadArea, areaOf, drawAll, save,
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
@@ -63,6 +65,8 @@ window.makePlay = function(A){
   const SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
   function quiet(){ if (synth) try { synth.cancel(); } catch (e) {} if (AEL) try { AEL.onended = AEL.onerror = null; AEL.pause(); } catch (e) {} const f = CUR_END; CUR_END = null; if (f) f(); }
   const gap = ms => new Promise(r => setTimeout(r, ms));
+  const repN = one => +S.rep || (one ? Infinity : 5);   // v1.2: "0" = ∞ (one line: no end; a list: 5 times)
+  const cnt = (k, n) => n === Infinity ? "∞ · " + k : k + "/" + n;
   /* keep the playing line in view (play v1.1, RYU 2026-11-28: centred, no longer at ~30%): the playing line sits in the MIDDLE of
      the space between the bottom of the sticky menu bar and the top of the player bar, for every new line; a line taller than
      that space shows its top just under the menu bar instead, so its start is never cut off */
@@ -120,7 +124,7 @@ window.makePlay = function(A){
     }
   }
   async function sayItem(tok, it, label, noLo){
-    const n = +S.rep || 1;
+    const n = repN(false);
     mark(it.el);
     
     showPlayer(label + " · " + it.ko);
@@ -131,11 +135,11 @@ window.makePlay = function(A){
     for (let k = 0; k < n || P.hold; k++){
       if (P.hold) P.held = true;
       showPlayer(label + " · " + (P.hold ? "∞ " + (k + 1) : (k + 1) + "/" + n) + " · " + it.ko);   // Enter: this item over and over (∞) until Enter again (RYU 2026-11-20, v2.23)
-      face(); if (!(await say(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 300 : 250);   // the same line again: short pause (v2.25)
-      if (k === 0 && withLo){ face(); if (!(await say(tok, it.lo, true))) return false; await gap(300); }
+      face(); if (!(await say(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 150 : 125);   // the same line again: short pause (v2.25; halved v1.2)
+      if (k === 0 && withLo){ face(); if (!(await say(tok, it.lo, true))) return false; await gap(150); }
     }
     if (it.card) flipCard(it.card, false);
-    await gap(250);
+    await gap(125);
     return tok === P.tok;
   }
   /* bundle / all-bundle repeat: everything above the dialogue (the dialogue has its own repeat button) */
@@ -148,12 +152,14 @@ window.makePlay = function(A){
     mark(el);
     const ko = el.dataset.say, lo = el.dataset.lo || "", male = el.dataset.m === "1";
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
-    for (let k = 1; tok === P.tok; k++){
-      showPlayer("🔊 ∞ · " + k + " · " + ko);
+    const n = repN(true);
+    for (let k = 1; tok === P.tok && k <= n; k++){
+      showPlayer("🔊 " + cnt(k, n) + " · " + ko);
       if (!(await say(tok, ko, false, male))) return;
-      if (withLo && k === 1){ await gap(300); if (!(await say(tok, lo, true))) return; }
-      await gap(500);
+      if (withLo && k === 1){ await gap(150); if (!(await say(tok, lo, true))) return; }
+      if (k < n) await gap(250);
     }
+    if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
   async function playBundle(chain){ ST.log("play", S.code, chain ? "all" : "lesson");   // usage statistics (src/stats.js, v2.68)
     if (P.mode === (chain ? "chain" : "bundle")) return stopPlay();   // same button again stops it (RYU 2026-11-19, v2.15)
@@ -180,7 +186,7 @@ window.makePlay = function(A){
         if (location.hash === "#" + next){ P.nav = false; save(); drawAll(); } else { location.hash = next; await gap(60); }
         window.scrollTo(0, 0);
       } else P.round++;
-      await gap(400);
+      await gap(200);
       if (tok !== P.tok) return;
     }
   }
@@ -195,7 +201,7 @@ window.makePlay = function(A){
       for (let i = 0; i < q.length; i++) if (!(await sayItem(tok, q[i], "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round, P.round > 1))){
         if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; }
         box.classList.remove("playing"); return; }
-      P.round++; await gap(400);
+      P.round++; await gap(200);
       if (tok !== P.tok){ box.classList.remove("playing"); return; }
     }
   }
@@ -211,9 +217,9 @@ window.makePlay = function(A){
       for (let i = 0; i < q.length; i++){
         if (!(await sayItem(tok, {el: q[i], ko: q[i].dataset.say, lo: b_lis(q[i]), male: q[i].dataset.m === "1"}, "🔊 " + (i + 1) + "/" + q.length + " · ↻" + P.round))){
           if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; } return; }
-        await gap(350);
+        await gap(175);
       }
-      P.round++; await gap(900);
+      P.round++; await gap(450);
       if (tok !== P.tok) return;
     }
   }
@@ -231,7 +237,7 @@ window.makePlay = function(A){
       for (let i = 0; i < q.length; i++)
         if (!(await sayItem(tok, q[i], "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round))){
           if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; } return; }
-      P.round++; await gap(600);
+      P.round++; await gap(300);
       if (tok !== P.tok) return;
     }
   }
@@ -255,13 +261,15 @@ window.makePlay = function(A){
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
     mark(c);
     const ko = c.dataset.say, lo = c.dataset.lo || "", withLo = lo && (loVoice || hasClip("lo", lo));
-    for (let k = 1; tok === P.tok; k++){
-      showPlayer("🔊 ∞ · " + k + " · " + ko);
-      flipCard(c, false); if (!(await say(tok, ko))) return; await gap(300);
-      if (withLo && k === 1){ flipCard(c, true); if (!(await say(tok, lo, true))) return; await gap(300); }
+    const n = repN(true);
+    for (let k = 1; tok === P.tok && k <= n; k++){
+      showPlayer("🔊 " + cnt(k, n) + " · " + ko);
+      flipCard(c, false); if (!(await say(tok, ko))) return; await gap(150);
+      if (withLo && k === 1){ flipCard(c, true); if (!(await say(tok, lo, true))) return; await gap(150); }
       else { flipCard(c, true); await gap(1200); if (tok !== P.tok) return; }
-      await gap(200);
+      if (k < n) await gap(100);
     }
+    if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
   return {P, synth, aud: () => AEL, voices: () => ({ko: koVoice, lo: loVoice}), markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem,
     playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause};

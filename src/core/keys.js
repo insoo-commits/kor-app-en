@@ -1,4 +1,4 @@
-/* core keys v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
+/* core keys v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
    player works differently). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    PC keyboard (same keys in all apps, RYU 2026-11-26/27):
    Space pause / resume (idle: 묶음 재생) · C 연속 재생 · G 묶음 재생 (again = stop) · Esc stop · ← → previous / next line
@@ -36,7 +36,7 @@
       if (!ctl) return; e.preventDefault(); var b = $(is("KeyS", "s", "ㄴ") ? "m-learn" : is("KeyW", "w", "ㅈ") ? "m-cards" : "m-quiz"); if (b) b.click(); return; }
     if (is("KeyC", "c", "ㅊ")){ if (rep){ e.preventDefault(); A.play(true); } return; }
     if (is("KeyG", "g", "ㅎ")){ if (rep){ e.preventDefault(); A.play(false); } return; }
-    if (/^Digit[1-5]$/.test(c) || /^[1-5]$/.test(e.key)){ if (ctl){ e.preventDefault(); setSel("repSel", +(e.key.match(/[1-5]/) || c.slice(-1))[0] - 1); } return; }
+    if (/^Digit[0-5]$/.test(c) || /^[0-5]$/.test(e.key)){ if (ctl){ e.preventDefault(); var d = +(e.key.match(/[0-5]/) || c.slice(-1))[0]; setSel("repSel", d ? d - 1 : 5); } return; }   // v1.1: 0 = ∞ (the 6th option)
     if (is("Minus", "-", "_") || is("Equal", "=", "+")){ if (ctl){ e.preventDefault(); var r = $("rateSel"); setSel("rateSel", r.selectedIndex + (is("Equal", "=", "+") ? 1 : -1)); } return; }
     if (c === "Space" || e.key === " "){
       if (A.playing()){ e.preventDefault(); A.pause(); return; }
