@@ -159,7 +159,19 @@ function heroCopy(){ const x = t(); return `
   <div class="hello"><span class="star"></span>${esc(x.hello)}</div>
   <h1>${esc(x.h1)}</h1>
   <p class="lead">${esc(x.lead)}</p>
-  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>`; }
+  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
+  ${boardBtn()}`; }
+/* 제안·신청하기 (v1.39, RYU 2026-11-30, from SpeakWorld v1.4.0): a public board (src/board.js → /board.js, loaded on the first tap;
+   posts in the JeyCampus stats sheet, tab 제안) */
+const BRD = {en:"Suggestions & requests", zh:"建议与申请", vi:"Góp ý & đề xuất", uz:"Taklif va soʻrovlar", bn:"পরামর্শ ও অনুরোধ", ne:"सुझाव र अनुरोध", my:"အကြံပြုချက်နှင့် တောင်းဆိုချက်", lo:"ຂໍ້ສະເໜີ ແລະ ຄຳຮ້ອງຂໍ"};
+const BRD_NET = {en:"Connect to the internet to open it.", zh:"连上网络后才能打开。", vi:"Hãy kết nối Internet để mở.", uz:"Ochish uchun internetga ulaning.", bn:"খুলতে ইন্টারনেটে যুক্ত হোন।", ne:"खोल्न इन्टरनेट जोड्नुहोस्।", my:"ဖွင့်ရန် အင်တာနက် ချိတ်ပါ။", lo:"ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອເປີດ."};
+const BOARD_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>';
+function boardBtn(){ return `<button type="button" class="sbtn" data-act="board"><span class="vp">${BOARD_ICON}</span><span>${esc(BRD[lang] || BRD.en)}<small lang="ko">제안·신청하기</small></span></button>`; }
+let boardLoading = false;
+function boardOpen(){ stopSample(); const go = () => window.JC_BOARD && window.JC_BOARD.open({dark: isDark(), lang, font: FONTS[lang] || ""});
+  if (window.JC_BOARD){ go(); return; } if (boardLoading) return; boardLoading = true;
+  const sc = document.createElement("script"); sc.src = "board.js?v=" + ((/v[\d.]+/.exec(JC.ver) || ["v0"])[0].slice(1)); sc.onload = () => { boardLoading = false; go(); };
+  sc.onerror = () => { boardLoading = false; sc.remove(); toast(BRD_NET[lang] || BRD_NET.en); }; document.body.appendChild(sc); }
 /* v1.31.31 (RYU 2026-11-28): "Menus" out, "Learners" last = devices counted by the anonymous stats (same number as 도움말 > 사용 통계),
    from the saved copy at once, then refreshed once per visit */
 /* v1.37.5 (RYU 2026-11-30): only the learners of the explanation language picked here (Code.gs ?stats=1&el=en), like SpeakWorld;
@@ -367,6 +379,7 @@ document.addEventListener("click", ev => {
   ev.preventDefault();
   if (a === "start") close();
   else if (a === "sample") sample();
+  else if (a === "board") boardOpen();
   else if (a === "copy"){ const done = () => toast(t().copied); try { navigator.clipboard.writeText("https://" + URL_APP).then(done, done); } catch (e) { done(); } }
   else if (a === "install"){ if (bip){ bip.prompt(); bip.userChoice.then(() => { bip = null; }, () => {}); } else { const el = box.querySelector(".steps"); if (el) el.scrollIntoView({behavior: "smooth", block: "center"}); } }
   else if (a === "audio"){ const d = document.getElementById("dlAll"); if (d) d.click(); }
