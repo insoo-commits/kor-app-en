@@ -186,7 +186,7 @@ function brand(){ return `<div class="brand"><img src="icon-192.png" alt=""><div
 function step(n, k, note){ const x = t(); return `<div class="sh"><span class="n">${n}</span><div><h2>${esc(x[k])} <span class="kosub">${KO[k]}</span></h2>${note ? `<p>${esc(x[note])}</p>` : ""}</div></div>`; }
 const dis = ok => ok ? "" : " disabled";
 const soon = ok => ok ? "" : '<span class="soon">준비 중</span>';
-function langList(){ return `<div class="langs">${LANGS.map(([c, n, k, ok]) => `<button type="button" class="lopt${c === lang ? " on" : ""}" data-lang="${c}" aria-pressed="${c === lang}"${dis(ok)}><span class="code">${c.toUpperCase()}</span><span class="nm">${esc(n)}<small>${k}${soon(ok)}</small></span><span class="ck"></span></button>`).join("")}</div>`; }
+function langList(){ return `<div class="langs${LANGS.length > 14 ? " dense" : ""}">${LANGS.map(([c, n, k, ok]) => `<button type="button" class="lopt${c === lang ? " on" : ""}" data-lang="${c}" aria-pressed="${c === lang}"${dis(ok)}><span class="code">${c.toUpperCase()}</span><span class="nm">${esc(n)}<small>${k}${soon(ok)}</small></span><span class="ck"></span></button>`).join("")}</div>`; }
 function langChips(cls){ return `<div class="${cls}">${LANGS.map(([c, n, k, ok]) => `<button type="button" class="lchip${c === lang ? " on" : ""}" data-lang="${c}" aria-pressed="${c === lang}"${dis(ok)}><b>${c.toUpperCase()}</b>${esc(n)}</button>`).join("")}</div>`; }
 function seg(name, opts, cur, cls){ return `<div class="seg${cls ? " " + cls : ""}" role="group">${opts.map(([v, l]) => `<button type="button" data-${name}="${v}" class="${String(v) === String(cur) ? "on" : ""}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join("")}</div>`; }
 function pass(withLangs, withCta){ const x = t();
