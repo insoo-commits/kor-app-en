@@ -1,4 +1,4 @@
-/* core design v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -348,3 +348,8 @@ html.tab #app .pnrow .pn b{font-size:15px}html.tab #app .pnrow .pn small{font-si
 #app .band #bsel .bsel.ddb,#app .band #bsel .bsel.ddb:hover{min-height:50px!important}
 #app .band .bandtxt p.intro,#app .band p.intro{font-size:14.5px!important;line-height:1.55}#app .band p.intro .sub-ko{font-size:1em}html.tab #app .band .bandtxt p.intro{font-size:17.4px!important}
 @media (max-width:600px){#app .band #bsel .bsel.ddb,#app .band #bsel .bsel.ddb:hover{min-height:48px!important}}
+
+/* 12. balance with SpeakWorld (RYU 2026-11-30): section titles and the Sentences/Words/Quiz buttons were a step bigger than the rest
+   (19.5 and 18.2 screen px on PC against SpeakWorld's 15.6); now the same as SpeakWorld */
+#app .sec>h3{font-size:13px}
+@media (hover:hover) and (pointer:fine){#app .sec>h3{font-size:12px}#app .controls .seg button{font-size:12px!important}}
