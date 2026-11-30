@@ -1,11 +1,13 @@
-/* core play v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
    one 🔊 / a tapped card: that line over and over · bundle / all-bundle repeat (G / C) · word, dialogue and section repeat ·
    횟수 (S.rep) and speed (S.rate) · Enter = this line ∞ ·
    v1.2 (RYU 2026-11-30, as SpeakWorld v1.3.0): 횟수 1–5 or ∞ (S.rep "0"). One 🔊 / a tapped card plays the chosen count, then stops
-   (∞ = until tapped again); the list plays (bundle, all, word, dialogue, section) take ∞ as 5 and go on. Every pause halved. · ← → line before / after · pause · lock-screen buttons.
+   (∞ = until tapped again); the list plays (bundle, all, word, dialogue, section) take ∞ as 5 and go on. Every pause halved. ·
+   v1.3 (RYU 2026-11-30, as SpeakWorld v1.3.6): a sentence started by a tap / click (or by its 🔊, or ← → to the line before / after)
+   also comes to the middle of the visible space, the same place the list plays use · ← → line before / after · pause · lock-screen buttons.
    The app gives once:  const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg, ordParts, loadArea, areaOf, drawAll, save,
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
@@ -76,6 +78,8 @@ window.makePlay = function(A){
     const to = r.height <= AH - 24 ? t0 + (AH - r.height) / 2 : t0 + 8, d = r.top - to;
     if (Math.abs(d) > 12) window.scrollBy({top: d, behavior: "smooth"});
   }
+  /* v1.3: the player bar shows a moment after the tap, so place the line once now and once more when the bar is there */
+  function ctrSoon(el){ requestAnimationFrame(() => { if (el.isConnected) follow(el); }); setTimeout(() => { if (el.isConnected && el.classList.contains("now")) follow(el); }, 400); }
   function mark(el){
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
     if (el && el.isConnected){ el.classList.add("now"); if (P.mode !== "single") follow(el); }
@@ -150,6 +154,7 @@ window.makePlay = function(A){
     stopPlay();
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
     mark(el);
+    if (el.classList.contains("line")) ctrSoon(el);   // v1.3
     const ko = el.dataset.say, lo = el.dataset.lo || "", male = el.dataset.m === "1";
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
     const n = repN(true);
