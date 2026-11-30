@@ -264,12 +264,12 @@ const cline = (ko, pr, lo, cls, role, g, from, attrs) => h("div", Object.assign(
   h("div", {class: "lm"}, role ? h("span", {class: "role"}, role) : null, h("div", {class: "k ko"}, ko), pr ? h("div", {class: "p"}, pr) : null, h("div", {class: "m"}, lo), fromNote(from), sayBtn()), glChips(g));
 /* v1.6.1: the head's note chip drops the parts the meaning already says */
 const hNorm = x => String(x || "").toLowerCase().replace(/[\s·,;/()~.…!?]+/g, ""), hintLeft = (t, m) => { const n = hNorm(m); return String(t || "").split(" · ").filter(p => { const a = hNorm(p); return a && !n.includes(a); }).join(" · "); };
-/* previous / next lesson buttons at the bottom (RYU 2026-11-19, v2.02) */
+/* previous / next lesson buttons at the bottom (RYU 2026-11-19, v2.02); pale tiles with a round arrow on the outer side (SpeakWorld v1.14.0, RYU 2026-11-30) */
 function pnRow(code){
   const i = byCode.get(code), next = IDX[i + 1], prev = i > 0 ? IDX[i - 1] : null;
   return h("div", {class: "pnrow"},
-    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("b", null, h("kbd", {class: "kc"}, "<"), "← Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ...ordTag(prev[0]), " " + prev[1])) : h("span"),
-    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음"), " →", h("kbd", {class: "kc"}, ">")), h("small", {class: "ko"}, ...ordTag(next[0]), " " + next[1])) : h("span"));
+    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, h("kbd", {class: "kc"}, "<"), "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ...ordTag(prev[0]), " " + prev[1])) : h("span"),
+    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음"), " ", h("kbd", {class: "kc"}, ">")), h("small", {class: "ko"}, ...ordTag(next[0]), " " + next[1])) : h("span"));
 }
 /* 듣기연습: the text is blurred until the learner has listened and taps 본문 보기 (RYU 2026-11-24) */
 const veilLbl = on => on ? ["Show text ", h("span", {class: "ko"}, "본문 보기")] : ["Hide text ", h("span", {class: "ko"}, "본문 가리기")];

@@ -1,4 +1,4 @@
-/* core design v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -285,3 +285,18 @@ html.tab #app #bsel #bselList .ddi{font-size:18px!important}html.tab #app #bsel 
 #app .pairs.pc .vs{align-self:center;font-style:normal;color:var(--accent);opacity:.75;margin:0!important;font-size:15px}
 @media (max-width:600px){#app .pairs.pc .pair{gap:6px}#app .pairs.pc .pv{gap:10px;padding:10px 12px}#app .pairs.pc .pv .k{font-size:18px}#app .pairs.pc .pv .m{font-size:13px}}
 html.tab #app .pairs.pc .pv .k{font-size:25px}html.tab #app .pairs.pc .pv .m{font-size:17px}
+
+/* 9. previous / next lesson (SpeakWorld v1.14.0, RYU 2026-11-30): pale rounded tiles, round accent arrow on the outer side, long names on up to two lines */
+#app .pnrow{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+#app .pnrow .pn,#app .pnrow .pn.pv,#app .pnrow .pn.nx{display:grid!important;grid-template-columns:minmax(0,1fr) 34px;grid-template-rows:auto auto;column-gap:12px;row-gap:1px;align-items:center;width:100%;max-width:none;background:color-mix(in srgb,var(--accent) 7%,var(--sheet))!important;border:1px solid color-mix(in srgb,var(--accent) 16%,var(--line))!important;border-radius:18px!important;padding:12px 14px 12px 18px!important;color:var(--ink);line-height:1.3}
+#app .pnrow .pn.pv{grid-template-columns:34px minmax(0,1fr);padding:12px 18px 12px 14px!important}
+#app .pnrow .pn .nba{grid-row:1/3;grid-column:2;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--sheet);display:grid;place-items:center;font-size:17px;font-weight:700;line-height:1}
+#app .pnrow .pn.pv .nba{grid-column:1}
+#app .pnrow .pn b,#app .pnrow .pn small{grid-column:1;justify-self:end;text-align:right;max-width:100%}
+#app .pnrow .pn.pv b,#app .pnrow .pn.pv small{grid-column:2;justify-self:start;text-align:left}
+#app .pnrow .pn b{font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3}
+#app .pnrow .pn small{font-size:14.5px!important;font-weight:700;color:var(--ink)!important;white-space:normal!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3!important;text-overflow:clip}
+#app .pnrow .pn:hover{background:color-mix(in srgb,var(--accent) 12%,var(--sheet))!important}
+#app .pnrow>span:empty{display:block}
+@media (max-width:600px){#app .pnrow .pn,#app .pnrow .pn.pv,#app .pnrow .pn.nx{column-gap:8px;padding:10px 12px!important;grid-template-columns:minmax(0,1fr) 28px}#app .pnrow .pn.pv{grid-template-columns:28px minmax(0,1fr)}#app .pnrow .pn .nba{width:28px;height:28px;font-size:15px}#app .pnrow .pn small{font-size:13.5px!important}#app .pnrow .pn .kc{display:none}}
+html.tab #app .pnrow .pn b{font-size:15px}html.tab #app .pnrow .pn small{font-size:18px!important}
