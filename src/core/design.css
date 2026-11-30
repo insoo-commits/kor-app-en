@@ -1,4 +1,4 @@
-/* core design v1.8 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.9 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -361,3 +361,6 @@ html.tab #app .pnrow .pn b{font-size:15px}html.tab #app .pnrow .pn small{font-si
 #app .pairs.pc .pv .k{font-size:17px}
 @media (max-width:600px){#app .sec .word.wc>.line.head .k{font-size:23px!important}#app .line.cl .lm .k{font-size:16.5px!important}#app .pairs.pc .pv .k{font-size:16px}}
 html.tab #app .sec .word.wc>.line.head .k{font-size:32px!important}html.tab #app .line.cl .lm .k{font-size:22px!important}html.tab #app .pairs.pc .pv .k{font-size:21px}
+
+/* 14. phone previous / next tiles (RYU 2026-11-30): lesson name a step smaller and on one line, cut with … */
+@media (max-width:600px){#app .pnrow .pn small{font-size:12.5px!important;display:block!important;-webkit-line-clamp:unset;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis!important}#app .pnrow .pn b{font-size:11.5px}}
