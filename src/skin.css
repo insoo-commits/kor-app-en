@@ -295,7 +295,7 @@ html.tab #app .band .bandtxt .tipbox{font-size:16.2px!important}
 #app .tiptog{background:#FFF3C4;border-color:#F2B200;color:#5A4500}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #app .tiptog{background:#3A3112;color:#FFD95A}}
 :root[data-theme="dark"] #app .tiptog{background:#3A3112;color:#FFD95A}
-#app .band{border-top:4px solid #FFC20E}
+/* yellow line over the lesson head removed (RYU 2026-11-30: same lesson head as SpeakWorld) */
 #app .sub[aria-selected="true"],#app .sub[aria-pressed="true"]{border-color:#F2B200}
 /* v1.20 language: 🌐 button in the search box, the picker sheet, the line under the theme row */
 #app label.search{position:relative}
