@@ -1,9 +1,9 @@
-/* core keys v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
+/* core keys v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
    player works differently). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    PC keyboard (same keys in all apps, RYU 2026-11-26/27):
    Space pause / resume (idle: 묶음 재생) · C 연속 재생 · G 묶음 재생 (again = stop) · Esc stop · ← → previous / next line
    , . (< >) previous / next lesson · K meaning voice on / off · 1-5 횟수 · - = 속도
-   S W E 예문 · 단어 · 퀴즈 · ? list of keys. Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
+   S W Q 예문 · 단어 · 퀴즈 (E until v1.2, RYU 2026-11-30) · ? list of keys. Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
    Needs in the page: #controls, #ctlrep, #m-learn, #m-cards, #m-quiz, #repSel, #rateSel.
    The app gives what only it knows, once:  KBD.init({busy, playing, stop, voice, lesson(d), play(chain), pause, hold, skip(d)}).
    Help-card words from window.APPCFG.keys (app-config.js): title, rows = [[key, words, Korean], …]. */
@@ -32,7 +32,7 @@
     if (is("KeyK", "k", "ㅏ")){ e.preventDefault(); A.voice(); return; }
     if (is("Comma", ",", "<") || is("Period", ".", ">")){ e.preventDefault(); A.lesson(is("Period", ".", ">") ? 1 : -1); return; }
     var ctl = !$("controls").hidden, rep = ctl && !$("ctlrep").hidden;
-    if (is("KeyS", "s", "ㄴ") || is("KeyW", "w", "ㅈ") || is("KeyE", "e", "ㄷ")){
+    if (is("KeyS", "s", "ㄴ") || is("KeyW", "w", "ㅈ") || is("KeyQ", "q", "ㅂ")){
       if (!ctl) return; e.preventDefault(); var b = $(is("KeyS", "s", "ㄴ") ? "m-learn" : is("KeyW", "w", "ㅈ") ? "m-cards" : "m-quiz"); if (b) b.click(); return; }
     if (is("KeyC", "c", "ㅊ")){ if (rep){ e.preventDefault(); A.play(true); } return; }
     if (is("KeyG", "g", "ㅎ")){ if (rep){ e.preventDefault(); A.play(false); } return; }
