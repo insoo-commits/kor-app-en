@@ -728,7 +728,7 @@ document.addEventListener("click", ev => { if (!ev.target.closest("#bsel")) ddCl
 document.addEventListener("keydown", ev => { if (ev.key === "Escape") ddClose(); });
 /* ---------- keyboard (same keys as lao-app v2.74, RYU 2026-11-20, v2.23) ----------
    Space pause / resume (idle: 묶음 재생) · A 연속 재생 (Play All) · L 묶음 재생 (Play Lesson, again = stop) · Esc stop · ← → previous / next line
-   , . previous / next lesson · Enter this line without end (∞) · 1-5 횟수 · - = 속도 · S W Q tabs (Sentences Words Quiz) · E English voice · ? list of keys.
+   , . previous / next lesson · 1-5 (0 = ∞) 횟수 · - = 속도 · S W Q tabs (Sentences Words Quiz) · E English voice · ? list of keys.
    Letters by meaning, RYU 2026-11-25 v1.5 (were Q W E tabs, C G play, K English).
    Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll. */
 function setSayLo(v){ S.sayLo = !!v; save(); const c = $("loChk"); if (c) c.checked = S.sayLo; }
