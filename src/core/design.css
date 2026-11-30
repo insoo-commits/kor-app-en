@@ -1,4 +1,4 @@
-/* core design v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.7 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -353,3 +353,11 @@ html.tab #app .pnrow .pn b{font-size:15px}html.tab #app .pnrow .pn small{font-si
    (19.5 and 18.2 screen px on PC against SpeakWorld's 15.6); now the same as SpeakWorld */
 #app .sec>h3{font-size:13px}
 @media (hover:hover) and (pointer:fine){#app .sec>h3{font-size:12px}#app .controls .seg button{font-size:12px!important}}
+
+/* 13. Hangul a step smaller (RYU 2026-11-30: "한글이 많이 커 보인다"): Hangul fills its whole square, so at the same px it looks bigger
+   than the Latin / Thai / Lao text of SpeakWorld; headword 32→28, sentence 21→19 (phone 27→25, 19→17.5; iPad 40→36, 27→24) */
+#app .sec .word.wc>.line.head .k{font-size:28px!important}
+#app .line.cl .lm .k{font-size:19px!important}
+#app .pairs.pc .pv .k{font-size:19px}
+@media (max-width:600px){#app .sec .word.wc>.line.head .k{font-size:25px!important}#app .line.cl .lm .k{font-size:17.5px!important}#app .pairs.pc .pv .k{font-size:17px}}
+html.tab #app .sec .word.wc>.line.head .k{font-size:36px!important}html.tab #app .line.cl .lm .k{font-size:24px!important}html.tab #app .pairs.pc .pv .k{font-size:23px}
