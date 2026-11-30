@@ -1,4 +1,4 @@
-/* core design v1.10 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.11 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -392,3 +392,6 @@ html.tab #app .sec .word.wc>.line.head .k{font-size:32px!important}html.tab #app
 @media (max-width:640px){:is(#app .menubox.tabbed #groups,#app .stick #stickG){padding:6px 12px 0!important}:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group{padding:9px 13px 10px!important}:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group.msep{margin-left:6px!important}#app .menubox.tabbed .tabpanel{padding:9px 8px 8px}}
 #app .stick.stick #stickG{background:var(--tbar)!important;border-radius:14px 14px 0 0!important;padding:6px 14px 0!important;align-self:stretch!important}
 #app .band #bsel .bsel .ddn{background:var(--accent)!important;color:var(--sheet)!important;border-color:var(--accent)!important}
+
+/* 16. Phones hide the "next new lesson" line (it takes a whole row); iPad/PC keep it (RYU 2026-12-01, SpeakWorld v1.16.3) */
+@media (max-width:600px){#app .mine .mn-nx{display:none!important}}
