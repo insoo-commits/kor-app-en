@@ -91,9 +91,10 @@ function drawMine(){
   const nx = MINE.next(L, L.findIndex(r => r[0] === S.code), isSeen);
   const td = MINE.fresh(S.td, () => ({l: 0, q: 0})), st = streak();
   box.replaceChildren(...[
-    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st)), h("span", null, st === 1 ? "day in a row" : "days in a row"), h("small", {class: "ko"}, "연속 학습")),
-    h("div", {class: "mn mn-pr"}, h("b", null, pct + "%"), h("span", null, n + " / " + L.length + " lessons"), h("small", {class: "ko"}, "내 진도"), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
-    h("div", {class: "mn mn-td"}, h("b", null, String(td.l)), h("span", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")), h("small", {class: "ko"}, "오늘 공부")),
+    /* SpeakWorld v1.8.0 look (RYU 2026-11-30): Korean label on top, the number below with its words small and grey */
+    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("span", {class: "ml ko"}, "연속 학습"), h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st), h("em", null, st === 1 ? "day in a row" : "days in a row"))),
+    h("div", {class: "mn mn-pr"}, h("span", {class: "ml ko"}, "내 진도"), h("b", null, pct + "%", h("em", null, n + " / " + L.length + " lessons")), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
+    h("div", {class: "mn mn-td"}, h("span", {class: "ml ko"}, "오늘 공부"), h("b", null, String(td.l), h("em", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")))),
     null,   // v1.37.0 RYU 2026-11-29: no Mistakes & ☆ review (a quiz ends as a quiz; ☆ is only a mark)
     nx ? h("button", {class: "mn mn-nx", type: "button", onclick: () => { go(nx[0]); scrollTo({top: 0, behavior: "smooth"}); }}, h("small", null, "Next new lesson ", h("span", {class: "ko"}, "다음 새 묶음")), h("span", {class: "ko"}, nx[1]), h("i", {"aria-hidden": "true"}, "→"), jeyPic("jey_side", "nxjey")) : null].filter(Boolean));   // replaceChildren would print a null as text
 }
@@ -143,7 +144,9 @@ function drawSubs(){
   }));
   /* line under the sub tabs, like lao-app: [1-01] name · N묶음 N단어 N문장 */
   const sr = IDX.filter(r => subOf(r[0]) === cur), ai = AREAS.findIndex(x => x[0] === a) + 1, sn = SUBS[cur] || [cur];
-  $("sinfo").replaceChildren(h("b", {class: "ko"}, "[" + ai + "-" + String(ids.indexOf(cur) + 1).padStart(2, "0") + "]"), h("span", {class: "ko"}, " " + sn[0] + " · " + sr.length + "묶음" + (sr[0] && sr[0][3] === "info" ? "" : " " + sr.reduce((t, r) => t + (r[5] || 0), 0) + "단어 " + sr.reduce((t, r) => t + (r[6] || 0), 0) + "문장")));
+  /* SpeakWorld v1.8.0 (RYU 2026-11-30): title + count chips */
+  const sic = (n, w) => h("span", {class: "si-c ko"}, h("b", null, n.toLocaleString("en-US")), w);
+  $("sinfo").replaceChildren(h("span", {class: "si-t ko"}, sn[0]), sic(sr.length, "묶음"), ...(sr[0] && sr[0][3] === "info" ? [] : [sic(sr.reduce((t, r) => t + (r[5] || 0), 0), "단어"), sic(sr.reduce((t, r) => t + (r[6] || 0), 0), "문장")]));
   showIn($("subs").querySelector('[aria-selected="true"]'));
 }
 /* lesson order number in app order: ["7-01-", "02"] for [7-01-02] */
@@ -161,13 +164,22 @@ function drawControls(){
   /* order number [area-sub-lesson] in app order in front of the chosen lesson (RYU 2026-11-16, v1.70) */
   const [ord, last] = ordParts(curRow[0]);
   /* PC and tablet: [7-01-01]; phone: only the lesson number [01], so the name is not cut (RYU 2026-11-16, v1.72) */
-  $("bselBtn").replaceChildren(h("span", {class: "ddn ko"}, "[", h("span", {class: "ddn-ab"}, ord), last + "]"), ...lab(curRow, true));   // check mark dropped (RYU 2026-11-16, v1.71)   // check in front of the chosen lesson on the main screen, not in the list (RYU 2026-11-15)
+  /* lesson head (SpeakWorld v1.7.0, RYU 2026-11-30): number as a small pill, title in ink, English title in the accent colour, "Other lessons ▼" pill */
+  $("bselBtn").replaceChildren(h("span", {class: "ddn ko"}, h("span", {class: "ddn-ab"}, ord), last), h("span", {class: "bh-tt"}, ...lab(curRow, true)), h("span", {class: "bh-pick"}, h("span", {class: "bp-l"}, "Other lessons"), h("i", {"aria-hidden": "true"}, "▼")));   // check mark dropped (RYU 2026-11-16, v1.71)   // check in front of the chosen lesson on the main screen, not in the list (RYU 2026-11-15)
   $("bselList").replaceChildren(...rows.map(r => h("button", {type: "button", class: "ddi", role: "option", "aria-selected": r[0] === S.code ? "true" : "false", onclick: () => { ddClose(); go(r[0]); }}, h("span", {class: "ddn ko"}, "[" + ordParts(r[0])[1] + "]"), ...lab(r), (S.seen || {})[r[0]] ? h("span", {class: "ddck", "aria-label": "opened"}, "✓") : null)));   // [01] in front of each lesson in the list (RYU 2026-11-19, v2.06)
   document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === S.mode ? "true" : "false"));
   $("repSel").value = S.rep; $("rateSel").value = S.rate;
 }
 /* Lao text with Korean runs (Hangul and jamo) wrapped in the Korean font */
 const koMix = t => String(t).split(/([\u3131-\u318E\uAC00-\uD7A3]+(?:[\s~\-]+[\u3131-\u318E\uAC00-\uD7A3]+)*)/).map((x, j) => j % 2 ? h("span", {class: "ko"}, x) : x);
+/* lesson head tips (SpeakWorld v1.7.0, RYU 2026-11-30): a tip that ends in Korean words with their meaning — "label: 한국 사람 (Korean person), 한국어 (Korean language)." —
+   shows the label, then each word as a chip (Korean bold, meaning grey). Labels with → (before → after pairs) and other tips stay as text. */
+const TIPW = /([가-힣][가-힣 ~?!.\-]*?)\s?\(([^()]{1,30})\)/g;
+function tipP(t){
+  const m = /^(.+?)\s*(→|:)?\s*((?:[가-힣][가-힣 ~?!.\-]*?\s?\([^()]{1,30}\)[\s,.;]*){1,6})$/.exec(t);
+  if (!m || /→/.test(m[1]) || (!m[2] && /[가-힣]\s?\(/.test(m[1]))) return h("p", {class: "bl"}, koMix(t));
+  return h("p", {class: "bl ex"}, h("span", {class: "bk"}, koMix(m[1].replace(/[:\s]+$/, ""))), h("span", {class: "bch"}, [...m[3].matchAll(TIPW)].map(x => h("span", {class: "ni"}, h("span", {class: "ko"}, x[1].trim()), x[2]))));
+}
 function drawBand(b){
   const r = IDX[byCode.get(S.code)];
   const txt = [
@@ -176,7 +188,7 @@ function drawBand(b){
       /* v1.19.19 (RYU): on phones the tips fold behind a button so the first sentence shows sooner */
       b && b.tp && b.tp.length ? h("button", {class: "tiptog", type: "button", "aria-expanded": String(TIPOPEN), onclick: ev => { TIPOPEN = !TIPOPEN; $("band").classList.toggle("tipopen", TIPOPEN); ev.currentTarget.setAttribute("aria-expanded", String(TIPOPEN)); }},
         "Tips ", h("span", {class: "ko"}, "팁 " + b.tp.length), h("i", {"aria-hidden": "true"}, "▾")) : null,
-      b && b.tp && b.tp.length ? h("div", {class: "tipbox"}, b.tp.map(t => h("p", {class: "bl"}, koMix(t[1] || t[0])))) : null].filter(Boolean);
+      b && b.tp && b.tp.length ? h("div", {class: "tipbox"}, b.tp.map(t => tipP(t[1] || t[0]))) : null].filter(Boolean);
   $("band").classList.toggle("tipopen", TIPOPEN);
   /* one picture per sub-group left of the intro (RYU 2026-11-24, v2.55) */
   const sp = (window.KO_SUBPIC || {})[subOf(S.code)];
@@ -242,6 +254,13 @@ const SAY_ON = false;   // speaking practice paused (RYU 2026-11-25: iPhone home
 const sayBtn = () => SAY_ON && SRC ? h("div", {class: "sayrow"}, h("button", {class: "saybtn", type: "button", onclick: ev => { ev.stopPropagation(); sayIt(ev.currentTarget); }}, "🎤 Say it ", h("span", {class: "ko"}, "말해 보기"))) : null;
 const line = (ko, pr, lo, cls, from, g) => h("div", {class: "line " + (cls || ""), "data-say": ko, "data-lo": lo, "data-head": cls === "head" ? "1" : null}, spk(),
   h("div", null, h("div", {class: "k ko"}, ko), pr ? h("div", {class: "p"}, pr) : null, h("div", {class: "m"}, lo), gloss(g), fromNote(from), cls === "head" ? null : sayBtn()));
+/* card lines (SpeakWorld v1.6.0–v1.10.0 look, RYU 2026-11-30): speaker first, the sentence in its own box (.lm, always boxed: RYU),
+   a small label pill (role / Example n), key words (※) as chips beside the box on wide screens, under it on phones */
+const glChips = g => g && g.length ? h("div", {class: "gl chips"}, g.map(x => h("span", {class: "ni"}, h("span", {class: "ko"}, x[0]), x[1] ? h("b", {class: "notr"}, x[1]) : null, h("span", {class: "gm"}, x[2])))) : null;
+const cline = (ko, pr, lo, cls, role, g, from, attrs) => h("div", Object.assign({class: "line cl " + (cls || "") + (g && g.length ? " hn" : ""), "data-say": ko, "data-lo": lo}, attrs || {}), spk(),
+  h("div", {class: "lm"}, role ? h("span", {class: "role"}, role) : null, h("div", {class: "k ko"}, ko), pr ? h("div", {class: "p"}, pr) : null, h("div", {class: "m"}, lo), fromNote(from), sayBtn()), glChips(g));
+/* v1.6.1: the head's note chip drops the parts the meaning already says */
+const hNorm = x => String(x || "").toLowerCase().replace(/[\s·,;/()~.…!?]+/g, ""), hintLeft = (t, m) => { const n = hNorm(m); return String(t || "").split(" · ").filter(p => { const a = hNorm(p); return a && !n.includes(a); }).join(" · "); };
 /* previous / next lesson buttons at the bottom (RYU 2026-11-19, v2.02) */
 function pnRow(code){
   const i = byCode.get(code), next = IDX[i + 1], prev = i > 0 ? IDX[i - 1] : null;
@@ -258,7 +277,9 @@ function renderLearn(b){
   const dl = b.dl || [], lis = b.type === "듣기";
   const dlSec = sec("dl", dl.length ? [
       lis ? veilBar() : null,
-      h("div", {class: "rows dlg" + (lis ? " lis veil" : "")}, dl.map((d, n) => h("div", {class: "line", "data-say": d[1], "data-lo": d[2], "data-m": (b.mv || []).includes(d[0]) ? "1" : null}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), spk(), h("div", null, h("div", {class: "k ko"}, lis && d[0] ? h("span", {class: "who"}, d[0] + ": ") : null, d[1]), d[4] ? h("div", {class: "p"}, d[4]) : null, h("div", {class: "m"}, d[2]), gloss(d[3]), lis ? null : sayBtn()))))] : null);   // d[4]: Lao-script reading, as in the example sentences (RYU 2026-11-14)
+      lis ? h("div", {class: "rows dlg lis veil"}, dl.map((d, n) => h("div", {class: "line", "data-say": d[1], "data-lo": d[2], "data-m": (b.mv || []).includes(d[0]) ? "1" : null}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), spk(), h("div", null, h("div", {class: "k ko"}, d[0] ? h("span", {class: "who"}, d[0] + ": ") : null, d[1]), d[4] ? h("div", {class: "p"}, d[4]) : null, h("div", {class: "m"}, d[2]), gloss(d[3])))))
+      /* dialogue = card lines with the speaker as a pill, the second speaker filled (SpeakWorld v1.9.0, RYU 2026-11-30) */
+      : h("div", {class: "rows dlg dc"}, dl.map(d => cline(d[1], d[4], d[2], d[0] && d[0] !== (dl.find(x => x[0]) || [])[0] ? "s" : "g", d[0] || null, d[3], null, {"data-m": (b.mv || []).includes(d[0]) ? "1" : null})))] : null);   // d[4]: Lao-script reading, as in the example sentences (RYU 2026-11-14)
   return [
     lis ? dlSec : null,   // 듣기연습: the text comes first (v2.45)
     b.yt ? h("p", {class: "ytrow"}, h("a", {class: "btn ytbtn", href: b.yt, target: "_blank", rel: "noopener"}, "▶ Watch the MV on YouTube ", h("span", {class: "ko"}, "뮤직비디오 보기"))) : null,   // K-POP: find the official MV (no lyrics in the app) (v2.46)
@@ -269,8 +290,8 @@ function renderLearn(b){
       h("tbody", null, b.x.slice(1).map(r => h("tr", null, r.map(c => h("td", null, c)))))))) : null,
     /* expression lessons show their expressions first, so 1-01-01 opens with 안녕하세요? (RYU 2026-11-18, v1.85) */
     ...(b.type === "표현" ? [sec("f", (b.f || []).map(wordBox)), sec("w", (b.w || []).map(wordBox))] : [sec("w", (b.w || []).map(wordBox)), sec("f", (b.f || []).map(wordBox))]),
-    sec("c", (b.c || []).length ? h("div", {class: "rows grid2"}, b.c.map(c => line(c[1], c[2], c[3], "", c[4] ? null : c[0], c[4]))) : null),
-    sec("e", (b.e || []).length ? h("div", {class: "rows grid2"}, b.e.map(e => line(e[0], e[1], e[2], "", null, e[3]))) : null),
+    sec("c", (b.c || []).length ? h("div", {class: "rows grid2 cg"}, b.c.map(c => cline(c[1], c[2], c[3], "", null, c[4], c[4] ? null : c[0]))) : null),
+    sec("e", (b.e || []).length ? h("div", {class: "rows grid2 cg"}, b.e.map(e => cline(e[0], e[1], e[2], "", null, e[3]))) : null),
     sec("pr", (b.pr || []).length ? h("div", {class: "pairs"}, b.pr.map(p => h("div", {class: "pair"}, p.flatMap((x, j) => j ? [h("i", null, "↔"), x] : [x])))) : null),
     lis ? null : dlSec,
     sec("sm", b.sm && b.sm.length ? h("div", {class: "tip"}, note(b.sm)) : null),
@@ -297,14 +318,16 @@ function hlWord(sent, head){
     if (at >= 0) return [sent.slice(0, at), h("span", {class: "hw"}, t), sent.slice(at + t.length)]; }
   return null;
 }
-function wordBox(w){ const ex = w[3] || [];
-  const head = line(w[0], w[1], w[2], "head");
+/* word card (SpeakWorld v1.6.0, RYU 2026-11-30): big headword, reading + meaning + note chip below, accent bar down the whole card;
+   example lines = card lines (speaker, boxed sentence, Example n pill on phones, key-word chips) */
+function wordBox(w){ const ex = w[3] || [], hn = hintLeft(w[4], w[2]);
+  const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1"}, spk(),
+    h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, hn) : null)));
   head.append(h("button", {class: "wrep", type: "button", title: T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), T.repWord));
-  const cards = ex.map((e, n) => { const c = line(e[0], e[1], e[2], "ex", null, e[3]), body = c.children[1], k = body.querySelector(".k");
+  const cards = ex.map((e, n) => { const c = cline(e[0], e[1], e[2], "ex", [h("span", null, T.example), " " + (n + 1)], e[3]), k = c.querySelector(".lm .k");
     const parts = hlWord(e[0], w[0]); if (parts) k.replaceChildren(...parts);
-    c.prepend(h("div", {class: "exn", title: T.example + " " + (n + 1), "aria-label": T.example + " " + (n + 1)}, String(n + 1)));
     return c; });
-  return h("div", {class: "word" + (ex.length ? "" : " solo")}, head, ex.length ? h("div", {class: "exs"}, cards) : null); }
+  return h("div", {class: "word wc" + (ex.length ? "" : " solo")}, head, ex.length ? h("div", {class: "exs"}, cards) : null); }
 
 /* ---------- cards ---------- */
 function items(b){
@@ -356,7 +379,7 @@ function makeQuiz(b){
       if (e){ const at = e[0].indexOf(it.ko); blank = {pre: e[0].slice(0, at), post: e[0].slice(at + it.ko.length), lo: e[2], full: e[0]}; } else kind = "mean"; }
     const toLo = kind === "mean", key = toLo ? "lo" : "ko", seen = new Set([it[key]]), wrong = [];
     for (const o of shuffle(own.concat(pool))){ if (wrong.length === 3) break; if (!seen.has(o[key])){ seen.add(o[key]); wrong.push(o[key]); } }
-    return {kind, q: kind === "mean" ? it.ko : kind === "ko" ? it.lo : "", blank, say: kind === "mean" || kind === "listen" ? it.ko : blank ? blank.full : "", toLo, a: it[key], opts: shuffle([it[key]].concat(wrong)), picked: null, w: [it.ko, it.pr || "", it.lo]};   // w: the word itself, for the Mistake notebook list (v1.33)
+    return {kind, q: kind === "mean" ? it.ko : kind === "ko" ? it.lo : "", blank, say: kind === "mean" || kind === "listen" ? it.ko : blank ? blank.full : "", toLo, a: it[key], opts: shuffle([it[key]].concat(wrong)), picked: null, w: [it.ko, it.pr || "", it.lo], ex: (exOf.get(it.ko) || [])[0] || null};   // ex: first example, shown after the answer (v1.40)   // w: the word itself, for the Mistake notebook list (v1.33)
   });
   return {code: b.code, qs, at: 0, right: 0};
 }
@@ -430,29 +453,61 @@ function quizEnd(){
   const qText = q => q.kind === "blank" ? q.blank.full : q.kind === "listen" ? q.say : q.q;
   return [quiz.review ? revHead() : null, h("div", {class: "qend"}, h("div", {class: "qringw"}, ring, h("div", {class: "qrt"}, h("b", null, pct + "%"), h("span", null, R + " / " + N))),
       h("p", {class: "qmsg"}, msg[0], " ", h("span", {class: "ko"}, msg[1])), jeyPic(pct >= 80 ? "jey" : pct >= 50 ? "byeori" : "jate", "qjey")),
-    wrong.length ? h("div", {class: "qwrong"}, h("h3", null, "Check these again ", h("span", {class: "ko"}, "다시 볼 문제")),
-      wrong.map(q => h("div", {class: "qw"}, h("span", {class: q.toLo ? "ko" : ""}, qText(q)), h("b", {class: q.toLo ? "" : "ko"}, q.a)))) : null,
+    wrong.length ? h("div", {class: "qwrong"}, h("h3", {class: "qz-sh"}, "Check these again ", h("span", {class: "ko"}, "다시 볼 문제")),
+      wrong.map(q => h("div", {class: "qw", "data-say": (q.w || [])[0] || (q.toLo ? q.q : q.a)}, spk(), h("span", {class: q.toLo ? "ko" : ""}, qText(q)), h("b", {class: q.toLo ? "" : "ko"}, q.a)))) : null,
     h("div", {class: "rowbtns", style: "justify-content:center"},
       wrong.length && wrong.length < N ? h("button", {class: "btn primary", type: "button", onclick: () => { stopPlay(); quiz = {code: quiz.code, review: quiz.review, again: 1, qs: wrong.map(q => Object.assign({}, q, {picked: null})), at: 0, right: 0}; render(); }}, "Only the wrong ones ", h("span", {class: "ko"}, "틀린 것만")) : null,
       h("button", {class: "btn" + (wrong.length && wrong.length < N ? "" : " primary"), type: "button", onclick: () => { stopPlay(); quiz = null; render(); }}, T.again))];
 }
 function renderQuiz(b){ const r = quizBody(b); return (quiz && quiz.review ? [wbBook(), quiz.at < quiz.qs.length ? revHead() : null].concat(r) : [].concat(r)).concat([pnRow(b.code)]); }   // prev / next lesson under the quiz too (RYU 2026-11-29)   // Mistake notebook list above the review (v1.33)
+/* 확인퀴즈 (SpeakWorld v1.11.0, RYU 2026-11-30): head row = type pill + progress bar (green right, red wrong) + n/N + ✓ score;
+   question card (tint + accent bar + ask pill); choices numbered 1–4 with ✓ / ✕; after the answer a panel with the word, an example
+   and Next (Enter). PC: card left, choices right. The speaker shows from the start for "meaning", for the others after the answer. */
+const QOK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const QNO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
+const qIco = (svg, cls) => { const s = h("span", {class: cls}); s.innerHTML = svg; return s; };
+const QTYPE = {mean: "뜻 고르기", ko: "단어 고르기", listen: "듣고 고르기", blank: "빈칸 채우기"};
+function qzHead(){
+  const N = quiz.qs.length, i = quiz.at, cont = N > 16;
+  const segs = quiz.qs.map((x, j) => h("i", {class: j < i ? (x.picked === x.a ? "ok" : "no") : j === i ? (x.picked != null ? (x.picked === x.a ? "ok" : "no") : "cur") : null}));
+  return h("div", {class: "qz-head"}, h("span", {class: "qz-type ko"}, QTYPE[quiz.qs[i].kind] || ""),
+    h("div", {class: "qz-bar" + (cont ? " cont" : ""), role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(N), "aria-valuenow": String(i)}, cont ? h("i", {class: "ok", style: "width:" + (100 * i / N) + "%"}) : segs),
+    h("span", {class: "qz-n"}, h("b", null, String(Math.min(i + 1, N))), "/" + N), h("span", {class: "qz-sc", "aria-label": "✓ Correct"}, qIco(QOK, "qi"), String(quiz.right)));
+}
+function qzNext(){ const q = quiz.qs[quiz.at]; stopPlay(); if (quiz.review && q.picked === q.a && q.rm){ if (q.st){ if (S.star) delete S.star[q.st]; } else wbDrop(q); save(); } quiz.at++; if (quiz.at === quiz.qs.length){ if (!quiz.review){ if (!quiz.again) ST.log("quiz", quiz.code, quiz.right, quiz.qs.length); wbAdd(quiz); } else save(); S.td = MINE.quiz(S.td, d => ({d: d, l: 0, q: 0})); save(); drawMine(); } render(); const nq = quiz.qs[quiz.at], el = document.querySelector(".qz-play"); if (nq && nq.kind === "listen" && el) playSingle(el); }
 function quizBody(b){
   if (!quiz || quiz.code !== b.code) quiz = makeQuiz(b);
   if (!quiz.qs.length) return [h("p", {class: "empty"}, T.noQuiz)];
   if (quiz.at >= quiz.qs.length) return quizEnd();
-  const q = quiz.qs[quiz.at];
-  const head = q.kind === "listen" ? h("div", {class: "quizq listen", "data-say": q.say}, h("button", {class: "btn primary", type: "button", onclick: ev => playSingle(ev.currentTarget.parentNode)}, ico("spk"), " " + T.listenBtn))
-    : q.kind === "blank" ? h("div", {class: "quizq qblank"}, h("div", {class: "ko"}, q.blank.pre, h("span", {class: "blank"}, "?"), q.blank.post), h("div", {class: "qlo"}, q.blank.lo))
-    : h("div", {class: "quizq" + (q.toLo ? " ko" : "")}, q.q);
-  const lab = {mean: T.pick, ko: T.pickKo, listen: T.pickHeard, blank: T.pickBlank}[q.kind];
-  return [h("div", null, head, h("p", {class: "quizp"}, lab + " · " + (quiz.at + 1) + " / " + quiz.qs.length)),
-    q.say && q.kind === "mean" || q.picked != null && q.say ? h("div", {class: "rowbtns", style: "justify-content:center", "data-say": q.say}, spk()) : null,
-    h("div", {class: "choices"}, q.opts.map(o => h("button", {class: "choice" + (q.toLo ? "" : " ko") + (q.picked != null ? (o === q.a ? " right" : o === q.picked ? " wrong" : "") : ""), type: "button", disabled: q.picked != null,
-      onclick: () => { q.picked = o; if (o === q.a){ quiz.right++; if (quiz.review) q.rm = !q.st; } render(); if (!q.toLo){ stopPlay(); const tok = ++P.tok; say(tok, q.kind === "blank" ? q.blank.full : q.a); } }}, o))),
-    quiz.review && q.picked === q.a ? rvKeep(q) : null,
-    q.picked != null ? h("div", {class: "rowbtns", style: "justify-content:flex-end"}, h("button", {class: "btn primary", type: "button", onclick: () => { stopPlay(); if (quiz.review && q.picked === q.a && q.rm){ if (q.st){ if (S.star) delete S.star[q.st]; } else wbDrop(q); save(); } quiz.at++; if (quiz.at === quiz.qs.length){ if (!quiz.review){ if (!quiz.again) ST.log("quiz", quiz.code, quiz.right, quiz.qs.length); wbAdd(quiz); } else save(); S.td = MINE.quiz(S.td, d => ({d: d, l: 0, q: 0})); save(); drawMine(); } render(); const nq = quiz.qs[quiz.at], el = document.querySelector(".quizq.listen"); if (nq && nq.kind === "listen" && el) playSingle(el); }}, T.nextCard)) : null];
+  const q = quiz.qs[quiz.at], done = q.picked != null, ok = done && q.picked === q.a, w = q.w || [];
+  const ask = {mean: T.pick, ko: T.pickKo, listen: T.pickHeard, blank: T.pickBlank}[q.kind];
+  const main = q.kind === "listen" ? h("button", {class: "qz-play", type: "button", "data-say": q.say, "aria-label": T.listenBtn, onclick: ev => playSingle(ev.currentTarget)}, ico("spk"), h("span", null, T.listenBtn))
+    : q.kind === "blank" ? [h("span", {class: "qz-s ko"}, q.blank.pre, h("span", {class: "blank" + (done ? " fill" : "")}, done ? q.a : "?"), q.blank.post), h("span", {class: "qz-r"}, q.blank.lo)]
+    : q.kind === "mean" ? [h("span", {class: "qz-w ko"}, q.q), w[1] ? h("span", {class: "qz-r"}, w[1]) : null]
+    : h("span", {class: "qz-w qz-m"}, q.q);
+  const spkOn = q.say && (q.kind === "mean" || (done && q.kind !== "listen"));
+  const card = h("div", {class: "qz-card k-" + q.kind}, h("span", {class: "qz-ask"}, ask), h("div", {class: "qz-main"}, main), spkOn ? h("div", {class: "qz-spk", "data-say": q.say}, spk()) : null);
+  const opts = h("div", {class: "qz-opts"}, q.opts.map((o, j) => { const c = done ? (o === q.a ? " right" : o === q.picked ? " wrong" : " dim") : "";
+    return h("button", {class: "opt choice" + (q.toLo ? "" : " ko") + c, type: "button", "data-opt": String(j), disabled: done,
+      onclick: () => { q.picked = o; if (o === q.a){ quiz.right++; if (quiz.review) q.rm = !q.st; } render(); if (!q.toLo){ stopPlay(); const tok = ++P.tok; say(tok, q.kind === "blank" ? q.blank.full : q.a); } }},
+      h("span", {class: "on"}, String(j + 1)), h("span", {class: "ot"}, o), c === " right" ? qIco(QOK, "oi") : c === " wrong" ? qIco(QNO, "oi") : null); }));
+  let fb = null;
+  if (done){
+    const ex = q.kind === "blank" ? null : q.ex;
+    fb = h("div", {class: "qz-fb " + (ok ? "ok" : "no"), role: "status"},
+      h("div", {class: "qz-st"}, qIco(ok ? QOK : QNO, "qz-ic"), h("b", null, ok ? "Correct!" : "The answer is")),
+      w[0] ? h("div", {class: "qz-wd", "data-say": w[0]}, spk(), h("span", {class: "qk ko"}, w[0]), w[1] ? h("span", {class: "r"}, w[1]) : null, h("span", {class: "m"}, w[2] || "")) : null,
+      ex ? h("div", {class: "qz-ex", "data-say": ex[0]}, h("span", {class: "qz-pill"}, T.example), h("span", {class: "ko qe"}, ...(hlWord(ex[0], w[0]) || [ex[0]])), h("span", {class: "qm"}, ex[2])) : null,
+      quiz.review && ok ? rvKeep(q) : null,
+      h("button", {class: "btn primary qz-next", id: "qznext", type: "button", onclick: qzNext}, T.nextCard, h("kbd", {class: "kc"}, "Enter")));
+  }
+  return [h("div", {class: "qz2" + (done ? " done" : "")}, qzHead(), h("div", {class: "qz-grid"}, card, opts), fb)];
 }
+/* keys on the quiz tab: 1–4 = choice, Enter = Next (before the core keys, where 1–5 set 횟수) */
+document.addEventListener("keydown", e => { if (S.mode !== "quiz" || e.ctrlKey || e.metaKey || e.altKey || $("kbhelp")) return; const t = e.target, tn = t && t.tagName;
+  if (tn === "INPUT" || tn === "TEXTAREA" || tn === "SELECT" || (t && t.isContentEditable)) return;
+  if (/^[1-4]$/.test(e.key) || /^Digit[1-4]$/.test(e.code)){ const b = document.querySelector('.qz2 [data-opt="' + ((+e.key || +e.code.slice(-1)) - 1) + '"]'); if (b){ e.preventDefault(); e.stopImmediatePropagation(); if (!b.disabled) b.click(); } return; }
+  if (e.key === "Enter" && ((tn !== "BUTTON" && tn !== "A") || !t.closest("#view"))){ /* a focused tab button (Quiz) does not keep Enter */ const b = $("qznext"); if (b){ e.preventDefault(); e.stopImmediatePropagation(); b.click(); } } }, true);
 
 /* v1.36 (RYU 2026-11-29): after a right answer in the review the learner chooses: take the word off the list, or keep it.
    Preselected: a wrong-list question = Remove (as before), a ☆ word = Keep (as before). Applied when Next is pressed. */

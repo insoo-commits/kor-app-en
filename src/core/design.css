@@ -1,0 +1,258 @@
+/* core design v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+   Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
+   SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
+   word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
+   build.js puts this file LAST (after polish.css), so these rules win over the older layers. Colours only through the apps' own variables. */
+
+#app{--dz-t:color-mix(in srgb,var(--accent) 9%,var(--sheet));--dz-t2:color-mix(in srgb,var(--accent) 5%,var(--sheet));--dz-al:color-mix(in srgb,var(--accent) 35%,var(--line));--dz-box:color-mix(in srgb,var(--raise) 55%,var(--sheet))}
+
+/* ---------- 1. main top (SpeakWorld v1.8.0): study cards = Korean label on top, number below with small grey words, thin progress line ---------- */
+#app .mine{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+#app .mine .mn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:2px!important;padding:8px 12px 9px!important;border-radius:14px!important;background:var(--sheet)!important;border:1px solid var(--line)!important;position:relative;overflow:hidden;min-height:0!important;box-shadow:none!important}
+#app .mine .mn .ml{display:block;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.2}
+#app .mine .mn>b{font:700 19px/1.15 var(--display)!important;color:var(--ink)!important;display:flex!important;align-items:baseline;flex-wrap:wrap;gap:1px 4px}
+#app .mine .mn>b em{font:500 11.5px/1.2 system-ui,sans-serif;font-style:normal;color:var(--muted)}
+#app .mine .mn-st>b .fire{font-size:16px;align-self:center}
+#app .mine .mn-pr{padding-bottom:15px!important}
+#app .mine .mn-pr .mbar{position:absolute!important;left:12px!important;right:12px!important;bottom:7px!important;height:4px!important;margin:0!important;border-radius:3px!important;background:var(--line)!important}
+#app .mine .mn-pr .mbar i{background:var(--accent)!important;border-radius:3px!important}
+/* next new lesson = tinted strip + accent bar, label pill, title, mascot, round → button */
+#app .mine .mn-nx{grid-column:1/-1!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important;background:color-mix(in srgb,var(--accent) 12%,var(--sheet))!important;border:1px solid var(--dz-al)!important;box-shadow:inset 4px 0 0 var(--accent)!important;padding:7px 12px 7px 14px!important;min-height:0!important}
+#app .mine .mn-nx>small{display:inline-block!important;flex:none;font:600 11.5px/1.2 system-ui,sans-serif!important;color:var(--accent)!important;background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:4px 9px}
+#app .mine .mn-nx>small .ko{color:inherit}
+#app .mine .mn-nx>span{display:block!important;flex:1;min-width:0;font-size:15px!important;font-weight:700!important;color:var(--ink)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:auto!important}
+#app .mine .mn-nx>i{display:inline-flex!important;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--sheet)!important;font-size:14px;font-style:normal;order:3;margin:0!important}
+#app .mine .mn-nx .nxjey,#app .mine .mn-nx .nxele{position:static!important;order:2;height:36px!important;max-height:36px!important;width:auto;margin:-6px 0!important;display:block!important}
+#app .mine .mn-nx{padding-right:12px!important}
+/* menu card: sub chips = pale tint + border, chosen = filled (tab rule), number in a small round pill; info = title + count chips */
+#app .menubox #subs{gap:6px!important}
+#app .menubox #subs .sub,#app .menubox #subs .sub[aria-selected="true"]{flex-direction:row!important;align-items:center!important;background:var(--dz-t2)!important;border:1px solid var(--dz-al)!important;border-radius:999px!important;padding:5px 13px 5px 6px!important;gap:6px!important;color:var(--ink)!important;box-shadow:none!important;transform:none!important}
+#app .menubox #subs .sub .code{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 5px;border-radius:999px;background:var(--sheet);border:1px solid var(--dz-al);font:600 11.5px/1 var(--display)!important;color:var(--accent)!important;letter-spacing:0}
+#app .menubox #subs .sub .name{font-weight:600!important;color:var(--ink)!important}
+#app .menubox #subs .sub[aria-selected="true"]{background:var(--accent)!important;border-color:var(--accent)!important}
+#app .menubox #subs .sub[aria-selected="true"] .code{background:var(--sheet);border-color:var(--sheet);color:var(--accent)!important}
+#app .menubox #subs .sub[aria-selected="true"] .name{color:var(--sheet)!important;font-weight:700!important}
+#app .menubox #subs .sub[aria-selected="true"] .sfr{color:var(--sheet)!important;opacity:.85}
+#app .menubox #subs .sub .sprog{left:34px!important;right:14px!important;bottom:2px!important;top:auto!important;height:2px!important;background:color-mix(in srgb,var(--accent) 18%,transparent)!important}
+#app .menubox #subs .sub[aria-selected="true"] .sprog{background:color-mix(in srgb,var(--sheet) 30%,transparent)!important}
+#app .menubox #subs .sub[aria-selected="true"] .sprog::after{background:var(--sheet)!important}
+@media (hover:hover) and (pointer:fine){#app .menubox #subs .sub:not([aria-selected="true"]):hover{border-color:var(--accent)!important;background:var(--dz-t)!important}}
+#app .menubox .sinfo{display:flex!important;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:0 4px 2px!important;margin:0!important;font-size:12px}
+#app .sinfo .si-c{display:inline-flex;align-items:baseline;gap:3px;font-size:12px;color:var(--muted);padding:1px 8px;border-radius:9px;background:var(--raise);border:1px solid var(--line)}
+#app .sinfo .si-c b{color:var(--ink);font-weight:700}
+#app .sinfo .si-t{font-size:12.5px;font-weight:700;color:var(--ink);margin-right:2px}
+@media (min-width:900px){
+ #app .mine{grid-template-columns:1fr 1fr 1fr 2fr!important}
+ #app .mine .mn-nx{grid-column:auto!important}
+ #app .mine .mn{padding:10px 16px 11px!important}
+ #app .mine .mn>b{font-size:21px!important}
+ #app .mine .mn-pr .mbar{left:16px!important;right:16px!important}
+ #app .mine .mn-nx .nxjey,#app .mine .mn-nx .nxele{height:46px!important;max-height:46px!important}
+ /* main tabs spread over the whole track; sub chips left and info chips right on one row (flex-wrap, so the pad menu also works: SpeakWorld v1.11.2) */
+ #app #groups{justify-content:space-between}
+ #app #groups .group{flex:1 1 auto!important;justify-content:center;text-align:center}
+ #app .menubox{display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:16px}
+ #app .menubox>:first-child{flex:0 0 100%;min-width:0}
+ #app .menubox>#subs,#app .menubox>:nth-child(2){flex:0 1 auto;min-width:0;max-width:100%}
+ #app .menubox>.sinfo{flex:0 0 auto;flex-wrap:nowrap;white-space:nowrap;padding-right:6px!important}
+}
+@media (max-width:899px){#app .mine .mn-pr>b em{flex-basis:100%}}
+@media (max-width:600px){#app .mine .mn{padding:6px 10px 7px!important}#app .mine .mn-pr{padding-bottom:13px!important}#app .mine .mn-pr .mbar{bottom:6px!important;left:10px!important;right:10px!important}#app .mine .mn>b{font-size:17px!important}#app .mine .mn .ml{font-size:11px}#app .mine .mn>b em{font-size:11px}#app .mine .mn-nx{padding:6px 10px 6px 13px!important}#app .mine .mn-nx>i{width:26px;height:26px;font-size:13px}#app .mine .mn-nx .nxjey,#app .mine .mn-nx .nxele{height:32px!important}#app .mine .mn-nx>small .ko{display:none}}
+/* the wide left-column layout (layout.css) keeps its compact top */
+html.tab #app .mine .mn .ml{font-size:14px}html.tab #app .mine .mn>b{font-size:24px!important}html.tab #app .mine .mn>b em{font-size:14px}html.tab #app .mine .mn-nx>span{font-size:18px!important}
+html.tab #app .sinfo .si-c,html.tab #app .sinfo .si-t{font-size:15px}html.tab #app .menubox #subs .sub .code{font-size:14px!important;height:24px;min-width:26px}
+
+/* ---------- 2. lesson head (SpeakWorld v1.7.0): light title strip + accent bar, number pill, title ink + English/Lao in accent, "Other lessons ▼" pill ---------- */
+#app .band #bsel .bsel.ddb,#app .band #bsel .bsel.ddb:hover{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;background:var(--dz-t)!important;color:var(--ink)!important;border:0!important;border-radius:12px!important;box-shadow:inset 4px 0 0 var(--accent)!important;padding:9px 12px 9px 14px!important;text-align:left!important;justify-content:flex-start!important;min-height:0!important;background-image:none!important}
+#app .band #bsel .bsel.ddb::after,#app .band #bsel .bsel.ddb::before{display:none!important}
+#app .band #bsel .bsel .ddn{flex:none;margin:0!important;font:600 12px/1 var(--display)!important;color:var(--accent)!important;opacity:1!important;background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:4px 9px;letter-spacing:.02em;align-self:center}
+#app .band #bsel .bsel .bh-tt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:keep-all}
+#app .band #bsel .bsel .bh-tt .ddk{font-size:17px;font-weight:700;color:var(--ink)!important;white-space:normal;overflow:visible}
+#app .band #bsel .bsel .bh-tt .ddo{font-size:15px;font-weight:600;color:var(--accent)!important;opacity:1!important;white-space:normal;margin:0!important}
+#app .band #bsel .bsel .bh-pick{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:5px 10px 5px 12px;white-space:nowrap}
+#app .band #bsel .bsel .bh-pick i{font-style:normal;font-size:10px;color:var(--accent)}
+@media (max-width:600px){#app .band #bsel .bsel .bh-pick .bp-l{display:none}#app .band #bsel .bsel .bh-pick{padding:5px 9px}#app .band #bsel .bsel .bh-tt .ddk{font-size:16px}#app .band #bsel .bsel .bh-tt .ddo{font-size:13.5px}}
+/* tips = cards; a tip with word(meaning) at the end = label + word chips (Korean bold, meaning grey) */
+#app .band .tipbox{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;gap:8px!important;margin-top:8px!important;box-shadow:none!important}
+#app .band .tipbox p.bl{padding:8px 12px!important;text-indent:0!important;background:var(--raise);border-radius:12px;border:1px solid var(--line);margin:0!important}
+#app .band .tipbox p.bl::before{display:none!important}
+#app .band .tipbox p.bl.ex .bk{display:block;color:var(--muted);margin-bottom:5px}
+#app .band .tipbox p.bl.ex .bk .ko{color:var(--ink);font-weight:600}
+#app .band .bch{display:flex;flex-wrap:wrap;gap:5px}
+#app .band .bch .ni{display:inline-flex;align-items:baseline;flex-wrap:wrap;column-gap:5px;max-width:100%;padding:2px 9px;border-radius:9px;background:var(--sheet);border:1px solid var(--line);font-size:12.5px;color:var(--muted);word-break:keep-all}
+#app .band .bch .ni .ko{font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}
+#app .band .bandpic,#app .band .bandpic svg,#app .band .bandpic img{box-shadow:none!important}
+#app .band .bandpic{border:0!important}
+html.tab #app .band #bsel .bsel .bh-tt .ddk{font-size:22px}html.tab #app .band #bsel .bsel .bh-tt .ddo{font-size:19px}html.tab #app .band #bsel .bsel .ddn,html.tab #app .band #bsel .bsel .bh-pick{font-size:16px!important}
+html.tab #app .band .bch .ni{font-size:16px}html.tab #app .band .bch .ni .ko{font-size:19px}
+@media (min-width:900px){
+ #app .band .bandrow{align-items:stretch!important}
+ #app .band .bandtxt{display:flex;flex-direction:column;justify-content:center}
+ #app .band #bsel .bsel .bh-tt .ddk{font-size:19px}#app .band #bsel .bsel .bh-tt .ddo{font-size:17px}
+ #app .band .tipbox{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px!important}
+}
+
+/* ---------- 3. word card (SpeakWorld v1.6.0–v1.6.1, v1.10.0 box): big headword; reading + meaning + note chip below; accent bar the whole height;
+   example lines: speaker first, the sentence boxed (always, RYU 2026-11-30), "Example n" pill on phones, key words as chips (beside the box on PC) ---------- */
+#app .sec .word.wc{border:1px solid var(--line)!important;border-left:5px solid var(--accent)!important;border-radius:16px!important;overflow:hidden!important;background:var(--sheet)}
+#app .sec .word.wc+.word.wc{margin-top:16px!important}
+#app .sec .word.wc>.line.head{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:center!important;gap:0 12px!important;background:var(--dz-t)!important;padding:10px 16px 12px!important;border:0!important;box-shadow:none!important}
+#app .sec .word.wc>.line.head>.spk{display:none!important}
+#app .sec .word.wc>.line.head>.whb{grid-column:1!important;grid-row:1!important;display:block!important;min-width:0}
+#app .sec .word.wc>.line.head .k{font-size:32px!important;font-weight:700!important;line-height:1.25!important;color:var(--ink)}
+#app .sec .word.wc>.line.head .ehs{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;margin-top:2px;min-width:0}
+#app .sec .word.wc>.line.head .ehs .p{font-size:17px!important;font-weight:700!important;color:var(--accent)!important;margin:0!important}
+#app .sec .word.wc>.line.head .ehs .m{font-size:16px!important;color:var(--ink)!important;margin:0!important}
+#app .sec .word.wc>.line.head .ehs .hint{align-self:center;font-size:12px;padding:1px 9px;border-radius:999px;background:var(--sheet);border:1px solid var(--line);color:var(--muted);line-height:1.6}
+#app .sec .word.wc>.line.head>.wrep{grid-column:2!important;grid-row:1!important;align-self:center!important;margin:0!important;border-radius:999px!important}
+#app .sec .word.wc>.line.head.now{background:var(--now)!important}
+#app .sec .word.wc .exs{display:flex!important;flex-direction:column;gap:0!important;margin:0!important;padding:6px 0 8px}
+/* card line: [speaker][sentence box] / [chips] */
+#app .line.cl{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:0 12px!important;align-items:start!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:14px 22px 10px 20px!important;margin:0!important;position:relative;cursor:pointer}
+#app .line.cl>*{grid-column:auto;grid-row:auto}
+#app .sec .word.wc .exs .line.cl.ex{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding:14px 22px 10px 20px!important}
+#app .line.cl::before{content:"";grid-column:1/3;grid-row:1;align-self:stretch;margin:-8px -10px;border-radius:12px;background:var(--dz-box);border:1px solid var(--line);pointer-events:none}
+#app .line.cl>.lm{grid-column:1!important;grid-row:1!important;min-width:0;position:relative;z-index:1}
+#app .line.cl>.spk{grid-column:2!important;grid-row:1!important;align-self:start!important;margin:2px 0 0!important;position:relative;z-index:1}
+#app .line.cl .lm>.role{display:inline-block;padding:2px 10px;margin:0 0 5px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.02em;line-height:1.5;background:var(--accent-soft);color:var(--accent)!important;border:1px solid var(--dz-al)}
+#app .line.cl .lm>.role .ko{color:inherit}
+#app .line.cl .lm .k{font-size:21px!important;line-height:1.55!important;color:var(--ink)}
+#app .line.cl .lm .p{font-size:15px!important;color:var(--accent)!important;font-weight:600;margin-top:1px}
+#app .line.cl .lm .m{font-size:15.5px!important;color:var(--muted)!important;margin-top:2px}
+#app .line.cl .lm .gl{text-align:left;border-top:0;margin-top:4px;padding-top:0}
+#app .line.cl>.gl.chips{grid-column:1/-1!important;grid-row:2!important;display:flex;flex-wrap:wrap;gap:5px;align-content:start;text-align:left;border:0!important;margin:16px 0 0!important;padding:0!important;font-size:12.5px}
+#app .gl.chips .ni{display:inline-flex;align-items:baseline;gap:5px;padding:1px 8px;border-radius:9px;background:var(--raise);border:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.6}
+#app .gl.chips .ni>.ko{font-size:14px;font-weight:600;color:var(--ink)}
+#app .gl.chips .ni>b{font-weight:600;color:var(--accent)}
+#app .line.cl.now::before,#app .line.cl.playing::before{background:var(--now)!important;border-color:var(--now-bar)!important}
+#app .line.cl.now{background:none!important;box-shadow:none!important}
+@media (hover:hover) and (pointer:fine){#app .line.cl:not(.now):hover::before{border-color:var(--dz-al)}}
+html.tab #app .sec .word.wc>.line.head .k{font-size:40px!important}
+html.tab #app .line.cl .lm .k{font-size:27px!important}
+html.tab #app .line.cl .lm .p,html.tab #app .line.cl .lm .m,html.tab #app .sec .word.wc>.line.head .ehs .p,html.tab #app .sec .word.wc>.line.head .ehs .m{font-size:19px!important}
+html.tab #app .gl.chips .ni{font-size:16px}html.tab #app .gl.chips .ni>.ko{font-size:18px}html.tab #app .line.cl .lm>.role{font-size:14px}
+@media (max-width:600px){#app .line.cl,#app .sec .word.wc .exs .line.cl.ex{padding:12px 16px 8px 14px!important}#app .line.cl .lm .k{font-size:19px!important}#app .sec .word.wc>.line.head .k{font-size:27px!important}#app .line.cl>.gl.chips{margin-top:14px!important}}
+@media (min-width:900px){
+ /* speaker | sentence | notes column (42%) */
+ #app .word.wc .exs .line.cl.ex{padding:12px 18px 12px 20px!important}
+ #app .word.wc .line.cl,#app .dlg.dc .line.cl{grid-template-columns:auto minmax(0,1fr) minmax(240px,42%)!important;gap:0 18px!important;padding:12px 18px 12px 20px!important}
+ #app .line.cl{grid-template-columns:auto minmax(0,1fr)!important;gap:0 16px!important}
+ #app .line.cl>.spk{grid-column:1!important;margin:0!important}
+ #app .line.cl>.lm{grid-column:2!important}
+ #app .line.cl::before{grid-column:1/3}
+ #app .word.wc .line.cl .lm>.role{display:none}
+ #app .word.wc .line.cl>.gl.chips,#app .dlg.dc .line.cl>.gl.chips{grid-column:3!important;grid-row:1!important;margin:0!important;padding-left:8px!important}
+ #app .line.cl+.line.cl{padding-top:12px!important}
+}
+
+/* ---------- 4. lower lesson sections (SpeakWorld v1.9.0): one section head style, dialogue as card lines (speaker pill, 2nd speaker filled),
+   review questions with tinted answer buttons, related lessons as chips ---------- */
+#app .sec>h3{border-left:4px solid var(--accent);padding:0 0 6px 10px;border-bottom:1px solid var(--line);font-size:15px;letter-spacing:.02em}
+#app .sec>h3::after{display:none}
+#app .sec>h3 .hrep{margin-left:auto!important;border-radius:999px!important}
+#app .dlg.dc{display:flex!important;flex-direction:column;gap:12px!important;border:0!important;background:none!important;padding:6px 0!important}
+#app .dlg.dc .line.cl{padding-top:10px!important;padding-bottom:8px!important}
+#app .dlg.dc .line.cl.s::before{background:color-mix(in srgb,var(--accent-soft) 70%,var(--sheet))}
+#app .dlg.dc .line.cl.g .lm>.role{background:var(--sheet)}
+#app .dlg.dc .line.cl.s .lm>.role{background:var(--accent);color:var(--sheet)!important;border-color:var(--accent)}
+#app .rows.cg{gap:16px!important;padding:6px 0!important;border:0!important;background:none!important;box-shadow:none!important}
+#app .rows.cg .line.cl{padding:12px 18px 8px!important}
+#app .pairs .pair{border-radius:12px;background:color-mix(in srgb,var(--raise) 70%,var(--sheet));border-color:var(--line)}
+#app .qa{border-radius:14px!important;border-color:var(--line)!important}
+#app .qa .qr button.btn{background:var(--dz-t)!important;color:var(--accent)!important;border:1.5px solid color-mix(in srgb,var(--accent) 38%,transparent)!important;border-radius:999px!important}
+#app .relbox{border:0!important;padding:0!important;background:none!important;box-shadow:none!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:8px!important}
+#app .relbox .relhd{flex:0 0 100%;display:flex;align-items:center;gap:8px;border-left:4px solid var(--accent);border-bottom:1px solid var(--line);padding:0 0 6px 10px;margin:0 0 2px;font-size:15px;font-weight:700;color:var(--accent);background:none!important}
+#app .relbox .relrow{display:inline-flex!important;align-items:baseline;gap:6px;width:auto!important;padding:5px 12px 5px 6px!important;border-radius:999px!important;border:1px solid var(--line)!important;background:color-mix(in srgb,var(--raise) 70%,var(--sheet))!important;font-size:13.5px;text-align:left;min-height:0!important}
+#app .relbox .relrow .rc{padding:1px 7px;border-radius:999px;background:var(--accent-soft);font-size:12px;color:var(--accent)}
+#app .relbox .relrow .ddo{font-size:12px;color:var(--muted)}
+@media (hover:hover) and (pointer:fine){#app .relbox .relrow:hover{border-color:var(--dz-al)!important;background:var(--accent-soft)!important}}
+html.tab #app .relbox .relrow{font-size:17px}html.tab #app .sec>h3,html.tab #app .relbox .relhd{font-size:19px}
+
+/* ---------- 5. word-study cards (SpeakWorld v1.10.0): note line bold, ☆ = round tinted button like the speaker ---------- */
+#app .wcard{border-radius:16px!important}
+#app .wcard .fr .fp{color:var(--accent);font-weight:600}
+#app .wcard .fr .hn{font-size:14.5px;font-weight:700;color:var(--ink);margin-top:6px}
+#app .wcard .star{width:32px!important;height:32px!important;padding:0!important;display:grid!important;place-items:center;border-radius:999px!important;font-size:17px!important;line-height:1!important;opacity:1!important;background:var(--dz-t)!important;border:1.5px solid color-mix(in srgb,var(--accent) 38%,transparent)!important;color:color-mix(in srgb,var(--accent) 70%,var(--muted))!important}
+#app .wcard .star.on{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--sheet)!important}
+html.tab #app .wcard .fr .hn{font-size:18px}
+
+/* ---------- 6. quiz (SpeakWorld v1.11.0) ---------- */
+#app .qz2{display:flex;flex-direction:column;gap:12px;max-width:880px;margin:0 auto;width:100%}
+#app .qz-head{display:flex;align-items:center;gap:10px}
+#app .qz-type{flex:none;font:700 12.5px/1 system-ui,sans-serif;color:var(--accent);background:var(--dz-t);border:1px solid var(--dz-al);border-radius:999px;padding:6px 11px}
+#app .qz-bar{flex:1;display:flex;gap:3px;height:7px;min-width:60px}
+#app .qz-bar i{flex:1;border-radius:4px;background:var(--line)}
+#app .qz-bar i.ok{background:var(--good)}#app .qz-bar i.no{background:var(--bad)}#app .qz-bar i.cur{background:var(--accent)}
+#app .qz-bar.cont{background:var(--line);border-radius:4px;overflow:hidden}#app .qz-bar.cont i{flex:none}
+#app .qz-n{flex:none;font:500 13px/1 var(--display);color:var(--muted);font-variant-numeric:tabular-nums}#app .qz-n b{color:var(--ink);font-size:15px}
+#app .qz-sc{flex:none;display:inline-flex;align-items:center;gap:3px;font:700 13px/1 var(--display);color:var(--good);background:color-mix(in srgb,var(--good) 11%,var(--sheet));border-radius:999px;padding:5px 9px 5px 7px}
+#app .qz-sc .qi,#app .qz-sc svg{width:13px;height:13px;display:inline-flex}
+#app .qz-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;background:var(--dz-t);border:1px solid var(--dz-al);border-radius:18px;box-shadow:inset 5px 0 0 var(--accent);padding:16px 18px 18px 22px;min-height:150px}
+#app .qz-ask{font:600 12.5px/1.2 system-ui,sans-serif;color:var(--accent);background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:5px 11px}
+#app .qz-main{margin-top:6px;display:flex;flex-direction:column;align-items:center;gap:2px}
+#app .qz-w{font:700 40px/1.25 var(--display);color:var(--ink);word-break:keep-all}
+#app .qz-w.ko{font-family:var(--ko)}
+#app .qz-w.qz-m{font-size:26px;line-height:1.35;font-weight:700}
+#app .qz-r{font-size:15px;color:var(--muted)}
+#app .qz-s{font-size:23px;line-height:1.6;color:var(--ink);word-break:keep-all}
+#app .qz-s .blank{display:inline-block;min-width:64px;margin:0 4px;padding:0 10px;border-radius:9px;border:2px dashed var(--accent);color:var(--accent);font-weight:700;line-height:1.35}
+#app .qz-s .blank.fill{border-style:solid;border-color:var(--good);background:color-mix(in srgb,var(--good) 13%,var(--sheet));color:var(--good)}
+#app .qz-spk .spk{width:46px;height:46px;border-radius:50%}
+#app .qz-play{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:104px;height:104px;border-radius:50%;background:var(--accent);color:var(--sheet);border:0;font:700 13px/1 system-ui,sans-serif;box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 16%,transparent);cursor:pointer}
+#app .qz-play .ico,#app .qz-play svg{width:34px;height:34px;display:inline-flex}
+#app .qz-play.now{background:var(--now-bar)}
+#app .k-listen{min-height:190px}
+#app .qz-opts{display:grid!important;grid-template-columns:1fr!important;gap:9px!important}
+#app .qz2 .opt{position:relative;display:flex!important;align-items:center;gap:12px;min-height:56px;width:100%;padding:10px 14px 10px 10px!important;border-radius:14px!important;border:1.5px solid var(--line)!important;background:var(--sheet)!important;color:var(--ink)!important;font-size:16.5px;font-weight:500;text-align:left;transition:border-color .15s,background .15s;box-shadow:none!important;cursor:pointer}
+#app .qz2 .opt.ko{font-size:19px}
+#app .qz2 .opt .on{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--dz-t2);border:1px solid var(--dz-al);font:700 13px/1 var(--display);color:var(--accent)}
+#app .qz2 .opt .ot{flex:1;min-width:0}
+#app .qz2 .opt .oi{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:var(--sheet)}
+#app .qz2 .opt .oi svg{width:16px;height:16px}
+#app .qz2 .opt:hover:not(:disabled){border-color:var(--accent)!important;background:var(--dz-t2)!important}
+#app .qz2 .opt:hover:not(:disabled) .on{background:var(--accent);color:var(--sheet);border-color:var(--accent)}
+#app .qz2 .opt.right{border-color:var(--good)!important;background:color-mix(in srgb,var(--good) 12%,var(--sheet))!important;font-weight:700;opacity:1}
+#app .qz2 .opt.right .on,#app .qz2 .opt.right .oi{background:var(--good);border-color:var(--good);color:var(--sheet)}
+#app .qz2 .opt.wrong{border-color:var(--bad)!important;background:color-mix(in srgb,var(--bad) 10%,var(--sheet))!important;opacity:1}
+#app .qz2 .opt.wrong .on,#app .qz2 .opt.wrong .oi{background:var(--bad);border-color:var(--bad);color:var(--sheet)}
+#app .qz2 .opt.wrong .ot{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--bad) 60%,transparent)}
+#app .qz2 .opt.dim{opacity:.5}
+#app .qz-fb{display:grid;grid-template-columns:1fr;gap:9px;border-radius:16px;padding:12px 14px 14px;border:1px solid;animation:dzin .25s ease-out}
+@keyframes dzin{from{opacity:0;transform:translateY(6px)}}
+#app .qz-fb.ok{background:color-mix(in srgb,var(--good) 9%,var(--sheet));border-color:color-mix(in srgb,var(--good) 40%,var(--line))}
+#app .qz-fb.no{background:color-mix(in srgb,var(--bad) 7%,var(--sheet));border-color:color-mix(in srgb,var(--bad) 35%,var(--line))}
+#app .qz-st{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#app .qz-ic{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;color:var(--sheet)}
+#app .qz-fb.ok .qz-ic{background:var(--good)}#app .qz-fb.no .qz-ic{background:var(--bad)}
+#app .qz-ic svg{width:15px;height:15px}
+#app .qz-st>b{font-size:16px}#app .qz-fb.ok .qz-st>b{color:var(--good)}#app .qz-fb.no .qz-st>b{color:var(--bad)}
+#app .qz-wd{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:8px 12px 8px 8px}
+#app .qz-wd .spk{width:36px;height:36px;border-radius:50%;flex:none}
+#app .qz-wd .qk{font-size:22px;font-weight:700;color:var(--accent)}
+#app .qz-wd .r{font-size:14px;color:var(--muted)}#app .qz-wd .m{font-size:15.5px;font-weight:700;color:var(--ink)}
+#app .qz-wd.now{border-color:var(--now-bar);background:var(--now)}
+#app .qz-ex{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:0 4px;font-size:14px}
+#app .qz-ex .qe{font-size:17px;color:var(--ink)}#app .qz-ex .qm{color:var(--muted);flex-basis:100%;padding-left:52px}
+#app .qz-ex.now .qe{color:var(--now-bar)}
+#app .qz-pill{font:600 11.5px/1 system-ui,sans-serif;color:var(--accent);border:1px solid var(--dz-al);background:var(--sheet);border-radius:999px;padding:4px 8px;transform:translateY(-2px)}
+#app .qz-next{justify-self:stretch;display:inline-flex!important;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px!important;font-size:16px!important}
+#app .qz-next kbd{display:none}
+#app .qz2 .rvkeep{justify-self:start;margin:0}
+#app .qwrong .qz-sh{display:flex;align-items:center;gap:8px;border-left:4px solid var(--accent);border-bottom:1px solid var(--line);padding:0 0 6px 10px;margin:0 0 10px;font-size:15px;font-weight:700;color:var(--accent)}
+#app .qwrong .qw{display:flex!important;align-items:center;gap:10px;background:var(--sheet)!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:inset 4px 0 0 var(--bad)!important;padding:8px 14px 8px 12px!important;margin-bottom:8px}
+#app .qwrong .qw .spk{width:36px;height:36px;border-radius:50%;flex:none}
+#app .qwrong .qw b{margin-left:auto}
+#app .qwrong .qw.now{background:var(--now)!important}
+@media (min-width:900px){
+ #app .qz2{gap:16px;max-width:980px}
+ #app .qz-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;align-items:stretch}
+ #app .qz-card{min-height:100%;padding:22px 24px 24px 28px}
+ #app .qz-w{font-size:46px}#app .qz-w.qz-m{font-size:30px}
+ #app .qz2 .opt{min-height:62px}
+ #app .qz-fb{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"st wd nx" "ex ex nx" "rv rv nx";align-items:center;column-gap:18px;padding:12px 14px 12px 18px}
+ #app .qz-st{grid-area:st}#app .qz-wd{grid-area:wd}#app .qz-ex{grid-area:ex}#app .qz-next{grid-area:nx;align-self:center;padding:0 22px!important}#app .qz2 .rvkeep{grid-area:rv}
+ #app .qz-next kbd{display:inline-block;font:600 11px/1 ui-monospace,monospace;background:color-mix(in srgb,var(--sheet) 22%,transparent);color:inherit;border:0;border-radius:5px;padding:3px 5px}
+ #app .qwrong{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;max-width:880px;margin-left:auto;margin-right:auto}#app .qwrong .qz-sh{grid-column:1/-1}
+}
+@media (max-width:899px){#app .qz-grid{display:flex;flex-direction:column;gap:12px}#app .qz-ex .qm{padding-left:0}}
+html.tab #app .qz-ask,html.tab #app .qz-type{font-size:16px}html.tab #app .qz2 .opt{font-size:20px}html.tab #app .qz2 .opt.ko{font-size:23px}html.tab #app .qz-r,html.tab #app .qz-wd .m{font-size:19px}html.tab #app .qz-s{font-size:28px}

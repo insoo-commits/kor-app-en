@@ -1,4 +1,4 @@
-/* core vol v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core vol v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Per-app values come from window.APPCFG (src/app-config.js, loaded first): APPCFG.vol.sub = the small second label.
    No app names, labels, keys or colours are written here (the slider colour is the app's own CSS). */
@@ -17,13 +17,17 @@
   /* v2 (RYU: no change on phones): newer iPhones read back the value they ignore, so detect iPhone/iPad by name too */
   try { var ua = navigator.userAgent || ""; if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) FIXED = true; } catch (e) {}
   var ctx = null, gain = null, routed = [], seen = [];
+  /* v1.1 (RYU 2026-11-30, same as SpeakWorld v1.11.3): on iPhone, Web Audio follows the ring/silent switch, so the clips routed through
+     the volume control (level below 100%) went silent while the switch was on. "playback" = sound like a music app. Playback itself is unchanged. */
+  function session(){ try { if (navigator.audioSession && navigator.audioSession.type !== "playback") navigator.audioSession.type = "playback"; } catch (e) {} }
+  session();
   function ensureCtx(){
     if (ctx) return ctx;
     try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null;
       ctx = new C(); gain = ctx.createGain(); gain.gain.value = V; gain.connect(ctx.destination); } catch (e) { ctx = null; }
     return ctx;
   }
-  function wake(){ try { if (ctx && ctx.state !== "running") ctx.resume(); } catch (e) {} }
+  function wake(){ session(); try { if (ctx && ctx.state !== "running") ctx.resume(); } catch (e) {} }
   function route(el){
     if (!FIXED || routed.indexOf(el) >= 0 || V >= 0.999) return;
     if (!ensureCtx()) return;
