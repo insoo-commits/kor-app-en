@@ -241,10 +241,10 @@ function phone(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_blossom_jey.jpg" alt="">
   <div class="top">${brand()}${langPill()}</div>
   <div class="copy">${heroCopy()}</div></div>
- ${video()}
  <div class="sec">${step(1, "s1", "s1n")}${langList()}</div>
  <div class="sec">${step(2, "s2")}${pass(false)}</div>
  <div class="sec"><div class="sh"><div><h2>${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2></div></div>${menus()}</div>
+ ${video()}${"" /* v1.39.3 (RYU 2026-11-30): the video sits after the menus, as on PC and iPad */}
  <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
   ${detectChip("phone")}<h2>${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.88em">${esc(x.itn)}</p>
   ${osTabs("phone")}${steps("phone")}${downloads("phone")}${addr()}</div>
