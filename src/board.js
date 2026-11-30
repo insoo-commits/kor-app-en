@@ -131,8 +131,8 @@ const CSS = `#jcboard{position:fixed;inset:0;z-index:1200;background:rgba(5,15,2
 #jcboard.dk .xbh{background:#0A2D52}
 #jcboard .xbt{flex:1;min-width:0}#jcboard .xbh h2{margin:0;font-size:1.3em;line-height:1.3;color:#fff}#jcboard .xbh h2 small{font-size:.62em;font-weight:500;opacity:.8;margin-left:6px;white-space:nowrap}
 #jcboard .xbh p{margin:5px 0 0;font-size:.86em;opacity:.85;line-height:1.45}
-#jcboard .xbi{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
-#jcboard .xbi svg{width:20px;height:20px}
+#jcboard .xbi{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;margin:0;min-height:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#jcboard .xbi svg{width:20px;height:20px;pointer-events:none}
 #jcboard .xbh .xbi:first-child{margin-left:-6px}
 #jcboard .xbs{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 14px 90px;overscroll-behavior:contain}
 #jcboard .xchips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
@@ -258,8 +258,7 @@ function onClick(ev){
   const f = t.closest("[data-f]"); if (f){ filt = f.dataset.f; draw(); return; }
   const c = t.closest("[data-c]"); if (c){ el.querySelectorAll("[data-c]").forEach(x => { const on = x === c; x.classList.toggle("on", on); x.setAttribute("aria-checked", on); }); return; }
   const b = t.closest("[data-b]"); if (!b || b.disabled) return; const a = b.dataset.b;
-  if (a === "close") close();
-  else if (a === "back"){ view = "list"; edit = null; draw(); }
+  if (a === "close" || a === "back") headAct(a);
   else if (a === "reload"){ posts = null; draw(); load(); }
   else if (a === "write"){ if (!URL0){ toast(E("bad")); return; } edit = null; view = "form"; draw(); }
   else if (a === "send") send();
@@ -277,10 +276,20 @@ function open(o){
   if (o.font) el.style.setProperty("--bf", o.font);
   el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", L.t);
   el.innerHTML = '<div class="xbp"></div>';
-  el.addEventListener("click", onClick);
+  el.addEventListener("click", onClick); TOUCH.forEach(([n, f, o]) => window.addEventListener(n, f, o));
   document.body.appendChild(el); window.addEventListener("keydown", onKey, true);
   view = "list"; edit = null; draw(); load();
 }
-function close(){ if (!el) return; el.remove(); el = null; window.removeEventListener("keydown", onKey, true); }
+function headAct(a){ if (a === "close") close(); else if (a === "back"){ view = "list"; edit = null; draw(); } }
+/* RYU 2026-11-30 "폰·패드에서 X가 안 먹힘": on touch screens the X (and ←) also answer the finger itself. The lift-off point is checked
+   against the button's box (8px slack), so it works even when the browser sends the tap somewhere else; the click that would follow is cancelled. */
+let tx = 0, ty = 0, tmv = true;
+function onTS(ev){ const t = ev.touches[0]; tmv = ev.touches.length !== 1; if (t){ tx = t.clientX; ty = t.clientY; } }
+function onTM(ev){ const t = ev.touches[0]; if (t && (Math.abs(t.clientX - tx) > 10 || Math.abs(t.clientY - ty) > 10)) tmv = true; }
+function onTE(ev){ if (tmv || !el || el.querySelector(".xbq")) return; const t = ev.changedTouches[0]; if (!t) return;
+  for (const b of el.querySelectorAll(".xbh [data-b]")){ const r = b.getBoundingClientRect();
+    if (r.width && t.clientX >= r.left - 8 && t.clientX <= r.right + 8 && t.clientY >= r.top - 8 && t.clientY <= r.bottom + 8){ if (ev.cancelable) ev.preventDefault(); tmv = true; headAct(b.dataset.b); return; } } }
+const TOUCH = [["touchstart", onTS, {passive: true, capture: true}], ["touchmove", onTM, {passive: true, capture: true}], ["touchend", onTE, {passive: false, capture: true}]];
+function close(){ if (!el) return; el.remove(); el = null; window.removeEventListener("keydown", onKey, true); TOUCH.forEach(([n, f, o]) => window.removeEventListener(n, f, o)); }
 window.JC_BOARD = {open, close, isOpen: () => !!el};
 })();
