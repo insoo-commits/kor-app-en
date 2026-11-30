@@ -1087,6 +1087,8 @@ const AP = makeAudioPack({db: "koen-audio"});   // clips come in one pack per le
 /* playback = core play (src/core/play.js, 2026-11-28); this app keeps the audio pack (AP) and flipCard */
 const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a)});
 const {P, markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem, playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause} = PL;
+/* pair box: data-say only for the moment playSingle reads it, so the pairs never join 묶음 재생 */
+const pairPlay = ev => { const el = ev.currentTarget; el.dataset.say = el.dataset.ps; playSingle(el); delete el.dataset.say; };
 const spk = () => h("button", {class: "spk", type: "button", "aria-label": "Listen", onclick: ev => { const el = ev.currentTarget.closest("[data-say]"); if (el) playSingle(el); }}, ico("spk"));
 
 /* ---------- chrome ---------- */
@@ -1310,8 +1312,8 @@ function renderLearn(b){
     ...(b.type === "표현" ? [sec("f", (b.f || []).map(wordBox)), sec("w", (b.w || []).map(wordBox))] : [sec("w", (b.w || []).map(wordBox)), sec("f", (b.f || []).map(wordBox))]),
     sec("c", (b.c || []).length ? h("div", {class: "rows grid2 cg"}, b.c.map(c => cline(c[1], c[2], c[3], "", null, c[4], c[4] ? null : c[0]))) : null),
     sec("e", (b.e || []).length ? h("div", {class: "rows grid2 cg"}, b.e.map(e => cline(e[0], e[1], e[2], "", null, e[3]))) : null),
-    /* pairs (SpeakWorld 짝 문장 비교 look, RYU 2026-11-30): each side a box, Korean bold, its meaning grey under it; display only, not added to lesson playback */
-    sec("pr", (b.pr || []).length ? h("div", {class: "pairs pc"}, b.pr.map(p => h("div", {class: "pair"}, p.flatMap((x, j) => { const m = /^(.*[가-힣)]\S*)\s+([^가-힣]+)$/.exec(x), c = h("div", {class: "pv"}, h("div", {class: "k ko"}, m ? m[1] : x), m ? h("div", {class: "m"}, m[2].trim()) : null); return j ? [h("i", {class: "vs", "aria-hidden": "true"}, "↔"), c] : [c]; })))) : null),
+    /* pairs (SpeakWorld 짝 문장 비교 look, RYU 2026-11-30): each side a box, Korean bold, its meaning grey under it; a tap plays that side on its own (RYU 2026-11-30); kept out of 묶음 재생 (no data-say), so lesson playback is unchanged */
+    sec("pr", (b.pr || []).length ? h("div", {class: "pairs pc"}, b.pr.map(p => h("div", {class: "pair"}, p.flatMap((x, j) => { const m = /^(.*[가-힣)]\S*)\s+([^가-힣]+)$/.exec(x), ko = m ? m[1] : x, c = h("div", {class: "pv", "data-ps": ko, onclick: pairPlay}, h("button", {class: "spk", type: "button", "aria-label": "Listen"}, ico("spk")), h("div", {class: "pt"}, h("div", {class: "k ko"}, ko), m ? h("div", {class: "m"}, m[2].trim()) : null)); return j ? [h("i", {class: "vs", "aria-hidden": "true"}, "↔"), c] : [c]; })))) : null),
     lis ? null : dlSec,
     sec("sm", b.sm && b.sm.length ? h("div", {class: "tip"}, note(b.sm)) : null),
     sec("qz", (b.qz || []).map((q, n) => { const a = h("div", {class: "a", hidden: true}, q[1]);
