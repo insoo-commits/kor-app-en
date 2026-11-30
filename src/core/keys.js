@@ -1,8 +1,8 @@
-/* core keys v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
+/* core keys v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
    player works differently). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    PC keyboard (same keys in all apps, RYU 2026-11-26/27):
    Space pause / resume (idle: 묶음 재생) · C 연속 재생 · G 묶음 재생 (again = stop) · Esc stop · ← → previous / next line
-   , . (< >) previous / next lesson · Enter this line without end (∞) · K meaning voice on / off · 1-5 횟수 · - = 속도
+   , . (< >) previous / next lesson · K meaning voice on / off · 1-5 횟수 · - = 속도
    S W E 예문 · 단어 · 퀴즈 · ? list of keys. Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
    Needs in the page: #controls, #ctlrep, #m-learn, #m-cards, #m-quiz, #repSel, #rateSel.
    The app gives what only it knows, once:  KBD.init({busy, playing, stop, voice, lesson(d), play(chain), pause, hold, skip(d)}).
@@ -42,7 +42,7 @@
       if (A.playing()){ e.preventDefault(); A.pause(); return; }
       if (rep && tn !== "BUTTON" && tn !== "A"){ e.preventDefault(); A.play(false); } return; }
     if (!A.playing()) return;
-    if (e.key === "Enter"){ e.preventDefault(); A.hold(); return; }
+    /* v1.2 (RYU 2026-11-30): Enter (this line without end) removed; 횟수 ∞ does it */
     if (e.key === "ArrowRight" || e.key === "ArrowLeft"){ e.preventDefault(); A.skip(e.key === "ArrowRight" ? 1 : -1); }
   });
   window.KBD = {init: function(a){ A = a; }, help: help};
