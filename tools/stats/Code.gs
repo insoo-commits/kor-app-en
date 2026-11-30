@@ -15,6 +15,9 @@
  *   The language is the code column of "open" (app v1.31.20+). Each event goes to the language of the device's latest "open" before it
  *   (events before its first such "open": that first language). Devices that never sent a language are only in the all-languages numbers.
  *   The "Explanation language" chart and allDevices always cover every learner.
+ * Sheet "제안" (v1.39, RYU 2026-11-30): the public 제안·신청하기 board on the intro page (one row per post), same as SpeakWorld.
+ *   번호 | 올린 때 | 종류 | 제목 | 내용 | 별명 | 운영자 답변 | 숨김 | 고친 때 | 설명 언어 | 앱 버전 | 기기 id | 비밀번호(암호)
+ *   RYU: write an answer in "운영자 답변" and it shows under the post; tick "숨김" and the post disappears from the app.
  * After changing this file: Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy (the URL stays the same).
  */
 var EVENTS = 'events', SUMMARY = 'summary';
@@ -24,6 +27,8 @@ var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'lo'];   // explanation l
 var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language'];
 
 function doPost(e) {
+  var bd0 = null; try { bd0 = JSON.parse(e.postData.contents).board; } catch (err) {}
+  if (bd0) { try { return json_(board_(bd0)); } catch (err) { return json_({ok: false, err: 'bad'}); } }   // 제안 board: its own lock
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
@@ -55,6 +60,7 @@ function doPost(e) {
 
 /** GET ?stats=1: totals only (no device ids, no single scores) for the app's public 학습 통계 page. Cached 10 minutes. */
 function doGet(e) {
+  if (e && e.parameter && e.parameter.board) return json_(boardList_());
   if (!e || !e.parameter || !e.parameter.stats) return ContentService.createTextOutput('JeyCampus stats endpoint is working.');
   var el = LANGS.indexOf(e.parameter.el) >= 0 ? e.parameter.el : '';
   var cache = CacheService.getScriptCache(), key = 'stats' + (el ? ':' + el : ''), hit = cache.get(key);
@@ -163,4 +169,119 @@ function clean_(v, max) {  // plain short text; a leading = + - @ would make a f
 function num_(v) {
   if (typeof v === 'number' && isFinite(v)) return v;
   return clean_(v, 12);
+}
+
+/* ===== 제안·신청하기 board (JeyCampus v1.39, RYU 2026-11-30; same as SpeakWorld v1.4.0) =====
+   GET ?board=1 -> {ok, posts:[{id, t, ed, cat, ti, bd, nk, ans, tl}]} (newest first, hidden rows left out; cached 2 minutes)
+   POST {board:{op:'add'|'edit'|'del'|'check', id, cat, ti, bd, nk, pw, dev, tl, v, hp}} -> {ok:true, id} or {ok:false, err}
+   err: pw (wrong password), lock (too many wrong passwords), wait (one post a minute), busy (too many posts right now),
+        spam (links or the hidden field), short, gone (no such post), bad */
+var BOARD = '제안', BCACHE = 'board';
+var BHEAD = ['번호', '올린 때', '종류', '제목', '내용', '별명', '운영자 답변', '숨김', '고친 때', '설명 언어', '앱 버전', '기기 id', '비밀번호(암호)'];
+/* RYU 2026-11-30: a new post sends a mail to this address (empty = no mail). The address is not kept in this public repo:
+   RYU's own copy of this file has it filled in. MailApp asks for permission once when the new version is deployed. */
+var NOTIFY = '';
+var BCATS = {lang: '언어 신청', idea: '기능 제안', bug: '오류 신고', etc: '기타'};
+
+function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+function boardSheet_() {
+  var sh = sheet_(BOARD);
+  if (sh.getLastRow() === 0) {
+    sh.getRange(1, 1, 1, BHEAD.length).setValues([BHEAD]).setFontWeight('bold');
+    sh.setFrozenRows(1);
+    sh.setColumnWidth(4, 200); sh.setColumnWidth(5, 360); sh.setColumnWidth(7, 260);
+  }
+  return sh;
+}
+function plain_(v, max) { return clean_(String(v == null ? '' : v).replace(/\r\n?/g, '\n').replace(/[\u0000-\u0009\u000B-\u001F]/g, '').trim(), max); }
+function hash_(salt, pw) {
+  var h = salt + '|' + pw;
+  for (var i = 0; i < 300; i++) {
+    h = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, h, Utilities.Charset.UTF_8)
+      .map(function (b) { return ('0' + (b & 255).toString(16)).slice(-2); }).join('');
+  }
+  return h;
+}
+function pwOk_(stored, pw) { var p = String(stored || '').split(':'); return p.length === 2 && hash_(p[0], pw) === p[1]; }
+function catName_(c) { return BCATS[c] || BCATS.etc; }
+function catKey_(name) { for (var k in BCATS) if (BCATS[k] === name) return k; return 'etc'; }
+
+function boardList_() {
+  var cache = CacheService.getScriptCache(), hit = cache.get(BCACHE);
+  if (hit) return JSON.parse(hit);
+  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(BOARD), posts = [];
+  if (sh && sh.getLastRow() > 1) {
+    var rows = sh.getRange(2, 1, sh.getLastRow() - 1, 11).getValues();
+    rows.forEach(function (r) {
+      if (!r[0] || r[7] === true || String(r[7]).toUpperCase() === 'TRUE') return;
+      var t = r[1] instanceof Date ? r[1].getTime() : 0, ed = r[8] instanceof Date ? r[8].getTime() : 0;
+      posts.push({id: String(r[0]), t: t, ed: ed, cat: catKey_(String(r[2])), ti: String(r[3]).replace(/^'/, ''), bd: String(r[4]).replace(/^'/, ''),
+        nk: String(r[5]).replace(/^'/, ''), ans: String(r[6] || ''), tl: String(r[9] || '')});
+    });
+  }
+  posts.sort(function (a, b) { return b.t - a.t; });
+  var out = {ok: true, posts: posts.slice(0, 300)}, s = JSON.stringify(out);
+  if (s.length < 95000) cache.put(BCACHE, s, 120);
+  return out;
+}
+
+function board_(b) {
+  var op = b.op, cache = CacheService.getScriptCache();
+  if (b.hp) return {ok: false, err: 'spam'};                       // the hidden field only robots fill in
+  var pw = String(b.pw || '');
+  if (pw.length < 4 || pw.length > 40) return {ok: false, err: 'pw'};
+  var ti = plain_(b.ti, 60), bd = plain_(b.bd, 1000), nk = plain_(b.nk, 16), cat = catName_(b.cat), dev = plain_(b.dev, 40);
+  if (op === 'add' || op === 'edit') {
+    if (ti.replace(/^'/, '').length < 2 || bd.replace(/^'/, '').length < 2) return {ok: false, err: 'short'};
+    if (((ti + ' ' + bd).match(/https?:\/\/|www\.|\.(com|net|org|xyz|ru|top|info)\b/gi) || []).length > 2) return {ok: false, err: 'spam'};
+  }
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    var sh = boardSheet_();
+    if (op === 'add') {
+      if (dev && cache.get('bw:' + dev)) return {ok: false, err: 'wait'};
+      var n = +(cache.get('bn') || 0);
+      if (n >= 30) return {ok: false, err: 'busy'};                  // at most 30 new posts in 10 minutes for everyone together
+      cache.put('bn', String(n + 1), 600);
+      var id = Utilities.getUuid().replace(/-/g, '').slice(0, 10), salt = Utilities.getUuid().replace(/-/g, '').slice(0, 16);
+      sh.appendRow([id, new Date(), cat, ti, bd, nk, '', false, '', plain_(b.tl, 6), plain_(b.v, 30), dev, salt + ':' + hash_(salt, pw)]);
+      sh.getRange(sh.getLastRow(), 8).insertCheckboxes();
+      if (dev) cache.put('bw:' + dev, '1', 60);
+      cache.remove(BCACHE);
+      notify_(cat, ti, bd, nk, plain_(b.tl, 6));
+      return {ok: true, id: id};
+    }
+    if (op !== 'edit' && op !== 'del' && op !== 'check') return {ok: false, err: 'bad'};
+    var want = String(b.id || ''), last = sh.getLastRow(), row = 0;
+    if (!want || last < 2) return {ok: false, err: 'gone'};
+    var ids = sh.getRange(2, 1, last - 1, 1).getValues();
+    for (var i = 0; i < ids.length; i++) if (String(ids[i][0]) === want) { row = i + 2; break; }
+    if (!row) return {ok: false, err: 'gone'};
+    var tries = +(cache.get('bt:' + want) || 0);
+    if (tries >= 5) return {ok: false, err: 'lock'};                 // 5 wrong passwords: that post is locked for 15 minutes
+    if (!pwOk_(sh.getRange(row, 13).getValue(), pw)) { cache.put('bt:' + want, String(tries + 1), 900); return {ok: false, err: 'pw'}; }
+    if (op === 'check') return {ok: true, id: want};
+    if (op === 'del') sh.deleteRow(row);
+    else { sh.getRange(row, 3, 1, 4).setValues([[cat, ti, bd, nk]]); sh.getRange(row, 9).setValue(new Date()); }
+    cache.remove(BCACHE);
+    return {ok: true, id: want};
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function notify_(cat, ti, bd, nk, tl) {
+  if (!NOTIFY) return;
+  var un = function (v) { return String(v).replace(/^'/, ''); };
+  try {
+    MailApp.sendEmail(NOTIFY, '[JeyCampus 제안] ' + cat + ' · ' + un(ti),
+      '새 글이 올라왔어요.\n\n종류: ' + cat + '\n제목: ' + un(ti) + '\n별명: ' + (un(nk) || '익명') + (tl ? '\n설명 언어: ' + tl : '') + '\n\n' + un(bd) +
+      '\n\n답변하거나 숨기려면 시트의 "제안" 탭을 열어 주세요:\n' + SpreadsheetApp.getActiveSpreadsheet().getUrl());
+  } catch (err) {}   // a mail problem never stops the post
+}
+
+/** RYU's own edits in the sheet (an answer, 숨김) show in the app at once instead of after the 2-minute cache. */
+function onEdit(e) {
+  try { if (e && e.range && e.range.getSheet().getName() === BOARD) CacheService.getScriptCache().remove(BCACHE); } catch (err) {}
 }
