@@ -388,3 +388,21 @@ html.introon{overflow:hidden}
 #intro .hero .sbtn .vp svg{width:17px;height:17px}
 #intro .hero .sbtn small{display:block;font-weight:400;opacity:.8;font-size:.78em;font-family:var(--ko)}
 #intro .hero .sbtn:hover{background:rgba(0,0,0,.42)}
+
+/* v1.42.2 (RYU 2026-11-30, = SpeakWorld v1.13.1): PC hero lines up. Left: hello, title, lead, stats, board button, language card, start buttons.
+   Right: the pass runs from the title line to the bottom of the start buttons, so both columns share a top and a bottom edge; Jey stands above the pass.
+   The language card takes any spare height; its list gets tighter rows from 15 languages and scrolls past its cap. */
+#intro.D .hgrid{grid-template-columns:minmax(0,1fr) 430px;grid-template-rows:auto auto auto auto auto 1fr auto;column-gap:64px;row-gap:16px;align-items:stretch}
+#intro.D .hgrid>.copy,#intro.D .hgrid>.passwrap{display:contents}
+#intro.D .hgrid>.copy>*{grid-column:1;min-width:0;margin-top:0;margin-bottom:0}
+#intro.D .hgrid>.copy>.hello,#intro.D .hgrid>.copy>.sbtn{justify-self:start}
+#intro.D .hgrid>.copy>.lead{max-width:600px}
+#intro.D .hgrid>.copy>.stats{max-width:520px;width:100%}
+#intro.D .hgrid>.copy>.lcard{align-self:stretch;display:flex;flex-direction:column;gap:12px;max-width:600px}
+#intro.D .hgrid>.copy>.cta{max-width:600px}
+#intro.D .lcard .langs{flex:1 1 auto;max-height:330px;overflow:auto;align-content:start;display:grid}
+#intro.D .lcard .langs.dense{gap:5px;max-height:250px}
+#intro.D .lcard .langs.dense .lopt{min-height:36px;padding-block:2px}
+#intro.D .hgrid>.passwrap>.pass{grid-column:2;grid-row:2/8;display:flex;flex-direction:column;align-self:stretch;z-index:1}
+#intro.D .pass>.passbody{flex:1 1 auto;align-content:space-evenly}
+#intro.D .hgrid>.passwrap>.jeyp{position:relative;grid-column:2;grid-row:1/2;justify-self:end;align-self:end;left:auto;right:26px;top:auto;bottom:-30px;width:72px;margin:-140px 0 0;z-index:0}
