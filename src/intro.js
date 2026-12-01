@@ -159,7 +159,7 @@ function heroCopy(){ const x = t(); return `
   <div class="hello"><span class="star"></span>${esc(x.hello)}</div>
   <h1>${esc(x.h1)}</h1>
   <p class="lead">${esc(x.lead)}</p>
-  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
+  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
   ${boardBtn()}`; }
 /* 제안·신청하기 (v1.39, RYU 2026-11-30, from SpeakWorld v1.4.0): a public board (src/board.js → /board.js, loaded on the first tap;
    posts in the JeyCampus stats sheet, tab 제안) */
@@ -172,16 +172,17 @@ function boardOpen(){ stopSample(); const go = () => window.JC_BOARD && window.J
   if (window.JC_BOARD){ go(); return; } if (boardLoading) return; boardLoading = true;
   const sc = document.createElement("script"); sc.src = "board.js?v=" + ((/v[\d.]+/.exec(JC.ver) || ["v0"])[0].slice(1)); sc.onload = () => { boardLoading = false; go(); };
   sc.onerror = () => { boardLoading = false; sc.remove(); toast(BRD_NET[lang] || BRD_NET.en); }; document.body.appendChild(sc); }
+/* v1.55.0 (RYU 2026-12-01, 개선안 1-2): no number yet (first visit, stats server out of reach) = the Learners box is hidden, not "–" */
 /* v1.31.31 (RYU 2026-11-28): "Menus" out, "Learners" last = devices counted by the anonymous stats (same number as 도움말 > 사용 통계),
    from the saved copy at once, then refreshed once per visit */
 /* v1.37.5 (RYU 2026-11-30): only the learners of the explanation language picked here (Code.gs ?stats=1&el=en), like SpeakWorld;
    each language is saved under kolearn-en-statspage-<code> and asked for once per visit */
 const LRN = {}, LRNF = {};
 const lkey = l => "kolearn-en-statspage-" + l;
-function learners(){ const l = lang; if (LRN[l] == null){ try { const d = JSON.parse(localStorage.getItem(lkey(l)) || "null"); if (d && d.totals && d.totals.devices) LRN[l] = +d.totals.devices; } catch (e) {} getLearners(l); } return LRN[l] ? fmt(LRN[l]) : "–"; }
+function learners(){ const l = lang; if (LRN[l] == null){ try { const d = JSON.parse(localStorage.getItem(lkey(l)) || "null"); if (d && d.totals && d.totals.devices) LRN[l] = +d.totals.devices; } catch (e) {} getLearners(l); } return LRN[l] ? fmt(LRN[l]) : ""; }
 function getLearners(l){ if (LRNF[l]) return; LRNF[l] = true; try { if (typeof STATS_URL === "undefined" || !STATS_URL || !navigator.onLine) return;
   fetch(STATS_URL + "?stats=1&el=" + l, {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals || d.el !== l) return; try { localStorage.setItem(lkey(l), JSON.stringify(d)); } catch (e) {}
-    LRN[l] = +d.totals.devices || 0; if (lang === l) document.querySelectorAll("#intro [data-learners]").forEach(b => { b.textContent = LRN[l] ? fmt(LRN[l]) : "–"; }); }).catch(() => {}); } catch (e) {} }
+    LRN[l] = +d.totals.devices || 0; if (lang === l) document.querySelectorAll("#intro [data-learners]").forEach(b => { b.textContent = LRN[l] ? fmt(LRN[l]) : ""; b.parentNode.hidden = !LRN[l]; }); }).catch(() => {}); } catch (e) {} }
 function brand(){ return `<div class="brand"><img src="icon-192.png" alt=""><div><b>JeyCampus</b><span>Korean for JJ Campus Life</span></div></div>`; }
 function step(n, k, note){ const x = t(); return `<div class="sh"><span class="n">${n}</span><div><h2>${esc(x[k])} <span class="kosub">${KO[k]}</span></h2>${note ? `<p>${esc(x[note])}</p>` : ""}</div></div>`; }
 const dis = ok => ok ? "" : " disabled";
@@ -309,7 +310,7 @@ function open(){
   stopVideos();
   box = document.createElement("div"); box.id = "intro"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "JeyCampus");
   document.body.appendChild(box); document.documentElement.classList.add("introon");
-  render();
+  render(); document.documentElement.classList.remove("introwait");   // v1.55.0: the intro is drawn, the page can show (see build.js)
   try { sessionStorage.setItem("jc-intro", "open"); } catch (e) {}   // a refresh keeps the intro (RYU 2026-11-27)
 }
 function close(){
@@ -318,7 +319,7 @@ function close(){
   if (!S.lang){ S.lang = lang; JC.save(); }
   if (lang !== JC.LG){ S.lang = lang; JC.save(); if (window.JC_WAIT) window.JC_WAIT(lang); setTimeout(() => location.reload(), 120); return; }   // v1.46: the wait screen (src/wait.js) first   // the app loads a language's texts at start
   if (box && window.JC_WAITSHOW) JC_WAITSHOW(lang);   // v1.46.2 (RYU): the wait screen also on the way into the lessons
-  if (box){ box.remove(); box = null; } document.documentElement.classList.remove("introon");
+  if (box){ box.remove(); box = null; } document.documentElement.classList.remove("introon", "introwait");
 }
 let rT = 0;
 window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); }, 150); });

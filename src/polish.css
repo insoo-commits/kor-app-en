@@ -94,3 +94,29 @@ html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!impor
  #app header.top img.jeyhd{right:40px!important}
  #app .top .brand{max-width:calc(100% - 96px)}
 }
+
+/* v1.55.0 (RYU 2026-12-01, 개선안 1-3·1-4): the note at the top (new version / no internet / sound not downloaded), from app.js note() */
+#jcnote{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:9000;display:flex;align-items:center;gap:10px;
+ width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;padding:8px 8px 8px 16px;border-radius:999px;background:var(--accent,#005595);color:#fff;
+ font-size:15px;line-height:1.35;box-shadow:0 8px 24px rgba(0,25,60,.28);animation:jcnote .25s ease-out}
+#jcnote[hidden]{display:none}
+#jcnote .t{flex:1 1 auto}
+#jcnote button{font:inherit;border:0;cursor:pointer;flex:none}
+#jcnote .go{background:#fff;color:var(--accent,#005595);font-weight:700;padding:6px 14px;border-radius:999px}
+#jcnote .x{background:transparent;color:#fff;opacity:.8;width:32px;height:32px;border-radius:50%;padding:0}
+#jcnote .x:hover{opacity:1;background:rgba(255,255,255,.15)}
+@media (max-width:600px){#jcnote{border-radius:16px;font-size:14px;padding:8px 6px 8px 14px}}
+@keyframes jcnote{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}
+@media (prefers-reduced-motion:reduce){#jcnote{animation:none}}
+#app .empty .retry{font:inherit;padding:10px 22px;border-radius:999px;border:0;background:var(--accent,#005595);color:#fff;cursor:pointer}
+
+/* v1.55.0 (RYU 2026-12-01, 개선안 1-5): iPad portrait (641–899px): the 11 menu tabs were 40–100px too wide, so 도움말 was cut off at the right
+   (page menu and the bar that stays at the top). Narrower side padding so all of them fit in one row. */
+@media (min-width:641px) and (max-width:899px){
+ html body :is(#app .menubox.tabbed #groups,#app .stick #stickG){padding-left:8px!important;padding-right:8px!important}
+ html body :is(#app .menubox.tabbed #groups,#app .stick #stickG) .group{padding-left:3px!important;padding-right:3px!important;letter-spacing:-.02em}
+}
+
+/* v1.55.0 (RYU 2026-12-01): a refresh on the intro no longer flashes the lesson screen first (html.introwait, set in index.html's head) */
+html.introwait #app{visibility:hidden}
+html.introwait,html.introwait body{background:#0A2D52!important}
