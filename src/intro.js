@@ -368,7 +368,11 @@ document.addEventListener("click", ev => {
   if (lmenu && (!b || !b.closest(".lpwrap"))){ lmenu = false; render(); if (!b) return; }
   if (!b || b.disabled) return;
   if (b.dataset.act === "lmenu"){ lmenu = !lmenu; render(); return; }
-  if (b.dataset.lang){ stopSample(); lmenu = false; lang = b.dataset.lang; S.lang = lang; JC.save(); setC(lang); render(); return; }
+  if (b.dataset.lang){ stopSample(); lmenu = false; lang = b.dataset.lang; S.lang = lang; JC.save();
+    /* v1.46.1 (RYU 2026-12-01: "약 3초가 안 들어갔다"): another language restarts at once behind the wait screen (src/wait.js), as SpeakWorld;
+       the intro opens again in that language (jc-intro stays "open") */
+    if (lang !== JC.LG && window.JC_WAIT){ JC_WAIT(lang); setTimeout(() => location.reload(), 120); return; }
+    setC(lang); render(); return; }
   if (b.dataset.rep){ setRep(b.dataset.rep); render(); return; }
   if (b.dataset.theme){ S.theme = b.dataset.theme; JC.save(); JC.applyPrefs(); render(); return; }
   if (b.dataset.fz){ S.fz = +b.dataset.fz; JC.save(); JC.applyPrefs(); render(); return; }
