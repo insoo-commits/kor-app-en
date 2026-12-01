@@ -23,7 +23,21 @@ window.JC_WAIT=function(L){try{sessionStorage.setItem("jc-wait",String(Date.now(
 window.JC_WAITSHOW=function(L){try{var d=build(NM[L]?L:"en");document.body.appendChild(d);setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},MIN)}catch(e){}};
 /* after the restart: the same screen until the app's first render has taken the #boot pill away and MIN has passed */
 var t=0;try{t=+sessionStorage.getItem("jc-wait")||0;sessionStorage.removeItem("jc-wait")}catch(e){}
-if(!t||Date.now()-t>15000)return;
+if(!t||Date.now()-t>15000){launch();return;}
+/* v1.60.0 (RYU 2026-12-02, 개선안 2-6): opening the home-screen app on iPhone / iPad shows a picture of this screen
+   (img/splash, made by tools/splash.js, light or dark by the device). The page takes it over with the same screen and keeps it
+   1.2 s more, then it fades, so a fast start is not a blink. Only the first page of a home-screen start
+   (not a reload, not a browser tab, not the language-change restart above). */
+function launch(){
+  var sa=false;try{sa=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches}catch(e){}
+  try{if(!sa||sessionStorage.getItem("jc-launch"))return;sessionStorage.setItem("jc-launch","1")}catch(e){return}
+  var dk=false;try{dk=matchMedia("(prefers-color-scheme: dark)").matches}catch(e){}
+  var d=document.createElement("div");d.className="jw jl"+(dk?" dk":"");d.id="jlaunch";d.style.setProperty("--wc","#005595");d.style.zIndex="2147483646";
+  d.innerHTML='<div class="jw-mark" aria-hidden="true">한</div><div class="jw-c"><div class="jw-hi"><span class="jw-bub">안녕하세요!</span><img src="img/jey/jey.webp" alt="" width="80" height="112"></div>'+
+    '<div class="jw-nm"><b>JeyCampus</b></div><div class="jw-msg">Korean for JJ Campus Life · 캠퍼스라이프 한국어</div></div>';
+  document.body.appendChild(d);
+  setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},1200);
+}
 var L=st().lang||"en";if(!NM[L])L="en";
 var d=build(L),R=document.documentElement;d.id="jwait";document.body.appendChild(d);R.classList.add("jwait");
 var end=function(){clearInterval(iv);R.classList.remove("jwait");d.classList.add("out");setTimeout(function(){d.remove()},400)};

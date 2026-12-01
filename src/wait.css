@@ -26,3 +26,6 @@ html.jwait #boot{visibility:hidden}
 @keyframes jwbar{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
 @media (prefers-reduced-motion:reduce){.jw *{animation:none!important}}
 .jw.out{opacity:0;transition:opacity .35s}
+
+/* v1.60.0: the home-screen start screen (#jlaunch) = the picture in img/splash, so nothing moves */
+.jw.jl *{animation:none!important}
