@@ -86,3 +86,11 @@ html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!impor
  #app header.top img.jeyhd{right:33px!important;max-height:64px!important;top:8px}
  #app .top .brand{max-width:calc(100% - 88px)}
 }
+/* v1.52.0 RYU 2026-12-01: badge = the chosen country's flag crossed with the Korean flag on a white disc, a little bigger so both flags read */
+#app .top .hflag{background:#fff;width:82px;height:82px;top:16px;right:22px}
+#app .top .hflag::after{background:radial-gradient(circle at 32% 22%,rgba(255,255,255,.35),rgba(255,255,255,0) 40%),radial-gradient(circle at 50% 50%,transparent 66%,rgba(0,0,0,.10) 100%)}
+@media (max-width:600px){
+ #app .top .hflag{top:7px;right:5px;width:38px;height:38px}
+ #app header.top img.jeyhd{right:40px!important}
+ #app .top .brand{max-width:calc(100% - 96px)}
+}
