@@ -316,6 +316,7 @@ function close(){
   try { sessionStorage.setItem("jc-intro", "closed"); } catch (e) {}   // a refresh keeps the main screen
   if (!S.lang){ S.lang = lang; JC.save(); }
   if (lang !== JC.LG){ S.lang = lang; JC.save(); if (window.JC_WAIT) window.JC_WAIT(lang); setTimeout(() => location.reload(), 120); return; }   // v1.46: the wait screen (src/wait.js) first   // the app loads a language's texts at start
+  if (box && window.JC_WAITSHOW) JC_WAITSHOW(lang);   // v1.46.2 (RYU): the wait screen also on the way into the lessons
   if (box){ box.remove(); box = null; } document.documentElement.classList.remove("introon");
 }
 let rT = 0;
