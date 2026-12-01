@@ -1,4 +1,4 @@
-/* core design v1.13 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.14 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -441,3 +441,5 @@ html.pre #app header.top .search{display:block!important;visibility:hidden}
 #app #controls #kbinfo label,#app #controls #bact .speak.all:not(.act){background:var(--sheet)!important}
 #app #view{border-top:0!important}
 @media (max-width:600px){#app #controls{margin:2px 8px 4px!important;padding:10px 8px!important;border-radius:12px!important}}
+/* 20. phone/iPad word examples match PC (RYU 2026-12-01, SpeakWorld v1.18.1): no "Example n" pill, speaker on the left of the sentence box */
+@media (max-width:899px){#app .word.wc .line.cl{grid-template-columns:auto minmax(0,1fr)!important}#app .word.wc .line.cl>.spk{grid-column:1!important;margin:2px 0 0!important}#app .word.wc .line.cl>.lm{grid-column:2!important}#app .word.wc .line.cl .lm>.role{display:none}}
