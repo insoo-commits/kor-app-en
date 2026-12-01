@@ -1031,3 +1031,17 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
   new ResizeObserver(() => requestAnimationFrame(fit)).observe(c.parentNode || c);
   new MutationObserver(() => requestAnimationFrame(fit)).observe(r, {childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"]});
   addEventListener("resize", fit); fit(); })();
+
+/* v1.48.0 RYU 2026-12-01 (= SpeakWorld v1.21.0): JeyJey at the top right and on the Next new lesson card blinks now and then, curious and waiting:
+   a quick close-open every 2.5–6.5 s, sometimes twice, and every 4th blink a small head tilt (.eletilt, app.css). Closed-eye pictures jey-b / jey_side-b
+   are swapped in for ~0.13 s. Off with reduced motion and while the tab is hidden. */
+(function () { if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const Q = "img.jeyhd,img.nxjey,img.jeyp", RE = /img\/jey\/(jey|jey_side)\.webp$/;
+  ["jey", "jey_side"].forEach(n => { const i = new Image(); i.src = "img/jey/" + n + "-b.webp"; i.decode && i.decode().catch(() => {}); });
+  const vis = () => [...document.querySelectorAll(Q)].filter(e => RE.test(e.getAttribute("src") || "") && e.complete && e.offsetParent);
+  const shut = (els, ms) => { els.forEach(e => { e.dataset.eo = e.getAttribute("src"); e.src = e.dataset.eo.replace(".webp", "-b.webp"); });
+    setTimeout(() => els.forEach(e => { if (e.dataset.eo) { e.src = e.dataset.eo; delete e.dataset.eo; } }), ms); };
+  let n = 0; const tick = () => { setTimeout(tick, 2500 + Math.random() * 4000); if (document.hidden) return; const els = vis(); if (!els.length) return; n++;
+    if (n % 4 === 0) els.forEach(e => { e.classList.remove("eletilt"); void e.offsetWidth; e.classList.add("eletilt"); });
+    shut(els, 120 + Math.random() * 40); if (Math.random() < .25) setTimeout(() => shut(vis(), 110), 260); };
+  setTimeout(tick, 1800); })();
