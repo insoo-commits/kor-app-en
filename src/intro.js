@@ -420,7 +420,7 @@ document.addEventListener("click", ev => {
 /* a way back: a button under the theme row */
 { const pf = document.getElementById("prefs"); if (pf){ const p = document.createElement("p"); p.className = "langline";
   const b = document.createElement("button"); b.type = "button"; b.className = "pb"; b.innerHTML = '<img src="icon-192.png" alt="" style="width:18px;height:18px;border-radius:5px;vertical-align:-4px"> HOME'; b.title = "JeyCampus 첫 화면";
-  b.addEventListener("click", open); p.appendChild(b); (pf.nextElementSibling && pf.nextElementSibling.classList.contains("langline") ? pf.nextElementSibling : pf).after(p); } }
+  b.addEventListener("click", () => window.JC.intro()); p.appendChild(b);   /* v1.57.0: a fresh load, as the title */ (pf.nextElementSibling && pf.nextElementSibling.classList.contains("langline") ? pf.nextElementSibling : pf).after(p); } }
 
 /* v1.25.6 (RYU 2026-11-27): footer on tablet/PC: JJU logo and version at the left; theme, text size, 🌐 and the intro button
    at the right, the two buttons on one line (CSS .footbar in src/intro.css; on phones the order stays as before) */
@@ -436,5 +436,7 @@ document.addEventListener("click", ev => {
 /* refresh keeps whichever screen was showing: the intro stays open until Start is pressed */
 let st = null; try { st = sessionStorage.getItem("jc-intro"); } catch (e) {}
 if (st === "open" || (location.hash.length <= 1 && st !== "closed")) open();
-window.JC.intro = open;
+/* v1.57.0 (RYU 2026-12-02): from the lessons back to the intro = a fresh page load (as the first visit), so nothing of the lesson screen
+   (the blurred top on iPad, scroll, sticky bar) carries over into the intro. The page opens on the intro (jc-intro "open", see above). */
+window.JC.intro = () => { if (box) return; try { sessionStorage.setItem("jc-intro", "open"); } catch (e) { open(); return; } location.reload(); };
 })();
