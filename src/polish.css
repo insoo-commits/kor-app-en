@@ -120,3 +120,6 @@ html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!impor
 /* v1.55.0 (RYU 2026-12-01): a refresh on the intro no longer flashes the lesson screen first (html.introwait, set in index.html's head) */
 html.introwait #app{visibility:hidden}
 html.introwait,html.introwait body{background:#0A2D52!important}
+
+/* v1.56.0 (개선안 2-1): the other languages' names in the language lists use the small name-only fonts loaded in the head (any explanation language) */
+#intro .lopt .nm,#intro .lchip,.lsopt .lsn{font-family:"Noto Sans","Noto Sans SC","Noto Sans Myanmar","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Lao","IBM Plex Sans KR",system-ui,sans-serif}
