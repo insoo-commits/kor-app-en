@@ -809,7 +809,9 @@ async function route(){
   { const c = S.code, i = IDX.findIndex(x => x[0] === c); AP.warm(c).then(() => { const n = IDX[i + 1]; if (n && S.code === c) AP.warm(n[0]); }); }   // this lesson's sound, then the next one's (for 연속 재생)
   const a = areaOf(S.code);
   if (!cache.has(a)){
-    try { await loadArea(a); } catch (e) { if (areaOf(S.code) === a){ bootDone(); $("view").replaceChildren(h("p", {class: "empty"}, T.loadFail)); } return; }
+    try { await loadArea(a); } catch (e) { if (areaOf(S.code) === a){ bootDone();   // v1.55.0: offline = say why, and a Try again button
+      $("view").replaceChildren(h("p", {class: "empty"}, navigator.onLine === false ? "This lesson is not saved on this device yet. Connect to the internet and try again." : T.loadFail, h("br"), h("br"),
+        h("button", {type: "button", class: "retry", onclick: () => route()}, "Try again"))); } return; }
     if (areaOf(S.code) === a) render();
   }
 }
@@ -993,7 +995,35 @@ if (LX){
     .observe(document.body, {childList: true, subtree: true, characterData: true});
 }
 route();
-if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.register("sw.js" + (LX ? "?lang=" + LG : "")).catch(() => {});
+/* v1.55.0 (RYU 2026-12-01, 개선안 1-3·1-4): one short note at the top of the screen, in the chosen language (ui.tsv):
+   a new version is ready (tap to reload), no internet, or a lesson's sound could not be downloaded (the device voice reads instead) */
+const jcNote = (() => { let el = null, tm = 0;
+  const f = (kind, msg, btn, act, ms) => {
+    if (!el){ el = h("div", {id: "jcnote", role: "status", "aria-live": "polite"}); el.hidden = true; document.body.appendChild(el); }
+    if (f.kind === "update" && kind !== "update" && !el.hidden) return;   // the update note stays until it is used or closed
+    clearTimeout(tm); f.kind = kind;
+    el.replaceChildren(h("span", {class: "t"}, msg));
+    if (btn) el.appendChild(h("button", {type: "button", class: "go", onclick: act}, btn));
+    el.appendChild(h("button", {type: "button", class: "x", "aria-label": "Close", onclick: () => { el.hidden = true; }}, "✕"));
+    el.hidden = false; if (ms) tm = setTimeout(() => { el.hidden = true; }, ms);
+  };
+  f.hide = kind => { if (el && f.kind === kind) el.hidden = true; };
+  return f; })();
+addEventListener("offline", () => jcNote("off", "No internet connection. Lessons you opened before still work.", null, null, 7000));
+addEventListener("online", () => jcNote.hide("off"));
+{ const u0 = AP.url; let told = false;
+  AP.url = k => u0(k).then(u => { if (!u && !told && AP.has(k)){ told = true; jcNote("snd", "The sound could not be downloaded, so the device voice is reading. Check the internet connection.", null, null, 8000); } return u; }); }
+setTimeout(() => { if (!document.getElementById("intro")) document.documentElement.classList.remove("introwait"); }, 1500);   // v1.55.0 guard: never keep the lesson screen hidden without an intro
+if ("serviceWorker" in navigator && window.KO_SW){
+  const SW = navigator.serviceWorker, had = !!SW.controller; let told = false;
+  SW.register("sw.js" + (LX ? "?lang=" + LG : "")).then(reg => {
+    /* an app kept open on the home screen is not reloaded for days: look for a new version when it comes back to the front (at most every 30 min) */
+    let last = Date.now();
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - last > 30 * 60e3){ last = Date.now(); reg.update().catch(() => {}); } });
+  }).catch(() => {});
+  /* the new sw.js takes over by itself (skipWaiting); on the very first visit there was no old one, so nothing to say */
+  SW.addEventListener("controllerchange", () => { if (!had || told) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
+}
 /* v1.21.12 (RYU): tapping the title at the top left (or "JeyCampus" in the sticky bar) goes back to the first menu's first lesson, at the top */
 /* v1.25.5 (RYU 2026-11-27): it now opens the intro page (src/intro.js); the old jump stays as the fallback */
 (() => { const home = () => { if (window.JC && window.JC.intro){ window.JC.intro(); return; }

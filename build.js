@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-01 v1.54.3";
+const VER = "2026-12-01 v1.55.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -139,6 +139,8 @@ fs.writeFileSync(path.join(root, "index.html"), `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">${fonts}
 <script>/* v1.25.1 (RYU): the old address kor4et.pages.dev moves to jeycampus.pages.dev, taking this device's progress along */(function(){var K="kolearn-en-v1",h=location.hostname;try{if(h==="kor4et.pages.dev"){var d=localStorage.getItem(K)||"";location.replace("https://jeycampus.pages.dev/"+(d?"?jcm="+encodeURIComponent(d):"")+location.hash);return}var m=/[?&]jcm=([^&]*)/.exec(location.search);if(m){if(!localStorage.getItem(K)){var v=JSON.parse(decodeURIComponent(m[1]));delete v.offline;localStorage.setItem(K,JSON.stringify(v))}history.replaceState(null,"",location.pathname+location.hash)}}catch(e){}})()</script>
 <script>/* v1.34: colour set of the saved explanation language, before the CSS */(function(){try{var l=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang;if(/^(${Object.keys(PAL.HUES).join("|")})$/.test(l)){document.documentElement.setAttribute("data-c",l);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=${JSON.stringify(Object.fromEntries(Object.keys(PAL.HUES).map(l=>[l,PAL.main(l)])))}[l]}}catch(e){}})()</script>
+<script>/* v1.55.0 (RYU 2026-12-01): a refresh on the intro showed the lesson screen for a moment (restored copy "jc-snap"), until app.js put the intro
+   over it. Same rule as intro.js: when the intro will open, the lesson screen stays hidden and the page is the intro's deep blue until then. */(function(){try{var s=sessionStorage.getItem("jc-intro");if(s==="open"||(location.hash.length<=1&&s!=="closed"))document.documentElement.classList.add("introwait")}catch(e){}})()</script>
 <script>(function(){var n=navigator,t=n.maxTouchPoints>0||"ontouchstart" in window;if((/iPad/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&t))||(t&&Math.min(screen.width,screen.height)>=700))document.documentElement.classList.add("tab")})()</script>
 <style>body{margin:0}
 ${css}</style></head>
@@ -153,15 +155,25 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT=${JSON.stringify(Object.fromEntries(Object.keys(LANGS).map(lg => [lg, (LANGS[lg].u || {})["Loading… please wait"] || ""]).filter(x => x[1])))};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(sn&&sn.h&&sn.sig===[${JSON.stringify(VER)},L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===[${JSON.stringify(VER)},L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
 var done=0;function go(){if(done)return;done=1;["audio/index.js?v=${encodeURIComponent(VER)}","audio/index-"+L+".js?v=${encodeURIComponent(VER)}","app.js?v=${encodeURIComponent(VER)}"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
-<script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
+<script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
 `);
+/* v1.55.0 (RYU 2026-12-01, 개선안 1-1): a fuller manifest, so Android's install sheet looks like a store page (description + screenshots),
+   the round home-screen mask does not cut JeyJey (maskable icons, JeyJey at 78 % on the icon's own blue), and a long press on the icon
+   offers shortcuts. Screenshots: img/store/*.jpg (made from the app by tools/store_shots.js). */
+const STORE = fs.existsSync(path.join(root, "img/store")) ? fs.readdirSync(path.join(root, "img/store")).filter(f => /\.jpg$/.test(f)).sort() : [];
 fs.writeFileSync(path.join(root, "manifest.webmanifest"), JSON.stringify({
-  name: "JeyCampus", short_name: "JeyCampus", start_url: "./", display: "standalone", background_color: "#F3F4F2", theme_color: "#005595",
-  icons: [{src: "icon-192.png", sizes: "192x192", type: "image/png"}, {src: "icon-512.png", sizes: "512x512", type: "image/png"}]   // JeyJey icon (v1.14, PNG from the official character file; background recolored green → JJ blue v1.24.3)
+  id: "./", name: "JeyCampus · Korean for JJ Campus Life", short_name: "JeyCampus", lang: "en", dir: "ltr",
+  description: "Learn Korean for university life at Jeonju University: conversation, Hangeul, grammar, vocabulary, listening and TOPIK, with Korean voice and explanations in 8 languages.",
+  start_url: "./", scope: "./", display: "standalone", background_color: "#F3F4F2", theme_color: "#005595", categories: ["education"],
+  icons: [{src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any"}, {src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "any"},   // JeyJey icon (v1.14, PNG from the official character file; background recolored green → JJ blue v1.24.3)
+    {src: "icon-maskable-192.png", sizes: "192x192", type: "image/png", purpose: "maskable"}, {src: "icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable"}],
+  shortcuts: [["Basic Conversation", "기초회화", "K2-A-01"], ["TOPIK", "TOPIK", "TP-A-01"], ["University Life", "대학생활", "K4-A-01"]]
+    .map(([n, k, c]) => ({name: n, short_name: n, description: k, url: "./#" + c, icons: [{src: "icon-192.png", sizes: "192x192", type: "image/png"}]})),
+  screenshots: STORE.map(f => { const w = f.startsWith("wide"); return {src: "img/store/" + f, sizes: w ? "1280x800" : "780x1688", type: "image/jpeg", form_factor: w ? "wide" : "narrow", label: "JeyCampus"}; })
 }, null, 1));
 fs.writeFileSync(path.join(root, "icon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#005595"/><text x="256" y="340" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-weight="700" font-size="280" fill="#fff">한</text></svg>`);
 fs.writeFileSync(path.join(root, ".nojekyll"), "");

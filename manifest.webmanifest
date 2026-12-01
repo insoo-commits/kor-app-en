@@ -1,20 +1,120 @@
 {
- "name": "JeyCampus",
+ "id": "./",
+ "name": "JeyCampus · Korean for JJ Campus Life",
  "short_name": "JeyCampus",
+ "lang": "en",
+ "dir": "ltr",
+ "description": "Learn Korean for university life at Jeonju University: conversation, Hangeul, grammar, vocabulary, listening and TOPIK, with Korean voice and explanations in 8 languages.",
  "start_url": "./",
+ "scope": "./",
  "display": "standalone",
  "background_color": "#F3F4F2",
  "theme_color": "#005595",
+ "categories": [
+  "education"
+ ],
  "icons": [
   {
    "src": "icon-192.png",
    "sizes": "192x192",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icon-512.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Basic Conversation",
+   "short_name": "Basic Conversation",
+   "description": "기초회화",
+   "url": "./#K2-A-01",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "TOPIK",
+   "short_name": "TOPIK",
+   "description": "TOPIK",
+   "url": "./#TP-A-01",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "University Life",
+   "short_name": "University Life",
+   "description": "대학생활",
+   "url": "./#K4-A-01",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "img/store/narrow-1-intro.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "JeyCampus"
+  },
+  {
+   "src": "img/store/narrow-2-lesson.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "JeyCampus"
+  },
+  {
+   "src": "img/store/narrow-3-words.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "JeyCampus"
+  },
+  {
+   "src": "img/store/wide-1-intro.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "JeyCampus"
+  },
+  {
+   "src": "img/store/wide-2-lesson.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "JeyCampus"
   }
  ]
 }
