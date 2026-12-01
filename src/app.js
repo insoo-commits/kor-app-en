@@ -1035,13 +1035,19 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
 /* v1.48.0 RYU 2026-12-01 (= SpeakWorld v1.21.0): JeyJey at the top right and on the Next new lesson card blinks now and then, curious and waiting:
    a quick close-open every 2.5–6.5 s, sometimes twice, and every 4th blink a small head tilt (.eletilt, app.css). Closed-eye pictures jey-b / jey_side-b
    are swapped in for ~0.13 s. Off with reduced motion and while the tab is hidden. */
-(function () { if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const Q = "img.jeyhd,img.nxjey,img.jeyp", RE = /img\/jey\/(jey|jey_side)\.webp$/;
-  ["jey", "jey_side"].forEach(n => { const i = new Image(); i.src = "img/jey/" + n + "-b.webp"; i.decode && i.decode().catch(() => {}); });
-  const vis = () => [...document.querySelectorAll(Q)].filter(e => RE.test(e.getAttribute("src") || "") && e.complete && e.offsetParent);
-  const shut = (els, ms) => { els.forEach(e => { e.dataset.eo = e.getAttribute("src"); e.src = e.dataset.eo.replace(".webp", "-b.webp"); });
-    setTimeout(() => els.forEach(e => { if (e.dataset.eo) { e.src = e.dataset.eo; delete e.dataset.eo; } }), ms); };
-  let n = 0; const tick = () => { setTimeout(tick, 2500 + Math.random() * 4000); if (document.hidden) return; const els = vis(); if (!els.length) return; n++;
-    if (n % 4 === 0) els.forEach(e => { e.classList.remove("eletilt"); void e.offsetWidth; e.classList.add("eletilt"); });
-    shut(els, 120 + Math.random() * 40); if (Math.random() < .25) setTimeout(() => shut(vis(), 110), 260); };
-  setTimeout(tick, 1800); })();
+/* RYU 2026-12-01 (= SpeakWorld v1.21.2): the eyes did not close on screen with a src swap; now a closed-eye twin picture lies over the mascot. Blink also with reduced motion, only the tilt stops */
+(function(){const RM=matchMedia("(prefers-reduced-motion: reduce)");
+ const Q="img.jeyhd,img.nxjey,img.jeyp",RE=/img\/jey\/(jey|jey_side)\.webp$/,L=new WeakMap();
+ /* each mascot gets a twin <img> with the closed eyes, laid exactly over it and kept painted at opacity .001, so showing it is instant (swapping src waited for the decode and the eyes often never closed on screen) */
+ const twin=e=>{let t=L.get(e);if(t&&t.parentNode!==e.parentNode){t.remove();t=null}
+  if(!t){t=document.createElement("img");t.className="eleb";t.alt="";t.setAttribute("aria-hidden","true");t.src=e.getAttribute("src").replace(/\.webp$/,"-b.webp");e.after(t);L.set(e,t)}
+  const cs=getComputedStyle(e);Object.assign(t.style,{left:e.offsetLeft+"px",top:e.offsetTop+"px",width:cs.width,height:cs.height,filter:cs.filter,zIndex:cs.zIndex==="auto"?"":cs.zIndex});const a=e.getBoundingClientRect(),b=t.getBoundingClientRect();if(b.width){t.style.left=e.offsetLeft+a.x-b.x+"px";t.style.top=e.offsetTop+a.y-b.y+"px"}return t};
+ const vis=()=>[...document.querySelectorAll(Q)].filter(e=>RE.test(e.getAttribute("src")||"")&&e.complete&&e.offsetParent);
+ const shut=(els,ms)=>{const ts=els.map(twin).filter(t=>t.complete&&t.naturalWidth);ts.forEach(t=>t.classList.add("on"));setTimeout(()=>ts.forEach(t=>t.classList.remove("on")),ms)};
+ const tilt=e=>{e.classList.remove("eletilt");void e.offsetWidth;e.classList.add("eletilt")};
+ let n=0;const tick=()=>{setTimeout(tick,2500+Math.random()*4000);if(document.hidden)return;const els=vis();if(!els.length)return;n++;
+  els.forEach(twin);/* first round only makes the twins (they load and decode), later rounds blink */
+  if(n<2)return;
+  if(n%4===0&&!RM.matches)els.forEach(e=>{tilt(e);tilt(L.get(e))});
+  shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
+ setTimeout(tick,600)})();
