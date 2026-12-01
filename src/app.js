@@ -1041,6 +1041,8 @@ addEventListener("online", () => jcNote.hide("off"));
 { const u0 = AP.url; let told = false;
   AP.url = k => u0(k).then(u => { if (!u && !told && AP.has(k)){ told = true; jcNote("snd", "The sound could not be downloaded, so the device voice is reading. Check the internet connection.", null, null, 8000); } return u; }); }
 setTimeout(() => { if (!document.getElementById("intro")) document.documentElement.classList.remove("introwait"); }, 1500);   // v1.55.0 guard: never keep the lesson screen hidden without an intro
+/* v1.62.1 (RYU 2026-12-02): the "new version · reload" note is OFF while the app is still being changed every day; set true again when development is done */
+const UPDATE_NOTE = false;
 if ("serviceWorker" in navigator && window.KO_SW){
   const SW = navigator.serviceWorker, had = !!SW.controller, was = had ? SW.controller.scriptURL : ""; let told = false;
   SW.register("sw.js" + (LX ? "?lang=" + LG : "")).then(reg => {
@@ -1052,7 +1054,7 @@ if ("serviceWorker" in navigator && window.KO_SW){
   /* v1.61.4 (RYU 2026-12-02): each explanation language has its own sw.js?lang=<code>, so a language change also swaps the
      service worker; that is not a new version, so say nothing unless the new one is the same file (same ?lang) as before */
   SW.addEventListener("controllerchange", () => { const now = SW.controller ? SW.controller.scriptURL : "";
-    if (!had || told || !now || now !== was) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
+    if (!UPDATE_NOTE || !had || told || !now || now !== was) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
 }
 /* v1.21.12 (RYU): tapping the title at the top left (or "JeyCampus" in the sticky bar) goes back to the first menu's first lesson, at the top */
 /* v1.25.5 (RYU 2026-11-27): it now opens the intro page (src/intro.js); the old jump stays as the fallback */
