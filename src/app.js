@@ -1044,10 +1044,11 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
   const cs=getComputedStyle(e);Object.assign(t.style,{left:e.offsetLeft+"px",top:e.offsetTop+"px",width:cs.width,height:cs.height,filter:cs.filter,zIndex:cs.zIndex==="auto"?"":cs.zIndex});const a=e.getBoundingClientRect(),b=t.getBoundingClientRect();if(b.width){t.style.left=e.offsetLeft+a.x-b.x+"px";t.style.top=e.offsetTop+a.y-b.y+"px"}return t};
  const vis=()=>[...document.querySelectorAll(Q)].filter(e=>RE.test(e.getAttribute("src")||"")&&e.complete&&e.offsetParent);
  const shut=(els,ms)=>{const ts=els.map(twin).filter(t=>t.complete&&t.naturalWidth);ts.forEach(t=>t.classList.add("on"));setTimeout(()=>ts.forEach(t=>t.classList.remove("on")),ms)};
- const tilt=e=>{e.classList.remove("eletilt");void e.offsetWidth;e.classList.add("eletilt")};
+ const mv=(e,c)=>{if(!e)return;e.classList.remove("eletilt","jeynod","jeyhop");void e.offsetWidth;e.classList.add(c)};
  let n=0;const tick=()=>{setTimeout(tick,2500+Math.random()*4000);if(document.hidden)return;const els=vis();if(!els.length)return;n++;
   els.forEach(twin);/* first round only makes the twins (they load and decode), later rounds blink */
   if(n<2)return;
-  if(n%4===0&&!RM.matches)els.forEach(e=>{tilt(e);tilt(L.get(e))});
+  /* v1.49.1 RYU: JeyJey's eyes are small, so the blink alone hardly shows; every blink also comes with a little nod, every 4th with a head tilt and every 8th with two small hops */
+  if(!RM.matches){const c=n%8===0?"jeyhop":n%4===0?"eletilt":"jeynod";els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
   shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
  setTimeout(tick,600)})();
