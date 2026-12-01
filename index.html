@@ -3151,6 +3151,65 @@ html.pre #app header.top .search{display:block!important;visibility:hidden}
 </div>
 
 <div id="boot" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:#005595;color:#fff;font:600 14px 'Noto Sans','Noto Sans Lao','Noto Sans Myanmar','Noto Sans Bengali','Noto Sans Devanagari','Noto Sans SC','IBM Plex Sans KR',system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap;max-width:calc(100vw - 32px);box-sizing:border-box"><div style="flex:none;width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:bootspin .9s linear infinite"></div><span style="overflow:hidden;text-overflow:ellipsis"><span id="boott">Loading… please wait</span> <span style="font-family:'IBM Plex Sans KR',sans-serif">불러오는 중</span> <span id="bootsec"></span></span><style>@keyframes bootspin{to{transform:rotate(360deg)}}</style></div>
+<style>/* v1.46 (RYU 2026-12-01): the language-change wait screen (src/wait.js), same design as SpeakWorld v1.19 */
+html.jwait #boot{visibility:hidden}
+.jw{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;color:#fff;font:500 15px 'Noto Sans','Noto Sans Lao','Noto Sans Myanmar','Noto Sans Bengali','Noto Sans Devanagari','Noto Sans SC','IBM Plex Sans KR',system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(60% 45% at 50% 40%,color-mix(in srgb,var(--wc) 80%,transparent),transparent 72%),radial-gradient(55% 35% at 90% 100%,color-mix(in srgb,var(--wc) 55%,transparent),transparent 70%),radial-gradient(45% 30% at 0% 0%,color-mix(in srgb,var(--wc) 45%,transparent),transparent 70%),color-mix(in srgb,var(--wc) 45%,#000)}
+.jw:not(.dk){color:#22272B;background:radial-gradient(60% 45% at 50% 40%,color-mix(in srgb,var(--wc) 16%,#fff),transparent 72%),radial-gradient(55% 35% at 90% 100%,color-mix(in srgb,var(--wc) 14%,transparent),transparent 70%),radial-gradient(45% 30% at 0% 0%,color-mix(in srgb,var(--wc) 10%,transparent),transparent 70%),color-mix(in srgb,var(--wc) 8%,#F4F5F3)}
+.jw-mark{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-8deg);font:700 min(70vw,520px)/1 'IBM Plex Sans KR',sans-serif;color:#fff;opacity:.06;pointer-events:none}
+.jw:not(.dk) .jw-mark{color:var(--wc);opacity:.07}
+.jw-c{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:0 24px;margin-top:-7vh}
+.jw-hi{display:flex;flex-direction:column;align-items:center;gap:14px}
+.jw-hi img{width:80px;height:auto;animation:jwbob 1.8s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(0,0,0,.22))}
+.jw-bub{position:relative;padding:10px 20px;border-radius:20px;background:#fff;color:color-mix(in srgb,var(--wc) 55%,#000);font:700 27px/1.3 'IBM Plex Sans KR',sans-serif;box-shadow:0 10px 26px rgba(0,0,0,.2);animation:jwpop .45s cubic-bezier(.3,1.6,.5,1) .1s both}
+.jw-bub::after{content:"";position:absolute;left:50%;bottom:-9px;width:18px;height:18px;margin-left:-9px;background:inherit;transform:rotate(45deg);border-radius:0 0 4px 0}
+.jw:not(.dk) .jw-bub{background:var(--wc);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--wc) 30%,transparent)}
+.jw-nm{font-size:15px;opacity:.85}.jw-nm b{font-size:17px;font-weight:700}
+.jw-bar{width:168px;height:4px;margin-top:12px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden}
+.jw:not(.dk) .jw-bar{background:color-mix(in srgb,var(--wc) 16%,transparent)}
+.jw-bar i{display:block;width:38%;height:100%;border-radius:4px;background:#fff;animation:jwbar 1.15s ease-in-out infinite}
+.jw:not(.dk) .jw-bar i{background:var(--wc)}
+.jw-msg{font-size:14px;opacity:.78}
+.jw-tip{position:absolute;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(420px,calc(100% - 40px));box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.1);font-size:14px;line-height:1.45;text-align:center;animation:jwup .5s ease-out .3s both}
+.jw:not(.dk) .jw-tip{background:rgba(255,255,255,.75);box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.jw-tip b{font-size:12px;font-weight:700;opacity:.7;margin-bottom:2px}
+.jw:not(.dk) .jw-tip b{color:var(--wc);opacity:1}
+.jw-ko{font:700 18px/1.35 'IBM Plex Sans KR',sans-serif}.jw-rm{font-size:13px;opacity:.7}.jw-en{font-size:14px}
+@keyframes jwbob{50%{transform:translateY(-6px)}}@keyframes jwpop{from{opacity:0;transform:scale(.6) translateY(8px)}}@keyframes jwup{from{opacity:0;transform:translate(-50%,10px)}}
+@keyframes jwbar{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
+@media (prefers-reduced-motion:reduce){.jw *{animation:none!important}}
+.jw.out{opacity:0;transition:opacity .35s}
+</style><script>/* v1.46 (RYU 2026-12-01, same as SpeakWorld v1.19): a screen while the app restarts in another explanation language.
+   The language's colour, Jey saying 안녕하세요!, the message in the middle and one Korean phrase; shown about 3 s from the tap,
+   even when the app is ready sooner (RYU: it feels more trustworthy than a flash). build.js puts this in index.html after #boot;
+   __PAL__ / __BT__ are filled there. JC_WAIT(lang) is called by app.js and intro.js just before the reload. */
+(function(){
+var PAL={"en":"#005595","zh":"#932627","vi":"#803F0B","uz":"#0D5F60","bn":"#0D6439","ne":"#8D2849","my":"#6C4D0B","lo":"#544393"},BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"},NM={en:"English",zh:"中文",vi:"Tiếng Việt",my:"မြန်မာ",uz:"Oʻzbekcha",bn:"বাংলা",ne:"नेपाली",lo:"ພາສາລາວ"};
+var PH=[["감사합니다","gamsahamnida","Thank you"],["천천히 말해 주세요","cheoncheonhi malhae juseyo","Please speak slowly"],["다시 한번 말해 주세요","dasi hanbeon malhae juseyo","Please say it again"],
+  ["화장실이 어디예요?","hwajangsiri eodiyeyo?","Where is the restroom?"],["괜찮아요","gwaenchanayo","It's okay"],["맛있어요","masisseoyo","It's delicious"],
+  ["잘 부탁드립니다","jal butakdeurimnida","Nice to meet you (I look forward to working with you)"],["수고하셨습니다","sugohasyeosseumnida","Thank you for your hard work"]];
+var MIN=2600,K="kolearn-en-v1";
+function st(){try{return JSON.parse(localStorage.getItem(K)||"{}")||{}}catch(e){return {}}}
+function dark(s){var t=s.theme||"auto";try{return t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)}catch(e){return false}}
+/* first = on the old page (the phrase is not used up yet; the restarted page shows the same one and moves on) */
+function build(L,first){var n=0;try{n=(+localStorage.getItem("jc-tip")||0)%PH.length;if(!first)localStorage.setItem("jc-tip",n+1)}catch(e){}
+  var d=document.createElement("div"),p=PH[n];d.className="jw"+(dark(st())?" dk":"");d.style.setProperty("--wc",PAL[L]||"#005595");
+  d.innerHTML='<div class="jw-mark" aria-hidden="true">한</div><div class="jw-c"><div class="jw-hi"><span class="jw-bub">안녕하세요!</span><img src="img/jey/jey.webp" alt="" width="80" height="112"></div>'+
+    '<div class="jw-nm"><b>'+NM[L]+'</b> · 한국어</div><div class="jw-bar"><i></i></div><div class="jw-msg">'+(BT[L]||"Loading… please wait")+' · 불러오는 중</div></div>'+
+    '<div class="jw-tip"><b>오늘의 한마디 · Korean phrase</b><span class="jw-ko">'+p[0]+'</span><span class="jw-rm">'+p[1]+'</span><span class="jw-en">'+p[2]+'</span></div>';
+  return d}
+window.JC_WAIT=function(L){try{sessionStorage.setItem("jc-wait",String(Date.now()))}catch(e){}
+  try{var d=build(NM[L]?L:"en",1);d.style.cssText+=";z-index:2147483647;opacity:0;transition:opacity .18s";document.body.appendChild(d);requestAnimationFrame(function(){d.style.opacity="1"})}catch(e){}};
+/* after the restart: the same screen until the app's first render has taken the #boot pill away and MIN has passed */
+var t=0;try{t=+sessionStorage.getItem("jc-wait")||0;sessionStorage.removeItem("jc-wait")}catch(e){}
+if(!t||Date.now()-t>15000)return;
+var L=st().lang||"en";if(!NM[L])L="en";
+var d=build(L),R=document.documentElement;d.id="jwait";document.body.appendChild(d);R.classList.add("jwait");
+var end=function(){clearInterval(iv);R.classList.remove("jwait");d.classList.add("out");setTimeout(function(){d.remove()},400)};
+var iv=setInterval(function(){if(window.JC&&!document.getElementById("boot")&&Date.now()>=t+MIN)end()},100);
+setTimeout(end,14000);
+})();
+</script>
 <script>/* v1.33 (RYU 2026-11-28, as PhasaLAO / PhasaKAO v2.99): settings and the last screen at once from this device, before app.js (1 MB) and the lesson data arrive.
    app.js keeps the copy ("jc-snap") and takes it away with the pill at its first full render. The scripts load after this first paint, in order. */
 (function(){var t=Date.now(),iv=setInterval(function(){var b=document.getElementById("bootsec");if(!b){clearInterval(iv);return}var s=Math.floor((Date.now()-t)/1000);if(s>=2)b.textContent="("+s+"s · "+s+"초)"},500);
@@ -3158,8 +3217,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(sn&&sn.h&&sn.sig===["2026-12-01 v1.45.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-01%20v1.45.1","audio/index-"+L+".js?v=2026-12-01%20v1.45.1","app.js?v=2026-12-01%20v1.45.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(sn&&sn.h&&sn.sig===["2026-12-01 v1.46.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-01%20v1.46.0","audio/index-"+L+".js?v=2026-12-01%20v1.46.0","app.js?v=2026-12-01%20v1.46.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
