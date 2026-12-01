@@ -154,7 +154,7 @@ function devOf(){ const w = window.innerWidth; return w < 700 ? "phone" : w < 11
 
 let lmenu = false;   // the 🌐 button at the top opens a language list too (RYU 2026-11-27)
 function langPill(){ const L = LANGS.find(x => x[0] === lang);
-  return `<div class="lpwrap"><button type="button" class="langpill" data-act="lmenu" aria-expanded="${lmenu}">${ICON.globe} ${esc(L[1])} <span aria-hidden="true">▾</span></button>${lmenu ? `<div class="lpmenu" role="menu">${LANGS.map(([c, n, k, ok]) => `<button type="button" role="menuitemradio" aria-checked="${c === lang}" class="${c === lang ? "on" : ""}" data-lang="${c}"${dis(ok)}><b>${c.toUpperCase()}</b><span>${esc(n)}<small>${k}${soon(ok)}</small></span></button>`).join("")}</div>` : ""}</div>`; }
+  return `<div class="lpwrap"><button type="button" class="langpill" data-act="lmenu" aria-label="Choose your language">${ICON.globe} ${esc(L[1])} <span aria-hidden="true">▾</span></button>${lmenu ? `<div class="lpmenu" role="menu">${LANGS.map(([c, n, k, ok]) => `<button type="button" role="menuitemradio" aria-checked="${c === lang}" class="${c === lang ? "on" : ""}" data-lang="${c}"${dis(ok)}><b>${c.toUpperCase()}</b><span>${esc(n)}<small>${k}${soon(ok)}</small></span></button>`).join("")}</div>` : ""}</div>`; }
 function heroCopy(){ const x = t(); return `
   <div class="hello"><span class="star"></span>${esc(x.hello)}</div>
   <h1>${esc(x.h1)}</h1>
@@ -373,6 +373,9 @@ function toast(msg){ if (!box) return; const el = document.createElement("div");
 /* the app's own "save all audio" button does the work; its progress text is copied here */
 function mirrorDl(){ const src = document.getElementById("dlMsg"), dst = box && box.querySelector("[data-dlmsg]"); if (src && dst) dst.textContent = src.textContent; }
 { const src = document.getElementById("dlMsg"); if (src && window.MutationObserver) new MutationObserver(mirrorDl).observe(src, {childList: true, characterData: true, subtree: true}); }
+function toLangs(){ const l = box && box.querySelector(".langs"); if (!l) return; const s = l.closest(".sec") || l;
+  s.scrollIntoView({behavior: "smooth", block: devOf() === "phone" ? "start" : "center"});
+  l.classList.remove("flash"); void l.offsetWidth; l.classList.add("flash"); }
 function goArea(a){ const b = document.querySelector('[data-g="' + a + '"]'); close(); if (b && lang === JC.LG) b.click(); }
 
 document.addEventListener("click", ev => {
@@ -380,7 +383,9 @@ document.addEventListener("click", ev => {
   const b = ev.target.closest("button,a");
   if (lmenu && (!b || !b.closest(".lpwrap"))){ lmenu = false; render(); if (!b) return; }
   if (!b || b.disabled) return;
-  if (b.dataset.act === "lmenu"){ lmenu = !lmenu; render(); return; }
+  /* v1.62.0 (RYU 2026-12-02, as SpeakWorld): the 🌐 button no longer opens a dropdown (it was cut off by the photo and could not scroll on phones);
+     it takes you to the one language list below and makes it blink once */
+  if (b.dataset.act === "lmenu"){ toLangs(); return; }
   if (b.dataset.lang){ stopSample(); lmenu = false; lang = b.dataset.lang; S.lang = lang; JC.save();
     /* v1.46.1 (RYU 2026-12-01: "약 3초가 안 들어갔다"): another language restarts at once behind the wait screen (src/wait.js), as SpeakWorld;
        the intro opens again in that language (jc-intro stays "open") */
