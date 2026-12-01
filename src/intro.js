@@ -296,7 +296,9 @@ function render(){
   box.setAttribute("data-l", lang); box.lang = lang;
   box.style.setProperty("--fz", fz());
   if (FONTS[lang]){ box.style.setProperty("--tf", FONTS[lang]); box.style.setProperty("--tf2", FONTS[lang]); } else { box.style.removeProperty("--tf"); box.style.removeProperty("--tf2"); }
-  box.innerHTML = '<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>";
+  /* v1.56.0 (개선안 2-1): every picture after the first (the big photo at the top) loads only when it comes near the screen */
+  let nImg = 0;
+  box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
   mirrorDl(); eqBtns(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(eqBtns);
 
@@ -320,6 +322,7 @@ function close(){
   if (lang !== JC.LG){ S.lang = lang; JC.save(); if (window.JC_WAIT) window.JC_WAIT(lang); setTimeout(() => location.reload(), 120); return; }   // v1.46: the wait screen (src/wait.js) first   // the app loads a language's texts at start
   if (box && window.JC_WAITSHOW) JC_WAITSHOW(lang);   // v1.46.2 (RYU): the wait screen also on the way into the lessons
   if (box){ box.remove(); box = null; } document.documentElement.classList.remove("introon", "introwait");
+  if (JC.warmNext) JC.warmNext();   // v1.56.0: the next lesson's sound, held back while the intro was up
 }
 let rT = 0;
 window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); }, 150); });

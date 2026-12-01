@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-01 v1.55.0";
+const VER = "2026-12-01 v1.56.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -120,7 +120,20 @@ console.log("audio packs ko", AP.packs.length, "clips", Object.keys(AP.index).le
 for (const lg in mlessons){ const L = writePacks(path.join(root, "audio"), mlessons[lg], lg);
   fs.writeFileSync(path.join(root, "audio/index-" + lg + ".js"), "window.AUDIO_LANG=" + JSON.stringify({index: L.index, packs: L.packs}) + ";\n");
   console.log("audio packs " + lg, L.packs.length, "clips", Object.keys(L.index).length); }
-const fonts = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Lao:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap">';
+/* v1.56.0 (RYU 2026-12-01, 개선안 2-1): fonts by need. Before, one request loaded 8 families, so an English learner's first visit took about 1 MB
+   of fonts (Myanmar, Bengali, Chinese… only to draw the language names). Now: Space Grotesk + IBM Plex Sans KR + Noto Sans always,
+   the full script font only for the saved explanation language, and for the other languages' names a tiny font made of just those
+   letters (Google Fonts text=). Choosing another language restarts the app, so its font comes with the restart. */
+const SCRIPT_FONTS = {zh: "Noto+Sans+SC", my: "Noto+Sans+Myanmar", bn: "Noto+Sans+Bengali", ne: "Noto+Sans+Devanagari", lo: "Noto+Sans+Lao"};
+const LANG_NAMES = {zh: "中文", my: "မြန်မာ", bn: "বাংলা", ne: "नेपाली", lo: "ພາສາລາວ"};   // as LANG_LIST in src/app.js
+const GF = "https://fonts.googleapis.com/css2?";
+const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+  + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Sans:wght@400;600&display=swap">'
+  + '<script>(function(){var F=' + JSON.stringify(SCRIPT_FONTS) + ',N=' + JSON.stringify(LANG_NAMES) + ',L="en";try{L=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang||"en"}catch(e){}'
+  + 'var a=function(h){var k=document.createElement("link");k.rel="stylesheet";k.href=h;document.head.appendChild(k)},o=[],t="";'
+  + 'for(var l in F){if(l===L)continue;o.push("family="+F[l]+":wght@400;600");t+=N[l]}'
+  + 'if(F[L])a("' + GF + 'family="+F[L]+":wght@400;600&display=swap");'
+  + 'a("' + GF + '"+o.join("&")+"&text="+encodeURIComponent(t)+"&display=swap")})()</script>';
 
 // standalone site
 fs.writeFileSync(path.join(root, "app.js"), meta + "\nwindow.KO_SW=true;\n" + js);
@@ -136,7 +149,7 @@ fs.writeFileSync(path.join(root, "index.html"), `<!doctype html>
 <meta property="og:title" content="JeyCampus · 캠퍼스라이프 한국어"><meta property="og:description" content="Korean for JJ Campus Life · 제이와 함께하는 한국어와 대학생활">
 <meta property="og:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">${fonts}
+${fonts}
 <script>/* v1.25.1 (RYU): the old address kor4et.pages.dev moves to jeycampus.pages.dev, taking this device's progress along */(function(){var K="kolearn-en-v1",h=location.hostname;try{if(h==="kor4et.pages.dev"){var d=localStorage.getItem(K)||"";location.replace("https://jeycampus.pages.dev/"+(d?"?jcm="+encodeURIComponent(d):"")+location.hash);return}var m=/[?&]jcm=([^&]*)/.exec(location.search);if(m){if(!localStorage.getItem(K)){var v=JSON.parse(decodeURIComponent(m[1]));delete v.offline;localStorage.setItem(K,JSON.stringify(v))}history.replaceState(null,"",location.pathname+location.hash)}}catch(e){}})()</script>
 <script>/* v1.34: colour set of the saved explanation language, before the CSS */(function(){try{var l=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang;if(/^(${Object.keys(PAL.HUES).join("|")})$/.test(l)){document.documentElement.setAttribute("data-c",l);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=${JSON.stringify(Object.fromEntries(Object.keys(PAL.HUES).map(l=>[l,PAL.main(l)])))}[l]}}catch(e){}})()</script>
 <script>/* v1.55.0 (RYU 2026-12-01): a refresh on the intro showed the lesson screen for a moment (restored copy "jc-snap"), until app.js put the intro

@@ -799,6 +799,10 @@ function drawAll(){ drawStats(); drawGroups(); drawSubs(); drawControls(); rende
 /* RYU 2026-11-14: coming back to an area or sub-group reopens the lesson last opened there */
 function lastIn(m, k, rows){ const c = m && m[k]; return c && byCode.has(c) && c.startsWith(k + "-") ? c : rows[0][0]; }
 function go(code){ if (!byCode.has(code)) return; if (location.hash === "#" + code) route(); else location.hash = code; }
+/* v1.56.0 (RYU 2026-12-01, 개선안 2-1): while the intro is up, only this lesson's sound is fetched (the intro's sample uses it);
+   the next lesson's (about 300 KB on a first visit) waits until the intro closes (intro.js calls JC.warmNext) */
+const introUp = () => { const r = document.documentElement.classList; return r.contains("introon") || r.contains("introwait"); };
+function warmNext(){ const i = IDX.findIndex(x => x[0] === S.code), n = IDX[i + 1]; if (n) AP.warm(n[0]); }
 async function route(){
   const name = decodeURIComponent(location.hash.replace(/^#/, ""));
   if (byCode.has(name)) S.code = name;
@@ -806,7 +810,7 @@ async function route(){
   if (P.nav) P.nav = false; else stopPlay();
   quiz = null; save(); drawAll(); drawMine();
   ST.lesson(S.code, c => { track(c); save(); drawMine(); drawSubs(); });   // 10 s on screen: statistics + 내 학습 record (core stats v1.1, RYU 2026-11-28)
-  { const c = S.code, i = IDX.findIndex(x => x[0] === c); AP.warm(c).then(() => { const n = IDX[i + 1]; if (n && S.code === c) AP.warm(n[0]); }); }   // this lesson's sound, then the next one's (for 연속 재생)
+  { const c = S.code; AP.warm(c).then(() => { if (S.code === c && !introUp()) warmNext(); }); }   // this lesson's sound, then the next one's (for 연속 재생)
   const a = areaOf(S.code);
   if (!cache.has(a)){
     try { await loadArea(a); } catch (e) { if (areaOf(S.code) === a){ bootDone();   // v1.55.0: offline = say why, and a Try again button
@@ -974,7 +978,7 @@ if (Object.keys(LANGS).length){
   if (!S.lang && location.hash.length > 1) setTimeout(() => langSheet(true), 400);   // v1.25: with no lesson link the intro (src/intro.js) asks for the language
 }
 /* v1.25 (RYU 2026-11-27): the intro page (src/intro.js) reads and sets these */
-window.JC = {S, save, applyPrefs, setSayLo, speak: speakOne, quiet, LG, LANGS, LANG_LIST, nWords: META.nWords, nSents: META.nSents, nAreas: AREAS.length, ver: META.ver};
+window.JC = {warmNext, S, save, applyPrefs, setSayLo, speak: speakOne, quiet, LG, LANGS, LANG_LIST, nWords: META.nWords, nSents: META.nSents, nAreas: AREAS.length, ver: META.ver};
 /* buttons and labels in the chosen language: each known English label is swapped as soon as it appears in the page (ui.tsv; "{n}" = a number) */
 if (LX){
   const U = LX.u || {}, RX = [], KONAME = (LANG_LIST.find(x => x[0] === LG) || [])[2] || "";
