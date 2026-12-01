@@ -1,4 +1,4 @@
-/* core stick v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core stick v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The menu bar that stays at the top while reading down (design A, RYU 2026-11-24; first in the hotel English app v1.51).
    Needs in the page: #stick (hidden) > … #stickG (empty nav), #stickT, #stickQ, and the page menu .menubox > #groups, .search, #q.
@@ -31,6 +31,11 @@
   (C.watch || []).forEach(function(id){ var e = $(id); if (e) new MutationObserver(re).observe(e, {childList: true, subtree: true, characterData: true}); });
   sg.addEventListener("click", function(e){ var t = e.target.closest(".group"); if (!t) return; if (C.stop) e.stopPropagation();
     var i = [].indexOf.call(sg.querySelectorAll(".group"), t), o = g.querySelectorAll(".group")[i]; if (o) o.click();
-    document.querySelector(".search").scrollIntoView({block: "start"}); });
+    /* v1.1 (RYU 2026-12-01): the search box now sits INSIDE the hero (overflow hidden); scrollIntoView also scrolled the hero itself,
+       so the title went out of sight and the mascot rose behind the search box. Scroll only the window. */
+    var sr = document.querySelector(".search"); if (sr) window.scrollTo(0, Math.max(0, sr.getBoundingClientRect().top + (window.scrollY || 0))); });
+  /* v1.1: guard: the hero never keeps an inner scroll (a focus or find-in-page could scroll it too) */
+  var hd = document.querySelector(".search"); hd = hd && hd.closest("header");
+  if (hd) hd.addEventListener("scroll", function(){ if (hd.scrollTop || hd.scrollLeft){ hd.scrollTop = 0; hd.scrollLeft = 0; } }, {passive: true});
   var q = $("stickQ"); if (q) q.addEventListener("click", function(e){ if (C.stop) e.stopPropagation(); window.scrollTo(0, 0); $("q").focus(); });
 })();
