@@ -1042,14 +1042,17 @@ addEventListener("online", () => jcNote.hide("off"));
   AP.url = k => u0(k).then(u => { if (!u && !told && AP.has(k)){ told = true; jcNote("snd", "The sound could not be downloaded, so the device voice is reading. Check the internet connection.", null, null, 8000); } return u; }); }
 setTimeout(() => { if (!document.getElementById("intro")) document.documentElement.classList.remove("introwait"); }, 1500);   // v1.55.0 guard: never keep the lesson screen hidden without an intro
 if ("serviceWorker" in navigator && window.KO_SW){
-  const SW = navigator.serviceWorker, had = !!SW.controller; let told = false;
+  const SW = navigator.serviceWorker, had = !!SW.controller, was = had ? SW.controller.scriptURL : ""; let told = false;
   SW.register("sw.js" + (LX ? "?lang=" + LG : "")).then(reg => {
     /* an app kept open on the home screen is not reloaded for days: look for a new version when it comes back to the front (at most every 30 min) */
     let last = Date.now();
     document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - last > 30 * 60e3){ last = Date.now(); reg.update().catch(() => {}); } });
   }).catch(() => {});
   /* the new sw.js takes over by itself (skipWaiting); on the very first visit there was no old one, so nothing to say */
-  SW.addEventListener("controllerchange", () => { if (!had || told) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
+  /* v1.61.4 (RYU 2026-12-02): each explanation language has its own sw.js?lang=<code>, so a language change also swaps the
+     service worker; that is not a new version, so say nothing unless the new one is the same file (same ?lang) as before */
+  SW.addEventListener("controllerchange", () => { const now = SW.controller ? SW.controller.scriptURL : "";
+    if (!had || told || !now || now !== was) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
 }
 /* v1.21.12 (RYU): tapping the title at the top left (or "JeyCampus" in the sticky bar) goes back to the first menu's first lesson, at the top */
 /* v1.25.5 (RYU 2026-11-27): it now opens the intro page (src/intro.js); the old jump stays as the fallback */
