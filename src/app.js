@@ -218,10 +218,15 @@ function drawBand(b){
 /* ---------- lesson view ---------- */
 const sec = (key, ...kids) => kids.flat().filter(Boolean).length ? h("section", {class: "sec"}, h("h3", null, T.sec[key],
   key === "l" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playWord(ev.currentTarget.closest(".sec").querySelector(".letters"))}, ico("rep"), T.repLetters)
-  : key === "c" || key === "e" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playWord(ev.currentTarget.closest(".sec").querySelector(".rows"))}, ico("rep"), T.repGroup)
+  : key === "c" || key === "e" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playWord(ev.currentTarget.closest(".sec").querySelector(".rows,.exs"))}, ico("rep"), T.repGroup)
   : key === "dl" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playDialogue(ev.currentTarget.closest(".sec").querySelector(".dlg"))}, ico("rep"), T.repDlg)
   /* words and expressions: repeat the whole section, word by word, same place and look as the dialogue repeat (RYU 2026-11-14) */
   : null), kids) : null;   // 단어 / 자주 쓰는 표현 group repeat button removed, title and line stay (RYU 2026-11-22, v2.33)
+/* 문장규칙 card (core design §26): head = lesson pattern (title) + the rule, lines below as in the word cards */
+const ruleHead = b => (b.m || []).length ? h("div", {class: "line head wh rulehd"}, h("div", {class: "whb"}, h("div", {class: "k ko"}, b.t),
+  b.m.map(m => [h("div", {class: "ehs"}, h("span", {class: "m"}, m[1] || m[0])), S.showKo && m[1] ? h("div", {class: "rko ko"}, m[0]) : null]))) : null;
+const ruleCard = (b, head, lines) => h("div", {class: "word wc rcard" + (head ? "" : " nohd")}, head, h("div", {class: "exs"}, lines));
+const secT = (key, title, ...kids) => { const s = sec(key, ...kids); if (s) s.querySelector("h3").firstChild.textContent = title; return s; };
 const note = pair => [h("p", {class: "note-lo"}, pair[1] || pair[0]), S.showKo && pair[1] ? h("p", {class: "note-ko ko"}, pair[0]) : null];
 /* ※ key words of a sentence: [[word, Lao-script reading, Lao meaning], …] */
 const gloss = g => g && g.length ? h("div", {class: "gl"}, "※ ", g.flatMap((x, j) => [j ? " · " : null, h("span", {class: "ko"}, x[0]), " ", h("span", {class: "p"}, x[1]), " (", h("span", {class: "gm"}, x[2]), ")"])) : null;
@@ -300,15 +305,17 @@ function renderLearn(b){
   return [
     lis ? dlSec : null,   // 듣기연습: the text comes first (v2.45)
     b.yt ? h("p", {class: "ytrow"}, h("a", {class: "btn ytbtn", href: b.yt, target: "_blank", rel: "noopener"}, "▶ Watch the MV on YouTube ", h("span", {class: "ko"}, "뮤직비디오 보기"))) : null,   // K-POP: find the official MV (no lyrics in the app) (v2.46)
-    sec("m", (b.m || []).map(m => h("div", {class: "tip"}, note(m)))),
+    /* 문장규칙 (RYU 2026-12-01, core design §26): the rule is the head of a word-card-shaped card holding the word forms;
+       the example sentences sit in the same card shape. A lesson with neither keeps the old tip box. */
+    (b.c || []).length || (b.e || []).length ? null : sec("m", (b.m || []).map(m => h("div", {class: "tip"}, note(m)))),
     /* letters (ຕົວອັກສອນ) section dropped from the sentence tab: the letters are studied in the word tab (RYU 2026-11-16, v1.75) */
     b.x && b.x.length > 1 ? sec("x", h("div", {class: "tablewrap"}, h("table", null,
       h("thead", null, h("tr", null, b.x[0].map(c => h("th", {class: "ko"}, c)))),
       h("tbody", null, b.x.slice(1).map(r => h("tr", null, r.map(c => h("td", null, c)))))))) : null,
     /* expression lessons show their expressions first, so 1-01-01 opens with 안녕하세요? (RYU 2026-11-18, v1.85) */
     ...(b.type === "표현" ? [sec("f", (b.f || []).map(wordBox)), sec("w", (b.w || []).map(wordBox))] : [sec("w", (b.w || []).map(wordBox)), sec("f", (b.f || []).map(wordBox))]),
-    sec("c", (b.c || []).length ? h("div", {class: "rows grid2 cg"}, b.c.map(c => cline(c[1], c[2], c[3], "", null, c[4], c[4] ? null : c[0]))) : null),
-    sec("e", (b.e || []).length ? h("div", {class: "rows grid2 cg"}, b.e.map(e => cline(e[0], e[1], e[2], "", null, e[3]))) : null),
+    (b.c || []).length ? secT("c", (b.m || []).length ? T.sec.m : T.sec.c, ruleCard(b, ruleHead(b), b.c.map(c => cline(c[1], c[2], c[3], "ex", null, c[4], c[4] ? null : c[0])))) : null,
+    (b.e || []).length ? secT("e", (b.m || []).length && !(b.c || []).length ? T.sec.m : T.sec.e, ruleCard(b, (b.c || []).length ? null : ruleHead(b), b.e.map(e => cline(e[0], e[1], e[2], "ex", null, e[3])))) : null,
     /* pairs (SpeakWorld 짝 문장 비교 look, RYU 2026-11-30): each side a box, Korean bold, its meaning grey under it; a tap plays that side on its own (RYU 2026-11-30); kept out of 묶음 재생 (no data-say), so lesson playback is unchanged */
     sec("pr", (b.pr || []).length ? h("div", {class: "pairs pc"}, b.pr.map(p => h("div", {class: "pair"}, p.flatMap((x, j) => { const m = /^(.*[가-힣)]\S*)\s+([^가-힣]+)$/.exec(x), ko = m ? m[1] : x, c = h("div", {class: "pv", "data-ps": ko, onclick: pairPlay}, h("button", {class: "spk", type: "button", "aria-label": "Listen"}, ico("spk")), h("div", {class: "pt"}, h("div", {class: "k ko"}, ko), m ? h("div", {class: "m"}, m[2].trim()) : null)); return j ? [h("i", {class: "vs", "aria-hidden": "true"}, "↔"), c] : [c]; })))) : null),
     lis ? null : dlSec,

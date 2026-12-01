@@ -1,4 +1,4 @@
-/* core design v1.19 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.20 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -539,3 +539,14 @@ html.tab #app .tq>h3{font-size:19px!important}
   #app .wcard .fr .k,#app .wcard .bk .p{margin-right:84px}
   #app .wcard .fr .k.bfull{margin-top:36px}
 }
+
+/* ---------- 26. 문장규칙 예문보기 (RYU 2026-12-01 OK on the mockup): the rule is the head of a word-card-shaped card (pattern big,
+   rule bold, Korean rule small), the word forms are its lines; example sentences in the same card shape without a head ---------- */
+#app .rcard .rulehd{cursor:default}
+#app .rcard .rulehd .whb{display:block}
+#app .rcard .rulehd .k{font-size:25px}
+#app .rcard .rulehd .ehs .m{font-weight:600;color:var(--ink);font-size:15px;line-height:1.5}
+#app .rcard .rulehd .rko{font-size:13.5px;color:var(--muted);margin-top:3px;line-height:1.5}
+#app .rcard.nohd>.exs{padding-top:8px}
+html.tab #app .rcard .rulehd .ehs .m{font-size:19px}
+html.tab #app .rcard .rulehd .rko{font-size:17px}
