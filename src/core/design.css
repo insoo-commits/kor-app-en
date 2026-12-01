@@ -1,4 +1,4 @@
-/* core design v1.20 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.21 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -550,3 +550,41 @@ html.tab #app .tq>h3{font-size:19px!important}
 #app .rcard.nohd>.exs{padding-top:8px}
 html.tab #app .rcard .rulehd .ehs .m{font-size:19px}
 html.tab #app .rcard .rulehd .rko{font-size:17px}
+
+/* 27. TOPIK pages as tight as the lessons (RYU 2026-12-01: "줄간격도 넓고 짜임새 있어 보이지 않아 … 다른 파트의 줄간격 등을 참고해"):
+   guide text = lesson tip text (14px, 1.55), table rows = tip rows, question head = word-card head, choices = review-question rows,
+   reading text = example sentence size; smaller gaps between boxes and cards. */
+#app .tpbox{gap:8px;padding:10px 12px}
+#app .tpbox>.ib>h3{font-size:13.5px!important;padding:8px 0 6px!important;margin:0 12px!important}
+#app .tpbox>.ib>.ibb{padding:6px 12px 6px!important;font-size:14px;line-height:1.55}
+#app .tpbox .ibb p{margin:0 0 4px!important;font-size:14px;line-height:1.55}
+#app .tpbox .ibb ul,#app .tpbox .ibb ol{margin:0 0 4px;font-size:14px;line-height:1.55}
+#app .tpbox .ibb li{margin:0 0 2px}
+#app .tpbox .ib-f>.ibb{padding-top:6px!important}
+#app .tpbox .facts{border-spacing:0 3px!important;margin:0 0 2px!important;font-size:13.5px}
+#app .tpbox .facts th,#app .tpbox .facts td{padding:4px 10px!important;line-height:1.45!important;font-size:13.5px}
+#app .tpbox .facts th{font-size:12.5px;width:28%}
+#app .tpbox .terms{gap:5px;padding:0 0 4px!important;margin:2px 0 0!important}
+#app .tpbox .terms div{padding:1px 10px!important;font-size:12.5px}
+#app .tpbox .terms .ko{font-size:14px}
+#app .tq>h3{margin:0 0 10px!important}
+#app .tq .tqi{margin:0 0 10px;padding:0 0 10px!important}
+#app .tq .tqi>.tqd{padding:8px 14px 8px 12px;margin:0 0 8px;line-height:1.45}
+#app .tq .tqd .tqn{width:24px;height:24px;font-size:13px;margin-right:8px}
+#app .tq .tqi{--ind:32px}
+#app .tq .tqd .tqdt>.ko{font-size:16px;line-height:1.45}
+#app .tq .tqdl{font-size:13.5px;line-height:1.45;margin:1px 0 0}
+#app .tq .tqd .tqplay{padding-top:4px;padding-bottom:4px;min-height:0;font-size:13px}
+#app .tq .tqo{gap:6px}
+#app .tq .tqo .choice{padding:5px 12px!important;font-size:15.5px!important;line-height:1.45!important;border-radius:10px}
+#app .tq .tqp{font-size:15.5px!important;line-height:1.6!important;padding:7px 12px!important;margin-top:0!important;margin-bottom:8px!important}
+#app .tq .tqp .notice{padding:7px 12px;line-height:1.6}
+#app .tq .tqsd{margin-bottom:8px;padding:2px 12px}
+#app .tq .tqsub{padding-top:8px;margin-top:8px}
+#app .tq .tqq{font-size:15px;line-height:1.45;margin-bottom:6px}
+#app .tq .tqx{margin-top:8px;padding:8px 12px}
+#app .tq .tqx p{font-size:14px;line-height:1.55;margin:4px 0 6px}
+#app .tq .tqx .res{font-size:14.5px;margin-bottom:2px}
+#app .tqsc{margin:2px auto 8px;padding:6px 16px}
+@media (max-width:600px){#app .tq .tqi>.tqd{padding:8px 10px}#app .tq .tqo .choice{font-size:15px!important}#app .tq .tqp{font-size:15px!important}}
+html.tab #app .tpbox .ibb p,html.tab #app .tpbox>.ib>.ibb{font-size:17px}html.tab #app .tq .tqd .tqdt>.ko{font-size:19px}html.tab #app .tq .tqo .choice{font-size:18.5px!important}
