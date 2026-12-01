@@ -72,3 +72,16 @@ html #app #band .tipbox p.bl{padding:7px 11px!important}
 html #app #band .tipbox p.bl.ex .bk{margin-bottom:4px}
 html.tab #app #band .bandtxt p.intro,html.tab #app #band p.intro{font-size:16px!important}
 html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!important}
+/* v1.50.0 RYU 2026-12-01: the soft light circle at the hero top-right is now a round badge with a designed Korean flag (태극기: taegeuk + four
+   trigrams) in the same bright glow, like SpeakWorld's country badges. img/flag/kr.svg */
+#app .top::before{display:none}
+#app .top .hflag{position:absolute;top:20px;right:24px;width:66px;height:66px;border-radius:50%;z-index:2;pointer-events:none;
+ border:3px solid #fff;box-shadow:0 0 0 7px rgba(255,255,255,.18),0 0 36px 10px rgba(255,255,255,.32),0 6px 14px rgba(0,0,0,.28)}
+#app .top .hflag img{display:block;width:100%;height:100%;border-radius:50%}
+#app .top .hflag::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.55),rgba(255,255,255,0) 46%),radial-gradient(circle at 50% 50%,transparent 62%,rgba(0,0,0,.12) 100%)}
+@media (max-width:900px){#app header.top img.jeyhd{right:104px}}
+@media (max-width:600px){
+ #app .top .hflag{top:9px;right:6px;width:28px;height:28px;border-width:2px;box-shadow:0 0 0 3px rgba(255,255,255,.18),0 0 16px 4px rgba(255,255,255,.3),0 3px 8px rgba(0,0,0,.25)}
+ #app header.top img.jeyhd{right:33px!important;max-height:64px!important;top:8px}
+ #app .top .brand{max-width:calc(100% - 88px)}
+}
