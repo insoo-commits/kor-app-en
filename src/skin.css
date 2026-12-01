@@ -203,7 +203,7 @@
 
 /* kor-app specifics */
 #app .top .scene{display:none}
-#app .top{isolation:isolate;overflow:hidden;position:relative}
+#app .top{isolation:isolate;overflow:hidden;overflow:clip;position:relative}   /* overflow clip (2026-12-01): the hero can never be scrolled inside */
 #app .top h1.ko{color:#fff}
 #app .groups::before,#app .groups::after{display:none!important;content:none!important}
 #app .groups .group+.group::before{display:none!important;content:none!important}
