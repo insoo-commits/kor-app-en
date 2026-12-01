@@ -1066,6 +1066,8 @@ function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) 
 const LANGS = META.langs || {}, LG = LANGS[S.lang] ? S.lang : "en", LX = LANGS[LG] || null;
 const LANG_LIST = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["lo", "ພາສາລາວ", "라오스어"]];
 document.documentElement.lang = LG;
+/* v1.51.0 RYU 2026-12-01: the round badge at the hero top-right shows the flag of the country of the language chosen on the intro (English: a globe) */
+{ const fi = document.querySelector("#app .top .hflag img"); if (fi) { fi.src = "img/flag/" + LG + ".svg"; fi.parentNode.classList.add("on"); } }
 if (LX) IDX.forEach(r => { const t = LX.t[r[0]]; if (t) r[4] = t; });
 
 /* ---------- data ---------- */
