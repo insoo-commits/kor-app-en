@@ -1385,14 +1385,14 @@ function cardItems(b){
 function renderCards(b){
   const list = cardItems(b);
   if (!list.length) return [h("p", {class: "empty"}, T.noCards), pnRow(b.code)];
-  return [h("div", {class: "wcards"}, list.map(it => h("div", {class: "wcard", role: "button", tabindex: "0", "data-say": it.say || it.ko, "data-lo": it.lo, onclick: ev => playCard(ev.currentTarget)},
+  return [h("div", {class: "wcardsw"}, h("div", {class: "wcards"}, list.map(it => h("div", {class: "wcard", role: "button", tabindex: "0", "data-say": it.say || it.ko, "data-lo": it.lo, onclick: ev => playCard(ev.currentTarget)},
     h("span", {class: "spk", "aria-hidden": "true"}, ico("spk")),
     (on => h("button", {class: "star" + (on ? " on" : ""), type: "button", "aria-pressed": on ? "true" : "false", "aria-label": "Save this word", title: "Save this word",
       onclick: ev => { ev.stopPropagation(); starToggle(b.code, it, ev.currentTarget); }}, on ? "★" : "☆"))(!!(S.star || {})[nbKey(b.code, it.ko)]),   // ☆ save a word (v1.33)
     /* front: Korean word, short note; back: Lao-script reading, Lao meaning, Korean example, its Lao meaning (RYU 2026-11-16, v1.70) */
     h("div", {class: "fr"}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, h("div", {class: "hn ko"}, it.hn || "")),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
     h("div", {class: "bk"}, h("div", {class: "p"}, it.pr || ""), h("div", {class: "m"}, it.lo),
-      it.ex ? [h("div", {class: "exk ko"}, it.ex[0]), h("div", {class: "exm"}, it.ex[2])] : null)))),
+      it.ex ? [h("div", {class: "exk ko"}, it.ex[0]), h("div", {class: "exm"}, it.ex[2])] : null))))),   // .wcardsw: width box for the SpeakWorld card columns (core design §25)
     pnRow(b.code)];   // prev / next lesson at the bottom, as on the sentence tab (RYU 2026-11-21, v2.26; Space on the key line v2.27)
 }
 
@@ -1790,8 +1790,13 @@ function tprMount(box){
   paint();
 }
 /* word cards: a word that does not fit its line is shrunk until it does, so every word stays on one line at the same height */
-function fitWords(){ document.querySelectorAll(".wcard .k").forEach(k => { let fs = parseFloat(getComputedStyle(k).fontSize);
-  while (k.scrollWidth > k.clientWidth + 1 && fs > 11){ fs -= 1; k.style.fontSize = fs + "px"; } }); }
+/* core design §25 (RYU 2026-12-01, = SpeakWorld fitBig v1.13.0): a headword that would shrink a lot beside ☆/speaker goes on its own line
+   under them (.bfull), and then every card of the set does the same, so the words of a row stay on one line height */
+function fitWords(){ const fit = (k, m) => { k.style.fontSize = ""; let f = parseFloat(getComputedStyle(k).fontSize); const f0 = f; m = Math.max(11, f * m);
+    while (k.scrollWidth > k.clientWidth + 1 && f > m){ f -= 1; k.style.fontSize = f + "px"; } return f / f0; };
+  document.querySelectorAll(".wcards").forEach(g => { const ks = [...g.querySelectorAll(".wcard .fr .k")]; ks.forEach(k => k.classList.remove("bfull"));
+    const need = ks.some(k => fit(k, 0.8) < 0.82 || k.scrollWidth > k.clientWidth + 1);
+    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); }
 addEventListener("resize", () => { if (S.mode === "cards"){ document.querySelectorAll(".wcard .k").forEach(k => k.style.fontSize = ""); fitWords(); } });
 /* last screen first, as PhasaLAO / PhasaKAO v2.99 (RYU 2026-11-28, v1.33): the clean screen is kept in localStorage ("jc-snap");
    index.html shows it at once on the next start, before app.js and the lesson data arrive, with a "Loading… (n s)" pill in the chosen language.

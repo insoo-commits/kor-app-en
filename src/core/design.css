@@ -1,4 +1,4 @@
-/* core design v1.18 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.19 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -506,3 +506,36 @@ html.tab #app .tq>h3{font-size:19px!important}
 #app .tq .tqd .tqplay{border-radius:999px}
 #app .tqsc:empty{display:none}
 @media (max-width:600px){#app .tq .tqi>.tqd{padding:10px 12px 10px 10px}#app .tq .tqi>:not(.tqd),#app .tq .tqi>.tqo{margin-left:12px;margin-right:12px}}
+
+/* ---------- 25. 단어공부 word cards = SpeakWorld v1.10.0/v1.13.0 (RYU 2026-12-01 "단어학습 모양과 형식을 world에 맞춰"):
+   columns by the width there is (1 → 8, centred), ☆ beside the speaker at the top right (same round pale buttons),
+   cards only as tall as their words, 12px corners; a long headword goes under the buttons (fitWords .bfull) ---------- */
+#app .wcardsw{container:wcards/inline-size}
+#app .wcards{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important;grid-template-columns:none!important}
+#app .wcards>.wcard{flex:0 0 100%!important;min-width:0;box-sizing:border-box}
+@container wcards (min-width:350px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 10px)/2)!important}}
+@container wcards (min-width:530px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 20px)/3)!important}}
+@container wcards (min-width:710px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 30px)/4)!important}}
+@container wcards (min-width:890px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 40px)/5)!important}}
+@container wcards (min-width:1070px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 50px)/6)!important}}
+@container wcards (min-width:1250px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 60px)/7)!important}}
+@container wcards (min-width:1430px){html:not(.tab) #app .wcards>.wcard{flex-basis:calc((100% - 70px)/8)!important}}
+@container wcards (min-width:470px){html.tab #app .wcards>.wcard{flex-basis:calc((100% - 10px)/2)!important}}
+@container wcards (min-width:710px){html.tab #app .wcards>.wcard{flex-basis:calc((100% - 20px)/3)!important}}
+@container wcards (min-width:950px){html.tab #app .wcards>.wcard{flex-basis:calc((100% - 30px)/4)!important}}
+@container wcards (min-width:1190px){html.tab #app .wcards>.wcard{flex-basis:calc((100% - 40px)/5)!important}}
+#app .wcard{border-radius:12px!important;min-height:120px!important;padding:12px 14px!important;align-content:start!important;grid-template-columns:minmax(0,1fr)!important}
+#app .wcard>.fr,#app .wcard>.bk{min-width:0}
+#app .wcard>.spk,#app .wcard>.star{position:absolute!important;top:6px!important;bottom:auto!important;width:32px!important;height:32px!important;transform:none!important;margin:0!important}
+#app .wcard>.spk{right:6px!important}
+#app .wcard>.star{right:44px!important}
+#app .wcard .fr .k,#app .wcard .bk .p{margin-right:74px}
+#app .wcard .fr .k.bfull{margin-right:0!important;margin-top:30px}
+/* PC: .k and .bk .p are zoomed .8 (section 18), so their space beside the buttons is 74 / .8 */
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#app .wcard .fr .k,#app .wcard .bk .p{margin-right:93px}#app .wcard .fr .k.bfull{margin-top:38px}}
+@media (max-width:560px){
+  #app .wcard>.spk,#app .wcard>.star{width:36px!important;height:36px!important}
+  #app .wcard>.star{right:48px!important}
+  #app .wcard .fr .k,#app .wcard .bk .p{margin-right:84px}
+  #app .wcard .fr .k.bfull{margin-top:36px}
+}
