@@ -132,3 +132,16 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 #app .tiptog{white-space:nowrap}#app .tiptog .kosm{margin-left:0}
 #app .relbox .relhd .kosm{margin-left:-2px}
 @media (max-width:600px){#app .mine .mn .ml{display:block}#app .mine .mn .ml .kosm{display:block;margin-left:0;font-size:.9em;line-height:1.25}}
+/* v1.59.0 (RYU 2026-12-02, 개선안 2-4 A안): first-visit tips — the page dims, the real button stays lit, a bubble with Jey under / over it */
+.jctour-hole{position:fixed;z-index:2147483000;border-radius:16px;box-shadow:0 0 0 4px #fff,0 0 0 200vmax rgba(8,20,35,.58);pointer-events:none;transition:left .2s,top .2s,width .2s,height .2s}
+.jctour{position:fixed;z-index:2147483001;background:#fff;color:#14212E;border-radius:18px;padding:16px 16px 12px;box-shadow:0 14px 40px rgba(0,20,45,.35);width:min(340px,calc(100vw - 24px));box-sizing:border-box;font:15px/1.5 "Noto Sans","IBM Plex Sans KR",sans-serif;transition:left .2s,top .2s}
+.jctour .hd{display:flex;gap:10px;align-items:center;margin-bottom:6px}.jctour .tjey{width:34px;height:46px;object-fit:contain;flex:none}
+.jctour b{font-size:16px;display:block;line-height:1.3}.jctour .hd .ko{display:block;color:#6a7787;font-size:12.5px}
+.jctour p{margin:0 0 10px}.jctour .ft{display:flex;align-items:center;gap:8px}
+.jctour .dots{flex:1;display:flex;gap:5px}.jctour .dots i{width:7px;height:7px;border-radius:50%;background:#c9d4df}.jctour .dots i.on{background:#005595;width:18px;border-radius:4px}
+.jctour button{font:600 14px/1 inherit;font-family:inherit;border:0;border-radius:999px;padding:10px 16px;min-height:40px;cursor:pointer;white-space:nowrap}
+.jctour .sk{background:transparent;color:#5a6b7c}.jctour .nx{background:#005595;color:#fff}
+.jctour::before{content:"";position:absolute;width:14px;height:14px;background:inherit;transform:rotate(45deg);left:var(--ax,40px)}.jctour.up::before{top:-7px}.jctour.dn::before{bottom:-7px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .jctour{background:#1B2733;color:#E4ECF3}:root:not([data-theme="light"]) .jctour .dots i{background:#3a4b5c}:root:not([data-theme="light"]) .jctour .nx,:root:not([data-theme="light"]) .jctour .dots i.on{background:#4F9BD8}:root:not([data-theme="light"]) .jctour .sk,:root:not([data-theme="light"]) .jctour .hd .ko{color:#9AAABB}:root:not([data-theme="light"]) .jctour-hole{box-shadow:0 0 0 4px #4F9BD8,0 0 0 200vmax rgba(0,0,0,.62)}}
+:root[data-theme="dark"] .jctour{background:#1B2733;color:#E4ECF3}:root[data-theme="dark"] .jctour .dots i{background:#3a4b5c}:root[data-theme="dark"] .jctour .nx,:root[data-theme="dark"] .jctour .dots i.on{background:#4F9BD8}:root[data-theme="dark"] .jctour .sk,:root[data-theme="dark"] .jctour .hd .ko{color:#9AAABB}:root[data-theme="dark"] .jctour-hole{box-shadow:0 0 0 4px #4F9BD8,0 0 0 200vmax rgba(0,0,0,.62)}
+#app .info .tourag{margin:0 0 14px}#app .info .tourag .retry{font:inherit;font-weight:600;padding:10px 20px;border-radius:999px;border:0;background:var(--accent,#005595);color:#fff;cursor:pointer}

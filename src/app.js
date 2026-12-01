@@ -580,12 +580,13 @@ function render(){
     if (b.code.startsWith("TP-") && !art.querySelector(".ib")) ibGroup(art);
     if (b.code.startsWith("TP-") && !art.querySelector("#tpRandom")) tpBox(art);   // v1.50 (RYU 2026-12-01, as PhasaKAO v3.43): TOPIK guide = one pale box like the lesson head
     if (b.code.startsWith("HP-") && !b.code.startsWith("HP-C") && !art.querySelector(".ib")) hpBoxes(art, b.code);   // v1.21.13 (RYU): help pages in boxes, menu overview as area cards   // v1.19.18 (RYU): TOPIK guide pages, each group in a box   // TOPIK random practice (v1.17)
+    if (b.code === "HP-B-01") art.prepend(h("p", {class: "tourag"}, h("button", {type: "button", class: "retry", onclick: () => JC.tour && JC.tour()}, "Show the first-visit tips again", h("span", {class: "ko kosm"}, "처음 안내 다시 보기"))));   // v1.59.0
     const bq = !b.tq ? b : MOCK[b.code] ? mockBundle(b) : isPage(b.code) ? pageBundle(b) : b;   // mock tests: a new random sheet (v1.17)
     view.replaceChildren(art, bq.tq ? tqView(bq) : "", pnRow(b.code)); return; }
   /* the two repeat buttons sit in the control bar above its bottom line, learn tab only (RYU 2026-11-16, v1.67) */
   $("ctlrep").replaceChildren(...(S.mode !== "quiz" ? [
     h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true)}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
-    h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "G"))] : []));   // key badges, PC and pad only (v2.25)
+    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "G"))] : []));   // key badges, PC and pad only (v2.25)
   { const ph = matchMedia("(max-width:560px)").matches;   // phone: Lao-voice checkbox on the left of the two play buttons, one line (RYU 2026-11-22, v2.40)
     const lbl = loLbl || (loLbl = $("loLbl"));   // keep a reference: replaceChildren above detaches it, then $() finds nothing (v2.44 "null" fix)
     if (ph && S.mode !== "quiz") $("ctlrep").prepend(lbl); else $("kbinfo").append(lbl); }
@@ -1040,6 +1041,63 @@ if ("serviceWorker" in navigator && window.KO_SW){
   for (const e of [document.querySelector(".top .brand"), document.querySelector("#stick .strow > b")]) if (e){
     e.style.cursor = "pointer"; e.setAttribute("role", "link"); e.setAttribute("tabindex", "0"); e.title = "JeyCampus";
     e.addEventListener("click", home); e.addEventListener("keydown", ev => { if (ev.key === "Enter") home(); }); } })();
+/* v1.59.0 (RYU 2026-12-02, 개선안 2-4 A안): first visit = three bubbles that point at the real buttons, once:
+   ① Play lesson ② the Sentences / Words / Quiz tabs ③ 내 학습 cards. Next / Skip / Got it (Esc = skip); "jc-tour" = seen.
+   A device that already has lessons in 내 학습 never sees it. Waits for the intro, the wait screen, a search, a quiz tab or sound.
+   도움말 > 처음 시작하기 (HP-B-01) has a button to see it again (JC.tour). Texts in ui.tsv; the Korean under each title stays. */
+const jcTour = (() => {
+  const K = "jc-tour", ST3 = [
+    {el: () => [...document.querySelectorAll("#ctlrep .wrepB")].find(b => b.offsetParent), t: "Start with Play lesson", ko: "묶음 재생", p: "Every line plays in Korean, then in your language. Tap any line to hear it again."},
+    {el: () => document.querySelector("#controls .seg"), t: "Then try Words and Quiz", ko: "단어 · 퀴즈", p: "Words shows each word with example sentences. Quiz checks what you learned."},
+    {el: () => $("mine"), t: "Your progress is saved here", ko: "내 학습", p: "A lesson counts after 10 seconds on screen. Come back each day to keep your streak."}];
+  let on = false, i = 0, hole, bub, raf = 0, iv = 0;
+  const get = () => { try { return localStorage.getItem(K); } catch (e) { return "1"; } };
+  const set = v => { try { if (v) localStorage.setItem(K, v); else localStorage.removeItem(K); } catch (e) {} };
+  const ready = () => !introUp() && !document.querySelector(".jw") && !query && !P.mode && S.mode === "learn" && !$("controls").hidden && document.visibilityState === "visible" && ST3[0].el();
+  function place(){
+    raf = 0; if (!on) return;
+    const el = ST3[i].el(); if (!el){ end(); return; }
+    const Z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1, q = el.getBoundingClientRect(), W = innerWidth / Z, H = innerHeight / Z;
+    const r = {l: q.left / Z, t: q.top / Z, w: q.width / Z, h: q.height / Z};
+    Object.assign(hole.style, {left: r.l - 6 + "px", top: r.t - 6 + "px", width: r.w + 12 + "px", height: r.h + 12 + "px"});
+    const bw = bub.offsetWidth, bh = bub.offsetHeight, left = Math.min(Math.max(12, r.l + r.w / 2 - bw / 2), W - bw - 12);
+    const below = r.t + r.h + 18 + bh < H || r.t < bh + 30;
+    bub.style.left = left + "px"; bub.style.top = (below ? r.t + r.h + 18 : r.t - bh - 18) + "px";
+    bub.classList.toggle("up", below); bub.classList.toggle("dn", !below);
+    bub.style.setProperty("--ax", Math.max(18, Math.min(bw - 32, r.l + r.w / 2 - left - 7)) + "px");
+  }
+  const later = () => { if (!raf) raf = requestAnimationFrame(place); };
+  function step(n){
+    i = n; const s = ST3[i], el = s.el(); if (!el){ end(); return; }
+    const q = el.getBoundingClientRect();
+    if (q.top < innerHeight * .15 || q.bottom > innerHeight * .55) scrollTo({top: Math.max(0, scrollY + q.top - innerHeight * .3), behavior: "instant"});
+    const last = i === ST3.length - 1;
+    bub.replaceChildren(
+      h("div", {class: "hd"}, jeyPic("jey", "tjey"), h("div", null, h("b", {id: "jctourT"}, s.t), h("span", {class: "ko"}, s.ko))),
+      h("p", null, s.p),
+      h("div", {class: "ft"}, h("div", {class: "dots", "aria-label": (i + 1) + " / " + ST3.length}, ...ST3.map((_, k) => h("i", {class: k === i ? "on" : null}))),
+        last ? null : h("button", {type: "button", class: "sk", onclick: end}, "Skip"),
+        h("button", {type: "button", class: "nx", onclick: () => last ? end() : step(i + 1)}, last ? "Got it" : "Next")));
+    later(); setTimeout(later, 60); setTimeout(() => { const b = bub.querySelector(".nx"); if (b) b.focus({preventScroll: true}); }, 30);
+  }
+  const key = e => { if (on && e.key === "Escape"){ e.stopPropagation(); end(); } };
+  function start(){
+    if (on) return; on = true; set("1");
+    hole = h("div", {class: "jctour-hole", "aria-hidden": "true"}); bub = h("div", {class: "jctour", role: "dialog", "aria-modal": "false", "aria-labelledby": "jctourT"});
+    document.body.append(hole, bub);
+    addEventListener("scroll", later, {passive: true}); addEventListener("resize", later); document.addEventListener("keydown", key, true);
+    step(0);
+  }
+  function end(){
+    on = false; if (hole) hole.remove(); if (bub) bub.remove(); hole = bub = null;
+    removeEventListener("scroll", later); removeEventListener("resize", later); document.removeEventListener("keydown", key, true);
+  }
+  function watch(){ clearInterval(iv); let n = 0; iv = setInterval(() => { if (on || get()){ clearInterval(iv); return; } if (++n > 600){ clearInterval(iv); return; } if (ready()){ clearInterval(iv); setTimeout(() => { if (!on && !get() && ready()) start(); else watch(); }, 700); } }, 1000); }
+  if (!get()){ if (Object.keys(S.seen || {}).length) set("1"); else watch(); }   // devices already in use: no tour
+  return {again(){ set(""); if (S.mode !== "learn"){ S.mode = "learn"; save(); drawControls(); }
+    const c = (S.lastA && S.lastA.K2) || (IDX.find(r => r[3] !== "info") || [])[0]; if (c) go(c); scrollTo(0, 0); watch(); }};
+})();
+JC.tour = jcTour.again;
 })();
 /* phone swipe left / right = next / previous bundle, like the 다음 묶음 / 이전 묶음 buttons (lao-app v3.23, RYU 2026-11-23, v2.49).
    Ignored: screen edges (browser back gesture), menus, pickers, tables that scroll sideways (v2.50: plain tables on 대한민국 pages swipe), the player bar, anything that scrolls sideways,
