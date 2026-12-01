@@ -28,4 +28,4 @@ html.jwait #boot{visibility:hidden}
 .jw.out{opacity:0;transition:opacity .35s}
 
 /* v1.60.0: the home-screen start screen (#jlaunch) = the picture in img/splash, so nothing moves */
-.jw.jl *{animation:none!important}
+.jw.jl *{animation:none!important}.jw.jl .jw-lm{font-size:13px;opacity:0;animation:jwlm .4s ease-out forwards!important}@keyframes jwlm{to{opacity:.6}}
