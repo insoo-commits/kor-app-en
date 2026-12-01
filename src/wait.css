@@ -29,3 +29,6 @@ html.jwait #boot{visibility:hidden}
 
 /* v1.60.0: the home-screen start screen (#jlaunch) = the picture in img/splash, so nothing moves */
 .jw.jl *{animation:none!important}.jw.jl .jw-lm{font-size:13px;opacity:0;animation:jwlm .4s ease-out forwards!important}@keyframes jwlm{to{opacity:.6}}
+/* v1.61.4 (RYU 2026-12-02): PC keeps a scrollbar room (core edge v1.4) but not under the intro (introon). After a language change
+   from the intro the page restarts with the intro still to come (introwait): no room then either, so Jey does not move 7 px sideways */
+html.introwait{scrollbar-gutter:auto}
