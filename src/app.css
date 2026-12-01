@@ -187,3 +187,7 @@ button.mcard{cursor:pointer}
 /* v1.31.0 type scale: moved to the shared core look.css v1.3 (2026-11-28) */
 /* v1.44.0 (RYU 2026-12-01): phone study cards one line lower — "days in a row" under the streak number hidden (the card title says it) */
 @media (max-width:600px){#app .mine .mn-st>b em{display:none!important}}
+/* v1.48.0 RYU 2026-12-01 (= SpeakWorld v1.21.0): JeyJey tilts the head a little now and then, as if curious (app.js adds .eletilt every 4th blink) */
+@keyframes eletilt{0%,100%{transform:rotate(0)}30%,62%{transform:rotate(-5deg)}}
+img.eletilt{transform-origin:50% 90%;animation:eletilt 1.5s ease-in-out}
+@media (prefers-reduced-motion:reduce){img.eletilt{animation:none}}
