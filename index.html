@@ -2579,7 +2579,16 @@ html.introon{overflow:hidden}
 #app .mine .mn-wb{min-height:0!important;padding:4px 14px!important;border-radius:12px;gap:8px}
 #app .mine .mn-wb > span{font-size:13px;line-height:1.2}#app .mine .mn-wb i{font-size:15px;line-height:1}
 
-/* core design v1.15 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* v1.47.2 RYU 2026-12-01: JeyCampus only — lesson intro and tip boxes hold a lot of long text, so tighter lines and slightly smaller letters
+   (was intro 14.5px / tips 14px, line height 1.55). Selectors start with html so they win over core design.css, which comes last. */
+html #app #band .bandtxt p.intro,html #app #band p.intro{font-size:13.5px!important;line-height:1.42!important}
+html #app #band .tipbox,html #app #band .tipbox p{font-size:13px!important;line-height:1.42!important}
+html #app #band .tipbox p.bl{padding:7px 11px!important}
+html #app #band .tipbox p.bl.ex .bk{margin-bottom:4px}
+html.tab #app #band .bandtxt p.intro,html.tab #app #band p.intro{font-size:16px!important}
+html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!important}
+
+/* core design v1.16 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3019,6 +3028,7 @@ html.pre #app header.top .search{display:block!important;visibility:hidden}
 #app #band{border-bottom:0!important}
 #app #controls{background:color-mix(in srgb,var(--accent) 6%,var(--sheet))!important;border:1px solid color-mix(in srgb,var(--accent) 16%,var(--sheet))!important;border-radius:14px!important;margin:4px 20px 6px!important;padding:12px 14px!important}
 #app #controls>.seg,#app #controls .opts{background:color-mix(in srgb,var(--accent) 12%,var(--sheet))!important}
+#app #controls .opts{border-radius:999px!important;padding:3px!important;gap:3px!important;align-items:center!important} /* v1.16 RYU 2026-12-01: the repeat/speed pair sat in a square tinted block on PC/iPad; now a round pill like SpeakWorld */
 #app #controls #kbinfo label,#app #controls #bact .speak.all:not(.act){background:var(--sheet)!important}
 #app #view{border-top:0!important}
 @media (max-width:600px){#app #controls{margin:2px 8px 4px!important;padding:10px 8px!important;border-radius:12px!important}}
