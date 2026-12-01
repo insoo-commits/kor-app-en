@@ -36,7 +36,12 @@ function launch(){
   d.innerHTML='<div class="jw-mark" aria-hidden="true">한</div><div class="jw-c"><div class="jw-hi"><span class="jw-bub">안녕하세요!</span><img src="img/jey/jey.webp" alt="" width="80" height="112"></div>'+
     '<div class="jw-nm"><b>JeyCampus</b></div><div class="jw-msg">Korean for JJ Campus Life · 캠퍼스라이프 한국어</div></div>';
   document.body.appendChild(d);
-  setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},1200);
+  /* v1.61.3 (RYU 2026-12-02): it stays until the app (intro or lessons) is really there, at least 1.2 s, so a slow start shows nothing
+     else in between; still waiting after 2.5 s → a small loading line (same in SpeakWorld v1.27.3, PhasaKAO v3.49.0) */
+  var t0=Date.now(),gone=0,lm=0;function end(){if(gone)return;gone=1;clearInterval(iv);d.classList.add("out");setTimeout(function(){d.remove()},400)}
+  var iv=setInterval(function(){var n=Date.now()-t0;if(n>=1200&&window.JC&&!document.getElementById("boot"))end();
+    else if(n>2500&&!lm){lm=1;var m=document.createElement("div");m.className="jw-lm";m.textContent="Loading… · 불러오는 중";d.querySelector(".jw-c").appendChild(m)}},80);
+  setTimeout(end,15000);
 }
 var L=st().lang||"en";if(!NM[L])L="en";
 var d=build(L),R=document.documentElement;d.id="jwait";document.body.appendChild(d);R.classList.add("jwait");
