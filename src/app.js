@@ -64,6 +64,17 @@ const bundle = code => (cache.get(areaOf(code)) || []).find(b => b.code === code
 /* ---------- speech (RYU's playback rules, same as the Lao app) ----------
    one 🔊: that line repeats until stopped · word: Korean, Lao meaning, Korean, then Korean only for the remaining N-1
    sentence: exactly N times · bundle repeat: this bundle round and round · all repeat: every bundle in app order, then back to the first */
+/* tips in 2 balanced columns (RYU 2026-12-01, SpeakWorld v1.20.0): the two with the most similar length on the top row, then the next most
+   similar pair; with an odd count the one left over goes last and takes both columns (core design.css §21, PC only) */
+function balTips(bx){
+  const L = [...bx.children].map(el => ({el, n: el.textContent.replace(/\s+/g, " ").trim().length + 6 * el.querySelectorAll(".ni").length})), rows = [];
+  while (L.length > 1){ let a = 0, b = 1, d = 1e9;
+    for (let x = 0; x < L.length; x++) for (let y = x + 1; y < L.length; y++){ const k = Math.abs(L[x].n - L[y].n); if (k < d){ d = k; a = x; b = y; } }
+    rows.push([L[a], L[b]]); L.splice(b, 1); L.splice(a, 1); }
+  rows.forEach(r => r.forEach(o => bx.appendChild(o.el)));
+  if (L.length){ L[0].el.classList.add("sp2"); bx.appendChild(L[0].el); }
+  bx.classList.add("bal"); return bx;
+}
 let TIPOPEN = false;   // v1.19.19: phone tips folded until opened
 let loLbl = document.getElementById("loLbl");   // taken at start: on a phone the restored last screen (v1.33) has it inside #ctlrep, which the first render empties ("null" fix)
 const AP = makeAudioPack({db: "koen-audio"});   // clips come in one pack per lesson (v0.5)
@@ -191,7 +202,7 @@ function drawBand(b){
       /* v1.19.19 (RYU): on phones the tips fold behind a button so the first sentence shows sooner */
       b && b.tp && b.tp.length ? h("button", {class: "tiptog", type: "button", "aria-expanded": String(TIPOPEN), onclick: ev => { TIPOPEN = !TIPOPEN; $("band").classList.toggle("tipopen", TIPOPEN); ev.currentTarget.setAttribute("aria-expanded", String(TIPOPEN)); }},
         "Tips ", h("span", {class: "ko"}, "팁 " + b.tp.length), h("i", {"aria-hidden": "true"}, "▾")) : null,
-      b && b.tp && b.tp.length ? h("div", {class: "tipbox"}, b.tp.map(t => tipP(t[1] || t[0]))) : null].filter(Boolean);
+      b && b.tp && b.tp.length ? balTips(h("div", {class: "tipbox"}, b.tp.map(t => tipP(t[1] || t[0])))) : null].filter(Boolean);
   $("band").classList.toggle("tipopen", TIPOPEN);
   /* one picture per sub-group left of the intro (RYU 2026-11-24, v2.55) */
   const sp = (window.KO_SUBPIC || {})[subOf(S.code)];
