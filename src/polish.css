@@ -64,7 +64,7 @@
 #app .mine .mn-wb{min-height:0!important;padding:4px 14px!important;border-radius:12px;gap:8px}
 #app .mine .mn-wb > span{font-size:13px;line-height:1.2}#app .mine .mn-wb i{font-size:15px;line-height:1}
 
-/* v1.47.1 RYU 2026-12-01: JeyCampus only — lesson intro and tip boxes hold a lot of long text, so tighter lines and slightly smaller letters
+/* v1.47.2 RYU 2026-12-01: JeyCampus only — lesson intro and tip boxes hold a lot of long text, so tighter lines and slightly smaller letters
    (was intro 14.5px / tips 14px, line height 1.55). Selectors start with html so they win over core design.css, which comes last. */
 html #app #band .bandtxt p.intro,html #app #band p.intro{font-size:13.5px!important;line-height:1.42!important}
 html #app #band .tipbox,html #app #band .tipbox p{font-size:13px!important;line-height:1.42!important}
