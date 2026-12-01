@@ -2615,7 +2615,7 @@ html.tab #app #band .tipbox,html.tab #app #band .tipbox p{font-size:15.5px!impor
  #app .top .brand{max-width:calc(100% - 88px)}
 }
 
-/* core design v1.17 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.18 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3074,6 +3074,55 @@ html.tab #app .band .bch .ni{font-size:14.5px}html.tab #app .band .bch .ni .ko{f
 #app .band .bandrow .tipbox p.bl{background:var(--sheet)}
 #app .band .bandrow .bandpic{background:transparent!important;align-self:flex-start}   /* no white strip under a picture shorter than the text */
 @media (max-width:600px){#app .band .bandrow{padding:10px 8px;border-radius:12px}}
+
+/* 23. page bottom = SpeakWorld (RYU 2026-12-01): one row with brightness, text size and the app's first-screen button, then one short
+   learning-record line. Audio save, version and copyleft are on the intro page; the listening guide is in Help.
+   (.dlline stays in the page, hidden: the intro's audio-save button presses its link and mirrors its progress.) Needs .fbox around the bottom. */
+#app .fbox{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 14px;padding:14px 8px 28px}
+#app .fbox>*{margin:0!important}
+#app .fbox>.dlline,#app .fbox>.dlnote,#app .fbox>.ver{display:none!important}
+#app .fbox>.prefs,#app .fbox>.introline{order:1}
+#app .fbox>.foot{order:2;flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.55;word-break:keep-all;text-align:center}
+#app .fbox>.foot .ko{font-size:inherit;display:block}
+#app .fbox .fi{width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:5px}
+#app .fbox .introline .pb{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink);padding:6px 15px;font-size:13px;line-height:1.4;cursor:pointer}
+#app .fbox .introline .pb img{vertical-align:0!important}
+html.tab #app .fbox>.foot{font-size:15px}
+
+/* 24. TOPIK pages look like the lessons (RYU 2026-12-01): no second title (the lesson head has it); the guide boxes in one pale rounded box
+   like the lesson head (app.js tpBox: table boxes across, the others two by two in page order), boxes on the plain sheet colour,
+   key words as chips; "Practice questions" = the lesson section title; each question = a word card (accent bar, tinted head row). */
+#app .info.tpinfo>h2,#app .info.tpinfo>.sub2{display:none}
+#app .info.tpinfo{padding:0!important}#app #view:has(> .info.tpinfo){padding-top:0!important}
+#app .tpbox{display:grid;gap:10px;background:color-mix(in srgb,var(--accent) 6%,var(--sheet));border:1px solid color-mix(in srgb,var(--accent) 16%,var(--sheet));border-radius:14px;padding:12px 14px;margin:-8px 0 0}
+@media (min-width:900px){#app .tpbox.bal{grid-template-columns:repeat(2,minmax(0,1fr))}#app .tpbox>.sp2{grid-column:1 / -1}}
+@media (max-width:600px){#app .tpbox{padding:10px 8px;border-radius:12px}}
+#app .tpbox>.ib{margin:0!important;background:var(--sheet)!important;border:1px solid var(--line)!important;border-radius:12px}
+#app .tpbox>.ib>h3{font-size:14.5px}
+#app .tpbox>.ib>.ibb{padding-bottom:4px}
+#app .tpbox .ib-f>.ibb{padding-top:10px}
+#app .tpbox .terms{display:flex!important;flex-wrap:wrap;gap:6px;background:none!important;padding:2px 0 8px!important;margin:6px 0 0!important}
+#app .tpbox .terms div{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--line)!important;border-radius:999px;background:var(--dz-t2);padding:3px 11px!important;font-size:13px;line-height:1.5}
+#app .tpbox .terms div::before{display:none!important}
+#app .tpbox .terms .ko{font-size:15px}
+#app .tpbox .terms .r{margin:0!important;color:var(--accent)}
+#app .tpbox .terms .m{color:var(--muted)}
+/* practice questions */
+#app .tq{margin:4px 0 6px}
+#app .tq>h3{background:none!important;color:var(--ink)!important;border-radius:0!important;border-left:4px solid var(--accent)!important;padding:0 0 6px 10px!important;border-bottom:1px solid var(--line)!important;font-size:13px!important;letter-spacing:.02em;margin:0 0 14px!important}
+#app .tq>h3 .ko{color:inherit}
+#app .tq>h3 .tqnew{border-radius:999px;font-size:12.5px;padding:3px 12px}
+@media (hover:hover) and (pointer:fine){#app .tq>h3{font-size:12px!important}}
+html.tab #app .tq>h3{font-size:19px!important}
+#app .tq .tqi{background:var(--sheet)!important;border:1px solid var(--line)!important;border-left:5px solid var(--accent)!important;border-radius:16px!important;box-shadow:none!important;padding:0 0 14px!important;overflow:hidden;margin:0 0 16px}
+#app .tq .tqi>.tqd{background:var(--dz-t);padding:12px 16px 12px 14px;margin:0 0 12px}
+#app .tq .tqi>:not(.tqd){margin-left:calc(var(--ind) + 14px);margin-right:16px}
+#app .tq .tqi>.tqo,#app .tq .tqi:has(> .tqp) > .tqo{margin-left:calc(var(--ind) + 14px)}
+#app .tq .tqo .choice{background:var(--dz-t2);box-shadow:none;border-radius:12px}
+#app .tq .tqo .choice.right{background:var(--good-soft)}#app .tq .tqo .choice.wrong{background:var(--bad-soft)}
+#app .tq .tqd .tqplay{border-radius:999px}
+#app .tqsc:empty{display:none}
+@media (max-width:600px){#app .tq .tqi>.tqd{padding:10px 12px 10px 10px}#app .tq .tqi>:not(.tqd),#app .tq .tqi>.tqo{margin-left:12px;margin-right:12px}}
 
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
