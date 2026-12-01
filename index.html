@@ -2655,6 +2655,15 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 /* v1.56.0 (개선안 2-1): the other languages' names in the language lists use the small name-only fonts loaded in the head (any explanation language) */
 #intro .lopt .nm,#intro .lchip,.lsopt .lsn{font-family:"Noto Sans","Noto Sans SC","Noto Sans Myanmar","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Lao","IBM Plex Sans KR",system-ui,sans-serif}
 
+/* v1.58.0 (RYU 2026-12-02, 개선안 2-2 A안): the explanation language first, the Korean name small and grey beside it */
+#app .kosm{font-size:.8em;font-weight:500;color:var(--muted)!important;margin-left:.45em;letter-spacing:0;white-space:nowrap}
+#app .mine .mn .ml{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:0;row-gap:0}
+#app .mine .mn .ml .kosm{font-size:.86em;margin-left:.4em}
+#app .mn-nx small .kosm{margin-left:.4em}
+#app .tiptog{white-space:nowrap}#app .tiptog .kosm{margin-left:0}
+#app .relbox .relhd .kosm{margin-left:-2px}
+@media (max-width:600px){#app .mine .mn .ml{display:block}#app .mine .mn .ml .kosm{display:block;margin-left:0;font-size:.9em;line-height:1.25}}
+
 /* core design v1.22 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
@@ -3445,8 +3454,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-02 v1.57.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-02%20v1.57.0","audio/index-"+L+".js?v=2026-12-02%20v1.57.0","app.js?v=2026-12-02%20v1.57.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-02 v1.58.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-02%20v1.58.0","audio/index-"+L+".js?v=2026-12-02%20v1.58.0","app.js?v=2026-12-02%20v1.58.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

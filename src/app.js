@@ -108,11 +108,11 @@ function drawMine(){
   const td = MINE.fresh(S.td, () => ({l: 0, q: 0})), st = streak();
   box.replaceChildren(...[
     /* SpeakWorld v1.8.0 look (RYU 2026-11-30): Korean label on top, the number below with its words small and grey */
-    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("span", {class: "ml ko"}, "연속 학습"), h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st), h("em", null, st === 1 ? "day in a row" : "days in a row"))),
-    h("div", {class: "mn mn-pr"}, h("span", {class: "ml ko"}, "내 진도"), h("b", null, pct + "%", h("em", null, n + " / " + L.length + " lessons")), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
-    h("div", {class: "mn mn-td"}, h("span", {class: "ml ko"}, "오늘 공부"), h("b", null, String(td.l), h("em", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")))),
+    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("span", {class: "ml"}, "Day streak", h("span", {class: "ko kosm"}, "연속 학습")), h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st), h("em", null, st === 1 ? "day in a row" : "days in a row"))),
+    h("div", {class: "mn mn-pr"}, h("span", {class: "ml"}, "My progress", h("span", {class: "ko kosm"}, "내 진도")), h("b", null, pct + "%", h("em", null, n + " / " + L.length + " lessons")), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
+    h("div", {class: "mn mn-td"}, h("span", {class: "ml"}, "Today", h("span", {class: "ko kosm"}, "오늘 공부")), h("b", null, String(td.l), h("em", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")))),
     null,   // v1.37.0 RYU 2026-11-29: no Mistakes & ☆ review (a quiz ends as a quiz; ☆ is only a mark)
-    nx ? h("button", {class: "mn mn-nx", type: "button", onclick: () => { go(nx[0]); scrollTo({top: 0, behavior: "smooth"}); }}, h("small", null, "Next new lesson ", h("span", {class: "ko"}, "다음 새 묶음")), h("span", {class: "ko"}, nx[1]), h("i", {"aria-hidden": "true"}, "→"), jeyPic("jey_side", "nxjey")) : null].filter(Boolean));   // replaceChildren would print a null as text
+    nx ? h("button", {class: "mn mn-nx", type: "button", onclick: () => { go(nx[0]); scrollTo({top: 0, behavior: "smooth"}); }}, h("small", null, "Next new lesson", h("span", {class: "ko kosm"}, "다음 새 묶음")), h("span", {class: "ko"}, nx[1]), h("i", {"aria-hidden": "true"}, "→"), jeyPic("jey_side", "nxjey")) : null].filter(Boolean));   // replaceChildren would print a null as text
 }
 function drawStats(){
   const n = x => Number(x).toLocaleString("en-US");
@@ -204,7 +204,7 @@ function drawBand(b){
       /* tips under the intro, Lao text with Korean words mixed in, one bullet each, like lao-app (RYU 2026-11-16) */
       /* v1.19.19 (RYU): on phones the tips fold behind a button so the first sentence shows sooner */
       b && b.tp && b.tp.length ? h("button", {class: "tiptog", type: "button", "aria-expanded": String(TIPOPEN), onclick: ev => { TIPOPEN = !TIPOPEN; $("band").classList.toggle("tipopen", TIPOPEN); ev.currentTarget.setAttribute("aria-expanded", String(TIPOPEN)); }},
-        "Tips ", h("span", {class: "ko"}, "팁 " + b.tp.length), h("i", {"aria-hidden": "true"}, "▾")) : null,
+        "Tips", " " + b.tp.length, h("span", {class: "ko kosm"}, "팁"), h("i", {"aria-hidden": "true"}, "▾")) : null,
       b && b.tp && b.tp.length ? balTips(h("div", {class: "tipbox"}, b.tp.map(t => tipP(t[1] || t[0])))) : null].filter(Boolean);
   $("band").classList.toggle("tipopen", TIPOPEN);
   /* one picture per sub-group left of the intro (RYU 2026-11-24, v2.55) */
@@ -216,7 +216,11 @@ function drawBand(b){
 }
 
 /* ---------- lesson view ---------- */
-const sec = (key, ...kids) => kids.flat().filter(Boolean).length ? h("section", {class: "sec"}, h("h3", null, T.sec[key],
+/* v1.58.0 (RYU 2026-12-02, 개선안 2-2 A안): titles and labels = the explanation language first, the Korean name small and grey beside it */
+const KOSEC = {"How to form it": "만드는 법", "Letters": "글자", "Table": "표", "Words": "단어", "Useful expressions": "유용한 표현", "Word forms": "활용", "Example sentences": "예문",
+  "Tips": "팁", "Pairs": "짝말", "Dialogue": "대화", "Summary": "정리", "Related lessons": "관련 묶음", "Review questions": "확인 문제"};
+const kosm = en => KOSEC[en] ? h("span", {class: "ko kosm"}, KOSEC[en]) : null;
+const sec = (key, ...kids) => kids.flat().filter(Boolean).length ? h("section", {class: "sec"}, h("h3", null, T.sec[key], kosm(T.sec[key]),
   key === "l" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playWord(ev.currentTarget.closest(".sec").querySelector(".letters"))}, ico("rep"), T.repLetters)
   : key === "c" || key === "e" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playWord(ev.currentTarget.closest(".sec").querySelector(".rows,.exs"))}, ico("rep"), T.repGroup)
   : key === "dl" ? h("button", {class: "wrep hrep", type: "button", onclick: ev => playDialogue(ev.currentTarget.closest(".sec").querySelector(".dlg"))}, ico("rep"), T.repDlg)
@@ -226,7 +230,7 @@ const sec = (key, ...kids) => kids.flat().filter(Boolean).length ? h("section", 
 const ruleHead = b => (b.m || []).length ? h("div", {class: "line head wh rulehd"}, h("div", {class: "whb"}, h("div", {class: "k ko"}, b.t),
   b.m.map(m => [h("div", {class: "ehs"}, h("span", {class: "m"}, m[1] || m[0])), S.showKo && m[1] ? h("div", {class: "rko ko"}, m[0]) : null]))) : null;
 const ruleCard = (b, head, lines) => h("div", {class: "word wc rcard" + (head ? "" : " nohd")}, head, h("div", {class: "exs"}, lines));
-const secT = (key, title, ...kids) => { const s = sec(key, ...kids); if (s) s.querySelector("h3").firstChild.textContent = title; return s; };
+const secT = (key, title, ...kids) => { const s = sec(key, ...kids); if (s){ const h3 = s.querySelector("h3"); h3.firstChild.textContent = title; const k = h3.querySelector(".kosm"), n = kosm(title); if (k) k.replaceWith(n || ""); } return s; };
 const note = pair => [h("p", {class: "note-lo"}, pair[1] || pair[0]), S.showKo && pair[1] ? h("p", {class: "note-ko ko"}, pair[0]) : null];
 /* ※ key words of a sentence: [[word, Lao-script reading, Lao meaning], …] */
 const gloss = g => g && g.length ? h("div", {class: "gl"}, "※ ", g.flatMap((x, j) => [j ? " · " : null, h("span", {class: "ko"}, x[0]), " ", h("span", {class: "p"}, x[1]), " (", h("span", {class: "gm"}, x[2]), ")"])) : null;
@@ -325,7 +329,7 @@ function renderLearn(b){
     /* related lessons, like lao-app (RYU 2026-11-18, v1.80): lessons that use this lesson's words; tap to go there */
     /* related lessons box and prev / next buttons, in the shape RYU showed (2026-11-19, v2.02) */
     (() => { const rel = (META.rel && META.rel[b.code] || []).filter(k => byCode.has(k)); if (!rel.length) return null;
-      return h("div", {class: "relbox"}, h("div", {class: "relhd"}, T.sec.rel, h("span", {class: "ko"}, " 관련 묶음")),
+      return h("div", {class: "relbox"}, h("div", {class: "relhd"}, T.sec.rel, h("span", {class: "ko kosm"}, "관련 묶음")),
         rel.map(k => { const r = IDX[byCode.get(k)];
           return h("button", {class: "relrow", type: "button", onclick: () => go(k)}, h("span", {class: "rc ko"}, ...ordTag(k)), h("span", {class: "ko"}, r[1]), r[4] ? h("span", {class: "ddo"}, r[4]) : null); })); })(),
     pnRow(b.code)
