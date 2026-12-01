@@ -19,6 +19,8 @@ function build(L,first){var n=0;try{n=(+localStorage.getItem("jc-tip")||0)%PH.le
   return d}
 window.JC_WAIT=function(L){try{sessionStorage.setItem("jc-wait",String(Date.now()))}catch(e){}
   try{var d=build(NM[L]?L:"en",1);d.style.cssText+=";z-index:2147483647;opacity:0;transition:opacity .18s";document.body.appendChild(d);requestAnimationFrame(function(){d.style.opacity="1"})}catch(e){}};
+/* v1.46.2 (RYU 2026-12-01): also when going from the intro into the lessons (no restart): the same screen for MIN, then it fades */
+window.JC_WAITSHOW=function(L){try{var d=build(NM[L]?L:"en");document.body.appendChild(d);setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},MIN)}catch(e){}};
 /* after the restart: the same screen until the app's first render has taken the #boot pill away and MIN has passed */
 var t=0;try{t=+sessionStorage.getItem("jc-wait")||0;sessionStorage.removeItem("jc-wait")}catch(e){}
 if(!t||Date.now()-t>15000)return;
