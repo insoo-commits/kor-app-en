@@ -215,7 +215,7 @@ function detectChip(dev){ const x = t(); const name = {phone:{ios:"iPhone · Saf
 function downloads(dev){ const x = t(), ios = (dev === "phone" && os.phone === "ios") || (dev === "pad" && os.pad === "ipad") || (dev === "pc" && os.pc === "safari");
   const poster = {en:1, zh:1, vi:1, uz:1, bn:1, ne:1, my:1, lo:1}[lang] ? lang : "en", hasAudio = !!document.getElementById("dlAll") && !document.getElementById("dlbox").hidden;
   return `<div class="dls">
-   <div class="dl"><span class="ic"><img src="icon-192.png" alt=""></span><span class="tx"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span>${standalone ? '<span class="go y">✓</span>' : `<button type="button" class="go y" data-act="${ios ? "how" : "install"}">${esc(ios ? x.seehow : x.inst)}</button>`}</div>
+   <div class="dl"><span class="ic"><img src="icon-192.png" alt=""></span><span class="tx"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span>${standalone ? '<span class="go y">✓</span>' : `<button type="button" class="go y" data-act="${ios ? "how" : "install"}">${esc(x.inst)}</button>`}</div>
    ${hasAudio ? `<div class="dl"><span class="ic">${ICON.audio}</span><span class="tx"><b>${esc(x.dlv)}</b><small>${esc(x.dlvd.replace("{L}", x.vname))}</small><small class="dlmsg" data-dlmsg></small></span><button type="button" class="go" data-act="audio">${esc(x.save)}</button></div>` : ""}
    <div class="dl"><span class="ic">${ICON.img}</span><span class="tx"><b>${esc(x.dlp)}</b><small>${esc(x.dlpd)}</small></span><a class="go" href="img/help/poster-${poster}.webp" download="JeyCampus-poster-${poster}.webp">${esc(x.dl)}</a></div>
   </div>`; }
@@ -297,7 +297,8 @@ function render(){
   if (FONTS[lang]){ box.style.setProperty("--tf", FONTS[lang]); box.style.setProperty("--tf2", FONTS[lang]); } else { box.style.removeProperty("--tf"); box.style.removeProperty("--tf2"); }
   box.innerHTML = '<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>";
   box.scrollTop = d === curDev ? y : 0; curDev = d;
-  mirrorDl();
+  mirrorDl(); eqBtns(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(eqBtns);
+
   /* v1.30.4 (RYU 2026-11-27): on a phone the chip rows scroll sideways; keep the chosen language in view after the redraw (only the row moves, not the page) */
   box.querySelectorAll(".lchips,.lgrid").forEach(r => { const c = r.querySelector(".lchip.on"); if (c && r.scrollWidth > r.clientWidth){ const a = c.getBoundingClientRect(), b = r.getBoundingClientRect(); r.scrollLeft += a.left - b.left - (r.clientWidth - a.width) / 2; } });
 }
@@ -357,6 +358,13 @@ async function sample(){
 }
 /* v1.31.29 (RYU 2026-11-28): the sample button shows ■ while playing; a tap stops it (as PhasaKAO) */
 function sampleBtn(){ document.querySelectorAll('#intro [data-act="sample"]').forEach(b => { b.innerHTML = playing ? ICON.stop : ICON.play; }); }
+/* RYU 2026-12-01 (= SpeakWorld v1.22.1): the "see how" button seemed to do nothing on phones (the steps sit right above it, so
+   "scroll to centre" did not move); the guide now comes to the top and its steps light up once */
+function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return; const t = s.parentElement.querySelector(".otabs") || s;
+  t.scrollIntoView({behavior: "smooth", block: "start"}); s.classList.remove("flash"); void s.offsetWidth; s.classList.add("flash"); }
+/* RYU 2026-12-01: install / save / download / copy buttons all as wide as the widest one (labels differ by language) */
+function eqBtns(){ if (!box) return; const bs = [...box.querySelectorAll(".dl .go,.addr button")]; bs.forEach(b => b.style.width = "");
+  const w = Math.max(0, ...bs.map(b => b.offsetWidth)); if (w) bs.forEach(b => b.style.width = w + "px"); }
 function toast(msg){ if (!box) return; const el = document.createElement("div"); el.className = "toast"; el.textContent = msg; el.style.position = "fixed"; el.style.bottom = "calc(96px + env(safe-area-inset-bottom,0px))"; box.appendChild(el); setTimeout(() => el.remove(), 2200); }
 /* the app's own "save all audio" button does the work; its progress text is copied here */
 function mirrorDl(){ const src = document.getElementById("dlMsg"), dst = box && box.querySelector("[data-dlmsg]"); if (src && dst) dst.textContent = src.textContent; }
@@ -386,9 +394,9 @@ document.addEventListener("click", ev => {
   else if (a === "sample") sample();
   else if (a === "board") boardOpen();
   else if (a === "copy"){ const done = () => toast(t().copied); try { navigator.clipboard.writeText("https://" + URL_APP).then(done, done); } catch (e) { done(); } }
-  else if (a === "install"){ if (bip){ bip.prompt(); bip.userChoice.then(() => { bip = null; }, () => {}); } else { const el = box.querySelector(".steps"); if (el) el.scrollIntoView({behavior: "smooth", block: "center"}); } }
+  else if (a === "install"){ if (bip){ bip.prompt(); bip.userChoice.then(() => { bip = null; }, () => {}); } else showHow(); }
   else if (a === "audio"){ const d = document.getElementById("dlAll"); if (d) d.click(); }
-  else if (a === "how"){ const el = box.querySelector(".steps"); if (el) el.scrollIntoView({behavior: "smooth", block: "center"}); }
+  else if (a === "how") showHow();
 });
 /* volume (RYU 2026-11-27): the slider row and its handler are the shared part core/vol.js (window.AVOL.row) */
 document.addEventListener("input", ev => { if (box && ev.target.matches("#intro [data-rate]")){ const v = (+ev.target.value).toFixed(1).replace(/\.0$/, ""); setRate(v); const o = ev.target.parentNode.querySelector("output"); if (o) o.textContent = "×" + (+v).toFixed(1); } });
