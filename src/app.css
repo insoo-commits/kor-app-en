@@ -185,3 +185,5 @@ button.mcard{cursor:pointer}
 .info .mgrps .ibml{color:var(--accent);display:flex;align-items:center;gap:8px}.info .mgrps .ibml::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--accent) 35%,var(--line))}
 
 /* v1.31.0 type scale: moved to the shared core look.css v1.3 (2026-11-28) */
+/* v1.44.0 (RYU 2026-12-01): phone study cards one line lower — "days in a row" under the streak number hidden (the card title says it) */
+@media (max-width:600px){#app .mine .mn-st>b em{display:none!important}}

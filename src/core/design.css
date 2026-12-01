@@ -1,4 +1,4 @@
-/* core design v1.11 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.12 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -395,3 +395,42 @@ html.tab #app .sec .word.wc>.line.head .k{font-size:32px!important}html.tab #app
 
 /* 16. Phones hide the "next new lesson" line (it takes a whole row); iPad/PC keep it (RYU 2026-12-01, SpeakWorld v1.16.3) */
 @media (max-width:600px){#app .mine .mn-nx{display:none!important}}
+
+/* 17. main top (SpeakWorld v1.17.0, RYU 2026-12-01): one corner radius for every top box, a lower search box inside the title banner,
+   the study cards sit on the banner's lower edge, every banner line starts on one left edge; phone: search and the 3 cards share their
+   left and right edges, half the old gap under the search box, card text at the top, the "0 / 563" line of My progress hidden (the bar shows it). body.html has .search inside header.top */
+#app{--r:16px}
+#app header.top,#app .search input,#app .mine .mn,#app .menubox,#app .sheet{border-radius:var(--r)!important}
+#app header.top{padding:24px 28px 56px!important;gap:6px!important;box-shadow:0 10px 30px -12px color-mix(in srgb,var(--accent) 55%,transparent)!important}
+#app header.top .eyebrow{padding-left:0!important;margin-left:0!important}
+#app header.top .stats{margin-left:0!important}
+#app header.top .search{order:9;flex:0 0 auto;display:block;width:min(600px,calc(100% - 200px));margin:12px 0 0!important;padding:0!important;position:relative;z-index:3;background:none!important;border:0!important;box-shadow:none!important;align-self:flex-start}
+#app header.top .search input{height:36px!important;min-height:0!important;padding:5px 16px 5px 40px!important;border:0!important;border-radius:var(--r)!important;background:var(--sheet)!important;color:var(--ink)!important;text-align:left!important;box-shadow:0 2px 10px rgba(0,0,0,.14)!important}
+#app header.top .search>svg{left:14px!important;width:16px!important;height:16px!important;color:var(--muted)!important;z-index:1}
+#app header.top .search .langbtn{top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;height:28px!important;min-height:0!important;padding-block:0!important}
+#app header.top :is(.elehd,.jeyhd){bottom:50px!important;max-height:126px!important}
+#app header.top :is(.hart,.scene){bottom:46px!important}
+#app .mine{margin:-52px 0 0!important;position:relative;z-index:4;padding:0 28px}
+#app .mine .mn{box-shadow:0 6px 18px -6px rgba(20,30,60,.22)!important}
+:root[data-theme="dark"] #app .mine .mn{box-shadow:0 6px 18px -6px rgba(0,0,0,.6)!important}
+#app .mine .mn:not(.mn-nx){background:var(--sheet)!important;justify-content:flex-start!important}
+body{background-image:linear-gradient(to bottom,color-mix(in srgb,var(--accent) 9%,transparent),transparent 520px)!important;background-repeat:no-repeat!important}
+html.pre #app header.top .search{display:block!important;visibility:hidden}
+/* PC menu tabs as big as SpeakWorld's (RYU 2026-12-01: 15→16px) */
+@media (min-width:900px){:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group{font-size:16px!important}}
+@media (max-width:600px){
+ #app{--r:14px}
+ #app header.top{padding:12px 12px 28px!important}
+ #app header.top .search{width:100%;margin-top:10px!important}
+ #app header.top .search input{height:34px!important}
+ #app header.top :is(.elehd,.jeyhd){bottom:auto!important;top:6px;max-height:70px!important;right:6px!important}
+ #app header.top :is(.hart,.scene){bottom:84px!important}
+ #app .mine{margin:-26px 0 0!important;padding:0 12px}
+ #app .mine .mn{padding:7px 10px 8px!important}
+ #app .mine .mn-pr{padding-bottom:14px!important}
+ #app .mine .mn-pr .mbar{left:10px!important;right:10px!important}
+ #app .mine .mn-pr>b em{display:none!important}
+}
+
+/* 18. PC words and sentences 20% smaller (RYU 2026-12-01, SpeakWorld v1.17.2): sentence lines, word heads, word-study cards, pairs; titles and small labels keep their size */
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#view .line .lm>:is(.k,.p,.m),#view .whb>.k,#view .whb .ehs>:is(.p,.m),#view .wcard .fr>:is(.k,.fp),#view .wcard .bk>:is(.p,.m),#view .pv .pt>.k{zoom:.8}}

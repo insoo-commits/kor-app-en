@@ -998,7 +998,7 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
 // Wide landscape screens (src/layout.css) show it as a left column that stays put; everywhere else it is display:contents, so the page looks as before.
 (function(){
   const app = $("app"); if (!app || $("side")) return;
-  const parts = [app.querySelector("header.top"), app.querySelector(".search"), $("mine"), $("svbox"), app.querySelector(".menubox")].filter(Boolean);
+  const parts = [app.querySelector("header.top"), app.querySelector(":scope > .search"), $("mine"), $("svbox"), app.querySelector(".menubox")].filter(Boolean);
   if (!parts.length) return;
   const side = h("aside", {id: "side", "aria-label": "Menu"}); app.insertBefore(side, parts[0]); side.append(...parts);
   /* the key list under the play buttons became one ⌨ button (PC, pad); ? still opens it */
