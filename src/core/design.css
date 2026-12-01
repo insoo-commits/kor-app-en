@@ -1,4 +1,4 @@
-/* core design v1.21 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.22 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -576,7 +576,7 @@ html.tab #app .rcard .rulehd .rko{font-size:17px}
 #app .tq .tqdl{font-size:13.5px;line-height:1.45;margin:1px 0 0}
 #app .tq .tqd .tqplay{padding-top:4px;padding-bottom:4px;min-height:0;font-size:13px}
 #app .tq .tqo{gap:6px}
-#app .tq .tqo .choice{padding:5px 12px!important;font-size:15.5px!important;line-height:1.45!important;border-radius:10px}
+#app .tq .tqo .choice{padding:5px 12px!important;font-size:15.5px!important;line-height:1.45!important;border-radius:10px;min-height:0!important;gap:.3em}
 #app .tq .tqp{font-size:15.5px!important;line-height:1.6!important;padding:7px 12px!important;margin-top:0!important;margin-bottom:8px!important}
 #app .tq .tqp .notice{padding:7px 12px;line-height:1.6}
 #app .tq .tqsd{margin-bottom:8px;padding:2px 12px}
