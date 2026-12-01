@@ -958,7 +958,8 @@ PREFS.init({get: () => ({theme: S.theme, fz: S.fz}), set: (k, v) => { S[k] = v; 
 /* language: 🌐 button at the right of the search box, a picker on first launch, and a button under the theme row (v1.20) */
 function langSheet(first){
   const old = $("langsheet"); if (old) old.remove();
-  const close = () => { if (!S.lang){ S.lang = LG; save(); } box.remove(); document.documentElement.classList.remove("lsopen"); document.removeEventListener("keydown", esc); };
+  const back = document.activeElement;
+  const close = () => { if (!S.lang){ S.lang = LG; save(); } box.remove(); if (back && back.focus && document.contains(back)) back.focus({preventScroll: true}); document.documentElement.classList.remove("lsopen"); document.removeEventListener("keydown", esc); };
   const esc = e => { if (e.key === "Escape") close(); };
   const pick = c => { const was = LG; S.lang = c; save(); if (c !== was){ if (window.JC_WAIT) window.JC_WAIT(c); setTimeout(() => location.reload(), 120); } else close(); };   // v1.46: the wait screen (src/wait.js) first
   const box = h("div", {id: "langsheet", class: "langsheet"},
@@ -1003,6 +1004,23 @@ if (LX){
   new MutationObserver(ms => { for (const m of ms){ if (m.type === "characterData") tr(m.target); else m.addedNodes.forEach(tr); } })
     .observe(document.body, {childList: true, subtree: true, characterData: true});
 }
+/* v1.61.0 (RYU 2026-12-02, 개선안 2-3): screen readers read Korean with a Korean voice. Every .ko element and every element whose
+   own text is Korean only (menu names, lesson titles, sentences) gets lang="ko"; the page itself is in the explanation language (line 51).
+   Mixed text (English with a Korean word in it) is left as it is. Nothing on the screen changes. */
+{ const HG = /[\uAC00-\uD7A3\u3131-\u318E]/, OTHER = /[A-Za-z\u0E80-\u0EFF\u1000-\u109F\u0980-\u09FF\u0900-\u097F\u4E00-\u9FFF\u00C0-\u024F\u0400-\u04FF]/;
+  const mark = el => { if (el && el.nodeType === 1 && !el.hasAttribute("lang")) el.setAttribute("lang", "ko"); };
+  const own = el => { let t = ""; for (const c of el.childNodes) if (c.nodeType === 3) t += c.nodeValue; return t; };
+  const scan = n => {
+    if (n.nodeType === 3){ const p = n.parentElement; if (p && HG.test(n.nodeValue) && !OTHER.test(own(p)) && !/^(SCRIPT|STYLE|HTML|BODY)$/.test(p.tagName)) mark(p); return; }
+    if (n.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(n.tagName)) return;
+    if (n.classList.contains("ko")) mark(n);
+    n.querySelectorAll(".ko:not([lang])").forEach(mark);
+    const w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT); let x; const l = []; while ((x = w.nextNode())) if (HG.test(x.nodeValue)) l.push(x); l.forEach(scan);
+  };
+  scan(document.body);
+  new MutationObserver(ms => { for (const m of ms){ if (m.type === "characterData") scan(m.target); else m.addedNodes.forEach(scan); } })
+    .observe(document.body, {childList: true, subtree: true, characterData: true}); }
+/* v1.61.0 (2-3): the language sheet gives the focus back to the button that opened it */
 route();
 /* v1.55.0 (RYU 2026-12-01, 개선안 1-3·1-4): one short note at the top of the screen, in the chosen language (ui.tsv):
    a new version is ready (tap to reload), no internet, or a lesson's sound could not be downloaded (the device voice reads instead) */
