@@ -1049,6 +1049,6 @@ if ("serviceWorker" in navigator && window.KO_SW) navigator.serviceWorker.regist
   els.forEach(twin);/* first round only makes the twins (they load and decode), later rounds blink */
   if(n<2)return;
   /* v1.49.1 RYU: JeyJey's eyes are small, so the blink alone hardly shows; every blink also comes with a little nod, every 4th with a head tilt and every 8th with two small hops */
-  if(!RM.matches){const c=n%8===0?"jeyhop":n%4===0?"eletilt":"jeynod";els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
+  if(!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";/* v1.49.4 RYU: the hop came too seldom (every 8th blink, ~40 s) — now every 3rd blink (~12 s) */els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
   shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
  setTimeout(tick,600)})();
