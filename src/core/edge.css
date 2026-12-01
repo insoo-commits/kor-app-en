@@ -1,4 +1,4 @@
-/* core edge v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO (RYU 2026-11-28).
+/* core edge v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO (RYU 2026-11-28).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The top edge of the screen: the menu bar that sticks to the top (.stick, driven by core stick.js) and the intro's strip under the status bar.
    Comes before each app's own CSS, so an app can still change sizes, zoom and spacing inside the bar (.stick .stin …).
@@ -24,3 +24,8 @@ html.tab .stick{-webkit-backdrop-filter:none!important;backdrop-filter:none!impo
    --sat-min stays 0, so on iPad the top is as before v1.2; iPhone still gets its status-bar strip from env(). */
 body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);background:var(--bg);z-index:24;pointer-events:none}
 html.introon body::before{background:var(--intro-deep,#000);z-index:2147483000}
+/* v1.4 (RYU 2026-12-02): PC: the room for the scrollbar on the right is always kept, so the page does not move sideways when the scrollbar
+   comes and goes (a short page, a long page). While the intro is open it scrolls by itself over the whole width, so the page under it gives
+   the room up then (hidden under the intro, nothing to see move). Phones and iPads: the scrollbar floats over the page, so nothing changes there. */
+html{scrollbar-gutter:stable}
+html.introon{scrollbar-gutter:auto}
