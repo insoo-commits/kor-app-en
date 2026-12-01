@@ -123,3 +123,12 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 
 /* v1.56.0 (개선안 2-1): the other languages' names in the language lists use the small name-only fonts loaded in the head (any explanation language) */
 #intro .lopt .nm,#intro .lchip,.lsopt .lsn{font-family:"Noto Sans","Noto Sans SC","Noto Sans Myanmar","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Lao","IBM Plex Sans KR",system-ui,sans-serif}
+
+/* v1.58.0 (RYU 2026-12-02, 개선안 2-2 A안): the explanation language first, the Korean name small and grey beside it */
+#app .kosm{font-size:.8em;font-weight:500;color:var(--muted)!important;margin-left:.45em;letter-spacing:0;white-space:nowrap}
+#app .mine .mn .ml{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:0;row-gap:0}
+#app .mine .mn .ml .kosm{font-size:.86em;margin-left:.4em}
+#app .mn-nx small .kosm{margin-left:.4em}
+#app .tiptog{white-space:nowrap}#app .tiptog .kosm{margin-left:0}
+#app .relbox .relhd .kosm{margin-left:-2px}
+@media (max-width:600px){#app .mine .mn .ml{display:block}#app .mine .mn .ml .kosm{display:block;margin-left:0;font-size:.9em;line-height:1.25}}
