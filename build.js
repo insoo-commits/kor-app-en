@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-01 v1.45.1";
+const VER = "2026-12-01 v1.46.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -145,6 +145,7 @@ ${css}</style></head>
 <body>
 ${body}
 <div id="boot" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:#005595;color:#fff;font:600 14px 'Noto Sans','Noto Sans Lao','Noto Sans Myanmar','Noto Sans Bengali','Noto Sans Devanagari','Noto Sans SC','IBM Plex Sans KR',system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap;max-width:calc(100vw - 32px);box-sizing:border-box"><div style="flex:none;width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:bootspin .9s linear infinite"></div><span style="overflow:hidden;text-overflow:ellipsis"><span id="boott">Loading… please wait</span> <span style="font-family:'IBM Plex Sans KR',sans-serif">불러오는 중</span> <span id="bootsec"></span></span><style>@keyframes bootspin{to{transform:rotate(360deg)}}</style></div>
+<style>${fs.readFileSync(path.join(src, "wait.css"), "utf8")}</style><script>${fs.readFileSync(path.join(src, "wait.js"), "utf8").replace("PAL=__PAL__", "PAL=" + JSON.stringify({en: "#005595", ...Object.fromEntries(Object.keys(PAL.HUES).map(l => [l, PAL.main(l)]))})).replace("BT=__BT__", "BT=" + JSON.stringify(Object.fromEntries(Object.keys(LANGS).map(lg => [lg, (LANGS[lg].u || {})["Loading… please wait"] || ""]).filter(x => x[1]))))}</script>
 <script>/* v1.33 (RYU 2026-11-28, as PhasaLAO / PhasaKAO v2.99): settings and the last screen at once from this device, before app.js (1 MB) and the lesson data arrive.
    app.js keeps the copy ("jc-snap") and takes it away with the pill at its first full render. The scripts load after this first paint, in order. */
 (function(){var t=Date.now(),iv=setInterval(function(){var b=document.getElementById("bootsec");if(!b){clearInterval(iv);return}var s=Math.floor((Date.now()-t)/1000);if(s>=2)b.textContent="("+s+"s · "+s+"초)"},500);

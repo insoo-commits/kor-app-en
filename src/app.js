@@ -909,7 +909,7 @@ function langSheet(first){
   const old = $("langsheet"); if (old) old.remove();
   const close = () => { if (!S.lang){ S.lang = LG; save(); } box.remove(); document.documentElement.classList.remove("lsopen"); document.removeEventListener("keydown", esc); };
   const esc = e => { if (e.key === "Escape") close(); };
-  const pick = c => { const was = LG; S.lang = c; save(); if (c !== was) location.reload(); else close(); };
+  const pick = c => { const was = LG; S.lang = c; save(); if (c !== was){ if (window.JC_WAIT) window.JC_WAIT(c); setTimeout(() => location.reload(), 120); } else close(); };   // v1.46: the wait screen (src/wait.js) first
   const box = h("div", {id: "langsheet", class: "langsheet"},
     h("div", {class: "lsbg", onclick: close}),
     h("div", {class: "lscard", role: "dialog", "aria-modal": "true", "aria-label": "Choose your language"},
