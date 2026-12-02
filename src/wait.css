@@ -32,3 +32,9 @@ html.jwait #boot{visibility:hidden}
 /* v1.61.4 (RYU 2026-12-02): PC keeps a scrollbar room (core edge v1.4) but not under the intro (introon). After a language change
    from the intro the page restarts with the intro still to come (introwait): no room then either, so Jey does not move 7 px sideways */
 html.introwait{scrollbar-gutter:auto}
+/* v1.63.5 (RYU 2026-12-02: "언어를 바꿀 때 대기 화면이 왼쪽으로 갔다가 오른쪽으로"): look.css keeps html{overflow-y:scroll}, so the
+   scrollbar stayed under the wait screen after the restart (centred 7.5 px left) and went away when the intro opened. While the intro
+   is still to come (introwait) there is no scrollbar, as under the intro. And the bubble and the tip are just there (no pop / slide;
+   jwcover from JC_WAIT on the old page, #jwait after the restart), so nothing jumps at the restart (iPad too). */
+html.introwait{scrollbar-gutter:auto;overflow:hidden}
+html.jwcover .jw-bub,html.jwcover .jw-tip,#jwait .jw-bub,#jwait .jw-tip{animation:none}
