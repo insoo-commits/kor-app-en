@@ -870,7 +870,7 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
   let fol = null;
   const close = () => { fol = null; document.querySelectorAll(".dlbg,.dlw").forEach(x => x.remove()); };
   const dial = (sel, at) => {   // at: the lesson dock's button (v1.63.0) = open just above it
-    close(); const r = (at || sel).getBoundingClientRect(), os = sel.options, n = os.length, ix = Math.max(0, sel.selectedIndex);
+    close(); let r = (at || sel).getBoundingClientRect(); const os = sel.options, n = os.length, ix = Math.max(0, sel.selectedIndex);
     const bg = document.createElement("div"); bg.className = "dlbg"; bg.onclick = close;
     const l = document.createElement("div"); l.className = "dlw"; l.style.fontFamily = getComputedStyle(sel).fontFamily;
     l.innerHTML = '<div class="dwin" aria-hidden="true"></div>';
@@ -881,7 +881,11 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
       b.onclick = () => { if (Math.round(sc.scrollTop / DIH) === i) { close(); return; } sc.scrollTo({top: i * DIH, behavior: "smooth"}); };
       sc.appendChild(b); return b; });
     l.appendChild(sc); document.body.appendChild(bg); document.body.appendChild(l);
-    const vw = H.clientWidth, vh = innerHeight, m = 8, HH = DIH * DN, w = Math.max(r.width, 104);
+    /* PC pages are zoomed (look.css 1.1): fixed boxes are placed in zoomed units, so screen numbers are divided by it (v1.64.0) */
+    const t0 = document.createElement("div"); t0.style.cssText = "position:fixed;top:100px;left:0;width:1px;height:1px"; document.body.appendChild(t0);
+    const z = (t0.getBoundingClientRect().top / 100) || 1; t0.remove();
+    if (z !== 1) r = {left: r.left / z, top: r.top / z, bottom: r.bottom / z, width: r.width / z};
+    const vw = H.clientWidth / z, vh = innerHeight / z, m = 8, HH = DIH * DN, w = Math.max(r.width, 104);
     l.style.width = w + "px"; l.style.height = HH + "px"; l.style.left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), vw - m - w) + "px";
     const top = at ? Math.max(m, r.top - HH - 10) : Math.min(Math.max(m, (r.top + r.bottom) / 2 - HH / 2), vh - m - HH); l.style.top = top + "px";
     const paint = () => { const c = sc.scrollTop / DIH; for (let i = 0; i < n; i++) { const d = Math.min(2.5, Math.abs(i - c)), b = its[i];
@@ -895,7 +899,7 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
       else if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } });
     sc.scrollTop = ix * DIH; paint(); try { sc.focus({preventScroll: true}); } catch (e) {}
     if (at) return;
-    const y0 = r.top; fol = () => { const nr = sel.getBoundingClientRect(); if (!nr.height || nr.bottom < 0 || nr.top > innerHeight) { close(); return; } l.style.top = (top + nr.top - y0) + "px"; };
+    const y0 = r.top; fol = () => { const nr = sel.getBoundingClientRect(); if (!nr.height || nr.bottom < 0 || nr.top > innerHeight) { close(); return; } l.style.top = (top + nr.top / z - y0) + "px"; };
   };
   addEventListener("scroll", () => { if (fol) fol(); }, {passive: true});
   addEventListener("resize", close);
@@ -903,7 +907,7 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
     lb.addEventListener("click", e => { if (PCF.matches) return; e.preventDefault(); dial(sel); }); });
   window.jcDial = dial;
 }
-/* v1.63.0 lesson dock (RYU 2026-12-02, 시안 A안 https://claude.ai/artifact/VVosjmZiV8Mg9QENxwjqZ9): phones and iPads (not PC: keys there)
+/* v1.63.0 lesson dock (RYU 2026-12-02, 시안 A안 https://claude.ai/artifact/VVosjmZiV8Mg9QENxwjqZ9): phones, iPads and (v1.64.0, RYU 2026-12-02) PC
    keep one bar at the bottom of the lesson screens, never on the intro: home · back | 횟수 · 속도 | 묶음 재생 (playing: pause/resume · stop) · ⌄.
    It takes the player bar's place (the player stays in the page, invisible, with the dock's height, so the playing line is still placed above it).
    iPhone: the bar sits lower, into the home-bar strip (inset − 14px, RYU 2026-12-02).
@@ -953,7 +957,7 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
   let isMin = false; try { isMin = localStorage.getItem(KEY) === "min"; } catch (e) {}
   function setMin(v){ isMin = v; try { if (v) localStorage.setItem(KEY, "min"); else localStorage.removeItem(KEY); } catch (e) {} upd(); }
   function upd(){
-    H.classList.toggle("dkon", !PCF.matches);
+    H.classList.toggle("dkon", true);   // v1.64.0: PC too (RYU 2026-12-02)
     const play = !!P.mode, cr = $("ctlrep");
     dock.classList.toggle("play", play); dock.classList.toggle("min", isMin);
     dock.classList.toggle("noplay", !cr || cr.hidden || !cr.querySelector(".wrepB"));
