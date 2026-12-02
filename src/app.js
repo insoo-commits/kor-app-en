@@ -867,8 +867,8 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
   mode(); try { PCF.addEventListener("change", mode); } catch (e) {}
   let fol = null;
   const close = () => { fol = null; document.querySelectorAll(".dlbg,.dlw").forEach(x => x.remove()); };
-  const dial = sel => {
-    close(); const r = sel.getBoundingClientRect(), os = sel.options, n = os.length, ix = Math.max(0, sel.selectedIndex);
+  const dial = (sel, at) => {   // at: the lesson dock's button (v1.63.0) = open just above it
+    close(); const r = (at || sel).getBoundingClientRect(), os = sel.options, n = os.length, ix = Math.max(0, sel.selectedIndex);
     const bg = document.createElement("div"); bg.className = "dlbg"; bg.onclick = close;
     const l = document.createElement("div"); l.className = "dlw"; l.style.fontFamily = getComputedStyle(sel).fontFamily;
     l.innerHTML = '<div class="dwin" aria-hidden="true"></div>';
@@ -881,7 +881,7 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
     l.appendChild(sc); document.body.appendChild(bg); document.body.appendChild(l);
     const vw = H.clientWidth, vh = innerHeight, m = 8, HH = DIH * DN, w = Math.max(r.width, 104);
     l.style.width = w + "px"; l.style.height = HH + "px"; l.style.left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), vw - m - w) + "px";
-    const top = Math.min(Math.max(m, (r.top + r.bottom) / 2 - HH / 2), vh - m - HH); l.style.top = top + "px";
+    const top = at ? Math.max(m, r.top - HH - 10) : Math.min(Math.max(m, (r.top + r.bottom) / 2 - HH / 2), vh - m - HH); l.style.top = top + "px";
     const paint = () => { const c = sc.scrollTop / DIH; for (let i = 0; i < n; i++) { const d = Math.min(2.5, Math.abs(i - c)), b = its[i];
       b.style.opacity = String(1 - d * .32); b.style.transform = "scale(" + (1 - d * .1) + ") rotateX(" + ((i - c) * -18) + "deg)"; b.setAttribute("aria-selected", Math.round(c) === i ? "true" : "false"); } };
     let tm = 0, last = ix;
@@ -892,12 +892,88 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
         const i = Math.round(sc.scrollTop / DIH) + (e.key === "ArrowDown" ? 1 : -1); sc.scrollTo({top: Math.max(0, Math.min(n - 1, i)) * DIH, behavior: "smooth"}); }
       else if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } });
     sc.scrollTop = ix * DIH; paint(); try { sc.focus({preventScroll: true}); } catch (e) {}
+    if (at) return;
     const y0 = r.top; fol = () => { const nr = sel.getBoundingClientRect(); if (!nr.height || nr.bottom < 0 || nr.top > innerHeight) { close(); return; } l.style.top = (top + nr.top - y0) + "px"; };
   };
   addEventListener("scroll", () => { if (fol) fol(); }, {passive: true});
   addEventListener("resize", close);
   ["repSel", "rateSel"].forEach(id => { const sel = $(id), lb = sel.closest("label") || sel.parentNode;
     lb.addEventListener("click", e => { if (PCF.matches) return; e.preventDefault(); dial(sel); }); });
+  window.jcDial = dial;
+}
+/* v1.63.0 lesson dock (RYU 2026-12-02, 시안 A안 https://claude.ai/artifact/VVosjmZiV8Mg9QENxwjqZ9): phones and iPads (not PC: keys there)
+   keep one bar at the bottom of the lesson screens, never on the intro: home · back | 횟수 · 속도 | 묶음 재생 (playing: pause/resume · stop) · ⌄.
+   It takes the player bar's place (the player stays in the page, invisible, with the dock's height, so the playing line is still placed above it).
+   ⌄ = a small pill at the bottom right (pause/resume, tap the text to open the bar again), kept on this device ("jc-dock" = "min"). */
+{ const PCF = matchMedia("(hover:hover) and (pointer:fine)"), H = document.documentElement, KEY = "jc-dock";
+  const SV = {home: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/>', back: '<path d="m14.5 5.5-7 6.5 7 6.5"/>', min: '<path d="m6 9.5 6 6 6-6"/>'};
+  const sv = k => { const s = document.createElement("span"); s.className = "ico"; s.setAttribute("aria-hidden", "true");
+    s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' + SV[k] + '</svg>'; return s; };
+  const st = document.createElement("style");
+  st.textContent = '#dock{display:none}html.dkon:not(.introon):not(.introwait) #dock{display:block}' +
+    'html.dkon:not(.introon) body{padding-bottom:var(--dkh,0px)}' +
+    'html.dkon #player{visibility:hidden!important;pointer-events:none!important;height:var(--dkp,56px)!important;box-sizing:border-box!important}' +
+    '#dock .dkbar{position:fixed;left:0;right:0;bottom:0;z-index:30;box-sizing:border-box;display:flex;align-items:center;gap:6px;background:var(--sheet);color:var(--ink);border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(10,30,60,.10);' +
+      'padding:7px max(10px,env(safe-area-inset-right,0px)) calc(7px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));font-size:14px;font-weight:600;line-height:1}' +
+    '#dock button{flex:none;height:40px;min-width:40px;border-radius:12px;border:1px solid var(--line);background:var(--raise);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 9px;font:inherit;font-weight:600;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation}' +
+    '#dock button:disabled{opacity:.35}#dock .ico,#dock .ico svg{width:18px;height:18px;display:inline-flex}#dock .dkrep .ico,#dock .dkrep .ico svg{width:15px;height:15px}' +
+    '#dock .dksep{width:1px;height:24px;background:var(--line);flex:none}' +
+    '#dock .dkt{flex:1;min-width:0;font-weight:500;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:none}' +
+    '#dock .dkgo,#dock .dkpa{flex:1;min-width:0;background:var(--accent);border-color:var(--accent);color:#fff}#dock .dkgo span:last-child,#dock .dkpa span:last-child{overflow:hidden;text-overflow:ellipsis}' +
+    '#dock .dkmin{border-color:transparent;background:transparent;color:var(--muted);min-width:30px;padding:0 3px}' +
+    '#dock .dkst,#dock .dkpa{display:none}#dock.play .dkst,#dock.play .dkpa{display:inline-flex}#dock.play .dkgo,#dock.noplay .dkgo{display:none}#dock.noplay:not(.play) .dksp{display:block;flex:1}' +
+    '#dock .dksp{display:none}' +
+    '@media (max-width:560px){#dock .dkgo span:last-child,#dock .dkpa span:last-child{display:none}#dock .dkgo .ico,#dock .dkgo .ico svg,#dock .dkpa .ico,#dock .dkpa .ico svg{width:20px;height:20px}}' +   // phone: the filled button is wide enough for the mark only
+    '@media (min-width:561px){#dock .dkbar{left:50%;right:auto;transform:translateX(-50%);width:calc(min(100%,1176px) - 72px);border:1px solid var(--line);border-bottom:0;border-radius:18px 18px 0 0;padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));gap:8px}' +
+      '#dock button{height:44px;min-width:44px;padding:0 12px;font-size:15px}#dock.play .dkt{display:block}#dock.play .dkpa{flex:none}#dock .dkgo{flex:none;padding:0 18px}#dock:not(.play) .dksp{display:block;flex:1}}' +
+    '#dock .dkmi{display:none;position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;align-items:center;gap:4px;height:46px;padding:0 5px 0 4px;border-radius:23px;background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(10,30,60,.28)}' +
+    '#dock .dkmi button{background:transparent;border:0;color:#fff;height:36px;font-size:13px;padding:0 10px;max-width:58vw}#dock .dkmi .dkmt{overflow:hidden;text-overflow:ellipsis;display:block}' +
+    '#dock .dkmi .dkmp{width:36px;min-width:36px;padding:0;border-radius:50%;background:rgba(255,255,255,.2)}#dock .dkmi .ico,#dock .dkmi .ico svg{width:16px;height:16px}' +
+    '#dock.min .dkbar{display:none}#dock.min .dkmi{display:flex}';
+  document.head.appendChild(st);
+  const lbl = sel => { const o = sel.options[sel.selectedIndex]; return o ? o.textContent.replace(/^x /, "×") : ""; };
+  const stack = [];   // lessons seen since the page loaded, for the back button
+  const B = (cls, aria, kids, on) => h("button", {class: cls, type: "button", "aria-label": aria, onclick: on}, ...kids);
+  const rep = B("dkrep", "Times 횟수", [ico("rep"), h("span")], ev => window.jcDial && window.jcDial($("repSel"), ev.currentTarget));
+  const rate = B("dkrate", "Speed 속도", [h("span")], ev => window.jcDial && window.jcDial($("rateSel"), ev.currentTarget));
+  const back = B("dkback", "Back 뒤로", [sv("back")], () => { if (stack.length > 1) history.back(); });
+  const go = B("dkgo", T.repBundle, [ico("play"), h("span", null, T.repBundle)], () => playBundle(false));
+  const pa = B("dkpa", T.pause, [ico("pause"), h("span", null, T.pause)], () => togglePause());
+  const sp = B("dkst", "Stop 정지", [ico("stop")], () => stopPlay());
+  const tx = h("span", {class: "dkt ko"});
+  const mt = h("span", {class: "dkmt ko"}), mp = B("dkmp", T.pause, [ico("play")], () => P.mode ? togglePause() : playBundle(false));
+  const dock = h("div", {id: "dock", class: "dock", role: "toolbar", "aria-label": "Lesson controls"},
+    h("div", {class: "dkbar"}, B("dkhome", "Home 홈", [sv("home")], () => { stopPlay(); window.JC && window.JC.intro && window.JC.intro(); }), back, h("span", {class: "dksep"}),
+      rep, rate, tx, h("span", {class: "dksp"}), go, pa, sp, B("dkmin", "Make smaller 작게", [sv("min")], () => setMin(true))),
+    h("div", {class: "dkmi"}, B("dkmx", "Show controls 단추 보기", [mt], () => setMin(false)), mp));
+  document.body.appendChild(dock);
+  let isMin = false; try { isMin = localStorage.getItem(KEY) === "min"; } catch (e) {}
+  function setMin(v){ isMin = v; try { if (v) localStorage.setItem(KEY, "min"); else localStorage.removeItem(KEY); } catch (e) {} upd(); }
+  function upd(){
+    H.classList.toggle("dkon", !PCF.matches);
+    const play = !!P.mode, cr = $("ctlrep");
+    dock.classList.toggle("play", play); dock.classList.toggle("min", isMin);
+    dock.classList.toggle("noplay", !cr || cr.hidden || !cr.querySelector(".wrepB"));
+    rep.lastChild.textContent = lbl($("repSel")); rate.lastChild.textContent = lbl($("rateSel"));
+    pa.replaceChildren(ico(P.paused ? "play" : "pause"), h("span", null, P.paused ? T.resume : T.pause)); pa.setAttribute("aria-label", P.paused ? T.resume : T.pause);
+    mp.replaceChildren(ico(play && !P.paused ? "pause" : "play"));
+    back.disabled = stack.length < 2;
+    tx.textContent = play ? $("pt").textContent : "";
+    mt.textContent = play ? $("pt").textContent : lbl($("repSel")) + " · " + lbl($("rateSel"));
+    requestAnimationFrame(() => { const bh = isMin ? 0 : dock.firstChild.getBoundingClientRect().height;
+      H.style.setProperty("--dkh", (isMin ? 70 : bh + 8) + "px"); H.style.setProperty("--dkp", (isMin ? 70 : bh) + "px"); });
+  }
+  const mo = new MutationObserver(upd);
+  mo.observe($("player"), {attributes: true, attributeFilter: ["hidden"]});
+  mo.observe($("ppause"), {childList: true}); mo.observe($("pt"), {childList: true, subtree: true, characterData: true});
+  mo.observe($("ctlrep"), {childList: true, attributes: true, attributeFilter: ["hidden"]});
+  ["repSel", "rateSel"].forEach(id => $(id).addEventListener("change", upd));
+  try { PCF.addEventListener("change", upd); } catch (e) {}
+  addEventListener("resize", upd);
+  addEventListener("hashchange", () => { const c = decodeURIComponent(location.hash.replace(/^#/, "")); if (!byCode.has(c)) return;
+    if (stack[stack.length - 2] === c) stack.pop(); else if (stack[stack.length - 1] !== c) stack.push(c); upd(); });   // back (ours or the browser's) = one step down
+  stack.push(S.code); upd();
+  setTimeout(() => { if (stack[0] !== S.code) stack[0] = S.code; upd(); }, 0);
 }
 $("pstop").addEventListener("click", stopPlay);
 $("ppause").addEventListener("click", togglePause);
@@ -1129,7 +1205,7 @@ JC.tour = jcTour.again;
   const hscroll = el => { for (; el && el !== document.body; el = el.parentElement){ if (el.scrollWidth > el.clientWidth + 4){ const o = getComputedStyle(el).overflowX; if (o === "auto" || o === "scroll") return true; } } return false; };
   document.addEventListener("touchstart", e => { ok = false; if (e.touches.length !== 1) return; const t = e.touches[0], w = innerWidth;
     if (t.clientX < 24 || t.clientX > w - 24) return;
-    const el = e.target; if (el.closest && el.closest("input,select,textarea,#player,.dd,#groups,#subs,#kbhelp")) return; if (hscroll(el)) return;
+    const el = e.target; if (el.closest && el.closest("input,select,textarea,#player,#dock,.dd,#groups,#subs,#kbhelp")) return; if (hscroll(el)) return;
     sx = t.clientX; sy = t.clientY; st = Date.now(); ok = true; }, {passive: true});
   /* v2.51 (RYU 2026-11-23 "곧바로 안 넘어간다"): decide during the move, not at lift-off; looser limits (60px, 1s, 1.5× more sideways
      than down); change the bundle at once and only slide the new one in (no 150ms wait before it) */
