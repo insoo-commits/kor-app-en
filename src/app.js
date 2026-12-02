@@ -46,6 +46,8 @@ if (!byCode.has(S.code)) S.code = IDX[0][0];
 function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
 /* explanation language (v1.20, RYU 2026-11-25): Korean stays Korean; meanings, tips, help and buttons in English or Tiếng Việt.
    Translations: src/i18n/<lang>/ (tools/i18n.js); the data of a language is data/<lang>/<area>.json; its audio packs audio/p/<lang>/ */
+/* v1.62.2 (RYU 2026-12-02): the first-visit tips (3 bubbles, jcTour) and their help button are OFF while the app is still being changed; set true again when development is done */
+const FIRST_TIPS = false;
 const LANGS = META.langs || {}, LG = LANGS[S.lang] ? S.lang : "en", LX = LANGS[LG] || null;
 const LANG_LIST = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["lo", "ພາສາລາວ", "라오스어"]];
 document.documentElement.lang = LG;
@@ -580,7 +582,7 @@ function render(){
     if (b.code.startsWith("TP-") && !art.querySelector(".ib")) ibGroup(art);
     if (b.code.startsWith("TP-") && !art.querySelector("#tpRandom")) tpBox(art);   // v1.50 (RYU 2026-12-01, as PhasaKAO v3.43): TOPIK guide = one pale box like the lesson head
     if (b.code.startsWith("HP-") && !b.code.startsWith("HP-C") && !art.querySelector(".ib")) hpBoxes(art, b.code);   // v1.21.13 (RYU): help pages in boxes, menu overview as area cards   // v1.19.18 (RYU): TOPIK guide pages, each group in a box   // TOPIK random practice (v1.17)
-    if (b.code === "HP-B-01") art.prepend(h("p", {class: "tourag"}, h("button", {type: "button", class: "retry", onclick: () => JC.tour && JC.tour()}, "Show the first-visit tips again", h("span", {class: "ko kosm"}, "처음 안내 다시 보기"))));   // v1.59.0
+    if (FIRST_TIPS && b.code === "HP-B-01") art.prepend(h("p", {class: "tourag"}, h("button", {type: "button", class: "retry", onclick: () => JC.tour && JC.tour()}, "Show the first-visit tips again", h("span", {class: "ko kosm"}, "처음 안내 다시 보기"))));   // v1.59.0
     const bq = !b.tq ? b : MOCK[b.code] ? mockBundle(b) : isPage(b.code) ? pageBundle(b) : b;   // mock tests: a new random sheet (v1.17)
     view.replaceChildren(art, bq.tq ? tqView(bq) : "", pnRow(b.code)); return; }
   /* the two repeat buttons sit in the control bar above its bottom line, learn tab only (RYU 2026-11-16, v1.67) */
@@ -1192,7 +1194,7 @@ const jcTour = (() => {
     removeEventListener("scroll", later); removeEventListener("resize", later); document.removeEventListener("keydown", key, true);
   }
   function watch(){ clearInterval(iv); let n = 0; iv = setInterval(() => { if (on || get()){ clearInterval(iv); return; } if (++n > 600){ clearInterval(iv); return; } if (ready()){ clearInterval(iv); setTimeout(() => { if (!on && !get() && ready()) start(); else watch(); }, 700); } }, 1000); }
-  if (!get()){ if (Object.keys(S.seen || {}).length) set("1"); else watch(); }   // devices already in use: no tour
+  if (FIRST_TIPS && !get()){ if (Object.keys(S.seen || {}).length) set("1"); else watch(); }   // devices already in use: no tour
   return {again(){ set(""); if (S.mode !== "learn"){ S.mode = "learn"; save(); drawControls(); }
     const c = (S.lastA && S.lastA.K2) || (IDX.find(r => r[3] !== "info") || [])[0]; if (c) go(c); scrollTo(0, 0); watch(); }};
 })();
