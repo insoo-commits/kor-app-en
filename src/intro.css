@@ -455,3 +455,7 @@ html.introon{overflow:hidden}
 /* v1.77.0 RYU 2026-12-03 (= SpeakWorld v1.50.3): sample row without the right count/speed text; meaning in the settings' small-label size */
 #intro .sample .s2{font-size:.798em;line-height:1.35}
 #intro.P .sample .s2{font-size:.741em}
+/* RYU 2026-12-03 ("jey pc 세로 화면에서 학습설정 폭을 약간만 줄이고, 언어선택 폭을 늘려서 여기서 . 찍고 학습자수 넣어주자", = SpeakWorld v1.50.0):
+   iPad / portrait PC — the language card a bit wider, the settings card a bit narrower, and the learners count (PC only until now) shows there too */
+@media (orientation:portrait){#intro.T .duo{grid-template-columns:minmax(330px,.8fr) minmax(0,1fr)}}
+@media (orientation:portrait) and (min-width:900px){#intro.T .lcnt{display:inline;white-space:nowrap;font-size:.92em;font-variant-numeric:tabular-nums;opacity:.85}}/* portrait PC only: on iPad (820px) and in landscape's two-column list the count would wrap */
