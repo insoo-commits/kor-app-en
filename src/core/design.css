@@ -1,4 +1,4 @@
-/* core design v1.27 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.28 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -676,3 +676,20 @@ html.tab #app #lhead.lh #bsel .bsel .bh-tt .ddk{font-size:22px!important}html.ta
 #app #lhead.lh #controls #loLbl .ko{display:none!important}
 #app #lhead.lh #controls .kbbtn{padding:5px 9px!important}
 }
+/* 33. v1.28 RYU 2026-12-03 (KAO 1-01-05 screenshot): one-line title sat 2px lower than the number pill after §31 -> pill and title both start
+   at the same offset from the row top, so they line up whether the title wraps or not. Controls: tighter gaps and padding, play buttons 12px,
+   keyboard button hidden at 761-1060px, so PhasaKAO keeps one controls row down to ~950px (narrow / portrait PC screens). */
+@media (min-width:601px){
+#app #lhead.lh #bsel .bsel .bh-tt{align-self:flex-start!important;margin-top:6px!important}
+#app #lhead.lh #bsel .bsel .ddn{margin-top:7px!important}
+}
+@media (min-width:761px){
+#app #lhead.lh #controls{gap:6px!important;padding-left:12px!important;padding-right:12px!important}
+#app #lhead.lh #controls .seg button{padding:0 7px!important}
+#app #lhead.lh #controls #ctlrep{gap:5px!important}
+#app #lhead.lh #controls #ctlrep button{padding:0 8px 0 7px!important;font-size:12px!important;gap:4px!important}
+#app #lhead.lh #controls .kbbtn{padding:5px 7px!important}
+#app #lhead.lh #controls #loLbl{padding-left:7px!important;padding-right:8px!important}
+#app #lhead.lh #controls #kbinfo{gap:5px!important}
+}
+@media (min-width:761px) and (max-width:1060px){#app #lhead.lh #controls .kbbtn{display:none!important}}
