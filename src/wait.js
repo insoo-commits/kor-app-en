@@ -7,7 +7,7 @@ var PAL=__PAL__,BT=__BT__,NM={en:"English",zh:"中文",vi:"Tiếng Việt",my:"�
 var PH=[["감사합니다","gamsahamnida","Thank you"],["천천히 말해 주세요","cheoncheonhi malhae juseyo","Please speak slowly"],["다시 한번 말해 주세요","dasi hanbeon malhae juseyo","Please say it again"],
   ["화장실이 어디예요?","hwajangsiri eodiyeyo?","Where is the restroom?"],["괜찮아요","gwaenchanayo","It's okay"],["맛있어요","masisseoyo","It's delicious"],
   ["잘 부탁드립니다","jal butakdeurimnida","Nice to meet you (I look forward to working with you)"],["수고하셨습니다","sugohasyeosseumnida","Thank you for your hard work"]];
-var MIN=2600,K="kolearn-en-v1";
+var MIN=2600,SW=2100,K="kolearn-en-v1";   /* SW = the language-change restart, 0.5 s shorter (RYU 2026-12-03, as SpeakWorld v1.50.8); MIN stays for the intro → lessons screen */
 function st(){try{return JSON.parse(localStorage.getItem(K)||"{}")||{}}catch(e){return {}}}
 function dark(s){var t=s.theme||"auto";try{return t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)}catch(e){return false}}
 /* first = on the old page (the phrase is not used up yet; the restarted page shows the same one and moves on) */
@@ -46,6 +46,6 @@ function launch(){
 var L=st().lang||"en";if(!NM[L])L="en";
 var d=build(L),R=document.documentElement;d.id="jwait";document.body.appendChild(d);R.classList.add("jwait");
 var end=function(){clearInterval(iv);R.classList.remove("jwait");d.classList.add("out");setTimeout(function(){d.remove()},400)};
-var iv=setInterval(function(){if(window.JC&&!document.getElementById("boot")&&Date.now()>=t+MIN)end()},100);
+var iv=setInterval(function(){if(window.JC&&!document.getElementById("boot")&&Date.now()>=t+SW)end()},100);
 setTimeout(end,14000);
 })();
