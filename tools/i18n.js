@@ -63,7 +63,10 @@ function load(lang){
   const U = new Map(), ut = path.join(dir, "ui.tsv");
   if (fs.existsSync(ut)) for (const l of fs.readFileSync(ut, "utf8").split("\n")){ const i = l.indexOf("\t"); if (i > 0 && !l.startsWith("#")) U.set(l.slice(0, i), l.slice(i + 1)); }
   const infoDir = path.join(dir, "info");
-  return {dir, S, T, U, info: code => { const f = path.join(infoDir, code + ".html"); return fs.existsSync(f) ? fs.readFileSync(f, "utf8").trim() : null; }};
+  /* v1.73.0: word parts "사진(photo) + 을 + 찍다(take a photo)" in the head note, in this language (src/i18n/<lang>/parts.json {korean word: parts});
+     a language without them shows no parts (the English ones are dropped) */
+  const pj = path.join(dir, "parts.json"), P = fs.existsSync(pj) ? JSON.parse(fs.readFileSync(pj, "utf8")) : {};
+  return {dir, S, T, U, P, info: code => { const f = path.join(infoDir, code + ".html"); return fs.existsSync(f) ? fs.readFileSync(f, "utf8").trim() : null; }};
 }
 /* a bundle in another language (a copy; the English one is not changed) */
 function apply(b, L){
@@ -73,6 +76,9 @@ function apply(b, L){
   const KN = {zh: "중국어", vi: "베트남어", uz: "우즈베크어", bn: "벵골어", my: "미얀마어", ne: "네팔어", lo: "라오스어"}[path.basename(L.dir)];
   if (KN && c.x && c.x[0]) c.x[0] = c.x[0].map(h => h === "영어" ? KN : h);
   if (c.info){ const v = L.info(c.code); if (v) c.info = v; }
+  const isPart = p => / \+ /.test(p) && /\(/.test(p);
+  [].concat(c.w || [], c.f || []).forEach(w => { if (!Array.isArray(w) || typeof w[4] !== "string" || !w[4].split(" · ").some(isPart)) return;
+    const keep = w[4].split(" · ").filter(p => !isPart(p)); if (L.P && L.P[w[0]]) keep.push(L.P[w[0]]); w[4] = keep.join(" · "); });
   return c;
 }
 module.exports = {walk, load, apply};
