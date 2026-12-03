@@ -1,4 +1,4 @@
-/* core design v1.23 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.25 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -650,3 +650,14 @@ html.tab #app .tpbox .ibb p,html.tab #app .tpbox>.ib>.ibb{font-size:17px}html.ta
  #app #lhead.lh #controls #ctlrep:has(>:nth-child(3))>*{padding-left:8px!important;padding-right:8px!important;gap:5px!important;white-space:nowrap;font-size:14px!important}
 }
 html.tab #app #lhead.lh #bsel .bsel .bh-tt .ddk{font-size:22px!important}html.tab #app #lhead.lh .lhc p.intro{font-size:18px!important}html.tab #app #lhead.lh .lht .tipbox p.bl{font-size:16.5px!important}
+
+/* 29. v1.24 RYU 2026-12-03 (= SpeakWorld v1.36.10): no 이전/다음 묶음 label on the bottom prev/next tiles; the arrow says it, the title sits centred on the arrow.
+   The label stays for screen readers. */
+#app .pnrow .pn b{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+#app .pnrow .pn small{grid-row:1/3!important;align-self:center}
+
+/* 30. v1.25 RYU 2026-12-03 (= SpeakWorld v1.36.11): unchosen sub chips show the number as plain text, no small pill inside the pill chip
+   (it drew the eye); the chosen chip keeps its filled number circle. */
+#app .menubox #subs .sub:not([aria-selected="true"]){padding-left:13px!important}
+#app .menubox #subs .sub:not([aria-selected="true"]) .code{background:none!important;border:0!important;min-width:0!important;padding:0!important;height:auto!important;color:color-mix(in srgb,var(--accent) 70%,var(--sheet))!important;font-weight:700!important}
+#app .menubox #subs .sub:not([aria-selected="true"]) .sprog{left:13px!important}

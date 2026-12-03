@@ -2712,7 +2712,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 :root[data-theme="dark"] .jctour{background:var(--jc59);color:var(--jc60)}:root[data-theme="dark"] .jctour .dots i{background:var(--jc61)}:root[data-theme="dark"] .jctour .nx,:root[data-theme="dark"] .jctour .dots i.on{background:var(--jc62)}:root[data-theme="dark"] .jctour .sk,:root[data-theme="dark"] .jctour .hd .ko{color:var(--jc63)}:root[data-theme="dark"] .jctour-hole{box-shadow:0 0 0 4px var(--jc62),0 0 0 200vmax rgba(0,0,0,.62)}
 #app .info .tourag{margin:0 0 14px}#app .info .tourag .retry{font:inherit;font-weight:600;padding:10px 20px;border-radius:999px;border:0;background:var(--accent,var(--jc21));color:#fff;cursor:pointer}
 
-/* core design v1.23 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.25 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3365,6 +3365,17 @@ html.tab #app .tpbox .ibb p,html.tab #app .tpbox>.ib>.ibb{font-size:17px}html.ta
 }
 html.tab #app #lhead.lh #bsel .bsel .bh-tt .ddk{font-size:22px!important}html.tab #app #lhead.lh .lhc p.intro{font-size:18px!important}html.tab #app #lhead.lh .lht .tipbox p.bl{font-size:16.5px!important}
 
+/* 29. v1.24 RYU 2026-12-03 (= SpeakWorld v1.36.10): no 이전/다음 묶음 label on the bottom prev/next tiles; the arrow says it, the title sits centred on the arrow.
+   The label stays for screen readers. */
+#app .pnrow .pn b{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+#app .pnrow .pn small{grid-row:1/3!important;align-self:center}
+
+/* 30. v1.25 RYU 2026-12-03 (= SpeakWorld v1.36.11): unchosen sub chips show the number as plain text, no small pill inside the pill chip
+   (it drew the eye); the chosen chip keeps its filled number circle. */
+#app .menubox #subs .sub:not([aria-selected="true"]){padding-left:13px!important}
+#app .menubox #subs .sub:not([aria-selected="true"]) .code{background:none!important;border:0!important;min-width:0!important;padding:0!important;height:auto!important;color:color-mix(in srgb,var(--accent) 70%,var(--sheet))!important;font-weight:700!important}
+#app .menubox #subs .sub:not([aria-selected="true"]) .sprog{left:13px!important}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -3595,8 +3606,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.65.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.65.1","audio/index-"+L+".js?v=2026-12-03%20v1.65.1","app.js?v=2026-12-03%20v1.65.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.65.2",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.65.2","audio/index-"+L+".js?v=2026-12-03%20v1.65.2","app.js?v=2026-12-03%20v1.65.2"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
