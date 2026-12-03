@@ -165,3 +165,9 @@ html.introwait,html.introwait body{background:#0A2D52!important}
  #app .top .stats b{font-size:13.5px!important}
  #app .top::before{background-image:var(--hmapp)!important;-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 45%);mask-image:linear-gradient(90deg,transparent 5%,#000 45%)}
 }
+
+/* "Other lessons" pill: three-line icon in front, same as SpeakWorld (RYU 2026-12-03) */
+#app .band #bsel .bsel .bh-pick .bp-ic{display:inline-flex;line-height:0}
+#app .band #bsel .bsel .bh-pick .bp-ic svg{width:14px;height:14px}
+#app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
+#app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
