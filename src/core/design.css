@@ -1,4 +1,4 @@
-/* core design v1.37 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.38 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -755,3 +755,9 @@ html #app #lhead.lh .lht .tipbox:has(>p.bl:nth-child(4):last-child)>p.bl:nth-chi
 html #app #stick #stickG{padding-top:7px!important;padding-bottom:3px!important}/* v1.37 RYU ("고정메뉴는 여전히 작아짐"): room under the tabs so the 3px line is below them, as on the page */
 html #app #stick #stickG .group{padding-top:10px!important;padding-bottom:11px!important}
 @media (max-width:640px){html #app #stick #stickG{padding-top:6px!important;padding-bottom:3px!important}html #app #stick #stickG .group{padding-top:9px!important;padding-bottom:10px!important;font-size:14px!important}}
+/* 43. v1.38 RYU 2026-12-03 (= SpeakWorld v1.43.1, "고정 메뉴로 갈 때는 양 옆에 흰색 바탕이 생기는 데 … 사이즈에 영향"): the sticky bar kept wider side room (30px)
+   than the page (#app 16px, phones 6px), so its menu box was ~30px narrower and the tabs shrank. Same side room as the page now;
+   touch screens (no .hs wrapper around #stickG) get the 3px line on the nav itself. */
+html #stick .stin{padding-left:16px!important;padding-right:16px!important}
+@media (max-width:640px){html #stick .stin{padding-left:6px!important;padding-right:6px!important}}
+html #app #stick .stin>#stickG#stickG{box-shadow:inset 0 -3px 0 var(--accent)!important}
