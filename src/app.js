@@ -215,6 +215,7 @@ function drawBand(b){
   $("band").replaceChildren(
     /* lesson title removed; the lesson picker sits in its place (RYU 2026-11-15, v1.19) */
     h("div", {class: "bandin"}, $("bsel"), ...(pic ? [h("div", {class: "bandrow"}, pic, h("div", {class: "bandtxt"}, ...txt))] : txt)));
+  lhPost(b);   // core lhead v1.0 (RYU 2026-12-03): head + settings = one card
 }
 
 /* ---------- lesson view ---------- */
@@ -293,8 +294,8 @@ const hNorm = x => String(x || "").toLowerCase().replace(/[\s·,;/()~.…!?]+/g,
 function pnRow(code){
   const i = byCode.get(code), next = IDX[i + 1], prev = i > 0 ? IDX[i - 1] : null;
   return h("div", {class: "pnrow"},
-    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, h("kbd", {class: "kc"}, "<"), "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ...ordTag(prev[0]), " " + prev[1])) : h("span"),
-    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음"), " ", h("kbd", {class: "kc"}, ">")), h("small", {class: "ko"}, ...ordTag(next[0]), " " + next[1])) : h("span"));
+    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ...ordTag(prev[0]), " " + prev[1])) : h("span"),
+    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음")), h("small", {class: "ko"}, ...ordTag(next[0]), " " + next[1])) : h("span"));
 }
 /* 듣기연습: the text is blurred until the learner has listened and taps 본문 보기 (RYU 2026-11-24) */
 const veilLbl = on => on ? ["Show text ", h("span", {class: "ko"}, "본문 보기")] : ["Hide text ", h("span", {class: "ko"}, "본문 가리기")];
