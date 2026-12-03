@@ -1,4 +1,4 @@
-/* core play v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.7 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -10,6 +10,8 @@
    also comes to the middle of the visible space, the same place the list plays use · ← → line before / after · pause · lock-screen buttons.
    v1.6 (RYU 2026-12-03, as SpeakWorld v1.51.0): a new 횟수 works at once while playing, like the speed (the count is read
    again before every repeat, so the line now playing follows it too).
+   v1.7 (RYU 2026-12-04, as SpeakWorld v1.51.1): after the iPhone mic (or a call, Siri) stops the sound, the player starts it again;
+   if it cannot, it shows the resume button so one tap brings the sound back (no more playing on in silence).
    The app gives once:  const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg, ordParts, loadArea, areaOf, drawAll, save,
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
@@ -37,9 +39,9 @@ window.makePlay = function(A){
     return new Promise(res => {
       const t = lao ? cleanLo(text) : cleanKo(text);
       if (!t) return res();
-      let fin = false; const end = () => { if (!fin){ fin = true; if (CUR_END === end) CUR_END = null; res(); } };
+      let fin = false; const end = () => { if (!fin){ fin = true; CLIP = false; if (CUR_END === end) CUR_END = null; res(); } };
       CUR_END = end;   // quiet() ends the piece at once, so a pause does not leave it hanging until the safety timer (RYU 2026-11-16 resume bug)
-      const tts = () => {
+      const tts = () => { CLIP = false;
         if (!synth || (lao && !loVoice)) return end();
         const u = new SpeechSynthesisUtterance(t);
         if (lao){ u.lang = loVoice.lang; u.voice = loVoice; } else { u.lang = "ko-KR"; if (koVoice) u.voice = koVoice; }
@@ -52,7 +54,7 @@ window.makePlay = function(A){
         if (fin) return; if (!url) return tts();
         try {
           AEL.onended = end; AEL.onerror = () => { if (!fin) tts(); };
-          AEL.src = url; AEL.playbackRate = +S.rate || 1;
+          AEL.src = url; AEL.playbackRate = +S.rate || 1; CLIP = true;
           const pr = AEL.play(); if (pr && pr.catch) pr.catch(() => { if (!fin) tts(); });
           setTimeout(end, 8000 + t.length * 600);
         } catch (e) { tts(); }
@@ -65,7 +67,16 @@ window.makePlay = function(A){
       AP.url(key).then(go, () => go(null));
     });
   }
-  let CUR_END = null;
+  let CUR_END = null, CLIP = false;
+  /* v1.7: every second while a clip plays: stopped half-way by the system (not ended), or the volume route (core vol) stopped →
+     wake it and play on; if it does not start within about 2 s, pause so the resume button shows */
+  { let bad = 0; setInterval(() => {
+      if (!P.mode || P.paused || document.hidden || !AEL || !CLIP){ bad = 0; return; }
+      const stuck = AEL.paused && !AEL.ended && !!AEL.src, ok = !window.AVOL || !AVOL.ok || AVOL.ok();
+      if (!stuck && ok){ bad = 0; return; }
+      if (++bad === 2){ try { if (window.AVOL && AVOL.wake) AVOL.wake(); } catch (e) {} if (stuck) try { const pr = AEL.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} }
+      else if (bad >= 4){ bad = 0; togglePause(); }
+    }, 1000); }
   const SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
   function quiet(){ if (synth) try { synth.cancel(); } catch (e) {} if (AEL) try { AEL.onended = AEL.onerror = null; AEL.pause(); } catch (e) {} const f = CUR_END; CUR_END = null; if (f) f(); }
   const gap = ms => new Promise(r => setTimeout(r, ms));
