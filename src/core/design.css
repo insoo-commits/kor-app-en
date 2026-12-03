@@ -1,4 +1,4 @@
-/* core design v1.26 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.27 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -668,4 +668,11 @@ html.tab #app #lhead.lh #bsel .bsel .bh-tt .ddk{font-size:22px!important}html.ta
 #app #lhead.lh #bsel .bsel .ddn{align-self:flex-start!important;margin-top:1px!important}
 #app #lhead.lh #bsel .bsel .bh-tt{row-gap:0!important}
 #app #lhead.lh #bsel .bsel .bh-pick{align-self:flex-start!important}
+}
+/* 32. v1.27 RYU 2026-12-03 ("KAO도 버튼 한줄에 가능한가?"): on PC the play buttons fit on the one controls row like SpeakWorld.
+   The voice checkbox shows only its first-language word (ສຽງລາວ, not + 라오스어 음성) and the keyboard button is narrower.
+   PhasaKAO at 1100px now fits one row; below ~1050px the play-row fit still drops the play buttons to a second row. */
+@media (min-width:761px){
+#app #lhead.lh #controls #loLbl .ko{display:none!important}
+#app #lhead.lh #controls .kbbtn{padding:5px 9px!important}
 }
