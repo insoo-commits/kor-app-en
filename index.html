@@ -2732,7 +2732,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
  #app .top::before{background-image:var(--hmapp)!important;-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 45%);mask-image:linear-gradient(90deg,transparent 5%,#000 45%)}
 }
 
-/* core design v1.37 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.38 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3489,6 +3489,12 @@ html #app #lhead.lh .lht .tipbox:has(>p.bl:nth-child(4):last-child)>p.bl:nth-chi
 html #app #stick #stickG{padding-top:7px!important;padding-bottom:3px!important}/* v1.37 RYU ("고정메뉴는 여전히 작아짐"): room under the tabs so the 3px line is below them, as on the page */
 html #app #stick #stickG .group{padding-top:10px!important;padding-bottom:11px!important}
 @media (max-width:640px){html #app #stick #stickG{padding-top:6px!important;padding-bottom:3px!important}html #app #stick #stickG .group{padding-top:9px!important;padding-bottom:10px!important;font-size:14px!important}}
+/* 43. v1.38 RYU 2026-12-03 (= SpeakWorld v1.43.1, "고정 메뉴로 갈 때는 양 옆에 흰색 바탕이 생기는 데 … 사이즈에 영향"): the sticky bar kept wider side room (30px)
+   than the page (#app 16px, phones 6px), so its menu box was ~30px narrower and the tabs shrank. Same side room as the page now;
+   touch screens (no .hs wrapper around #stickG) get the 3px line on the nav itself. */
+html #stick .stin{padding-left:16px!important;padding-right:16px!important}
+@media (max-width:640px){html #stick .stin{padding-left:6px!important;padding-right:6px!important}}
+html #app #stick .stin>#stickG#stickG{box-shadow:inset 0 -3px 0 var(--accent)!important}
 
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
@@ -3720,8 +3726,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.74.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.74.0","audio/index-"+L+".js?v=2026-12-03%20v1.74.0","app.js?v=2026-12-03%20v1.74.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.74.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.74.1","audio/index-"+L+".js?v=2026-12-03%20v1.74.1","app.js?v=2026-12-03%20v1.74.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
