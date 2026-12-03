@@ -1,4 +1,4 @@
-/* core design v1.39 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.40 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -815,3 +815,11 @@ html #app #stick .stin>#stickG#stickG{box-shadow:inset 0 -3px 0 var(--accent)!im
 /* PC band: menus that do not fit drop out (one row only); phone: the first section is a pale sheet with round top corners, so its heading is not on the photo */
 #intro.D .tband .nav .nm{flex-wrap:wrap;height:35px;line-height:35px;overflow:hidden}
 #intro.P .hero+.sec{background:var(--mb);border-radius:22px 22px 0 0;padding-top:18px}
+/* 44. v1.40 RYU 2026-12-03 (= SpeakWorld v1.50.4–v1.50.5; iPad keeps the 내 진도 count on the % line): "세분류의 아래쪽에 선 긋는 부분은 지저분하고 복잡해 보이니까 삭제" → no progress line under the sub chips;
+   "내진도에서도 밑줄을 지우고, 높이를 살짝 줄이자" → no bar in 내 진도, the study cards a little lower */
+html #app #subs .sub .sprog{display:none!important}
+html #app .mine .mn-pr .mbar{display:none!important}
+html #app .mine .mn{padding-top:7px!important;padding-bottom:8px!important}
+@media (min-width:900px){html #app .mine .mn{padding-top:8px!important;padding-bottom:9px!important}}
+@media (max-width:899px){html #app .mine .mn{padding-top:6px!important;padding-bottom:6px!important}}
+@media (min-width:601px) and (max-width:899px){html #app .mine .mn-pr>b{flex-wrap:nowrap!important}html #app .mine .mn-pr>b em{flex-basis:auto!important}}
