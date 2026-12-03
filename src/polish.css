@@ -145,3 +145,23 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .jctour{background:#1B2733;color:#E4ECF3}:root:not([data-theme="light"]) .jctour .dots i{background:#3a4b5c}:root:not([data-theme="light"]) .jctour .nx,:root:not([data-theme="light"]) .jctour .dots i.on{background:#4F9BD8}:root:not([data-theme="light"]) .jctour .sk,:root:not([data-theme="light"]) .jctour .hd .ko{color:#9AAABB}:root:not([data-theme="light"]) .jctour-hole{box-shadow:0 0 0 4px #4F9BD8,0 0 0 200vmax rgba(0,0,0,.62)}}
 :root[data-theme="dark"] .jctour{background:#1B2733;color:#E4ECF3}:root[data-theme="dark"] .jctour .dots i{background:#3a4b5c}:root[data-theme="dark"] .jctour .nx,:root[data-theme="dark"] .jctour .dots i.on{background:#4F9BD8}:root[data-theme="dark"] .jctour .sk,:root[data-theme="dark"] .jctour .hd .ko{color:#9AAABB}:root[data-theme="dark"] .jctour-hole{box-shadow:0 0 0 4px #4F9BD8,0 0 0 200vmax rgba(0,0,0,.62)}
 #app .info .tourag{margin:0 0 14px}#app .info .tourag .retry{font:inherit;font-weight:600;padding:10px 20px;border-radius:999px;border:0;background:var(--accent,#005595);color:#fff;cursor:pointer}
+
+/* RYU 2026-12-03 (SpeakWorld v1.37.0 option C): hero = dotted world map with the route from the learner's country to Korea (img/hero/, tools/hero-map.mjs);
+   no line drawings or big mascot in the hero; counts as text with dividers (phones too); bigger search box */
+#app .top .hart,#app .top .scene,#app .top img.jeyhd,#app .top img.eleb{display:none!important}
+#app .top::after{display:none!important}
+#app .top::before{content:""!important;display:block!important;position:absolute!important;inset:0!important;width:auto!important;height:auto!important;opacity:1!important;filter:none!important;transform:none!important;border-radius:inherit!important;z-index:-1!important;pointer-events:none;background:var(--hmap) right center/auto 100% no-repeat!important;-webkit-mask-image:linear-gradient(90deg,transparent 15%,#000 50%);mask-image:linear-gradient(90deg,transparent 15%,#000 50%)}
+#app .top h1{text-shadow:0 2px 18px rgba(0,0,0,.28)}
+#app .top .stats{gap:0!important}
+#app .top .stats span{background:none!important;border:0!important;border-left:1px solid rgba(255,255,255,.35)!important;border-radius:0!important;padding:0 14px!important;font-size:13px!important;color:rgba(255,255,255,.82)!important}
+#app .top .stats span:first-child{border-left:0!important;padding-left:0!important}
+#app .top .stats b{font-size:16px!important;font-weight:700}
+#app .top .search input{box-shadow:0 8px 24px -6px rgba(0,0,0,.35)!important}
+@media (min-width:601px){#app .top .search input{height:33px!important}}
+@media (min-width:601px) and (max-width:899px){#app .top::before{background-image:var(--hmapp)!important;background-position:right 100px center!important;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 60%);mask-image:linear-gradient(90deg,transparent 30%,#000 60%)}}
+@media (max-width:600px){
+ #app .top .stats{display:flex!important;margin:4px 0 0!important}
+ #app .top .stats span{font-size:11.5px!important;padding:0 9px!important}
+ #app .top .stats b{font-size:13.5px!important}
+ #app .top::before{background-image:var(--hmapp)!important;-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 45%);mask-image:linear-gradient(90deg,transparent 5%,#000 45%)}
+}
