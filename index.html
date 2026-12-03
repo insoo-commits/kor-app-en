@@ -2732,7 +2732,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
  #app .top::before{background-image:var(--hmapp)!important;-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 45%);mask-image:linear-gradient(90deg,transparent 5%,#000 45%)}
 }
 
-/* core design v1.28 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.30 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3427,6 +3427,25 @@ html.tab #app #lhead.lh #bsel .bsel .bh-tt .ddk{font-size:22px!important}html.ta
 #app #lhead.lh #controls #kbinfo{gap:5px!important}
 }
 @media (min-width:761px) and (max-width:1060px){#app #lhead.lh #controls .kbbtn{display:none!important}}
+/* 34. v1.29 RYU 2026-12-03 (= SpeakWorld v1.38.0, mockup A): example key words in a bordered box with square bullets, not pills.
+   PC: box beside the sentence box, stretched to its height (top and bottom line up); words flow in rows (no cut-off). Phone/iPad: box under the sentence box, same width. */
+#app .line.cl>.gl.chips{display:flex!important;flex-wrap:wrap;gap:5px 16px!important;align-content:start;margin:14px -10px 0!important;padding:9px 14px!important;border:1px solid var(--line)!important;border-radius:12px;background:var(--dz-box)}
+#app .line.cl>.gl.chips .ni{position:relative;display:flex;align-items:baseline;flex-wrap:nowrap;white-space:nowrap;gap:0 5px;min-width:0;max-width:100%;padding:0 0 0 14px;border:0;border-radius:0;background:none;font-size:13.5px;line-height:1.45}
+#app .line.cl>.gl.chips .ni::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:1px;background:var(--accent)}
+#app .line.cl>.gl.chips .ni>.ko{font-size:15px;font-weight:700}
+#app .line.cl>.gl.chips .ni>.gm{overflow:hidden;text-overflow:ellipsis;min-width:0}
+#app .line.cl.now>.gl.chips,#app .line.cl.playing>.gl.chips{border-color:var(--now-bar)!important}
+html.tab #app .line.cl>.gl.chips .ni{font-size:16px}html.tab #app .line.cl>.gl.chips .ni>.ko{font-size:18px}html.tab #app .line.cl>.gl.chips .ni::before{width:7px;height:7px}
+@media (min-width:900px){#app .word.wc .line.cl>.gl.chips,#app .dlg.dc .line.cl>.gl.chips{gap:5px 18px!important;align-self:stretch!important;margin:-8px 0!important;padding:10px 16px!important}}
+/* 35. v1.29 RYU 2026-12-03 (= SpeakWorld v1.38.1, option 1): word card head note without a pill: plain grey text after a pale vertical line
+   (phone: on its own line, no line) */
+#app .sec .word.wc>.line.head .ehs .hint{padding:0 0 0 12px!important;border:0!important;border-left:2px solid var(--line)!important;border-radius:0!important;background:none!important;font-size:13px;line-height:1.45}
+@media (max-width:600px){#app .sec .word.wc>.line.head .ehs .hint{border-left:0!important;padding-left:0!important}}
+/* 36. v1.30 RYU 2026-12-03 (= SpeakWorld v1.38.2): PC notes column wider (48%), key words smaller than the sentence, smaller square */
+@media (min-width:900px){#app .word.wc .line.cl,#app .dlg.dc .line.cl{grid-template-columns:auto minmax(0,1fr) minmax(240px,48%)!important}#app .word.wc .line.cl>.gl.chips,#app .dlg.dc .line.cl>.gl.chips{gap:4px 16px!important;padding:9px 14px!important}}
+#app .line.cl>.gl.chips .ni{font-size:12.5px;padding-left:11px}#app .line.cl>.gl.chips .ni>.ko{font-size:14px}
+#app .line.cl>.gl.chips .ni::before{width:5px;height:5px;top:.66em}
+html.tab #app .line.cl>.gl.chips .ni{font-size:15px}html.tab #app .line.cl>.gl.chips .ni>.ko{font-size:16.5px}
 
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
@@ -3658,8 +3677,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.68.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.68.0","audio/index-"+L+".js?v=2026-12-03%20v1.68.0","app.js?v=2026-12-03%20v1.68.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.69.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.69.0","audio/index-"+L+".js?v=2026-12-03%20v1.69.0","app.js?v=2026-12-03%20v1.69.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
