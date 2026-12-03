@@ -1,4 +1,4 @@
-/* core vol v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core vol v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Per-app values come from window.APPCFG (src/app-config.js, loaded first): APPCFG.vol.sub = the small second label.
    No app names, labels, keys or colours are written here (the slider colour is the app's own CSS). */
@@ -24,7 +24,9 @@
   function ensureCtx(){
     if (ctx) return ctx;
     try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null;
-      ctx = new C(); gain = ctx.createGain(); gain.gain.value = V; gain.connect(ctx.destination); } catch (e) { ctx = null; }
+      ctx = new C(); gain = ctx.createGain(); gain.gain.value = V; gain.connect(ctx.destination);
+      /* v1.2: the iPhone mic, a call or Siri stops Web Audio ("interrupted"); start it again as soon as that ends */
+      ctx.onstatechange = function(){ if (ctx.state !== "running" && !document.hidden) setTimeout(wake, 300); }; } catch (e) { ctx = null; }
     return ctx;
   }
   function wake(){ session(); try { if (ctx && ctx.state !== "running") ctx.resume(); } catch (e) {} }
@@ -46,9 +48,16 @@
     if (speak0) ss.speak = function(u){ try { if (u && !u._av){ u._av = 1; u.volume = (u.volume == null ? 1 : u.volume) * V; } } catch (e) {} return speak0.apply(ss, arguments); };
   } catch (e) {}
   ["touchend", "click", "keydown"].forEach(function(n){ document.addEventListener(n, wake, true); });
-  document.addEventListener("visibilitychange", function(){ if (!document.hidden) wake(); });
+  /* v1.2 (RYU 2026-12-04, iPhone: after using the mic elsewhere and coming back, the app played on without sound): the mic leaves
+     the phone in record mode, so on coming back the session is set again (auto, then playback) before waking the sound */
+  var away = false;
+  document.addEventListener("visibilitychange", function(){ if (document.hidden){ away = true; return; }
+    if (away){ away = false; try { var as = navigator.audioSession; if (as){ as.type = "auto"; as.type = "playback"; } } catch (e) {} } wake(); });
   window.AVOL = {
     get: function(){ return V; },
+    /* v1.2: ok() = false while the routed sound (level below 100%) is stopped by the system; wake() tries to start it again */
+    ok: function(){ return !ctx || !routed.length || ctx.state === "running"; },
+    wake: function(){ wake(); },
     pct: function(){ return Math.round(V * 100); },
     set: function(v){
       V = Math.max(0, Math.min(1, +v || 0));
