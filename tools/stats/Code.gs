@@ -15,6 +15,8 @@
  *   The language is the code column of "open" (app v1.31.20+). Each event goes to the language of the device's latest "open" before it
  *   (events before its first such "open": that first language). Devices that never sent a language are only in the all-languages numbers.
  *   The "Explanation language" chart and allDevices always cover every learner.
+ * 2026-12-03 (RYU, same as SpeakWorld): the "Explanation language" numbers (intro list "· 6명" and the 도움말 chart) count every device that
+ *   used that language at least once, by the same rule as ?el=. A device that switched languages counts in each, so the sum can exceed allDevices.
  * Sheet "제안" (v1.39, RYU 2026-11-30): the public 제안·신청하기 board on the intro page (one row per post), same as SpeakWorld.
  *   번호 | 올린 때 | 종류 | 제목 | 내용 | 별명 | 운영자 답변 | 숨김 | 고친 때 | 설명 언어 | 앱 버전 | 기기 id | 비밀번호(암호)
  *   RYU: write an answer in "운영자 답변" and it shows under the post; tick "숨김" and the post disappears from the app.
@@ -74,7 +76,7 @@ function stats_(only) {
   var rows = n > 0 ? sh.getRange(2, 1, n, HEAD.length).getValues() : [];
   var firstL = {}, lastL = {}, cur = {}, all = {};   // explanation language of each device (from "open" rows)
   rows.forEach(function (r) { var id = String(r[2]), c = String(r[4] || ''); all[id] = 1; if (r[3] === 'open' && LANGS.indexOf(c) >= 0) { if (!firstL[id]) firstL[id] = c; lastL[id] = c; } });
-  var langs = {}; Object.keys(lastL).forEach(function (id) { langs[lastL[id]] = (langs[lastL[id]] || 0) + 1; });
+  var langIds = {};   // v1.77.3 (RYU 2026-12-03, = SpeakWorld): a language counts every device that used it at least once (same rule as ?el=), so the list and the intro number agree
   var dev = {}, days = {}, months = {}, lessons = {}, areas = {}, hours = [], hist = [0, 0, 0, 0, 0];
   for (var i = 0; i < 24; i++) hours.push(0);
   var t = {devices: 0, returning: 0, lessons: 0, quizzes: 0, quizAvg: null, topik: 0, topikAvg: null, plays: 0, opens: 0, installed: 0, perLearner: null};
@@ -83,6 +85,7 @@ function stats_(only) {
     var when = r[0] instanceof Date ? r[0] : new Date(r[0]); if (isNaN(when)) return;
     var id = String(r[2]), ev = r[3], code = String(r[4] || ''), day = Utilities.formatDate(when, TZ, 'yyyy-MM-dd'), mon = day.slice(0, 7);
     if (ev === 'open' && LANGS.indexOf(code) >= 0) cur[id] = code;
+    var al = cur[id] || firstL[id]; if (al) (langIds[al] || (langIds[al] = {}))[id] = 1;
     if (only && (cur[id] || firstL[id]) !== only) return;
     if (!first || when < first) first = when;
     var d = dev[id] || (dev[id] = {days: {}, dev: '', os: '', pwa: false});
@@ -97,6 +100,7 @@ function stats_(only) {
     else if (ev === 'play') t.plays++;
     else if (ev === 'speak') { var sp = +r[5]; if (sp >= 0) { t.speaks = (t.speaks || 0) + 1; spS += sp; } }
   });
+  var langs = {}; Object.keys(langIds).forEach(function (c) { langs[c] = Object.keys(langIds[c]).length; });
   var devs = {}, oss = {};
   Object.keys(dev).forEach(function (id) {
     var d = dev[id]; t.devices++; if (Object.keys(d.days).length > 1) t.returning++; if (d.pwa) t.installed++;
