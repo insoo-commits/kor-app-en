@@ -1,4 +1,4 @@
-/* core design v1.33 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.34 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -735,3 +735,13 @@ html #app #lhead.lh .lht .tipbox:has(>p.bl:nth-child(4):last-child)>p.bl:nth-chi
 html #app #lhead.lh .lht .tipbox:has(>p.bl:nth-child(4):last-child)>p.bl:nth-child(4){background:linear-gradient(var(--line),var(--line)) no-repeat 0 50%/1px calc(100% - 20px),linear-gradient(var(--line),var(--line)) no-repeat 50% 0/calc(100% - 24px) 1px!important}
 }
 @media (max-width:600px){html #app #lhead.lh .lht .tipbox>p.bl{background:linear-gradient(var(--line),var(--line)) no-repeat 50% 0/calc(100% - 24px) 1px!important}html #app #lhead.lh .lht .tipbox>p.bl:first-child{background:none!important}}
+/* 40. v1.34 RYU 2026-12-03 (= SpeakWorld v1.41.0, mockup A): filled = chosen, so the chosen main tab is filled accent too (like the chosen sub chip);
+   browser-tab shape and feet kept, joined to the sub-chip panel by a 3px accent line. */
+:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group[aria-pressed="true"]{background:var(--accent)!important;color:var(--sheet)!important;box-shadow:none!important}
+:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group[aria-pressed="true"] :is(.gn,small,i){color:var(--sheet)!important}
+:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group[aria-pressed="true"]::before{background:radial-gradient(circle at 0 0,transparent 11.5px,var(--accent) 12px)!important}
+:is(#app .menubox.tabbed #groups,#app .stick #stickG) .group[aria-pressed="true"]::after{background:radial-gradient(circle at 100% 0,transparent 11.5px,var(--accent) 12px)!important}
+#app .menubox.tabbed .tabpanel{box-shadow:inset 0 3px 0 var(--accent);padding-top:13px!important}
+/* sticky bar (= SpeakWorld v1.41.1, RYU "메뉴 아래 왼쪽끝에서 오른쪽 끝까지"): 3px accent line along the whole bottom of the menu row, under the filled tab;
+   on the .hs wrapper so the nav's right-edge fade does not cut it */
+#app #stick .hs:has(>#stickG)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--accent);z-index:3;pointer-events:none}
