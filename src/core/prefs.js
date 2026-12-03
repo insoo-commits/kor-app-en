@@ -1,4 +1,4 @@
-/* core prefs v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core prefs v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Screen theme (auto / light / dark) and text size (A− A A+ A++), kept on this device (KoJey v1.4, RYU).
    "auto" follows the phone's setting: no data-theme on <html>. Text size = the CSS variable --fz on <html>.
@@ -22,6 +22,8 @@
     var p = O.get() || {}, th = p.theme || "auto", fz = p.fz || 1, r = document.documentElement;
     if (th === "light" || th === "dark") r.setAttribute("data-theme", th); else r.removeAttribute("data-theme");
     r.style.setProperty("--fz", String(fz));
+    /* v1.1 RYU 2026-12-04 (= SpeakWorld v1.52.0): bigger text = a little less line spacing; data-fz 2 = A+, 3 = A++ (core design §line spacing) */
+    r.setAttribute("data-fz", fz > 1.2 ? "3" : fz > 1.05 ? "2" : "1");
     var box = O.box && O.box(); if (!box) return;
     var t = C.themes || ["Auto", "☀ Light", "☾ Dark"];
     box.innerHTML = seg("theme", C.theme || "Theme", [["auto", t[0]], ["light", t[1]], ["dark", t[2]]], th) + seg("fz", C.fz || "Text size", SIZES, fz);
