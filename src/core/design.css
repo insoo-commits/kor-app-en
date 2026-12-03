@@ -823,7 +823,7 @@ html #app .mine .mn{padding-top:7px!important;padding-bottom:8px!important}
 @media (min-width:900px){html #app .mine .mn{padding-top:8px!important;padding-bottom:9px!important}}
 @media (max-width:899px){html #app .mine .mn{padding-top:6px!important;padding-bottom:6px!important}}
 @media (min-width:601px) and (max-width:899px){html #app .mine .mn-pr>b{flex-wrap:nowrap!important}html #app .mine .mn-pr>b em{flex-basis:auto!important}}
-/* core design v1.41 (RYU 2026-12-03, = SpeakWorld v1.51.1): the speaker sits on the LEFT in every sentence line, like the word examples.
+/* core design v1.41 (RYU 2026-12-03, = SpeakWorld v1.51.2): the speaker sits on the LEFT in every sentence line, like the word examples.
    Phone dialogue cards (.dlg.dc) had it top right; 듣기 본문 lines (.dlg.lis) had it on the right on every screen. Order now: speaker, number, text. */
 @media (max-width:899px){#app .dlg.dc .line.cl{grid-template-columns:auto minmax(0,1fr)!important}#app .dlg.dc .line.cl>.spk{grid-column:1!important;margin:2px 0 0!important}#app .dlg.dc .line.cl>.lm{grid-column:2!important}
  #app .dlg.dc .line.cl:has(.lm>.role)>.spk{margin-top:30px!important}}
