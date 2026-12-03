@@ -1,4 +1,4 @@
-/* core design v1.31 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.32 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -715,3 +715,14 @@ html.tab #app .line.cl>.gl.chips .ni{font-size:15px}html.tab #app .line.cl>.gl.c
 /* 37. v1.31 RYU 2026-12-03 (= SpeakWorld v1.38.3, "설명할 단어가 없는 경우에도 묶음 테두리는 표시"): on PC a sentence with no key words still shows the empty box */
 @media (min-width:900px){#app :is(.word.wc,.dlg.dc) .line.cl:not(:has(>.gl.chips))::after{content:"";grid-column:3;grid-row:1;align-self:stretch;margin:-8px 0;border-radius:12px;border:1px solid var(--line);background:var(--dz-box);pointer-events:none}
 #app :is(.word.wc,.dlg.dc) .line.cl:is(.now,.playing):not(:has(>.gl.chips))::after{border-color:var(--now-bar)}}
+/* 38. v1.32 RYU 2026-12-03 (= SpeakWorld v1.39.0): sentence + key words in ONE box per row; PC = pale vertical line between them,
+   phone = pale horizontal line, words indented a little (RYU); the line stops short of the box edges */
+@media (min-width:900px){
+#app :is(.word.wc,.dlg.dc) .line.cl::before{grid-column:1/-1!important}
+#app .word.wc .line.cl>.gl.chips,#app .dlg.dc .line.cl>.gl.chips{border:0!important;background:linear-gradient(var(--line),var(--line)) no-repeat 0 50%/1px calc(100% - 28px)!important;border-radius:0!important;margin:-8px 0!important;padding:10px 6px 10px 20px!important;position:relative;z-index:1}
+#app :is(.word.wc,.dlg.dc) .line.cl:not(:has(>.gl.chips))::after{border:0!important;background:linear-gradient(var(--line),var(--line)) no-repeat 0 50%/1px calc(100% - 28px)!important;border-radius:0!important;z-index:1}
+}
+@media (max-width:899px){
+#app .line.cl:has(>.gl.chips)::before{grid-row:1/3!important;grid-column:1/-1!important}
+#app .line.cl>.gl.chips{border:0!important;background:linear-gradient(var(--line),var(--line)) no-repeat 50% 0/calc(100% - 28px) 1px!important;border-radius:0!important;margin:16px 0 0!important;padding:10px 4px 2px 20px!important;position:relative;z-index:1}
+}
