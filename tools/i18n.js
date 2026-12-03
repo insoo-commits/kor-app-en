@@ -19,19 +19,26 @@ function walk(b, f){
   const gl = list => (list || []).forEach(g => Array.isArray(g) && at(g, 2, g[0]));
   const ex = e => { at(e, 2, e[0]); gl(e[3]); };
   // "개 dog", "학생 student": Korean, then its meaning (romanisation such as "어 eo" is kept: only known meanings are replaced)
-  const tail = (s, strict) => { const m = /^(.*[가-힣)]\S*)\s+([A-Za-z][^가-힣]*)$/.exec(s); if (!m) return s; const v = f(m[2].trim(), m[1], strict); return v != null ? m[1] + " " + v : s; };
+  const tail = (s, strict) => { const m = /^(.*[가-힣)]\S*)\s+([A-Za-z][^가-힣]*)$/.exec(s); if (!m) return s; const v = f(m[2].trim(), m[1], strict); if (v == null) return s;
+    /* v1.70.2: "가요 (I) go", "있으면 if (you) have": the English "(I)" / "if (you)" before the meaning is translated too (strings.tsv keys "(I)", "if (you)") */
+    const p = /^(.*[가-힣.?]\S*)\s+(\(I\)|\(you\)|if \(you\))$/.exec(m[1]), pv = p && f(p[2], "", true);
+    return pv != null && p ? p[1] + " " + pv + " " + v : m[1] + " " + v; };
+  const whole = s => typeof s === "string" && LATIN.test(s) ? f(s.trim(), "", true) : null;
   if (b.i) at(b.i, 1, b.i[0]);
   if (b.sm) at(b.sm, 1, b.sm[0]);
   (b.m || []).forEach(m => at(m, 1, m[0]));
   (b.tp || []).forEach(t => at(t, t.length > 1 ? 1 : 0, t.length > 1 ? t[0] : ""));
   [].concat(b.w || [], b.f || []).forEach(w => { at(w, 2, w[0]); (w[3] || []).forEach(ex); });
   (b.e || []).forEach(ex);
-  (b.c || []).forEach(c => { at(c, 3, c[1]); gl(c[4]); if (typeof c[0] === "string") c[0] = tail(c[0], true); });
+  (b.c || []).forEach(c => { at(c, 3, c[1]); gl(c[4]); if (typeof c[0] === "string") c[0] = whole(c[0]) ?? tail(c[0], true); });
   (b.dl || []).forEach(d => { at(d, 2, d[1]); gl(d[3]); });
-  (b.pr || []).forEach((p, i) => { b.pr[i] = p.map(s => typeof s === "string" ? tail(s, true) : s); });
+  /* v1.70.2: a whole text found in strings.tsv wins ("준비되다 (it is ready)", "ch (with a strong puff of air)", "Uses a word you heard (책) …") */
+  (b.pr || []).forEach((p, i) => { b.pr[i] = p.map(s => typeof s === "string" ? (whole(s) ?? tail(s, true)) : s); });
+  (b.l || []).forEach(r => { if (Array.isArray(r)) r.forEach((c, i) => { if (i && /\s/.test(c)){ const v = whole(c); if (v != null) r[i] = v; } }); });
   /* tables: "가다 = to go", an English cell, or "규칙을 지키다 to follow the rules" (v1.30.7: the last kind and one-word cells too;
      a romanisation cell such as "jigwon" stays, because only texts found in strings.tsv are replaced) */
-  (b.x || []).forEach((r, j) => { if (j) r.forEach((c, i) => { if (typeof c !== "string") return;
+  (b.x || []).forEach((r, j) => { r.forEach((c, i) => { if (typeof c !== "string") return;
+    const wv = whole(c); if (wv != null){ r[i] = wv; return; } if (!j) return;
     const m = /^(.*?=\s*)(.+)$/.exec(c); if (m && HANGUL.test(m[1]) && enOnly(m[2])){ const v = f(m[2].trim(), m[1].replace(/\s*=\s*$/, "")); if (v != null) r[i] = m[1] + v; }
     else if (enOnly(c)){ const v = f(c.trim(), r[i ? 0 : 1] || "", !/\s/.test(c.trim())); if (v != null) r[i] = v; }
     else if (HANGUL.test(c) && LATIN.test(c)) r[i] = tail(c, true); }); });
@@ -43,7 +50,7 @@ function walk(b, f){
     if (enOnly(q[1])){ const v = f(q[1], q[0], true); if (v != null) q[1] = v; }
   });
   const tq = q => { for (const k of ["dl", "x"]) if (isEn(q[k])){ const v = f(q[k], q.d || ""); if (v != null) q[k] = v; }
-    if (q.lo && Array.isArray(q.o)) q.o = q.o.map(o => { const v = enOnly(o) ? f(o.trim(), q.d || "", true) : null; return v != null ? v : o; });   // English answer choices (v1.30.7)
+    if (q.lo && Array.isArray(q.o)) q.o = q.o.map(o => { const v = enOnly(o) ? f(o.trim(), q.d || "", true) : whole(o); return v != null ? v : o; });   // English answer choices (v1.30.7)
     (q.qs || []).forEach(tq); };
   (b.tq || []).forEach(tq);
 }
