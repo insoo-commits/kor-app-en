@@ -1,4 +1,4 @@
-/* core play v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -8,6 +8,8 @@
    (∞ = until tapped again); the list plays (bundle, all, word, dialogue, section) take ∞ as 5 and go on. Every pause halved. ·
    v1.3 (RYU 2026-11-30, as SpeakWorld v1.3.6): a sentence started by a tap / click (or by its 🔊, or ← → to the line before / after)
    also comes to the middle of the visible space, the same place the list plays use · ← → line before / after · pause · lock-screen buttons.
+   v1.6 (RYU 2026-12-03, as SpeakWorld v1.51.0): a new 횟수 works at once while playing, like the speed (the count is read
+   again before every repeat, so the line now playing follows it too).
    The app gives once:  const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg, ordParts, loadArea, areaOf, drawAll, save,
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
@@ -136,7 +138,6 @@ window.makePlay = function(A){
     }
   }
   async function sayItem(tok, it, label, noLo){
-    const n = repN(false);
     mark(it.el);
     
     showPlayer(label + " · " + it.ko);
@@ -144,8 +145,8 @@ window.makePlay = function(A){
     /* Korean as many times as the count box says, with Lao once right after the first Korean (RYU 2026-11-19, v2.14) */
     const withLo = !noLo && S.sayLo !== false && it.lo && (loVoice || hasClip("lo", it.lo));   // K turns the Lao voice off (v2.25)
     P.held = false;
-    for (let k = 0; k < n || P.hold; k++){
-      if (P.hold) P.held = true;
+    for (let k = 0; k < repN(false) || P.hold; k++){   // v1.6: S.rep read again each time
+      const n = repN(false); if (P.hold) P.held = true;
       showPlayer(label + " · " + (P.hold ? "∞ " + (k + 1) : (k + 1) + "/" + n) + " · " + it.ko);   // Enter: this item over and over (∞) until Enter again (RYU 2026-11-20, v2.23)
       face(); if (!(await say(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 150 : 125);   // the same line again: short pause (v2.25; halved v1.2)
       if (k === 0 && withLo){ face(); if (!(await say(tok, it.lo, true))) return false; await gap(150); }
@@ -165,12 +166,11 @@ window.makePlay = function(A){
     if (el.classList.contains("line")) ctrSoon(el);   // v1.3
     const ko = el.dataset.say, lo = el.dataset.lo || "", male = el.dataset.m === "1";
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
-    const n = repN(true);
-    for (let k = 1; tok === P.tok && k <= n; k++){
+    for (let k = 1, n = repN(true); tok === P.tok && k <= (n = repN(true)); k++){   // v1.6: S.rep read again each time
       showPlayer("🔊 " + cnt(k, n) + " · " + ko);
       if (!(await say(tok, ko, false, male))) return;
       if (withLo && k === 1){ await gap(150); if (!(await say(tok, lo, true))) return; }
-      if (k < n) await gap(250);
+      if (k < repN(true)) await gap(250);
     }
     if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
@@ -274,13 +274,12 @@ window.makePlay = function(A){
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
     mark(c); ctrSoon(c);   // v1.5 (RYU 2026-12-03): a tapped card that is cut off comes into view
     const ko = c.dataset.say, lo = c.dataset.lo || "", withLo = lo && (loVoice || hasClip("lo", lo));
-    const n = repN(true);
-    for (let k = 1; tok === P.tok && k <= n; k++){
+    for (let k = 1, n = repN(true); tok === P.tok && k <= (n = repN(true)); k++){   // v1.6: S.rep read again each time
       showPlayer("🔊 " + cnt(k, n) + " · " + ko);
       flipCard(c, false); if (!(await say(tok, ko))) return; await gap(150);
       if (withLo && k === 1){ flipCard(c, true); if (!(await say(tok, lo, true))) return; await gap(150); }
       else { flipCard(c, true); await gap(1200); if (tok !== P.tok) return; }
-      if (k < n) await gap(100);
+      if (k < repN(true)) await gap(100);
     }
     if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
