@@ -246,6 +246,8 @@ const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", ne:"प�
 function video(){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
 function cta(){ return `<button type="button" class="btn pri" data-act="start">${esc(t().start)} ${ICON.arrow}</button>`; }
+/* RYU 2026-12-03 (mockup C, as SpeakWorld v1.47.0): the phone bottom start button = floating pill with a play dot */
+function ctaP(){ return `<button type="button" class="btn pri" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
 
 function phone(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_blossom_jey.jpg" alt="">
@@ -259,7 +261,7 @@ function phone(){ const x = t(); return `
   ${detectChip("phone")}<h2>${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.88em">${esc(x.itn)}</p>
   ${osTabs("phone")}${steps("phone")}${downloads("phone")}${addr()}</div>
  ${foot()}
- <div class="sticky">${cta()}</div>`; }
+ <div class="sticky">${ctaP()}</div>`; }
 function pad(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_jey_rapeseed.jpg" alt="">
   <div class="top">${brand()}<div class="topr">${langPill()}${cta()}</div></div>
