@@ -202,7 +202,7 @@ function tipP(t){
 function drawBand(b){
   const r = IDX[byCode.get(S.code)];
   const txt = [
-      b && b.i ? h("p", {class: "intro"}, b.i[1] || "", b.i[1] ? " " : "", h("span", {class: "sub-ko ko"}, b.i[0])) : null,   // Lao then Korean in one run, always shown; level/type tags not shown (RYU 2026-11-14)
+      b && b.i ? h("p", {class: "intro"}, ...(b.i[1] ? [b.i[1]] : [h("span", {class: "sub-ko ko"}, b.i[0])])) : null,   /* v1.65.1 RYU 2026-12-03: explanation language only (it already carries the Korean words it needs); Korean sentence only when there is no translation */   // Lao then Korean in one run, always shown; level/type tags not shown (RYU 2026-11-14)
       /* tips under the intro, Lao text with Korean words mixed in, one bullet each, like lao-app (RYU 2026-11-16) */
       /* v1.19.19 (RYU): on phones the tips fold behind a button so the first sentence shows sooner */
       b && b.tp && b.tp.length ? h("button", {class: "tiptog", type: "button", "aria-expanded": String(TIPOPEN), onclick: ev => { TIPOPEN = !TIPOPEN; $("band").classList.toggle("tipopen", TIPOPEN); ev.currentTarget.setAttribute("aria-expanded", String(TIPOPEN)); }},
