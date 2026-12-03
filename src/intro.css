@@ -459,3 +459,12 @@ html.introon{overflow:hidden}
    iPad / portrait PC — the language card a bit wider, the settings card a bit narrower, and the learners count (PC only until now) shows there too */
 @media (orientation:portrait){#intro.T .duo{grid-template-columns:minmax(330px,.8fr) minmax(0,1fr)}}
 @media (orientation:portrait) and (min-width:900px){#intro.T .lcnt{display:inline;white-space:nowrap;font-size:.92em;font-variant-numeric:tabular-nums;opacity:.85}}/* portrait PC only: on iPad (820px) and in landscape's two-column list the count would wrap */
+/* v1.77.3 (RYU 2026-12-03 "너무 커지는 경우가 있어" + "이 방법이 더 좋은 듯"): PC hero start buttons sat in the grid's 1fr row
+   (the hello line above the title is gone, so every item moved up one row) and grew 140-170px tall to match the pass.
+   The language card takes the spare row again, and the buttons are one even row like iPad: How to use left, Start wide on the right. */
+#intro.D .hgrid{grid-template-rows:auto auto auto auto 1fr auto}
+#intro.D .hgrid>.passwrap>.pass{grid-row:2/7}
+#intro.D .hgrid>.copy>.lcard{grid-row:5}
+#intro.D .hgrid>.copy>.cta{grid-row:6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:stretch;align-self:end}
+#intro.D .hgrid>.copy>.cta>.ghost{order:-1}
+#intro.D .copy .cta .btn{padding:15px 28px;font-size:1.1em;min-height:0}
