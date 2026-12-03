@@ -442,3 +442,6 @@ html.introon{overflow:hidden}
 /* v1.62.0: the language list blinks once when the 🌐 button brings you to it */
 #intro .langs{scroll-margin-top:12px}
 #intro .langs.flash{border-radius:16px;animation:hflash 1.8s ease-in-out}
+
+/* v1.76.0 RYU 2026-12-03: learners beside the Korean name, PC only (= SpeakWorld) */
+#intro .lcnt{display:none}#intro.D .lcnt{display:inline;font-size:.92em;font-variant-numeric:tabular-nums;opacity:.85}
