@@ -2748,7 +2748,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 #app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
 #app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
 
-/* core design v1.38 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.39 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3512,6 +3512,60 @@ html #stick .stin{padding-left:16px!important;padding-right:16px!important}
 @media (max-width:640px){html #stick .stin{padding-left:6px!important;padding-right:6px!important}}
 html #app #stick .stin>#stickG#stickG{box-shadow:inset 0 -3px 0 var(--accent)!important}
 
+/* 44. v1.39 RYU 2026-12-03 (= SpeakWorld v1.49–v1.50.2, "jey & KAO 에 옮겨줘. 시작하기 버튼 포함 모두"): intro top = one full-width band
+   (.tband, frosted glass in the deep colour, white text, no lines) — PC: logo | menus centred | pill + start; iPad: logo | pill + start;
+   phone: logo | pill. Start buttons = the phone's pill (play dot). No badge/greeting above the title. Phone: first card rises onto the photo.
+   PC band 20% larger than phone/iPad. 설치 방법 (secondary) button gets an edge. */
+#intro .hero{padding-top:0!important}
+#intro .tband{position:relative;z-index:5;box-sizing:border-box;margin:0 -64px 16px;padding:7px 64px;background:color-mix(in srgb,var(--deep) 55%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.14)}
+#intro.T .tband{margin:0 -36px 14px;padding:6px 36px}
+#intro.P .tband{margin:0 -18px 10px;padding:calc(5px + env(safe-area-inset-top,0px)) 18px 5px}
+#intro .tband .top{display:flex;align-items:center;justify-content:space-between;margin:0!important;gap:10px}
+#intro .tband .brand,#intro .tband .brand *{color:#fff!important}
+#intro .tband .brand{gap:8px}
+#intro .tband .brand img{width:30px;height:30px;border-radius:8px}
+#intro .tband .brand b{font-size:16px;line-height:17px;display:block}
+#intro .tband .brand span{font-size:10px;line-height:12px;margin-top:1px;opacity:.78}
+#intro.P .tband .brand img{width:28px;height:28px}
+#intro.P .tband .brand b{font-size:14.5px;line-height:15px}
+#intro.P .tband .brand span{font-size:9px;line-height:11px}
+#intro .tband .langpill,#intro .tband .freepill{height:30px;box-sizing:border-box;padding:0 12px;font-size:13px;color:#fff;border-color:rgba(255,255,255,.45);background:none;-webkit-backdrop-filter:none;backdrop-filter:none;white-space:nowrap}
+#intro.P .tband .langpill,#intro.P .tband .freepill{height:28px;padding:0 11px;font-size:12.5px}
+#intro .tband .nr{display:flex;align-items:center;gap:10px;margin-left:auto}
+#intro.D .tband .nav{display:flex;align-items:center;gap:20px;min-height:0}
+#intro.D .tband .nav .nm{flex:1;min-width:0;display:flex;justify-content:center;align-items:center;margin:0;column-gap:0}
+#intro.D .tband .nav .nm a{color:#fff;opacity:1;padding:3px 18px;font-weight:600;border-left:1px solid rgba(255,255,255,.22);white-space:nowrap}
+#intro.D .tband .nav .nm a:first-child{border-left:0}
+#intro.D .tband .nav .lpwrap,#intro.D .tband .nav .langpill{margin-left:0}
+/* start pill: round ends, dark play dot left, yellow kept */
+#intro .btn.pill{border-radius:999px!important;display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:0 22px 0 6px;min-height:48px}
+#intro .btn.pill .bp{width:34px;height:34px;border-radius:50%;background:#1A1400;color:#F2B200;display:grid;place-items:center;padding-left:2px;box-sizing:border-box;flex:none}
+#intro .btn.pill .bp svg{width:13px;height:13px}
+#intro .tband .btn.pill{height:30px;min-height:0;padding:0 14px 0 4px;gap:7px;font-size:.84em;box-shadow:none}
+#intro .tband .btn.pill .bp{width:22px;height:22px}
+#intro .tband .btn.pill .bp svg{width:9px;height:9px}
+#intro .hero .cta .btn,#intro .ctarow .btn,#intro .passcta .btn{border-radius:999px!important}
+/* PC band 20% larger */
+#intro.D .tband .brand{gap:10px}
+#intro.D .tband .brand img{width:36px;height:36px;border-radius:10px}
+#intro.D .tband .brand b{font-size:19px;line-height:20px}
+#intro.D .tband .brand span{font-size:12px;line-height:14px}
+#intro.D .tband .nav .nm a{font-size:1em;line-height:29px;padding:3px 22px}
+#intro.D .tband .langpill,#intro.D .tband .freepill{height:36px;padding:0 14px;font-size:15.5px}
+#intro.D .tband .btn.pill{height:36px;padding:0 17px 0 5px;gap:8px;font-size:1em}
+#intro.D .tband .btn.pill .bp{width:26px;height:26px}
+#intro.D .tband .btn.pill .bp svg{width:11px;height:11px}
+@media (max-width:1359px){#intro.D .tband .nav .nm a{padding:3px 13px;font-size:.92em}}
+@media (max-width:1219px){#intro.D .tband .nav .nm a{padding:3px 10px;font-size:.88em}#intro.D .tband .nr{gap:8px}}
+/* phone: the first card rises onto the bottom of the photo */
+#intro.P .hero{padding-bottom:52px!important}
+#intro.P .hero+.sec{margin-top:-40px!important;position:relative;z-index:2}
+/* 설치 방법 (secondary) button with an edge */
+#intro .btn.sec{border:1.5px solid color-mix(in srgb,var(--blue) 42%,transparent)!important}
+/* PC band: menus that do not fit drop out (one row only); phone: the first section is a pale sheet with round top corners, so its heading is not on the photo */
+#intro.D .tband .nav .nm{flex-wrap:wrap;height:35px;line-height:35px;overflow:hidden}
+#intro.P .hero+.sec{background:var(--mb);border-radius:22px 22px 0 0;padding-top:18px}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -3742,8 +3796,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.76.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.76.1","audio/index-"+L+".js?v=2026-12-03%20v1.76.1","app.js?v=2026-12-03%20v1.76.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-03 v1.77.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-03%20v1.77.0","audio/index-"+L+".js?v=2026-12-03%20v1.77.0","app.js?v=2026-12-03%20v1.77.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

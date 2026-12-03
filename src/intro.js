@@ -165,7 +165,6 @@ let lmenu = false;   // the 🌐 button at the top opens a language list too (RY
 function langPill(){ const L = LANGS.find(x => x[0] === lang);
   return `<div class="lpwrap"><button type="button" class="langpill" data-act="lmenu" aria-label="Choose your language">${ICON.globe} ${esc(L[1])} <span aria-hidden="true">▾</span></button>${lmenu ? `<div class="lpmenu" role="menu">${LANGS.map(([c, n, k, ok]) => `<button type="button" role="menuitemradio" aria-checked="${c === lang}" class="${c === lang ? "on" : ""}" data-lang="${c}"${dis(ok)}><b>${c.toUpperCase()}</b><span>${esc(n)}<small>${k}${soon(ok)}</small></span></button>`).join("")}</div>` : ""}</div>`; }
 function heroCopy(){ const x = t(); return `
-  <div class="hello"><span class="star"></span>${esc(x.hello)}</div>
   <h1>${esc(x.h1)}</h1>
   <p class="lead">${esc(x.lead)}</p>
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
@@ -248,13 +247,14 @@ const YT = {en: {id: "8B8TUJqVXKk", len: "3:38", img: "img/help/intro-video.webp
 const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", ne:"परिचय भिडियो हेर्नुहोस्", my:"မိတ်ဆက် ဗီဒီယို ကြည့်ရန်", lo:"ເບິ່ງວິດີໂອແນະນຳ", zh:"观看介绍视频", uz:"Tanishtiruv videosini koʻring", bn:"পরিচিতি ভিডিও দেখুন"};
 function video(){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
-function cta(){ return `<button type="button" class="btn pri" data-act="start">${esc(t().start)} ${ICON.arrow}</button>`; }
+/* v1.77.0 RYU 2026-12-03 (= SpeakWorld v1.49.1): start buttons = the phone's pill, play dot + label */
+function cta(){ return `<button type="button" class="btn pri pill" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
 /* RYU 2026-12-03 (mockup C, as SpeakWorld v1.47.0): the phone bottom start button = floating pill with a play dot */
 function ctaP(){ return `<button type="button" class="btn pri" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
 
 function phone(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_blossom_jey.jpg" alt="">
-  <div class="top">${brand()}${langPill()}</div>
+  <div class="tband"><div class="top">${brand()}${langPill()}</div></div>
   <div class="copy">${heroCopy()}</div></div>
  <div class="sec">${step(1, "s1", "s1n")}${langList()}</div>
  <div class="sec">${step(2, "s2")}${pass(false)}</div>
@@ -267,7 +267,7 @@ function phone(){ const x = t(); return `
  <div class="sticky">${ctaP()}</div>`; }
 function pad(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_jey_rapeseed.jpg" alt="">
-  <div class="top">${brand()}<div class="topr">${langPill()}${cta()}</div></div>
+  <div class="tband"><div class="top">${brand()}<div class="topr nr">${langPill()}${cta()}</div></div></div>
   <div class="copy">${heroCopy()}</div></div>
  <div class="wrap">
   <div class="duo">
@@ -285,7 +285,7 @@ function pad(){ const x = t(); return `
  <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>`; }
 function pc(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_aerial.jpg" alt="">
-  <div class="nav">${brand()}<div class="links">${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}</div>${langPill()}${cta()}</div>
+  <div class="tband"><div class="nav">${brand()}<div class="links nm">${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}</div><div class="nr">${langPill()}${cta()}</div></div></div>
   <div class="hgrid">
    <div class="copy">${heroCopy()}<div class="lcard">${step(1, "s1", "s1n")}${langList()}</div><div class="cta">${cta()}<button type="button" class="btn ghost" data-act="how">${esc(x.how)}</button></div></div>
    <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true, true)}</div>
