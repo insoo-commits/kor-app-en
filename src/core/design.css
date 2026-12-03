@@ -1,4 +1,4 @@
-/* core design v1.47 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.48 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -882,8 +882,8 @@ html[data-fz="3"] #view .line.cl>.gl.chips .ni{line-height:1.3!important}
  #app .sec .word.wc>.line.head>.wrep::before{bottom:100%}
  #app .sec .word.wc>.line.head>.wrep::after{top:100%}}
 /* 49. core design v1.47 (RYU 2026-12-04, = SpeakWorld v1.55.0): on iPad and PC the word repeat edge line is the word box's whole right edge,
-   curving into its top-right and bottom-right rounded corners (down to the end of the example sentences). The button covers the line. */
-@media (min-width:600px){
+   curving into its top-right and bottom-right rounded corners (down to the end of the example sentences). The button covers the line. v1.48 (RYU 2026-12-04): phones (portrait too) the same. */
+@media all{
  #app .sec .word.wc:has(>.line.head>.wrep){position:relative;border-right-color:transparent!important}
  #app .sec .word.wc:has(>.line.head>.wrep)::after{content:"";position:absolute;top:0;right:0;bottom:0;width:15px;box-sizing:border-box;border:1px solid var(--line2);border-left:0;border-radius:0 15px 15px 0;pointer-events:none;z-index:2}
  #app .sec .word.wc>.line.head>.wrep{z-index:3!important}
