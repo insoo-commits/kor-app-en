@@ -1,4 +1,4 @@
-/* core play v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -72,14 +72,16 @@ window.makePlay = function(A){
   /* keep the playing line in view. v1.4 (RYU 2026-12-03, as SpeakWorld v1.44.0): the playing line sits about 1/3 from the top of the
      space between the bottom of the sticky menu bar and the top of the player bar (was: the middle); a tall line shows its top just
      under the menu bar. Word cards (.wcards): when the whole word list fits on one screen it is only kept fully in view, never moved
-     for each word. (play v1.1 had it centred.) */
+     for each word; v1.5 (RYU 2026-12-03, as SpeakWorld v1.45.1): a longer list moves only when the playing / tapped word is
+     (partly) off screen. (play v1.1 had it centred.) */
   let STH = 0;
   function follow(el){
     const r = el.getBoundingClientRect(), pl = $("player"), ph = pl && !pl.hidden ? pl.getBoundingClientRect().height + 16 : 0, H = innerHeight - ph;
     const sk = $("stick"); let t0 = 0; if (sk && !sk.hidden){ t0 = Math.max(0, sk.getBoundingClientRect().bottom); if (t0) STH = t0; }
     const go = d => { if (Math.abs(d) > 12) window.scrollBy({top: d, behavior: "smooth"}); };
     const wl = el.closest && el.closest(".wcards");
-    if (wl){ const w = wl.getBoundingClientRect(), tw = t0 || STH; if (w.height <= H - tw - 16){ go(w.top < tw + 8 ? w.top - tw - 8 : w.bottom > H - 8 ? w.bottom - H + 8 : 0); return; } }
+    if (wl){ const w = wl.getBoundingClientRect(), tw = t0 || STH; if (w.height <= H - tw - 16){ go(w.top < tw + 8 ? w.top - tw - 8 : w.bottom > H - 8 ? w.bottom - H + 8 : 0); return; }
+      if (r.top >= t0 + 4 && r.bottom <= H - 4) return; }   // v1.5: a longer word list moves only when the word is (partly) off screen
     if (!t0 && STH && r.top + r.height / 2 > H / 3) t0 = STH;   // the menu bar shows once the page moves down: leave room for it
     let d = r.top + r.height / 2 - (t0 + (H - t0) / 3); if (r.top - d < t0 + 8) d = r.top - t0 - 8;
     go(d);
@@ -270,7 +272,7 @@ window.makePlay = function(A){
     if (P.mode === "single" && c.classList.contains("now")) return stopPlay();
     stopPlay();
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
-    mark(c);
+    mark(c); ctrSoon(c);   // v1.5 (RYU 2026-12-03): a tapped card that is cut off comes into view
     const ko = c.dataset.say, lo = c.dataset.lo || "", withLo = lo && (loVoice || hasClip("lo", lo));
     const n = repN(true);
     for (let k = 1; tok === P.tok && k <= n; k++){
