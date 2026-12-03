@@ -54,6 +54,8 @@ document.documentElement.lang = LG;
 /* v1.51.0 RYU 2026-12-01: the round badge at the hero top-right shows the flag of the country of the language chosen on the intro (English: a globe)
    v1.52.0 RYU: that flag crossed with the Korean flag (friendship-pin style), img/flag/x-<lang>.svg from tools/flags/cross.py */
 { const fi = document.querySelector("#app .top .hflag img"); if (fi) { fi.src = "img/flag/x-" + LG + ".svg"; fi.parentNode.classList.add("on"); } }
+/* RYU 2026-12-03: hero map = route from the explanation language's country to Korea (en: Korea alone) */
+{ const R = document.documentElement.style, H = ["zh","vi","my","uz","lo","bn","en","ne"].indexOf(LG) >= 0 ? LG : "en"; R.setProperty("--hmap", "url(img/hero/map-" + H + ".svg)"); R.setProperty("--hmapp", "url(img/hero/mapp-" + H + ".svg)"); }
 if (LX) IDX.forEach(r => { const t = LX.t[r[0]]; if (t) r[4] = t; });
 
 /* ---------- data ---------- */
