@@ -1,4 +1,4 @@
-/* core design v1.34 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.35 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -745,3 +745,8 @@ html #app #lhead.lh .lht .tipbox:has(>p.bl:nth-child(4):last-child)>p.bl:nth-chi
 /* sticky bar (= SpeakWorld v1.41.1, RYU "메뉴 아래 왼쪽끝에서 오른쪽 끝까지"): 3px accent line along the whole bottom of the menu row, under the filled tab;
    on the .hs wrapper so the nav's right-edge fade does not cut it */
 #app #stick .hs:has(>#stickG)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--accent);z-index:3;pointer-events:none}
+/* §41 word parts in the head note (= SpeakWorld v1.42.0, RYU "형태소 분리가 가능한 것들은 | 표시 다음에 형태소(뜻) + ..."): bold Korean piece + grey meaning, joined by + */
+#app .sec .word.wc>.line.head .ehs .hint .hp{white-space:nowrap}
+#app .sec .word.wc>.line.head .ehs .hint .hp b{font-weight:700;color:var(--ink)}
+#app .sec .word.wc>.line.head .ehs .hint .pl{margin:0 7px;font-weight:600}
+#app .sec .word.wc>.line.head .ehs .hint .hd{margin:0 2px}

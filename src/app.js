@@ -354,9 +354,15 @@ function hlWord(sent, head){
 }
 /* word card (SpeakWorld v1.6.0, RYU 2026-11-30): big headword, reading + meaning + note chip below, accent bar down the whole card;
    example lines = card lines (speaker, boxed sentence, Example n pill on phones, key-word chips) */
+/* RYU 2026-12-03 (= SpeakWorld v1.42.0, "형태소 분리가 가능한 것들은 | 표시 다음에 형태소(뜻) + ..."): a hint part "사진(…) + 을 + 찍다(…)"
+   shows each piece as bold Korean + grey meaning, joined by "+" (data w[4] after " · ") */
+const hintNodes = t => String(t).split(" · ").flatMap((p, i) => { const seg = / \+ /.test(p) && /\(/.test(p)
+    ? p.split(" + ").flatMap((x, j) => { const m = x.match(/^\s*(.+?)\s*\(([^)]*)\)\s*$/);
+        return [j ? h("span", {class: "pl"}, "+") : null, m ? h("span", {class: "hp"}, h("b", {}, m[1]), " " + m[2]) : h("span", {class: "hp"}, h("b", {}, x.trim()))]; }).filter(Boolean)
+    : [p]; return i ? [h("span", {class: "hd"}, " · "), ...seg] : seg; });
 function wordBox(w){ const ex = w[3] || [], hn = hintLeft(w[4], w[2]);
   const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1"}, spk(),
-    h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, hn) : null)));
+    h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, ...hintNodes(hn)) : null)));
   head.append(h("button", {class: "wrep", type: "button", title: T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), T.repWord));
   const cards = ex.map((e, n) => { const c = cline(e[0], e[1], e[2], "ex", [h("span", null, T.example), " " + (n + 1)], e[3]), k = c.querySelector(".lm .k");
     const parts = hlWord(e[0], w[0]); if (parts) k.replaceChildren(...parts);
