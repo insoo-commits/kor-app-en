@@ -450,3 +450,5 @@ html.introon{overflow:hidden}
   box-shadow:0 12px 30px -6px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.4)}
 #intro.P .sticky .btn .bp{width:38px;height:38px;border-radius:50%;background:#1A1400;color:#F2B200;display:grid;place-items:center;padding-left:2px;box-sizing:border-box;flex:none}
 #intro.P .sticky .btn .bp svg{width:14px;height:14px}
+/* v1.76.0 RYU 2026-12-03: learners beside the Korean name, PC only (= SpeakWorld) */
+#intro .lcnt{display:none}#intro.D .lcnt{display:inline;font-size:.92em;font-variant-numeric:tabular-nums;opacity:.85}
