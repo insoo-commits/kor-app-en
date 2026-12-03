@@ -129,7 +129,16 @@ const ICON = {
 };
 const FONTS = {en:"", vi:"", ne:'"Noto Sans Devanagari","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', my:'"Noto Sans Myanmar","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', lo:'"Noto Sans Lao","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', zh:'"Noto Sans SC","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', uz:"", bn:'"Noto Sans Bengali","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif'};
 
-const LANGS = JC.LANG_LIST.map(([c, n, k]) => [c, n, k, c === "en" || !!JC.LANGS[c]]);   // a language not yet in the app shows as 준비 중
+/* v1.74.0 (RYU 2026-12-03, = SpeakWorld v1.43.0): online, the language list goes by learners (most first) from the anonymous stats
+   (Code.gs ?stats=1 → langs = [[code, learners]]); offline or before any numbers: the fixed order of meta LANG_LIST. Ties keep that order.
+   No waiting on the first screen: the order comes from the saved copy; the fresh numbers are fetched in the background and used next time (rows never move on screen). */
+const RKEY = "kolearn-en-langrank";
+function lrank(){ if (navigator.onLine === false) return null; try { const m = JSON.parse(localStorage.getItem(RKEY) || "null"); return m && typeof m === "object" && Object.keys(m).length ? m : null; } catch (e) { return null; } }
+const LANGS = (() => { const L = JC.LANG_LIST.map(([c, n, k], i) => [c, n, k, c === "en" || !!JC.LANGS[c], i]), m = lrank();   // a language not yet in the app shows as 준비 중
+  if (m) L.sort((a, b) => (+m[b[0]] || 0) - (+m[a[0]] || 0) || a[4] - b[4]); return L.map(l => l.slice(0, 4)); })();
+setTimeout(() => { try { if (typeof STATS_URL === "undefined" || !STATS_URL || !navigator.onLine) return;
+  fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || d.el || !Array.isArray(d.langs)) return; const m = {};
+    d.langs.forEach(r => { if (r && r[0]) m[r[0]] = +r[1] || 0; }); if (Object.keys(m).length) try { localStorage.setItem(RKEY, JSON.stringify(m)); } catch (e) {} }).catch(() => {}); } catch (e) {} }, 2500);
 const NL = LANGS.filter(l => l[3]).length;
 let lang = LANGS.some(l => l[0] === S.lang && l[3]) ? S.lang : JC.LG;
 const ua = navigator.userAgent || "";
