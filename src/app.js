@@ -1309,3 +1309,11 @@ JC.tour = jcTour.again;
   if(!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";/* v1.49.4 RYU: the hop came too seldom (every 8th blink, ~40 s) — now every 3rd blink (~12 s) */els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
   shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
  setTimeout(tick,600)})();
+/* header subtitle bottom = app name bottom (= SpeakWorld v1.70.3): the last line box of each text is measured with a Range, and the
+   difference (in unzoomed px) goes to --hd-dy on .hdsub (core design §57); again after the fonts load and on resize */
+(() => { const fix = () => { const b = document.querySelector("header .eyebrow .lt b"), s = document.querySelector("header .eyebrow .hdsub"); if (!b || !s) return;
+    s.style.removeProperty("--hd-dy"); if (getComputedStyle(s).display === "none") return;
+    const bot = e => { const r = document.createRange(); r.selectNodeContents(e); const x = r.getClientRects(); return x.length ? x[x.length - 1].bottom : 0; };
+    const k = s.getBoundingClientRect().height / (s.offsetHeight || 1) || 1, d = (bot(b) - bot(s)) / k;
+    if (Math.abs(d) >= .5) s.style.setProperty("--hd-dy", d.toFixed(1) + "px"); };
+  let t; fix(); if (document.fonts) document.fonts.ready.then(fix); addEventListener("resize", () => { clearTimeout(t); t = setTimeout(fix, 150); }); })();
