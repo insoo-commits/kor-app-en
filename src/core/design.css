@@ -1,4 +1,4 @@
-/* core design v1.61 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.62 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1208,3 +1208,16 @@ html body #app#app#app #view :is(.line .lm,.pv .pt)>:is(.p,.m){line-height:1.45!
 html body #app#app#app #view .tip>p{line-height:1.45!important}
 html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:14px!important;padding-bottom:14px!important}
 @media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:12px!important;padding-bottom:12px!important}}
+/* §60 (RYU 2026-12-04, chose "mockup B"): sizes matched to SpeakWorld by ROLE. Reading / translation (--ts-body), notes and tips = SpeakWorld.
+   The Korean target headword / sentence / card word are ~15% under SpeakWorld's Lao sizes, because Hangul fills the em box
+   (headword 30 / 37.5 / 32, sentence 22 / 26.5 / 23, card word 23.8 / 35.7 / 24.75 rendered px on phone / iPad / PC). Line heights: §59. */
+#view,#band{--ts-body:18.5px;--ts-sen:22px;--ts-hw:30px}
+html.tab #view,html.tab #band{--ts-body:22.5px;--ts-sen:26.5px;--ts-hw:37.5px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#view,#band{--ts-body:20px;--ts-sen:23px;--ts-hw:32px}}
+html body #app#app#app #view .tip>p{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .wcard .fr>.k{font-size:23.8px!important;line-height:1.45!important;height:auto!important}
+html.tab body #app#app#app #view .wcard .fr>.k{font-size:35.7px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view .wcard .fr>.k{font-size:calc(24.75px / var(--tzr))!important}}
+html body #app#app#app #view .wcard .fr>.fp{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important}
+html body #app#app#app #view .wcard .fr>.hn{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.35!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:keep-all;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
