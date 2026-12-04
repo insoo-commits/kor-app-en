@@ -2624,6 +2624,138 @@ html.introon{overflow:hidden}
    install box goes to two columns — the how-to text with the QR code under it on the left, the Downloads cards on the right */
 @media (max-width:1399px){#intro.D .inst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#intro.D .inst>div:last-child{grid-column:2;grid-row:1 / span 2}}
 
+/* v1.92.0 intro polish (RYU 2026-12-04 "지금 작업한 내용을 KAO와 Jey에 세심히 넣어주도록 해" = SpeakWorld v1.69.0 intro, design review #7 #8 #9 #10 #13 + text x1.15)
+   #9  one type scale: every intro text is one of six steps of the intro's base size (phone 16px, iPad / PC 17.5px, x the learner's text size;
+       PC also has html zoom 1.1): cap .78 · sm .875 · ui .94 · body 1.06 · ttl 1.25 · sen 1.44. Written on the base itself (not em of em), so nested texts land on the step.
+       Intro text is about A+ (x1.15 on every step, --ib); the hero title, the top band (with the language pill) and the start / how-to / suggestions buttons keep their sizes (--ib0);
+       iPad and phone: the setup card (.pass) keeps the unscaled steps (bigger text crowded its controls: on iPad it is the narrow one of the pair, on phones the long labels wrapped).
+   #8  three radii: small 8px, card 14px, pill 999px (circles stay 50%).
+   #10 two shadow levels: cards and boxes in the page flat; only floating things (phone start pill, toast) lifted.
+   #7  install box: only the install button is yellow; Save · Download · Copy and the sample play button are outline buttons;
+       filled = chosen only, so the numbered section heads and the device icon become outlines.
+   #13 lower intro: card small lines on the sm step, one gap between the lower sections: phone 40px, iPad 48px, PC 56px. */
+#intro{--ib0:calc(16px * var(--fz,1));--ib:calc(var(--ib0) * 1.15);font-size:var(--ib)!important}
+#intro,#intro.P .pass,#intro.T .pass{--s-cap:calc(var(--ib) * .78);--s-sm:calc(var(--ib) * .875);--s-ui:calc(var(--ib) * .94);--s-body:calc(var(--ib) * 1.06);--s-ttl:calc(var(--ib) * 1.25);--s-sen:calc(var(--ib) * 1.44)}
+#intro{--r-s:8px;--r-c:14px;--r-p:999px;--lift:0 6px 20px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.06);--gsec:40px}
+#intro.m.T,#intro.m.D{--ib0:calc(17.5px * var(--fz,1))}
+#intro.T .pass{--ib:var(--ib0);font-size:var(--ib)}
+#intro.dk{--lift:0 6px 20px rgba(0,0,0,.45)}
+@media (min-width:600px){#intro{--gsec:48px}}
+#intro.D{--gsec:calc(56px / 1.1)}
+/* kept sizes: hero title, top band, start / how-to buttons (their em sizes ÷ 1.15) */
+#intro .tband,#intro .btn,#intro .hero .sbtn{font-size:calc(var(--ib0))}
+#intro.P .hero h1{font-size:calc(var(--ib0) * 1.7)}
+#intro.P .sticky .btn{font-size:var(--ib0)}
+#intro.T .hero h1{font-size:calc(var(--ib0) * 2.6)}
+#intro.D .hero h1{font-size:calc(var(--ib0) * 3.1)}
+#intro.T .ctarow .btn{font-size:calc(var(--ib0) * 1.25)}
+#intro.T .hero .top .btn{font-size:calc(var(--ib0) * .88)}
+#intro.D .copy .cta .btn{font-size:calc(var(--ib0) * 1.1)}
+#intro.D .nav .btn{font-size:calc(var(--ib0) * .9)}
+#intro.D .nav a{font-size:calc(var(--ib0) * .88)}
+#intro .btn .ko{font-size:.85em}
+/* #9 hero */
+#intro .hero .hello{font-size:var(--s-sm)}
+#intro.P .hero .lead,#intro.T .hero .lead{font-size:var(--s-sm)}
+#intro.D .hero .lead{font-size:var(--s-body)}
+#intro .hero .stats b{font-size:var(--s-ttl)}
+#intro.D .hero .stats b{font-size:var(--s-sen)}
+#intro .hero .stats span{font-size:var(--s-cap)}
+/* section and card titles */
+#intro .sh h2,#intro.T .wrap>div>h2,#intro .vsec h2{font-size:var(--s-ttl)!important}
+#intro.D .lcard .sh h2{font-size:var(--s-body)!important}
+#intro.D .band h2{font-size:var(--s-sen)!important}
+#intro.D .band .eyebrow,#intro .ytv .ytlen{font-size:var(--s-cap)}
+#intro.D .band>div>p{font-size:var(--s-sm)!important}
+#intro .inst h2{font-size:var(--s-ttl)!important}
+#intro.D .inst h2{font-size:var(--s-sen)!important}
+#intro .kosub,#intro.T .kosub,#intro.D .kosub{font-size:var(--s-ui)}
+#intro.D .inst h2 .kosub{font-size:var(--s-body)}
+#intro.D .band>div>.kosub{font-size:var(--s-ui)}
+#intro .sh p{font-size:var(--s-sm)}
+#intro .sh .n{font-size:var(--s-cap)}
+#intro .inst h3{font-size:var(--s-body)!important}
+#intro .inst p{font-size:var(--s-ui)!important}
+#intro .inst .qrbox+p{font-size:var(--s-sm)!important}
+/* language card */
+#intro .lopt .nm{font-size:var(--s-ui)}
+#intro .lopt .nm small,#intro.T .lopt .nm small,#intro .lpmenu small{font-size:var(--s-sm)}
+#intro .lopt .code,#intro .lcnt,#intro.D .lcnt,#intro .soon,#intro .lchip b,#intro.D .lgrid .lchip{font-size:var(--s-cap)}
+#intro .lpmenu button{font-size:var(--s-ui)}
+/* learning-setup card */
+#intro .passhead .pt,#intro .passhead .pid,#intro .passhead .pn small{font-size:var(--s-cap)}
+#intro .passhead .pn{font-size:var(--s-body)}
+#intro.D .passhead .pn{font-size:var(--s-ui)}
+#intro .row .lab{font-size:var(--s-ui)}
+#intro .row .lab small,#intro.T .row .lab small,#intro.D .row .lab small{font-size:var(--s-sm)}
+#intro .seg button{font-size:var(--s-ui)}
+#intro .ticks{font-size:var(--s-cap)}
+#intro .rate output,#intro .sample .s1{font-size:var(--s-body)}
+#intro .sample .s2,#intro.P .sample .s2{font-size:var(--s-sm)}   /* = the small labels above (owner rule, v3.67.0) */
+#intro .passfoot{font-size:var(--s-sm)}
+/* iPad: inside the narrow setup card the controls sit one step lower */
+#intro.T .pass .row .lab,#intro.T .pass .seg button{font-size:var(--s-sm)}
+#intro.T .pass .row .lab small,#intro.T .pass .sample .s2{font-size:var(--s-cap)}
+#intro.T .pass .rate output,#intro.T .pass .sample .s1{font-size:var(--s-ui)}
+/* menu cards (#13: the small lines up to the sm step) */
+#intro .mt .t b{font-size:var(--s-ui)}
+#intro .mt .t small,#intro.T .mt .t small,#intro.D .mt .t small{font-size:var(--s-sm);line-height:1.45}
+#intro .mt .g,#intro .mgl{font-size:var(--s-cap)}
+/* install box */
+#intro .detect,#intro .otabs button,#intro .dl .tx small,#intro .dlmsg{font-size:var(--s-sm)}
+#intro .steps li,#intro .dl .tx b,#intro .addr,#intro .dl .go,#intro .addr button{font-size:var(--s-ui)}
+#intro .steps li::before{font-size:var(--s-cap)}
+#intro .dl .tx small{line-height:1.45}
+#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:keep-all;overflow-wrap:anywhere}
+/* footer, toast */
+#intro .foot{font-size:var(--s-sm)}
+#intro .foot b{font-size:var(--s-body)}
+#intro .toast{font-size:var(--s-sm)}
+
+/* #13 one gap between the lower sections */
+#intro .steps li{line-height:1.55}
+#intro.P .sec+.sec+.sec{padding-top:var(--gsec)}   /* from the menus down (the language card and the setup card stay a pair) */
+#intro.P .vsec{margin-top:var(--gsec)!important}
+#intro.P .inst{margin-top:var(--gsec)!important}
+#intro.T .wrap{row-gap:var(--gsec)}
+#intro.T .wrap>.ctarow{margin-top:calc(18px - var(--gsec))!important}
+#intro.T .inst{margin-top:var(--gsec)}
+#intro.D .band{padding-top:var(--gsec)!important}
+#intro.D .inst{margin-top:var(--gsec)}
+
+/* #8 radii */
+#intro :is(.pass,.lcard,.inst,.mt,.dl,.qrbox,.sample,.addr,.lopt,.ytv,.lpmenu),#intro.T .lcard,#intro.D .lcard,#intro.P .lcard,#intro .gal img{border-radius:var(--r-c)}
+#intro :is(.seg,.seg button,.mt .g,.dl .ic,.dl .go,.addr button,.kbd,.toast,.brand img,.lopt .code,.lpmenu b,.ytv .ytlen,.lpmenu button){border-radius:var(--r-s)}
+#intro .dl .ic img{border-radius:6px}
+#intro :is(.langpill,.detect,.otabs button,.lchip){border-radius:var(--r-p)}
+
+/* #10 shadows: flat in the flow, lifted only when floating */
+#intro :is(.pass,.lcard,.brand img,.btn.pri,.ytv,.ytv .ytplay),#intro.T .lcard,#intro.D .lcard,#intro.P .lcard,#intro.D .hero.cut .lcard,#intro.D .hero.cut .pass{box-shadow:none}
+#intro .lpmenu{box-shadow:var(--lift)}
+#intro .pass{border:1px solid var(--ml)}
+#intro .sw::after{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+#intro.P .sticky .btn{box-shadow:var(--lift)}
+#intro .toast{box-shadow:var(--lift)}
+
+/* #7 install box: only install is yellow; the other buttons are outlines (the box keeps its night photo of the campus) */
+#intro .dl .go:not(.y){background:var(--ms);color:var(--blue);border:1px solid var(--ml)}
+#intro .dl .go.y{border:1px solid #F2B200}
+#intro .addr button{background:none;color:#fff;border:1px solid rgba(255,255,255,.55)}
+#intro .play{background:var(--ms);color:var(--blue2);border:1px solid var(--ml)}
+#intro .sh .n{background:none;color:var(--blue2);border:1.5px solid var(--blue2);box-sizing:border-box}
+#intro .detect i{background:none;color:#fff;border:1px solid rgba(255,255,255,.6);box-sizing:border-box}
+@media (hover:hover) and (pointer:fine){
+#intro .dl .go:not(.y):hover,#intro .play:hover{background:color-mix(in srgb,var(--blue2) 10%,var(--ms));border-color:color-mix(in srgb,var(--blue2) 50%,transparent)}
+#intro .addr button:hover{background:rgba(255,255,255,.12)}
+}
+/* phone: as on iPad, the setup card keeps the unscaled steps (at x1.15 its long labels wrapped beside the controls) */
+#intro.P .pass{--ib:var(--ib0);font-size:var(--ib)}
+#intro.P .pass .row .lab,#intro.P .pass .seg button{font-size:var(--s-sm)}
+#intro.P .pass .row .lab small{font-size:var(--s-cap)}
+#intro.P .passhead .pn{font-size:var(--s-ui)}
+/* phone: the install-box buttons one step lower, so the card text beside them keeps its width */
+#intro.P .dl .go,#intro.P .addr button{font-size:var(--s-sm)}
+
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
 
@@ -2798,7 +2930,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 #app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
 #app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
 
-/* core design v1.56 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.57 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -3843,6 +3975,144 @@ html body #app#app#app .word .exs .line.cl~.line.cl{border-top:1px solid var(--l
 html body #app#app .dlg .line.s .role{background:transparent!important;color:var(--accent)!important;border-color:color-mix(in srgb,var(--accent) 50%,transparent)!important}
 html body #app#app .dlg .line.s .role *{color:inherit!important}
 html body #app .pair .line.cl:not(.playing):not(.now){background:var(--sheet)!important;border:1px solid var(--line)!important}
+/* §55 core design v1.57 (RYU 2026-12-04 "지금 작업한 내용을 KAO와 Jey에 세심히 넣어주도록 해" = SpeakWorld v1.68.0–v1.69.2, mapped to the Korean apps' own classes):
+   a  one type scale: every lesson text uses one of these steps, as the size seen on screen (computed px x every zoom above it).
+      Korean steps keep RYU's 2026-12-01 Hangul sizes (section 13: headword 25 / sentence 17 CSS px on PC = 26 / 17.7 seen; phone 23 / 16.5; iPad 32 / 22),
+      the other steps are SpeakWorld's, except the meaning / reading step, which stays under the Korean sentence (Hangul looks bigger at the same px).
+        step        phone  iPad  PC     used for
+        --ts-cap    12.5   15    13     counters, name pills, chip numbers, the hidden "next" label
+        --ts-sm     14     17    15     hints, word notes, small buttons (단어 반복, 다른 묶음, 정답 보기), tip lines
+        --ts-ui     15     18    16     section heads, lesson intro, summary, related-lesson head, prev/next lesson name
+        --ts-body   15.5   19    16.5   meaning and reading lines, review questions, help / country text
+        --ts-ttl    20     24    21     lesson title, help / country page title
+        --ts-sen    16.5   22    17.7   Korean sentence (examples, dialogue, pairs)
+        --ts-hw     23     32    26     Korean headword
+        --ts-qw     40     44    48     quiz word (Korean)
+      Lesson text (#view, #band) is ~10% bigger by default (SpeakWorld v1.69.0, RYU): the #view/#band values below are these x1.1, text only, spacing unchanged.
+      Zoom here: mouse screens #sheet 1.12, PC (900px+) html 1.1 x #sheet 1.3/1.1 = 1.3 (--tzn); sentence lines and word heads also .8 on PC (section 18) = 1.04 (--tzr).
+      The text-size setting (--fz, zoom on #view/#band) still scales all of it.
+   b  dialogue = one card (SpeakWorld v1.68.0 card B): rows split by a hairline, the second speaker's rows lightly tinted, the playing row in the playing colour.
+   c  previous / next lesson (v1.68.1): smaller circle, lower box, name one step up; arrows are outlines (filled = selected only, v1.69.0 #6), also the NEXT tile arrow.
+   d  three corner sizes --r-s 8 / --r-c 14 / --r-p 999, two shadow levels: flat in the page, --sh-lift only for what floats (v1.69.0 #8 #10).
+   e  phone: the word card's 단어 반복 button is the repeat icon only (label kept as aria-label, v1.69.0 12-A); 다른 묶음 text = 단어 반복 text size everywhere (v1.69.1).
+   f  main-top logo = app icon + name like the intro's top band, no arrow, main-tile numbers really in Plex tabular (v1.69.2); phones: one header line (v1.69.3).
+   g  601–899px (iPad, narrow windows): the NEXT tile stays on the stats row, 4 columns, progress numbers under the %, mascot hidden (v1.69.4). Dark theme stays navy. */
+html{--ts-cap:12.5px;--ts-sm:14px;--ts-ui:15px;--ts-body:15.5px;--ts-ttl:20px;--ts-sen:16.5px;--ts-hw:23px;--ts-qw:40px;--tzn:1;--tzr:1;
+  --r-s:8px;--r-c:14px;--r-p:999px;--sh-lift:0 6px 20px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.06);--nb-c:30px;--nb-py:7px}
+html.tab{--ts-cap:15px;--ts-sm:17px;--ts-ui:18px;--ts-body:19px;--ts-ttl:24px;--ts-sen:22px;--ts-hw:32px;--ts-qw:44px}
+@media (hover:hover) and (pointer:fine){html{--tzn:1.12;--tzr:1.12}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--ts-cap:13px;--ts-sm:15px;--ts-ui:16px;--ts-body:16.5px;--ts-ttl:21px;--ts-sen:17.68px;--ts-hw:26px;--ts-qw:48px;--tzn:1.3;--tzr:1.04}}
+#view,#band{--ts-cap:14px;--ts-sm:15.5px;--ts-ui:16.5px;--ts-body:17px;--ts-ttl:22px;--ts-sen:18px;--ts-hw:25.5px;--ts-qw:44px}
+html.tab #view,html.tab #band{--ts-cap:16.5px;--ts-sm:18.5px;--ts-ui:20px;--ts-body:21px;--ts-ttl:26.5px;--ts-sen:24px;--ts-hw:35px;--ts-qw:48.5px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#view,#band{--ts-cap:14.5px;--ts-sm:16.5px;--ts-ui:17.5px;--ts-body:18px;--ts-ttl:23px;--ts-sen:19.5px;--ts-hw:28.5px;--ts-qw:53px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh-lift:0 6px 20px rgba(0,0,0,.45)}}
+:root[data-theme="dark"]{--sh-lift:0 6px 20px rgba(0,0,0,.45)}
+@media (max-width:600px){html{--nb-c:26px;--nb-py:6px}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--nb-c:26px;--nb-py:6px}}
+
+/* a  Korean (zoom .8 on PC: ÷ --tzr) */
+html body #app#app#app #view .whb>.k{font-size:calc(var(--ts-hw) / var(--tzr))!important}
+html body #app#app#app #view .line .lm>.k,html body #app#app#app #view .pv .pt>.k{font-size:calc(var(--ts-sen) / var(--tzr))!important}
+html body #app#app#app #view .line .lm>:is(.p,.m),html body #app#app#app #view .whb .ehs>:is(.p,.m){font-size:calc(var(--ts-body) / var(--tzr))!important}
+/* a  everything else (÷ --tzn) */
+html body #app#app#app #view .whb .ehs>.hint,html body #app#app#app #view .whb .ehs>.hint *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .line.cl .lm>.role,html body #app#app#app #view .line.cl .lm>.role *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #view .gl.chips .ni>.ko{font-size:calc((var(--ts-sm) + 1px) / var(--tzn))!important}
+html body #app#app#app #view .gl.chips .ni,html body #app#app#app #view .gl.chips .ni>:not(.ko){font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .sec>h3{font-size:calc(var(--ts-ui) / var(--tzn))!important;font-weight:700!important}
+html body #app#app#app #view .sec>h3>.wrep.hrep,html body #app#app#app #view .word.wc>.line.head>.wrep,html body #app#app#app #view .word.wc>.line.head>.wrep *,
+html body #app#app#app #band .bh-pick,html body #app#app#app #band .bh-pick *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .tip>p,html body #app#app#app #view .tip>p *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .qa .qq>.ko,html body #app#app#app #view .qa .qq>.ko *,html body #app#app#app #view .qa .qq>:not(.exn){font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .qa .qr .btn{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .relbox>.relhd,html body #app#app#app #view .relbox>.relhd *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .relbox .relrow>.ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .relbox .relrow>:not(.ko),html body #app#app#app #view .relbox .relrow .rc *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #band .bh-tt .ddk{font-size:calc(var(--ts-ttl) / var(--tzn))!important}
+html body #app#app#app #band .bh-tt .ddo{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #band .ddn,html body #app#app#app #band .ddn *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #band p.intro,html body #app#app#app #band p.intro *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #band .tipbox p.bl,html body #app#app#app #band .tipbox p.bl *,html body #app#app#app #band .tiptog,html body #app#app#app #band .tiptog *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+/* 단어 view (word-study cards) and 퀴즈 view */
+html body #app#app#app #view .wcard .fr>.k{font-size:calc(var(--ts-ttl) / var(--tzr))!important}
+html body #app#app#app #view .wcard .fr>.fp,html body #app#app#app #view .wcard .bk>.p{font-size:calc(var(--ts-sm) / var(--tzr))!important}
+html body #app#app#app #view .wcard .bk>.m{font-size:calc(var(--ts-body) / var(--tzr))!important}
+html body #app#app#app #view .wcard .fr>.hn,html body #app#app#app #view .wcard .bk>.exk,html body #app#app#app #view .wcard .bk>.exm{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .wcard .fr>.fp,html body #app#app#app #view .wcard .bk>.p{color:color-mix(in srgb,var(--accent) 62%,var(--ink))!important;font-weight:500!important}   /* card reading = the example-line reading (§54; = SpeakWorld v1.70.1) */
+html body #app#app#app #view .qz2 .qz-w{font-size:calc(var(--ts-qw) / var(--tzn))!important}
+html body #app#app#app #view .qz2 .qz-r,html body #app#app#app #view .qz2 .opt>.ot{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .qz2 :is(.qz-ask,.qz-type,.qz-n,.qz-sc,.opt>.on){font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .qz2 .qz-n>b{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+/* help and country pages */
+html body #app#app#app #view .info>h2{font-size:calc(var(--ts-ttl) / var(--tzn))!important}
+html body #app#app#app #view .info>.sub2,html body #app#app#app #view .info .ib>h3>small,html body #app#app#app #view .info table th{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info .ib>h3,html body #app#app#app #view .info .ib>h3>span,html body #app#app#app #view .info .ibb p,html body #app#app#app #view .info .ibb p *,html body #app#app#app #view .info .ibb li,
+html body #app#app#app #view .info .terms .m,html body #app#app#app #view .info .says .m,html body #app#app#app #view .info table td,html body #app#app#app #view .info table td>.ko,html body #app#app#app #view .info table td div.ko{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .info .terms .ko,html body #app#app#app #view .info .says .ko{font-size:calc(var(--ts-sen) / var(--tzn))!important}
+html body #app#app#app #view .info table td div.m,html body #app#app#app #view .info .terms .r,html body #app#app#app #view .info td>.r,html body #app#app#app #view .info .ibb p .r{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info .ibml,html body #app#app#app #view .info .ibml>:not(.ko){font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .info .ibml>.ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info figcaption,html body #app#app#app #view .info figcaption *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+
+/* b  dialogue = one card (the rows drew their own box with ::before; the card is now the rows themselves) */
+html body #app#app .dlg.dc{gap:0!important}
+html body #app#app .dlg.dc>.line.cl{margin:0!important;border-radius:0!important;box-shadow:none!important;background:var(--sheet)!important;border:solid var(--line2)!important;border-width:0 1px!important;padding-top:16px!important;padding-bottom:14px!important}
+html body #app#app .dlg.dc>.line.cl::before{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+html body #app#app .dlg.dc>.line.cl.s{background:color-mix(in srgb,var(--accent-soft) 45%,var(--sheet))!important}
+html body #app#app .dlg.dc>.line.cl+.line.cl{border-top:1px solid var(--line)!important}
+html body #app#app .dlg.dc>.line.cl:first-child{border-top-width:1px!important;border-top-color:var(--line2)!important;border-radius:var(--r-c) var(--r-c) 0 0!important}
+html body #app#app .dlg.dc>.line.cl:last-child{border-bottom-width:1px!important;border-radius:0 0 var(--r-c) var(--r-c)!important}
+html body #app#app .dlg.dc>.line.cl:only-child{border-radius:var(--r-c)!important}
+html body #app#app .dlg.dc>.line.cl:is(.now,.playing){background:var(--now)!important}
+
+/* c  previous / next lesson, NEXT tile arrow */
+html body #app#app#app .pnrow .pn,html body #app#app#app .pnrow .pn.nx{padding-top:var(--nb-py)!important;padding-bottom:var(--nb-py)!important;min-height:0!important;grid-template-columns:minmax(0,1fr) var(--nb-c)!important;border-radius:var(--r-c)!important}
+html body #app#app#app .pnrow .pn.pv{padding-top:var(--nb-py)!important;padding-bottom:var(--nb-py)!important;grid-template-columns:var(--nb-c) minmax(0,1fr)!important;border-radius:var(--r-c)!important}
+html body #app#app#app .pnrow .pn>.nba{width:var(--nb-c)!important;height:var(--nb-c)!important;font-size:calc(var(--nb-c) * .56)!important}
+html body #app#app#app .pnrow .pn>small,html body #app#app#app .pnrow .pn>small *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app .pnrow .pn>b,html body #app#app#app .pnrow .pn>b *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app .pnrow .pn>.nba,html body #app#app#app .mine .mn-nx>i{background:transparent!important;border:1.5px solid var(--accent)!important;color:var(--accent)!important;box-sizing:border-box!important;transition:background-color .15s}
+html body #app#app#app .pnrow .pn:hover>.nba,html body #app#app#app .mine .mn-nx:hover>i{background:var(--accent-soft)!important}
+
+/* d  corners */
+html body #app#app#app header.top,html body #app#app#app .menubox,html body #app#app#app #sheet.sheet,html body #app#app#app #mine .mn,html body #app#app#app header .search input,html body #app#app#app #lhead.lh,
+html body #app#app#app .word.wc,html body #app#app#app .word.wc>.line.head,html body #app#app#app .line.cl::before,html body #app#app#app .pair>.pv,html body #app#app#app .qa,html body #app#app#app .tipbox,
+html body #app#app#app .band .bandpic,html body #app#app#app .band .bandpic svg,html body #app#app#app .info .ib,html body #app#app#app .info figure.shot img,html body .ddl{border-radius:var(--r-c)!important}
+html body #app#app#app :is(#groups,#stickG) .group{border-radius:var(--r-c) var(--r-c) 0 0!important}
+html body #app#app#app .gl.chips .ni,html body #app#app#app header .eyebrow .logo,html body .ddl .ddi,html body #app#app#app .info figure.ph img,html body #app#app#app .info figure svg{border-radius:var(--r-s)!important}
+/* d  shadows: flat in the page */
+html body #app#app#app header.top,html body #app#app#app .menubox,html body #app#app#app #sheet.sheet,html body #app#app#app #mine .mn,html body #app#app#app header .search input,html body #app#app#app #lhead.lh,
+html body #app#app#app .band .bandpic,html body #app#app#app #controls .seg button,html body #app#app#app .word.wc,html body #app#app#app .info .ib{box-shadow:none!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body #app#app#app :is(.menubox,#sheet.sheet,header.top){box-shadow:0 0 0 1px var(--line)!important}}
+:root[data-theme="dark"] body #app#app#app :is(.menubox,#sheet.sheet,header.top){box-shadow:0 0 0 1px var(--line)!important}
+/* d  floating */
+html body #dock#dock .dkbar,html body #app#app .hsb,html body .ddl{box-shadow:var(--sh-lift)!important}
+
+/* e  phone: 단어 반복 = icon only (app.js puts the label in .wl and the name in aria-label) */
+@media (max-width:599px){html body #app#app#app #view .word.wc>.line.head>.wrep>.wl{display:none!important}
+ html body #app#app#app #view .word.wc>.line.head>.wrep{gap:0!important;padding:14px 9px 14px 10px!important}
+ html body #app#app#app #view .word.wc>.line.head>.wrep :is(svg){width:22px!important;height:22px!important}}
+
+/* f  main-top logo = app icon + name (SpeakWorld v1.69.2 logo A; no arrow) */
+html body #app#app#app header .eyebrow{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:6px 12px!important;opacity:1!important}
+html body #app#app#app header .eyebrow .hdsub{color:rgba(255,255,255,.85)}
+html body #app#app#app header .eyebrow .logo.lg{background:transparent!important;border:0!important;box-shadow:none!important;padding:0 4px 0 0!important;display:inline-flex!important;align-items:center!important;gap:8px!important;color:#fff!important;height:auto!important;min-height:0!important}
+html body #app#app#app #mine .mn b{font-family:"IBM Plex Sans KR",system-ui,sans-serif!important;font-variant-numeric:tabular-nums!important;letter-spacing:0!important}   /* main-tile numbers in Plex like the header stats (§54 lost to section 1's font shorthand) */
+html body #app#app#app header .eyebrow .logo.lg img{width:30px;height:30px;border-radius:var(--r-s);display:block;flex:none}
+html body #app#app#app header .eyebrow .logo.lg svg{display:none}
+html body #app#app#app header .eyebrow .logo.lg .lt b{font:700 17px "Space Grotesk","IBM Plex Sans KR",sans-serif;color:#fff;letter-spacing:.01em}
+html body #app#app#app header .eyebrow .hdsub{padding-left:12px;border-left:1px solid rgba(255,255,255,.35)}
+/* phones (= SpeakWorld v1.69.3): one line "[icon] AppName | subtitle", room on the right for the flag badge; the subtitle (no comma part to drop here) ends in … if it is too long */
+@media (max-width:599px){html body #app#app#app header .eyebrow{flex-wrap:nowrap!important;padding-right:70px;gap:10px!important;min-width:0;max-width:100%;box-sizing:border-box;margin-bottom:4px!important}
+ html body #app#app#app header .eyebrow .logo.lg{flex:none}
+ html body #app#app#app header .eyebrow .hdsub{padding-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}}
+
+/* g  601–899px: NEXT stays on the stats row (= SpeakWorld v1.69.4; phones hide NEXT, section 16) */
+@media (min-width:601px) and (max-width:899px){html body #app#app#app .mine .mn-pr>b{flex-wrap:wrap!important;row-gap:1px}html body #app#app#app .mine .mn-pr>b em{flex-basis:100%!important;margin-left:0!important}
+ html body #app#app .mine{grid-template-columns:1fr 1fr 1fr 1.7fr!important;align-items:stretch}
+ html body #app#app .mine .mn-nx{grid-column:auto!important;padding:6px 8px 6px 10px!important;gap:6px!important;min-width:0}
+ html body #app#app .mine .mn-nx :is(.nxele,.nxjey){display:none!important}
+ html body #app#app .mine .mn-nx>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
@@ -3938,7 +4208,7 @@ html body #app .pair .line.cl:not(.playing):not(.now){background:var(--sheet)!im
     <img class="jeyhd" src="img/jey/jey.webp" width="228" height="320" alt="JeyJey" title="JeyJey 제이제이">
     <span class="hflag" aria-hidden="true"><img width="100" height="100" alt=""></span>
     <div class="brand">
-      <span class="eyebrow"><span class="logo">JeyCampus</span> Korean for JJ Campus Life</span>
+      <span class="eyebrow"><span class="logo lg"><img src="icon-192.png" alt="" width="30" height="30"><span class="lt"><b>JeyCampus</b></span></span> <span class="hdsub">Korean for JJ Campus Life</span></span>
       <h1 class="ko">캠퍼스라이프 한국어</h1><p class="tagline ko">제이와 함께하는 한국어와 대학생활</p>
     </div>
     <div class="stats" id="stats"></div>
@@ -4081,8 +4351,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.91.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.91.0","audio/index-"+L+".js?v=2026-12-04%20v1.91.0","app.js?v=2026-12-04%20v1.91.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.92.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.92.0","audio/index-"+L+".js?v=2026-12-04%20v1.92.0","app.js?v=2026-12-04%20v1.92.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

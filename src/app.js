@@ -365,7 +365,7 @@ const hintNodes = t => String(t).split(" · ").flatMap((p, i) => { const seg = /
 function wordBox(w){ const ex = w[3] || [], hn = hintLeft(w[4], w[2]);
   const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1"}, spk(),
     h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, ...hintNodes(hn)) : null)));
-  head.append(h("button", {class: "wrep", type: "button", title: T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), T.repWord));
+  head.append(h("button", {class: "wrep", type: "button", title: T.repWord, "aria-label": T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), h("span", {class: "wl"}, T.repWord)));   // label in .wl: phones show the icon only (core design §55 e, = SpeakWorld v1.69.0 12-A)
   const cards = ex.map((e, n) => { const c = cline(e[0], e[1], e[2], "ex", [h("span", null, T.example), " " + (n + 1)], e[3]), k = c.querySelector(".lm .k");
     const parts = hlWord(e[0], w[0]); if (parts) k.replaceChildren(...parts);
     return c; });
@@ -540,7 +540,7 @@ function quizBody(b){
       w[0] ? h("div", {class: "qz-wd", "data-say": w[0]}, spk(), h("span", {class: "qk ko"}, w[0]), w[1] ? h("span", {class: "r"}, w[1]) : null, h("span", {class: "m"}, w[2] || "")) : null,
       ex ? h("div", {class: "qz-ex", "data-say": ex[0]}, h("span", {class: "qz-pill"}, T.example), h("span", {class: "ko qe"}, ...(hlWord(ex[0], w[0]) || [ex[0]])), h("span", {class: "qm"}, ex[2])) : null,
       quiz.review && ok ? rvKeep(q) : null,
-      h("button", {class: "btn primary qz-next", id: "qznext", type: "button", onclick: qzNext}, T.nextCard, h("kbd", {class: "kc"}, "Enter")));
+      h("button", {class: "btn primary qz-next", id: "qznext", type: "button", onclick: qzNext}, T.nextCard));   // no [Enter] badge on the button (= SpeakWorld v1.70.0); Enter still works
   }
   return [h("div", {class: "qz2" + (done ? " done" : "")}, qzHead(), h("div", {class: "qz-grid"}, card, opts), fb)];
 }

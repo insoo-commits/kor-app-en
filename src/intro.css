@@ -501,3 +501,135 @@ html.introon{overflow:hidden}
 /* v1.87.1 RYU 2026-12-04 (screenshot: the Downloads cards broke into narrow word-per-line columns): on a narrower PC window the
    install box goes to two columns — the how-to text with the QR code under it on the left, the Downloads cards on the right */
 @media (max-width:1399px){#intro.D .inst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#intro.D .inst>div:last-child{grid-column:2;grid-row:1 / span 2}}
+
+/* v1.92.0 intro polish (RYU 2026-12-04 "지금 작업한 내용을 KAO와 Jey에 세심히 넣어주도록 해" = SpeakWorld v1.69.0 intro, design review #7 #8 #9 #10 #13 + text x1.15)
+   #9  one type scale: every intro text is one of six steps of the intro's base size (phone 16px, iPad / PC 17.5px, x the learner's text size;
+       PC also has html zoom 1.1): cap .78 · sm .875 · ui .94 · body 1.06 · ttl 1.25 · sen 1.44. Written on the base itself (not em of em), so nested texts land on the step.
+       Intro text is about A+ (x1.15 on every step, --ib); the hero title, the top band (with the language pill) and the start / how-to / suggestions buttons keep their sizes (--ib0);
+       iPad and phone: the setup card (.pass) keeps the unscaled steps (bigger text crowded its controls: on iPad it is the narrow one of the pair, on phones the long labels wrapped).
+   #8  three radii: small 8px, card 14px, pill 999px (circles stay 50%).
+   #10 two shadow levels: cards and boxes in the page flat; only floating things (phone start pill, toast) lifted.
+   #7  install box: only the install button is yellow; Save · Download · Copy and the sample play button are outline buttons;
+       filled = chosen only, so the numbered section heads and the device icon become outlines.
+   #13 lower intro: card small lines on the sm step, one gap between the lower sections: phone 40px, iPad 48px, PC 56px. */
+#intro{--ib0:calc(16px * var(--fz,1));--ib:calc(var(--ib0) * 1.15);font-size:var(--ib)!important}
+#intro,#intro.P .pass,#intro.T .pass{--s-cap:calc(var(--ib) * .78);--s-sm:calc(var(--ib) * .875);--s-ui:calc(var(--ib) * .94);--s-body:calc(var(--ib) * 1.06);--s-ttl:calc(var(--ib) * 1.25);--s-sen:calc(var(--ib) * 1.44)}
+#intro{--r-s:8px;--r-c:14px;--r-p:999px;--lift:0 6px 20px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.06);--gsec:40px}
+#intro.m.T,#intro.m.D{--ib0:calc(17.5px * var(--fz,1))}
+#intro.T .pass{--ib:var(--ib0);font-size:var(--ib)}
+#intro.dk{--lift:0 6px 20px rgba(0,0,0,.45)}
+@media (min-width:600px){#intro{--gsec:48px}}
+#intro.D{--gsec:calc(56px / 1.1)}
+/* kept sizes: hero title, top band, start / how-to buttons (their em sizes ÷ 1.15) */
+#intro .tband,#intro .btn,#intro .hero .sbtn{font-size:calc(var(--ib0))}
+#intro.P .hero h1{font-size:calc(var(--ib0) * 1.7)}
+#intro.P .sticky .btn{font-size:var(--ib0)}
+#intro.T .hero h1{font-size:calc(var(--ib0) * 2.6)}
+#intro.D .hero h1{font-size:calc(var(--ib0) * 3.1)}
+#intro.T .ctarow .btn{font-size:calc(var(--ib0) * 1.25)}
+#intro.T .hero .top .btn{font-size:calc(var(--ib0) * .88)}
+#intro.D .copy .cta .btn{font-size:calc(var(--ib0) * 1.1)}
+#intro.D .nav .btn{font-size:calc(var(--ib0) * .9)}
+#intro.D .nav a{font-size:calc(var(--ib0) * .88)}
+#intro .btn .ko{font-size:.85em}
+/* #9 hero */
+#intro .hero .hello{font-size:var(--s-sm)}
+#intro.P .hero .lead,#intro.T .hero .lead{font-size:var(--s-sm)}
+#intro.D .hero .lead{font-size:var(--s-body)}
+#intro .hero .stats b{font-size:var(--s-ttl)}
+#intro.D .hero .stats b{font-size:var(--s-sen)}
+#intro .hero .stats span{font-size:var(--s-cap)}
+/* section and card titles */
+#intro .sh h2,#intro.T .wrap>div>h2,#intro .vsec h2{font-size:var(--s-ttl)!important}
+#intro.D .lcard .sh h2{font-size:var(--s-body)!important}
+#intro.D .band h2{font-size:var(--s-sen)!important}
+#intro.D .band .eyebrow,#intro .ytv .ytlen{font-size:var(--s-cap)}
+#intro.D .band>div>p{font-size:var(--s-sm)!important}
+#intro .inst h2{font-size:var(--s-ttl)!important}
+#intro.D .inst h2{font-size:var(--s-sen)!important}
+#intro .kosub,#intro.T .kosub,#intro.D .kosub{font-size:var(--s-ui)}
+#intro.D .inst h2 .kosub{font-size:var(--s-body)}
+#intro.D .band>div>.kosub{font-size:var(--s-ui)}
+#intro .sh p{font-size:var(--s-sm)}
+#intro .sh .n{font-size:var(--s-cap)}
+#intro .inst h3{font-size:var(--s-body)!important}
+#intro .inst p{font-size:var(--s-ui)!important}
+#intro .inst .qrbox+p{font-size:var(--s-sm)!important}
+/* language card */
+#intro .lopt .nm{font-size:var(--s-ui)}
+#intro .lopt .nm small,#intro.T .lopt .nm small,#intro .lpmenu small{font-size:var(--s-sm)}
+#intro .lopt .code,#intro .lcnt,#intro.D .lcnt,#intro .soon,#intro .lchip b,#intro.D .lgrid .lchip{font-size:var(--s-cap)}
+#intro .lpmenu button{font-size:var(--s-ui)}
+/* learning-setup card */
+#intro .passhead .pt,#intro .passhead .pid,#intro .passhead .pn small{font-size:var(--s-cap)}
+#intro .passhead .pn{font-size:var(--s-body)}
+#intro.D .passhead .pn{font-size:var(--s-ui)}
+#intro .row .lab{font-size:var(--s-ui)}
+#intro .row .lab small,#intro.T .row .lab small,#intro.D .row .lab small{font-size:var(--s-sm)}
+#intro .seg button{font-size:var(--s-ui)}
+#intro .ticks{font-size:var(--s-cap)}
+#intro .rate output,#intro .sample .s1{font-size:var(--s-body)}
+#intro .sample .s2,#intro.P .sample .s2{font-size:var(--s-sm)}   /* = the small labels above (owner rule, v3.67.0) */
+#intro .passfoot{font-size:var(--s-sm)}
+/* iPad: inside the narrow setup card the controls sit one step lower */
+#intro.T .pass .row .lab,#intro.T .pass .seg button{font-size:var(--s-sm)}
+#intro.T .pass .row .lab small,#intro.T .pass .sample .s2{font-size:var(--s-cap)}
+#intro.T .pass .rate output,#intro.T .pass .sample .s1{font-size:var(--s-ui)}
+/* menu cards (#13: the small lines up to the sm step) */
+#intro .mt .t b{font-size:var(--s-ui)}
+#intro .mt .t small,#intro.T .mt .t small,#intro.D .mt .t small{font-size:var(--s-sm);line-height:1.45}
+#intro .mt .g,#intro .mgl{font-size:var(--s-cap)}
+/* install box */
+#intro .detect,#intro .otabs button,#intro .dl .tx small,#intro .dlmsg{font-size:var(--s-sm)}
+#intro .steps li,#intro .dl .tx b,#intro .addr,#intro .dl .go,#intro .addr button{font-size:var(--s-ui)}
+#intro .steps li::before{font-size:var(--s-cap)}
+#intro .dl .tx small{line-height:1.45}
+#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:keep-all;overflow-wrap:anywhere}
+/* footer, toast */
+#intro .foot{font-size:var(--s-sm)}
+#intro .foot b{font-size:var(--s-body)}
+#intro .toast{font-size:var(--s-sm)}
+
+/* #13 one gap between the lower sections */
+#intro .steps li{line-height:1.55}
+#intro.P .sec+.sec+.sec{padding-top:var(--gsec)}   /* from the menus down (the language card and the setup card stay a pair) */
+#intro.P .vsec{margin-top:var(--gsec)!important}
+#intro.P .inst{margin-top:var(--gsec)!important}
+#intro.T .wrap{row-gap:var(--gsec)}
+#intro.T .wrap>.ctarow{margin-top:calc(18px - var(--gsec))!important}
+#intro.T .inst{margin-top:var(--gsec)}
+#intro.D .band{padding-top:var(--gsec)!important}
+#intro.D .inst{margin-top:var(--gsec)}
+
+/* #8 radii */
+#intro :is(.pass,.lcard,.inst,.mt,.dl,.qrbox,.sample,.addr,.lopt,.ytv,.lpmenu),#intro.T .lcard,#intro.D .lcard,#intro.P .lcard,#intro .gal img{border-radius:var(--r-c)}
+#intro :is(.seg,.seg button,.mt .g,.dl .ic,.dl .go,.addr button,.kbd,.toast,.brand img,.lopt .code,.lpmenu b,.ytv .ytlen,.lpmenu button){border-radius:var(--r-s)}
+#intro .dl .ic img{border-radius:6px}
+#intro :is(.langpill,.detect,.otabs button,.lchip){border-radius:var(--r-p)}
+
+/* #10 shadows: flat in the flow, lifted only when floating */
+#intro :is(.pass,.lcard,.brand img,.btn.pri,.ytv,.ytv .ytplay),#intro.T .lcard,#intro.D .lcard,#intro.P .lcard,#intro.D .hero.cut .lcard,#intro.D .hero.cut .pass{box-shadow:none}
+#intro .lpmenu{box-shadow:var(--lift)}
+#intro .pass{border:1px solid var(--ml)}
+#intro .sw::after{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+#intro.P .sticky .btn{box-shadow:var(--lift)}
+#intro .toast{box-shadow:var(--lift)}
+
+/* #7 install box: only install is yellow; the other buttons are outlines (the box keeps its night photo of the campus) */
+#intro .dl .go:not(.y){background:var(--ms);color:var(--blue);border:1px solid var(--ml)}
+#intro .dl .go.y{border:1px solid #F2B200}
+#intro .addr button{background:none;color:#fff;border:1px solid rgba(255,255,255,.55)}
+#intro .play{background:var(--ms);color:var(--blue2);border:1px solid var(--ml)}
+#intro .sh .n{background:none;color:var(--blue2);border:1.5px solid var(--blue2);box-sizing:border-box}
+#intro .detect i{background:none;color:#fff;border:1px solid rgba(255,255,255,.6);box-sizing:border-box}
+@media (hover:hover) and (pointer:fine){
+#intro .dl .go:not(.y):hover,#intro .play:hover{background:color-mix(in srgb,var(--blue2) 10%,var(--ms));border-color:color-mix(in srgb,var(--blue2) 50%,transparent)}
+#intro .addr button:hover{background:rgba(255,255,255,.12)}
+}
+/* phone: as on iPad, the setup card keeps the unscaled steps (at x1.15 its long labels wrapped beside the controls) */
+#intro.P .pass{--ib:var(--ib0);font-size:var(--ib)}
+#intro.P .pass .row .lab,#intro.P .pass .seg button{font-size:var(--s-sm)}
+#intro.P .pass .row .lab small{font-size:var(--s-cap)}
+#intro.P .passhead .pn{font-size:var(--s-ui)}
+/* phone: the install-box buttons one step lower, so the card text beside them keeps its width */
+#intro.P .dl .go,#intro.P .addr button{font-size:var(--s-sm)}
