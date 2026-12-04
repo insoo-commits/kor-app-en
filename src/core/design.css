@@ -1,4 +1,4 @@
-/* core design v1.60 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.61 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1199,3 +1199,12 @@ html body #app#app#app header .eyebrow .hdsub{position:relative;top:var(--hd-dy,
    Pair compare boxes (.pairs.pc .pv) and word heads keep their own §52 hover. Not while the row is playing. */
 @media (hover:hover) and (pointer:fine){html body #app#app#app #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;cursor:pointer}}
 @media (hover:hover) and (pointer:fine){html body #app#app#app #view .dlg.lis.lis .line.line:not(.playing):not(.now):hover{box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent),inset 0 0 0 1px var(--line)!important}}   /* listening lines keep their 1px ring */
+/* §59 (RYU 2026-12-04: "줄 간격이 SpeakWorld보다 커 보임"): line heights and sentence-row padding = SpeakWorld, by role.
+   Sizes are not changed here (the 2026-12-01 Korean sizes stay; a size patch to SpeakWorld's role sizes is waiting for RYU). */
+html body #app#app#app #view .whb>.k{line-height:1.5!important}
+html body #app#app#app #view .whb .ehs>:is(.p,.m){line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>.k{line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>:is(.p,.m){line-height:1.45!important}
+html body #app#app#app #view .tip>p{line-height:1.45!important}
+html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:14px!important;padding-bottom:14px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:12px!important;padding-bottom:12px!important}}

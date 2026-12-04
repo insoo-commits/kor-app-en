@@ -2930,7 +2930,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 #app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
 #app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
 
-/* core design v1.60 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.61 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4131,6 +4131,15 @@ html body #app#app#app header .eyebrow .hdsub{position:relative;top:var(--hd-dy,
    Pair compare boxes (.pairs.pc .pv) and word heads keep their own §52 hover. Not while the row is playing. */
 @media (hover:hover) and (pointer:fine){html body #app#app#app #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;cursor:pointer}}
 @media (hover:hover) and (pointer:fine){html body #app#app#app #view .dlg.lis.lis .line.line:not(.playing):not(.now):hover{box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent),inset 0 0 0 1px var(--line)!important}}   /* listening lines keep their 1px ring */
+/* §59 (RYU 2026-12-04: "줄 간격이 SpeakWorld보다 커 보임"): line heights and sentence-row padding = SpeakWorld, by role.
+   Sizes are not changed here (the 2026-12-01 Korean sizes stay; a size patch to SpeakWorld's role sizes is waiting for RYU). */
+html body #app#app#app #view .whb>.k{line-height:1.5!important}
+html body #app#app#app #view .whb .ehs>:is(.p,.m){line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>.k{line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>:is(.p,.m){line-height:1.45!important}
+html body #app#app#app #view .tip>p{line-height:1.45!important}
+html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:14px!important;padding-bottom:14px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:12px!important;padding-bottom:12px!important}}
 
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
@@ -4369,8 +4378,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.92.4",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.92.4","audio/index-"+L+".js?v=2026-12-04%20v1.92.4","app.js?v=2026-12-04%20v1.92.4"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.92.5",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.92.5","audio/index-"+L+".js?v=2026-12-04%20v1.92.5","app.js?v=2026-12-04%20v1.92.5"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
