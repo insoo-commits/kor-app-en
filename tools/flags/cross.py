@@ -36,6 +36,15 @@ for y, n in [(8,3),(16.5,4),(25,5)]:
 F["uz"] = uz
 F["lo"] = '<rect width="150" height="100" fill="#002868"/><rect width="150" height="25" fill="#CE1126"/><rect y="75" width="150" height="25" fill="#CE1126"/><circle cx="75" cy="50" r="20" fill="#fff"/>'
 F["bn"] = '<rect width="150" height="100" fill="#006A4E"/><circle cx="67" cy="50" r="27" fill="#F42A41"/>'
+# Mongolia (v1.86.0): red-blue-red with a simplified gold Soyombo on the left stripe
+G = "#FFD900"
+soy = (f'<path d="M25 9 Q29 14 25 19 Q21 14 25 9Z M20 14 Q22 17 21 20 Q18 18 20 14Z M30 14 Q32 18 29 20 Q28 17 30 14Z" fill="{G}"/>'
+       f'<circle cx="25" cy="26" r="4.5" fill="{G}"/><path d="M18.5 31 A6.5 6.5 0 0 0 31.5 31 A6.5 4.5 0 0 1 18.5 31Z" fill="{G}"/>'
+       f'<polygon points="19,39 31,39 25,45" fill="{G}"/><rect x="19" y="47" width="12" height="3" fill="{G}"/>'
+       f'<circle cx="25" cy="58" r="6" fill="{G}"/><path d="M25 52 A3 3 0 0 1 25 58 A3 3 0 0 0 25 64 A6 6 0 0 1 25 52Z" fill="#DA2032"/>'
+       f'<rect x="19" y="66" width="12" height="3" fill="{G}"/><polygon points="19,77 31,77 25,71" fill="{G}"/>'
+       f'<rect x="12" y="39" width="3.5" height="38" fill="{G}"/><rect x="34.5" y="39" width="3.5" height="38" fill="{G}"/>')
+F["mn"] = '<rect width="150" height="100" fill="#DA2032"/><rect x="50" width="50" height="100" fill="#015197"/>' + soy
 # English: several countries -> a blue flag with a white globe
 F["en"] = '<rect width="150" height="100" fill="#1D4F91"/><g fill="none" stroke="#fff" stroke-width="3.2"><circle cx="75" cy="50" r="30"/><ellipse cx="75" cy="50" rx="13" ry="30"/><path d="M45 50H105M49 35H101M49 65H101M75 20V80"/></g>'
 # Nepal: pennant (non-rectangular), drawn inside the 150x100 box from the pole side
@@ -62,7 +71,8 @@ def cross(code):
              '<circle cx="47" cy="18" r="3" fill="#E3B341"/><circle cx="53" cy="18" r="3" fill="#E3B341"/>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs>' + cl1 + cl2 + '</defs>'
             + poles + k + o + '</svg>')
-for c in ["zh", "vi", "my", "uz", "lo", "bn", "en", "ne"]:
+for c in ["zh", "vi", "my", "uz", "lo", "bn", "en", "ne", "mn"]:
     open(os.path.join(OUT, f"x-{c}.svg"), "w").write(cross(c))
+os.makedirs("/tmp/claude-0/s", exist_ok=True)
 for c, v in F.items():
     open(os.path.join("/tmp/claude-0/s", f"r-{c}.svg"), "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -10 160 120">{v}</svg>')
