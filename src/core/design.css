@@ -952,3 +952,15 @@ html body #dock .dkbar>.dksep{display:none!important}
 html body #dock .dkbar>.dkrep,html body #dock .dkbar>.dkrate{padding:0 6px!important}
 html body #dock .dkbar>.dkhome,html body #dock .dkbar>.dkback,html body #dock .dkbar>.dkst{width:34px!important;min-width:34px!important}
 }
+
+/* 아래 고정 막대 바탕 = 인트로 노랑을 연하게 (JeyCampus v1.85.0 / PhasaKAO v3.75.0, RYU 2026-12-04 시안 C; same as SpeakWorld v1.59.0): 흰 본문과 구분되지만 튀지 않게. 재생 버튼은 앱 색 그대로 */
+html body #dock .dkbar{background:#FFF6D6!important;border-color:#F2D57A!important;box-shadow:0 8px 26px rgba(150,110,0,.22)!important}
+html body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#fff!important;border-color:#F0DFA6!important}
+html body #dock .dkbar>.dkmin{background:transparent!important;border-color:transparent!important}
+html body #dock .dkbar>.dksep{background:#EAD48C!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body #dock .dkbar{background:#3A3116!important;border-color:#6E5C22!important;box-shadow:0 8px 26px rgba(0,0,0,.45)!important}
+:root:not([data-theme="light"]) body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#2A2412!important;border-color:#5C4D1E!important}
+:root:not([data-theme="light"]) body #dock .dkbar>.dksep{background:#6E5C22!important}}
+:root[data-theme="dark"] body #dock .dkbar{background:#3A3116!important;border-color:#6E5C22!important;box-shadow:0 8px 26px rgba(0,0,0,.45)!important}
+:root[data-theme="dark"] body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#2A2412!important;border-color:#5C4D1E!important}
+:root[data-theme="dark"] body #dock .dkbar>.dksep{background:#6E5C22!important}
