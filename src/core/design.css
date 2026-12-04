@@ -1,4 +1,4 @@
-/* core design v1.55 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.58 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1026,3 +1026,168 @@ html:root body #dock .dkbar>:is(.dkgo,.dkpa):hover{outline:3px solid color-mix(i
    a rounded box inside the head with the playing colour and its border line (was a very pale wash only) */
 #app .sec .word.wc>.line.head.now{background:var(--dz-t)!important;box-shadow:none!important;position:relative;isolation:isolate}
 #app .sec .word.wc>.line.head.now::before{content:""!important;display:block!important;position:absolute!important;inset:3px 8px 3px 5px!important;margin:0!important;border-radius:12px!important;background:var(--now)!important;border:1px solid var(--now-bar)!important;z-index:-1!important;pointer-events:none}
+/* §54 core design v1.56 (RYU 2026-12-04 "좋아 일단 1~5 실시" = SpeakWorld v1.67.0, professional-look review items 1, 2, 5; item 3 = Plex KR 700 in build.js fonts):
+   1 accent colour only where it means something (selected, playing, the word being learned): speaker buttons, role tags, note bullets and note readings go neutral; reading lines a deeper, calmer accent.
+   2 word cards: example sentences are rows split by a hairline, not boxes inside the card (the card border itself stays).
+   5 numbers in Plex with tabular figures (main-top stats, sub-chip numbers). Dark theme (item 4) is already a neutral navy here, unchanged. */
+#app .line.cl .lm>.role,#app .line.cl.r .lm>.role{background:transparent!important;color:var(--muted)!important;border-color:var(--line)!important}
+#app .line.cl:not(.playing):not(.now) .spk{background:transparent!important;border-color:var(--line)!important}
+#app .line.cl:not(.playing):not(.now) .spk .ico{color:var(--muted)!important}
+#app .line.cl .lm>.p{color:color-mix(in srgb,var(--accent) 62%,var(--ink))!important;font-weight:500!important}
+#app .line.cl>.gl.chips .ni b{color:var(--muted)!important;font-weight:500!important}
+#app .line.cl>.gl.chips .ni::before{background:var(--line)!important}
+html body #app .word .line.cl:not(.playing):not(.now)::before{border-color:transparent!important;background:transparent!important;box-shadow:none!important}
+html body #app#app#app .word .exs .line.cl~.line.cl{border-top:1px solid var(--line)!important;padding-top:16px!important;margin-top:8px!important}
+#app #stats b,#app .mn b,#app .sub .code{font-family:"IBM Plex Sans KR",system-ui,sans-serif!important;font-variant-numeric:tabular-nums}
+/* §54 fix (RYU 2026-12-04, = SpeakWorld v1.67.1): the second speaker's name pill keeps an accent outline and accent text (the clear pill + white text hid it); 짝 문장 boxes get a sheet + line */
+html body #app#app .dlg .line.s .role{background:transparent!important;color:var(--accent)!important;border-color:color-mix(in srgb,var(--accent) 50%,transparent)!important}
+html body #app#app .dlg .line.s .role *{color:inherit!important}
+html body #app .pair .line.cl:not(.playing):not(.now){background:var(--sheet)!important;border:1px solid var(--line)!important}
+/* §55 core design v1.57 (RYU 2026-12-04 "지금 작업한 내용을 KAO와 Jey에 세심히 넣어주도록 해" = SpeakWorld v1.68.0–v1.69.2, mapped to the Korean apps' own classes):
+   a  one type scale: every lesson text uses one of these steps, as the size seen on screen (computed px x every zoom above it).
+      Korean steps keep RYU's 2026-12-01 Hangul sizes (section 13: headword 25 / sentence 17 CSS px on PC = 26 / 17.7 seen; phone 23 / 16.5; iPad 32 / 22),
+      the other steps are SpeakWorld's, except the meaning / reading step, which stays under the Korean sentence (Hangul looks bigger at the same px).
+        step        phone  iPad  PC     used for
+        --ts-cap    12.5   15    13     counters, name pills, chip numbers, the hidden "next" label
+        --ts-sm     14     17    15     hints, word notes, small buttons (단어 반복, 다른 묶음, 정답 보기), tip lines
+        --ts-ui     15     18    16     section heads, lesson intro, summary, related-lesson head, prev/next lesson name
+        --ts-body   15.5   19    16.5   meaning and reading lines, review questions, help / country text
+        --ts-ttl    20     24    21     lesson title, help / country page title
+        --ts-sen    16.5   22    17.7   Korean sentence (examples, dialogue, pairs)
+        --ts-hw     23     32    26     Korean headword
+        --ts-qw     40     44    48     quiz word (Korean)
+      Lesson text (#view, #band) is ~10% bigger by default (SpeakWorld v1.69.0, RYU): the #view/#band values below are these x1.1, text only, spacing unchanged.
+      Zoom here: mouse screens #sheet 1.12, PC (900px+) html 1.1 x #sheet 1.3/1.1 = 1.3 (--tzn); sentence lines and word heads also .8 on PC (section 18) = 1.04 (--tzr).
+      The text-size setting (--fz, zoom on #view/#band) still scales all of it.
+   b  dialogue = one card (SpeakWorld v1.68.0 card B): rows split by a hairline, the second speaker's rows lightly tinted, the playing row in the playing colour.
+   c  previous / next lesson (v1.68.1): smaller circle, lower box, name one step up; arrows are outlines (filled = selected only, v1.69.0 #6), also the NEXT tile arrow.
+   d  three corner sizes --r-s 8 / --r-c 14 / --r-p 999, two shadow levels: flat in the page, --sh-lift only for what floats (v1.69.0 #8 #10).
+   e  phone: the word card's 단어 반복 button is the repeat icon only (label kept as aria-label, v1.69.0 12-A); 다른 묶음 text = 단어 반복 text size everywhere (v1.69.1).
+   f  main-top logo = app icon + name like the intro's top band, no arrow, main-tile numbers really in Plex tabular (v1.69.2); phones: one header line (v1.69.3).
+   g  601–899px (iPad, narrow windows): the NEXT tile stays on the stats row, 4 columns, progress numbers under the %, mascot hidden (v1.69.4). Dark theme stays navy. */
+html{--ts-cap:12.5px;--ts-sm:14px;--ts-ui:15px;--ts-body:15.5px;--ts-ttl:20px;--ts-sen:16.5px;--ts-hw:23px;--ts-qw:40px;--tzn:1;--tzr:1;
+  --r-s:8px;--r-c:14px;--r-p:999px;--sh-lift:0 6px 20px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.06);--nb-c:30px;--nb-py:7px}
+html.tab{--ts-cap:15px;--ts-sm:17px;--ts-ui:18px;--ts-body:19px;--ts-ttl:24px;--ts-sen:22px;--ts-hw:32px;--ts-qw:44px}
+@media (hover:hover) and (pointer:fine){html{--tzn:1.12;--tzr:1.12}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--ts-cap:13px;--ts-sm:15px;--ts-ui:16px;--ts-body:16.5px;--ts-ttl:21px;--ts-sen:17.68px;--ts-hw:26px;--ts-qw:48px;--tzn:1.3;--tzr:1.04}}
+#view,#band{--ts-cap:14px;--ts-sm:15.5px;--ts-ui:16.5px;--ts-body:17px;--ts-ttl:22px;--ts-sen:18px;--ts-hw:25.5px;--ts-qw:44px}
+html.tab #view,html.tab #band{--ts-cap:16.5px;--ts-sm:18.5px;--ts-ui:20px;--ts-body:21px;--ts-ttl:26.5px;--ts-sen:24px;--ts-hw:35px;--ts-qw:48.5px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#view,#band{--ts-cap:14.5px;--ts-sm:16.5px;--ts-ui:17.5px;--ts-body:18px;--ts-ttl:23px;--ts-sen:19.5px;--ts-hw:28.5px;--ts-qw:53px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh-lift:0 6px 20px rgba(0,0,0,.45)}}
+:root[data-theme="dark"]{--sh-lift:0 6px 20px rgba(0,0,0,.45)}
+@media (max-width:600px){html{--nb-c:26px;--nb-py:6px}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--nb-c:26px;--nb-py:6px}}
+
+/* a  Korean (zoom .8 on PC: ÷ --tzr) */
+html body #app#app#app #view .whb>.k{font-size:calc(var(--ts-hw) / var(--tzr))!important}
+html body #app#app#app #view .line .lm>.k,html body #app#app#app #view .pv .pt>.k{font-size:calc(var(--ts-sen) / var(--tzr))!important}
+html body #app#app#app #view .line .lm>:is(.p,.m),html body #app#app#app #view .whb .ehs>:is(.p,.m){font-size:calc(var(--ts-body) / var(--tzr))!important}
+/* a  everything else (÷ --tzn) */
+html body #app#app#app #view .whb .ehs>.hint,html body #app#app#app #view .whb .ehs>.hint *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .line.cl .lm>.role,html body #app#app#app #view .line.cl .lm>.role *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #view .gl.chips .ni>.ko{font-size:calc((var(--ts-sm) + 1px) / var(--tzn))!important}
+html body #app#app#app #view .gl.chips .ni,html body #app#app#app #view .gl.chips .ni>:not(.ko){font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .sec>h3{font-size:calc(var(--ts-ui) / var(--tzn))!important;font-weight:700!important}
+html body #app#app#app #view .sec>h3>.wrep.hrep,html body #app#app#app #view .word.wc>.line.head>.wrep,html body #app#app#app #view .word.wc>.line.head>.wrep *,
+html body #app#app#app #band .bh-pick,html body #app#app#app #band .bh-pick *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .tip>p,html body #app#app#app #view .tip>p *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .qa .qq>.ko,html body #app#app#app #view .qa .qq>.ko *,html body #app#app#app #view .qa .qq>:not(.exn){font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .qa .qr .btn{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .relbox>.relhd,html body #app#app#app #view .relbox>.relhd *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .relbox .relrow>.ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .relbox .relrow>:not(.ko),html body #app#app#app #view .relbox .relrow .rc *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #band .bh-tt .ddk{font-size:calc(var(--ts-ttl) / var(--tzn))!important}
+html body #app#app#app #band .bh-tt .ddo{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #band .ddn,html body #app#app#app #band .ddn *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app #band p.intro,html body #app#app#app #band p.intro *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #band .tipbox p.bl,html body #app#app#app #band .tipbox p.bl *,html body #app#app#app #band .tiptog,html body #app#app#app #band .tiptog *{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+/* 단어 view (word-study cards) and 퀴즈 view */
+html body #app#app#app #view .wcard .fr>.k{font-size:calc(var(--ts-ttl) / var(--tzr))!important}
+html body #app#app#app #view .wcard .fr>.fp,html body #app#app#app #view .wcard .bk>.p{font-size:calc(var(--ts-sm) / var(--tzr))!important}
+html body #app#app#app #view .wcard .bk>.m{font-size:calc(var(--ts-body) / var(--tzr))!important}
+html body #app#app#app #view .wcard .fr>.hn,html body #app#app#app #view .wcard .bk>.exk,html body #app#app#app #view .wcard .bk>.exm{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .wcard .fr>.fp,html body #app#app#app #view .wcard .bk>.p{color:color-mix(in srgb,var(--accent) 62%,var(--ink))!important;font-weight:500!important}   /* card reading = the example-line reading (§54; = SpeakWorld v1.70.1) */
+html body #app#app#app #view .qz2 .qz-w{font-size:calc(var(--ts-qw) / var(--tzn))!important}
+html body #app#app#app #view .qz2 .qz-r,html body #app#app#app #view .qz2 .opt>.ot{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .qz2 :is(.qz-ask,.qz-type,.qz-n,.qz-sc,.opt>.on){font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .qz2 .qz-n>b{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+/* help and country pages */
+html body #app#app#app #view .info>h2{font-size:calc(var(--ts-ttl) / var(--tzn))!important}
+html body #app#app#app #view .info>.sub2,html body #app#app#app #view .info .ib>h3>small,html body #app#app#app #view .info table th{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info .ib>h3,html body #app#app#app #view .info .ib>h3>span,html body #app#app#app #view .info .ibb p,html body #app#app#app #view .info .ibb p *,html body #app#app#app #view .info .ibb li,
+html body #app#app#app #view .info .terms .m,html body #app#app#app #view .info .says .m,html body #app#app#app #view .info table td,html body #app#app#app #view .info table td>.ko,html body #app#app#app #view .info table td div.ko{font-size:calc(var(--ts-body) / var(--tzn))!important}
+html body #app#app#app #view .info .terms .ko,html body #app#app#app #view .info .says .ko{font-size:calc(var(--ts-sen) / var(--tzn))!important}
+html body #app#app#app #view .info table td div.m,html body #app#app#app #view .info .terms .r,html body #app#app#app #view .info td>.r,html body #app#app#app #view .info .ibb p .r{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info .ibml,html body #app#app#app #view .info .ibml>:not(.ko){font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app #view .info .ibml>.ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .info figcaption,html body #app#app#app #view .info figcaption *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+
+/* b  dialogue = one card (the rows drew their own box with ::before; the card is now the rows themselves) */
+html body #app#app .dlg.dc{gap:0!important}
+html body #app#app .dlg.dc>.line.cl{margin:0!important;border-radius:0!important;box-shadow:none!important;background:var(--sheet)!important;border:solid var(--line2)!important;border-width:0 1px!important;padding-top:16px!important;padding-bottom:14px!important}
+html body #app#app .dlg.dc>.line.cl::before{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+html body #app#app .dlg.dc>.line.cl.s{background:color-mix(in srgb,var(--accent-soft) 45%,var(--sheet))!important}
+html body #app#app .dlg.dc>.line.cl+.line.cl{border-top:1px solid var(--line)!important}
+html body #app#app .dlg.dc>.line.cl:first-child{border-top-width:1px!important;border-top-color:var(--line2)!important;border-radius:var(--r-c) var(--r-c) 0 0!important}
+html body #app#app .dlg.dc>.line.cl:last-child{border-bottom-width:1px!important;border-radius:0 0 var(--r-c) var(--r-c)!important}
+html body #app#app .dlg.dc>.line.cl:only-child{border-radius:var(--r-c)!important}
+html body #app#app .dlg.dc>.line.cl:is(.now,.playing){background:var(--now)!important}
+
+/* c  previous / next lesson, NEXT tile arrow */
+html body #app#app#app .pnrow .pn,html body #app#app#app .pnrow .pn.nx{padding-top:var(--nb-py)!important;padding-bottom:var(--nb-py)!important;min-height:0!important;grid-template-columns:minmax(0,1fr) var(--nb-c)!important;border-radius:var(--r-c)!important}
+html body #app#app#app .pnrow .pn.pv{padding-top:var(--nb-py)!important;padding-bottom:var(--nb-py)!important;grid-template-columns:var(--nb-c) minmax(0,1fr)!important;border-radius:var(--r-c)!important}
+html body #app#app#app .pnrow .pn>.nba{width:var(--nb-c)!important;height:var(--nb-c)!important;font-size:calc(var(--nb-c) * .56)!important}
+html body #app#app#app .pnrow .pn>small,html body #app#app#app .pnrow .pn>small *{font-size:calc(var(--ts-ui) / var(--tzn))!important}
+html body #app#app#app .pnrow .pn>b,html body #app#app#app .pnrow .pn>b *{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app .pnrow .pn>.nba,html body #app#app#app .mine .mn-nx>i{background:transparent!important;border:1.5px solid var(--accent)!important;color:var(--accent)!important;box-sizing:border-box!important;transition:background-color .15s}
+html body #app#app#app .pnrow .pn:hover>.nba,html body #app#app#app .mine .mn-nx:hover>i{background:var(--accent-soft)!important}
+
+/* d  corners */
+html body #app#app#app header.top,html body #app#app#app .menubox,html body #app#app#app #sheet.sheet,html body #app#app#app #mine .mn,html body #app#app#app header .search input,html body #app#app#app #lhead.lh,
+html body #app#app#app .word.wc,html body #app#app#app .word.wc>.line.head,html body #app#app#app .line.cl::before,html body #app#app#app .pair>.pv,html body #app#app#app .qa,html body #app#app#app .tipbox,
+html body #app#app#app .band .bandpic,html body #app#app#app .band .bandpic svg,html body #app#app#app .info .ib,html body #app#app#app .info figure.shot img,html body .ddl{border-radius:var(--r-c)!important}
+html body #app#app#app :is(#groups,#stickG) .group{border-radius:var(--r-c) var(--r-c) 0 0!important}
+html body #app#app#app .gl.chips .ni,html body #app#app#app header .eyebrow .logo,html body .ddl .ddi,html body #app#app#app .info figure.ph img,html body #app#app#app .info figure svg{border-radius:var(--r-s)!important}
+/* d  shadows: flat in the page */
+html body #app#app#app header.top,html body #app#app#app .menubox,html body #app#app#app #sheet.sheet,html body #app#app#app #mine .mn,html body #app#app#app header .search input,html body #app#app#app #lhead.lh,
+html body #app#app#app .band .bandpic,html body #app#app#app #controls .seg button,html body #app#app#app .word.wc,html body #app#app#app .info .ib{box-shadow:none!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body #app#app#app :is(.menubox,#sheet.sheet,header.top){box-shadow:0 0 0 1px var(--line)!important}}
+:root[data-theme="dark"] body #app#app#app :is(.menubox,#sheet.sheet,header.top){box-shadow:0 0 0 1px var(--line)!important}
+/* d  floating */
+html body #dock#dock .dkbar,html body #app#app .hsb,html body .ddl{box-shadow:var(--sh-lift)!important}
+
+/* e  phone: 단어 반복 = icon only (app.js puts the label in .wl and the name in aria-label) */
+@media (max-width:599px){html body #app#app#app #view .word.wc>.line.head>.wrep>.wl{display:none!important}
+ html body #app#app#app #view .word.wc>.line.head>.wrep{gap:0!important;padding:14px 9px 14px 10px!important}
+ html body #app#app#app #view .word.wc>.line.head>.wrep :is(svg){width:22px!important;height:22px!important}}
+
+/* f  main-top logo = app icon + name (SpeakWorld v1.69.2 logo A; no arrow) */
+html body #app#app#app header .eyebrow{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:6px 12px!important;opacity:1!important}
+html body #app#app#app header .eyebrow .hdsub{color:rgba(255,255,255,.85)}
+html body #app#app#app header .eyebrow .logo.lg{background:transparent!important;border:0!important;box-shadow:none!important;padding:0 4px 0 0!important;display:inline-flex!important;align-items:center!important;gap:8px!important;color:#fff!important;height:auto!important;min-height:0!important}
+html body #app#app#app #mine .mn b{font-family:"IBM Plex Sans KR",system-ui,sans-serif!important;font-variant-numeric:tabular-nums!important;letter-spacing:0!important}   /* main-tile numbers in Plex like the header stats (§54 lost to section 1's font shorthand) */
+html body #app#app#app header .eyebrow .logo.lg img{width:30px;height:30px;border-radius:var(--r-s);display:block;flex:none}
+html body #app#app#app header .eyebrow .logo.lg svg{display:none}
+html body #app#app#app header .eyebrow .logo.lg .lt b{font:700 17px "Space Grotesk","IBM Plex Sans KR",sans-serif;color:#fff;letter-spacing:.01em}
+html body #app#app#app header .eyebrow .hdsub{padding-left:12px;border-left:1px solid rgba(255,255,255,.35)}
+/* phones (= SpeakWorld v1.69.3): one line "[icon] AppName | subtitle", room on the right for the flag badge; the subtitle (no comma part to drop here) ends in … if it is too long */
+@media (max-width:599px){html body #app#app#app header .eyebrow{flex-wrap:nowrap!important;padding-right:70px;gap:10px!important;min-width:0;max-width:100%;box-sizing:border-box;margin-bottom:4px!important}
+ html body #app#app#app header .eyebrow .logo.lg{flex:none}
+ html body #app#app#app header .eyebrow .hdsub{padding-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}}
+
+/* g  601–899px: NEXT stays on the stats row (= SpeakWorld v1.69.4; phones hide NEXT, section 16) */
+@media (min-width:601px) and (max-width:899px){html body #app#app#app .mine .mn-pr>b{flex-wrap:wrap!important;row-gap:1px}html body #app#app#app .mine .mn-pr>b em{flex-basis:100%!important;margin-left:0!important}
+ html body #app#app .mine{grid-template-columns:1fr 1fr 1fr 1.7fr!important;align-items:stretch}
+ html body #app#app .mine .mn-nx{grid-column:auto!important;padding:6px 8px 6px 10px!important;gap:6px!important;min-width:0}
+ html body #app#app .mine .mn-nx :is(.nxele,.nxjey){display:none!important}
+ html body #app#app .mine .mn-nx>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+/* §56 (RYU 2026-12-04, = SpeakWorld v1.70.2 + phone header follow-up) */
+/* a) phone header: only [icon] AppName — the cut-short subtitle ("K…", "ຮຽນ…") and its divider are hidden on ≤599px; PC / iPad unchanged */
+@media (max-width:599px){html body #app#app#app header .eyebrow .hdsub{display:none!important}}
+/* b) word card: front Korean note not bold; back on the type scale — reading ui, meaning body 600, example body, its translation sm muted;
+   the back starts below the ☆/speaker buttons (app.js backPad sets .bk padding-top), so the reading needs no room beside them */
+html body #app#app#app #view .wcard .fr>.hn{font-weight:500!important}
+html body #app#app#app #view .wcard .bk>.p{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important;height:auto!important;white-space:normal!important;margin-right:0!important}
+html body #app#app#app #view .wcard .bk>.m{font-size:calc(var(--ts-body) / var(--tzr))!important;font-weight:600!important;line-height:1.35!important;color:var(--ink)}
+html body #app#app#app #view .wcard .bk>.exk{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.5!important;margin-top:8px}
+html body #app#app#app #view .wcard .bk>.exm{font-size:calc(var(--ts-sm) / var(--tzn))!important;line-height:1.45!important;color:var(--muted)!important;margin-top:2px}

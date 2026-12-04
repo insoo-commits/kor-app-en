@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-04 v1.90.0";
+const VER = "2026-12-04 v1.92.1";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -128,7 +128,7 @@ const SCRIPT_FONTS = {zh: "Noto+Sans+SC", my: "Noto+Sans+Myanmar", bn: "Noto+San
 const LANG_NAMES = {zh: "中文", my: "မြန်မာ", bn: "বাংলা", ne: "नेपाली", lo: "ພາສາລາວ"};   // as LANG_LIST in src/app.js
 const GF = "https://fonts.googleapis.com/css2?";
 const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-  + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Sans:wght@400;600&display=swap">'
+  + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans:wght@400;600&display=swap">'
   + '<script>(function(){var F=' + JSON.stringify(SCRIPT_FONTS) + ',N=' + JSON.stringify(LANG_NAMES) + ',L="en";try{L=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang||"en"}catch(e){}'
   + 'var a=function(h){var k=document.createElement("link");k.rel="stylesheet";k.href=h;document.head.appendChild(k)},o=[],t="";'
   + 'for(var l in F){if(l===L)continue;o.push("family="+F[l]+":wght@400;600");t+=N[l]}'

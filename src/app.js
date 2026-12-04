@@ -365,7 +365,7 @@ const hintNodes = t => String(t).split(" · ").flatMap((p, i) => { const seg = /
 function wordBox(w){ const ex = w[3] || [], hn = hintLeft(w[4], w[2]);
   const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1"}, spk(),
     h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, ...hintNodes(hn)) : null)));
-  head.append(h("button", {class: "wrep", type: "button", title: T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), T.repWord));
+  head.append(h("button", {class: "wrep", type: "button", title: T.repWord, "aria-label": T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), h("span", {class: "wl"}, T.repWord)));   // label in .wl: phones show the icon only (core design §55 e, = SpeakWorld v1.69.0 12-A)
   const cards = ex.map((e, n) => { const c = cline(e[0], e[1], e[2], "ex", [h("span", null, T.example), " " + (n + 1)], e[3]), k = c.querySelector(".lm .k");
     const parts = hlWord(e[0], w[0]); if (parts) k.replaceChildren(...parts);
     return c; });
@@ -540,7 +540,7 @@ function quizBody(b){
       w[0] ? h("div", {class: "qz-wd", "data-say": w[0]}, spk(), h("span", {class: "qk ko"}, w[0]), w[1] ? h("span", {class: "r"}, w[1]) : null, h("span", {class: "m"}, w[2] || "")) : null,
       ex ? h("div", {class: "qz-ex", "data-say": ex[0]}, h("span", {class: "qz-pill"}, T.example), h("span", {class: "ko qe"}, ...(hlWord(ex[0], w[0]) || [ex[0]])), h("span", {class: "qm"}, ex[2])) : null,
       quiz.review && ok ? rvKeep(q) : null,
-      h("button", {class: "btn primary qz-next", id: "qznext", type: "button", onclick: qzNext}, T.nextCard, h("kbd", {class: "kc"}, "Enter")));
+      h("button", {class: "btn primary qz-next", id: "qznext", type: "button", onclick: qzNext}, T.nextCard));   // no [Enter] badge on the button (= SpeakWorld v1.70.0); Enter still works
   }
   return [h("div", {class: "qz2" + (done ? " done" : "")}, qzHead(), h("div", {class: "qz-grid"}, card, opts), fb)];
 }
@@ -804,7 +804,11 @@ function fitWords(){ const fit = (k, m) => { k.style.fontSize = ""; let f = pars
     while (k.scrollWidth > k.clientWidth + 1 && f > m){ f -= 1; k.style.fontSize = f + "px"; } return f / f0; };
   document.querySelectorAll(".wcards").forEach(g => { const ks = [...g.querySelectorAll(".wcard .fr .k")]; ks.forEach(k => k.classList.remove("bfull"));
     const need = ks.some(k => fit(k, 0.8) < 0.82 || k.scrollWidth > k.clientWidth + 1);
-    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); }
+    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); backPad(); }
+/* card back starts below the ☆/speaker buttons (= SpeakWorld v1.70.2): .bk padding-top = button bottom − .bk top + 4px, after the fit above */
+function backPad(){ document.querySelectorAll(".wcard").forEach(c => { const f = c.querySelector(".star") || c.querySelector(".spk"), b = c.querySelector(".bk"); if (!f || !b) return; b.style.paddingTop = "";
+    const r = b.getBoundingClientRect(), k = b.offsetHeight ? r.height / b.offsetHeight : 1, bot = Math.max(...[...c.querySelectorAll(":scope>.star,:scope>.spk")].map(x => x.getBoundingClientRect().bottom)), d = (bot - r.top) / (k || 1);
+    if (d > 0) b.style.paddingTop = (d + 4).toFixed(1) + "px"; }); }
 addEventListener("resize", () => { if (S.mode === "cards"){ document.querySelectorAll(".wcard .k").forEach(k => k.style.fontSize = ""); fitWords(); } });
 /* last screen first, as PhasaLAO / PhasaKAO v2.99 (RYU 2026-11-28, v1.33): the clean screen is kept in localStorage ("jc-snap");
    index.html shows it at once on the next start, before app.js and the lesson data arrive, with a "Loading… (n s)" pill in the chosen language.
