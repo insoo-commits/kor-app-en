@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-04 v1.87.4";
+const VER = "2026-12-04 v1.88.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -154,7 +154,17 @@ ${fonts}
 <script>/* v1.34: colour set of the saved explanation language, before the CSS */(function(){try{var l=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang;if(/^(${Object.keys(PAL.HUES).join("|")})$/.test(l)){document.documentElement.setAttribute("data-c",l);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=${JSON.stringify(Object.fromEntries(Object.keys(PAL.HUES).map(l=>[l,PAL.main(l)])))}[l]}}catch(e){}})()</script>
 <script>/* v1.55.0 (RYU 2026-12-01): a refresh on the intro showed the lesson screen for a moment (restored copy "jc-snap"), until app.js put the intro
    over it. Same rule as intro.js: when the intro will open, the lesson screen stays hidden and the page is the intro's deep blue until then. */(function(){try{var s=sessionStorage.getItem("jc-intro");if(s==="open"||(location.hash.length<=1&&s!=="closed"))document.documentElement.classList.add("introwait")}catch(e){}})()</script>
-<script>(function(){var n=navigator,t=n.maxTouchPoints>0||"ontouchstart" in window;if((/iPad/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&t))||(t&&Math.min(screen.width,screen.height)>=700))document.documentElement.classList.add("tab")})()</script>
+<script>(function(){var n=navigator,t=n.maxTouchPoints>0||"ontouchstart" in window;if((/iPad/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&t))||(t&&Math.min(screen.width,screen.height)>=700))document.documentElement.classList.add("tab")})()</script><script>/* v1.88.0 (RYU 2026-12-04, as SpeakWorld v1.64.0): iPad: the page stands still and the body scrolls.
+  iPadOS 26 draws its own soft blur over the top edge (clock, window buttons) of a page that scrolls as a whole; the intro has no blur
+  because it scrolls inside its own box (#intro). window.scrollY / scrollTo / scrollBy and window "scroll" listeners are pointed at the body. */
+(function(){var n=navigator,de=document.documentElement;if(!(/iPad/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1)))return;
+de.classList.add("ipsc");var w=window,B=function(){return document.body},
+mv=function(f){return function(a,b){var e=B();if(!e)return;if(a&&typeof a==="object")e[f](a);else e[f]({left:+a||0,top:+b||0,behavior:"instant"})}};
+try{["scrollY","pageYOffset"].forEach(function(k){Object.defineProperty(w,k,{configurable:true,get:function(){var e=B();return e?e.scrollTop:0}})});
+["scrollX","pageXOffset"].forEach(function(k){Object.defineProperty(w,k,{configurable:true,get:function(){var e=B();return e?e.scrollLeft:0}})});
+w.scrollTo=w.scroll=mv("scrollTo");w.scrollBy=mv("scrollBy");
+w.addEventListener("scroll",function(e){if(e.target===B())w.dispatchEvent(new Event("scroll"))},true)}catch(e){}})()</script>
+<style>html.ipsc{height:100%;overflow:hidden}html.ipsc body{height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}html.ipsc.introon body{overflow:hidden}</style>
 <style>body{margin:0}
 ${css}</style></head>
 <body>
