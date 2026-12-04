@@ -171,3 +171,8 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 #app .band #bsel .bsel .bh-pick .bp-ic svg{width:14px;height:14px}
 #app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
 #app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
+
+/* v1.96.1 (RYU 2026-12-05): phone — Korean headword and each sentence's first (Korean) line 10% smaller, like SpeakWorld v1.73.1. Jey only. */
+@media (max-width:600px){
+html body #app#app#app#app #view .whb>.k{font-size:calc(var(--ts-hw) * .9 / var(--tzr))!important}
+html body #app#app#app#app #view .line .lm>.k,html body #app#app#app#app #view .pv .pt>.k{font-size:calc(var(--ts-sen) * .9 / var(--tzr))!important}}
