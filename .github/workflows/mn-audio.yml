@@ -22,10 +22,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tools
+        timeout-minutes: 10
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q edge-tts
+          pip install -q edge-tts imageio-ffmpeg
+          command -v ffmpeg || { mkdir -p "$HOME/bin" && ln -s "$(python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg" && echo "$HOME/bin" >> "$GITHUB_PATH"; }
       - name: Make Mongolian clips
+        timeout-minutes: 240
         run: |
           node build.js
           python3 tools/tts_gen.py --lang mn --jobs 6 || python3 tools/tts_gen.py --lang mn --jobs 3 || python3 tools/tts_gen.py --lang mn --jobs 2 || true
