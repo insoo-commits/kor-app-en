@@ -489,3 +489,12 @@ html.introon{overflow:hidden}
 #intro.D .hero.cut::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,42,84,.84) 36%,rgba(0,45,90,.35) 62%,rgba(0,45,90,.12) 100%),linear-gradient(180deg,rgba(0,25,55,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 60%,rgba(0,25,55,.6) 100%)}
 #intro.D .hero.cut .cta .btn.ghost{background:var(--tint);color:var(--blue);border:1px solid var(--ml);text-shadow:none}
 #intro.D .hero.cut .lcard,#intro.D .hero.cut .pass{box-shadow:0 14px 34px rgba(0,30,70,.16)}
+
+/* v1.87.2 (RYU 2026-12-04): on a narrow PC window (about 1100px) the start button ran out of its cell and over "How to use".
+   The two buttons share one row when they fit; otherwise Start takes its own full row under How to use. */
+#intro.D .hgrid>.copy>.cta{display:flex;flex-wrap:wrap;gap:12px}
+#intro.D .hgrid>.copy>.cta>.ghost{flex:1 0 auto}
+#intro.D .hgrid>.copy>.cta>.btn:not(.ghost){flex:999 1 auto}
+#intro.D .hgrid>.copy>.cta>.btn{white-space:normal;text-align:center;line-height:1.25}
+/* v1.87.2: a narrow PC window (under 1280px, either way round) has the language list in 1 column too, so a long name never wraps */
+@media (max-width:1279px){#intro.D .lcard .langs{grid-template-columns:minmax(0,1fr);gap:5px}#intro.D .lcard .lopt{min-height:40px;padding-block:3px}}
