@@ -1,4 +1,4 @@
-/* core design v1.52 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.53 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -987,7 +987,9 @@ html:root body #dock .dkbar>:is(.dkgo,.dkpa):hover{outline:3px solid color-mix(i
 #intro :is(.lrow,.lopt,.mt,.seg button,.opts button,.fz button,.rate button,.cnt button):not(.on):not([aria-checked="true"]):not([aria-pressed="true"]):not([aria-selected="true"]):not(:disabled):hover{background-color:color-mix(in srgb,var(--blue) 10%,var(--ms,#fff))!important;border-color:color-mix(in srgb,var(--blue) 50%,transparent)!important;transition:background-color .12s,border-color .12s}
 #intro :is(.seg,.opts,.fz,.rate,.cnt) button.on:hover,#intro :is(.lrow,.lopt).on:hover,#intro button.sw.on:hover{outline:2px solid color-mix(in srgb,var(--blue) 45%,transparent);outline-offset:2px}
 #intro .mt:not(.on):hover{box-shadow:0 0 0 2px color-mix(in srgb,var(--blue) 40%,transparent)!important}
-#intro :is(.btn.ghost,.lpill,.langpill,.vbtn,.hero .sbtn):hover{background-color:rgba(255,255,255,.3)!important;border-color:#fff!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--blue) 40%,rgba(255,255,255,.7))!important}
+#intro :is(.lpill,.langpill,.vbtn,.hero .sbtn):hover{background-color:rgba(255,255,255,.3)!important;border-color:#fff!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--blue) 40%,rgba(255,255,255,.7))!important}
+/* RYU 2026-12-04 ("설치 방법 마우스 올림 안 됨"): the how-to button sits on a light box in some apps and on a dark photo in others, so its hover follows its own text colour */
+#intro .btn.ghost:hover{background-color:color-mix(in srgb,currentColor 18%,transparent)!important;border-color:currentColor!important;box-shadow:0 0 0 2px color-mix(in srgb,currentColor 30%,transparent)!important}
 #intro .otabs button:not(.on):hover{background-color:color-mix(in srgb,currentColor 14%,transparent)!important;border-color:currentColor!important}
 #intro .otabs button.on:hover{box-shadow:0 0 0 2px color-mix(in srgb,currentColor 35%,transparent)}
 #intro .addr button:hover{filter:brightness(.92);outline:3px solid color-mix(in srgb,var(--blue) 35%,rgba(255,255,255,.5));outline-offset:1px}
