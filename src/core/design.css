@@ -1,4 +1,4 @@
-/* core design v1.58 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.63 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1191,3 +1191,55 @@ html body #app#app#app #view .wcard .bk>.p{font-size:calc(var(--ts-ui) / var(--t
 html body #app#app#app #view .wcard .bk>.m{font-size:calc(var(--ts-body) / var(--tzr))!important;font-weight:600!important;line-height:1.35!important;color:var(--ink)}
 html body #app#app#app #view .wcard .bk>.exk{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.5!important;margin-top:8px}
 html body #app#app#app #view .wcard .bk>.exm{font-size:calc(var(--ts-sm) / var(--tzn))!important;line-height:1.45!important;color:var(--muted)!important;margin-top:2px}
+/* §57 (RYU 2026-12-04, = SpeakWorld v1.70.3): header subtitle text bottom lines up with the app name's text bottom (PC / iPad; phone hides the subtitle).
+   app.js measures both and sets --hd-dy on .hdsub */
+html body #app#app#app header .eyebrow .hdsub{position:relative;top:var(--hd-dy,0px)}
+/* §58 (RYU 2026-12-04, = SpeakWorld v1.70.4 + owner report): mouse-over on every sentence row again. The dialogue one-card rows (§55 b fixed
+   row background), the word examples (§54 hairline rows, no ::before box) and the listening lines lost the old ::before hover (line 129).
+   Pair compare boxes (.pairs.pc .pv) and word heads keep their own §52 hover. Not while the row is playing. */
+@media (hover:hover) and (pointer:fine){html body #app#app#app #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;cursor:pointer}}
+@media (hover:hover) and (pointer:fine){html body #app#app#app #view .dlg.lis.lis .line.line:not(.playing):not(.now):hover{box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent),inset 0 0 0 1px var(--line)!important}}   /* listening lines keep their 1px ring */
+/* §59 (RYU 2026-12-04: "줄 간격이 SpeakWorld보다 커 보임"): line heights and sentence-row padding = SpeakWorld, by role.
+   Sizes are not changed here (the 2026-12-01 Korean sizes stay; a size patch to SpeakWorld's role sizes is waiting for RYU). */
+html body #app#app#app #view .whb>.k{line-height:1.5!important}
+html body #app#app#app #view .whb .ehs>:is(.p,.m){line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>.k{line-height:1.6!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt)>:is(.p,.m){line-height:1.45!important}
+html body #app#app#app #view .tip>p{line-height:1.45!important}
+html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:14px!important;padding-bottom:14px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view :is(.dlg.dc,.word .exs)>.line.cl{padding-top:12px!important;padding-bottom:12px!important}}
+/* §60 (RYU 2026-12-04, chose "mockup B"): sizes matched to SpeakWorld by ROLE. Reading / translation (--ts-body), notes and tips = SpeakWorld.
+   The Korean target headword / sentence / card word are ~15% under SpeakWorld's Lao sizes, because Hangul fills the em box
+   (headword 30 / 37.5 / 32, sentence 22 / 26.5 / 23, card word 23.8 / 35.7 / 24.75 rendered px on phone / iPad / PC). Line heights: §59. */
+#view,#band{--ts-body:18.5px;--ts-sen:22px;--ts-hw:30px}
+html.tab #view,html.tab #band{--ts-body:22.5px;--ts-sen:26.5px;--ts-hw:37.5px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){#view,#band{--ts-body:20px;--ts-sen:23px;--ts-hw:32px}}
+html body #app#app#app #view .tip>p{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app #view .wcard .fr>.k{font-size:23.8px!important;line-height:1.45!important;height:auto!important}
+html.tab body #app#app#app #view .wcard .fr>.k{font-size:35.7px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view .wcard .fr>.k{font-size:calc(24.75px / var(--tzr))!important}}
+html body #app#app#app #view .wcard .fr>.fp{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important}
+html body #app#app#app #view .wcard .fr>.hn{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.35!important}
+html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:keep-all;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
+/* §61 (RYU 2026-12-04: "수업 조작 줄의 높이와 묶음이 SpeakWorld와 조금 다름"): the lesson controls row = SpeakWorld's metrics, own colours.
+   Tabs pill 36 high (buttons 30, 3 padding, 2 gap, unselected 500); repeat + speed are two separate pills (no tinted group) 32 high with
+   SpeakWorld's solid ▾; play buttons 32 high with a 1px accent outline; keyboard 32 round; meaning-voice box 32 pill. CSS px (PC zoom 1.3 on top). */
+html{--ctl-fs:14px}html.tab{--ctl-fs:17px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--ctl-fs:11.54px}}
+html body #app#app#app #controls{padding:10px 14px!important;gap:8px!important}
+@media (max-width:599px){html body #app#app#app #controls{padding:10px!important;gap:8px 6px!important}}
+html body #app#app#app #controls>.seg{padding:3px!important;gap:2px!important;height:36px!important;box-sizing:border-box!important;align-items:center!important}
+html body #app#app#app #controls>.seg>button{height:30px!important;min-height:0!important;padding:0 10px!important;border:0!important;box-sizing:border-box!important}
+html.tab body #app#app#app #controls>.seg>button{padding:0 9px!important}
+html body #app#app#app #controls>.seg>button :is(.ll,.sl){font-size:var(--ctl-fs)!important;line-height:1!important}
+html body #app#app#app #controls>.seg>button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]),html body #app#app#app #controls>.seg>button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]) :is(.ll,.sl){font-weight:500!important}
+html body #app#app#app #controls .opts{background:none!important;padding:0!important;gap:6px!important;height:auto!important;box-shadow:none!important}
+@media (max-width:899px){html body #app#app#app #controls .opts{gap:4px!important}}
+html body #app#app#app #controls .opts .ctl{height:auto!important;background:none!important}
+html body #app#app#app #controls :is(#repSel,#rateSel){-webkit-appearance:none!important;appearance:none!important;height:32px!important;min-height:0!important;box-sizing:border-box!important;padding-right:24px!important;border:1px solid var(--line)!important;border-radius:999px!important;background-color:var(--sheet)!important;font-size:13px!important;font-weight:600!important;line-height:30px!important;
+ background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%)!important;background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%!important;background-size:5px 5px,5px 5px!important;background-repeat:no-repeat!important}
+html body #app#app#app #controls #rateSel{padding-left:11px!important}
+@media (max-width:599px){html body #app#app#app #controls #rateSel{padding-left:9px!important}}
+html body #app#app#app #controls #ctlrep>.tbtn{height:32px!important;min-height:0!important;padding:0 11px!important;gap:5px!important;border:1px solid var(--accent)!important;border-radius:999px!important;font-size:var(--ctl-fs)!important;font-weight:600!important;box-sizing:border-box!important}
+html body #app#app#app #controls .kbbtn{width:32px!important;height:32px!important;min-height:0!important;padding:0!important;border:1px solid var(--line)!important;border-radius:50%!important;box-sizing:border-box!important;justify-content:center!important}
+html body #app#app#app #controls #loLbl{height:32px!important;min-height:0!important;padding:0 9px!important;border:1px solid var(--line)!important;border-radius:999px!important;font-size:var(--ctl-fs)!important;font-weight:400!important;box-sizing:border-box!important;align-items:center!important}
