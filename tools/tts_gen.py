@@ -87,6 +87,7 @@ async def main():
     todo = [c for c in todo if c["lang"] != "lo" or re.search("[\u0E80-\u0EFF]", c["text"])]
     todo = [c for c in todo if c["lang"] != "zh" or re.search("[\u4e00-\u9fff]", c["text"])]
     todo = [c for c in todo if c["lang"] != "bn" or re.search("[\u0980-\u09FF]", c["text"])]
+    todo = [c for c in todo if c["lang"] != "mn" or re.search("[\u0400-\u04FF]", c["text"])]   # Mongolian is Cyrillic: skip English fallback
     # Uzbek is Latin script too: skip text that is the same as an English clip (English fallback)
     en_txt = {c["text"] for c in clips if c["lang"] == "en"}
     todo = [c for c in todo if c["lang"] != "uz" or c["text"] not in en_txt]
