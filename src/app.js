@@ -804,7 +804,11 @@ function fitWords(){ const fit = (k, m) => { k.style.fontSize = ""; let f = pars
     while (k.scrollWidth > k.clientWidth + 1 && f > m){ f -= 1; k.style.fontSize = f + "px"; } return f / f0; };
   document.querySelectorAll(".wcards").forEach(g => { const ks = [...g.querySelectorAll(".wcard .fr .k")]; ks.forEach(k => k.classList.remove("bfull"));
     const need = ks.some(k => fit(k, 0.8) < 0.82 || k.scrollWidth > k.clientWidth + 1);
-    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); }
+    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); backPad(); }
+/* card back starts below the ☆/speaker buttons (= SpeakWorld v1.70.2): .bk padding-top = button bottom − .bk top + 4px, after the fit above */
+function backPad(){ document.querySelectorAll(".wcard").forEach(c => { const f = c.querySelector(".star") || c.querySelector(".spk"), b = c.querySelector(".bk"); if (!f || !b) return; b.style.paddingTop = "";
+    const r = b.getBoundingClientRect(), k = b.offsetHeight ? r.height / b.offsetHeight : 1, bot = Math.max(...[...c.querySelectorAll(":scope>.star,:scope>.spk")].map(x => x.getBoundingClientRect().bottom)), d = (bot - r.top) / (k || 1);
+    if (d > 0) b.style.paddingTop = (d + 4).toFixed(1) + "px"; }); }
 addEventListener("resize", () => { if (S.mode === "cards"){ document.querySelectorAll(".wcard .k").forEach(k => k.style.fontSize = ""); fitWords(); } });
 /* last screen first, as PhasaLAO / PhasaKAO v2.99 (RYU 2026-11-28, v1.33): the clean screen is kept in localStorage ("jc-snap");
    index.html shows it at once on the next start, before app.js and the lesson data arrive, with a "Loading… (n s)" pill in the chosen language.
