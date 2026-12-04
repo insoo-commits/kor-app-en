@@ -1194,6 +1194,8 @@ html body #app#app#app #view .wcard .bk>.exm{font-size:calc(var(--ts-sm) / var(-
 /* §57 (RYU 2026-12-04, = SpeakWorld v1.70.3): header subtitle text bottom lines up with the app name's text bottom (PC / iPad; phone hides the subtitle).
    app.js measures both and sets --hd-dy on .hdsub */
 html body #app#app#app header .eyebrow .hdsub{position:relative;top:var(--hd-dy,0px)}
-/* §58 (RYU 2026-12-04, = SpeakWorld v1.70.4): mouse-over on the dialogue one-card rows (§55 b gave them a fixed row background, which hid
-   the hover). Pair compare boxes (.pairs.pc .pv) keep their own hover. Not while the row is playing. */
-@media (hover:hover) and (pointer:fine){html body #app#app#app #view .dlg.dc .line.cl:not(.playing):not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;cursor:pointer}}
+/* §58 (RYU 2026-12-04, = SpeakWorld v1.70.4 + owner report): mouse-over on every sentence row again. The dialogue one-card rows (§55 b fixed
+   row background), the word examples (§54 hairline rows, no ::before box) and the listening lines lost the old ::before hover (line 129).
+   Pair compare boxes (.pairs.pc .pv) and word heads keep their own §52 hover. Not while the row is playing. */
+@media (hover:hover) and (pointer:fine){html body #app#app#app #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;cursor:pointer}}
+@media (hover:hover) and (pointer:fine){html body #app#app#app #view .dlg.lis.lis .line.line:not(.playing):not(.now):hover{box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent),inset 0 0 0 1px var(--line)!important}}   /* listening lines keep their 1px ring */
