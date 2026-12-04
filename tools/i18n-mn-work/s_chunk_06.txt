@@ -1,0 +1,1000 @@
+6000	last class	지난 시간
+6001	Professor Ahn, sorry, could you explain that once more?	안세길 교수님, 죄송하지만 다시 한번 설명해 주시겠어요?
+6002	Sure, I'll say it again slowly.	네, 천천히 다시 말할게요.
+6003	Thank you. May I record it?	감사합니다. 녹음해도 될까요?
+6004	to record	녹음하다
+6005	Yes, but use it only for studying.	네, 공부할 때만 쓰세요.
+6006	preparing before class	
+6007	reviewing after class	
+6008	That's all for today.	
+6009	Jeonju University posts course materials and assignments on the Cyber Campus (cyber.jj.ac.kr). These are words for course materials and online lectures.	전주대학교는 사이버캠퍼스(cyber.jj.ac.kr)에 강의 자료와 과제를 올립니다. 수업 자료와 온라인 강의에 쓰는 말입니다.
+6010	Prepare the textbook and lecture materials in advance, and check the Cyber Campus often.	교재와 강의 자료를 미리 준비하고, 사이버캠퍼스를 자주 확인합니다.
+6011	Check the lecture materials, notices and assignment deadlines on the Cyber Campus every week. See the school guide for how to log in.	사이버캠퍼스에서 강의 자료, 공지, 과제 마감을 매주 확인합니다. 로그인 방법은 학교 안내를 봅니다.
+6012	If Korean class is hard, reading the materials before class makes it much easier to follow.	한국어 수업이 어려우면 수업 전에 자료를 미리 읽어 두면 훨씬 잘 들립니다.
+6013	I bought the textbook.	교재를 샀어요.
+6014	The textbook is in English.	교재는 영어책이에요.
+6015	I got a used textbook from an older student.	선배한테서 중고 교재를 받았어요.
+6016	used	중고
+6017	lecture materials, slides	강의 자료
+6018	Download the lecture materials.	강의 자료를 내려받으세요.
+6019	The lecture materials have been posted.	강의 자료가 올라왔어요.
+6020	Read the lecture materials before coming to class.	강의 자료를 미리 읽고 오세요.
+6021	Cyber Campus (JJU online learning system)	사이버캠퍼스
+6022	I logged in to the Cyber Campus.	사이버캠퍼스에 로그인했어요.
+6023	Upload your assignment to the Cyber Campus.	과제는 사이버캠퍼스에 올리세요.
+6024	You can also access the Cyber Campus on your phone.	사이버캠퍼스는 휴대폰으로도 들어갈 수 있어요.
+6025	note-taking, notes	필기
+6026	I took notes carefully.	필기를 열심히 했어요.
+6027	I borrowed a friend's notes.	친구 필기를 빌렸어요.
+6028	Even in English classes, I take notes in whatever language is easy for me.	영어 수업이라도 필기는 편한 말로 해요.
+6029	online lecture	온라인 강의
+6030	This course is an online lecture.	이 과목은 온라인 강의예요.
+6031	You can watch online lectures again.	온라인 강의는 다시 볼 수 있어요.
+6032	You have to watch online lectures to the end for attendance to count.	온라인 강의도 끝까지 들어야 출석이 돼요.
+6033	to the end	끝까지
+6034	I watch with subtitles on.	자막을 켜고 들어요.
+6035	It's nice that there are English subtitles.	영어 자막이 있어서 좋아요.
+6036	Without subtitles, it's hard to understand.	자막이 없으면 이해하기 어려워요.
+6037	I downloaded the file.	파일을 내려받았어요.
+6038	file	파일
+6039	You download the materials from the Cyber Campus.	자료는 사이버캠퍼스에서 내려받아요.
+6040	The Wi-Fi is slow, so downloading takes a long time.	와이파이가 느려서 내려받는 데 오래 걸려요.
+6041	to be slow	느리다
+6042	Minha, could you lend me your notes from today?	민하 씨, 오늘 필기 좀 빌려줄 수 있어요?
+6043	notes	필기
+6044	Sure, I'll take a photo and send it.	네, 사진 찍어서 보내 줄게요.
+6045	Thanks. Have the lecture materials been posted too?	고마워요. 강의 자료도 올라왔어요?
+6046	lecture materials	강의 자료
+6047	Yes, they're on the Cyber Campus.	네, 사이버캠퍼스에 있어요.
+6048	in-person class	
+6049	These are expressions for asking questions and giving opinions in class.	
+6050	Start a question with "질문이 있습니다" and an opinion with "제 생각에는".	질문은 "질문이 있습니다", 의견은 "제 생각에는"으로 시작합니다.
+6051	Use the formal "-습니다" style when giving opinions in class. In English-taught classes you speak English, but practise these expressions in Korean class.	수업에서 의견을 말할 때는 "-습니다" 높임말을 씁니다. 영어 수업에서는 영어로 말하지만, 한국어 수업에서는 이 표현을 연습합니다.
+6052	It's fine to ask questions during class at Korean universities. Raise your hand, or ask after class.	한국 대학교에서도 수업 중에 질문해도 괜찮습니다. 모르면 손을 들고 묻거나 수업이 끝난 뒤에 묻습니다.
+6053	I have a question. What does this word mean?	질문이 있습니다. 이 단어가 무슨 뜻입니까?
+6054	Thank you for the presentation. I have a question.	발표 잘 들었습니다. 질문이 있습니다.
+6055	in my opinion	제 생각에는
+6056	In my opinion, this method is good.	제 생각에는 이 방법이 좋습니다.
+6057	method	방법
+6058	I think it's a little different.	제 생각에는 조금 다릅니다.
+6059	In my opinion, Greece and Korea have a lot in common in family culture.	제 생각에는 그리스와 한국은 가족 문화가 비슷한 점이 많습니다.
+6060	to be similar	비슷하다
+6061	I agree, I think so too	저도 같은 생각입니다
+6062	I think so too.	저도 같은 생각입니다.
+6063	I agree with Ahmad's opinion.	아흐마드 씨 의견에 저도 같은 생각입니다.
+6064	opinion	의견
+6065	I agree. But to add one more thing…	저도 같은 생각입니다. 그런데 하나 더 말씀드리면…
+6066	to say (honorific)	말씀드리다
+6067	for example	예를 들면
+6068	For example, there is the Dashain festival in Nepal.	예를 들면 네팔의 다사인 축제가 있습니다.
+6069	Please explain with an example.	예를 들어 설명해 주세요.
+6070	For example, regional foods like Jeonju bibimbap are famous.	예를 들면 전주 비빔밥처럼 지역 음식이 유명해요.
+6071	to be famous	유명하다
+6072	I'm not sure, I don't really know	잘 모르겠습니다
+6073	Sorry, I'm not sure.	죄송하지만 잘 모르겠습니다.
+6074	I'm not sure about that part.	그 부분은 잘 모르겠습니다.
+6075	I'm not sure. I'll look it up by next class.	잘 모르겠습니다. 다음 시간까지 찾아보겠습니다.
+6076	next class	다음 시간
+6077	to look up	찾아보다
+6078	Everyone, what do you think about this issue?	여러분, 이 문제에 대해서 어떻게 생각해요?
+6079	issue	문제
+6080	In my opinion, both countries think family is important.	제 생각에는 두 나라 모두 가족을 중요하게 생각합니다.
+6081	I agree. Holidays are an example.	저도 같은 생각입니다. 예를 들면 명절이 그렇습니다.
+6082	Yes, in Greece too the whole family gets together at Easter.	네, 그리스도 부활절에 가족이 다 모입니다.
+6083	Easter	부활절
+6084	agreement	
+6085	disagreement	
+6086	Major classes in Jeonju University's English track (Hotel Management, Business Administration) are taught in English. Still, you meet many Korean words in and around class.	전주대학교 영어 트랙(호텔경영학과, 경영학과) 전공 수업은 영어로 합니다. 그래도 수업 안팎에서 한국어 낱말을 많이 만납니다.
+6087	English-track classes are in English, but learn school words like syllabus, attendance and assignment in Korean too.	영어 트랙 수업은 영어로 하지만, 강의계획서, 출석, 과제 같은 학교 낱말은 한국어로도 알아 둡니다.
+6088	English-track classes have the same rules on attendance, assignments and exams as other classes. Read the syllabus in the first week.	영어 트랙 수업도 출석, 과제, 시험 규칙은 다른 수업과 같습니다. 강의계획서를 첫 주에 꼭 읽습니다.
+6089	Even if classes are in English, you need Korean for office notices and chatting with friends. Learn school words in Korean too.	영어로 수업을 들어도 행정 공지나 친구와의 대화에서는 한국어가 필요합니다. 학교 낱말은 한국어로도 알아 둡니다.
+6090	I'm an English-track student.	저는 영어 트랙 학생이에요.
+6091	There are students from many countries in the English track.	영어 트랙에는 여러 나라 학생이 있어요.
+6092	Because I'm in the English track, I take my major classes in English.	영어 트랙이라서 전공 수업은 영어로 들어요.
+6093	English-taught lecture	영어 강의
+6094	Introduction to Hotel Management is taught in English.	호텔경영론은 영어 강의예요.
+6095	Introduction to Hotel Management	호텔경영론
+6096	Korean students also take English-taught lectures.	영어 강의에 한국 학생도 들어요.
+6097	Korean student	한국 학생
+6098	Professor Todd's class is taught in English, so we ask questions in English too.	토드 교수님 수업은 영어 강의라서 질문도 영어로 해요.
+6099	syllabus	강의계획서
+6100	I read the syllabus.	강의계획서를 읽었어요.
+6101	The exam dates are in the syllabus.	강의계획서에 시험 날짜가 있어요.
+6102	Be sure to check the syllabus before registering.	수강 신청 전에 강의계획서를 꼭 확인하세요.
+6103	professor in charge (of a course)	담당 교수
+6104	Who is the professor for this course?	이 과목 담당 교수님이 누구예요?
+6105	The professor for the marketing class is Professor Hwang Insu of Business Administration.	마케팅 수업 담당 교수님은 경영학과 황인수 교수님이에요.
+6106	marketing	마케팅
+6107	For attendance issues, email the professor in charge.	출석 문제는 담당 교수님께 이메일을 보내세요.
+6108	class participation	수업 참여
+6109	Class participation counts toward the grade.	수업 참여가 성적에 들어가요.
+6110	I prepared questions to participate in class.	수업 참여를 위해서 질문을 준비했어요.
+6111	The participation score is ten percent.	수업 참여 점수가 십 퍼센트예요.
+6112	discussion, debate	토론
+6113	We had a discussion in class today.	오늘 수업에서 토론을 했어요.
+6114	What's the discussion topic?	토론 주제가 뭐예요?
+6115	In a discussion, you also need to listen well to others' opinions.	토론할 때는 다른 사람 의견도 잘 들어야 해요.
+6116	internship	인턴십
+6117	There is an internship.	인턴십이 있어요.
+6118	there is	있다
+6119	Hotel Management students do internships at hotels.	호텔경영학과는 호텔에서 인턴십을 해요.
+6120	To do an internship, you should also be able to speak some Korean.	인턴십을 하려면 한국어도 조금 할 수 있어야 해요.
+6121	quiz	쪽지 시험
+6122	There's a quiz tomorrow.	내일 쪽지 시험이 있어요.
+6123	The quiz is ten minutes long.	쪽지 시험은 십 분이에요.
+6124	We take the quiz on the Cyber Campus.	쪽지 시험은 사이버캠퍼스에서 봐요.
+6125	How are your English-track classes?	영어 트랙 수업은 어때요?
+6126	They're fun. There are lots of discussions, so I have to talk a lot.	재미있어요. 토론이 많아서 말을 많이 해야 해요.
+6127	I'm planning to take one English-taught lecture next semester too.	저도 다음 학기에 영어 강의를 하나 들으려고요.
+6128	Great! I recommend Professor Hwang's marketing class.	좋아요! 황인수 교수님 마케팅 수업을 추천해요.
+6129	I heard Professor Capio's class is good too. I'll look at the syllabus first.	카피오 교수님 수업도 좋대요. 강의계획서부터 볼게요.
+6130	English-taught class	
+6131	Korean-taught class	
+6132	Words for what English-track students must take to graduate, based on Jeonju University's course handbook.	
+6133	The English track (English, Business, Hotel Management, Tourism Management and Art Therapy) and the School of International Studies need 110 credits to graduate, and at least half of them are courses taught in English.	영어 트랙(영어영문, 경영, 호텔경영, 관광경영, 예술심리치료학과)과 국제학부는 졸업 학점이 110학점이고, 졸업 학점의 50% 이상을 영어로 
+6134	Korean courses: from the 2025 intake (International Studies from 2026) 4 courses, 12 credits; earlier intakes 2 courses, 6 credits. Check the rules for your own year at your department office.	한국어 과목은 2025학번부터(국제학부는 2026학번부터) 4과목 12학점, 그 전 학번은 2과목 6학점을 이수합니다. 내 학번의 기준은 학과 
+6135	General education courses are limited to 50 credits in total, and internships to 28 credits during your studies.	교양 과목은 모두 합쳐 50학점까지만 들을 수 있고, 현장 실습은 재학 중 28학점까지 받을 수 있습니다.
+6136	credits needed to graduate	졸업 학점
+6137	You need 110 credits to graduate.	졸업 학점은 백십 학점이에요.
+6138	I've earned all the credits I need to graduate.	졸업 학점을 다 채웠어요.
+6139	If you're short of credits, you have to attend one more semester.	졸업 학점이 모자라면 한 학기 더 다녀야 해요.
+6140	to complete (a course)	이수하다
+6141	I have to complete four Korean courses.	한국어 과목을 네 개 이수해야 해요.
+6142	four (things)	네 개
+6143	I completed this course last semester.	이 과목은 지난 학기에 이수했어요.
+6144	last semester	지난 학기
+6145	You can graduate only after completing all required courses.	필수 과목을 모두 이수해야 졸업할 수 있어요.
+6146	required	필수
+6147	required major course	전공 필수
+6148	This is a required major course.	이 과목은 전공 필수예요.
+6149	You must take the required major courses.	전공 필수는 꼭 들어야 해요.
+6150	I choose my major electives myself.	전공 선택 과목은 내가 골라서 들어요.
+6151	major elective	전공 선택
+6152	career guidance seminar	진로지도세미나
+6153	I signed up for the career guidance seminar this semester too.	이번 학기에도 진로지도세미나를 신청했어요.
+6154	English-track students must take 6 credits of career guidance seminar.	영어 트랙 학생은 진로지도세미나를 육 학점 들어야 해요.
+6155	I heard about getting a job in the career seminar.	진로지도세미나에서 취업 이야기를 들었어요.
+6156	talk	이야기
+6157	online (distance) class	원격 수업
+6158	This course is an online class.	이 과목은 원격 수업이에요.
+6159	You can take up to 6 credits of online classes a semester.	원격 수업은 한 학기에 육 학점까지 들을 수 있어요.
+6160	For online classes too, you must watch the lectures by the set date.	원격 수업도 정해진 날까지 강의를 들어야 해요.
+6161	internship (field training)	현장 실습
+6162	I did an internship during the vacation.	방학에 현장 실습을 했어요.
+6163	You can get credits for an internship too.	현장 실습도 학점을 받을 수 있어요.
+6164	I want to do a semester-long internship at a hotel.	호텔에서 한 학기 동안 현장 실습을 하고 싶어요.
+6165	for (a period)	동안
+6166	Excuse me, how many credits do I need to graduate?	조교님, 졸업하려면 몇 학점이 필요해요?
+6167	department assistant	조교
+6168	For the English track it's 110 credits.	영어 트랙은 백십 학점이에요.
+6169	Do I have to take Korean classes too?	한국어 수업도 꼭 들어야 해요?
+6170	Yes, you must complete four Korean courses. You also need 6 credits of career guidance seminar.	네, 한국어 과목을 네 개 이수해야 해요. 진로지도세미나도 육 학점 들어야 하고요.
+6171	Do online classes count toward graduation credits?	원격 수업도 졸업 학점에 들어가요?
+6172	online class	원격 수업
+6173	to go into	들어가다
+6174	Yes, but you can take only up to 6 credits a semester.	네, 그런데 한 학기에 육 학점까지만 들을 수 있어요.
+6175	only up to	-까지만
+6176	These words are about writing assignments (reports) and submitting them on the Cyber Campus.	
+6177	Submit assignments before the due date, list your references, and don't plagiarize.	과제는 마감일 전에 제출하고, 참고 문헌을 밝혀 표절하지 않습니다.
+6178	When you use someone else's words, put them in quotation marks and say where they came from. Otherwise it's plagiarism.	남의 글을 쓸 때는 따옴표를 하고 어디에서 가져왔는지 적습니다. 그렇지 않으면 표절입니다.
+6179	Whether you may use AI or translation tools differs by course. Check the syllabus and the professor's instructions.	인공지능(AI)이나 번역기를 써도 되는지는 과목마다 다릅니다. 강의계획서와 교수님 안내를 확인합니다.
+6180	There are a lot of assignments.	과제가 많아요.
+6181	I finished the assignment.	과제를 다 했어요.
+6182	This week's assignment is an essay about Korean culture.	이번 주 과제는 한국 문화에 대한 에세이예요.
+6183	essay	에세이
+6184	report, paper	리포트
+6185	I have to write a report.	리포트를 써야 해요.
+6186	The report is five pages.	리포트는 다섯 쪽이에요.
+6187	You may write the report in English.	리포트는 영어로 써도 돼요.
+6188	I submitted the assignment.	과제를 제출했어요.
+6189	When is the submission deadline?	제출 기한이 언제예요?
+6190	deadline, time limit	기한
+6191	Submit your assignment on the Cyber Campus.	과제는 사이버캠퍼스에 제출하세요.
+6192	due date	마감일
+6193	The due date is tomorrow.	마감일이 내일이에요.
+6194	Keep to the due date.	마감일을 지키세요.
+6195	to keep, follow	지키다
+6196	Points are taken off after the due date.	마감일이 지나면 점수가 깎여요.
+6197	to be cut	깎이다
+6198	references, bibliography	참고 문헌
+6199	Be sure to include references.	참고 문헌을 꼭 쓰세요.
+6200	References go at the very end.	참고 문헌은 맨 뒤에 써요.
+6201	very end	맨 뒤
+6202	Internet sources must also be in the references.	인터넷 자료도 참고 문헌에 넣어야 해요.
+6203	plagiarism	표절
+6204	You must not plagiarize.	표절하면 안 돼요.
+6205	to plagiarize	표절하다
+6206	Plagiarism is a serious problem.	표절은 큰 문제예요.
+6207	Submitting text written by AI as it is can also be a problem.	인공지능이 쓴 글을 그대로 내도 문제가 될 수 있어요.
+6208	AI	인공지능
+6209	Professor Shim, when is the report due?	심영국 교수님, 리포트 마감일이 언제입니까?
+6210	Submit it on the Cyber Campus by next Friday.	다음 주 금요일까지 사이버캠퍼스에 제출하세요.
+6211	Do we need to include references?	참고 문헌도 써야 합니까?
+6212	references	참고 문헌
+6213	Yes, definitely. I also check for plagiarism.	네, 꼭 쓰세요. 표절 검사도 해요.
+6214	before the deadline	
+6215	after the deadline	
+6216	These are words for group assignments (team projects) where several students work together.	
+6217	In group projects, divide the roles, match schedules and keep in touch.	조별 과제는 역할을 나누고, 일정을 맞추고, 연락을 잘 해야 합니다.
+6218	"단톡방" is short for "단체 카톡방", a group chat on KakaoTalk, the messenger app widely used in Korea.	"단톡방"은 "단체 카톡방"을 줄인 말로, 한국에서 많이 쓰는 메신저의 단체 대화방입니다.
+6219	If you don't reply during a group project, it's hard for the others. If you can't do something, say so early.	조별 과제에서 연락이 없으면 다른 조원이 힘들어집니다. 못 하는 일이 있으면 미리 말합니다.
+6220	group, team	조
+6221	Our group has four people.	우리 조는 네 명이에요.
+6222	I ended up in the same group as Minha.	민하 씨와 같은 조가 됐어요.
+6223	The professor made the groups for us.	교수님이 조를 짜 주셨어요.
+6224	to organize	짜다
+6225	group leader	조장
+6226	Aisha is the group leader.	아이샤 씨가 조장이에요.
+6227	(polite title)	씨
+6228	The group leader divided the roles.	조장이 역할을 나눴어요.
+6229	role	역할
+6230	Please send the materials to the group leader.	조장한테 자료를 보내 주세요.
+6231	role, part	역할
+6232	Let's divide the roles.	역할을 나눠요.
+6233	My role is finding materials.	제 역할은 자료 찾기예요.
+6234	Everyone has to do their part to the end.	각자 역할을 끝까지 해야 해요.
+6235	We have a group meeting.	조 회의를 해요.
+6236	We have the meeting in an empty classroom.	회의는 빈 강의실에서 해요.
+6237	We're meeting online this evening.	오늘 저녁에 온라인으로 회의해요.
+6238	I made a group chat for our team.	조 단톡방을 만들었어요.
+6239	I posted the materials in the group chat.	단톡방에 자료를 올렸어요.
+6240	to post	올리다
+6241	Please reply quickly to messages in the group chat.	단톡방 메시지에 빨리 답해 주세요.
+6242	to reply	답하다
+6243	Let's match our schedules.	일정을 맞춰요.
+6244	to match	맞추다
+6245	How is your schedule next week?	다음 주 일정이 어때요?
+6246	Because of my part-time job schedule, I'm only free in the evening.	아르바이트 일정 때문에 저녁에만 시간이 돼요.
+6247	Let's divide the roles at today's group meeting.	오늘 조 회의에서 역할을 나눠요.
+6248	I'll find the materials.	저는 자료를 찾을게요.
+6249	I'll make the presentation slides.	저는 발표 자료를 만들게요.
+6250	presentation slides	발표 자료
+6251	Great. Please post them in the group chat by Friday.	좋아요. 금요일까지 단톡방에 올려 주세요.
+6252	These are expressions for the beginning, middle and end of a presentation, for when you present in Korean in Korean class.	수업에서 발표할 때 처음, 중간, 끝에 쓰는 표현입니다. 한국어 수업에서 한국어로 발표할 때 씁니다.
+6253	Presentations are much easier if you start and finish with set expressions.	발표는 정해진 표현으로 시작하고 끝내면 훨씬 쉽습니다.
+6254	Give presentations in the formal "-습니다" style, in the order: opening, topic, content, closing.	발표는 "-습니다" 높임말로 합니다. 처음 - 주제 - 내용 - 마무리 순서로 말합니다.
+6255	Keep the text on your slides (PPT) short, and practise what you'll say separately.	발표 자료(PPT)에는 글을 짧게 쓰고, 말할 내용은 따로 연습합니다.
+6256	I will now begin my presentation	지금부터 발표를 시작하겠습니다
+6257	Hello. I will now begin my presentation.	안녕하십니까? 지금부터 발표를 시작하겠습니다.
+6258	We're Group 3. We will now begin our presentation.	3조입니다. 지금부터 발표를 시작하겠습니다.
+6259	It's time, so I will now begin the presentation.	시간이 되었으니 지금부터 발표를 시작하겠습니다.
+6260	the topic of today's presentation is	오늘 발표할 주제는
+6261	The topic of today's presentation is food in Singapore.	오늘 발표할 주제는 싱가포르의 음식입니다.
+6262	Today's topic is holidays in Korea and Uzbekistan.	오늘 발표할 주제는 한국과 우즈베키스탄의 명절입니다.
+6263	Today's topic is tourism in Jeonju Hanok Village.	오늘 발표할 주제는 전주 한옥마을 관광입니다.
+6264	tourism	관광
+6265	please look at the screen	화면을 봐 주십시오
+6266	Please look at this screen.	이 화면을 봐 주십시오.
+6267	Please look at the next slide.	다음 화면을 봐 주십시오.
+6268	Please look at this table. The numbers have gone up a lot.	이 표를 봐 주십시오. 숫자가 많이 늘었습니다.
+6269	this concludes my presentation	이상으로 발표를 마치겠습니다
+6270	This concludes my presentation. Thank you.	이상으로 발표를 마치겠습니다. 감사합니다.
+6271	Time is up, so I will end my presentation here.	시간이 다 되어 이상으로 발표를 마치겠습니다.
+6272	This concludes Group 3's presentation.	이상으로 3조 발표를 마치겠습니다.
+6273	if you have any questions, please ask	질문 있으시면 해 주십시오
+6274	If you have any questions, please ask.	질문 있으시면 해 주십시오.
+6275	The presentation is over. If you have questions, please ask.	발표가 끝났습니다. 질문 있으시면 해 주십시오.
+6276	If you're curious about anything or have questions, please ask.	궁금한 점이나 질문 있으시면 해 주십시오.
+6277	to be curious	궁금하다
+6278	I will now begin my presentation. Today's topic is Thanksgiving in the US.	지금부터 발표를 시작하겠습니다. 오늘 발표할 주제는 미국의 추수감사절입니다.
+6279	Thanksgiving	추수감사절
+6280	Please look at this screen. Families gather and eat turkey.	이 화면을 봐 주십시오. 가족이 모여서 칠면조를 먹습니다.
+6281	turkey	칠면조
+6282	This concludes my presentation. If you have questions, please ask.	이상으로 발표를 마치겠습니다. 질문 있으시면 해 주십시오.
+6283	It seems similar to Chuseok in Korea. When is it?	한국의 추석과 비슷한 것 같습니다. 언제 합니까?
+6284	Chuseok	추석
+6285	It's the fourth Thursday of November.	십일월 넷째 목요일입니다.
+6286	fourth	넷째
+6287	presenter	
+6288	audience	
+6289	This concludes my presentation.	
+6290	Please look at the screen.	
+6291	These are words for university exams and the exam period.	
+6292	Check the exam coverage and prepare in advance. Never cheat.	시험 범위를 확인하고 미리 준비합니다. 부정행위는 절대 하지 않습니다.
+6293	During exam period the library reading rooms are very crowded. Find a seat early.	시험 기간에는 도서관 열람실이 아주 붐빕니다. 자리는 일찍 찾아야 합니다.
+6294	Cheating during an exam can mean an F in the course and disciplinary action.	시험 중 부정행위(커닝)를 하면 그 과목은 F이고 징계를 받을 수 있습니다.
+6295	Midterms are next week.	다음 주가 중간고사예요.
+6296	My midterm went well.	중간고사를 잘 봤어요.
+6297	Midterms are usually in week eight.	중간고사는 보통 팔 주차에 봐요.
+6298	week (number)	주차
+6299	Finals are over.	기말고사가 끝났어요.
+6300	The final exam covers a lot.	기말고사 범위가 넓어요.
+6301	range	범위
+6302	When finals are over, it's vacation.	기말고사가 끝나면 방학이에요.
+6303	exam coverage (what's on the exam)	시험 범위
+6304	How far does the exam cover?	시험 범위가 어디까지예요?
+6305	up to where	어디까지
+6306	The exam covers chapters one to seven.	시험 범위는 일 장부터 칠 장까지예요.
+6307	chapter	장
+6308	The professor posted the exam coverage on the Cyber Campus.	교수님이 사이버캠퍼스에 시험 범위를 올려 주셨어요.
+6309	essay-type (question)	서술형
+6310	Essay questions are hard.	서술형 문제가 어려워요.
+6311	It's an English-taught lecture, so we write essay answers in English.	영어 강의라서 서술형도 영어로 써요.
+6312	This exam has only essay questions, no multiple choice.	이번 시험은 객관식 없이 서술형만 나와요.
+6313	multiple choice	객관식
+6314	The multiple-choice part was easy.	객관식은 쉬웠어요.
+6315	There are twenty multiple-choice questions.	객관식 문제가 스무 개예요.
+6316	(counter for items)	개
+6317	For multiple choice, you choose one of four.	객관식은 네 개 중에서 하나를 골라요.
+6318	among	중에서
+6319	cramming	벼락치기
+6320	I crammed yesterday.	어제 벼락치기를 했어요.
+6321	Cramming isn't very effective.	벼락치기는 효과가 적어요.
+6322	effect	효과
+6323	to be little	적다
+6324	Instead of cramming, study a little every day.	벼락치기 말고 매일 조금씩 공부하세요.
+6325	cheating	부정행위
+6326	You must not cheat.	부정행위를 하면 안 돼요.
+6327	Looking at your phone during the exam is cheating.	시험 중에 휴대폰을 보면 부정행위예요.
+6328	If you cheat, you can get an F in that course.	부정행위를 하면 그 과목은 F를 받을 수 있어요.
+6329	How's your final exam prep going?	기말고사 준비 잘 돼요?
+6330	I'm worried about the Korean exam. There are essay questions.	한국어 시험이 걱정돼요. 서술형이 있어요.
+6331	essay-type	서술형
+6332	Try memorizing the important words in the exam coverage first.	시험 범위의 중요한 단어부터 외워 봐요.
+6333	exam coverage	시험 범위
+6334	Good idea. Want to study together at the library tomorrow?	좋아요. 내일 도서관에서 같이 공부할래요?
+6335	OK. Let's go early in the morning.	그래요. 아침 일찍 가요.
+6336	midterm	중간고사
+6337	These are words for getting and checking your grades.	
+6338	Check grades on the portal, and if something looks wrong, appeal within the period.	성적은 포털에서 확인하고, 이상하면 기간 안에 이의 신청을 합니다.
+6339	Grades usually come as A, B, C, D and F. An F means you don't get the credits.	성적은 보통 A, B, C, D, F로 나옵니다. F는 학점을 받지 못한 것입니다.
+6340	If an international student's GPA is too low, it can cause problems with visa extensions or scholarships.	유학생은 평점이 너무 낮으면 비자 연장이나 장학금에 문제가 생길 수 있습니다.
+6341	grade(s)	성적
+6342	The grades are out.	성적이 나왔어요.
+6343	My grades went up.	성적이 올랐어요.
+6344	You check your grades on the school portal.	성적은 학교 포털에서 확인해요.
+6345	portal	포털
+6346	My GPA is 3.5.	평점이 삼 점 오예요.
+6347	You need a high GPA to get a scholarship.	장학금을 받으려면 평점이 높아야 해요.
+6348	This semester's GPA is better than last semester's.	이번 학기 평점이 지난 학기보다 좋아요.
+6349	If you get an F, you can retake the course.	F를 받으면 재수강할 수 있어요.
+6350	If you retake it, you get a new grade.	재수강하면 성적을 다시 받아요.
+6351	grade appeal	이의 신청
+6352	I appealed my grade.	성적에 이의 신청을 했어요.
+6353	The appeal period is short.	이의 신청 기간은 짧아요.
+6354	If your score looks wrong, try appealing within the period.	점수가 이상하면 기간 안에 이의 신청을 해 보세요.
+6355	to be strange	이상하다
+6356	I got my transcript.	성적 증명서를 뗐어요.
+6357	A transcript is needed for the scholarship application.	장학금 신청에 성적 증명서가 필요해요.
+6358	You can also get an English transcript.	영문 성적 증명서도 발급돼요.
+6359	English (written)	영문
+6360	failing (a course)	낙제
+6361	I failed this course.	이 과목에서 낙제했어요.
+6362	If you're absent a lot, you can fail.	결석이 많으면 낙제할 수 있어요.
+6363	I study hard so I won't fail.	낙제하지 않으려고 열심히 공부해요.
+6364	Are the grades out?	성적 나왔어요?
+6365	Yes, my GPA is 3.8.	네, 저는 평점이 삼 점 팔이에요.
+6366	Wow, congratulations! One of my course scores looks strange.	와, 축하해요! 저는 한 과목 점수가 이상해요.
+6367	Then try appealing to the professor in charge.	그럼 담당 교수님께 이의 신청을 해 봐요.
+6368	OK. The period is short, so I'll do it today.	네, 기간이 짧으니까 오늘 할게요.
+6369	grades go up	
+6370	grades go down	
+6371	pass	
+6372	fail	
+6373	학점을 받지 못한 성적은? A / F	
+6374	A	
+6375	F	
+6376	Words for the school's rules on attendance, exams and grades, based on Jeonju University's course handbook.	출석, 시험, 성적과 관련된 학교 규칙을 말할 때 쓰는 말입니다. 전주대 수강 편람을 바탕으로 했습니다.
+6377	At Jeonju University, missing more than a third of a course's class time means an F, and you must attend at least two thirds to take the exams.	전주대에서는 수업 시간의 3분의 1보다 많이 결석하면 F가 되고, 3분의 2 이상 출석해야 시험을 볼 수 있습니다.
+6378	Grades go from A+ (4.5) to F (0). A course graded C+ (79) or lower can be retaken up to twice, and the retake grade can be at most A (94).	성적은 A+(4.5)부터 F(0)까지입니다. C+(79점) 이하를 받은 과목은 두 번까지 재수강할 수 있고, 재수강 성적은 A(94점)까지 받을
+6379	If a grade looks wrong, appeal on inSTAR within 7 days after grades come out. A make-up exam can give at most B+.	성적이 이상하면 성적이 나오고 7일 안에 inSTAR에서 이의 신청을 하세요. 추가 시험 성적은 B+까지만 받을 수 있습니다.
+6380	academic warning (probation)	학사 경고
+6381	I got an academic warning.	학사 경고를 받았어요.
+6382	If your GPA is below 1.5, you get an academic warning.	평점이 일 점 오보다 낮으면 학사 경고를 받아요.
+6383	With an academic warning, you can take only up to 15 credits next semester.	학사 경고를 받으면 다음 학기에 십오 학점까지만 들을 수 있어요.
+6384	next semester	다음 학기
+6385	attendance rate	출석률
+6386	Your attendance rate is important.	출석률이 중요해요.
+6387	If your attendance rate is low, you can't take the exam.	출석률이 낮으면 시험을 볼 수 없어요.
+6388	Attendance is calculated automatically by the electronic attendance system.	출석률은 전자 출결로 자동으로 계산돼요.
+6389	electronic attendance	전자 출결
+6390	to be calculated	계산되다
+6391	make-up exam	추가 시험
+6392	I was sick, so I took a make-up exam.	아파서 추가 시험을 봤어요.
+6393	You can take a make-up exam if you were in hospital or a family member died.	추가 시험은 입원했거나 가족이 돌아가셨을 때 볼 수 있어요.
+6394	to be hospitalized	입원하다
+6395	to pass away (honorific)	돌아가시다
+6396	You must apply for a make-up exam within three days after the exam.	추가 시험은 시험이 끝나고 사흘 안에 신청해야 해요.
+6397	Looking at your phone during an exam counts as cheating.	시험 중에 휴대폰을 보면 부정행위가 돼요.
+6398	If you cheat, your exam for that course becomes void.	부정행위를 하면 그 과목 시험이 무효가 돼요.
+6399	void	무효
+6400	grading on a curve	상대 평가
+6401	This class is graded on a curve.	이 수업은 상대 평가예요.
+6402	On a curve, up to 30 percent of students get an A.	상대 평가에서는 A를 받는 학생이 삼십 퍼센트까지예요.
+6403	Classes taught in English can have more A's.	영어로 하는 수업은 A가 더 많을 수 있어요.
+6404	expulsion (losing student status)	제적
+6405	Three academic warnings in a row can get you expelled.	학사 경고를 세 번 연속 받으면 제적될 수 있어요.
+6406	in a row	연속
+6407	You can also lose your student status if you don't register.	등록하지 않아도 제적될 수 있어요.
+6408	to register (pay fees)	등록하다
+6409	If you're expelled, your visa has problems too.	제적되면 비자에도 문제가 생겨요.
+6410	I've missed quite a few classes this semester.	선배, 이번 학기에 결석을 좀 많이 했어요.
+6411	How many times? If it's over a third, it's an F.	몇 번 빠졌어요? 삼분의 일이 넘으면 F예요.
+6412	one third	삼분의 일
+6413	Does being late count as an absence too?	지각도 결석이 돼요?
+6414	Yes, two lates make one absence.	네, 지각 두 번이 결석 한 번이에요.
+6415	That's bad. What happens if my grades are low?	큰일이네요. 성적이 낮으면 어떻게 돼요?
+6416	big trouble	큰일
+6417	Below a 1.5 GPA is an academic warning. From now on, don't miss class and work hard.	평점이 일 점 오보다 낮으면 학사 경고예요. 이제부터 빠지지 말고 열심히 해요.
+6418	These are polite expressions for emailing or texting a professor.	
+6419	To a professor, write the greeting, your name, purpose and thanks in order, politely.	교수님께는 인사, 이름, 용건, 감사를 높임말로 차례대로 씁니다.
+6420	Write to a professor in this order: greeting, your name and department, your purpose, thanks, "name 올림". You may write in English to English-track professors, but the order is the same.	교수님께 보내는 글은 "인사 - 이름과 학과 - 용건 - 감사 - 이름 올림" 순서로 씁니다. 영어 트랙 교수님께는 영어로 써도 되지만, 이 순
+6421	The polite form of "묻다" (to ask) is "여쭈다 (여쭤보다)". To a professor, "여쭤봐도 될까요?" is better than "물어봐도 돼요?".	"묻다"의 높임말은 "여쭈다(여쭤보다)"입니다. 교수님께 "물어봐도 돼요?"보다 "여쭤봐도 될까요?"가 좋습니다.
+6422	Dear Professor, hello	교수님, 안녕하십니까?
+6423	Hello, Professor. This is Sam from Business Administration.	교수님, 안녕하십니까? 경영학과 샘입니다.
+6424	Dear Professor Hwang Insu, hello.	황인수 교수님, 안녕하십니까?
+6425	Hello, Professor. I'm sorry to contact you so late.	교수님, 안녕하십니까? 늦은 시간에 연락드려 죄송합니다.
+6426	the reason I'm writing is	다름이 아니라
+6427	The reason I'm writing is that I'd like to ask about the assignment.	다름이 아니라 과제에 대해 여쭤보고 싶습니다.
+6428	to ask (honorific)	여쭤보다
+6429	I'm writing because I will be absent tomorrow.	다름이 아니라 내일 결석하게 되어 연락드립니다.
+6430	I'm writing to ask about a time for a meeting.	다름이 아니라 면담 시간을 여쭤보려고 합니다.
+6431	meeting, consultation	면담
+6432	I'm asking because I have a question.	궁금한 것이 있어서 여쭤봅니다.
+6433	I asked the professor.	교수님께 여쭤봤어요.
+6434	sorry to bother you when you're busy	바쁘신데 죄송합니다
+6435	Sorry to bother you when you're busy.	바쁘신데 죄송합니다.
+6436	Sorry to bother you. Please check it.	바쁘신데 죄송합니다. 확인 부탁드립니다.
+6437	to ask a favor (honorific)	부탁드리다
+6438	Sorry to bother you, but could I ask you for a recommendation letter?	바쁘신데 죄송하지만 추천서를 부탁드려도 될까요?
+6439	recommendation letter	추천서
+6440	Thank you. Sincerely, Sam	감사합니다. 샘 올림
+6441	I look forward to your reply. Thank you. Sincerely, Sam.	답장 기다리겠습니다. 감사합니다. 샘 올림.
+6442	Thank you for always helping me. Sincerely, Sam.	늘 도와주셔서 감사합니다. 샘 올림.
+6443	Please check it. Thank you. Sincerely, Sam.	확인 부탁드립니다. 감사합니다. 샘 올림.
+6444	Hello, Professor. This is Sam from the Business Administration English track.	교수님, 안녕하십니까? 경영학과 영어 트랙 샘입니다.
+6445	I'd like to ask you about my report topic.	다름이 아니라 리포트 주제를 여쭤보고 싶습니다.
+6446	OK, come to my office tomorrow at two.	네, 내일 두 시에 연구실로 오세요.
+6447	Thank you. I'll come see you tomorrow.	감사합니다. 내일 찾아뵙겠습니다.
+6448	to visit (polite)	찾아뵙다
+6449	These are words for visiting a professor for advice and asking for documents.	
+6450	Make appointments for meetings, and ask for recommendation letters well in advance.	면담은 미리 약속하고, 추천서는 충분한 시간을 두고 부탁합니다.
+6451	Make an appointment before going to a professor's office, and be on time.	교수님 연구실에 갈 때는 미리 약속하고, 시간을 꼭 지킵니다.
+6452	The polite form of "만나다" (to meet) is "뵙다", and of "찾아가다" (to visit) is "찾아뵙다".	"만나다"의 높임말은 "뵙다", "찾아가다"의 높임말은 "찾아뵙다"입니다.
+6453	meeting, consultation (with a professor)	면담
+6454	I had a meeting with the professor.	교수님과 면담했어요.
+6455	I booked a meeting time.	면담 시간을 예약했어요.
+6456	to book	예약하다
+6457	I meet my academic advisor every semester.	학기마다 지도 교수님과 면담을 해요.
+6458	What's the professor's office number?	교수님 연구실이 몇 호예요?
+6459	I knocked on the office door.	연구실 문을 두드렸어요.
+6460	to knock	두드리다
+6461	Contact the professor before going to the office.	연구실에 가기 전에 먼저 연락드려요.
+6462	to contact (polite)	연락드리다
+6463	My academic advisor is Professor Hwang Insu of Business Administration.	제 지도 교수님은 경영학과 황인수 교수님이에요.
+6464	I consulted my academic advisor.	지도 교수님께 상담했어요.
+6465	I talk with my advisor before course registration.	수강 신청 전에 지도 교수님과 이야기해요.
+6466	I got career counseling.	진로 상담을 받았어요.
+6467	career path	진로
+6468	There's something I'd like advice on.	상담하고 싶은 것이 있어요.
+6469	The school has student counseling programs.	학교에는 학생 상담 프로그램이 있어요.
+6470	program	프로그램
+6471	I asked for a recommendation letter.	추천서를 부탁드렸어요.
+6472	A recommendation letter is needed for the scholarship application.	장학금 신청에 추천서가 필요해요.
+6473	You should ask for a recommendation letter at least two weeks in advance.	추천서는 적어도 이 주 전에 미리 부탁드려야 해요.
+6474	at least	적어도
+6475	I'll visit you tomorrow.	내일 찾아뵙겠습니다.
+6476	May I visit you in your office?	연구실로 찾아뵈어도 될까요?
+6477	I'd like to visit you once before the vacation.	방학 전에 한번 찾아뵙고 싶습니다.
+6478	Professor Ahn, could I ask you for a scholarship recommendation letter?	안세길 교수님, 장학금 추천서를 부탁드려도 될까요?
+6479	Sure, when is the deadline?	네, 마감이 언제예요?
+6480	The 10th of next month. Sorry to bother you.	다음 달 십 일입니다. 바쁘신데 죄송합니다.
+6481	That's fine. Please send me your transcript too.	괜찮아요. 성적 증명서를 같이 보내 주세요.
+6482	to meet (polite)	
+6483	These are words for people who entered school before you and after you.	
+6484	Someone who entered before you is a 선배, after you a 후배, and in the same year a 동기.	먼저 들어온 사람은 선배, 나중에 들어온 사람은 후배, 같은 해에 들어온 사람은 동기입니다.
+6485	At Korean universities, the year you entered often matters more than age. Whoever entered first is your 선배.	한국 대학교에서는 나이보다 입학한 해가 중요할 때가 많습니다. 먼저 들어온 사람이 선배입니다.
+6486	Call a senior by name + "선배": 민하 선배. Some people also use "형/오빠" (older brother) or "누나/언니" (older sister).	선배를 부를 때는 이름 뒤에 "선배"를 붙입니다. 민하 선배. 남자는 "형, 오빠", 여자는 "누나, 언니"라고도 부릅니다.
+6487	My seniors help me a lot.	선배가 많이 도와줘요.
+6488	A senior bought me a meal.	선배한테 밥을 얻어먹었어요.
+6489	to be treated to food	얻어먹다
+6490	I asked a senior how to register for courses.	선배에게 수강 신청 방법을 물어봤어요.
+6491	junior (younger student)	후배
+6492	New juniors have come in.	후배가 들어왔어요.
+6493	I helped a junior from Bangladesh.	방글라데시에서 온 후배를 도와줬어요.
+6494	I showed the juniors around the campus.	후배들에게 캠퍼스를 안내했어요.
+6495	to guide	안내하다
+6496	classmate (same entering year)	동기
+6497	Rahima is in my year.	라히마 씨는 제 동기예요.
+6498	I study with my classmates.	동기들과 같이 공부해요.
+6499	Classmates talk casually with each other.	동기끼리는 말을 편하게 해요.
+6500	I handed in my assignment to the TA.	조교한테 과제를 냈어요.
+6501	The TA takes attendance.	조교님이 출석을 불러요.
+6502	Ask the TA first about grades.	성적 문의는 먼저 조교님께 하세요.
+6503	I use polite speech with seniors.	선배한테는 존댓말을 써요.
+6504	At first, I use polite speech with classmates too.	처음에는 동기에게도 존댓말을 써요.
+6505	Once you get close, you use casual speech instead of polite speech.	친해지면 존댓말 대신 반말을 써요.
+6506	Aung, I'm Minha, a third-year. Ask me if you have any questions.	아웅 씨, 저는 삼 학년 민하예요. 궁금한 거 있으면 물어봐요.
+6507	Thank you, Minha! (senior)	감사합니다, 민하 선배!
+6508	senior	선배
+6509	We're in the same department, so let's be relaxed with each other.	우리 같은 학과니까 편하게 지내요.
+6510	OK, then let's have a meal together next time.	네, 그럼 다음에 밥 같이 먹어요.
+6511	junior	
+6512	These are expressions for visiting Professor Hwang Insu during office hours to ask questions and get advice.	
+6513	During office hours, say why you came, ask about what you don't understand, and end by thanking the professor.	면담 시간에는 찾아온 이유를 말하고, 모르는 곳을 묻고, 감사 인사로 끝냅니다.
+6514	Office hours are times when the professor is in the office to meet students. They are often in the syllabus or on the office door.	면담 시간(오피스 아워)은 교수님이 학생을 만나려고 연구실에 계시는 시간입니다. 강의계획서나 연구실 문에 써 있을 때가 많습니다.
+6515	If office hours don't suit you, email to ask for another time. Prepare your questions before you go.	면담 시간이 맞지 않으면 이메일로 다른 시간을 부탁드립니다. 질문은 미리 정리해서 갑니다.
+6516	When are your office hours?	면담 시간이 언제예요?
+6517	Professor, when are your office hours?	교수님, 면담 시간이 언제예요?
+6518	When are office hours this week?	이번 주 면담 시간이 언제예요?
+6519	Office hours aren't in the syllabus. When are they?	강의계획서에 면담 시간이 없어요. 면담 시간이 언제예요?
+6520	May I come in for a moment?	잠깐 들어가도 될까요?
+6521	Professor, may I come in for a moment?	교수님, 잠깐 들어가도 될까요?
+6522	Knock knock. May I come in for a moment?	똑똑. 잠깐 들어가도 될까요?
+6523	knock knock	똑똑
+6524	I came because it's office hours. May I come in?	면담 시간이라서 왔습니다. 잠깐 들어가도 될까요?
+6525	office hours	면담 시간
+6526	I came to ask about …	-에 대해 여쭤보러 왔습니다
+6527	I came to ask about the assignment.	과제에 대해 여쭤보러 왔습니다.
+6528	I came to ask about my midterm score.	중간고사 점수에 대해 여쭤보러 왔습니다.
+6529	I came to ask about course registration for next semester.	다음 학기 수강 신청에 대해 여쭤보러 왔습니다.
+6530	I don't understand this part	이 부분이 이해가 안 돼요
+6531	Professor, I don't understand this part.	교수님, 이 부분이 이해가 안 돼요.
+6532	I don't understand this part of the lecture materials.	수업 자료의 이 부분이 이해가 안 돼요.
+6533	I don't understand this graph. Could you explain it again?	이 그래프 부분이 이해가 안 돼요. 다시 설명해 주시겠어요?
+6534	graph	그래프
+6535	I want to improve my grade. What should I do?	성적을 올리고 싶어요. 어떻게 하면 좋을까요?
+6536	I want to improve my Korean. What would you suggest?	한국어 실력을 늘리고 싶어요. 어떻게 하면 좋을까요?
+6537	I get so nervous about presentations. What should I do?	발표가 너무 떨려요. 어떻게 하면 좋을까요?
+6538	thank you for your time	시간 내 주셔서 감사합니다
+6539	Professor, thank you for your time.	교수님, 시간 내 주셔서 감사합니다.
+6540	Thank you for making time when you're busy.	바쁘신데 시간 내 주셔서 감사합니다.
+6541	It helped a lot. Thank you for your time.	많이 도움이 됐습니다. 시간 내 주셔서 감사합니다.
+6542	Professor Hwang, may I come in for a moment?	황인수 교수님, 잠깐 들어가도 될까요?
+6543	Yes, come in. What's up?	네, 들어오세요. 무슨 일이에요?
+6544	I came to ask about my midterm score. I don't understand the essay question.	중간고사 점수에 대해 여쭤보러 왔습니다. 서술형 문제가 이해가 안 돼요.
+6545	Look here. You need more examples to get a higher score.	여기 보세요. 예를 더 써야 점수가 높아요.
+6546	example	예
+6547	Oh, I see. Thank you for your time.	아, 알겠습니다. 시간 내 주셔서 감사합니다.
+6548	Thank you for your time.	
+6549	These words are about clubs, groups of students with the same hobbies.	
+6550	Join a club to make Korean friends at meetings and retreats.	동아리에 가입하면 모임과 엠티에서 한국 친구를 사귈 수 있습니다.
+6551	At the start of each semester, clubs recruit new members, often promoting in front of the student union building.	학기 초에 동아리마다 신입 회원을 모집합니다. 학생회관 앞에서 홍보를 많이 합니다.
+6552	Clubs are a great way to make Korean friends and improve your Korean.	동아리는 한국 친구를 사귀고 한국어를 늘리는 좋은 방법입니다.
+6553	I joined a club.	동아리에 들어갔어요.
+6554	to join, enter	들어가다
+6555	What club are you in?	무슨 동아리를 해요?
+6556	I made a lot of Korean friends in my club.	동아리에서 한국 친구를 많이 사귀었어요.
+6557	joining, membership	가입
+6558	I joined the soccer club.	축구 동아리에 가입했어요.
+6559	I filled in the membership form.	가입 신청서를 썼어요.
+6560	Can international students join too?	유학생도 가입할 수 있어요?
+6561	The fee is 10,000 won a month.	회비가 한 달에 만 원이에요.
+6562	I paid the membership fee.	회비를 냈어요.
+6563	We buy snacks with the fees.	회비로 간식을 사요.
+6564	The club meets every Wednesday.	동아리 모임이 매주 수요일이에요.
+6565	I can't go to the meeting today.	오늘 모임에 못 가요.
+6566	I introduced myself at the first meeting.	첫 모임에서 자기소개를 했어요.
+6567	president (of a club)	회장
+6568	Who is the club president?	동아리 회장이 누구예요?
+6569	Jinha became president.	진하 씨가 회장이 됐어요.
+6570	Ask the president if you have questions.	궁금한 것은 회장에게 물어보세요.
+6571	club/department retreat (MT)	엠티
+6572	I'm going on a club retreat.	동아리 엠티를 가요.
+6573	We played games on the retreat.	엠티에서 게임을 했어요.
+6574	Retreats are usually at the start of the semester.	엠티는 보통 학기 초에 가요.
+6575	start of semester	학기 초
+6576	Would you like to join our club?	우리 동아리에 가입하고 싶어요?
+6577	Yes. Can international students join too?	네, 유학생도 할 수 있어요?
+6578	Of course. We meet every Wednesday, and the fee is 10,000 won a month.	그럼요. 모임은 매주 수요일이고, 회비는 한 달에 만 원이에요.
+6579	Great. I'll fill in the membership form.	좋아요. 가입 신청서를 쓸게요.
+6580	joining	
+6581	leaving	
+6582	These words are about university events. Jeonju University holds a spring festival called 대동제.	
+6583	Taking part in festivals and events makes campus life more fun.	축제와 행사에 참가하면 학교 생활이 더 즐거워집니다.
+6584	During the festival, departments and clubs open booths and sell food. In 2023, 대동제 was held around the main sports field and the student union building.	축제 기간에는 학과나 동아리가 부스를 열고 음식을 팝니다. 2023년 대동제는 대운동장과 학생회관 일대에서 열렸습니다.
+6585	If someone offers you alcohol at a party or retreat and you don't drink, it's fine to say "저는 술을 못 마셔요" (I can't drink).	개강 파티나 엠티에서 술을 권해도 못 마시면 "저는 술을 못 마셔요"라고 말해도 괜찮습니다.
+6586	The school festival is next week.	학교 축제가 다음 주예요.
+6587	Singers come to the festival.	축제에 가수가 와요.
+6588	The Jeonju University festival is called 대동제.	전주대학교 축제는 대동제라고 해요.
+6589	Daedongje (university festival)	대동제
+6590	start-of-semester party	개강 파티
+6591	I went to the start-of-semester party.	개강 파티에 갔어요.
+6592	The Hotel Management start-of-semester party is on Friday.	호텔경영학과 개강 파티가 금요일이에요.
+6593	I met seniors at the start-of-semester party.	개강 파티에서 선배들을 만났어요.
+6594	Our department has a sports day.	학과 체육 대회를 해요.
+6595	I played soccer at sports day.	체육 대회에서 축구를 했어요.
+6596	Everyone wears the same clothes on sports day.	체육 대회에는 모두 같은 옷을 입어요.
+6597	international student event	유학생 행사
+6598	I danced at the international student event.	유학생 행사에서 춤을 췄어요.
+6599	I introduced Nepal at the international student event.	유학생 행사에서 네팔을 소개했어요.
+6600	There's food from many countries at international student events.	유학생 행사에는 여러 나라 음식이 나와요.
+6601	participation	참가
+6602	I took part in the festival.	축제에 참가했어요.
+6603	Sign-up is until this week.	참가 신청은 이번 주까지예요.
+6604	If you're taking part, write your name.	참가하는 사람은 이름을 쓰세요.
+6605	We opened an Uzbek food booth.	우즈베키스탄 음식 부스를 열었어요.
+6606	We sold plov at the booth.	부스에서 플로프를 팔았어요.
+6607	plov	플로프
+6608	There were a lot of people in front of the booth.	부스 앞에 사람이 많았어요.
+6609	Is there an international student booth at this festival?	이번 축제에 유학생 부스가 있어요?
+6610	Yes, Uzbek students are selling plov.	네, 우즈베키스탄 학생들이 플로프를 팔아요.
+6611	What's plov?	플로프가 뭐예요?
+6612	It's rice with meat and carrots. It's delicious!	고기와 당근을 넣은 밥이에요. 맛있어요!
+6613	I'll definitely come and eat some!	꼭 먹으러 갈게요!
+6614	to watch, look around	
+6615	end-of-semester party	
+6616	These are expressions for becoming friends with Korean students.	
+6617	Suggest eating together, ask for contacts and teach each other your languages to become friends easily.	같이 밥을 먹자고 하고, 연락처를 묻고, 서로 말을 가르쳐 주면 쉽게 친해집니다.
+6618	"-(으)ㄹ래요?" is a soft way to suggest something to friends.	"-(으)ㄹ래요?"는 친한 사이에서 부드럽게 제안할 때 씁니다.
+6619	In Korea people often ask your age. If you're the same age (동갑), they may suggest switching to casual speech.	한국에서는 나이를 자주 묻습니다. 같은 나이(동갑)면 반말로 바꾸자고 하기도 합니다.
+6620	Do you want to eat together after class?	수업 끝나고 같이 밥 먹을래요?
+6621	Do you want to eat together at the student cafeteria?	학생 식당에서 같이 밥 먹을래요?
+6622	Do you want to have lunch together tomorrow?	내일 점심에 같이 밥 먹을래요?
+6623	Can I have your contact?	연락처 좀 알려 줄래요?
+6624	Could you give me your contact?	연락처 좀 알려 줄래요?
+6625	contact information	연락처
+6626	Could you give me your contact for the assignment?	과제 때문에 연락처 좀 알려 줄래요?
+6627	Could you give me your KakaoTalk ID or number?	카톡 아이디나 연락처 좀 알려 줄래요?
+6628	you can speak casually with me	말 편하게 해도 돼요
+6629	We're the same age, so you can speak casually.	우리 동갑이니까 말 편하게 해도 돼요.
+6630	same age	동갑
+6631	May I speak casually?	말 편하게 해도 돼요?
+6632	We're close now, so you can speak casually.	이제 친하니까 말 편하게 해도 돼요.
+6633	come visit my country	우리 나라에 놀러 오세요
+6634	Come visit Greece during the vacation.	방학에 그리스에 놀러 오세요.
+6635	Food in Singapore is delicious. Come visit.	싱가포르는 음식이 맛있어요. 놀러 오세요.
+6636	Come visit Nepal. I'll show you around.	네팔에 놀러 오세요. 제가 안내할게요.
+6637	please teach me some Korean	한국어 좀 가르쳐 주세요
+6638	Please teach me some Korean. I'll teach you English.	한국어 좀 가르쳐 주세요. 저는 영어를 가르쳐 줄게요.
+6639	Please teach me this expression.	이 표현 좀 가르쳐 주세요.
+6640	expression	표현
+6641	Pronunciation is hard. Please teach me.	발음이 어려워요. 좀 가르쳐 주세요.
+6642	Aisha, do you want to eat together after class?	아이샤 씨, 수업 끝나고 같이 밥 먹을래요?
+6643	Sure! We're the same age, so you can speak casually.	좋아요! 우리 동갑이니까 말 편하게 해도 돼요.
+6644	OK, Aisha. Let's go to the student cafeteria.	그래, 아이샤. 학생 식당 가자.
+6645	Great. Give me your number on the way too.	좋아. 가는 길에 연락처도 알려 줘.
+6646	to be awkward	어색하다
+6647	You can speak casually with me.	
+6648	These are words for buddy activities and language exchange, where a Korean student and an international student pair up to help each other. Ask the International Office whether a program is running.	한국 학생과 유학생이 짝이 되어 서로 돕는 버디 활동과 언어 교환에 쓰는 말입니다. 프로그램이 있는지는 국제교류원에서 확인합니다.
+6649	Through buddies and language exchange, you make Korean friends and learn each other's language and culture.	버디와 언어 교환으로 한국 친구를 사귀고 서로의 말과 문화를 배웁니다.
+6650	A good language exchange splits the time in half: thirty minutes in Korean, thirty minutes in English.	언어 교환은 시간을 반으로 나누면 좋습니다. 삼십 분은 한국어, 삼십 분은 영어로 이야기합니다.
+6651	Buddy programs and language exchange groups differ by school and semester. Check International Office notices and the school website.	버디 프로그램이나 언어 교환 모임은 학교와 학기마다 다릅니다. 국제교류원 공지와 학교 누리집을 확인합니다.
+6652	buddy	버디
+6653	My buddy is Jinha.	제 버디는 진하예요.
+6654	My buddy showed me around campus.	버디가 캠퍼스를 안내해 줬어요.
+6655	Thanks to my buddy, alien registration was easy.	버디 덕분에 외국인 등록을 쉽게 했어요.
+6656	I want to do a language exchange.	언어 교환을 하고 싶어요.
+6657	We practise Korean and English through language exchange.	언어 교환으로 한국어와 영어를 연습해요.
+6658	to practise	연습하다
+6659	We do our language exchange once a week at a café.	언어 교환은 일주일에 한 번 카페에서 해요.
+6660	partner, pair	짝
+6661	We decided on partners.	짝을 정했어요.
+6662	I did homework with my partner.	짝과 같이 숙제를 했어요.
+6663	If your partner is busy, change to another day.	짝이 바쁘면 다른 날로 바꿔요.
+6664	application, sign-up	신청
+6665	I signed up for the buddy program.	버디 프로그램을 신청했어요.
+6666	You sign up online.	신청은 온라인으로 해요.
+6667	The sign-up period is short, so watch the notices.	신청 기간이 짧으니까 공지를 잘 보세요.
+6668	Buddy activities are fun.	버디 활동이 재미있어요.
+6669	This month's activity is visiting Jeonju Hanok Village.	이번 달 활동은 전주 한옥마을 구경이에요.
+6670	We take photos of our activities and put them in the report.	활동 사진을 찍어서 보고서에 넣어요.
+6671	I want to learn about Korean culture.	한국 문화를 배우고 싶어요.
+6672	I introduced Bangladeshi culture to my buddy.	버디에게 방글라데시 문화를 소개했어요.
+6673	Our cultures are different, so it was a bit awkward at first.	문화가 달라서 처음에는 조금 어색했어요.
+6674	Hi! I'm your buddy, Rahima.	안녕하세요? 제가 라히마 씨 버디예요.
+6675	Nice to meet you! I'm from Bangladesh.	반가워요! 저는 방글라데시에서 왔어요.
+6676	Shall we do a language exchange too? I want to learn English.	우리 언어 교환도 할래요? 저는 영어를 배우고 싶어요.
+6677	Great. I want to learn Korean. How about once a week?	좋아요. 저는 한국어를 배우고 싶어요. 일주일에 한 번 어때요?
+6678	Good. Let's meet at the Star Center on Thursday afternoon.	좋아요. 목요일 오후에 스타센터에서 만나요.
+6679	These are words about the tuition you pay each semester.	
+6680	Check the bill and pay tuition within the payment period. If it's hard, apply to pay in installments.	등록금은 고지서를 보고 납부 기간 안에 냅니다. 어려우면 분할 납부를 신청합니다.
+6681	You're only enrolled for the semester once you pay tuition. Missing the period can cause serious problems.	등록금을 내야 그 학기 학생이 됩니다. 기간을 놓치면 큰 문제가 생길 수 있습니다.
+6682	Sending money from abroad takes fees and time. Send it about a week before the deadline.	해외에서 돈을 보내면 수수료와 시간이 듭니다. 마감보다 일주일쯤 먼저 보냅니다.
+6683	I paid my tuition.	등록금을 냈어요.
+6684	Tuition is paid every semester.	등록금은 학기마다 내요.
+6685	bill, payment notice	고지서
+6686	The tuition bill is out.	등록금 고지서가 나왔어요.
+6687	You print the bill from the school portal.	고지서는 학교 포털에서 출력해요.
+6688	Send the money to the account on the bill.	고지서에 있는 계좌로 돈을 보내요.
+6689	payment	납부
+6690	When is the tuition payment period?	등록금 납부 기간이 언제예요?
+6691	I paid at the bank.	은행에서 납부했어요.
+6692	If you miss the payment period, you're not registered.	납부 기간을 넘기면 등록이 안 돼요.
+6693	paying in installments	분할 납부
+6694	Can I pay tuition in installments?	등록금을 분할 납부할 수 있어요?
+6695	How many installments can I pay in?	몇 번에 나눠서 낼 수 있어요?
+6696	You must apply in advance to pay in installments.	분할 납부는 미리 신청해야 해요.
+6697	Please tell me the account number.	계좌 번호를 알려 주세요.
+6698	I opened an account at a Korean bank.	한국 은행에서 계좌를 만들었어요.
+6699	My parents sent money from Pakistan to my account.	부모님이 파키스탄에서 제 계좌로 돈을 보내 주셨어요.
+6700	Can I get a tuition refund?	등록금을 환불받을 수 있어요?
+6701	to get a refund	환불받다
+6702	If you take a leave of absence, you may get part of it back.	휴학하면 일부를 돌려받을 수 있어요.
+6703	A refund takes some time after you apply.	환불은 신청하고 시간이 좀 걸려요.
+6704	The tuition bill is out. Until when is the payment period?	등록금 고지서가 나왔는데 납부 기간이 언제까지예요?
+6705	It's on the bill. Until the 20th of this month.	고지서에 써 있어요. 이번 달 이십 일까지예요.
+6706	Can I pay in installments?	분할 납부도 돼요?
+6707	Yes, apply by this week.	네, 이번 주까지 신청하세요.
+6708	in installments	
+6709	These are words for finding out about and applying for scholarships. Jeonju University's English track also has scholarships.	장학금을 알아보고 신청할 때 쓰는 말입니다. 전주대학교 영어 트랙에도 장학금이 있습니다.
+6710	For scholarships, check the requirements, prepare the documents and apply within the period.	장학금은 조건을 확인하고, 필요한 서류를 준비해 기간 안에 신청합니다.
+6711	Jeonju University's English-track scholarship guide lists a TOPIK scholarship (1,000,000 won) for students who get TOPIK level 4 or higher. Amounts and conditions can change, so always check the notice.	전주대학교 영어 트랙 장학금 안내에는 토픽 사 급 이상을 따면 받는 토픽 장학금(백만 원)이 있습니다. 금액과 조건은 바뀔 수 있으니 공지를 꼭
+6712	"급을 따다" means to pass a test and get a level: 토픽 삼 급을 땄어요 (I got TOPIK level 3).	"급을 따다"는 시험에 합격해서 등급을 받는 것입니다. 토픽 삼 급을 땄어요.
+6713	There are scholarships for English-track students.	영어 트랙 학생을 위한 장학금이 있어요.
+6714	to be for	위하다
+6715	Thanks to the scholarship, my tuition went down.	장학금 덕분에 등록금이 줄었어요.
+6716	I'm a scholarship student.	저는 장학생이에요.
+6717	I was selected as a scholarship student.	장학생으로 뽑혔어요.
+6718	to be selected	뽑히다
+6719	Scholarship students must keep up their grades.	장학생은 성적을 유지해야 해요.
+6720	to maintain	유지하다
+6721	condition, requirement	조건
+6722	What are the requirements to apply?	신청 조건이 뭐예요?
+6723	GPA is a requirement.	평점이 조건이에요.
+6724	Anyone who meets the requirements can apply.	조건에 맞으면 누구나 신청할 수 있어요.
+6725	selection	선발
+6726	The selection results are out.	선발 결과가 나왔어요.
+6727	They select ten people.	열 명을 선발해요.
+6728	If you're selected, they'll let you know by text.	선발되면 문자로 알려 줘요.
+6729	TOPIK (Test of Proficiency in Korean)	토픽
+6730	I got TOPIK level 4.	토픽 사 급을 땄어요.
+6731	to obtain	따다
+6732	If your TOPIK level is high, you can get a scholarship.	토픽 급수가 높으면 장학금을 받을 수 있어요.
+6733	personal statement	자기소개서
+6734	I wrote a personal statement.	자기소개서를 썼어요.
+6735	I wrote about my dream in my personal statement.	자기소개서에 제 꿈을 썼어요.
+6736	A senior corrected my personal statement.	자기소개서를 선배가 고쳐 줬어요.
+6737	What are the requirements for the international student scholarship?	선배, 유학생 장학금 신청 조건이 뭐예요?
+6738	requirement	조건
+6739	It depends on the scholarship. The TOPIK scholarship is for level 4 or higher.	장학금마다 달라요. 토픽 장학금은 사 급 이상이에요.
+6740	I got TOPIK level 4 last month!	저는 지난달에 토픽 사 급을 땄어요!
+6741	Congratulations! The application period is short, so ask the International Office soon.	축하해요! 신청 기간이 짧으니까 빨리 국제교류원에 물어봐요.
+6742	These are the basic words international students must know before working part-time. You learn more in the "아르바이트" (part-time jobs) area.	유학생이 아르바이트를 하기 전에 꼭 알아야 하는 기본 말입니다. 자세한 내용은 '아르바이트' 영역에서 배웁니다.
+6743	For part-time jobs, international students must check the permit, the contract, the hourly wage and working hours.	유학생 아르바이트는 허가, 근로 계약서, 시급, 근무 시간을 꼭 확인합니다.
+6744	International students must get a part-time work permit before working. Working without one can lead to fines or visa problems.	유학생은 시간제 취업 허가를 먼저 받아야 아르바이트를 할 수 있습니다. 허가 없이 일하면 벌금을 내거나 비자에 문제가 생길 수 있습니다.
+6745	How many hours you may work depends on your degree, year and Korean level (TOPIK). Check on HiKorea and with the International Office.	일할 수 있는 시간은 학위 과정, 학년, 한국어 실력(토픽 급수)에 따라 다릅니다. 하이코리아와 국제교류원에서 확인합니다.
+6746	I work part-time on weekends.	주말에 아르바이트를 해요.
+6747	Because of my part-time job, I don't have enough time to study.	아르바이트 때문에 공부할 시간이 부족해요.
+6748	part-time work permit	시간제 취업 허가
+6749	I got a part-time work permit.	시간제 취업 허가를 받았어요.
+6750	You must not work without a permit.	허가 없이 일하면 안 돼요.
+6751	You apply for the part-time work permit after getting confirmation from the International Office.	시간제 취업 허가는 국제교류원 확인을 받고 신청해요.
+6752	What's the hourly wage?	시급이 얼마예요?
+6753	The 2026 minimum hourly wage is 10,320 won.	2026년 최저 시급은 만 삼백이십 원이에요.
+6754	minimum	최저
+6755	The hourly wage must not be less than the minimum wage.	시급은 최저 시급보다 적으면 안 돼요.
+6756	to be less	적다
+6757	working hours	근무 시간
+6758	International students have a fixed limit on working hours.	유학생은 일할 수 있는 시간이 정해져 있어요.
+6759	I cut my working hours during exam period.	시험 기간에는 근무 시간을 줄였어요.
+6760	I signed an employment contract.	근로 계약서를 썼어요.
+6761	Be sure to get a copy of your employment contract.	근로 계약서는 꼭 받아 두세요.
+6762	You need an employment contract to apply for the permit.	근로 계약서가 있어야 허가를 신청할 수 있어요.
+6763	weekly holiday allowance	주휴 수당
+6764	You can also get a weekly holiday allowance.	주휴 수당도 받을 수 있어요.
+6765	If you work 15 hours or more a week, you get a weekly holiday allowance.	일주일에 십오 시간 이상 일하면 주휴 수당이 있어요.
+6766	I asked the owner about the weekly holiday allowance.	사장님께 주휴 수당을 여쭤봤어요.
+6767	boss, owner	사장님
+6768	Are you an international student? Do you have a part-time work permit?	유학생이에요? 시간제 취업 허가가 있어요?
+6769	I'm going to apply after signing the contract. What's the hourly wage?	계약서를 쓰고 신청하려고 해요. 시급이 얼마예요?
+6770	Minimum wage. Let's write the employment contract first.	최저 시급이에요. 근로 계약서를 먼저 써요.
+6771	minimum wage	최저 시급
+6772	OK. I'll start working once the permit is issued.	네, 허가가 나오면 일을 시작할게요.
+6773	monthly salary	
+6774	illegal	불법
+6775	Words for the kinds of Jeonju University scholarships and their conditions, based on the school's scholarship guide.	전주대 교내 장학금의 종류와 조건을 말할 때 쓰는 말입니다. 학교 장학 안내를 바탕으로 했습니다.
+6776	At Jeonju University the academic excellence scholarship is 30% of tuition (12+ credits and a GPA of 3.0+ last semester), and the department top-student scholarship is 65% (GPA 3.5+). The school selects students by grades and takes it off the next semester's bill.	전주대 성적우수장학금은 수업료의 30%(직전 학기 12학점 이상, 평점 3.0 이상), 학부(과) 수석장학금은 65%(평점 3.5 이상)입니다.
+6777	There are also scholarships for StarT program points (3,000 won a point), ambassadors, student council officers and volunteering. All scholarships together can't be more than your tuition.	StarT 프로그램 포인트(1점에 3,000원), 홍보대사, 학생회 간부, 봉사활동 장학금도 있습니다. 교내외 장학금은 모두 합쳐 수업료보다 많
+6778	Scholarship notices are posted on the school website (Notices › Scholarships) and on your college office board. Also ask the international office which scholarships international students can get.	장학 공지는 학교 홈페이지 공지사항(장학)과 단과대학 행정실 게시판에 올라옵니다. 유학생이 받을 수 있는 장학금은 국제교류원에도 꼭 물어보세요.
+6779	academic excellence scholarship	성적우수장학금
+6780	I got an academic excellence scholarship.	성적우수장학금을 받았어요.
+6781	The academic excellence scholarship is 30 percent of tuition.	성적우수장학금은 수업료의 삼십 퍼센트예요.
+6782	You need 12 or more credits last semester and a GPA of 3.0 or higher.	지난 학기에 십이 학점 이상 듣고 평점이 삼 점 이상이어야 해요.
+6783	top student (first place)	수석
+6784	Who is the top student in our department?	우리 학과 수석이 누구예요?
+6785	The department's top student gets 65 percent of tuition as a scholarship.	학과 수석은 수업료의 육십오 퍼센트를 장학금으로 받아요.
+6786	My friend came first in the department this semester.	친구가 이번 학기에 학과 수석을 했어요.
+6787	How much is tuition for one semester?	한 학기 수업료가 얼마예요?
+6788	A scholarship can't be more than your tuition.	장학금은 수업료보다 많이 받을 수 없어요.
+6789	With a scholarship, the tuition on your bill goes down.	장학금을 받으면 고지서에서 수업료가 줄어요.
+6790	tuition and fees	등록금
+6791	The scholarship is written on the bill.	고지서에 장학금이 적혀 있어요.
+6792	Check the bill and pay the fees within the period.	고지서를 보고 기간 안에 등록금을 내세요.
+6793	points	포인트
+6794	I collected points in the StarT program.	스타트 프로그램에서 포인트를 모았어요.
+6795	They give a 3,000-won scholarship for each point.	포인트 하나에 삼천 원씩 장학금을 줘요.
+6796	The more points you have, the bigger the scholarship.	포인트가 많으면 장학금도 많아요.
+6797	student ambassador	홍보대사
+6798	I'm a school ambassador.	저는 학교 홍보대사예요.
+6799	Ambassadors get a scholarship for their work.	홍보대사로 활동하면 장학금을 받아요.
+6800	to be active	활동하다
+6801	Student council officers can get a scholarship too.	학생회 간부도 장학금을 받을 수 있어요.
+6802	officer	간부
+6803	How do I get a grade scholarship?	성적 장학금은 어떻게 받아요?
+6804	You don't need to apply. The school picks students by their grades.	따로 신청하지 않아도 돼요. 학교에서 성적으로 뽑아요.
+6805	What are the conditions?	조건이 뭐예요?
+6806	condition	조건
+6807	When do I get the scholarship?	장학금은 언제 받아요?
+6808	The tuition on next semester's bill goes down.	다음 학기 고지서에서 수업료가 줄어요.
+6809	These are words for preparing to graduate.	
+6810	Check the graduation requirements early and prepare your thesis and credits.	졸업 요건을 미리 확인하고 논문과 학점을 준비합니다.
+6811	Graduation requirements (credits, required courses, Korean level, etc.) may differ by department and entry year. Check early at the department office.	졸업 요건(학점, 필수 과목, 한국어 등)은 학과와 입학 연도마다 다를 수 있습니다. 학과 사무실에서 일찍 확인합니다.
+6812	Degrees go in this order: bachelor's (학사), master's (석사), doctorate (박사).	학위는 학사(대학교), 석사, 박사 순서입니다.
+6813	I graduate next year.	내년에 졸업해요.
+6814	After graduating, I'll go back to the US.	졸업하면 미국에 돌아갈 거예요.
+6815	graduation thesis	졸업 논문
+6816	I'm writing my graduation thesis.	졸업 논문을 쓰고 있어요.
+6817	I decided on my thesis topic.	졸업 논문 주제를 정했어요.
+6818	My academic advisor reviews my thesis.	졸업 논문은 지도 교수님이 봐 주세요.
+6819	My parents are coming to the graduation ceremony.	졸업식에 부모님이 오세요.
+6820	I took lots of photos on graduation day.	졸업식 날 사진을 많이 찍었어요.
+6821	The graduation ceremony is usually in February.	졸업식은 보통 이월에 해요.
+6822	I received a bachelor's degree.	학사 학위를 받았어요.
+6823	bachelor's	학사
+6824	I want to get a master's degree.	석사 학위를 받고 싶어요.
+6825	master's	석사
+6826	A degree helps with getting a job.	학위를 받으면 취업에 도움이 돼요.
+6827	graduation requirements	졸업 요건
+6828	Check the graduation requirements.	졸업 요건을 확인하세요.
+6829	Graduation requirements differ by department.	졸업 요건은 학과마다 달라요.
+6830	I didn't have enough credits, so I didn't meet the graduation requirements.	학점이 모자라서 졸업 요건을 못 채웠어요.
+6831	graduation cap	학사모
+6832	I wore a graduation cap and took photos.	학사모를 쓰고 사진을 찍었어요.
+6833	We threw our caps in the air.	학사모를 하늘로 던졌어요.
+6834	We rent the gown and cap.	졸업 가운과 학사모는 빌려요.
+6835	to rent, borrow	빌리다
+6836	John, did you finish your thesis?	존, 졸업 논문은 다 썼어?
+6837	Almost. Professor Hwang looked at it for me.	거의 다 썼어. 황인수 교수님이 봐 주셨어.
+6838	Are your parents coming to the graduation ceremony?	졸업식에 부모님 오셔?
+6839	Yes, they're coming from the US.	응, 미국에서 오셔.
+6840	bachelor's degree	
+6841	master's degree	
+6842	These are words for deciding your path after graduation and finding a job.	
+6843	Decide your path and prepare internships, résumés and visas in advance.	진로를 정하고 인턴, 이력서, 비자를 미리 준비합니다.
+6844	Being good at both English and Korean is a big advantage at Korean companies, in Korea or in your home country.	영어와 한국어를 모두 잘하면 한국 회사나 고향의 한국 기업에서 큰 장점이 됩니다.
+6845	The school's career support office helps with résumés and interviews. Check visa conditions on HiKorea and with the International Office.	학교 취업 지원 부서에서 이력서와 면접 준비를 도와줍니다. 비자 조건은 하이코리아와 국제교류원에서 확인합니다.
+6846	I'm thinking about my career path.	진로를 고민하고 있어요.
+6847	to think hard, worry	고민하다
+6848	My path after graduation is decided.	졸업 후 진로가 정해졌어요.
+6849	I got a job at a Korean company.	한국 회사에 취업했어요.
+6850	company	회사
+6851	I'm preparing to find a job.	취업 준비를 해요.
+6852	I want to get a job at a Korean company in Singapore.	싱가포르에 있는 한국 회사에 취업하고 싶어요.
+6853	graduate school	대학원
+6854	I want to go to graduate school.	대학원에 가고 싶어요.
+6855	I submitted my graduate school application.	대학원 입학 서류를 냈어요.
+6856	I'll study more hotel management in graduate school.	대학원에서 호텔경영학을 더 공부할 거예요.
+6857	intern, internship	인턴
+6858	Internship experience helps.	인턴 경험이 도움이 돼요.
+6859	I work as an intern at a hotel in Jeonju.	전주에 있는 호텔에서 인턴으로 일해요.
+6860	résumé, CV	이력서
+6861	I wrote my résumé.	이력서를 썼어요.
+6862	I attached a photo to my résumé.	이력서에 사진을 붙였어요.
+6863	I wrote my English and Korean skills on my résumé.	이력서에 영어와 한국어 실력을 썼어요.
+6864	job-seeking visa (D-10)	구직 비자
+6865	After graduation, I changed to a job-seeking visa.	졸업 후에 구직 비자로 바꿨어요.
+6866	A job-seeking visa lets you stay while you look for work.	구직 비자는 일을 찾는 동안 머무를 수 있는 비자예요.
+6867	to stay	머무르다
+6868	I asked the International Office about the job-seeking visa conditions.	구직 비자 조건을 국제교류원에 물어봤어요.
+6869	Have you decided what to do after graduation?	졸업 후 진로는 정했어요?
+6870	Professor Lim, I'd like to get a job at a Korean company. But I'm worried about my visa.	임현정 교수님, 저는 한국 회사에 취업하고 싶습니다. 그런데 비자가 걱정됩니다.
+6871	Ask the International Office about the job-seeking visa. An internship over the vacation would also help.	국제교류원에 구직 비자를 물어보세요. 방학에 인턴을 해 보면 도움이 될 거예요.
+6872	job-seeking visa	구직 비자
+6873	Yes, I'll start by preparing my résumé.	네, 이력서부터 준비하겠습니다.
+6874	going on to further study	
+6875	intern	
+6876	permanent employee	
+6877	These are farewells to professors and friends when you graduate or go back home.	
+6878	When you say goodbye, give thanks and promise to stay in touch.	헤어질 때는 감사를 말하고, 다시 연락하겠다고 약속합니다.
+6879	"덕분에" shows thanks when something good happened because of someone's help. For bad results, use "때문에".	"덕분에"는 다른 사람의 도움으로 좋은 일이 생겼을 때 고마움을 나타냅니다. 나쁜 일에는 "때문에"를 씁니다.
+6880	To a professor say "감사했습니다"; to a friend, "고마웠어".	교수님께는 "감사했습니다", 친구에게는 "고마웠어"처럼 말합니다.
+6881	thank you for everything	그동안 감사했습니다
+6882	Professor, thank you for everything.	교수님, 그동안 감사했습니다.
+6883	all this time	그동안
+6884	Thank you so much for these four years.	사 년 동안 정말 감사했습니다.
+6885	Thank you for teaching me so much.	그동안 많이 가르쳐 주셔서 감사했습니다.
+6886	Thanks to you, I was able to graduate.	선배 덕분에 졸업할 수 있었어요.
+6887	Thanks to you, Professor, I learned a lot.	교수님 덕분에 많이 배웠습니다.
+6888	I had a great time thanks to all of you.	여러분 덕분에 즐거웠어요.
+6889	I'll keep in touch	연락할게요
+6890	I'll keep in touch even after I go home.	고향에 가서도 연락할게요.
+6891	hometown, home country	고향
+6892	I'll contact you often.	자주 연락할게요.
+6893	I'll contact you when I arrive in Athens.	아테네에 도착하면 연락할게요.
+6894	Athens	아테네
+6895	take care, stay healthy	건강하세요
+6896	Professor, please stay healthy always.	교수님, 늘 건강하세요.
+6897	Thanks for everything. Take care.	그동안 고마웠어요. 건강하세요.
+6898	Take care until we meet again.	다시 만날 때까지 건강하세요.
+6899	let's meet again for sure	꼭 다시 만나요
+6900	Let's meet again for sure.	우리 꼭 다시 만나요.
+6901	for sure	꼭
+6902	Let's meet again in Seoul.	서울에서 꼭 다시 만나요.
+6903	I'll come to Jeonju again. Let's meet again.	전주에 또 올게요. 꼭 다시 만나요.
+6904	Professor Shim, thank you for everything. Thanks to you, I was able to graduate.	심영국 교수님, 그동안 감사했습니다. 교수님 덕분에 졸업할 수 있었습니다.
+6905	You worked hard. Keep in touch after you go back to Greece.	수고 많았어요. 그리스에 가서도 연락해요.
+6906	hard work	수고
+6907	Yes, I'll be sure to contact you. Please stay healthy.	네, 꼭 연락드리겠습니다. 늘 건강하세요.
+6908	You too, Nikos. Take care.	니코스 씨도 건강해요.
+6909	thanks to (good result)	
+6910	because of (bad result)	
+6911	Thank you for everything.	그동안 감사했습니다.
+6912	Used to say "… is …". It is like "am/is/are" in English, but it comes at the end of the sentence.	
+6913	With a final consonant use "이에요"; without one use "예요".	받침이 있으면 "이에요", 없으면 "예요"입니다.
+6914	After a noun with a final consonant (받침), add "이에요". After a noun without a final consonant, add "예요".	받침이 있는 명사 뒤에는 "이에요", 받침이 없는 명사 뒤에는 "예요"를 붙입니다.
+6915	In English, "am/is" comes in the middle (I am a student), but in Korean it comes at the end (저는 학생이에요).	In English, "is" comes in the middle, as in "I am a student", but in Korean it c
+6916	If you raise your voice at the end, it becomes a question: "학생이에요?" (Are you a student?).	끝을 올려 말하면 질문이 됩니다. "학생이에요?"
+6917	Write the noun and "이에요" together, with no space.	명사와 "이에요"는 붙여 씁니다.
+6918	This is water.	이것은 물이에요.
+6919	This is our school.	여기는 우리 학교예요.
+6920	here, this place	여기
+6921	(I) am a student	학생이에요
+6922	(I) am a university student	대학생이에요
+6923	(I) am American	미국 사람이에요
+6924	American (person)	미국 사람
+6925	(I) am a doctor	의사예요
+6926	(He/She) is a friend	친구예요
+6927	Yes, I am a student at Jeonju University.	네, 저는 전주대학교 학생이에요.
+6928	Jeonju University	전주대학교
+6929	I am American.	미국 사람이에요.
+6930	I am American	
+6931	It means the same as "이에요/예요" but is more formal. Use it at work, in interviews, in presentations and in front of customers.	"이에요/예요"와 뜻이 같지만 더 공식적인 말입니다. 수업 발표, 면접, 자기소개, 손님 앞에서 씁니다.
+6932	In formal situations use "입니다"; to ask, use "입니까?".	공식적인 자리에서는 "입니다", 물을 때는 "입니까?"를 씁니다.
+6933	Add "입니다" after any noun, with or without a final consonant. To ask, use "입니까?".	받침과 관계없이 명사 뒤에 "입니다"를 붙입니다. 물을 때는 "입니까?"입니다.
+6934	"입니다" is pronounced [임니다] (imnida).	"입니다"는 [임니다]로 소리 납니다.
+6935	To answer yes, say "네, 학생입니다"; to say no, use "아닙니다".	대답할 때 "네, 학생입니다", 아닐 때는 "아닙니다"를 씁니다.
+6936	In a class presentation or an interview, use the "-입니다, -습니다" style from start to finish.	발표나 면접에서는 처음부터 끝까지 "-입니다, -습니다" 말투로 말합니다.
+6937	Hello. I am Sam.	안녕하십니까? 저는 샘입니다.
+6938	to be well (hello)	안녕하다
+6939	I am Greek.	저는 그리스 사람입니다.
+6940	what (formal)	무엇
+6941	This is the department office.	여기는 학과 사무실입니다.
+6942	(I) am Greek	그리스 사람입니다
+6943	Greek (person)	그리스 사람
+6944	I am Sam. / It's Sam.	샘입니다.
+6945	"~이/가 아니다" means "is not".	
+6946	"Noun + 이/가 아니에요" means "is not + noun".	"Noun + 이/가 아니에요" means "is not + noun".
+6947	After a noun with a final consonant use "이 아니에요"; without one use "가 아니에요". The formal form is "아닙니다".	받침이 있는 명사 뒤에는 "이 아니에요", 받침이 없는 명사 뒤에는 "가 아니에요"를 씁니다. 공식적인 말은 "아닙니다"입니다.
+6948	In English, "not" comes before the noun (not a student), but in Korean "아니에요" comes after the noun.	In English, "not" comes before the noun (not a student), but in Korean "아니에요" co
+6949	"아니요" is the answer (no), and "아니에요" is the sentence ending (is not): "아니요, 학생이 아니에요."	"아니요" is the answer "no", and "아니에요" is the sentence ending "is not". "아니요, 학생이 
+6950	In speaking, people often drop "이/가": "학생 아니에요."	말할 때는 "이/가"를 자주 뺍니다. "학생 아니에요."
+6951	I am not a student.	저는 학생이 아니에요.
+6952	This is not water.	이것은 물이 아니에요.
+6953	That person is not my friend.	그 사람은 제 친구가 아니에요.
+6954	This is not the restroom.	여기는 화장실이 아닙니다.
+6955	(I) am not a student	학생이 아니에요
+6956	(I) am not a graduate student	대학원생이 아니에요
+6957	graduate student	대학원생
+6958	(I) am not a doctor	의사가 아니에요
+6959	It's not mine	제 거가 아니에요
+6960	mine	제 거
+6961	(I) am not Korean	한국 사람이 아닙니다
+6962	Korean (person)	한국 사람
+6963	Sam, is this your bag?	이거 샘 씨 가방이에요?
+6964	No, it's not my bag.	아니요, 제 가방이 아니에요.
+6965	Then whose is it?	그럼 누구 거예요?
+6966	then	그럼
+6967	It's Aisha's.	아이샤 씨 거예요.
+6968	is	
+6969	is not	
+6970	"있어요" means "have" or "be (somewhere)", and "없어요" means "don't have" or "not be (there)".	
+6971	"있다" means "have" and "be (there)"; "없다" means "don't have" and "not be (there)".	"있다" means "have" and "be (there)"; "없다" means "don't have" and "not be (there)"
+6972	For things you have, say "noun + 이/가 있어요". For where something is, say "place + 에 있어요".	가진 것은 "명사 + 이/가 있어요", 있는 곳은 "곳 + 에 있어요"로 말합니다.
+6973	In English, "have" and "be (somewhere)" are different words, but Korean uses "있다" for both. If there is "에", it means "be (somewhere)".	In English, "have" and "be (somewhere)" are different words, but in Korean both 
+6974	Do not say "안 있어요" instead of "없어요".	"없어요"는 "안 있어요"라고 하지 않습니다.
+6975	For where a respected person is, use "계세요": "교수님은 연구실에 계세요." (The professor is in the office.)	높이는 사람이 있는 곳은 "계세요"를 씁니다. "교수님은 연구실에 계세요."
+6976	I have a younger brother/sister.	저는 동생이 있어요.
+6977	to have, to be (somewhere)	있다
+6978	I don't have time now.	지금 시간이 없어요.
+6979	to not have, to not be there	없다
+6980	The TA is not in the department office now.	조교님은 지금 학과 사무실에 없어요.
+6981	(I) have time	시간이 있어요
+6982	(I) have no money	돈이 없어요
+6983	(I) am at home	집에 있어요
+6984	(He/She) is not at school	학교에 없어요
+6985	(I) have a question	질문이 있습니다
+6986	Sam, do you have time tomorrow?	샘 씨, 내일 시간 있어요?
+6987	Not in the morning. I have time in the afternoon.	오전에는 없어요. 오후에는 있어요.
+6988	morning (before noon)	오전
+6989	afternoon (after noon)	오후
+6990	Then let's meet in the afternoon. Where will you be?	그럼 오후에 만나요. 어디에 있을 거예요?
+6991	I'll be in the dormitory.	기숙사에 있을 거예요.
+6992	have, be (there)	
+6993	don't have, not be (there)	
+6994	A Korean sentence goes "who + what + do". The verb comes at the very end. This is the biggest difference from English.	한국어 문장은 "누가 + 무엇을 + 하다" 순서입니다. 동사가 맨 끝에 옵니다. 영어와 가장 크게 다른 점입니다.
+6995	In Korean, the verb comes at the end of the sentence, and describing words come first.	한국어는 동사가 문장 끝에 오고, 꾸미는 말이 앞에 옵니다.
+6996	English: I eat rice. Korean: 저는 밥을 먹어요 (I rice eat). You add particles like "은/는, 이/가, 을/를, 에" after nouns to show their role in the sentence.	English: I(저) eat(먹다) rice(밥). Korean: 저는 밥을 먹어요. Small words (particles) like "
+6997	A describing word comes before the word it describes. English "a big bag" is "큰 가방" (big bag) in Korean, the same order as English.	A describing word comes before the word it describes. "A big bag" in English is 
+6998	"Whose" also comes first: "my house" is "제 집".	"Whose what" also comes in the owner-first order. "My house" is "제 집".
+6999	I eat rice. / I have a meal.	저는 밥을 먹어요.

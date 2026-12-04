@@ -1,0 +1,356 @@
+# App labels: English	Монгол. {n} = a number. Please have a Mongolian speaker check it.
+Korean for JJ Campus Life	JJ кампусын амьдралын солонгос хэл
+lessons	хичээл
+sentences	өгүүлбэр
+words	үг
+EN	MN
+English	Монгол
+day in a row	өдөр дараалан
+lessons today	өнөөдрийн хичээл
+{n} / {n} lessons	{n} / {n} хичээл
+Next new lesson	Дараагийн шинэ хичээл
+Tips	Зөвлөгөө
+Sentences	Өгүүлбэр
+Words	Үг
+Quiz	Сорил
+Times	Удаа
+Speed	Хурд
+Play all	Бүгдийг тоглуулах
+Play lesson	Хичээл тоглуулах
+Pause · Resume	Түр зогсоох · Үргэлжлүүлэх
+Stop	Зогсоох
+Loop	Давтах
+Previous line	Өмнөх мөр
+Next line	Дараагийн мөр
+Useful expressions	Хэрэгтэй хэллэг
+Repeat	Давтах
+Pairs	Хосууд
+Dialogue	Харилцан яриа
+Repeat dialogue	Яриаг давтах
+Summary	Хураангуй
+Review questions	Давтлагын асуулт
+Show answer	Хариулт харах
+Hide answer	Хариулт нуух
+Related lessons	Холбоотой хичээл
+Next	Дараах
+Pause	Түр зогсоох
+Resume	Үргэлжлүүлэх
+Listen ·	Сонсох ·
+Listen	Сонсох
+Repeat (1–5 times) until you press it again. Your progress is saved on this device. To improve the app, only anonymous usage counts are sent (no name or e-mail).	Дахин дартал 1–5 удаа давтана. Таны ахиц энэ төхөөрөмжид хадгалагдана. Аппыг сайжруулахын тулд нэр, имэйлгүй, зөвхөн нэргүй ашиглалтын тоо илгээгдэнэ.
+⤓ Save audio in the app ·	⤓ Дууг аппад хадгалах ·
+All audio is saved in this app. You can listen without internet.	Бүх дуу энэ аппад хадгалагдсан. Интернэтгүй сонсож болно.
+Auto	Автомат
+☀ Light	☀ Цайвар
+☾ Dark	☾ Бараан
+Copyleft · Free to share and adapt	Copyleft · Чөлөөтэй хуваалцаж, өөрчилж болно
+Search in Korean or English (e.g. 밥, rice)	Солонгос эсвэл монголоор хайх (жишээ нь 밥, будаа)
+Language 언어	Хэл 언어
+Language	Хэл
+Main menu	Үндсэн цэс
+Sub menu	Дэд цэс
+Search	Хайх
+Choose a lesson	Хичээл сонгох
+Study mode	Суралцах горим
+Example	Жишээ
+Example {n}	Жишээ {n}
+Theme 화면	Өнгө 화면
+Text size 글자 크기	Үсгийн хэмжээ 글자 크기
+Theme	Өнгө
+Text size	Үсгийн хэмжээ
+Choose the right meaning · {n} / {n}	Зөв утгыг сонго · {n} / {n}
+Choose the right Korean word · {n} / {n}	Зөв солонгос үгийг сонго · {n} / {n}
+Listen and choose the word you hear · {n} / {n}	Сонсоод сонссон үгээ сонго · {n} / {n}
+Choose the word for the blank · {n} / {n}	Хоосон зайны үгийг сонго · {n} / {n}
+Next →	Дараах →
+← Previous	← Өмнөх
+Next lesson →	Дараагийн хичээл →
+How to form it	Хэрхэн бүтээх вэ
+Letters	Үсэг
+Table	Хүснэгт
+Word forms	Үгийн хэлбэр
+Example sentences	Жишээ өгүүлбэр
+Level	Түвшин
+Repeat group	Бүлгээр давтах
+Hide English	Монголыг нуух
+Done	Дууссан
+Mark as done	Дууссан гэж тэмдэглэх
+Hide reading	Уншлагыг нуух
+Show Korean notes	Солонгос тайлбар харах
+I know it	Мэднэ
+Tap to see the meaning	Утгыг харахын тулд дар
+Only words not learned yet	Зөвхөн сураагүй үгс
+Try again	Дахин оролдох
+Score	Оноо
+This lesson has no word cards.	Энэ хичээлд үгийн карт алга.
+You know every word!	Та бүх үгийг мэдэж байна!
+This lesson does not have enough words for a quiz.	Энэ хичээлд сорил хийх хангалттай үг алга.
+Choose the right meaning	Зөв утгыг сонго
+Choose the right Korean word	Зөв солонгос үгийг сонго
+Listen and choose the word you hear	Сонсоод сонссон үгээ сонго
+Choose the word for the blank	Хоосон зайны үгийг сонго
+Loading…	Ачаалж байна…
+Could not load the lesson. Please reload the page.	Хичээлийг ачаалж чадсангүй. Хуудсаа дахин ачаална уу.
+No results.	Илэрц алга.
+Searching…	Хайж байна…
+This device has no Korean voice. Please install a Korean voice in Settings, or use Chrome / Edge.	Энэ төхөөрөмжид солонгос дуу хоолой алга. Тохиргоонд солонгос дуу хоолой суулгах эсвэл Chrome / Edge ашиглана уу.
+All areas	Бүх хэсэг
+Check these again	Эдгээрийг дахин шалга
+Close. Try again. 조금 더!	Ойрхон. Дахин оролдоорой. 조금 더!
+English voice on · off	Монгол дуу асаах · унтраах
+Good, keep going!	Сайн байна, үргэлжлүүл!
+Great job!	Гайхалтай!
+Great! 잘했어요!	Маш сайн! 잘했어요!
+Hide text	Текст нуух
+Let's try again.	Дахин оролдъё.
+Listen first, then show the text.	Эхлээд сонсоод, дараа нь текстийг харуул.
+Listen with 🔊 and try again. 다시 들어 보세요.	🔊 дараад сонсоод дахин оролдоорой. 다시 들어 보세요.
+Listening… say the sentence	Сонсож байна… өгүүлбэрээ хэлээрэй
+Loop this line · off	Энэ мөрийг давтах · унтраах
+Mistake review	Алдааны давталт
+My mistakes	Миний алдаа
+My wrong ones	Миний буруу хариулт
+New questions	Шинэ асуулт
+New set	Шинэ багц
+New test	Шинэ шалгалт
+Only the wrong ones	Зөвхөн буруу хариулт
+Pause · Resume (idle: play lesson)	Түр зогсоох · Үргэлжлүүлэх (зогсож байхад: хичээл тоглуулах)
+Perfect!	Төгс!
+Play all lessons	Бүх хичээлийг тоглуулах
+Please allow the microphone for this site. 마이크를 허용해 주세요.	Энэ сайтад микрофон зөвшөөрнө үү. 마이크를 허용해 주세요.
+Practice questions	Дасгал асуулт
+Previous · next lesson	Өмнөх · дараагийн хичээл
+Previous · next line	Өмнөх · дараагийн мөр
+Review my mistakes	Алдаагаа давтах
+Script	Текст
+Sentences · Words · Quiz	Өгүүлбэр · Үг · Сорил
+Show text	Текст харуулах
+Show · hide this list	Энэ жагсаалтыг харуулах · нуух
+Slower · faster	Удаан · хурдан
+Start	Эхлэх
+Test sheet	Шалгалтын хуудас
+Try these again	Эдгээрийг дахин оролд
+✓ Correct	✓ Зөв
+{n} / {n} correct ({n} questions)	{n} / {n} зөв ({n} асуулт)
+✗ Not quite · Answer ①	✗ Буруу · Хариулт ①
+✗ Not quite · Answer ②	✗ Буруу · Хариулт ②
+✗ Not quite · Answer ③	✗ Буруу · Хариулт ③
+✗ Not quite · Answer ④	✗ Буруу · Хариулт ④
+TOPIK I Listening	TOPIK I Сонсгол
+TOPIK I Reading	TOPIK I Унших
+TOPIK II Listening	TOPIK II Сонсгол
+TOPIK II Reading	TOPIK II Унших
+Choose your language	Хэлээ сонгоно уу
+Korean stays Korean. Meanings, tips and help are shown in your language.	Солонгос хэл солонгосоороо үлдэнэ. Утга, зөвлөгөө, тусламж таны хэлээр гарна.
+You can change it any time with 🌐 at the top.	Дээд талын 🌐-ээр хүссэн үедээ сольж болно.
+Basic Conversation	Үндсэн яриа
+Hangeul	Хангыль
+Grammar	Дүрэм
+Vocabulary	Үгсийн сан
+Listening Practice	Сонсгол
+University Life	Их сургуулийн амьдрал
+Part-time Jobs	Цагийн ажил
+About Korea	Солонгосын тухай
+Help	Тусламж
+Vowels	Эгшиг
+Consonants	Гийгүүлэгч
+Final Consonants	Төгсгөлийн гийгүүлэгч
+Reading Letters	Үсэг унших
+Consonant Sounds	Гийгүүлэгчийн авиа
+Vowel Sounds	Эгшгийн авиа
+Final Sounds	Төгсгөлийн авиа
+Sound Changes	Авианы өөрчлөлт
+Intonation	Аялга
+Pronunciation Review	Дуудлагын давталт
+Greetings	Мэндчилгээ
+Family & People	Гэр бүл ба хүмүүс
+Numbers & Time	Тоо ба цаг
+Food & Dining	Хоол ба зоог
+Shopping	Худалдан авалт
+Getting Around	Зорчих
+Home & Housing	Гэр ба орон сууц
+Health	Эрүүл мэнд
+Bank & Phone	Банк ба утас
+Weather & Seasons	Цаг агаар ба улирал
+Free Time	Чөлөөт цаг
+Plans & Meetings	Төлөвлөгөө ба уулзалт
+Manners & Holidays	Ёс заншил ба баяр
+Sentence Basics	Өгүүлбэрийн үндэс
+Basic Particles	Үндсэн нөхцөл
+More Particles	Бусад нөхцөл
+Endings & Honorifics	Төгсгөл ба хүндэтгэл
+Tense	Цаг
+Negation & Ability	Үгүйсгэл ба чадвар
+Wishes & Suggestions	Хүсэл ба санал
+Requests & Rules	Хүсэлт ба дүрэм
+Linking: Order	Холбох: Дараалал
+Linking: Reasons	Холбох: Шалтгаан
+Modifiers	Тодотгол
+Guessing & Checking	Таамаг ба шалгах
+Reported Speech	Шууд бус яриа
+Change & State	Өөрчлөлт ба төлөв
+Irregular Verbs	Дүрмийн бус үйл үг
+Grammar Review	Дүрмийн давталт
+Opposites	Эсрэг утгатай үг
+Opposite Actions	Эсрэг үйлдэл
+Time & Space	Цаг ба орон зай
+Counters and Numbers	Тооллого үг ба тоо
+Two Number Systems	Хоёр тооны систем
+Honorifics and Speech Levels	Хүндэтгэл ба ярианы түвшин
+Speech Levels	Ярианы түвшин
+Calling and Passive Words	Дуудах ба үйлдэгдэх үг
+Happening vs Doing	Болох ба хийх
+Confusing Particles and Endings	Андуурмаар нөхцөл ба төгсгөл
+Similar Endings	Төстэй төгсгөл
+Confusing Verbs	Андуурмаар үйл үг
+Wearing Words	Өмсөх үгс
+Feelings	Мэдрэмж
+Degree, Time, Linkers, Questions	Хэмжээ, цаг, холбоос, асуулт
+Connectors	Холбоос үг
+Question Words	Асуух үг
+Campus & Job Words	Кампус ба ажлын үгс
+Similar Words Review	Төстэй үгсийн давталт
+People and Place Words	Хүн ба газрын үгс
+Place Words	Газрын үгс
+Word Roots	Үгийн язгуур
+School & Safety Roots	Сургууль ба аюулгүй байдлын язгуур
+Everyday Roots	Өдөр тутмын язгуур
+Making Words	Үг бүтээх
+Compound Words	Нийлмэл үг
+Loanwords	Харь үг
+Word Family Review	Үгийн гэр бүлийн давталт
+Test Guide	Шалгалтын заавар
+TOPIKⅠ Listening	TOPIKⅠ Сонсгол
+TOPIKⅠ Reading	TOPIKⅠ Унших
+TOPIKⅡ Listening	TOPIKⅡ Сонсгол
+TOPIKⅡ Writing	TOPIKⅡ Бичих
+TOPIKⅡ Reading	TOPIKⅡ Унших
+Vocabulary & Grammar	Үгсийн сан ба дүрэм
+Practice Tests	Туршилтын шалгалт
+Speaking	Ярих
+Overview	Тойм
+Land & Climate	Газар нутаг ба уур амьсгал
+History	Түүх
+Religion & Beliefs	Шашин ба итгэл үнэмшил
+Holidays	Баяр ёслол
+Food	Хоол
+Life & Manners	Амьдрал ба ёс заншил
+Culture & Arts	Соёл ба урлаг
+Places to Visit	Очих газрууд
+Discover Jeonbuk	Жоллабукийг нээе
+JJ University Campus	JJ их сургуулийн кампус
+Around Jeonju	Жонжүгийн орчим
+City of Taste	Амтны хот
+Tradition & Culture	Уламжлал ба соёл
+Festivals	Наадам
+Trips in Jeonbuk	Жоллабукийн аялал
+Living in Jeonju	Жонжүд амьдрах
+Campus Announcements	Кампусын зарлал
+Short Stories	Богино өгүүллэг
+Korean Folktales	Солонгос ардын үлгэр
+Daily Conversations	Өдөр тутмын яриа
+School & Class	Сургууль ба анги
+Announcements	Зарлал
+Radio & Daily Life	Радио ба өдөр тутам
+News	Мэдээ
+About the App	Аппын тухай
+How to Use	Хэрхэн ашиглах вэ
+Stats & Feedback	Статистик ба санал
+Korean Class	Солонгос хэлний хичээл
+Admission and Registration	Элсэлт ба бүртгэл
+Campus Facilities	Кампусын байгууламж
+Academic Calendar	Хичээлийн хуанли
+Lectures	Лекц
+Assignments and Presentations	Даалгавар ба илтгэл
+Exams and Grades	Шалгалт ба дүн
+Professors and Seniors	Профессор ба ахлах оюутан
+Housing	Байр
+Fees and Work	Төлбөр ба ажил
+Campus Life	Кампусын амьдрал
+Graduation and Careers	Төгсөлт ба ажил мэргэжил
+Settling In	Дасан зохицох
+Part-time work rules	Цагийн ажлын дүрэм
+Finding a job & interviews	Ажил хайх ба ярилцлага
+Contracts & pay	Гэрээ ба цалин
+Convenience store	Шөнө дөлийн дэлгүүр
+Cafe	Кафе
+Restaurant hall & kitchen	Ресторан ба гал тогоо
+Delivery & warehouse	Хүргэлт ба агуулах
+English teaching & tutoring	Англи хэл заах ба хувийн хичээл
+Events, interpreting & guiding	Арга хэмжээ, орчуулга, хөтөч
+Customers & phone	Үйлчлүүлэгч ба утас
+Solving problems	Асуудал шийдэх
+Answers	Хариулт
+Audio plays	Дуу тоглуулсан
+Average	Дундаж
+By area	Хэсгээр
+Came back	Буцаж ирсэн
+Devices	Төхөөрөмж
+Every day	Өдөр бүр
+Every month	Сар бүр
+How do you like JeyCampus?	JeyCampus танд хэр таалагдаж байна вэ?
+Later 나중에	Дараа 나중에
+Later	Дараа
+Learners	Суралцагч
+Lessons opened	Нээсэн хичээл
+Lessons per learner	Нэг суралцагчид ногдох хичээл
+Loading statistics…	Статистик ачаалж байна…
+Maybe 글쎄요	Магадгүй 글쎄요
+Most opened lessons	Хамгийн их нээгдсэн хичээл
+No 아니요	Үгүй 아니요
+Quiz average	Сорилын дундаж
+Quiz scores	Сорилын оноо
+Quizzes finished	Дуусгасан сорил
+Satisfaction	Сэтгэл ханамж
+Send	Илгээх
+Sentences spoken	Хэлсэн өгүүлбэр
+Stars	Од
+Systems	Систем
+TOPIK sets	TOPIK багц
+Thank you for your answer!	Хариулсанд баярлалаа!
+The statistics could not be loaded. Please try again with the internet on.	Статистикийг ачаалж чадсангүй. Интернэтээ асаагаад дахин оролдоно уу.
+Time of day (Korea)	Өдрийн цаг (Солонгос)
+Which menu helped you most?	Аль цэс танд хамгийн их тусалсан бэ?
+Would recommend	Санал болгох
+Would you recommend JeyCampus to a friend?	JeyCampus-ийг найздаа санал болгох уу?
+Yes 네	Тийм 네
+Anything to make the app better? (optional) 바라는 점 (선택)	Аппыг сайжруулах санал байна уу? (заавал биш) 바라는 점 (선택)
+▶ Watch the MV on YouTube	▶ YouTube-ээс MV үзэх
+Keyboard shortcuts	Гарын товчлол
+✗ Not quite · Answer	✗ Буруу · Хариулт
+↻ New audio	↻ Шинэ дуу
+✗ Try again · 다시 눌러 주세요	✗ Дахин оролд · 다시 눌러 주세요
+Save this word	Энэ үгийг хадгалах
+Mistakes & ☆	Алдаа ба ☆
+{n} words	{n} үг
+Mistake notebook	Алдааны дэвтэр
+wrong	буруу
+Remove from the list	Жагсаалтаас хасах
+Loading… please wait	Ачаалж байна… түр хүлээнэ үү
+Words you got wrong in quizzes and words you starred ☆ in Words. After a right answer in the review, choose to remove the word or keep it. Press ✕ to remove a word.	Сорилд буруу хариулсан үгс болон Үг хэсэгт ☆ тэмдэглэсэн үгс. Давтлагад зөв хариулсны дараа үгийг хасах эсвэл үлдээхээ сонгоно уу. Үгийг хасахын тулд ✕ дарна уу.
+✓ Correct!	✓ Зөв!
+Keep in the list	Жагсаалтад үлдээх
+Your progress is saved on this device. To improve the app, only anonymous usage counts are sent (no name or e-mail).	Таны ахиц энэ төхөөрөмжид хадгалагдана. Аппыг сайжруулахын тулд нэр, имэйлгүй, зөвхөн нэргүй ашиглалтын тоо илгээгдэнэ.
+Other lessons	Бусад хичээл
+Correct!	Зөв!
+The answer is	Хариулт нь
+Previous	Өмнөх
+A new version of JeyCampus is ready.	JeyCampus-ийн шинэ хувилбар бэлэн боллоо.
+Reload	Дахин ачаалах
+No internet connection. Lessons you opened before still work.	Интернэт холболт алга. Өмнө нээсэн хичээлүүд ажилласаар байна.
+The sound could not be downloaded, so the device voice is reading. Check the internet connection.	Дууг татаж чадсангүй, тиймээс төхөөрөмжийн дуу уншиж байна. Интернэт холболтоо шалгана уу.
+This lesson is not saved on this device yet. Connect to the internet and try again.	Энэ хичээл энэ төхөөрөмжид хараахан хадгалагдаагүй байна. Интернэтэд холбогдоод дахин оролдоно уу.
+Close	Хаах
+Day streak	Дараалсан өдөр
+My progress	Миний ахиц
+Today	Өнөөдөр
+Start with Play lesson	Хичээл тоглуулахаас эхлээрэй
+Every line plays in Korean, then in your language. Tap any line to hear it again.	Мөр бүр эхлээд солонгосоор, дараа нь таны хэлээр тоглогдоно. Аль ч мөрийг дарж дахин сонсоно уу.
+Then try Words and Quiz	Дараа нь Үг ба Сорилыг туршаарай
+Words shows each word with example sentences. Quiz checks what you learned.	Үг хэсэгт үг бүрийг жишээ өгүүлбэртэй харуулна. Сорил таны сурсныг шалгана.
+Your progress is saved here	Таны ахиц энд хадгалагдана
+A lesson counts after 10 seconds on screen. Come back each day to keep your streak.	Хичээл дэлгэц дээр 10 секунд байсны дараа тоологдоно. Дараалсан өдрөө хадгалахын тулд өдөр бүр ирээрэй.
+Skip	Алгасах
+Got it	Ойлголоо
+Show the first-visit tips again	Анхны зөвлөгөөг дахин харах
+days in a row	өдөр дараалан

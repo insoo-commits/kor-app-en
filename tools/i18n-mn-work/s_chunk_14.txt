@@ -1,0 +1,1000 @@
+14000	My older brother goes to a university in Seoul.	형은 서울에 있는 대학교에 다녀요.
+14001	to attend, to go to (regularly)	다니다
+14002	After I graduate from university, I want to work at a hotel.	대학교를 졸업하면 호텔에서 일하고 싶어요.
+14003	Drive slowly on campus.	캠퍼스 안에서는 천천히 운전하세요.
+14004	Please send me a campus map.	캠퍼스 지도를 보내 주세요.
+14005	department, major	학과
+14006	I'm a student in the Department of Business Administration.	저는 경영학과 학생이에요.
+14007	If you want to change your department, get advice.	학과를 바꾸고 싶으면 상담하세요.
+14008	The class is in lecture room 301 in Jiyeok Hyeoksin Hall.	수업은 지역혁신관 301호 강의실에서 해요.
+14009	Jiyeok Hyeoksin Hall	지역혁신관
+14010	Don't eat food in the lecture room.	강의실에서는 음식을 먹지 마세요.
+14011	The department office is on the second floor.	학과 사무실은 이 층에 있어요.
+14012	The department office door is locked.	학과 사무실 문이 잠겨 있어요.
+14013	to be locked	잠기다
+14014	Scholarship application forms are handed out at the department office.	장학금 신청서는 학과 사무실에서 나눠 줘요.
+14015	to hand out, to share	나누다
+14016	The dormitory is on campus.	기숙사는 캠퍼스 안에 있어요.
+14017	I live with a roommate in the dorm.	기숙사에서 룸메이트와 같이 살아요.
+14018	The dorm closes its doors at midnight.	기숙사는 밤 열두 시에 문을 닫아요.
+14019	twelve	열두
+14020	Which department are you in?	어느 학과 학생이에요?
+14021	I'm a student in Hotel Management. I came to Jeonju University this year.	호텔경영학과 학생입니다. 올해 전주대학교에 왔습니다.
+14022	Where on campus do you take your classes?	수업은 캠퍼스 어디에서 들어요?
+14023	I usually take them in a lecture room in Star Center.	보통 스타센터 강의실에서 듣습니다.
+14024	to go to school	학교에 다니다
+14025	to graduate from university	대학교를 졸업하다
+14026	campus tour	캠퍼스 투어
+14027	I take classes in the lecture room.	강의실에서 수업을 들어요
+14028	Native Korean words used in speech pair up with Chinese-origin words used in documents. They mean the same but differ in style.	말할 때 쓰는 고유어와 서류에 쓰는 한자어가 짝을 이룹니다. 뜻은 같고 말씨가 다릅니다.
+14029	In speech use "고치다, 바꾸다"; in documents and on signs use "수리, 교체, 점검".	말로는 "고치다, 바꾸다", 서류와 안내판은 "수리, 교체, 점검"입니다.
+14030	Signs use Chinese-origin words: "수리 중" (under repair), "점검 중" (under inspection), "사용 금지" (do not use), "교체 필요" (needs replacing).	안내판은 한자어로 되어 있습니다. "수리 중"(under repair), "점검 중"(under inspection), "사용 금지"(do no
+14031	"교체" means replacing an old thing with a new one, and "교환" means swapping one thing for another. In shops, you see "교환, 환불" (exchange, refund).	"교체"는 낡은 것을 새것으로 가는 것이고, "교환"은 서로 맞바꾸는 것입니다. 가게에서는 "교환, 환불"입니다.
+14032	to fix, to correct	고치다
+14033	I fixed my bike.	자전거를 고쳤어요.
+14034	Please correct the wrong letters.	틀린 글자를 고쳐 주세요.
+14035	Please correct the wrong name on this document.	이 서류에 틀린 이름을 고쳐 주세요.
+14036	Under repair.	수리 중입니다.
+14037	It takes two days to repair.	수리하는 데 이틀 걸립니다.
+14038	How much does it cost to repair a phone screen?	휴대폰 화면을 수리하는 데 얼마예요?
+14039	I changed my phone case.	휴대폰 케이스를 바꿨어요.
+14040	case	케이스
+14041	Can I change seats?	자리를 바꿔도 돼요?
+14042	Can I change to a room on the first floor?	방을 일 층으로 바꿀 수 있어요?
+14043	to replace (old with new)	교체하다
+14044	Please replace the filter.	필터를 교체하십시오.
+14045	I had the tires replaced.	타이어를 교체했어요.
+14046	The fluorescent light is flickering, so please replace it.	형광등이 깜빡거려서 교체해 주세요.
+14047	fluorescent light	형광등
+14048	Please exchange it for another size.	다른 사이즈로 교환해 주세요.
+14049	You can exchange it if you have the receipt.	영수증이 있으면 교환할 수 있어요.
+14050	It's too small, so I'd like to exchange it for a bigger size.	작아서 큰 사이즈로 교환하고 싶어요.
+14051	to inspect, to check	점검하다
+14052	Check your assignment once more before you submit it.	제출하기 전에 과제를 한 번 더 점검하세요.
+14053	once more	한 번 더
+14054	I had my car checked.	자동차를 점검받았어요.
+14055	The dormitory checks the fire extinguishers every month.	기숙사에서는 매달 소화기를 점검해요.
+14056	If something is wrong, report it right away.	이상이 있으면 바로 보고하세요.
+14057	problem, something wrong	이상
+14058	I reported our team project's progress to the professor.	팀 프로젝트 진행 상황을 교수님께 보고했어요.
+14059	progress	진행 상황
+14060	Be sure to report even small accidents in the dorm.	기숙사에서 생긴 작은 사고도 꼭 보고하세요.
+14061	to happen	생기다
+14062	accident	사고
+14063	Excuse me, the dormitory washing machine is making a strange noise.	저기요, 기숙사 세탁기에서 이상한 소리가 납니다.
+14064	to come out (a sound)	나다
+14065	Stop it right away. Let's check it.	바로 멈춰요. 점검해 봅시다.
+14066	I think the belt is worn out. Do we need to change it?	벨트가 낡은 것 같습니다. 바꿔야 합니까?
+14067	Yes, we'll have to replace it. Put up an "Under repair" sign.	네, 교체해야겠어요. "수리 중" 표시를 붙여 놓아요.
+14068	to replace	교체하다
+14069	to put up, to attach	붙이다
+14070	to replace, to exchange	바꾸다
+14071	under inspection	
+14072	do not use	사용 금지
+14073	Words for finishing something. If it ends by itself, use "끝나다"; if you finish it, "마치다, 끝내다"; in documents, "완료하다".	일이 끝나는 것을 나타내는 말입니다. 저절로 끝나면 "끝나다", 내가 끝맺으면 "마치다, 끝내다", 서류에서는 "완료하다"입니다.
+14074	If it ends by itself, "끝나다"; if you finish it, "끝내다, 마치다"; in documents, "완료".	저절로는 "끝나다", 내가 하면 "끝내다, 마치다", 서류는 "완료"입니다.
+14075	When you say you are done, use "다 했습니다", "마쳤습니다", "완료했습니다". Each one is more formal than the one before.	끝났다고 말할 때는 "다 했습니다", "마쳤습니다", "완료했습니다"를 씁니다. 뒤로 갈수록 격식 있는 말입니다.
+14076	On screens or documents, "완료" means "completed", "진행 중" means "in progress", and "예정" means "scheduled".	화면이나 서류의 "완료"는 "completed", "진행 중"은 "in progress", "예정"은 "scheduled"입니다.
+14077	"끝" is a noun: "이제 끝이에요" (It's over now), "끝까지 하세요" (Do it to the end).	"끝"은 명사입니다. "이제 끝이에요"(It's over now), "끝까지 하세요"(Do it to the end).
+14078	to end, to be over	끝나다
+14079	Class is over.	수업이 끝났어요.
+14080	Before the semester ends, sign up for next semester's classes.	학기가 끝나기 전에 다음 학기 수강 신청을 해요.
+14081	Finish it today.	오늘 안에 끝내세요.
+14082	Finish the work quickly and take a rest.	일을 빨리 끝내고 쉬어요.
+14083	Finish the cleaning too before you go home.	청소까지 끝내고 집에 가세요.
+14084	until, to, even	-까지
+14085	Let me know when you finish the assignment.	과제를 마치면 말해 주세요.
+14086	I finished class.	수업을 마쳤어요.
+14087	When you finish the training, you get a certificate.	교육을 마치면 수료증을 줘요.
+14088	education, training	교육
+14089	to complete (formal)	완료하다
+14090	I have completed submitting the assignment.	과제 제출을 완료했습니다.
+14091	Registration is complete.	등록이 완료되었습니다.
+14092	When the money transfer is complete, you get a text.	송금이 완료되면 문자가 와요.
+14093	to finish (doing)	다 하다
+14094	Did you finish the assignment?	과제 다 했어요?
+14095	I'm not done yet. Please wait a little.	아직 다 못 했어요. 조금만 기다려 주세요.
+14096	The deadline is tomorrow.	마감이 내일이에요.
+14097	The application deadline is Friday.	신청 마감은 금요일이에요.
+14098	The deadline for visa extension applications is next week.	비자 연장 신청 마감이 다음 주예요.
+14099	Boss, I've finished all of today's work.	사장님, 오늘 일을 모두 마쳤습니다.
+14100	Is the cleaning done too?	청소도 끝났어요?
+14101	Yes, I've even finished tidying up.	네, 정리까지 완료했습니다.
+14102	to complete	완료하다
+14103	Good work today. You can go home now.	수고했어요. 이제 집에 가요.
+14104	to work hard (수고했어요 = good work)	수고하다
+14105	class starts	
+14106	class ends	
+14107	The work is over.	일이 끝났어요
+14108	I finished the work.	일을 끝냈어요
+14109	I have finished the assignment.	과제를 마쳤습니다
+14110	Preparation is complete.	준비를 완료했습니다
+14111	completed	
+14112	"-원" means a person who belongs to and works at a place. It is like "staff" or "worker" in English, but it goes at the end of the word.	"-원" means a person who belongs to and works at a place. It is like "staff" or "
+14113	Words that end in "-원" are people who work at that place.	"-원"으로 끝나는 낱말은 그곳에서 일하는 사람입니다.
+14114	The order is the same as in English: bank + worker = 은행 + 원.	The order is the same as in English: bank + worker = 은행 + 원.
+14115	Even if you have never seen a word before, if it ends in "-원", it is often a person: 상담원 (counselor), 배달원 (delivery person), 연구원 (researcher).	Even if you have never seen a word before, if it ends in "-원", it is often a per
+14116	security guard	경비원
+14117	The dorm security guard is kind.	기숙사 경비원 아저씨는 친절해요.
+14118	man, sir	아저씨
+14119	At night, a security guard goes around the school.	밤에는 경비원이 학교를 돌아요.
+14120	to go around	돌다
+14121	I left my package with the security guard.	경비원에게 택배를 맡겼어요.
+14122	parcel delivery, package	택배
+14123	to leave (something) with, to entrust	맡기다
+14124	Ask a staff member.	직원에게 물어보세요.
+14125	There are two staff members in the department office.	학과 사무실에 직원이 두 명 있어요.
+14126	department (at a university)	학과
+14127	people (counter for people)	명
+14128	to be, to have	있다
+14129	If you don't know something, ask the office staff.	모르는 건 사무실 직원에게 물어보세요.
+14130	bank clerk	은행원
+14131	My older sister is a bank clerk.	언니는 은행원이에요.
+14132	The bank clerk opened a bank account for me.	은행원이 통장을 만들어 줬어요.
+14133	The bank clerk told me how to send money abroad.	은행원이 해외 송금 방법을 알려 줬어요.
+14134	sending money, money transfer	송금
+14135	staff (at a restaurant or shop)	종업원
+14136	We are hiring staff.	종업원을 구합니다.
+14137	I asked the server for water.	종업원에게 물을 달라고 했어요.
+14138	to ask for (-아/어 달라고 = to ask someone to…)	달다
+14139	I saw a notice that a restaurant is hiring staff.	식당 종업원을 구한다는 공고를 봤어요.
+14140	civil servant, government worker	공무원
+14141	My father is a civil servant.	아버지는 공무원이세요.
+14142	The civil service exam is difficult.	공무원 시험은 어려워요.
+14143	The civil servant at the district office kindly explained the documents.	구청 공무원이 서류를 친절하게 설명해 줬어요.
+14144	district office	구청
+14145	salesperson	판매원
+14146	I work as a salesperson at a supermarket.	마트에서 판매원으로 일해요.
+14147	The salesperson explained how to use it.	판매원이 사용법을 설명해 줬어요.
+14148	how to use	사용법
+14149	I asked the phone salesperson about phone plans.	휴대폰 판매원에게 요금제를 물어봤어요.
+14150	What does your older brother do, Sam?	샘 씨 형은 무슨 일을 해요?
+14151	My older brother is a civil servant, and my older sister is a bank clerk.	형은 공무원이고 누나는 은행원이에요.
+14152	Sam, did you have a part-time job in the US?	샘 씨는 미국에서 아르바이트를 했어요?
+14153	the US, America	미국
+14154	Yes, I was a salesperson at a bookstore.	네, 서점 판매원이었어요.
+14155	bookstore	서점
+14156	staff (at a shop)	종업원
+14157	civil servant	
+14158	처음 보는 낱말입니다. "배달원"은? person / place	
+14159	"-사" is a person who works with a skill or qualification they learned. It is close to English endings like "-er" and "-ist" (teacher, pharmacist).	"-사" is a person who works with a skill or qualification they learned. It is clo
+14160	Words that end in "-사" are people with a skill or qualification.	"-사"로 끝나는 낱말은 기술이나 자격을 가진 사람입니다.
+14161	When you call someone, add "님": 기사님, 간호사님, 약사님. You call a doctor "의사 선생님".	부를 때는 "님"을 붙입니다. 기사님, 간호사님, 약사님. 의사는 "의사 선생님"이라고 부릅니다.
+14162	Other words with "-사": 변호사 (lawyer), 미용사 (hairdresser), 교사 (teacher), 운전기사 (driver).	Other words with "-사": 변호사 (lawyer), 미용사 (hairdresser), 교사 (teacher), 운전기사 (driv
+14163	The "사" in "식사, 인사, 역사" is not a person. There are several "사" with different meanings.	"식사, 인사, 역사"의 "사"는 사람이 아닙니다. 뜻이 다른 "사"가 여럿 있습니다.
+14164	teacher (here: polite word for a doctor)	선생님
+14165	The doctor told me to get plenty of rest.	의사가 푹 쉬라고 했어요.
+14166	well, fully (rest)	푹
+14167	The doctor told me not to lift anything heavy for a week.	의사가 일주일 동안 무거운 걸 들지 말래요.
+14168	The nurse gave me a shot.	간호사가 주사를 놓았어요.
+14169	to give (a shot)	놓다
+14170	The nurse called my name.	간호사가 이름을 불렀어요.
+14171	Ask the nurse what day you get your shot.	간호사에게 주사 맞는 날을 물어보세요.
+14172	cook, chef	요리사
+14173	The cook at this restaurant is Korean.	이 식당 요리사는 한국 사람이에요.
+14174	My older brother is a hotel chef.	형은 호텔 요리사예요.
+14175	The cook at the school cafeteria made Myanmar food for us.	학교 식당 요리사님이 미얀마 음식을 만들어 주셨어요.
+14176	driver, technician	기사
+14177	Driver, please let me off here.	기사님, 여기에서 내려 주세요.
+14178	driver (polite)	기사님
+14179	to give (주세요 = please…)	주다
+14180	The air conditioner technician came.	에어컨 기사가 왔어요.
+14181	The boiler broke, so I called a repair technician.	보일러가 고장 나서 수리 기사를 불렀어요.
+14182	I want to be an interpreter.	저는 통역사가 되고 싶어요.
+14183	Is there an interpreter at the hospital?	병원에 통역사가 있어요?
+14184	You can ask for an interpreter when you go to the police station.	경찰서에 갈 때 통역사를 요청할 수 있어요.
+14185	pharmacist	약사
+14186	Ask the pharmacist.	약사에게 물어보세요.
+14187	The pharmacist told me how to take the medicine.	약사가 약 먹는 방법을 알려 줬어요.
+14188	Ask the pharmacist if you can take it with other medicine.	약사에게 다른 약과 같이 먹어도 되는지 물어보세요.
+14189	other (다른 = other)	다르다
+14190	Sam, please come in. The doctor is waiting for you.	샘 님, 들어오세요. 의사 선생님이 기다리세요.
+14191	Okay. Um, I'm worried because I can't speak Korean well.	네. 저, 한국어를 잘 못해서 걱정이에요.
+14192	to not be good at	못하다
+14193	It's okay. An English interpreter will help you by phone.	괜찮아요. 영어 통역사가 전화로 도와줄 거예요.
+14194	phone	전화
+14195	cook	
+14196	"-자" is a person who does that thing (like "-er" in English), and "-가" is a person who is an expert in it (like "-ist"). You see them a lot in documents and the news.	"-자" is a person who does that thing (like "-er" in English), and "-가" is a pers
+14197	"-자" is a person who does it, and "-가" is a person who is an expert in it.	"-자"는 그 일을 하는 사람, "-가"는 전문으로 하는 사람입니다.
+14198	"-자" in documents: 참가자 (participant), 사용자 (user, employer), 보호자 (guardian), 환자 (patient), 가입자 (member, insured person).	"-자" in documents: 참가자 (participant), 사용자 (user, employer), 보호자 (guardian), 환자 (
+14199	In a part-time job contract, "사용자" is the employer and "근로자" is me (the employee).	In a part-time job contract, "사용자" is the boss (employer) and "근로자" is me (emplo
+14200	applicant	신청자
+14201	There are many scholarship applicants.	장학금 신청자가 많아요.
+14202	Dorm applicants, hand in your documents by tomorrow.	기숙사 신청자는 내일까지 서류를 내세요.
+14203	Write the applicant's name here.	신청자 이름을 여기에 쓰세요.
+14204	technician, engineer	기술자
+14205	An air conditioner technician came to the dorm.	에어컨 기술자가 기숙사에 왔어요.
+14206	The technician fixed the washing machine.	기술자가 세탁기를 고쳤어요.
+14207	I want to learn skills and work as a technician in my hometown.	기술을 배워서 고향에서 기술자로 일하고 싶어요.
+14208	skill, technique	기술
+14209	manager	관리자
+14210	Report to the manager.	관리자에게 보고하세요.
+14211	The building manager opens the door every day.	건물 관리자가 매일 문을 열어요.
+14212	Get the key from the dorm manager.	기숙사 관리자에게 열쇠를 받으세요.
+14213	I will put you through to the person in charge.	담당자를 바꿔 드리겠습니다.
+14214	to transfer (a phone call)	바꾸다
+14215	Who is the person in charge?	담당자가 누구예요?
+14216	The person in charge is on vacation, so they told me to come next week.	담당자가 휴가라서 다음 주에 오래요.
+14217	to come (오래요 = they told me to come)	오다
+14218	businessperson	사업가
+14219	My uncle is a businessperson.	삼촌은 사업가예요.
+14220	My dream is to become a businessperson.	사업가가 되는 게 꿈이에요.
+14221	I will study business administration and become a businessperson.	경영학을 공부해서 사업가가 될 거예요.
+14222	expert	전문가
+14223	Leave it to an expert.	전문가에게 맡기세요.
+14224	He is a computer expert.	그분은 컴퓨터 전문가예요.
+14225	For visa problems, talk to an expert.	비자 문제는 전문가와 상담하세요.
+14226	to consult, to talk with	상담하다
+14227	Hello. I'm calling about my alien registration card.	여보세요. 외국인등록증 때문에 전화했습니다.
+14228	alien registration card (ID for foreigners)	외국인등록증
+14229	Yes, I'll put you through to the person in charge. Please wait a moment.	네, 담당자를 바꿔 드리겠습니다. 잠시만 기다려 주세요.
+14230	Hello, I'm taking the call. Are you the applicant yourself?	전화 바꿨습니다. 신청자 본인이세요?
+14231	to take over (the phone)	바꾸다
+14232	oneself, the person himself/herself	본인
+14233	Yes, this is me.	네, 본인입니다.
+14234	employer	
+14235	employee	
+14236	guardian	
+14237	"-님" is used to address people with respect. It is like "Mr./Ms." or "sir/madam" in English, but it goes after the word.	"-님" is used to address people with respect. It is like "Mr./Ms." or "sir/madam"
+14238	"-님" goes after a job title or name to show respect.	"-님"은 사람을 높여 부를 때 직함이나 이름 뒤에 붙입니다.
+14239	Add "님" after a job title when you call someone: 교수님, 총장님 (university president), 사장님, 기사님. Calling someone "교수!" without "님" is very rude.	직함 뒤에 "님"을 붙여 부릅니다. 교수님, 총장님, 사장님, 기사님. "님" 없이 "교수!"라고 부르면 큰 실례입니다.
+14240	Do not add "님" when you talk about yourself. "저는 샘 님입니다" is wrong.	나를 말할 때는 "님"을 붙이지 않습니다. "저는 샘 님입니다"는 틀립니다.
+14241	The professor gave us homework.	교수님이 숙제를 내 주셨어요.
+14242	to give (homework)	내다
+14243	I asked my Korean professor to correct my pronunciation.	한국어 교수님께 발음을 고쳐 달라고 했어요.
+14244	owner, boss (of a shop)	사장님
+14245	The boss is calling you.	사장님께서 부르십니다.
+14246	The convenience store owner raised my hourly pay.	편의점 사장님이 시급을 올려 주셨어요.
+14247	hourly pay	시급
+14248	I told the owner I would take time off during the exam period.	사장님께 시험 기간에 쉬겠다고 말씀드렸어요.
+14249	to rest, to take time off	쉬다
+14250	Sir/Madam, please come this way.	손님, 이쪽으로 오세요.
+14251	A guest is coming to my house today.	오늘 집에 손님이 와요.
+14252	When guests come, give them water first.	손님이 오시면 물을 먼저 드리세요.
+14253	customer (polite)	고객님
+14254	Please wait a moment, sir/madam.	고객님, 잠시만 기다려 주세요.
+14255	Here is your card, sir/madam.	고객님, 카드 여기 있습니다.
+14256	Please sign here, sir/madam.	고객님, 여기에 서명해 주세요.
+14257	parents (polite)	부모님
+14258	My parents are healthy.	부모님이 건강하세요.
+14259	My parents send me living expenses every month.	부모님이 매달 생활비를 보내 주세요.
+14260	Thank you, driver.	기사님, 감사합니다.
+14261	Driver, please go to the airport.	기사님, 공항으로 가 주세요.
+14262	Driver, I'm getting off at the next stop.	기사님, 다음 정류장에서 내려요.
+14263	Sir/Madam, may I have your name?	고객님, 성함이 어떻게 되세요?
+14264	customer (polite, at a bank)	고객님
+14265	It's Sam.	샘입니다.
+14266	Sam, please go to window number 3.	샘 님, 삼 번 창구로 가세요.
+14267	owner, boss (polite)	사장님
+14268	"-생" means a person who learns. It is like "student" in English, but it goes at the end of the word.	
+14269	Words that end in "-생" are people who learn.	"-생"으로 끝나는 낱말은 배우는 사람입니다.
+14270	By school level, we say 초등학생 (elementary school student), 중학생 (middle school student), 고등학생 (high school student), 대학생 (university student).	By school level, we say 초등학생 (elementary school student), 중학생 (middle school stu
+14271	In shops, people sometimes call young people "학생": "학생, 이거 떨어졌어요." (Excuse me, you dropped this.)	가게에서 젊은 사람을 "학생"이라고 부르기도 합니다. "학생, 이거 떨어졌어요."
+14272	"선생" (teacher) and "학생" (student) are a pair. The "생" in "선생" is the same character.	"선생" (teacher) and "학생" (student) are a pair. The "생" in "선생" is the same charac
+14273	I am a student in a Korean class.	저는 한국어 교실 학생이에요.
+14274	The students are waiting for the bus.	학생들이 버스를 기다려요.
+14275	Most students in our Korean class are international students.	우리 한국어 수업 학생은 대부분 유학생이에요.
+14276	My younger brother/sister is a university student.	동생은 대학생이에요.
+14277	I learned Korean when I was a university student.	대학생 때 한국어를 배웠어요.
+14278	My younger brother/sister will also become a university student next year.	동생도 내년에 대학생이 돼요.
+14279	There are many Nepali students in Korea.	한국에 네팔 유학생이 많아요.
+14280	I live in the international student dormitory.	유학생 기숙사에 살아요.
+14281	I made friends at a meeting of Pakistani students.	파키스탄 유학생 모임에서 친구를 사귀었어요.
+14282	meeting, club	모임
+14283	I am a scholarship student.	저는 장학생이에요.
+14284	Scholarship students need good grades.	장학생은 성적이 좋아야 해요.
+14285	I was chosen as a scholarship student this semester.	이번 학기에 장학생으로 뽑혔어요.
+14286	to be chosen	뽑히다
+14287	I am a graduate of this school.	저는 이 학교 졸업생이에요.
+14288	Graduates came to visit the school.	졸업생들이 학교에 찾아왔어요.
+14289	to come and visit	찾아오다
+14290	A senior student who graduated told me about jobs.	졸업생 선배가 취업 정보를 알려 줬어요.
+14291	There is a welcome party for new students.	신입생 환영회가 있어요.
+14292	welcome party	환영회
+14293	How many new students are there?	신입생이 몇 명이에요?
+14294	New students get a school tour in the first week.	신입생은 첫 주에 학교 안내를 받아요.
+14295	Maria, are you a student?	마리아 씨는 학생이에요?
+14296	Yes, I'm an international student. I go to Jeonju University.	네, 유학생이에요. 전주대학교에 다녀요.
+14297	to attend, to go (regularly)	다니다
+14298	Sam, are you an international student too?	샘 씨도 유학생이에요?
+14299	Yes, I'm an international student too. I'm a freshman in Business Administration.	네, 저도 유학생이에요. 경영학과 신입생이에요.
+14300	"-실" means room. It is like "room" in English (classroom, restroom), and it also goes at the end of the word.	
+14301	Words that end in "-실" are names of rooms.	"-실"로 끝나는 낱말은 방의 이름입니다.
+14302	The order is the same as in English: class + room = 교 + 실.	The order is the same as in English: class + room = 교 + 실.
+14303	Even if you don't know a word, if it ends in "-실", it is the name of a room: 대기실 (waiting room), 응급실 (emergency room), 샤워실 (shower room).	모르는 낱말도 "-실"로 끝나면 방의 이름입니다. 대기실, 응급실, 샤워실.
+14304	If "에, 이, 은" comes after "실", the ㄹ sound moves to the next syllable: 교실에 [교시레].	"실" 뒤에 "에, 이, 은"이 오면 ㄹ 소리가 뒤로 넘어갑니다. 교실에 [교시레].
+14305	There are many students in the classroom.	교실에 학생이 많아요.
+14306	The Korean classroom is on the 3rd floor.	한국어 교실은 3층이에요.
+14307	I turned on the classroom air conditioner before class.	수업 전에 교실 에어컨을 켰어요.
+14308	The office is on the 2nd floor.	사무실은 2층에 있어요.
+14309	Please come to the office.	사무실로 오세요.
+14310	Go to the department office and hand in the scholarship application.	학과 사무실에 가서 장학금 신청서를 내세요.
+14311	If you need to go to the restroom during class, tell the professor.	수업 중에 화장실에 갈 때는 교수님께 말하세요.
+14312	meeting room	회의실
+14313	We have a team project meeting in the meeting room.	회의실에서 팀 프로젝트 회의를 해요.
+14314	Meet in the meeting room at 3.	3시에 회의실로 모이세요.
+14315	to gather, to meet	모이다
+14316	Reserve the library meeting room before you use it.	도서관 회의실은 예약하고 쓰세요.
+14317	to reserve, to book	예약하다
+14318	lounge, break room	휴게실
+14319	Take a rest in the break room.	휴게실에서 쉬세요.
+14320	There is coffee in the break room.	휴게실에 커피가 있어요.
+14321	Take off your shoes and rest in the break room.	휴게실에서는 신발을 벗고 쉬세요.
+14322	changing room, locker room	탈의실
+14323	Change into your gym clothes in the changing room.	탈의실에서 운동복으로 갈아입으세요.
+14324	The men's locker room is on the left.	남자 탈의실은 왼쪽이에요.
+14325	man	남자
+14326	I lost the key to my locker in the locker room.	탈의실 사물함 열쇠를 잃어버렸어요.
+14327	Excuse me. Where is the locker room?	실례합니다. 탈의실이 어디예요?
+14328	to excuse oneself (실례합니다 = excuse me)	실례하다
+14329	It's next to the office on the 2nd floor.	2층 사무실 옆에 있어요.
+14330	Is the break room on the 2nd floor too?	휴게실도 2층에 있어요?
+14331	break room	휴게실
+14332	No, the break room is in front of the restroom on the 1st floor.	아니요, 휴게실은 1층 화장실 앞이에요.
+14333	처음 보는 낱말입니다. "응급실"은 어떤 곳일까요? shop / room / street	
+14334	shop	가게
+14335	street	길
+14336	"-장" means a large place where you do something. It is close to English words like "place", "field" or "yard" (parking lot, sports field).	"-장" means a large place where you do something. It is close to English words li
+14337	Words that end in "-장" are large places where you do something.	"-장"으로 끝나는 낱말은 무엇을 하는 넓은 곳입니다.
+14338	"-실" is a closed room, and "-장" is a wide, open place: 교실 and 운동장, 탈의실 and 주차장.	"-실"은 닫힌 방이고 "-장"은 넓게 트인 곳입니다. 교실과 운동장, 탈의실과 주차장.
+14339	Other words with "-장": 수영장 (swimming pool), 경기장 (stadium), 스키장 (ski resort), 공연장 (concert hall), 예식장 (wedding hall).	Other words with "-장": 수영장 (swimming pool), 경기장 (stadium), 스키장 (ski resort), 공연장
+14340	There is also a "-장" that means a person. The "장" in 사장 (owner), 총장 (university president), 학과장 (head of department) means "head, leader".	There is also a "-장" that means a person. The "장" in 사장 (owner), 총장 (university 
+14341	test site, exam room	시험장
+14342	Go to the test site early.	시험장에 일찍 가세요.
+14343	The TOPIK test site is our school.	토픽 시험장이 우리 학교예요.
+14344	TOPIK (Korean language test)	토픽
+14345	our	우리
+14346	Turn off your phone at the test site.	시험장에서는 휴대폰을 끄세요.
+14347	The market is crowded in the morning.	시장은 아침에 사람이 많아요.
+14348	Vegetables are cheaper at the market than at the supermarket.	시장은 마트보다 채소가 싸요.
+14349	The parking lot is underground.	주차장은 지하에 있어요.
+14350	underground, basement	지하
+14351	The parking lot is completely full.	주차장이 꽉 찼어요.
+14352	completely, tightly	꽉
+14353	Watch out for cars in the parking lot.	주차장에서는 차를 조심하세요.
+14354	I tried on clothes at the store.	매장에서 옷을 입어 봤어요.
+14355	On weekends, I work part-time at a cosmetics store.	주말에 화장품 매장에서 아르바이트해요.
+14356	cosmetics	화장품
+14357	Don't eat food inside the store.	매장 안에서는 음식을 먹지 마세요.
+14358	We play soccer on the sports field.	운동장에서 축구를 해요.
+14359	I ran three laps around the field.	운동장을 세 바퀴 뛰었어요.
+14360	lap, round	바퀴
+14361	At lunchtime, we kick a ball on the field.	점심시간에 운동장에서 공을 차요.
+14362	to kick	차다
+14363	The bus arrival times are shown on the sign at the bus stop.	정류장 전광판에 버스 도착 시간이 나와요.
+14364	Minha, where do I park my car at school?	민하 씨, 학교에서 차는 어디에 세워요?
+14365	to park, to stop	세우다
+14366	There is a student parking lot behind the library.	도서관 뒤에 학생 주차장이 있어요.
+14367	If I come by bus, where do I get off?	버스로 오면 어디에서 내려요?
+14368	where (at)	어디에서
+14369	Get off at the stop in front of the market and walk for five minutes.	시장 앞 정류장에서 내려서 오 분 걸어와요.
+14370	large place	
+14371	"사장"의 "장"은? place / head (leader)	
+14372	head (leader)	
+14373	"-소" is a place that does a service for you, and "-점" is a shop that sells things.	
+14374	"-소" is a place that does a service, and "-점" is a shop that sells things.	"-소"는 일을 해 주는 곳, "-점"은 물건을 파는 가게입니다.
+14375	Other words with "-소": 정비소 (car repair shop), 보건소 (public health center), 파출소 (police box), 매표소 (ticket office), 안내소 (information desk).	Other words with "-소": 정비소 (car repair shop), 보건소 (public health center), 파출소 (p
+14376	Other words with "-점": 매점 (snack shop), 본점 (main branch), 지점 (branch), 면세점 (duty-free shop).	Other words with "-점": 매점 (snack shop), 본점 (main branch), 지점 (branch), 면세점 (duty
+14377	gas station	주유소
+14378	I put gas in the car at the gas station.	주유소에서 기름을 넣었어요.
+14379	gas, oil	기름
+14380	Is there a gas station near here?	이 근처에 주유소가 있어요?
+14381	You can use the restroom at the gas station.	주유소에서 화장실을 쓸 수 있어요.
+14382	dry cleaner's, laundry shop	세탁소
+14383	I left my clothes at the dry cleaner's.	세탁소에 옷을 맡겼어요.
+14384	I picked up my clothes from the dry cleaner's.	세탁소에서 옷을 찾아왔어요.
+14385	to pick up (and bring back)	찾아오다
+14386	Take your winter jacket to the dry cleaner's.	겨울 점퍼는 세탁소에 맡기세요.
+14387	management, control	관리
+14388	The office opens at nine.	사무소는 아홉 시에 문을 열어요.
+14389	You have to make a reservation before going to the immigration office.	출입국 사무소는 예약하고 가야 해요.
+14390	I bought ramyeon at the convenience store.	편의점에서 라면을 샀어요.
+14391	The convenience store is open 24 hours.	편의점은 이십사 시간 열어요.
+14392	You can send packages at the convenience store.	편의점에서 택배를 보낼 수 있어요.
+14393	There are many restaurants near here.	이 근처에 음식점이 많아요.
+14394	That restaurant is closed on Sundays.	그 음식점은 일요일에 쉬어요.
+14395	Restaurants near the school are crowded at lunch.	학교 근처 음식점은 점심에 붐벼요.
+14396	department store	백화점
+14397	Department stores are expensive.	백화점은 비싸요.
+14398	I bought a present at the department store.	백화점에서 선물을 샀어요.
+14399	I bought presents for my parents during the department store sale.	백화점 세일 때 부모님 선물을 샀어요.
+14400	I bought a Korean book at the bookstore.	서점에서 한국어 책을 샀어요.
+14401	Does the bookstore have dictionaries?	서점에 사전이 있어요?
+14402	I bought a Korean test workbook at the bookstore.	서점에서 한국어 시험 문제집을 샀어요.
+14403	Is there a dry cleaner's near here?	이 근처에 세탁소가 있어요?
+14404	Yes, it's next to the convenience store.	네, 편의점 옆에 있어요.
+14405	Where is the convenience store?	편의점은 어디에 있어요?
+14406	It's across from the gas station.	주유소 건너편이에요.
+14407	the other side, across	건너편
+14408	main branch	
+14409	branch	
+14410	repairing cars	
+14411	"-관" is a large building or institution, and "-원" is a place that cares for or teaches people, or a garden.	"-관"은 큰 건물과 기관, "-원"은 돌보거나 가르치는 곳과 뜰입니다.
+14412	Other words with "-관": 체육관 (gym), 미술관 (art museum), 회관 (hall), 여관 (inn).	Other words with "-관": 체육관 (gym), 미술관 (art museum), 회관 (hall), 여관 (inn).
+14413	Other words with "-원": 유치원 (kindergarten), 동물원 (zoo), 식물원 (botanical garden), 한의원 (Korean medicine clinic).	Other words with "-원": 유치원 (kindergarten), 동물원 (zoo), 식물원 (botanical garden), 한의
+14414	The "-원" for people (은행원) and the "-원" for places (병원) only sound the same. You can tell them apart by the word in front.	사람의 "-원"(은행원)과 곳의 "-원"(병원)은 소리만 같습니다. 앞의 낱말로 가립니다.
+14415	During the exam period, there are no seats in the library.	시험 기간에는 도서관에 자리가 없어요.
+14416	I went to the movie theater on the weekend.	주말에 영화관에 갔어요.
+14417	Let's meet in front of the movie theater.	영화관 앞에서 만나요.
+14418	Movie tickets are cheaper if you go in the morning.	영화관은 아침에 가면 표가 싸요.
+14419	The Myanmar Embassy is in Seoul.	미얀마 대사관은 서울에 있어요.
+14420	Try calling the embassy.	대사관에 전화해 보세요.
+14421	If you want to get a new passport, make an appointment at the embassy.	여권을 새로 만들려면 대사관에 예약하세요.
+14422	I learned about Korean history at the museum.	박물관에서 한국 역사를 배웠어요.
+14423	On my day off, I went into the museum for free with a friend.	쉬는 날 친구와 박물관에 무료로 들어갔어요.
+14424	free (of charge)	무료
+14425	Until what time is the hospital open?	병원은 몇 시까지 해요?
+14426	Look for a hospital that is open on Sundays.	일요일에 여는 병원을 찾아보세요.
+14427	There are many people in the park on weekends.	주말에 공원에 사람이 많아요.
+14428	In the evening, I go walking for exercise in the park.	저녁에 공원에서 걷기 운동을 해요.
+14429	private academy, cram school	학원
+14430	I go to a Korean language academy.	한국어 학원에 다녀요.
+14431	My academy class is at 7 p.m.	학원 수업은 저녁 일곱 시예요.
+14432	I go to an academy and prepare for the TOPIK test.	학원에 다니면서 토픽 시험을 준비해요.
+14433	I need to get a new passport. Where do I go?	여권을 새로 만들어야 하는데 어디로 가요?
+14434	You have to go to the Bangladesh Embassy in Seoul.	서울에 있는 방글라데시 대사관에 가야 해요.
+14435	Is the embassy open on weekends too?	대사관은 주말에도 열어요?
+14436	No, it's only open on weekdays. Call them first.	아니요, 평일에만 열어요. 미리 전화해 보세요.
+14437	These endings go on places that do the work of the country or the local area.	
+14438	"-국, -청, -서" go on places that do the work of the country or the local area.	"-국, -청, -서"는 나라와 지역의 일을 하는 곳에 붙습니다.
+14439	Emergency numbers: police 112, fire and ambulance 119, foreigner help center 1345.	급할 때 전화번호: 경찰 112, 소방서와 구급차 119, 외국인 종합 안내 1345.
+14440	Other words with "-청": 도청 (provincial office), 군청 (county office), 교육청 (office of education). "-서": 세무서 (tax office).	Other words with "-청": 도청 (provincial office), 군청 (county office), 교육청 (office o
+14441	These days "센터" is also used a lot, like "주민센터" (community center) and "고용센터" (employment center).	These days "센터" is also used a lot, like "주민센터" (community center) and "고용센터" (e
+14442	I sent a package at the post office.	우체국에서 소포를 보냈어요.
+14443	Where is the post office?	우체국은 어디에 있어요?
+14444	If you send a package from the post office to Greece, it takes a week.	우체국에서 그리스로 소포를 보내면 일주일 걸려요.
+14445	I bought cold medicine at the pharmacy.	약국에서 감기약을 샀어요.
+14446	cold medicine	감기약
+14447	The pharmacy is closed.	약국이 문을 닫았어요.
+14448	At night, go to a convenience store or an on-duty pharmacy.	밤에는 편의점이나 당번 약국에 가세요.
+14449	Let's meet in front of city hall.	시청 앞에서 만나요.
+14450	There is a festival at city hall.	시청에서 축제를 해요.
+14451	City hall has a free event for foreigners.	시청에서 외국인 무료 행사를 해요.
+14452	I got a document issued at the district office.	구청에서 서류를 뗐어요.
+14453	to get (a document) issued	떼다
+14454	I reported my move-in at the district office.	구청에 전입 신고를 했어요.
+14455	report, registration	신고
+14456	If you move, report it to the district office or the community center.	이사하면 구청이나 주민센터에 신고하세요.
+14457	The police station is in front of the station.	경찰서는 역 앞에 있어요.
+14458	I got a lost item report certificate from the police station.	경찰서에서 분실 신고 확인서를 받았어요.
+14459	loss (of an item)	분실
+14460	certificate, confirmation	확인서
+14461	fire station	소방서
+14462	If there is a fire, report it to the fire station.	불이 나면 소방서에 신고하세요.
+14463	The fire station gave safety training.	소방서에서 안전 교육을 했어요.
+14464	safety	안전
+14465	The fire station teaches how to use a fire extinguisher.	소방서에서 소화기 사용법을 가르쳐 줘요.
+14466	I want to send a package home. Where is the post office?	고향에 소포를 보내고 싶은데 우체국이 어디예요?
+14467	It's next to city hall, on the 1st floor of the pharmacy building.	시청 옆에 있어요. 약국 건물 일 층이에요.
+14468	Until what time is it open?	몇 시까지 해요?
+14469	Until six. Hurry up.	여섯 시까지예요. 서두르세요.
+14470	"-비" is money you spend on something. It is like "fee" or "cost" in English, but it goes at the end.	
+14471	Words that end in "-비" are money spent on that thing.	"-비"로 끝나는 낱말은 그 일에 드는 돈입니다.
+14472	The order is the same as in English: food + cost = 식 + 비.	The order is the same as in English: food + cost = 식 + 비.
+14473	Other words with "-비": 기숙사비 (dorm fee), 관리비 (maintenance fee), 학비 (tuition), 수리비 (repair cost), 택시비 (taxi fare).	Other words with "-비": 기숙사비 (dorm fee), 관리비 (maintenance fee), 학비 (tuition), 수리비
+14474	Check whether the dorm fee includes food costs. If it does, you do not pay for food separately.	기숙사비에 식비가 들어 있는지 확인합니다. 들어 있으면 식비를 따로 내지 않습니다.
+14475	transportation costs	교통비
+14476	Transportation costs a lot.	교통비가 많이 들어요.
+14477	to cost (money)	들다
+14478	Transportation costs about 50,000 won a month.	교통비가 한 달에 오만 원쯤 들어요.
+14479	There is a school shuttle bus, so I don't pay for transportation.	학교 셔틀버스가 있어서 교통비가 안 들어요.
+14480	food costs	식비
+14481	How much are food costs for a month?	한 달 식비가 얼마예요?
+14482	I pack a lunch box to save on food costs.	식비를 아끼려고 도시락을 싸요.
+14483	lunch box	도시락
+14484	to pack (food)	싸다
+14485	The student cafeteria is cheap, so I can save on food costs.	학생 식당이 싸서 식비를 아낄 수 있어요.
+14486	to save	아끼다
+14487	hospital bill, medical costs	병원비
+14488	I paid the hospital bill with insurance.	병원비는 보험으로 냈어요.
+14489	You need the hospital bill receipt when you make an insurance claim.	병원비 영수증은 보험 청구할 때 필요해요.
+14490	to claim	청구하다
+14491	accommodation costs	숙박비
+14492	Accommodation for my Seoul trip is expensive.	서울 여행 숙박비가 비싸요.
+14493	How much is it for one night?	하룻밤 숙박비가 얼마예요?
+14494	If you share a room with friends, accommodation is cheaper.	친구들과 같이 방을 쓰면 숙박비가 싸요.
+14495	Living costs are high in Seoul.	서울은 생활비가 비싸요.
+14496	I work part-time and earn my living expenses.	아르바이트를 해서 생활비를 벌어요.
+14497	After living costs, I save the rest.	생활비를 빼고 나머지는 저금해요.
+14498	to take out, to subtract	빼다
+14499	If you order more than 20,000 won, delivery is free.	이만 원 이상 주문하면 배달비가 무료예요.
+14500	or more, over	이상
+14501	If you order together with your roommate, the delivery fee is cheaper.	룸메이트와 같이 시키면 배달비가 싸요.
+14502	How much is the dorm fee per month?	기숙사비는 한 달에 얼마예요?
+14503	dorm fee	기숙사비
+14504	It is 200,000 won. You have to pay the first month in advance.	이십만 원이에요. 첫 달은 미리 내야 해요.
+14505	Do I pay for food separately too?	식비도 따로 내요?
+14506	No, breakfast and dinner are included in the dorm fee.	아니요, 아침과 저녁은 기숙사비에 들어 있어요.
+14507	breakfast, morning	아침
+14508	to be included (들어 있다)	들다
+14509	cost, expenses	
+14510	free	무료
+14511	cost, fee	
+14512	처음 보는 낱말입니다. "수리비"는? repair cost / repair shop	
+14513	repair cost	수리비
+14514	repair shop	
+14515	"-료" is money you pay for using something or for a service, and "-금" is money you give or get for a set purpose.	"-료"는 무엇을 쓰거나 맡긴 값으로 내는 돈이고, "-금"은 정해진 뜻으로 주고받는 돈입니다.
+14516	"-료" is money paid for using something, and "-금" is money for a set purpose.	"-료"는 쓴 값으로 내는 돈, "-금"은 정해진 뜻의 돈입니다.
+14517	"보험료" is money I pay, and "보험금" is money I receive. Just one letter is different, but the meanings are opposite.	"보험료"는 내가 내는 돈이고 "보험금"은 내가 받는 돈입니다. 한 글자 차이로 뜻이 반대입니다.
+14518	Other words with "-금": 세금 (tax), 등록금 (tuition), 보증금 (deposit), 계약금 (contract deposit), 송금 (sending money).	Other words with "-금": 세금 (tax), 등록금 (tuition), 보증금 (deposit), 계약금 (contract dep
+14519	I pay my insurance every month.	매달 보험료를 내요.
+14520	Health insurance for international students is about 70,000 won a month.	유학생 건강 보험료는 한 달에 칠만 원쯤이에요.
+14521	If you don't pay the insurance, you can't get the insurance benefits.	보험료를 안 내면 보험 혜택을 못 받아요.
+14522	fee, service charge	수수료
+14523	How much is the fee for sending money?	송금 수수료가 얼마예요?
+14524	The fee is too expensive.	수수료가 너무 비싸요.
+14525	Each bank has a different fee for sending money.	은행마다 송금 수수료가 달라요.
+14526	admission fee	입장료
+14527	Admission is free.	입장료는 무료예요.
+14528	How much is admission?	입장료가 얼마예요?
+14529	Admission to the old palaces is free if you wear hanbok.	고궁 입장료는 한복을 입으면 무료예요.
+14530	fee, charge, fare	요금
+14531	My phone bill was high.	전화 요금이 많이 나왔어요.
+14532	I paid the taxi fare by card.	택시 요금을 카드로 냈어요.
+14533	I pay my phone bill by automatic transfer.	휴대폰 요금은 자동 이체로 내요.
+14534	fine (money)	벌금
+14535	If you park here, you pay a fine.	여기에 주차하면 벌금을 내요.
+14536	I got a fine for speeding.	속도를 위반해서 벌금을 냈어요.
+14537	The fine for riding the subway without paying is big.	지하철 무임승차는 벌금이 커요.
+14538	insurance money (payout)	보험금
+14539	I got hurt, so I received insurance money.	다쳐서 보험금을 받았어요.
+14540	I applied for insurance money.	보험금을 신청했어요.
+14541	to apply for	신청하다
+14542	Apply for insurance money before you go back to your country.	보험금 신청은 귀국 전에 하세요.
+14543	returning to your country	귀국
+14544	I received a scholarship.	장학금을 받았어요.
+14545	If your grades are good, you can get a scholarship.	성적이 좋으면 장학금을 받을 수 있어요.
+14546	You apply for scholarships at the department office.	장학금 신청은 학과 사무실에서 해요.
+14547	I don't have cash. Can I use a card?	현금이 없어요. 카드 돼요?
+14548	Many country markets only take cash.	시골 시장은 현금만 받는 곳이 많아요.
+14549	I want to send money to Nepal. How much is the fee?	네팔로 돈을 보내고 싶은데 수수료가 얼마예요?
+14550	It's 5,000 won. Will you pay in cash?	오천 원입니다. 현금으로 하시겠어요?
+14551	Yes, I'll pay in cash.	네, 현금으로 할게요.
+14552	"-증" is a small document or card that proves a fact. It is close to English "card", "certificate" or "license".	
+14553	Words that end in "-증" are cards or documents that prove a fact.	"-증"으로 끝나는 낱말은 사실을 밝혀 주는 카드나 문서입니다.
+14554	It sounds strong, like [쯩]: 신분증 [신분쯩], 면허증 [며너쯩].	소리는 [쯩]으로 세게 납니다. 신분증 [신분쯩], 면허증 [며너쯩].
+14555	Always carry your alien registration card. If you lose it, report it to immigration within 14 days and get a new one.	외국인등록증은 늘 가지고 다닙니다. 잃어버리면 14일 안에 출입국에 신고하고 다시 받습니다.
+14556	Other words with "-증": 보험증 (insurance card), 출입증 (entry pass), 수료증 (certificate of completion), 보증서 (warranty).	Other words with "-증": 보험증 (insurance card), 출입증 (entry pass), 수료증 (certificate 
+14557	My registration card has expired.	등록증 기간이 끝났어요.
+14558	If the address on your registration card changes, report it again.	등록증 주소가 바뀌면 다시 신고하세요.
+14559	to have, to take	가지다
+14560	I lost my ID.	신분증을 잃어버렸어요.
+14561	You need an ID when you open a phone line.	휴대폰을 개통할 때 신분증이 필요해요.
+14562	Receipt, please.	영수증 주세요.
+14563	Please throw away the receipt.	영수증은 버려 주세요.
+14564	If you want to exchange it, bring the receipt.	교환하려면 영수증을 가져오세요.
+14565	license	면허증
+14566	Do you have a driver's license?	운전면허증이 있어요?
+14567	I want to get a driver's license.	면허증을 따고 싶어요.
+14568	to get (a license), to pass	따다
+14569	Can I change my Singapore driver's license to a Korean one?	싱가포르 면허증을 한국 면허증으로 바꿀 수 있어요?
+14570	license, certificate	자격증
+14571	I got a computer certificate.	컴퓨터 자격증을 땄어요.
+14572	Having a certificate is good for getting a job.	자격증이 있으면 취업에 좋아요.
+14573	What certificate do I need to work at a hotel?	호텔에서 일하려면 어떤 자격증이 필요해요?
+14574	You get a discount with a student ID.	학생증이 있으면 할인돼요.
+14575	I made a student ID card.	학생증을 만들었어요.
+14576	If you show your student ID, you get a discount at the museum.	학생증을 보여 주면 박물관이 할인돼요.
+14577	You need an ID to open a bank account.	통장을 만들려면 신분증이 필요합니다.
+14578	Is an alien registration card okay too?	외국인등록증도 됩니까?
+14579	Yes, it is. Please show me your passport too.	네, 됩니다. 여권도 같이 보여 주세요.
+14580	license, permit	면허증
+14581	처음 보는 낱말입니다. "회원증"은? card / room	
+14582	"-서" is a written document, and "-표" is a table or slip you can understand at a glance.	
+14583	"-서" is a document, and "-표" is a table or ticket.	"-서"는 문서, "-표"는 표와 쪽지입니다.
+14584	Always read a document before you write your name or sign it. If there is a word you don't know, ask "이게 무슨 뜻이에요?" (What does this mean?).	서류에 이름을 쓰거나 서명하기 전에 꼭 읽습니다. 모르는 말이 있으면 "이게 무슨 뜻이에요?"라고 묻습니다.
+14585	Other words with "-서": 보고서 (report), 설명서 (manual, instructions), 진단서 (medical certificate), 동의서 (consent form), 각서 (written promise).	Other words with "-서": 보고서 (report), 설명서 (manual, instructions), 진단서 (medical ce
+14586	"표" is also used alone to mean "ticket": 기차표, 비행기표, 영화표.	"표" is also used alone to mean "ticket": 기차표, 비행기표, 영화표.
+14587	Take one copy of the contract.	계약서 한 부를 받으세요.
+14588	copy (counter for documents)	부
+14589	If your part-time job makes you do work that is not in your contract, get advice.	아르바이트 계약서에 없는 일을 시키면 상담하세요.
+14590	to make (someone) do	시키다
+14591	Please fill out the application form.	신청서를 써 주세요.
+14592	Where do I hand in the application form?	신청서를 어디에 내요?
+14593	You can download the application form from the website.	신청서는 홈페이지에서 내려받을 수 있어요.
+14594	I handed in my résumé.	이력서를 냈어요.
+14595	Write your work experience on your résumé.	이력서에 경력을 쓰세요.
+14596	work experience	경력
+14597	Write your Korean test score on your résumé.	이력서에 한국어 시험 점수를 쓰세요.
+14598	statement, detailed list	명세서
+14599	I checked my part-time pay slip.	아르바이트 급여 명세서를 확인했어요.
+14600	pay	급여
+14601	My phone bill statement came by text message.	휴대폰 요금 명세서가 문자로 왔어요.
+14602	There is a payment I don't know on my card statement.	카드 명세서에 모르는 결제가 있어요.
+14603	timetable, schedule	시간표
+14604	Look at the bus timetable.	버스 시간표를 보세요.
+14605	This semester's class timetable is out.	이번 학기 수업 시간표가 나왔어요.
+14606	The weekend bus timetable is different from weekdays.	주말 버스 시간표는 평일과 달라요.
+14607	number ticket (for waiting in line)	번호표
+14608	Take a number ticket and wait.	번호표를 뽑고 기다리세요.
+14609	to take (a ticket)	뽑다
+14610	I lost my number ticket.	번호표를 잃어버렸어요.
+14611	When your ticket number appears on the screen, go to the window.	번호표 번호가 화면에 나오면 창구로 가세요.
+14612	There is no price tag.	가격표가 없어요.
+14613	I was surprised when I saw the price tag.	가격표를 보고 놀랐어요.
+14614	seeing, and then (보다 + -고)	보고
+14615	to be surprised	놀라다
+14616	The price tag and the amount I was charged are different.	가격표와 계산한 금액이 달라요.
+14617	amount (of money)	금액
+14618	Be sure to bring your admission ticket on the test day.	시험 날 수험표를 꼭 가져오세요.
+14619	The test place is on the admission ticket.	수험표에 시험 장소가 있어요.
+14620	The address of the test center is on the admission ticket.	수험표에 시험장 주소가 있어요.
+14621	Did you take a number ticket?	번호표를 뽑으셨어요?
+14622	Yes, it's number 72.	네, 칠십이 번입니다.
+14623	While you wait, please fill out this application form.	기다리시는 동안 이 신청서를 써 주세요.
+14624	I'm not sure what I should write here.	여기에 뭘 써야 하는지 잘 모르겠습니다.
+14625	manual, instructions	
+14626	"학(學)" means "to learn". It is in many words about school and studying.	
+14627	Words with "학" are about learning and school.	"학"이 든 낱말은 배우는 것, 학교와 관계있습니다.
+14628	"학" often comes first: 학 + 교 = 학교, 학 + 기 = 학기, 학 + 비 = 학비. The second letter tells you what kind of thing it is.	"학" often comes first: 학 + 교 = 학교, 학 + 기 = 학기, 학 + 비 = 학비. The second letter tel
+14629	"학" can also come at the end: 대학 (university), 유학 (studying abroad), 방학 (school vacation), 입학 (entering school).	"학" can also come at the end: 대학 (university), 유학 (studying abroad), 방학 (school 
+14630	I go to school every morning.	매일 아침 학교에 가요.
+14631	The school cafeteria is cheap and tasty.	학교 식당은 싸고 맛있어요.
+14632	tasty, delicious	맛있다
+14633	After class, I meet a friend in front of the school.	수업이 끝나고 학교 앞에서 친구를 만나요.
+14634	department (at a university), major	학과
+14635	I am a student in the Department of Hotel Management.	저는 호텔경영학과 학생이에요.
+14636	The department office is in Jiyeok Hyeoksin Hall.	학과 사무실은 지역혁신관에 있어요.
+14637	Jiyeok Hyeoksin Hall (a building)	지역혁신관
+14638	I do a team project with friends from my department.	같은 학과 친구들과 팀 프로젝트를 해요.
+14639	subject, course	과목
+14640	When the semester ends, I go to my hometown.	학기가 끝나면 고향에 가요.
+14641	The new semester starts in March.	새 학기는 삼월에 시작해요.
+14642	tuition, school fees	학비
+14643	I paid my tuition with a scholarship.	장학금으로 학비를 냈어요.
+14644	I work part-time at a cafe to earn money for tuition.	학비를 벌려고 카페에서 아르바이트해요.
+14645	how many, what (number)	몇
+14646	In my first year, I lived in the dorm.	일 학년 때는 기숙사에서 살았어요.
+14647	credit (for a course), grade	학점
+14648	This class is three credits.	이 수업은 삼 학점이에요.
+14649	My grades this semester are good.	이번 학기 학점이 좋아요.
+14650	I need more credits to graduate.	졸업하려면 학점이 더 필요해요.
+14651	Maria, what department are you in?	마리아 씨는 무슨 학과예요?
+14652	Hotel Management. I'm a second-year student now.	호텔경영학과예요. 지금 이 학년이에요.
+14653	How many credits are you taking this semester?	이번 학기에 몇 학점 들어요?
+14654	Eighteen credits. Tuition is expensive, so I also applied for a scholarship.	십팔 학점이요. 학비가 비싸서 장학금도 신청했어요.
+14655	처음 보는 낱말입니다. "학용품"은? school supplies / sports field	
+14656	school supplies	
+14657	"안전" means "safety" in English. It goes in front of words for things and rules that keep you safe.	
+14658	If "안전" comes in front, it is something that protects you from getting hurt.	"안전"이 앞에 붙으면 다치지 않게 지켜 주는 것입니다.
+14659	"안전" comes first and the thing comes after: 안전 + 띠 = 안전띠, 안전 + 교육 = 안전 교육, 안전 + 수칙 = 안전 수칙.	"안전" comes first and the thing comes after: 안전 + 띠 = 안전띠, 안전 + 교육 = 안전 교육, 안전 + 
+14660	Other words with "안전": 안전벨트 (seat belt), 안전거리 (safe distance), 안전요원 (safety staff, lifeguard), 안전사고 (accident).	Other words with "안전": 안전벨트 (seat belt), 안전거리 (safe distance), 안전요원 (safety staf
+14661	Safety is the most important thing.	안전이 제일 중요합니다.
+14662	important	중요하다
+14663	safety first	안전 제일
+14664	For safety, don't go around alone at night.	안전을 위해서 밤에는 혼자 다니지 마세요.
+14665	for (위해서 = for the sake of)	위하다
+14666	to fasten, to tie	매다
+14667	You have to wear a seat belt on the bus too.	버스에서도 안전띠를 매야 해요.
+14668	When you take an express bus, be sure to fasten your seat belt.	고속버스를 타면 안전띠를 꼭 매세요.
+14669	express bus	고속버스
+14670	emergency alert text	안전 문자
+14671	I got an emergency alert text.	안전 문자가 왔어요.
+14672	An emergency alert text came because of the typhoon.	태풍 때문에 안전 문자가 왔어요.
+14673	typhoon	태풍
+14674	When you get a heat wave alert text, don't go outside.	폭염 안전 문자가 오면 밖에 나가지 마세요.
+14675	heat wave	폭염
+14676	safety training	안전 교육
+14677	There is dorm safety training tomorrow.	내일 기숙사 안전 교육이 있어요.
+14678	I got safety training.	안전 교육을 받았어요.
+14679	After safety training, you sign a confirmation form.	안전 교육을 받으면 확인서에 서명해요.
+14680	safety rules	안전 수칙
+14681	Follow the safety rules.	안전 수칙을 지키세요.
+14682	to follow, to keep	지키다
+14683	The safety rules are posted on the wall.	안전 수칙이 벽에 붙어 있어요.
+14684	to be stuck on, to be posted	붙다
+14685	If you don't follow the safety rules, you can get hurt.	안전 수칙을 안 지키면 다칠 수 있어요.
+14686	Go to a safe place.	안전한 곳으로 가세요.
+14687	At night, it is safer to walk on bright streets.	밤에는 밝은 길로 다니는 게 안전해요.
+14688	There is dorm safety training at 2 p.m. today. Everyone must attend.	오늘 오후 두 시에 기숙사 안전 교육이 있어요. 모두 참석하세요.
+14689	Okay. What do we learn?	네. 무엇을 배워요?
+14690	We'll learn how to get out when there is a fire. Be sure to read the safety rules too.	불이 났을 때 나가는 방법을 배울 거예요. 안전 수칙도 꼭 읽어 보세요.
+14691	"근(勤)" means to work hard. It is in words about going to and from work (like a part-time job) and about working hours.	"근(勤)"은 부지런히 일한다는 뜻입니다. 아르바이트하는 곳에 가고 오는 것, 일하는 시간을 나타내는 낱말에 들어 있습니다.
+14692	Words with "근" are about going to work and working hours.	"근"이 든 낱말은 일하러 나가는 것, 일하는 시간과 관계있습니다.
+14693	When you can't go to your part-time job, be sure to call the owner before work starts. If you don't come without telling anyone, it is "무단결근" (absence without notice) and becomes a big problem.	아르바이트에 못 나갈 때는 출근 시간 전에 꼭 사장님께 연락합니다. 말없이 안 나가면 "무단결근"이 되어 큰 문제가 됩니다.
+14694	Add "하다" to all of them to make verbs: 출근하다, 퇴근하다, 결근하다, 근무하다.	모두 "하다"를 붙여 동사로 씁니다. 출근하다, 퇴근하다, 결근하다, 근무하다.
+14695	going to work	출근
+14696	I go to work at the convenience store by eight.	편의점에 여덟 시까지 출근해요.
+14697	to go to work	출근하다
+14698	The roads are jammed at rush hour.	출근 시간에 길이 막혀요.
+14699	to be jammed (traffic)	막히다
+14700	On snowy days, you may be late for work.	눈이 오는 날은 출근이 늦어질 수 있어요.
+14701	leaving work	퇴근
+14702	I get off work at six.	여섯 시에 퇴근해요.
+14703	to leave work	퇴근하다
+14704	The roads are jammed when people leave work.	퇴근 시간에는 길이 막혀요.
+14705	After my part-time shift, I do my assignments.	아르바이트 퇴근 후에 과제를 해요.
+14706	assignment, homework	과제
+14707	absence from work	결근
+14708	I was sick, so I missed work.	아파서 결근했어요.
+14709	to miss work	결근하다
+14710	absence without notice	무단결근
+14711	You must not miss work without telling anyone.	연락 없이 결근하면 안 돼요.
+14712	work, duty	근무
+14713	Weekend working hours are five hours.	주말 근무 시간은 다섯 시간이에요.
+14714	Tomorrow I work in the morning.	내일은 오전 근무예요.
+14715	Don't look at your phone while working at the cafe.	카페 근무 중에는 휴대폰을 보지 마세요.
+14716	to see, to look	보다
+14717	labor, work	근로
+14718	I signed the work contract.	근로 계약서에 서명했어요.
+14719	The working hours are too long.	근로 시간이 너무 길어요.
+14720	I work in the library as a work-study student.	도서관에서 근로 장학생으로 일해요.
+14721	scholarship student (근로 장학생 = work-study student)	장학생
+14722	If you are often late, your attendance score is low.	지각이 많으면 출석 점수가 낮아요.
+14723	Boss, this is Sam. I have a high fever, so it's hard for me to come to work today.	사장님, 샘입니다. 열이 많이 나서 오늘 출근하기 어렵습니다.
+14724	Really? Be sure to go to the hospital. Can you come in tomorrow?	그래요? 병원에 꼭 가 봐요. 내일은 나올 수 있겠어요?
+14725	to come (to work)	나오다
+14726	Yes, I'll come to work tomorrow. I'm sorry.	네, 내일은 출근하겠습니다. 죄송합니다.
+14727	It's okay. Thanks for letting me know early.	괜찮아요. 미리 연락해 줘서 고마워요.
+14728	coming to work	
+14729	"출(出)" means to go out, "입(入)" means to go in, and "퇴(退)" means to step back or leave. If you know these three, you can read many words on signs.	"출(出)"은 나가다, "입(入)"은 들어가다, "퇴(退)"는 물러나다입니다. 이 세 글자를 알면 안내판의 많은 낱말을 읽을 수 있습니다.
+14730	"출" means to go out, "입" means to go in, and "퇴" means to step back or leave.	"출"은 나가다, "입"은 들어가다, "퇴"는 물러나다입니다.
+14731	If you change one letter, you get the opposite word: 출구·입구, 출국·입국, 입원·퇴원, 입실·퇴실 (check-in, check-out), 입장·퇴장.	같은 글자를 바꾸면 반대말이 됩니다. 출구·입구, 출국·입국, 입원·퇴원, 입실·퇴실, 입장·퇴장.
+14732	"출입국 관리 사무소" is the office that handles going into (입) and out of (출) the country (국).	"출입국 관리 사무소" is the office that handles going into (입) and out of (출) the countr
+14733	Tell your friend the subway exit number.	지하철 출구 번호를 친구에게 알려 주세요.
+14734	Let's meet at the library entrance.	도서관 입구에서 만나요.
+14735	Tap your student ID at the dorm entrance.	기숙사 입구에서 학생증을 찍으세요.
+14736	going in and out	출입
+14737	No entry.	출입 금지입니다.
+14738	ban, not allowed	금지
+14739	Tap your card when you go in and out.	출입할 때 카드를 찍으세요.
+14740	Outsiders cannot enter the dormitory.	외부인은 기숙사 출입이 안 돼요.
+14741	leaving the country, departure	출국
+14742	I'm leaving the country next month.	다음 달에 출국해요.
+14743	to leave the country	출국하다
+14744	I sent my things before leaving the country.	출국 전에 짐을 보냈어요.
+14745	luggage, things	짐
+14746	When your departure date is set, tell the department office.	출국 날짜가 정해지면 학과 사무실에 알려 주세요.
+14747	to be set, to be decided	정해지다
+14748	entering the country, arrival	입국
+14749	to enter the country	입국하다
+14750	I went through immigration.	입국 심사를 받았어요.
+14751	You must register as a foreigner within 90 days of the day you enter the country.	입국한 날부터 90일 안에 외국인 등록을 해야 해요.
+14752	being in hospital	입원
+14753	I got hurt and was in the hospital.	다쳐서 입원했어요.
+14754	to go into the hospital	입원하다
+14755	My friend went into the hospital, so I went to visit.	친구가 입원해서 병원에 갔어요.
+14756	If you go into the hospital, give your professor a medical certificate.	입원하면 교수님께 진단서를 내세요.
+14757	medical certificate	진단서
+14758	leaving the hospital	퇴원
+14759	I'm leaving the hospital tomorrow.	내일 퇴원해요.
+14760	Congratulations on leaving the hospital.	퇴원 축하해요.
+14761	After leaving the hospital, you must rest for a week.	퇴원하고 일주일 쉬어야 해요.
+14762	and, after (-하고)	-하고
+14763	checking out, leaving a room	퇴실
+14764	Check-out time is eleven o'clock.	퇴실 시간은 열한 시예요.
+14765	I packed my bags before checking out of the hotel.	호텔에서 퇴실하기 전에 짐을 쌌어요.
+14766	to check out	퇴실하다
+14767	During the school vacation, you have to move out of the dorm.	방학에는 기숙사에서 퇴실해야 해요.
+14768	to check out, to move out	퇴실하다
+14769	Excuse me. Where is the subway entrance?	실례합니다. 지하철 입구가 어디예요?
+14770	It's over there in front of the bank. For city hall, go out of Exit 2.	저기 은행 앞에 있어요. 시청은 이 번 출구로 나가세요.
+14771	going into the hospital	입원
+14772	entering the country	입국
+14773	leaving the country	출국
+14774	checking out (leaving a room)	퇴실
+14775	처음 보는 낱말입니다. "출금"은? deposit money / withdraw money	
+14776	deposit money	
+14777	withdraw money	
+14778	"금(禁)" means "do not". If you see "금" or "금지" on a sign, you must not do that thing.	
+14779	If you see "금" or "금지", it is something you must not do.	"금"이나 "금지"가 있으면 하면 안 되는 일입니다.
+14780	The order is opposite to English: "no entry" is 출입 + 금지. "금지" comes at the end.	The order is opposite to English: "no entry" is 출입 + 금지. "금지" comes at the end.
+14781	When you say it, use "-지 마세요" or "-(으)면 안 돼요". "촬영 금지" is the same as "사진을 찍지 마세요".	말로 할 때는 "-지 마세요", "-(으)면 안 돼요"입니다. "촬영 금지"는 "사진을 찍지 마세요"와 같습니다.
+14782	Other "do not" signs: 접근 금지 (keep away), 통행 금지 (no passing), 흡연 금지 (no smoking), 손대지 마시오 (do not touch).	Other "do not" signs: 접근 금지 (keep away), 통행 금지 (no passing), 흡연 금지 (no smoking),
+14783	No parking here.	여기는 주차 금지입니다.
+14784	parking	주차
+14785	This is a no-swimming area.	수영 금지 구역이에요.
+14786	Drinking is not allowed in the dormitory.	기숙사 안에서 음주는 금지예요.
+14787	This building is non-smoking.	이 건물은 금연입니다.
+14788	no-smoking area	금연 구역
+14789	Smoking is also not allowed near bus stops.	버스 정류장 근처도 금연이에요.
+14790	no entry	출입 금지
+14791	staff only, no entry	관계자 외 출입 금지
+14792	person concerned, staff	관계자
+14793	except, other than	외
+14794	It's under construction, so no entry.	공사 중이라 출입 금지예요.
+14795	If you go into a no-entry area, you get a warning.	출입 금지 구역에 들어가면 경고를 받아요.
+14796	warning	경고
+14797	no cooking	취사 금지
+14798	No cooking is allowed in dorm rooms.	기숙사 방은 취사 금지예요.
+14799	Cooking isn't allowed, so you can't even boil ramyeon.	취사 금지라서 라면도 끓이면 안 돼요.
+14800	also, even	-도
+14801	to boil	끓이다
+14802	to be okay (안 돼요 = not allowed)	되다
+14803	Inside the park is a no-cooking area.	공원 안은 취사 금지 구역이에요.
+14804	no photos	촬영 금지
+14805	No photos inside the concert hall.	공연장 안은 촬영 금지입니다.
+14806	concert hall	공연장
+14807	No photos in the art museum.	미술관은 촬영 금지예요.
+14808	Delete the photos you took in a no-photo area.	촬영 금지 구역에서 찍은 사진은 지우세요.
+14809	Out of order. Do not use.	고장. 사용 금지
+14810	This restroom is closed (do not use).	이 화장실은 사용 금지예요.
+14811	Don't use a washing machine with a "사용 금지" sign.	'사용 금지'가 붙은 세탁기는 쓰지 마세요.
+14812	to forbid	금하다
+14813	No outside food or drinks allowed.	음식물 반입을 금합니다.
+14814	Smoking inside the building is not allowed.	건물 안에서 흡연을 금합니다.
+14815	Using phones during the exam is not allowed.	시험 중 휴대폰 사용을 금합니다.
+14816	TA, can I go into that room?	조교님, 저 방에 들어가도 돼요?
+14817	No, you can't. It says "출입 금지" on the door.	안 돼요. 문에 "출입 금지"라고 쓰여 있잖아요.
+14818	Sorry. Where can I smoke?	죄송합니다. 담배는 어디에서 피울 수 있습니까?
+14819	The whole building is non-smoking. There is a smoking area outside.	건물 안은 다 금연이에요. 밖에 흡연 구역이 있어요.
+14820	not allowed	
+14821	allowed	
+14822	"-기(機, 器)" means a machine or tool. It is like "-er" in English (washer, cleaner), and it also goes at the end.	
+14823	Words that end in "-기" are machines or tools that do that job.	"-기"로 끝나는 낱말은 그 일을 하는 기계나 도구입니다.
+14824	The order is the same as English "washing machine": washing + machine = 세탁 + 기.	The order is the same as English "washing machine": washing + machine = 세탁 + 기.
+14825	Other words with "-기": 계산기 (calculator), 선풍기 (electric fan), 전화기 (telephone), 자판기 (vending machine), 건조기 (clothes dryer), 비행기 (airplane).	Other words with "-기": 계산기 (calculator), 선풍기 (electric fan), 전화기 (telephone), 자판
+14826	Learn where the fire extinguisher is and how to use it on your first day. Pull the pin, point it at the fire, and squeeze the handle.	소화기의 자리와 쓰는 법은 첫날에 꼭 알아 둡니다. 핀을 뽑고, 불 쪽으로 향하고, 손잡이를 쥡니다.
+14827	There is a washing machine in the dormitory.	기숙사에 세탁기가 있어요.
+14828	Please tell me how to use the washing machine.	세탁기 사용법을 알려 주세요.
+14829	Only use the washing machine until 10 p.m.	세탁기는 밤 열 시까지만 쓰세요.
+14830	vacuum cleaner	청소기
+14831	I vacuumed.	청소기를 돌렸어요.
+14832	The vacuum cleaner is noisy.	청소기가 시끄러워요.
+14833	Empty the vacuum cleaner's dust bin often.	청소기 먼지 통을 자주 비우세요.
+14834	The copy machine is broken.	복사기가 고장 났어요.
+14835	to break down (machine)	나다
+14836	Paper is stuck in the copy machine.	복사기에 종이가 걸렸어요.
+14837	to be stuck	걸리다
+14838	If paper gets stuck in the copy machine, don't pull it out by force.	복사기에 종이가 걸리면 억지로 빼지 마세요.
+14839	water purifier, water dispenser	정수기
+14840	There is a water purifier on every floor of the dormitory.	기숙사 층마다 정수기가 있어요.
+14841	I get water from the water purifier in a cup and drink it.	정수기 물을 컵에 받아 마셔요.
+14842	to get, to receive	받다
+14843	There are paper cups next to the water purifier in the library.	도서관 정수기 옆에 종이컵이 있어요.
+14844	paper cup	종이컵
+14845	Can you lend me your charger?	충전기 좀 빌려줄 수 있어요?
+14846	can (-ㄹ 수 있다)	있다
+14847	I left my charger in the dormitory.	충전기를 기숙사에 두고 왔어요.
+14848	You can use a laptop charger in the library.	도서관에서 노트북 충전기를 쓸 수 있어요.
+14849	The fire extinguisher is next to the door.	소화기는 문 옆에 있어요.
+14850	Do you know how to use a fire extinguisher?	소화기 사용법을 알아요?
+14851	Learn where the fire extinguisher is in advance.	소화기 위치를 미리 알아 두세요.
+14852	Minha, there's smoke coming from the washing machine!	민하 씨, 세탁기에서 연기가 나요!
+14853	smoke	연기
+14854	to come out (smoke)	나다
+14855	Turn off the power quickly! Bring the fire extinguisher!	빨리 전원을 꺼요! 소화기 가져와요!
+14856	Here is the fire extinguisher.	소화기 여기 있어요.
+14857	Good job. Everyone, go outside.	잘했어요. 다들 밖으로 나가요.
+14858	washing	
+14859	machine	
+14860	tool	
+14861	water purifier	정수기
+14862	machine, device	
+14863	처음 보는 낱말입니다. "계산기"는? calculator / checkout counter	
+14864	calculator	계산기
+14865	checkout counter	계산대
+14866	"학(學)" means to learn. It is like "study, learn" in English.	
+14867	Words with "학" are about learning.	"학"이 든 낱말은 배우는 것과 관계있습니다.
+14868	Other words with "학": 학년 (school year, grade), 학기 (semester), 학비 (tuition), 수학 (math), 과학 (science), and 입학, the pair of 졸업 (graduation).	Other words with "학": 학년 (school year, grade), 학기 (semester), 학비 (tuition), 수학 (
+14869	Schools in Korea: elementary school 6 years, middle school 3 years, high school 3 years, university 4 years.	한국의 학교: 초등학교 6년, 중학교 3년, 고등학교 3년, 대학교 4년.
+14870	"학" makes the next sound strong: 학교 [학꾜], 학생 [학쌩]. If a vowel comes next, the sound moves over: 학원 [하권].	"학"은 뒤의 소리를 세게 만듭니다. 학교 [학꾜], 학생 [학쌩]. 뒤에 모음이 오면 넘어갑니다. 학원 [하권].
+14871	My younger brother/sister goes to school.	동생은 학교에 다녀요.
+14872	The school is far from my house.	학교가 집에서 멀어요.
+14873	The school cafeteria food is cheap and tasty.	학교 식당 밥이 싸고 맛있어요.
+14874	meal, rice	밥
+14875	There are ten students.	학생이 열 명 있어요.
+14876	I am a student at Jeonju University.	저는 전주대학교 학생이에요.
+14877	to be	-이에요
+14878	Ask if there is a student discount.	학생 할인이 되는지 물어보세요.
+14879	In the evening, I go to a Korean language academy.	저녁에 한국어 학원에 가요.
+14880	The academy fees are expensive.	학원비가 비싸요.
+14881	The academy fees are expensive, so I go to a free class.	학원비가 비싸서 무료 교실에 다녀요.
+14882	When is summer vacation?	여름 방학이 언제예요?
+14883	During vacation, I go to my hometown.	방학에 고향에 가요.
+14884	During vacation, I travel to Seoul.	방학 동안 서울로 여행을 가요.
+14885	starting school, entering school	입학
+14886	I will start university next year.	내년에 대학교에 입학해요.
+14887	Congratulations on starting school.	입학 축하해요.
+14888	The entrance ceremony is on March 2.	입학식은 삼월 이 일이에요.
+14889	university, college	대학
+14890	I major in hotel management at university.	대학에서 호텔경영을 전공해요.
+14891	to major in	전공하다
+14892	My younger brother/sister passed the university entrance exam.	동생이 대학에 합격했어요.
+14893	College life is really fun.	대학 생활이 정말 재미있어요.
+14894	life, living	생활
+14895	Sam, where did you learn Korean?	샘 씨는 한국어를 어디에서 배웠어요?
+14896	I went to the King Sejong Institute in Uzbekistan.	우즈베키스탄에서 세종학당에 다녔어요.
+14897	Do you still go to an academy?	지금도 학원에 다녀요?
+14898	Yes, every weekend I go to a Korean language academy in Jeonju.	네, 주말마다 전주에 있는 한국어 학원에 가요.
+14899	private academy	학원
+14900	starting school	입학
+14901	처음 보는 낱말입니다. "학비"는? tuition / classroom	
+14902	"식(食)" means to eat. It is in words about food and meals.	
+14903	Words with "식" are about eating.	"식"이 든 낱말은 먹는 것과 관계있습니다.
+14904	One letter of a country name + 식: 한식 (Korean food), 중식 (Chinese food), 일식 (Japanese food), 양식 (Western food).	One letter of a country name + 식: 한식 (Korean food), 중식 (Chinese food), 일식 (Japan
+14905	In school cafeteria and dormitory notices, they write 조식 (breakfast), 중식 (lunch), 석식 (dinner). Here, "중식" means lunch.	In school cafeteria and dormitory notices, they write 조식 (breakfast), 중식 (lunch)
+14906	I eat lunch at the school cafeteria.	학교 식당에서 점심을 먹어요.
+14907	What time does the restaurant open?	식당이 몇 시에 문을 열어요?
+14908	The student cafeteria menu is on the notice board.	학생 식당 메뉴는 게시판에 있어요.
+14909	notice board	게시판
+14910	At mealtime, we stand in line and wait.	식사 시간에는 줄을 서서 기다려요.
+14911	There is food left over.	음식이 남았어요.
+14912	Throw away food waste separately.	음식물 쓰레기는 따로 버려요.
+14913	Korean food	한식
+14914	Do you like Korean food?	한식을 좋아해요?
+14915	Korean meals have many side dishes.	한식은 반찬이 많아요.
+14916	At first Korean food was spicy, but now I like it.	처음에는 한식이 매웠는데 지금은 좋아요.
+14917	at first, the beginning	처음
+14918	We eat a snack at three.	세 시에 간식을 먹어요.
+14919	I eat fruit as a snack.	간식으로 과일을 먹어요.
+14920	During exam period, the student council hands out snacks.	시험 기간에 학생회에서 간식을 나눠 줘요.
+14921	to share, to hand out	나누다
+14922	I have to save on food costs.	식비를 아껴야 해요.
+14923	I spent a lot on food this month.	이번 달 식비가 많이 들었어요.
+14924	I spent too much on food this month.	이번 달은 식비를 너무 많이 썼어요.
+14925	Sam, have you eaten?	샘 씨, 식사했어요?
+14926	Not yet. I'm about to go to the student cafeteria now.	아직 안 했어요. 지금 학생 식당에 가려고 해요.
+14927	Today's lunch is bibimbap. Is Korean food okay for you?	오늘 중식은 비빔밥이에요. 한식 괜찮아요?
+14928	Yes, I like Korean food.	네, 한식 좋아해요.
+14929	기숙사 안내의 "중식"은? lunch / dinner	
+14930	"회(會)" means to gather. It is in words where people get together to talk and do things together.	
+14931	Words with "회" are about people getting together.	"회"가 든 낱말은 사람들이 모이는 것과 관계있습니다.
+14932	If you can't drink alcohol at a welcome party or a club get-together, you can say "저는 술을 못 마셔요. 음료수를 마실게요" (I can't drink alcohol. I'll have a soft drink).	신입생 환영회나 동아리 모임에서 술을 못 마시면 "저는 술을 못 마셔요. 음료수를 마실게요"라고 말하면 됩니다.
+14933	Other words: 대회 (contest), 환영회 (welcome party), 송별회 (farewell party), 동창회 (alumni meeting), 전시회 (exhibition), 국회 (National Assembly).	Other words: 대회 (contest), 환영회 (welcome party), 송별회 (farewell party), 동창회 (alumn
+14934	The student council is preparing the festival.	학생회에서 축제를 준비해요.
+14935	The student council office is in Star Center.	학생회 사무실은 스타센터에 있어요.
+14936	The student council holds a welcome party for new students.	학생회가 신입생 환영회를 열어요.
+14937	to hold (an event)	열다
+14938	There is a meeting at ten.	열 시에 회의가 있어요.
+14939	We are in a meeting.	회의 중입니다.
+14940	We have the group project meeting at the library.	조별 과제 회의는 도서관에서 해요.
+14941	by group	조별
+14942	assignment, project	과제
+14943	membership fee, dues	회비
+14944	The club fee is 20,000 won a semester.	동아리 회비는 한 학기에 이만 원이에요.
+14945	club (at school)	동아리
+14946	I haven't paid the dues yet.	회비를 아직 안 냈어요.
+14947	We bought snacks with the dues.	회비로 간식을 샀어요.
+14948	I am a member of the soccer club.	저는 축구 동아리 회원이에요.
+14949	To become a member, hand in an application form.	회원이 되려면 신청서를 내세요.
+14950	Our club has twenty members.	우리 동아리 회원은 스무 명이에요.
+14951	society	사회
+14952	I want to know about Korean society.	한국 사회를 알고 싶어요.
+14953	Working life (life in society) is not easy.	사회 생활은 쉽지 않아요.
+14954	In Korean society, being on time is seen as important.	한국 사회는 시간 약속을 중요하게 생각해요.
+14955	chairman, president	회장
+14956	The chairman has arrived.	회장님이 오셨습니다.
+14957	chairman (polite)	회장님
+14958	The chairman gave a speech.	회장님이 연설을 하셨어요.
+14959	The student council president greeted the new students.	학생회장이 신입생들에게 인사했어요.
+14960	student council president	학생회장
+14961	This evening there is a welcome party for the new club members.	오늘 저녁에 동아리 신입 회원 환영회가 있어요.
+14962	new (member)	신입
+14963	What time and where is it?	몇 시에 어디에서 합니까?
+14964	After the meeting, at 6:30, at the barbecue restaurant in front of the school.	회의가 끝나고 여섯 시 반에 학교 앞 고깃집에서 해요.
+14965	barbecue restaurant	고깃집
+14966	Okay. I'll be there.	알겠습니다. 참석하겠습니다.
+14967	in a meeting	
+14968	"시(時)" means time. It is like "time" or "o'clock" in English.	
+14969	Words with "시" are about time.	"시"가 든 낱말은 때와 관계있습니다.
+14970	"시" is a time on the clock (세 시), and "시간" is a length of time (세 시간). "Three o'clock" is "세 시", and "three hours" is "세 시간".	"시" is a time on the clock (세 시), and "시간" is a length of time (세 시간). "Three o'
+14971	Other words: 동시 (at the same time), 임시 (temporary), 당시 (at that time), 시대 (era, period), 시간표 (timetable), 시차 (time difference).	Other words: 동시 (at the same time), 임시 (temporary), 당시 (at that time), 시대 (era, 
+14972	I don't have time.	시간이 없어요.
+14973	It takes two hours.	두 시간 걸려요.
+14974	During breaks, I call my parents.	쉬는 시간에 부모님께 전화해요.
+14975	clock, watch	시계
+14976	The clock stopped.	시계가 멈췄어요.
+14977	I got a watch as a present.	시계를 선물로 받았어요.
+14978	The classroom clock is five minutes fast.	교실 시계가 오 분 빨라요.
+14979	Class has started.	수업이 시작됐어요.
+14980	Starting is half the job.	시작이 반이에요.
+14981	Before we start, the professor takes attendance.	시작 전에 출석을 불러요.
+14982	to call (출석을 부르다 = to take attendance)	부르다
+14983	What time do you get up?	몇 시에 일어나요?
+14984	What time do you finish today?	오늘 몇 시에 끝나요?
+14985	The minimum hourly wage went up this year.	올해 최저 시급이 올랐어요.
+14986	I tried to calculate my hourly wage.	시급을 계산해 봤어요.
+14987	to calculate	계산하다
+14988	How much is the minimum hourly wage this year?	올해 최저 시급이 얼마예요?
+14989	Let's rest for a moment and then continue.	잠시 쉬었다가 해요.
+14990	The train will arrive in a moment.	잠시 후 열차가 들어옵니다.
+14991	My watch says 12:50.	제 시계는 열두 시 오십 분이에요.
+14992	There's a little time before afternoon class starts.	오후 수업 시작까지 시간이 조금 있네요.
+14993	Yes, let's rest for a moment.	네, 잠시 쉬어요.
+14994	three hours	
+14995	clock	시계
+14996	"한(韓)" means Korea. It goes in front of words for Korean things.	
+14997	If "한" comes in front, it is something Korean.	"한"이 앞에 붙으면 한국의 것입니다.
+14998	"한국어" is the language, and "한글" is the letters. "한글을 말해요" is wrong, and "한국어를 말해요" is right.	"한국어"는 말, "한글"은 글자입니다. "한글을 말해요"는 틀리고 "한국어를 말해요"가 맞습니다.
+14999	"한국말" and "한국어" mean the same thing. "말" is a native Korean word, and "어" is a Sino-Korean word: 영어, 중국어, 일본어.	"한국말"과 "한국어"는 같은 뜻입니다. "말"은 고유어이고 "어"는 한자어입니다. 영어, 중국어, 일본어.

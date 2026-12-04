@@ -86,6 +86,19 @@ ne:{hello:"जोन्जु विश्वविद्यालयमा स�
   ipad:["यो पेज Safari मा खोल्नुहोस्।","माथि दायाँको Share बटन {share} थिच्नुहोस्।","“Add to Home Screen” छानेर “Add” थिच्नुहोस्।"],
   chrome:["Chrome वा Edge मा, ठेगाना पट्टीको दायाँ छेउको इन्स्टल आइकन {inst} क्लिक गर्नुहोस्।","“Install” क्लिक गर्नुहोस्। JeyCampus आफ्नै विन्डोमा खुल्छ र डेस्कटपमा सर्टकट बन्छ।"],
   safari:["Mac को Safari मा File मेनु खोल्नुहोस्।","“Add to Dock” छानेर “Add” थिच्नुहोस्।"]}},
+mn:{hello:"Жонжү их сургуульд тавтай морил",h1:"Таны солонгос хэл эндээс, JeyCampus-аас эхэлнэ.",lead:"Jey-тэй хамт яриа, хангыль, дүрэм, үгсийн сан, сонсох дадлага, TOPIK-ийг сурч, их сургуулийн амьдрал, цагийн ажил, Жонжү хотод хэрэгтэй бүхнийг мэдээрэй.",
+ st:["Үг","Өгүүлбэр","Суралцагч","Хэл"],s1:"Хэлээ сонгоно уу",s1n:"Солонгос хэл солонгосоороо үлдэнэ. Утга, зөвлөгөө, тусламж таны хэлээр харагдана.",
+ s2:"Сонсох тохиргоогоо хийнэ үү",s2n:"Эдгээрийг хичээл дотроос хүссэн үедээ өөрчилж болно.",pass:"Миний сурах тохиргоо",rep:"Мөр бүрийг давтах",spd:"Хурд",vol:"Дууны түвшин",voice:"Утгыг монголоор сонсох",voiceN:"Солонгосоор, дараа нь таны хэлээр, дахиад солонгосоор.",
+ theme:"Өнгө",th:["Автомат","Цайвар","Бараан"],fz:"Үсгийн хэмжээ",sample:"Сайн байна уу. Би Jey байна.",listen:"Жишээ сонсох",start:"Солонгос хэл сурч эхлэх",how:"Хэрхэн ашиглах",inside:"Юу байгаа вэ",learn:"Солонгос хэл сурах",live:"Солонгос дахь амьдрал",
+ mn:{K2:"Үндсэн яриа",K1:"Хангыль",K6:"Дүрэм",K7:"Үгсийн сан",LS:"Сонсох дадлага",TP:"TOPIK",K4:"Их сургуулийн амьдрал",K5:"Цагийн ажил",KR:"Солонгосын тухай",JB:"Жонжү",HP:"Тусламж"},
+ it:"JeyCampus-ийг нүүр дэлгэцдээ нэмээрэй",itn:"Апп шиг ажиллана: бүтэн дэлгэцээр нээгдэж, дуугаа хадгалсны дараа интернэтгүй ч ажиллана. Апп дэлгүүр хэрэггүй.",det:"Таны ашиглаж буй төхөөрөмж",other:"Бусад төхөөрөмж",
+ dlt:"Татах",dla:"Аппыг суулгах",dlad:"Бусад апп шиг бүтэн дэлгэцээр нээгдэнэ.",inst:"Суулгах",seehow:"Заавар харах",dlv:"Бүх дууг хадгалах",dlvd:"Солонгос дуу + {L} дуу, интернэтгүй ашиглахад. Wi‑Fi ашиглана уу.",save:"Хадгалах",dlp:"Хуваалцах зурагт хуудас",dlpd:"Найзууддаа JeyCampus-ийн тухай хэлээрэй.",dl:"Татах",
+ qr:"Утсаараа нээх",qrd:"Утасныхаа камераар уншуулна уу.",copy:"Хуулах",copied:"Хаяг хуулагдлаа",foot:"Жонжү их сургуулийн бүх оюутанд үнэгүй.",vname:"Монгол",
+ steps:{ios:["Энэ хуудсыг Safari-д нээнэ үү.","Доор байгаа Share товч {share}-ийг дарна уу.","Доош гүйлгээд “Add to Home Screen”-ийг сонгоно уу.","“Add” дарна уу. Jey одоо таны нүүр дэлгэц дээр байна."],
+  android:["Доорх “Суулгах”-ыг дарна уу.","Харагдахгүй байна уу? Chrome-ын {dots} цэсийг нээж “Install app”-ийг сонгоно уу.","“Install” дараад нүүр дэлгэцээсээ JeyCampus-ийг нээнэ үү."],
+  ipad:["Энэ хуудсыг Safari-д нээнэ үү.","Баруун дээд талын Share товч {share}-ийг дарна уу.","“Add to Home Screen”-ийг сонгоод “Add” дарна уу."],
+  chrome:["Chrome эсвэл Edge-д хаягийн мөрийн баруун захын суулгах дүрс {inst}-ийг дарна уу.","“Install” дарна уу. JeyCampus өөрийн цонхонд нээгдэж, ширээний товчлол үүснэ."],
+  safari:["Mac-ийн Safari-д File цэсийг нээнэ үү.","“Add to Dock”-ийг сонгоод “Add” дарна уу."]}},
 my:{hello:"ဂျွန်ဂျူ တက္ကသိုလ်မှ ကြိုဆိုပါတယ်",h1:"သင့်ကိုရီးယားစာ JeyCampus မှာ စတင်ပါပြီ။",lead:"Jey နဲ့အတူ စကားပြော၊ ဟန်ဂူးလ်၊ သဒ္ဒါ၊ ဝေါဟာရ၊ နားထောင်ခြင်းနဲ့ TOPIK ကို လေ့လာပါ။ တက္ကသိုလ်ဘဝ၊ အချိန်ပိုင်းအလုပ်နဲ့ ဂျွန်ဂျူအတွက် လိုအပ်တာတွေလည်း ပါပါတယ်။",
  st:["စကားလုံး","ဝါကျ","သင်ယူသူ","ဘာသာစကား"],s1:"ဘာသာစကား ရွေးပါ",s1n:"ကိုရီးယားစာက ကိုရီးယားလိုပဲ ရှိနေမယ်။ အဓိပ္ပာယ်၊ အကြံပြုချက်နဲ့ အကူအညီတွေကို သင့်ဘာသာစကားနဲ့ ပြပါမယ်။",
  s2:"နားထောင်ပုံ သတ်မှတ်ပါ",s2n:"သင်ခန်းစာထဲမှာ အချိန်မရွေး ပြောင်းနိုင်ပါတယ်။",pass:"ကျွန်ုပ်ရဲ့ လေ့လာမှု ဆက်တင်",rep:"စာကြောင်းတိုင်း ထပ်ခါ",spd:"အမြန်နှုန်း",vol:"အသံ",voice:"အဓိပ္ပာယ်ကို မြန်မာလို နားထောင်ရန်",voiceN:"ကိုရီးယားလို အရင်၊ ပြီးရင် သင့်ဘာသာစကား၊ ပြီးတော့ ကိုရီးယားလို ထပ်။",
@@ -171,8 +184,8 @@ function heroCopy(){ const x = t(); return `
   ${boardBtn()}`; }
 /* 제안·신청하기 (v1.39, RYU 2026-11-30, from SpeakWorld v1.4.0): a public board (src/board.js → /board.js, loaded on the first tap;
    posts in the JeyCampus stats sheet, tab 제안) */
-const BRD = {en:"Suggestions & requests", zh:"建议与申请", vi:"Góp ý & đề xuất", uz:"Taklif va soʻrovlar", bn:"পরামর্শ ও অনুরোধ", ne:"सुझाव र अनुरोध", my:"အကြံပြုချက်နှင့် တောင်းဆိုချက်", lo:"ຂໍ້ສະເໜີ ແລະ ຄຳຮ້ອງຂໍ"};
-const BRD_NET = {en:"Connect to the internet to open it.", zh:"连上网络后才能打开。", vi:"Hãy kết nối Internet để mở.", uz:"Ochish uchun internetga ulaning.", bn:"খুলতে ইন্টারনেটে যুক্ত হোন।", ne:"खोल्न इन्टरनेट जोड्नुहोस्।", my:"ဖွင့်ရန် အင်တာနက် ချိတ်ပါ။", lo:"ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອເປີດ."};
+const BRD = {en:"Suggestions & requests", zh:"建议与申请", vi:"Góp ý & đề xuất", uz:"Taklif va soʻrovlar", bn:"পরামর্শ ও অনুরোধ", mn:"Санал ба хүсэлт", ne:"सुझाव र अनुरोध", my:"အကြံပြုချက်နှင့် တောင်းဆိုချက်", lo:"ຂໍ້ສະເໜີ ແລະ ຄຳຮ້ອງຂໍ"};
+const BRD_NET = {en:"Connect to the internet to open it.", zh:"连上网络后才能打开。", vi:"Hãy kết nối Internet để mở.", uz:"Ochish uchun internetga ulaning.", bn:"খুলতে ইন্টারনেটে যুক্ত হোন।", mn:"Нээхийн тулд интернэтэд холбогдоно уу.", ne:"खोल्न इन्टरनेट जोड्नुहोस्।", my:"ဖွင့်ရန် အင်တာနက် ချိတ်ပါ။", lo:"ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອເປີດ."};
 const BOARD_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>';
 function boardBtn(){ return `<button type="button" class="sbtn" data-act="board"><span class="vp">${BOARD_ICON}</span><span>${esc(BRD[lang] || BRD.en)}<small lang="ko">제안·신청하기</small></span></button>`; }
 let boardLoading = false;
@@ -244,7 +257,7 @@ const YT = {en: {id: "8B8TUJqVXKk", len: "3:38", img: "img/help/intro-video.webp
             zh: {id: "kG_h5mNh7sY", len: "4:07", img: "img/help/intro-video-zh.webp", nm: "中文"},
             uz: {id: "5x2lFOu_iDk", len: "4:27", img: "img/help/intro-video-uz.webp", nm: "Oʻzbekcha"},
             bn: {id: "yZ4psvvcmw0", len: "4:06", img: "img/help/intro-video-bn.webp", nm: "বাংলা"}};
-const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", ne:"परिचय भिडियो हेर्नुहोस्", my:"မိတ်ဆက် ဗီဒီယို ကြည့်ရန်", lo:"ເບິ່ງວິດີໂອແນະນຳ", zh:"观看介绍视频", uz:"Tanishtiruv videosini koʻring", bn:"পরিচিতি ভিডিও দেখুন"};
+const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", mn:"Танилцуулга видео үзэх", ne:"परिचय भिडियो हेर्नुहोस्", my:"မိတ်ဆက် ဗီဒီယို ကြည့်ရန်", lo:"ເບິ່ງວິດີໂອແນະນຳ", zh:"观看介绍视频", uz:"Tanishtiruv videosini koʻring", bn:"পরিচিতি ভিডিও দেখুন"};
 function video(){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
 /* v1.77.0 RYU 2026-12-03 (= SpeakWorld v1.49.1): start buttons = the phone's pill, play dot + label */
@@ -349,7 +362,7 @@ function setRate(v){ S.rate = String(v); JC.save(); const e = document.getElemen
    Korean and the meaning (RYU 2026-11-27: the phone's voices ran at different speeds). The meaning voice is the app's language;
    when the intro shows another language (not loaded until Start), the device's voice reads it. */
 const SAMPLE_KO = "웃으면서 인사해요.";
-const SAMPLE_M = {en: "I say hello with a smile.", vi: "Tôi mỉm cười chào.", ne: "म मुस्कुराउँदै अभिवादन गर्छु।", my: "ပြုံးပြီး နှုတ်ဆက်ပါတယ်။", lo: "ທັກທາຍດ້ວຍຮອຍຍິ້ມ.", zh: "我笑着打招呼。", uz: "Men jilmayib salom beraman.", bn: "আমি হাসিমুখে সালাম দিই।"};
+const SAMPLE_M = {en: "I say hello with a smile.", vi: "Tôi mỉm cười chào.", mn: "Би инээмсэглэн мэндэлдэг.", ne: "म मुस्कुराउँदै अभिवादन गर्छु।", my: "ပြုံးပြီး နှုတ်ဆက်ပါတယ်။", lo: "ທັກທາຍດ້ວຍຮອຍຍິ້ມ.", zh: "我笑着打招呼。", uz: "Men jilmayib salom beraman.", bn: "আমি হাসিমুখে সালাম দিই।"};
 const sampleM = () => SAMPLE_M[lang] || t().sample;
 let playing = false, RUN = 0;   // v1.30.6: each play has its own number, so a stopped play can never wake up and talk over a new one
 function stopSample(){ RUN++; if (playing){ playing = false; try { JC.quiet(); } catch (e) {} try { speechSynthesis.cancel(); } catch (e) {} try { if (SEL){ SEL.onended = SEL.onerror = null; SEL.pause(); } } catch (e) {} sampleBtn(); } }
@@ -360,7 +373,7 @@ let SEL = null;
 function playClip(l){ return new Promise(res => { try { if (!SEL) SEL = new Audio(); let done = false; const end = () => { if (!done){ done = true; res(); } };
   SEL.onended = end; SEL.onerror = () => { if (!done){ done = true; speak(sampleM(), VLS[l]).then(res); } };
   SEL.src = "audio/sample/" + l + ".mp3"; SEL.playbackRate = +rate() || 1; const pr = SEL.play(); if (pr && pr.catch) pr.catch(SEL.onerror); setTimeout(end, 9000); } catch (e) { res(); } }); }
-const VLS = {en:"en-US", vi:"vi-VN", ne:"ne-NP", my:"my-MM", lo:"lo-LA", zh:"zh-CN", uz:"uz-UZ", bn:"bn-BD"};
+const VLS = {en:"en-US", vi:"vi-VN", mn:"mn-MN", ne:"ne-NP", my:"my-MM", lo:"lo-LA", zh:"zh-CN", uz:"uz-UZ", bn:"bn-BD"};
 async function sample(){
   if (playing){ stopSample(); return; }
   const me = ++RUN, on = () => playing && RUN === me;

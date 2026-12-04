@@ -1,0 +1,1000 @@
+15000	Korea has four seasons, so you need a lot of clothes.	한국은 사계절이 있어서 옷이 많이 필요해요.
+15001	I want to be good at Korean.	한국어를 잘하고 싶어요.
+15002	If you pass the Korean test, you can get a scholarship.	한국어 시험에 합격하면 장학금을 받을 수 있어요.
+15003	Try writing your name in Hangeul.	한글로 이름을 써 보세요.
+15004	If you know Hangeul, you can read shop signs.	한글을 알면 간판을 읽을 수 있어요.
+15005	Of all Korean food, I like bulgogi the most.	한식 중에서 불고기를 제일 좋아해요.
+15006	I work at a Korean restaurant.	한식당에서 일해요.
+15007	Korean restaurant	한식당
+15008	Korean buffets are cheap at lunch.	한식 뷔페는 점심에 싸요.
+15009	We wear hanbok on Seollal.	설날에 한복을 입어요.
+15010	Seollal (Lunar New Year)	설날
+15011	The hanbok is really pretty.	한복이 정말 예뻐요.
+15012	On Chuseok, I rented a hanbok, wore it, and took pictures.	추석에 한복을 빌려 입고 사진을 찍었어요.
+15013	wearing, and (입다 + -고)	입고
+15014	the Korean Wave (Hallyu)	한류
+15015	The Korean Wave is popular in Pakistan too.	파키스탄에서도 한류가 인기 있어요.
+15016	popularity	인기
+15017	I'm learning Korean because of the Korean Wave.	한류 때문에 한국어를 배워요.
+15018	Because of the Korean Wave, many people in Bangladesh are learning Korean too.	한류 때문에 방글라데시에서도 한국어 배우는 사람이 많아요.
+15019	Sam, when did you learn Hangeul?	샘 씨는 한글을 언제 배웠어요?
+15020	Hangeul (Korean letters)	한글
+15021	I learned it in Myanmar before coming to Korea.	한국에 오기 전에 미얀마에서 배웠어요.
+15022	Your Korean pronunciation is good. Do you eat Korean food well too?	한국어 발음이 좋네요. 한식도 잘 먹어요?
+15023	Yes, I like Korean food very much.	네, 한식을 아주 좋아해요.
+15024	Western food	
+15025	"전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity.	
+15026	Words with "전" are about electricity.	"전"이 든 낱말은 전기와 관계있습니다.
+15027	Before you clean or fix an electric appliance (a heater, a hair dryer), "전원을 끄다" (turn off the power) is the most important safety rule. Also learn the sign "전원 차단" (power cut off).	Before you clean or fix an electric appliance (a heater, a hair dryer), "전원을 끄다"
+15028	Other words: 전선 (electric wire), 전구 (light bulb), 정전 (power outage), 감전 (electric shock), 전철 (electric train), 전자레인지 (microwave), 건전지 (battery).	Other words: 전선 (electric wire), 전구 (light bulb), 정전 (power outage), 감전 (electri
+15029	electricity	전기
+15030	The power went out.	전기가 나갔어요.
+15031	to go out (power)	나가다
+15032	electricity bill	전기 요금
+15033	The electricity bill is high in winter.	겨울에는 전기 요금이 많이 나와요.
+15034	You have a phone call.	전화 왔어요.
+15035	Be careful when you get a call from a number you don't know.	모르는 번호로 전화가 오면 조심하세요.
+15036	electric light	전등
+15037	to turn on, to light	켜다
+15038	The light went out.	전등이 나갔어요.
+15039	The restroom light went out.	화장실 전등이 나갔어요.
+15040	I need to charge my phone.	휴대폰을 충전해야 해요.
+15041	to charge (a battery)	충전하다
+15042	Can I borrow a charger?	충전기 좀 빌려주세요.
+15043	You can top up your transportation card at a convenience store.	교통카드는 편의점에서 충전해요.
+15044	to top up (money)	충전하다
+15045	Turn off the power before you clean.	전원을 끄고 청소하세요.
+15046	Press and hold the power button.	전원 버튼을 길게 누르세요.
+15047	If you press and hold the power button, it turns off.	전원 버튼을 길게 누르면 꺼져요.
+15048	to turn off, to go out	꺼지다
+15049	electronics, electronic	전자
+15050	I bought a laptop at an electronics store.	전자 제품 매장에서 노트북을 샀어요.
+15051	product	제품
+15052	Korea is famous for electronics.	전자 제품은 한국이 유명해요.
+15053	Are electronics cheap in Korea?	전자 제품은 한국이 싸요?
+15054	Minha, my laptop suddenly turned off.	민하 씨, 노트북이 갑자기 꺼졌어요.
+15055	It looks like the power went out. Turn off the power strip switch.	전기가 나갔나 봐요. 멀티탭 스위치를 꺼 놓아요.
+15056	power strip	멀티탭
+15057	to leave (-아/어 놓다)	놓다
+15058	I turned it off. All the lights in the dormitory went out too.	껐어요. 기숙사 전등도 다 꺼졌어요.
+15059	It's a power outage. Let's wait until the power comes back.	정전이네요. 전기가 다시 들어올 때까지 기다려요.
+15060	power outage	정전
+15061	turn on the power	
+15062	turn off the power	
+15063	power, power switch	전원
+15064	처음 보는 낱말입니다. "감전"은? electric shock / flood	
+15065	electric shock	
+15066	flood	
+15067	Korean makes verbs by adding "하다" to a noun. It is like "do + noun" in English (do homework), but the order is opposite.	Korean makes verbs by adding "하다" to a noun. It is like "do + noun" in English (
+15068	If you add "하다" to a noun, it becomes a verb.	명사에 "하다"를 붙이면 동사가 됩니다.
+15069	You can separate the noun and "하다" and put "을/를" between them. "일해요" and "일을 해요" are the same.	명사와 "하다"를 떼어서 "을/를"을 넣을 수 있습니다. "일해요"와 "일을 해요"는 같습니다.
+15070	Put "안" and "못" in the middle: "일 안 해요", "공부 못 했어요". "안 일해요" is wrong.	"안"과 "못"은 가운데에 넣습니다. "일 안 해요", "공부 못 했어요". "안 일해요"는 틀립니다.
+15071	"하다" changes to "해요, 했어요, 할 거예요, 합니다". If you know just this, you can use all "하다" verbs.	"하다"는 "해요, 했어요, 할 거예요, 합니다"로 바뀝니다. 이것 하나만 알면 "하다" 동사를 모두 쓸 수 있습니다.
+15072	How many hours do you work a day?	하루에 몇 시간 일해요?
+15073	I learn Korean while I work.	일하면서 한국어도 배워요.
+15074	We study together at the library.	도서관에서 같이 공부해요.
+15075	After class, I study words with an app.	수업이 끝나고 앱으로 단어를 공부해요.
+15076	I exercise at the dormitory gym.	기숙사 헬스장에서 운동해요.
+15077	I cook Greek food on weekends.	주말에 그리스 음식을 요리해요.
+15078	After cooking in the shared kitchen, clean up.	공용 주방에서 요리하고 나서 정리하세요.
+15079	shared, public use	공용
+15080	I cleaned my room.	방을 청소했어요.
+15081	I clean once a week.	일주일에 한 번 청소해요.
+15082	We clean the room together once a week.	일주일에 한 번 같이 방을 청소해요.
+15083	to call, to phone	전화하다
+15084	If you are going to be late, please call in advance.	늦으면 미리 전화해 주세요.
+15085	I do the laundry on Sundays.	일요일에 빨래해요.
+15086	It rained, so I couldn't do the laundry.	비가 와서 빨래를 못 했어요.
+15087	(rain) falls, so (오다 → 와서)	와서
+15088	On rainy days, the laundry doesn't dry even if you wash it.	비 오는 날은 빨래해도 안 말라요.
+15089	Sam, what do you do on your days off?	샘 씨는 쉬는 날에 뭐 해요?
+15090	In the morning I clean and do the laundry. In the afternoon I study Korean.	아침에 청소하고 빨래해요. 오후에는 한국어를 공부해요.
+15091	Don't you exercise?	운동은 안 해요?
+15092	In the evening I play soccer with friends.	저녁에 친구들하고 축구해요.
+15093	These are "하다" verbs used a lot at school and at part-time jobs. The nouns in front are almost all Sino-Korean words, and notices sometimes use only the noun.	학교와 아르바이트에서 많이 쓰는 "하다" 동사입니다. 앞의 명사는 거의 한자어이고, 안내문에서는 명사만 쓰기도 합니다.
+15094	At school and at part-time jobs, "하다" verbs are sometimes used as just the noun in notices.	학교와 아르바이트에서 쓰는 "하다" 동사는 명사만 떼어 안내문에 쓰기도 합니다.
+15095	In notices and text messages, "하다" is often dropped and only the noun is used: "확인 바랍니다" (please check), "연락 주세요" (please contact us), "도착 예정" (expected to arrive).	In notices and text messages, "하다" is dropped and only the noun is used: "확인 바랍니
+15096	To someone older or higher, add "-아/어 드리다": "확인해 드리겠습니다", "연락드리겠습니다".	윗사람에게는 "-아/어 드리다"를 붙입니다. "확인해 드리겠습니다", "연락드리겠습니다".
+15097	I'm preparing a presentation.	발표를 준비하고 있어요.
+15098	to be (-고 있다 = be doing)	있다
+15099	I'm getting ready for a trip.	여행을 준비하고 있어요.
+15100	I got presents ready early for going back home.	귀국 선물을 미리 준비했어요.
+15101	Check the exam date again.	시험 날짜를 다시 확인하세요.
+15102	I checked the message.	메시지를 확인했어요.
+15103	Check your bank account to see if the scholarship has come in.	장학금이 들어왔는지 통장을 확인하세요.
+15104	Contact me when you arrive.	도착하면 연락하세요.
+15105	I often keep in touch with my friends.	친구와 자주 연락해요.
+15106	If anything happens, contact us right away.	무슨 일이 있으면 바로 연락하세요.
+15107	I ordered coffee at the cafe.	카페에서 커피를 주문했어요.
+15108	I ordered clothes online.	인터넷으로 옷을 주문했어요.
+15109	the internet	인터넷
+15110	I ordered Nepali food ingredients online.	인터넷으로 네팔 식재료를 주문했어요.
+15111	food ingredients	식재료
+15112	I applied for a scholarship.	장학금을 신청했어요.
+15113	I signed up for a Korean class.	한국어 수업을 신청했어요.
+15114	You can sign up for the Korean class for free.	한국어 교실은 무료로 신청할 수 있어요.
+15115	The package arrived at the dormitory.	택배가 기숙사에 도착했어요.
+15116	parcel, delivery	택배
+15117	The plane arrived late.	비행기가 늦게 도착했어요.
+15118	The plane arrived in Seoul.	비행기가 서울에 도착했어요.
+15119	I reported our group project progress to the professor.	조별 과제 진행 상황을 교수님께 보고했어요.
+15120	situation	상황
+15121	Please report the results.	결과를 보고해 주세요.
+15122	At your part-time job, if a problem comes up, report it to the owner right away.	아르바이트 가게에서 문제가 생기면 사장님께 바로 보고하세요.
+15123	to happen, to come up	생기다
+15124	We're leaving now.	지금 출발합니다.
+15125	What time do you leave?	몇 시에 출발해요?
+15126	If we leave now, we'll arrive at ten.	지금 출발하면 열 시에 도착해요.
+15127	Maria, did you order the milk and cups?	마리아 씨, 우유하고 컵 주문했어요?
+15128	Yes, I ordered them yesterday. They should arrive tomorrow morning.	네, 어제 주문했습니다. 내일 오전에 도착할 예정입니다.
+15129	When they arrive, check the quantity and contact me.	도착하면 수량을 확인하고 저한테 연락해 줘요.
+15130	quantity	수량
+15131	Okay, I'll check and report to you right away.	네, 확인해서 바로 보고드리겠습니다.
+15132	to report (polite)	보고드리다
+15133	please contact us	
+15134	With the same noun, adding "하다" means something I do, and adding "되다" means something that happens or gets done.	같은 명사에 "하다"를 붙이면 내가 하는 일이고, "되다"를 붙이면 그렇게 이루어지는 일입니다.
+15135	If I do it, use "-하다"; if it happens that way, use "-되다".	내가 하면 "-하다", 그렇게 이루어지면 "-되다"입니다.
+15136	The particle changes: "회의를 시작해요" (we start it), "회의가 시작돼요" (it starts).	The particle changes: "회의를 시작해요" (we start it), "회의가 시작돼요" (it starts).
+15137	Notices and text messages use "되다" a lot, because they tell what happened, not who did it: "일정이 변경되었습니다." (The schedule has been changed.)	공지와 문자에는 "되다"가 많습니다. 누가 했는지보다 무엇이 어떻게 됐는지를 알리기 때문입니다. "일정이 변경되었습니다."
+15138	"됐어요" is the short form of "되었어요". In writing, use "되었습니다"; in speaking, use "됐습니다".	"됐어요"는 "되었어요"의 준말입니다. 글에서는 "되었습니다", 말에서는 "됐습니다"를 씁니다.
+15139	The rainy season has started.	장마가 시작됐어요.
+15140	Final exams start next week.	다음 주부터 기말시험이 시작돼요.
+15141	The meal is ready.	식사가 준비됐습니다.
+15142	If you're ready, let's start.	준비됐으면 시작합시다.
+15143	When the documents are ready, I'll contact you.	서류가 준비되면 연락드릴게요.
+15144	The event was canceled because of rain.	비 때문에 행사가 취소됐어요.
+15145	The flight was canceled.	비행기가 취소됐어요.
+15146	The flight was canceled because of a typhoon.	태풍 때문에 비행기가 취소됐어요.
+15147	The travel destination has been decided.	여행 장소가 결정됐어요.
+15148	When my major is decided, I will make my timetable.	전공이 결정되면 시간표를 짜요.
+15149	to make (a plan, a schedule)	짜다
+15150	The class time has been changed.	수업 시간이 변경됐습니다.
+15151	The place for the group meeting has been changed.	조별 모임 장소가 변경됐어요.
+15152	meeting, get-together	모임
+15153	The exam room has been changed to Jayugwan.	시험 장소가 자유관으로 변경됐어요.
+15154	Jayugwan (a building)	자유관
+15155	to be postponed	연기되다
+15156	The team project meeting was postponed to tomorrow.	팀 프로젝트 회의가 내일로 연기됐어요.
+15157	project	프로젝트
+15158	The exam was postponed to next week.	시험이 다음 주로 연기됐어요.
+15159	Because of rain, the sports day was postponed to next week.	비 때문에 체육대회가 다음 주로 연기됐어요.
+15160	I'd like to cancel my reservation.	예약을 취소하고 싶어요.
+15161	I canceled the appointment.	약속을 취소했어요.
+15162	If you cancel your reservation, there is a fee.	예약을 취소하면 수수료가 있어요.
+15163	Excuse me (to the TA), what time does today's special lecture start?	조교님, 오늘 특강이 몇 시에 시작됩니까?
+15164	Oh, that was postponed to tomorrow. They said the instructor can't come.	아, 그거 내일로 연기됐어요. 강사가 못 온대요.
+15165	Was the time changed too?	시간도 변경됐습니까?
+15166	It hasn't been decided yet. I'll tell you when it's decided.	아직 결정 안 됐어요. 결정되면 알려 줄게요.
+15167	to start ↔ to be started	시작하다
+15168	to prepare ↔ to be ready	준비하다
+15169	to cancel ↔ to be canceled	취소하다
+15170	to decide ↔ to be decided	결정하다
+15171	to change ↔ to be changed	변경하다
+15172	to postpone ↔ to be postponed	연기하다
+15173	It was postponed.	
+15174	Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet).	
+15175	"하다" for a state is used with "이/가", and when describing a noun it becomes "-한".	상태를 나타내는 "하다"는 "이/가"와 쓰고, 꾸밀 때는 "-한"입니다.
+15176	"하다" for a state uses "이/가", not "을/를". "돈이 필요해요" is right, and "돈을 필요해요" is wrong.	상태의 "하다"는 "을/를"을 쓰지 않고 "이/가"를 씁니다. "돈이 필요해요"가 맞고 "돈을 필요해요"는 틀립니다.
+15177	When describing a noun, actions use "-하는" and states use "-한": 일하는 사람 (a person who works), 친절한 사람 (a kind person).	명사를 꾸밀 때 동작은 "-하는", 상태는 "-한"입니다. 일하는 사람, 친절한 사람.
+15178	This restaurant is clean and the food is delicious.	이 식당은 깨끗하고 맛있어요.
+15179	The restaurant is clean, and the food is delicious too.	식당은 깨끗하고 음식도 맛있어요.
+15180	It's quiet here.	여기는 조용해요.
+15181	At night, please be quiet in the dormitory hallway.	밤에는 기숙사 복도에서 조용히 하세요.
+15182	The staff are kind.	직원이 친절해요.
+15183	Korean people are kind.	한국 사람들이 친절해요.
+15184	The professors in our department are really kind.	우리 학과 교수님들이 정말 친절해요.
+15185	If you're tired, go to bed early.	피곤하면 일찍 자요.
+15186	When you're tired, you need sleep more than coffee.	피곤할 때는 커피보다 잠이 필요해요.
+15187	You need a passport.	여권이 필요해요.
+15188	If you need help, tell me.	도움이 필요하면 말하세요.
+15189	You need a phone number to open a bank account.	은행 통장을 만들 때 휴대폰 번호가 필요해요.
+15190	Health is the most important thing.	건강이 제일 중요해요.
+15191	This document is very important.	이 서류는 아주 중요해요.
+15192	Greeting people is very important in Korea.	한국에서는 인사가 아주 중요해요.
+15193	A wet floor is slippery, so it is dangerous.	젖은 바닥은 미끄러워서 위험해요.
+15194	It is dangerous to walk alone at night.	밤에 혼자 다니면 위험해요.
+15195	Walking on ice is dangerous, so go around.	얼음판 위는 위험하니까 돌아가세요.
+15196	to go around, to go back	돌아가다
+15197	The room is clean and quiet. The manager is kind too.	방이 깨끗하고 조용해요. 관리인도 친절해요.
+15198	That's great. Do you need anything?	잘됐네요. 필요한 건 없어요?
+15199	to go well	잘되다
+15200	I need one more blanket.	이불이 하나 더 필요해요.
+15201	Please be quiet	
+15202	You can join two words you know to make a new word. English also does this, like "teardrop" or "fingernail": 눈 (eye) + 물 (water) = 눈물 (tears).	You can join two words you know to make a new word. English also does this, like
+15203	Body words are made by joining "손, 발, 눈, 코" with other words.	몸의 낱말은 "손, 발, 눈, 코"에 다른 낱말을 합쳐 만듭니다.
+15204	In "눈물" (tears), the describing word comes first: 눈 (eye) + 물 (water). Korean puts the describing word in front, like English "rainwater".	In "눈물" (tears), the describing word comes first: 눈 (eye) + 물 (water). Korean pu
+15205	Other words: 손바닥 (palm), 발바닥 (sole of the foot), 손등 (back of the hand), 팔꿈치 (elbow), 눈썹 (eyebrow), 머리카락 (a hair), 허리띠 (belt).	Other words: 손바닥 (palm), 발바닥 (sole of the foot), 손등 (back of the hand), 팔꿈치 (elb
+15206	My wrist hurts.	손목이 아파요.
+15207	I wore a watch on my wrist.	손목에 시계를 찼어요.
+15208	I used my laptop all day, so my wrist hurts.	하루 종일 노트북을 써서 손목이 아파요.
+15209	I sprained my ankle.	발목을 삐었어요.
+15210	I hurt my ankle on the stairs and went to the hospital.	계단에서 발목을 다쳐서 병원에 갔어요.
+15211	I hurt my finger.	손가락을 다쳤어요.
+15212	Don't point with your finger.	손가락으로 가리키지 마세요.
+15213	Be careful not to get your fingers caught in the door.	문에 손가락이 끼지 않게 조심하세요.
+15214	to get caught	끼다
+15215	toe	발가락
+15216	My toe is swollen.	발가락이 부었어요.
+15217	My shoes are small, so my toes hurt.	신발이 작아서 발가락이 아파요.
+15218	Something heavy fell, and I hurt my toe.	무거운 게 떨어져서 발가락을 다쳤어요.
+15219	Tears are coming.	눈물이 나요.
+15220	The movie was sad, so I cried.	영화가 슬퍼서 눈물이 났어요.
+15221	I thought of home and cried.	고향 생각이 나서 눈물이 났어요.
+15222	thought	생각
+15223	runny nose	콧물
+15224	to run (nose)	나다
+15225	My nose keeps running.	콧물이 계속 나요.
+15226	If you have a runny nose, wear a mask in the classroom.	콧물이 나면 교실에서 마스크를 쓰세요.
+15227	to wear (a mask)	쓰다
+15228	fingernail	손톱
+15229	I cut my fingernails.	손톱을 깎았어요.
+15230	to cut (nails)	깎다
+15231	My fingernails are long.	손톱이 길어요.
+15232	When you work part-time at a cafe, you have to keep your fingernails short.	카페 아르바이트를 할 때는 손톱을 짧게 깎아야 해요.
+15233	to cut, to trim	깎다
+15234	Minha, I hurt my wrist while lifting a moving box.	민하 씨, 이삿짐 상자를 들다가 손목을 다쳤어요.
+15235	things for moving	이삿짐
+15236	Let me see. It's really swollen. Can you move your fingers?	어디 봐요. 많이 부었네요. 손가락은 움직여요?
+15237	where (here: let me see)	어디
+15238	Yes, my fingers are okay.	네, 손가락은 괜찮아요.
+15239	Still, you should go to the hospital.	그래도 병원에 가 봐요.
+15240	처음 보는 낱말입니다. "발바닥"은? sole of the foot / palm	
+15241	sole of the foot	
+15242	palm	
+15243	Names of food and dishes are also made by joining words you know. The ingredient or way of cooking comes first, and the main name like "밥, 국, 물" comes last.	음식과 그릇의 이름도 아는 낱말을 합쳐 만듭니다. 재료나 만드는 법이 앞에 오고 "밥, 국, 물" 같은 큰 이름이 뒤에 옵니다.
+15244	Food names put the ingredient or way of cooking first and the main name last.	음식 이름은 재료나 만드는 법을 앞에, 큰 이름을 뒤에 둡니다.
+15245	The order is the same as English: fried + rice = 볶음 + 밥, water + bottle = 물 + 병.	The order is the same as English: fried + rice = 볶음 + 밥, water + bottle = 물 + 병.
+15246	When you read a menu, look at the end of the word: "-밥" (rice), "-국, -탕" (soup), "-찌개" (stew), "-면" (noodles), "-구이" (grilled), "-볶음" (stir-fried), "-전" (pancake).	When you read a menu, look at the end of the word: "-밥" (rice), "-국, -탕" (soup),
+15247	gimbap	김밥
+15248	I bought gimbap at the convenience store.	편의점에서 김밥을 샀어요.
+15249	If I have no time in the morning, I eat a roll of gimbap.	아침에 시간이 없으면 김밥 한 줄 먹어요.
+15250	I put gochujang in my bibimbap.	비빔밥에 고추장을 넣어요.
+15251	Please put just a little gochujang in the bibimbap.	비빔밥은 고추장을 조금만 넣어 주세요.
+15252	I made kimchi fried rice.	김치볶음밥을 만들었어요.
+15253	Two fried rice, please.	볶음밥 두 개 주세요.
+15254	water bottle	물병
+15255	I carry a water bottle.	물병을 가지고 다녀요.
+15256	to carry (around)	다니다
+15257	I filled the water bottle with water.	물병에 물을 채웠어요.
+15258	In summer, fill your water bottle full and take it with you.	여름에는 물병에 물을 가득 채워 가세요.
+15259	rice bowl	밥그릇
+15260	We don't pick up the rice bowl to eat.	밥그릇을 들고 먹지 않아요.
+15261	Please wash the rice bowls.	밥그릇을 씻어 주세요.
+15262	In Korea, people don't lift their rice bowl while eating.	한국에서는 밥그릇을 들고 먹지 않아요.
+15263	Put in just a little red pepper powder.	고춧가루를 조금만 넣으세요.
+15264	Kimchi has a lot of red pepper powder in it.	김치에 고춧가루가 많이 들어가요.
+15265	When you make kimchi, you put in a lot of red pepper powder.	김치 만들 때 고춧가루를 많이 넣어요.
+15266	One bibimbap and one roll of gimbap, please.	비빔밥 하나하고 김밥 한 줄 주세요.
+15267	Shall I put gochujang in the bibimbap?	비빔밥에 고추장을 넣을까요?
+15268	Just a little, please. I can't eat spicy food well.	조금만 넣어 주세요. 매운 것을 잘 못 먹어요.
+15269	soup bowl	
+15270	water glass	
+15271	메뉴 끝이 "-면"이면? rice / noodles	
+15272	Words are made with a direction + "가다/오다". It is like English "go in, come out, go up", but in Korean the direction comes first: 들어 (in) + 가다 (go).	Words are made with a direction + "가다/오다". It is like English "go in, come out, 
+15273	Movement words are made with a direction + "가다/오다".	방향 + "가다/오다"로 움직임의 낱말을 만듭니다.
+15274	Just change "가다" and "오다" to make pairs: 들어가다·들어오다, 나가다·나오다, 올라가다·올라오다, 가져가다·가져오다. If it moves toward the speaker, use "오다".	"가다"와 "오다"만 바꾸면 짝이 됩니다. 들어가다·들어오다, 나가다·나오다, 올라가다·올라오다, 가져가다·가져오다. 말하는 사람 쪽으로 오면 
+15275	Other words: 걸어가다 (to walk there), 뛰어가다 (to run there), 지나가다 (to pass by), 건너가다 (to go across), 데려오다 (to bring a person), 찾아가다 (to go and visit).	Other words: 걸어가다 (to walk there), 뛰어가다 (to run there), 지나가다 (to pass by), 건너가다 
+15276	Go into the department office.	학과 사무실에 들어가세요.
+15277	Go home and rest.	집에 들어가서 쉬세요.
+15278	There's a class going on, so go in quietly.	수업 중이니까 조용히 들어가세요.
+15279	Come outside.	밖으로 나오세요.
+15280	When does the movie come out?	영화가 언제 나와요?
+15281	If you come out of Exit 2, there is a bus stop.	이 번 출구로 나오면 버스 정류장이 있어요.
+15282	Go up to the 3rd floor.	삼 층으로 올라가세요.
+15283	I went up the mountain.	산에 올라갔어요.
+15284	If your things are heavy, take the elevator up.	짐이 무거우면 엘리베이터로 올라가세요.
+15285	to come down	내려오다
+15286	Come down the stairs.	계단으로 내려오세요.
+15287	Come down from upstairs.	위층에서 내려오세요.
+15288	Come down to the 1st floor to eat lunch.	점심 먹으러 일 층으로 내려오세요.
+15289	I'm going back to my hometown next year.	내년에 고향으로 돌아가요.
+15290	After class, I go back to the dormitory.	수업 끝나고 기숙사에 돌아가요.
+15291	When I go back to my hometown, I want to work at a hotel.	고향에 돌아가면 호텔에서 일하고 싶어요.
+15292	Bring your laptop.	노트북을 가져오세요.
+15293	Bring your passport tomorrow.	내일 여권을 가져오세요.
+15294	Bring your seal and bankbook tomorrow.	내일 도장과 통장을 가져오세요.
+15295	seal, stamp (name stamp)	도장
+15296	Come in.	들어오세요.
+15297	It's cold, so come inside.	추우니까 안으로 들어오세요.
+15298	When the scholarship comes in, you get a text message.	장학금이 들어오면 문자가 와요.
+15299	Take this box to your dormitory room.	이 상자를 기숙사 방으로 가져가세요.
+15300	Take an umbrella.	우산을 가져가세요.
+15301	Take an umbrella. It will rain in the afternoon.	우산을 가져가세요. 오후에 비가 와요.
+15302	Sam, go up to the department office on the 2nd floor and bring some markers.	샘 씨, 이 층 학과 사무실에 올라가서 마커 좀 가져와요.
+15303	marker (pen)	마커
+15304	Okay. How many should I bring?	네. 몇 개 가져올까요?
+15305	Five. When you come down, take the empty boxes and throw them away.	다섯 개요. 내려올 때 빈 상자는 가져가서 버려요.
+15306	Okay. I'll be right back.	알겠습니다. 금방 다녀오겠습니다.
+15307	soon, right away	금방
+15308	to take	가져가다
+15309	Get home safely (said when saying goodbye).	
+15310	These words come from English. If you know English, they are easy to understand, but the sounds change to a Korean style.	영어에서 들어온 낱말입니다. 영어를 알면 쉽게 알 수 있지만 소리가 한국식으로 바뀝니다.
+15311	In words that come from English, the sounds change to a Korean style.	영어에서 온 낱말은 소리가 한국식으로 바뀝니다.
+15312	Korean has no f or v sounds, so they change to ㅍ and ㅂ: coffee → 커피, file → 파일, video → 비디오.	한국어에는 f, v 소리가 없어서 ㅍ, ㅂ으로 바뀝니다. coffee → 커피, file → 파일, video → 비디오.
+15313	"으" is added after a consonant at the end of a word: bus → 버스, mart → 마트, tape → 테이프.	낱말 끝의 자음 뒤에 "으"가 붙습니다. bus → 버스, mart → 마트, tape → 테이프.
+15314	I go by bus.	버스를 타고 가요.
+15315	to ride, to take (a bus)	타다
+15316	The bus isn't coming.	버스가 오지 않아요.
+15317	Tap your transportation card when you get on the bus.	버스 탈 때 교통카드를 찍으세요.
+15318	It takes ten minutes by taxi.	택시를 타면 십 분 걸려요.
+15319	Late at night, I call a taxi with an app.	밤늦게는 앱으로 택시를 불러요.
+15320	The coffee in the library lounge is free.	도서관 휴게실 커피는 무료예요.
+15321	Please turn on the computer.	컴퓨터를 켜 주세요.
+15322	I send emails from my computer.	컴퓨터로 이메일을 보내요.
+15323	I printed the documents on the library computer.	도서관 컴퓨터로 서류를 출력했어요.
+15324	to turn down, to reduce	줄이다
+15325	I watched a Greek soccer game on the dormitory TV.	기숙사 텔레비전으로 그리스 축구를 봤어요.
+15326	Please turn off the air conditioner.	에어컨을 꺼 주세요.
+15327	The air conditioner is broken.	에어컨이 고장 났어요.
+15328	Clean the air conditioner filter once a month.	에어컨 필터를 한 달에 한 번 청소하세요.
+15329	apartment	아파트
+15330	I live in an apartment.	아파트에 살아요.
+15331	I live on the 10th floor of an apartment building.	아파트 십 층에 살아요.
+15332	Recycling day at the apartment is Thursday.	아파트 분리수거 날은 목요일이에요.
+15333	I go grocery shopping at the supermarket.	마트에서 장을 봐요.
+15334	to shop (장을 보다)	보다
+15335	The supermarket closes at ten.	마트가 열 시에 닫아요.
+15336	I bought meat cheaply at the supermarket's closing sale.	마트 마감 세일 때 고기를 싸게 샀어요.
+15337	closing time	마감
+15338	It's a bit hot in the lecture room. May I turn on the air conditioner?	강의실이 좀 덥네요. 에어컨을 켜도 될까요?
+15339	Sure, the remote control is next to the computer.	네, 리모컨은 컴퓨터 옆에 있어요.
+15340	Thanks. Would you like a cup of coffee?	고마워요. 커피 한 잔 할래요?
+15341	Sounds good.	좋아요.
+15342	heater	
+15343	These are borrowed words used at school and at part-time jobs. Korean people mix Korean words and borrowed words.	학교와 아르바이트 가게에서 쓰는 들어온 말입니다. 한국 사람들은 한국말과 들어온 말을 섞어 씁니다.
+15344	At school and at part-time jobs, people mix Korean words and borrowed words, so learn both.	학교와 아르바이트에서는 한국말과 들어온 말을 섞어 쓰니 둘 다 알아 둡니다.
+15345	Some things have both a Korean word and a borrowed word: 박스·상자, 미팅·회의, 체크·확인, 스케줄·일정. Learn both.	같은 물건에 한국말과 들어온 말이 다 있습니다. 박스·상자, 미팅·회의, 체크·확인, 스케줄·일정. 둘 다 알아 둡니다.
+15346	In class, "프린트" also means a handout, the paper the professor gives you. A printer is "프린터".	In class, "프린트" also means a handout, the paper the professor gives you. A print
+15347	At part-time jobs, some words from Japanese are sometimes used. If the owner uses a word you don't know, ask "그게 뭐예요?" (What is that?).	아르바이트 가게에서는 일본어에서 온 말도 가끔 씁니다. 사장님이 모르는 말을 쓰면 "그게 뭐예요?"라고 묻습니다.
+15348	I work in a uniform at the cafe.	카페에서 유니폼을 입고 일해요.
+15349	I got a new uniform.	새 유니폼을 받았어요.
+15350	Return your uniform when you quit the part-time job.	유니폼은 아르바이트를 그만둘 때 돌려주세요.
+15351	Seal the box with tape.	테이프로 박스를 붙이세요.
+15352	Please give me some tape.	테이프 좀 주세요.
+15353	When I run out of tape, I buy it at the convenience store.	테이프가 다 떨어지면 편의점에서 사요.
+15354	I need ten boxes when I move.	이사할 때 박스가 열 개 필요해요.
+15355	Write your name on the box.	박스에 이름을 쓰세요.
+15356	Write your room number in big letters on your dormitory luggage box.	기숙사 짐 박스에 방 번호를 크게 쓰세요.
+15357	big (크게 = in big letters)	크다
+15358	I printed my assignment on the library printer.	도서관 프린터로 과제를 출력했어요.
+15359	There is no paper in the printer.	프린터에 종이가 없어요.
+15360	to not have, to not be	없다
+15361	Students can also use the printer in the department office.	학과 사무실 프린터는 학생도 쓸 수 있어요.
+15362	Press the switch.	스위치를 누르세요.
+15363	Where is the switch?	스위치가 어디 있어요?
+15364	The emergency switch is red.	비상 스위치는 빨간색이에요.
+15365	There are five people on our team.	우리 팀은 다섯 명이에요.
+15366	I'm close with the people on my team.	같은 팀 사람들과 친해요.
+15367	to be close (friends)	친하다
+15368	Tomorrow's schedule was posted in the team group chat.	팀 단체방에 내일 일정이 올라왔어요.
+15369	There is a team project this semester.	이번 학기에 팀 프로젝트가 있어요.
+15370	I'm busy because of the project.	프로젝트 때문에 바빠요.
+15371	The project presentation is next Friday.	프로젝트 발표는 다음 주 금요일이에요.
+15372	sample	샘플
+15373	Check the sample.	샘플을 확인하세요.
+15374	I got samples at the cosmetics shop.	화장품 가게에서 샘플을 받았어요.
+15375	I tried a perfume sample.	향수 샘플을 써 봤어요.
+15376	perfume	향수
+15377	Sam, tape up these boxes and move them to the storeroom.	샘 씨, 이 박스들 테이프로 붙여서 창고로 옮겨 줘요.
+15378	storeroom	창고
+15379	Okay. But we're out of tape.	네. 그런데 테이프가 다 떨어졌어요.
+15380	It's in the drawer next to the printer. Take a new uniform too.	프린터 옆 서랍에 있어요. 새 유니폼도 하나 가져가고요.
+15381	drawer	서랍
+15382	수업 시간에 받는 "프린트"의 뜻은? handout / printer	
+15383	These words look like English, but they have meanings used only in Korea. Even if you know English, you need to learn their meanings.	영어처럼 보이지만 한국에서만 쓰는 뜻을 가진 낱말입니다. 영어를 알아도 뜻을 따로 배워야 합니다.
+15384	Borrowed words that changed meaning in Korea must be learned separately.	한국에서 뜻이 달라진 들어온 말은 따로 배워야 합니다.
+15385	At a restaurant, "서비스예요" means they won't charge you for it. You can just say "감사합니다" and take it.	식당에서 "서비스예요"라고 하면 돈을 안 받는다는 뜻입니다. "감사합니다"라고 받으면 됩니다.
+15386	If it says "물은 셀프", get water and side dishes yourself. Don't wait for the staff.	"물은 셀프"라고 쓰여 있으면 물과 반찬을 스스로 가져다 먹습니다. 직원을 기다리지 않습니다.
+15387	What is your cell phone number?	핸드폰 번호가 뭐예요?
+15388	I got a new cell phone.	핸드폰을 바꿨어요.
+15389	If you lose your cell phone, contact your phone company right away.	핸드폰을 잃어버리면 바로 통신사에 연락하세요.
+15390	I work a part-time job on weekends.	주말에 아르바이트를 해요.
+15391	I'm looking for a part-time job.	아르바이트를 구하고 있어요.
+15392	Depending on your visa, you may not be allowed to work part-time.	비자에 따라 아르바이트를 하면 안 될 수 있어요.
+15393	You can do it! (cheering)	파이팅
+15394	Good luck on your test. You can do it!	시험 잘 보세요. 파이팅!
+15395	to take (a test, 시험을 보다)	보다
+15396	Let's do our best today too!	오늘도 파이팅!
+15397	Is your interview tomorrow? Good luck!	내일 면접이에요? 파이팅!
+15398	something free (on the house)	서비스
+15399	This is on the house.	이건 서비스예요.
+15400	Drinks are free.	음료수는 서비스로 드려요.
+15401	You come here often, so this is on the house.	자주 오시니까 이건 서비스예요.
+15402	I live in a studio near the school.	학교 근처 원룸에서 살아요.
+15403	Studios need a deposit, so you have to save money in advance.	원룸은 보증금이 있어서 미리 돈을 모아야 해요.
+15404	Side dishes are self-service.	반찬은 셀프예요.
+15405	Side dishes are self-service. Get them over there.	반찬은 셀프예요. 저기서 가져오세요.
+15406	part-time job (short form)	알바
+15407	I got my part-time pay.	알바비를 받았어요.
+15408	I'm looking for a weekend part-time job.	주말 알바를 구하고 있어요.
+15409	This steamed egg is on the house.	손님, 이 계란찜은 서비스예요.
+15410	Wow, thank you. Where is the water?	와, 감사합니다. 물은 어디에 있어요?
+15411	Water is self-service. Please get it from the water dispenser over there.	물은 셀프예요. 저쪽 정수기에서 가져다 드세요.
+15412	Okay, I understand.	네, 알겠습니다.
+15413	a phone you carry in your hand	핸드폰
+15414	work you do for a short time	아르바이트
+15415	words to cheer someone on	파이팅
+15416	something extra given for free	서비스
+15417	a home with one room	원룸
+15418	getting it yourself	셀프
+15419	It's free (on the house).	
+15420	We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one.	
+15421	Choose between confusing pairs by looking at the particle and the word that comes after.	헷갈리는 짝은 조사와 뒤에 오는 말을 보고 고릅니다.
+15422	When you're confused, look at the particle first. "이/가" or "을/를", "에" or "에서" shows the meaning.	헷갈리면 조사를 먼저 봅니다. "이/가"인지 "을/를"인지, "에"인지 "에서"인지가 뜻을 가릅니다.
+15423	Be careful where one English word becomes several Korean words: at / in (에·에서), wear (입다·신다·쓰다·끼다), again (다시·또).	영어 한 낱말이 한국어 여러 낱말이 되는 곳을 조심합니다. at, in(에·에서), wear(입다·신다·쓰다·끼다), again(다시·또).
+15424	I study at the Jeonju University library.	저는 전주대학교 도서관에서 공부해요.
+15425	My friend studies at the same library too.	친구도 같은 도서관에서 공부해요.
+15426	During exam period, I study at the library until late at night.	시험 기간에는 밤늦게까지 도서관에서 공부해요.
+15427	I have work, so I can't go.	일이 있어서 못 가요.
+15428	It's raining a lot, so I can't go.	비가 많이 와서 못 가요.
+15429	I have my part-time job, so I can't go on the department retreat (MT).	아르바이트가 있어서 MT에 못 가요.
+15430	department retreat	MT
+15431	It's ready.	준비됐어요
+15432	Everything is ready. Let's start.	다 준비됐어요. 시작합시다.
+15433	The food is ready. Please eat.	밥 준비됐어요. 드세요.
+15434	The visa documents are all ready.	비자 서류는 다 준비됐어요.
+15435	Come early.	일찍 오세요
+15436	Tomorrow will be busy, so come early.	내일은 바쁘니까 일찍 오세요.
+15437	The traffic is bad, so come early.	길이 막히니까 일찍 오세요.
+15438	You have a health checkup tomorrow, so come early.	내일은 건강 검진이 있으니까 일찍 오세요.
+15439	once again	다시 한번
+15440	Please check it once again.	다시 한번 확인해 주세요.
+15441	Please say it once again, slowly.	다시 한번 천천히 말씀해 주세요.
+15442	I can't see it.	안 보여요
+15443	I can't see the screen from here.	여기에서는 화면이 안 보여요.
+15444	I don't have my glasses, so I can't see the letters.	안경이 없어서 글자가 안 보여요.
+15445	My phone screen is broken, so I can't see the text.	휴대폰 화면이 깨져서 글씨가 안 보여요.
+15446	It's cold, so wear gloves.	날씨가 추우니까 장갑을 끼세요.
+15447	I wear rubber gloves when I wash the dishes.	설거지할 때 고무장갑을 껴요.
+15448	Wear gloves when you prepare chili peppers.	고추를 손질할 때는 장갑을 끼세요.
+15449	I'm okay. Don't worry.	저는 괜찮아요. 걱정하지 마세요.
+15450	It's okay to do it slowly.	천천히 해도 괜찮아요.
+15451	It's okay. Everyone makes mistakes at first.	괜찮아요. 처음에는 누구나 실수해요.
+15452	to make a mistake	실수하다
+15453	Sam, can you come in thirty minutes early tomorrow?	샘 씨, 내일은 삼십 분 일찍 올 수 있어요?
+15454	I'm sorry. I have to go to the hospital tomorrow morning, so I can't come early.	죄송합니다. 내일 아침에는 병원에 가야 해서 일찍 못 옵니다.
+15455	Really? Then come right after you finish at the hospital.	그래요? 그럼 병원에서 진료가 끝나면 바로 와요.
+15456	Okay, I'll come quickly as soon as I'm done.	네, 끝나자마자 빨리 오겠습니다.
+15457	Here are all the roots you learned in K9. Even if you have never seen a word, you can guess its meaning from its root.	K9에서 배운 뿌리를 한자리에 모았습니다. 처음 보는 낱말도 뿌리를 보면 뜻을 짐작할 수 있습니다.
+15458	If you look at the roots at the end and front of a word, you can guess the meaning of a new word.	낱말의 끝과 앞에 있는 뿌리를 보면 처음 보는 낱말의 뜻을 짐작할 수 있습니다.
+15459	Read long words from the end. "외국인등록증" is 증 (card) ← 등록 (registration) ← 외국인 (foreigner).	Read long words from the end. "외국인등록증" is 증 (card) ← 등록 (registration) ← 외국인 (fo
+15460	In Korean words, the describing part comes first and the main meaning comes last, like English "meeting room": 회의 (meeting) + 실 (room).	In Korean words, the describing part comes first and the main meaning comes last
+15461	Show your entry pass to the security guard.	경비원에게 출입증을 보여 주세요.
+15462	entry pass	출입증
+15463	The security guard received my package for me.	경비원 아저씨가 택배를 받아 줬어요.
+15464	mister (older man)	아저씨
+15465	When you come back late at night, say hello to the security guard.	밤늦게 들어올 때 경비원에게 인사하세요.
+15466	waiting room	대기실
+15467	Please wait in the waiting room.	대기실에서 기다려 주세요.
+15468	There are many people in the waiting room.	대기실에 사람이 많아요.
+15469	Wait in the hospital waiting room until they call your name.	병원 대기실에서 이름을 부를 때까지 기다리세요.
+15470	How much will the repair cost?	수리비가 얼마나 나와요?
+15471	to come to (a cost)	나오다
+15472	The laptop repair cost is too expensive.	노트북 수리비가 너무 비싸요.
+15473	If you break something in the dormitory, you have to pay for the repair.	기숙사 물건을 고장 내면 수리비를 내야 해요.
+15474	I got a medical certificate from the hospital.	병원에서 진단서를 받았어요.
+15475	I handed in the medical certificate to the department office.	진단서를 학과 사무실에 냈어요.
+15476	If you miss class because you are sick, hand in a medical certificate to the department office.	아파서 결석하면 진단서를 학과 사무실에 내세요.
+15477	Try calculating it with a calculator.	계산기로 계산해 보세요.
+15478	There is a calculator on the phone.	휴대폰에 계산기가 있어요.
+15479	I calculated this month's part-time pay with a calculator.	계산기로 이번 달 아르바이트비를 계산해 봤어요.
+15480	The emergency exit is at the end of the hallway.	비상구는 복도 끝에 있습니다.
+15481	Emergency exit signs are green.	비상구 표시는 초록색이에요.
+15482	Always keep the emergency exit door closed.	비상구 문은 항상 닫아 두세요.
+15483	no parking	주차 금지
+15484	This is a no-parking area.	여기는 주차 금지 구역입니다.
+15485	It was a no-parking zone, so I parked somewhere else.	주차 금지라서 다른 곳에 세웠어요.
+15486	No parking in the fire truck lane.	소방차 길은 주차 금지예요.
+15487	eating out	외식
+15488	I ate out with my family on the weekend.	주말에 가족과 외식했어요.
+15489	Shall we eat out today?	오늘은 외식할까요?
+15490	On the day I get my scholarship, I eat out with my friends.	장학금을 받은 날에는 친구들과 외식해요.
+15491	Aisha, could you look at this notice? "방문객은 경비실에서 출입증을 받으십시오."	아이샤 씨, 이 안내문 좀 봐 주세요. "방문객은 경비실에서 출입증을 받으십시오."
+15492	Look at the end of the word. 경비실 has "-실", so it is a room, and 출입증 has "-증", so it is a card.	끝을 보세요. 경비실은 "-실"이니까 방이고, 출입증은 "-증"이니까 카드예요.
+15493	Oh, it means to get an entry card in the room where the security guard is.	아, 경비원이 있는 방에서 들어가는 카드를 받으라는 뜻이네요.
+15494	That's right. Now you can read it by yourself.	맞아요. 이제 혼자서도 읽을 수 있겠네요.
+15495	out	
+15496	out, in, leave	출-, 입-, 퇴-
+15497	do not	금-
+15498	learn, eat, gather, electricity	학-, 식-, 회-, 전-
+15499	"대기실"은? person / room / money	
+15500	"수리비"는? repair cost / repair person / repair shop	
+15501	repair person	
+15502	"진단서"는? document / machine / place	
+15503	"상담원"은? person / room / money	
+15504	"촬영 금지"는? photos allowed / no photos	
+15505	photos allowed	
+15506	Which letter sounds like the "k" in English "kit"? ㄱ / ㅋ / ㄲ	
+15507	Which letter is closest to the "t" in English "stop"? ㄷ / ㅌ / ㄸ	
+15508	The first sound of "떡" is closest to the "t" in which word? dog / stop / top	
+15509	tt	
+15510	"older brother" (said by a woman)을 한국어로?	
+15511	(jeoneun) i/ga jota	(저는) 이/가 좋다
+15512	-a/eo bo-ida	-아/어 보이다
+15513	-a/eo boda	-아/어 보다
+15514	-ado/eodo doeda	-아도/어도 되다
+15515	-gi silta	-기 싫다
+15516	X	
+15517	a	
+15518	ajik + an	아직 + 안
+15519	an doeda	안 되다
+15520	ba	
+15521	churip geumji	출입 금지
+15522	chwaryeong geumji	촬영 금지
+15523	da	
+15524	dalleo	
+15525	don, mulgeon, siganeul sseuda	돈, 물건, 시간을 쓰다
+15526	e eoptta	에 없다
+15527	e itta	에 있다
+15528	eo	
+15529	eoneu + myeongsa	어느 + 명사
+15530	eotteoke doeseyo?	어떻게 되세요?
+15531	eotteon + myeongsa	어떤 + 명사
+15532	eu	
+15533	eul/reul an joahada	을/를 안 좋아하다
+15534	eul/reul boda	을/를 보다
+15535	eul/reul boyeo juda	을/를 보여 주다
+15536	eul/reul deutta	을/를 듣다
+15537	eul/reul hada	을/를 하다
+15538	eul/reul joahada	을/를 좋아하다
+15539	eul/reul kkeunnaeda	을/를 끝내다
+15540	eul/reul machida	을/를 마치다
+15541	eul/reul mutta	을/를 묻다
+15542	eul/reul sireohada	을/를 싫어하다
+15543	eul/reul wallyohada	을/를 완료하다
+15544	ga	
+15545	geul, ireumeul sseuda	글, 이름을 쓰다
+15546	han beon deo	한 번 더
+15547	i/ga bo-ida	이/가 보이다
+15548	i/ga deullida	이/가 들리다
+15549	i/ga doeda	이/가 되다
+15550	i/ga eoptta	이/가 없다
+15551	i/ga itta	이/가 있다
+15552	i/ga jota	이/가 좋다
+15553	i/ga kkeunnada	이/가 끝나다
+15554	i/ga silta	이/가 싫다
+15555	ja	
+15556	jom (butak)	좀 (부탁)
+15557	jom (yang)	좀 (양)
+15558	ka	
+15559	masi sseuda	맛이 쓰다
+15560	moja, an-gyeong, maseukeureul sseuda	모자, 안경, 마스크를 쓰다
+15561	mu-eot, mwo	무엇, 뭐
+15562	museun + myeongsa	무슨 + 명사
+15563	myeot + seneun mal	몇 + 세는 말
+15564	myeot si	몇 시
+15565	nuga (nugu + ga)	누가 (누구 + 가)
+15566	nugu-i, nugu	누구의, 누구
+15567	o	
+15568	ollida, naerida	올리다, 내리다
+15569	pa	
+15570	ta	
+15571	tim	
+15572	top	위
+15573	u	
+15574	usaneul sseuda	우산을 쓰다
+15575	wa	
+15576	wo	
+15577	ya	
+15578	yeo	
+15579	yo	
+15580	yu	
+15581	International students must get permission before they start a part-time job. Learn the key words.	
+15582	International students start a part-time job only after they get permission.	유학생은 허가를 받은 뒤에 아르바이트를 해요.
+15583	D-2 students must get part-time work permission (시간제 취업 허가) before the first day of work, not after.	유학생(D-2)은 일을 시작하기 전에 꼭 시간제 취업 허가를 받아야 해요.
+15584	Permission is given for a specific workplace and period. If you change shops, apply again.	허가는 일하는 곳마다 받아요. 가게를 바꾸면 다시 신청해요.
+15585	The rules change often. Check with the international office (국제교류처) and hikorea.go.kr.	규칙은 자주 바뀌어요. 국제교류처와 하이코리아(hikorea.go.kr)에서 확인하세요.
+15586	I have a part-time job.	저는 아르바이트를 해요.
+15587	I work part-time at a convenience store on weekends.	주말에 편의점에서 아르바이트를 해요.
+15588	You have to get permission before you start a part-time job.	아르바이트를 시작하기 전에 허가를 받아야 해요.
+15589	part-time employment (official word)	시간제 취업
+15590	'Sigan-je chwieop' means a part-time job.	시간제 취업은 아르바이트예요.
+15591	I applied for part-time work permission.	시간제 취업 허가를 신청했어요.
+15592	International students can work only with part-time work permission.	유학생은 시간제 취업 허가가 있어야 일할 수 있어요.
+15593	I got permission.	허가를 받았어요.
+15594	You must not work without permission.	허가 없이 일하면 안 돼요.
+15595	To work at a new shop, you need to get permission again.	새 가게에서 일하려면 허가를 다시 받아야 해요.
+15596	residence card (ARC)	외국인등록증
+15597	The boss asked me to show my residence card.	사장님이 외국인등록증을 보여 달라고 했어요.
+15598	You need your passport and residence card when you apply for permission.	허가를 신청할 때 여권하고 외국인등록증이 필요해요.
+15599	I'm going to the immigration office.	출입국 사무소에 가요.
+15600	I made an appointment to visit the immigration office.	출입국 사무소에 방문 예약을 했어요.
+15601	If you can't do it online, you have to go to the immigration office in person.	인터넷으로 못 하면 출입국 사무소에 직접 가야 해요.
+15602	in person	직접
+15603	illegal work	불법 취업
+15604	Illegal work is risky.	불법 취업은 위험해요.
+15605	to be dangerous, risky	위험하다
+15606	Working without permission is illegal work.	허가 없이 일하면 불법 취업이에요.
+15607	If you work illegally, you may pay a fine or have visa problems.	불법 취업을 하면 벌금을 내거나 비자에 문제가 생길 수 있어요.
+15608	to happen, arise	생기다
+15609	Boss, I'd like to work here.	사장님, 저 여기서 일하고 싶어요.
+15610	Are you an international student? Do you have part-time work permission?	유학생이에요? 시간제 취업 허가 있어요?
+15611	Not yet. I'll ask the school first.	아직 없어요. 학교에 먼저 물어볼게요.
+15612	Good. Call me when you get permission.	좋아요. 허가를 받으면 연락 주세요.
+15613	full-time job	
+15614	International students have a limit on working hours. The semester and the vacation are different.	
+15615	In the semester your hours are limited; in vacation you can work more.	학기 중에는 일하는 시간에 제한이 있고, 방학에는 더 일할 수 있어요.
+15616	Undergraduate (bachelor's) students who meet the Korean-level and grade conditions can work up to 25 hours a week in the semester (rules as of 2026). If you don't meet them, the limit is lower.	학사 과정 학생은 한국어 조건과 성적 조건을 채우면 학기 중에 일주일에 25시간까지 일할 수 있어요 (2026년 기준).
+15617	During vacation the hour limit is wider (for many students there is no weekly cap), but you still need permission.	방학에는 시간 제한이 더 넓어요. 그래도 허가는 필요해요.
+15618	Your exact limit depends on your program, year and TOPIK level. Check with the international office.	정확한 시간은 국제교류처에 확인하세요.
+15619	during the semester	학기 중
+15620	It's the semester now.	지금은 학기 중이에요.
+15621	During the semester you can't work long hours on weekdays.	학기 중에는 평일에 오래 일할 수 없어요.
+15622	During the semester there is a fixed limit on hours per week.	학기 중에는 일주일에 일할 수 있는 시간이 정해져 있어요.
+15623	vacation, school break	방학
+15624	You can work more during vacation.	방학에는 더 많이 일할 수 있어요.
+15625	I want to work at a cafe during summer vacation.	여름 방학에 카페에서 일하고 싶어요.
+15626	per week, a week	일주일에
+15627	I work three times a week.	일주일에 세 번 일해요.
+15628	How many hours a week do you work?	일주일에 몇 시간 일해요?
+15629	You must not go over the hours you are allowed per week.	일주일에 일할 수 있는 시간을 넘으면 안 돼요.
+15630	time limit	시간 제한
+15631	There is a time limit.	시간 제한이 있어요.
+15632	Part-time jobs for international students have an hour limit.	유학생 아르바이트는 시간 제한이 있어요.
+15633	The limit depends on your year, Korean level and grades.	시간 제한은 학년, 한국어 실력, 성적에 따라 달라요.
+15634	Korean ability, Korean level	한국어 능력
+15635	Korean ability is important.	한국어 능력이 중요해요.
+15636	TOPIK is a Korean proficiency test.	토픽은 한국어 능력 시험이에요.
+15637	If you meet the Korean level condition, you can work longer.	한국어 능력 조건을 채우면 더 오래 일할 수 있어요.
+15638	to meet, fill	채우다
+15639	My grades came out.	성적이 나왔어요.
+15640	My grades last semester were good.	지난 학기 성적이 좋았어요.
+15641	If your grades are too low, you may not get permission.	성적이 너무 낮으면 허가를 못 받을 수 있어요.
+15642	Minha, can I work a lot during the semester?	민하 씨, 학기 중에 아르바이트 많이 해도 돼요?
+15643	No, international students have an hour limit.	아니요, 유학생은 시간 제한이 있어요.
+15644	Up to how many hours a week?	일주일에 몇 시간까지 돼요?
+15645	per week	일주일에
+15646	It depends on your Korean level and grades. Ask the international office.	한국어 능력하고 성적에 따라 달라요. 국제교류처에 물어보세요.
+15647	Korean level	한국어 능력
+15648	What about vacation?	방학에는요?
+15649	To get permission you need the school's confirmation and some papers. Learn what to say when you apply.	
+15650	Get the school's confirmation, then apply for permission on HiKorea.	학교 확인을 받고 하이코리아에서 허가를 신청해요.
+15651	Usual order: find a job → sign a contract → get the school's confirmation → apply on HiKorea or at the immigration office → permission → start work.	보통 순서: 일할 곳 찾기 → 근로계약서 → 학교 확인 → 하이코리아나 출입국 사무소에 신청 → 허가 → 일 시작.
+15652	It takes time to get permission, so prepare early.	허가가 나오는 데 시간이 걸려요. 일찍 준비하세요.
+15653	Always confirm the needed documents with the international office and the immigration office.	필요한 서류는 학교와 출입국 사무소에서 꼭 확인하세요.
+15654	I handed in the papers.	서류를 냈어요.
+15655	The boss gave me the business registration and the work contract for my documents.	사장님이 사업자 등록증하고 근로계약서를 서류로 주셨어요.
+15656	business registration certificate	사업자 등록증
+15657	work contract	근로계약서
+15658	You apply on HiKorea.	하이코리아에서 신청해요.
+15659	I signed up on HiKorea.	하이코리아에 회원 가입을 했어요.
+15660	sign-up	회원 가입
+15661	After you get the school's confirmation, you can apply on HiKorea.	학교 확인을 받은 다음에 하이코리아로 신청할 수 있어요.
+15662	international office	국제교류처
+15663	Where is the international office?	국제교류처가 어디예요?
+15664	I got a confirmation form from the international office.	국제교류처에서 확인서를 받았어요.
+15665	confirmation form	확인서
+15666	If you don't know something, ask the staff at the international office.	모르는 것이 있으면 국제교류처 교수님께 물어보세요.
+15667	May I work part-time?	아르바이트해도 돼요?
+15668	May I also work part-time?	저도 아르바이트해도 돼요?
+15669	Can international students work at a cafe too?	유학생도 카페에서 아르바이트해도 돼요?
+15670	I'm in my first year of Korean. Am I allowed to work?	한국어 1년 차인데 아르바이트해도 돼요?
+15671	year (of study)	년 차
+15672	and, but (background)	-인데
+15673	You have to get permission first	허가를 먼저 받아야 해요
+15674	You have to get permission first.	허가를 먼저 받아야 해요.
+15675	You have to get permission before you work.	일하기 전에 허가를 먼저 받아야 해요.
+15676	Boss, I need to get permission first, so I can start from next week.	사장님, 저는 허가를 먼저 받아야 해서 다음 주부터 일할 수 있어요.
+15677	By when do I need to apply?	언제까지 신청해야 해요?
+15678	By when do I need to submit the papers?	서류는 언제까지 신청해야 해요?
+15679	If I work next month, by when should I apply?	다음 달에 일하면 언제까지 신청해야 해요?
+15680	Getting permission takes time, so apply early.	허가가 나오는 데 시간이 걸려서 일찍 신청하세요.
+15681	I came to get a confirmation form	확인서를 받으러 왔어요
+15682	I came to get a confirmation form.	확인서를 받으러 왔어요.
+15683	I came to get a part-time work confirmation form.	시간제 취업 확인서를 받으러 왔어요.
+15684	part-time employment	시간제 취업
+15685	Hello, I came to get the part-time job confirmation form.	안녕하세요, 아르바이트 확인서를 받으러 왔는데요.
+15686	(soft ending)	-인데요
+15687	Hello. I came to get a part-time work confirmation form.	안녕하세요. 시간제 취업 확인서를 받으러 왔어요.
+15688	OK. Did you bring your work contract?	네. 근로계약서 가져왔어요?
+15689	Yes, here it is. I have the business registration too.	네, 여기 있어요. 사업자 등록증도 있어요.
+15690	Good. After you get the form, apply on HiKorea.	좋아요. 확인서를 받으면 하이코리아에서 신청하세요.
+15691	HiKorea	하이코리아
+15692	Can I work before I get permission?	허가를 받기 전에 일해도 돼요?
+15693	No, you have to get permission first.	아니요, 허가를 먼저 받아야 해요.
+15694	Job ads show the hourly wage, hours and place. Learn words often seen in ads.	
+15695	In a job ad, check the wage, hours and experience needed.	공고에서 시급, 근무 시간, 경력 조건을 확인해요.
+15696	Many people find jobs on apps like 알바몬 (Albamon) and 알바천국 (Alba Heaven).	알바몬, 알바천국 같은 앱에서 일을 많이 찾아요.
+15697	Look for words like 주 2일 (2 days a week), 주말 (weekends) and 경력 무관 (no experience needed).	"주 2일", "주말", "경력 무관" 같은 말을 잘 보세요.
+15698	The hourly wage must not be lower than the 2026 minimum wage (10,320 won).	공고 시급이 2026년 최저임금(10,320원)보다 낮으면 안 돼요.
+15699	job ad, notice	공고
+15700	I saw the ad.	공고를 봤어요.
+15701	I found a cafe job ad on Albamon.	알바몬에서 카페 공고를 찾았어요.
+15702	Albamon (job app)	알바몬
+15703	There's a part-time hiring notice on the shop door.	가게 문에 아르바이트 모집 공고가 붙어 있어요.
+15704	to be stuck on	붙다
+15705	hiring, recruiting	모집
+15706	Staff wanted	직원 모집
+15707	They are hiring weekend part-timers.	주말 알바를 모집해요.
+15708	A restaurant in front of Jeonju University is hiring hall staff.	전주대 앞 식당에서 홀 직원을 모집하고 있어요.
+15709	dining hall	홀
+15710	This convenience store pays 10,320 won an hour.	이 편의점은 시급이 만 삼백이십 원이에요.
+15711	The wage in the ad must not be lower than the minimum wage.	공고에 나온 시급이 최저임금보다 낮으면 안 돼요.
+15712	The hours are from 6 to 10 in the evening.	근무 시간은 저녁 여섯 시부터 열 시까지예요.
+15713	I have classes, so it's hard to fit the hours.	수업이 있어서 근무 시간을 맞추기 어려워요.
+15714	to fit, match	맞추다
+15715	to apply (for a job)	지원하다
+15716	I'd like to apply.	지원하고 싶어요.
+15717	I applied through the app.	앱으로 지원했어요.
+15718	First ask if foreigners can apply too.	외국인도 지원할 수 있는지 먼저 물어보세요.
+15719	I have no experience.	경력이 없어요.
+15720	No experience needed.	경력 없어도 괜찮아요.
+15721	I have six months of cafe experience in my country.	우리 나라에서 카페 경력이 육 개월 있어요.
+15722	months	개월
+15723	Jinha, please look at this ad.	진하 씨, 이 공고 좀 봐 주세요.
+15724	job ad	공고
+15725	It's a cafe in Seosin-dong. They're hiring weekend staff.	서신동 카페네요. 주말 알바 모집이에요.
+15726	hiring	모집
+15727	How much is the hourly wage?	시급은 얼마예요?
+15728	10,500 won. They say no experience is OK.	만 오백 원이에요. 경력 없어도 괜찮대요.
+15729	Nice. I'll apply.	좋네요. 지원해 볼게요.
+15730	monthly pay	
+15731	You call the shop after seeing an ad. Learn phrases for that call.	
+15732	Call about the ad and ask if the job is open and when the interview is.	공고를 보고 전화해서 자리와 면접 시간을 물어요.
+15733	When you call, say your name and 공고 보고 전화드렸어요 first.	전화할 때 먼저 이름과 "공고 보고 전화드렸어요"를 말해요.
+15734	If you didn't catch something, say 다시 한번 말씀해 주시겠어요? (Could you say that again?).	잘 못 들으면 "다시 한번 말씀해 주시겠어요?"라고 하세요.
+15735	It's also fine to send a text message first.	문자로 먼저 물어봐도 괜찮아요.
+15736	I'm calling about your ad	공고 보고 전화드렸어요
+15737	Hello, I'm calling about your ad.	안녕하세요, 공고 보고 전화드렸어요.
+15738	to call (polite)	전화드리다
+15739	I saw your ad on Alba Heaven and I'm calling.	알바천국 공고 보고 전화드렸어요.
+15740	Alba Heaven (job app)	알바천국
+15741	I'm calling about the cafe job ad. Are you still looking for someone?	카페 아르바이트 공고 보고 전화드렸는데요, 아직 사람 구하세요?
+15742	Are you still hiring?	아직 사람 구하세요?
+15743	Are you still looking for someone?	아직 사람 구하세요?
+15744	Are you still hiring for weekends?	주말 알바 아직 구하세요?
+15745	Sorry, I wonder if you are still hiring.	죄송하지만, 아직 사람 구하시는지 궁금해서요.
+15746	to wonder	궁금하다
+15747	Can foreigners apply too?	외국인도 지원할 수 있어요?
+15748	I'm an international student. Can I apply?	저는 유학생인데 지원할 수 있어요?
+15749	I can get part-time work permission. Can foreigners apply?	저는 시간제 취업 허가를 받을 수 있어요. 외국인도 지원할 수 있어요?
+15750	When can I have an interview?	언제 면접 볼 수 있어요?
+15751	Can I have an interview tomorrow afternoon?	내일 오후에 면접 볼 수 있어요?
+15752	My class ends at three, so I can have an interview after that.	수업이 세 시에 끝나서 그 다음에 면접 볼 수 있어요.
+15753	I can work on weekends too	주말에도 일할 수 있어요
+15754	I can work on weekends too.	주말에도 일할 수 있어요.
+15755	I can work Tuesday and Thursday evenings.	화요일하고 목요일 저녁에 일할 수 있어요.
+15756	During the semester I can work weekday evenings and weekends.	학기 중에는 평일 저녁하고 주말에 일할 수 있어요.
+15757	I'll call you back	다시 전화드릴게요
+15758	OK, I'll call you back.	네, 다시 전화드릴게요.
+15759	I'll check my timetable and call you back.	시간표를 보고 다시 전화드릴게요.
+15760	I'm in class now, so I'll call you back after.	지금 수업 중이라서 끝나고 다시 전화드릴게요.
+15761	in class	수업 중
+15762	Hello, this is the gimbap shop in Hyoja-dong.	여보세요, 효자동 김밥집입니다.
+15763	gimbap shop	김밥집
+15764	Hello. I'm calling about your ad. Are you still hiring?	안녕하세요. 공고 보고 전화드렸어요. 아직 사람 구하세요?
+15765	Yes, we are. Are you Korean?	네, 구해요. 한국 분이세요?
+15766	No, I'm an international student from Nepal. Can foreigners apply?	아니요, 저는 네팔에서 온 유학생이에요. 외국인도 지원할 수 있어요?
+15767	Yes, that's fine. Can you come for an interview tomorrow at four?	네, 괜찮아요. 내일 네 시에 면접 볼 수 있어요?
+15768	Yes, I'll come tomorrow at four. Thank you.	네, 내일 네 시에 갈게요. 감사합니다.
+15769	In a part-time job interview you introduce yourself and say when you can work.	
+15770	In an interview, talk about yourself, your experience and your start date.	면접에서 자기소개, 경험, 시작 날짜를 말해요.
+15771	Bring your residence card and any permission papers to the interview.	면접에 외국인등록증과 허가 관련 서류를 가져가세요.
+15772	Tell the boss honestly that, as a student, your hours are limited.	유학생이라 일할 수 있는 시간이 정해져 있다고 솔직하게 말하세요.
+15773	Using -습니다 endings sounds more polite in an interview.	면접은 "-습니다"로 말하면 더 정중해요.
+15774	I have an interview tomorrow.	내일 면접이 있어요.
+15775	What should I wear to the interview?	면접 때 무엇을 입어야 해요?
+15776	I came ten minutes early so I wouldn't be late for the interview.	면접에 늦지 않으려고 십 분 일찍 왔어요.
+15777	Please introduce yourself.	자기소개 해 주세요.
+15778	to do (for someone)	해 주다
+15779	I practiced my self-introduction.	자기소개를 연습했어요.
+15780	In your introduction, say your name, country and major.	자기소개에서 이름, 나라, 전공을 말하세요.
+15781	I'm ... from ...	저는 ~에서 온 ~입니다
+15782	I'm Tom from the United States.	저는 미국에서 온 톰입니다.
+15783	USA	미국
+15784	I'm Aung from Myanmar. I'm a Jeonju University student.	저는 미얀마에서 온 아웅입니다. 전주대학교 학생입니다.
+15785	I'm Dilnoza from Uzbekistan. I'm studying business.	저는 우즈베키스탄에서 온 딜노자입니다. 경영학을 공부하고 있습니다.
+15786	I have worked (before)	일한 적이 있어요
+15787	I have worked at a cafe.	카페에서 일한 적이 있어요.
+15788	I've worked in a restaurant in my country.	우리 나라에서 식당 일을 한 적이 있어요.
+15789	I haven't worked in Korea, but I can learn fast.	한국에서는 일한 적이 없지만 빨리 배울 수 있어요.
+15790	When can you start?	언제부터 일할 수 있어요?
+15791	If I get permission, I can start next week.	허가를 받으면 다음 주부터 일할 수 있어요.
+15792	I can start in July when vacation begins.	방학이 시작되는 칠월부터 일할 수 있어요.
+15793	July	칠월
+15794	I'll work hard	열심히 하겠습니다
+15795	I'll work hard.	열심히 하겠습니다.
+15796	My Korean isn't good yet, but I'll work hard.	한국어는 아직 서툴지만 열심히 하겠습니다.
+15797	to be poor at	서툴다
+15798	If you hire me, I'll really work hard.	뽑아 주시면 정말 열심히 하겠습니다.
+15799	to choose, hire	뽑다
+15800	I look forward to working with you	잘 부탁드립니다
+15801	I look forward to working with you.	잘 부탁드립니다.
+15802	Boss, I look forward to working with you.	사장님, 앞으로 잘 부탁드립니다.
+15803	It's my first time and I don't know much, but please guide me.	처음이라 많이 모르지만 잘 부탁드립니다.
+15804	I'm Aung from Myanmar. I'm a second-year student at Jeonju University.	저는 미얀마에서 온 아웅입니다. 전주대학교 2학년입니다.
+15805	year (school)	학년
+15806	Have you worked before?	일한 적 있어요?
+15807	have done	-은 적 있다
+15808	Yes, I've worked at a cafe in Myanmar.	네, 미얀마에서 카페에서 일한 적이 있어요.
+15809	I can start as soon as I get permission. I'll work hard.	허가를 받으면 바로 일할 수 있습니다. 열심히 하겠습니다.
+15810	Part-time jobs also need a written work contract. Learn the words on a contract.	
+15811	Check the period, place, duties, hours and wage, then sign the contract.	근로계약서에서 기간, 장소, 일, 시간, 시급을 확인하고 서명해요.
+15812	Even for a part-time job, the employer must make a written contract and give you a copy.	아르바이트도 근로계약서를 써야 하고, 사장님은 한 장을 알바생에게 줘야 해요.
+15813	Check that the wage, hours, days off and payday are on the contract.	시급, 근무 시간, 휴일, 월급날이 계약서에 있는지 보세요.
+15814	You also need the contract to apply for part-time work permission.	허가 신청에도 근로계약서가 필요해요.
+15815	work contract, employment contract	근로계약서
+15816	I signed a work contract.	근로계약서를 썼어요.
+15817	Boss, when do we write the contract?	사장님, 근로계약서는 언제 써요?
+15818	Get a copy of the contract and keep it safe.	근로계약서는 한 장 받아서 잘 보관하세요.
+15819	to keep	보관하다
+15820	contract period	계약 기간
+15821	How long is the contract period?	계약 기간이 얼마예요?
+15822	The contract runs from March to June.	계약 기간은 삼 월부터 유월까지예요.
+15823	June	유월
+15824	Check that the contract period matches your permission period.	계약 기간이 허가 기간하고 맞는지 확인하세요.
+15825	workplace	근무 장소
+15826	Where is the workplace?	근무 장소가 어디예요?
+15827	The workplace is a cafe in Hyoja-dong.	근무 장소는 효자동 카페예요.
+15828	You can only work at the workplace on your permission.	허가 받은 근무 장소에서만 일할 수 있어요.
+15829	job duties	업무 내용
+15830	What are the duties?	업무 내용이 뭐예요?
+15831	The duties are working the register and arranging goods.	업무 내용은 계산하고 물건 정리하기예요.
+15832	to ring up	계산하다
+15833	to arrange	정리하다
+15834	The duties on the contract are different from the real work.	계약서의 업무 내용하고 실제 일이 달라요.
+15835	actual	실제
+15836	I read it all and signed.	다 읽고 서명했어요.
+15837	If there's something you don't understand, ask before you sign.	모르는 내용이 있으면 서명하기 전에 물어보세요.
+15838	Is there a break?	휴게 시간이 있어요?
+15839	Break time is 30 minutes.	휴게 시간은 삼십 분이에요.
+15840	If you work five hours, you must get a break.	다섯 시간 일하면 휴게 시간이 있어야 해요.
+15841	John, this is the work contract. Please read it.	존 씨, 이게 근로계약서예요. 읽어 보세요.
+15842	The hours are Saturday and Sunday, ten to four?	근무 시간은 토요일, 일요일 열 시부터 네 시까지예요?
+15843	Yes, and the break is 30 minutes.	네, 휴게 시간은 삼십 분이에요.
+15844	The hourly wage is 10,320 won.	시급은 만 삼백이십 원이네요.
+15845	Right. Sign here. You keep one copy.	맞아요. 여기에 서명하세요. 한 장은 존 씨가 가지세요.
+15846	worker	근무자
+15847	Part-time pay is counted by the hour. Also learn about the minimum wage and weekly holiday pay.	
+15848	Your wage must be at least the minimum wage, and 15+ hours a week gives weekly holiday pay.	시급은 최저임금 이상이고, 주 15시간 이상이면 주휴수당이 있어요.
+15849	The 2026 minimum wage is 10,320 won per hour (Ministry of Employment and Labor notice). It changes every January.	2026년 최저임금은 시간당 10,320원이에요 (고용노동부 고시). 해마다 1월에 바뀌어요.
+15850	If your scheduled hours are 15 or more a week and you come on all scheduled days, you are entitled to weekly holiday pay (주휴수당).	일주일에 정해진 근무 시간이 15시간 이상이고 그날에 다 나오면 주휴수당이 있어요.
+15851	International students have the same rights to minimum wage and weekly holiday pay as Korean workers.	외국인 유학생도 최저임금과 주휴수당을 똑같이 받아요.
+15852	The minimum wage went up.	최저임금이 올랐어요.
+15853	The 2026 minimum wage is 10,320 won an hour.	2026년 최저임금은 시간당 만 삼백이십 원이에요.
+15854	per hour	시간당
+15855	International students must not be paid less than the minimum wage either.	유학생도 최저임금보다 적게 받으면 안 돼요.
+15856	I bought books with my part-time pay.	알바비로 책을 샀어요.
+15857	I think this month's pay was calculated wrong.	이번 달 알바비가 계산이 틀린 것 같아요.
+15858	calculation	계산
+15859	weekly holiday pay	주휴수당
+15860	What is weekly holiday pay?	주휴수당이 뭐예요?
+15861	If you work 15 hours or more a week, you can get weekly holiday pay.	일주일에 15시간 이상 일하면 주휴수당을 받을 수 있어요.
+15862	If you come on all your scheduled days, you get weekly holiday pay.	정해진 날에 다 나오면 주휴수당이 나와요.
+15863	to come (to work), be paid	나오다
+15864	night (work)	야간
+15865	I work a night shift.	야간 알바를 해요.
+15866	Night work starts at 10 p.m.	야간 근무는 밤 열 시부터예요.
+15867	During the semester, night shifts can be hard on your studies.	학기 중에는 야간 알바가 공부에 힘들 수 있어요.
+15868	I calculated my pay.	알바비를 계산해 봤어요.
+15869	You calculate it as hourly wage times hours.	시급 곱하기 시간으로 계산해요.
+15870	You can calculate weekly holiday pay with an app.	앱으로 주휴수당을 계산할 수 있어요.
+15871	Jinha, what is 주휴수당?	진하 씨, 주휴수당이 뭐예요?
+15872	It's extra pay if you work 15 hours or more a week.	일주일에 15시간 이상 일하면 더 받는 돈이에요.
+15873	I work 16 hours a week.	저는 일주일에 16시간 일해요.
+15874	Then you can get it. What's your hourly wage?	그럼 받을 수 있어요. 시급은 얼마예요?
+15875	10,320 won.	만 삼백이십 원이에요.
+15876	That's the 2026 minimum wage. Check the weekly holiday pay on your pay slip too.	2026년 최저임금이네요. 명세서에서 주휴수당도 확인하세요.
+15877	pay slip	명세서
+15878	day (work)	
+15879	Part-time pay usually goes into your bank account. Learn words about payday and pay slips.	
+15880	On payday the money goes into your account; check it with the pay slip.	월급날에 통장으로 입금되고, 급여 명세서로 확인해요.
+15881	By law, wages must be paid at least once a month on a fixed day.	임금은 한 달에 한 번 이상, 정해진 날에 줘야 해요.
+15882	Employers must give you a pay slip. Check the hours and amounts.	사장님은 급여 명세서를 줘야 해요. 일한 시간과 금액을 확인하세요.
+15883	Write down your work days and hours in a notebook or on your phone.	일한 날과 시간을 수첩이나 휴대폰에 적어 두면 좋아요.
+15884	payday	월급날
+15885	Today is payday.	오늘이 월급날이에요.
+15886	Payday is the 10th of every month.	월급날은 매달 십 일이에요.
+15887	Payday has passed, but the money hasn't come in yet.	월급날이 지났는데 아직 돈이 안 들어왔어요.
+15888	bank account, bankbook	통장
+15889	I opened a bank account.	통장을 만들었어요.
+15890	You can open an account at a bank near school.	학교 근처 은행에서 통장을 만들 수 있어요.
+15891	Bring your residence card and passport when opening an account.	통장을 만들 때 외국인등록증하고 여권을 가져가세요.
+15892	Please tell me your account number.	계좌 번호 알려 주세요.
+15893	I sent my account number by text.	계좌 번호를 문자로 보냈어요.
+15894	If the account number is wrong, you can't get paid.	계좌 번호가 틀리면 돈을 못 받아요.
+15895	deposit (money coming in)	입금
+15896	The money has been deposited.	입금됐어요.
+15897	to be done	-되다
+15898	My pay was deposited in my account.	알바비가 통장에 입금됐어요.
+15899	Boss, I don't think the payment has come in yet.	사장님, 입금이 아직 안 된 것 같아요.
+15900	I got my pay slip.	급여 명세서를 받았어요.
+15901	The pay slip shows the hours worked.	급여 명세서에 일한 시간이 나와 있어요.
+15902	to be shown	나오다
+15903	Check the hourly wage and holiday pay on the pay slip.	급여 명세서에서 시급과 주휴수당을 확인하세요.
+15904	tax	세금
+15905	I pay tax.	세금을 내요.
+15906	A little tax was taken out of my pay.	알바비에서 세금이 조금 빠졌어요.
+15907	to be taken out	빠지다
+15908	If you don't know why tax was taken, ask the boss.	왜 세금이 빠졌는지 모르면 사장님께 물어보세요.
+15909	Boss, when is payday this month?	사장님, 이번 달 월급날이 언제예요?
+15910	The 10th of every month. Did you give me your account number?	매달 십 일이에요. 계좌 번호 알려 줬어요?
+15911	Not yet. I'll send it by text.	아직이요. 문자로 보낼게요.
+15912	OK. I'll deposit it and give you a pay slip too.	좋아요. 입금하고 급여 명세서도 줄게요.
+15913	to deposit	입금하다
+15914	Convenience store jobs are popular with students. Learn the words used there.	
+15915	At a convenience store you work the counter, stock shelves, check expiry dates and change shifts.	편의점에서는 계산, 진열, 유통기한 확인, 교대를 해요.
+15916	There are many convenience stores near campus, so it's easy to work after class.	편의점은 학교 근처에 많아서 수업이 끝나고 일하기 좋아요.
+15917	Night shifts can be tiring during the semester. Also think about your hour limit.	밤 근무는 학기 중에 너무 힘들 수 있어요. 시간 제한도 생각하세요.
+15918	At shift change, check the cash and cigarette count together.	교대할 때 돈과 담배 수를 같이 확인해요.
+15919	I'm standing at the counter.	계산대에 서 있어요.
+15920	There are many customers at the counter.	계산대 앞에 손님이 많아요.
+15921	Please refill the bags next to the counter.	계산대 옆에 있는 봉투를 채워 주세요.
+15922	to refill	채우다
+15923	to display, stock shelves	진열하다
+15924	I stocked the drinks.	음료수를 진열했어요.
+15925	When new goods arrive, you have to stock them.	새 물건이 오면 진열해야 해요.
+15926	goods	물건
+15927	Put the items with the shortest expiry date at the front.	유통기한이 짧은 것을 앞에 진열하세요.
+15928	expiry date	유통기한
+15929	Check the expiry date.	유통기한을 확인하세요.
+15930	This milk is past its expiry date.	이 우유는 유통기한이 지났어요.
+15931	At night I check the expiry dates on the triangle gimbap and sort them.	밤에 삼각김밥 유통기한을 보고 정리해요.
+15932	triangle gimbap	삼각김밥
+15933	to sort	정리하다
+15934	stock, inventory	재고
+15935	It's out of stock.	재고가 없어요.
+15936	I'll see if there's stock in the storeroom.	창고에 재고가 있는지 볼게요.
+15937	I counted the stock and reported to the boss.	재고를 세어서 사장님께 보고했어요.
+15938	to count	세다
+15939	shift change	교대
+15940	We change shifts at ten.	열 시에 교대해요.
+15941	When we change shifts, we count the money together.	교대할 때 돈을 같이 세요.
+15942	The next worker came late, so I couldn't change shifts.	다음 근무자가 늦게 와서 교대를 못 했어요.
+15943	parcel, delivery service	택배
+15944	I'd like to send a parcel.	택배를 보내고 싶어요.
+15945	You can send parcels at the convenience store.	편의점에서 택배를 접수할 수 있어요.
+15946	to accept, register	접수하다
+15947	I weigh the parcel box and enter it in the machine.	택배 상자 무게를 재고 기계에 입력해요.
+15948	to weigh	무게를 재다
+15949	Aung, please start by stocking the drinks today.	아웅 씨, 오늘은 음료수부터 진열해 주세요.
+15950	to stock	진열하다
+15951	OK. I put the short expiry ones in front, right?	네. 유통기한 짧은 것을 앞에 놓으면 되죠?
+15952	Right. Do we have cola in stock?	맞아요. 콜라는 재고가 있어요?
+15953	stock	재고
+15954	There are two boxes in the storeroom.	창고에 두 상자 있어요.
+15955	Good. You change shifts with Jinha at ten.	좋아요. 열 시에 진하 씨하고 교대해요.
+15956	to change shifts	교대하다
+15957	stocking	
+15958	to stock shelves	
+15959	Learn what to say to customers at the convenience store register.	
+15960	At the register you ask about bags, cards, receipts and points.	편의점 계산대에서 봉투, 카드, 영수증, 포인트를 물어봐요.
+15961	Use polite forms like -세요 and -드릴까요? with customers.	손님에게는 "-세요", "-드릴까요?"를 써서 정중하게 말해요.
+15962	In Korea you can buy alcohol and cigarettes from the year you turn 19. Always check ID.	한국에서는 만 19세가 되는 해부터 술과 담배를 살 수 있어요. 꼭 신분증을 보세요.
+15963	If an unfamiliar payment comes up, say 잠시만요 and ask a senior coworker.	모르는 결제 방법이 나오면 "잠시만요" 하고 선배에게 물어보세요.
+15964	Do you need a bag? It's 100 won.	봉투 필요하세요? 백 원이에요.
+15965	You have a lot of things. Do you need a big bag?	물건이 많은데 큰 봉투 필요하세요?
+15966	Please insert your card	카드 꽂아 주세요
+15967	Please insert your card.	카드 꽂아 주세요.
+15968	Please insert your card here.	여기에 카드 꽂아 주세요.
+15969	The card didn't work. Please insert it again.	카드가 안 되네요. 다시 꽂아 주세요.
+15970	Shall I throw away the receipt?	영수증 버려 드릴까요?
+15971	You need the receipt to exchange it, so I'll give it to you.	교환하려면 영수증이 필요하니까 드릴게요.
+15972	Would you like to collect points?	포인트 적립하시겠어요?
+15973	to save up (points)	적립하다
+15974	Do you have a points card?	포인트 카드 있으세요?
+15975	I'll add points with your phone number.	전화번호로 포인트 적립해 드릴게요.
+15976	Please show me your ID	신분증 보여 주세요
+15977	Sorry, but please show me your ID.	죄송하지만 신분증 좀 보여 주세요.
+15978	You must check ID before selling alcohol and cigarettes.	술과 담배는 신분증을 확인하고 팔아야 해요.
+15979	Shall I heat it up for you?	데워 드릴까요?
+15980	Shall I heat it up?	데워 드릴까요?
+15981	to heat up	데우다
+15982	Shall I heat the lunch box?	도시락 데워 드릴까요?
+15983	The microwave is over there. Heat it for about a minute.	전자레인지는 저쪽에 있어요. 일 분 정도 데우세요.
+15984	microwave	전자레인지
+15985	Please ring this up.	이거 계산해 주세요.
+15986	to pay, ring up	계산하다
+15987	OK. Do you need a bag?	네. 봉투 필요하세요?
+15988	No, it's fine. I'll pay by card.	아니요, 괜찮아요. 카드로 할게요.
+15989	Please insert your card. Would you like a receipt?	카드 꽂아 주세요. 영수증 드릴까요?
+15990	Please throw it away.	버려 주세요.
+15991	Learn what to say when a customer is looking for something.	
+15992	Tell customers where items are, when they're sold out and what's on offer.	물건 위치, 품절, 행사를 손님에게 알려 줘요.
+15993	Common offers: 1+1 (buy one get one) and 2+1 (buy two get one).	편의점 행사: 1+1(원 플러스 원), 2+1(투 플러스 원)을 자주 말해요.
+15994	If the customer is a foreigner, you can help in English. That's a strength.	손님이 외국인이면 영어로 도와줄 수 있어요. 이것도 장점이에요.
+15995	Excuse me, are you looking for something?	손님, 찾으시는 거 있으세요?
+15996	If you're looking for something, please let me know.	찾으시는 거 있으시면 말씀해 주세요.
+15997	to say (polite)	말씀하다
+15998	It's over there	저쪽에 있어요
+15999	It's over there.	저쪽에 있어요.

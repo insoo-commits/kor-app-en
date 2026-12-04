@@ -1,0 +1,1000 @@
+17000	I've prepared all the documents I need.	필요한 서류를 다 준비했어요.
+17001	The office closes at lunchtime.	점심시간에는 사무실이 문을 닫아요.
+17002	meanwhile; all this time	그동안
+17003	How have you been?	그동안 잘 지냈어요?
+17004	to get along	지내다
+17005	Thank you for all your help.	그동안 도와주셔서 감사합니다.
+17006	New international students, this is a notice from the International Office.	신입 유학생 여러분, 국제교류원에서 알려 드립니다.
+17007	new (student)	신입
+17008	You can apply for alien registration as a group through the school.	외국인 등록을 학교에서 단체로 신청할 수 있습니다.
+17009	Prepare your passport, one photo and the 30,000 won fee.	여권, 사진 한 장, 수수료 삼만 원을 준비하세요.
+17010	sheet (counter)	장
+17011	Submit them to the International Office by next Wednesday.	다음 주 수요일까지 국제교류원 사무실에 내 주세요.
+17012	Your card will arrive at the school in about a month.	등록증은 한 달쯤 뒤에 학교로 옵니다.
+17013	Meanwhile, be sure to carry your passport.	그동안 여권을 꼭 가지고 다니세요.
+17014	meanwhile	그동안
+17015	to carry around	가지고 다니다
+17016	'-씩' shows an equal amount each time: 한 시간씩 (an hour each), 두 개씩 (two each).	'-씩'은 같은 양을 나눌 때 써요: 한 시간씩, 두 개씩.
+17017	Language exchange is one of the easiest ways to make Korean friends.	언어 교환은 한국 친구를 사귀는 가장 쉬운 방법 중 하나예요.
+17018	to recruit	모집하다
+17019	The club is recruiting new members.	동아리에서 새 회원을 모집해요.
+17020	We are hiring part-timers.	아르바이트생을 모집합니다.
+17021	participant	참가자
+17022	There are 50 participants.	참가자가 오십 명이에요.
+17023	Participants, please wear a name tag.	참가자는 이름표를 다세요.
+17024	to put on (a tag)	달다
+17025	each other	서로
+17026	We help each other.	우리는 서로 도와요.
+17027	We asked each other's names.	서로 이름을 물어봤어요.
+17028	skill, ability	실력
+17029	My Korean has improved a lot.	한국어 실력이 많이 늘었어요.
+17030	My friend is a good cook.	친구는 요리 실력이 좋아요.
+17031	to make (friends); to date	사귀다
+17032	I want to make many Korean friends.	한국 친구를 많이 사귀고 싶어요.
+17033	I made friends at the club.	동아리에서 친구를 사귀었어요.
+17034	We are recruiting participants for a language exchange program for Korean and international students.	한국 학생과 유학생이 함께하는 언어 교환 프로그램 참가자를 모집합니다.
+17035	You meet once a week for an hour and teach each other your languages.	일주일에 한 번, 한 시간씩 만나서 서로 언어를 가르쳐 줍니다.
+17036	a week	일주일
+17037	Any international student who wants to learn Korean can apply.	한국어를 배우고 싶은 유학생은 누구나 신청할 수 있습니다.
+17038	If you take part ten or more times, you get a certificate of participation.	열 번 이상 참여하면 활동 증명서를 드립니다.
+17039	Apply by e-mail by the end of this month.	신청은 이번 달 말까지 이메일로 하세요.
+17040	this month	이번 달
+17041	Make good friends and build your Korean skills!	좋은 친구도 사귀고 한국어 실력도 키워 보세요!
+17042	to build up	키우다
+17043	'증명서를 떼다' commonly means 'to get a certificate issued'.	'증명서를 떼다'는 '증명서를 발급받다'라는 뜻으로 자주 써요.
+17044	At Korean graduations, people give bouquets and take photos throwing their caps.	한국 졸업식에서는 꽃다발을 선물하고 학사모를 던지며 사진을 찍어요.
+17045	My parents are coming to the graduation.	졸업식에 부모님이 오세요.
+17046	We took many photos on graduation day.	졸업식 날 사진을 많이 찍었어요.
+17047	Can you attend the meeting?	회의에 참석할 수 있어요?
+17048	I was busy, so I couldn't attend.	바빠서 참석하지 못했어요.
+17049	to borrow, to rent	빌리다
+17050	I borrowed an umbrella from a friend.	친구한테 우산을 빌렸어요.
+17051	Can I borrow a laptop?	노트북을 빌릴 수 있어요?
+17052	I came to get a certificate.	증명서를 떼러 왔어요.
+17053	Is the certificate available in English too?	증명서가 영어로도 나와요?
+17054	I congratulated my friend on passing.	친구의 합격을 축하했어요.
+17055	Here is information about this semester's graduation ceremony.	이번 학기 졸업식을 안내합니다.
+17056	The ceremony is on February 25 at 11 a.m. in the main auditorium.	졸업식은 이월 이십오 일 오전 열한 시, 대강당에서 열립니다.
+17057	main auditorium	대강당
+17058	You can borrow a graduation gown at the department office.	졸업 가운은 학과 사무실에서 빌릴 수 있습니다.
+17059	Family and friends can also attend.	가족과 친구도 함께 참석할 수 있습니다.
+17060	You can get your graduation certificate from the day after the ceremony.	졸업 증명서는 졸업식 다음 날부터 뗄 수 있습니다.
+17061	graduation certificate	졸업 증명서
+17062	Graduates, congratulations from the bottom of our hearts!	졸업생 여러분, 진심으로 축하합니다!
+17063	sincerely	진심으로
+17064	A short story. Listen to the end and try to remember what happened. Order: ❶ Listen to the whole text → ❷ Listen line by line → ❸ Words → ❹ Quiz.	짧은 이야기예요. 이야기를 끝까지 듣고 무슨 일이 있었는지 떠올려 보세요. 듣는 순서: ❶ 본문 전체 듣기 → ❷ 한 줄씩 다시 듣기 → ❸ 단
+17065	'배' can mean both pear and stomach.	'배'는 과일(pear)도 되고, 몸의 배(stomach)도 돼요.
+17066	'-아/어지다' is used when something changes: 뚱뚱해졌어요 (became fat).	'-아/어지다'는 모습이 바뀔 때 써요: 뚱뚱해졌어요.
+17067	caterpillar	애벌레
+17068	There is a caterpillar on the leaf.	나뭇잎 위에 애벌레가 있어요.
+17069	on top	위
+17070	The caterpillar moves slowly.	애벌레가 천천히 움직여요.
+17071	The bird laid an egg.	새가 알을 낳았어요.
+17072	to lay	낳다
+17073	A little bird came out of the egg.	알에서 작은 새가 나왔어요.
+17074	I'm hungry because I didn't eat breakfast.	아침을 안 먹어서 배고파요.
+17075	If you're hungry, let's eat together.	배고프면 같이 밥 먹어요.
+17076	fat	뚱뚱하다
+17077	Our cat is a bit fat.	우리 고양이는 좀 뚱뚱해요.
+17078	I got fat, so I started exercising.	뚱뚱해서 운동을 시작했어요.
+17079	butterfly	나비
+17080	There are many butterflies in the park.	공원에 나비가 많아요.
+17081	A yellow butterfly sat on the flower.	노란 나비가 꽃 위에 앉았어요.
+17082	A little caterpillar came out of an egg.	작은 애벌레가 알에서 나왔어요.
+17083	The caterpillar was very hungry.	애벌레는 너무 배가 고팠어요.
+17084	On Monday it ate an apple.	월요일에는 사과를 먹었어요.
+17085	On Tuesday it ate two pears.	화요일에는 배를 두 개 먹었어요.
+17086	Every day it ate and ate.	매일 먹고 또 먹었어요.
+17087	The caterpillar became fat.	애벌레는 뚱뚱해졌어요.
+17088	And it became a beautiful butterfly.	그리고 예쁜 나비가 되었어요.
+17089	'같이 쓰자' is casual speech to a friend. The polite form is '같이 써요'.	'같이 쓰자'는 친구에게 하는 반말이에요. 높임말은 '같이 써요'.
+17090	'걷다' changes to '걸어요, 걸었어요'.	'걷다'는 '걸어요, 걸었어요'로 바뀌어요.
+17091	Rabbits like carrots.	토끼는 당근을 좋아해요.
+17092	The white rabbit is really cute.	하얀 토끼가 정말 귀여워요.
+17093	turtle	거북이
+17094	Turtles live a very long time.	거북이는 아주 오래 살아요.
+17095	long time	오래
+17096	I saw a turtle in the sea.	바다에서 거북이를 봤어요.
+17097	I didn't have an umbrella, so I got rained on.	우산이 없어서 비를 맞았어요.
+17098	to get rained on	비를 맞다
+17099	Let's share my umbrella.	제 우산을 같이 써요.
+17100	to use (umbrella)	쓰다
+17101	I walk to school every day.	저는 매일 학교까지 걸어요.
+17102	I walked in the park in the evening.	저녁에 공원을 걸었어요.
+17103	candy	사탕
+17104	I gave my friend some candy.	친구에게 사탕을 줬어요.
+17105	If you eat too much candy, your teeth hurt.	사탕을 너무 많이 먹으면 이가 아파요.
+17106	too much	너무 많이
+17107	School was over, but it was raining.	학교가 끝났는데 비가 왔어요.
+17108	The rabbit didn't have an umbrella.	토끼는 우산이 없었어요.
+17109	Just then, the turtle came up to him.	그때 거북이가 다가왔어요.
+17110	just then	그때
+17111	to come near	다가오다
+17112	"Let's share my umbrella."	"내 우산 같이 쓰자."
+17113	let's	-자
+17114	The two walked slowly together.	둘은 천천히 같이 걸었어요.
+17115	the two	둘
+17116	For the first time, the rabbit liked walking slowly.	토끼는 처음으로 천천히 걷는 게 좋았어요.
+17117	The next day, the rabbit gave the turtle some candy.	다음 날, 토끼가 거북이에게 사탕을 주었어요.
+17118	the next day	다음 날
+17119	'-다가' is used when you are doing one thing and something else happens.	'-다가'는 하던 일이 바뀔 때 써요: 나비를 보다가 엄마를 놓쳤어요.
+17120	'저쪽' = over there (far away). 이쪽-그쪽-저쪽.	'저쪽'은 멀리 있는 쪽이에요. 이쪽-그쪽-저쪽.
+17121	duck	오리
+17122	There are many ducks on the lake.	호수에 오리가 많아요.
+17123	lake	호수
+17124	Have you ever eaten duck?	오리 고기를 먹어 봤어요?
+17125	pond	연못
+17126	There are fish in the school pond.	학교 연못에 물고기가 있어요.
+17127	I took a picture next to the pond.	연못 옆에서 사진을 찍었어요.
+17128	to take a picture	사진을 찍다
+17129	to lose (sight of)	놓치다
+17130	I woke up late and missed the bus.	늦게 일어나서 버스를 놓쳤어요.
+17131	There were many people, so I lost sight of my friend.	사람이 많아서 친구를 놓쳤어요.
+17132	I cried a lot after watching a sad movie.	슬픈 영화를 보고 많이 울었어요.
+17133	I cried after watching that movie.	그 영화를 보고 울었어요.
+17134	I'm waiting for my friend at the bus stop.	버스 정류장에서 친구를 기다려요.
+17135	please	-어 주세요
+17136	A baby duck followed its mom to the pond.	아기 오리가 엄마를 따라 연못에 갔어요.
+17137	to follow	따라가다
+17138	While looking at a butterfly, it lost its mom.	나비를 보다가 엄마를 놓쳤어요.
+17139	while	-다가
+17140	"Mom, where are you?" the baby duck cried.	"엄마, 어디 있어요?" 아기 오리가 울었어요.
+17141	The frog told it, "The pond is over there."	개구리가 "연못은 저쪽이야" 하고 알려 주었어요.
+17142	to tell, let know	알려 주다
+17143	The baby duck walked hard.	아기 오리는 열심히 걸어갔어요.
+17144	to walk (to)	걸어가다
+17145	Mom was waiting at the pond.	연못에서 엄마가 기다리고 있었어요.
+17146	to be doing	-고 있다
+17147	"Now I will stay close by your side."	"이제 엄마 옆에 꼭 붙어 있을게요."
+17148	side	옆
+17149	closely	꼭
+17150	'-마다' = every: 밤마다 = every night.	'-마다'는 '매'와 같아요: 밤마다 = 매일 밤.
+17151	'멀다' changes to '멀어요, 멀었어요'.	'멀다'는 '멀어요, 멀었어요'로 바뀌어요.
+17152	If I drink coffee at night, I can't sleep.	밤에 커피를 마시면 잠을 못 자요.
+17153	can't sleep	잠을 못 자다
+17154	Yesterday I studied until late at night.	어제 밤 늦게까지 공부했어요.
+17155	until late	늦게까지
+17156	roof	지붕
+17157	It's raining, so there's a sound on the roof.	비가 와서 지붕에서 소리가 나요.
+17158	to make a sound	소리가 나다
+17159	That house has a red roof.	저 집은 지붕이 빨개요.
+17160	to go up, to climb	올라가다
+17161	I go up to the third floor by the stairs.	계단으로 3층에 올라가요.
+17162	On the weekend I climbed a mountain with a friend.	주말에 친구와 산에 올라갔어요.
+17163	to climb	올라가다
+17164	Is it far from the dorm to downtown?	기숙사에서 시내까지 멀어요?
+17165	dorm	기숙사
+17166	My hometown is very far from Korea.	제 고향은 한국에서 아주 멀어요.
+17167	to fall asleep	잠들다
+17168	I was so tired that I fell asleep right away.	너무 피곤해서 금방 잠들었어요.
+17169	I fell asleep while reading a book.	책을 읽다가 잠들었어요.
+17170	Nabi the cat looked at the moon every night.	고양이 나비는 밤마다 달을 보았어요.
+17171	every night	밤마다
+17172	to look at	보다
+17173	"Moon, I want to go there too."	"달님, 나도 거기 가고 싶어요."
+17174	Mr. Moon	달님
+17175	Nabi climbed up onto the roof.	나비는 지붕 위로 올라갔어요.
+17176	But the moon was still very far away.	하지만 달은 아직도 아주 멀었어요.
+17177	Just then, the moon appeared in the pond.	그때 연못에 달이 보였어요.
+17178	to appear, be seen	보이다
+17179	"Wow, the moon came down!"	"와, 달님이 내려왔어요!"
+17180	wow	와
+17181	Nabi fell asleep by the pond with the moon.	나비는 연못 옆에서 달님과 함께 잠들었어요.
+17182	'욕심' means wanting too much.	'욕심'은 너무 많이 갖고 싶은 마음이에요.
+17183	'다리' has two meanings: leg and bridge.	'다리'는 몸의 다리(leg)와 강 위의 다리(bridge) 두 뜻이 있어요.
+17184	I gave the puppy a bone.	강아지에게 뼈다귀를 줬어요.
+17185	puppy	강아지
+17186	Our dog really likes bones.	우리 개는 뼈다귀를 아주 좋아해요.
+17187	If you cross this bridge, there is a market.	이 다리를 건너면 시장이 있어요.
+17188	There are many bridges in Seoul.	서울에는 다리가 많아요.
+17189	Be careful when you cross the street.	길을 건널 때 조심하세요.
+17190	I cross the street at the crosswalk.	횡단보도에서 길을 건너요.
+17191	crosswalk	횡단보도
+17192	The dog keeps barking at night.	밤에 개가 계속 짖어요.
+17193	The puppy saw a stranger and barked.	강아지가 모르는 사람을 보고 짖었어요.
+17194	stranger	모르는 사람
+17195	to fall (into)	빠지다
+17196	My phone fell into the water.	휴대폰이 물에 빠졌어요.
+17197	The ball fell into the pond.	공이 연못에 빠졌어요.
+17198	A puppy crossed a bridge with a big bone in its mouth.	강아지가 큰 뼈다귀를 물고 다리를 건넜어요.
+17199	to hold in the mouth	물다
+17200	It saw another puppy in the water.	물속에 다른 강아지가 보였어요.
+17201	in the water	물속
+17202	That puppy also had a bone in its mouth.	그 강아지도 뼈다귀를 물고 있었어요.
+17203	"I want that bone too!"	"저 뼈다귀도 갖고 싶다!"
+17204	The puppy barked, "Woof!"	강아지가 "멍!" 하고 짖었어요.
+17205	woof	멍
+17206	The bone fell into the water with a plop.	뼈다귀는 물에 퐁당 빠졌어요.
+17207	with a plop	퐁당
+17208	The puppy in the water was its own reflection.	물속의 강아지는 바로 자기 모습이었어요.
+17209	oneself	자기
+17210	appearance, image	모습
+17211	'물을 주다' = to water (a plant).	'물을 주다'는 식물에 물을 줄 때 써요.
+17212	'-아/어도' = even if: 일주일이 지나도 (even after a week).	'-아/어도'는 '그래도'의 뜻이에요: 일주일이 지나도.
+17213	seed	씨앗
+17214	In spring I bought seeds and planted them.	봄에 씨앗을 사서 심었어요.
+17215	to plant	심다
+17216	What flower is this seed?	이 씨앗은 무슨 꽃이에요?
+17217	We planted trees at school.	학교에서 나무를 심었어요.
+17218	I want to plant tomatoes on the balcony.	베란다에 토마토를 심고 싶어요.
+17219	balcony	베란다
+17220	sprout	싹
+17221	A sprout came up in the flowerpot!	화분에서 싹이 나왔어요!
+17222	flowerpot	화분
+17223	to come up	나오다
+17224	When spring comes, many sprouts come up.	봄이 되면 싹이 많이 나와요.
+17225	I gave my girlfriend flowers.	여자 친구에게 꽃을 선물했어요.
+17226	to give a gift	선물하다
+17227	There is a flower shop in front of the school.	학교 앞에 꽃집이 있어요.
+17228	flower shop	꽃집
+17229	Cherry blossoms bloom in spring.	봄에 벚꽃이 피어요.
+17230	cherry blossom	벚꽃
+17231	Many flowers have bloomed in the park.	공원에 꽃이 많이 피었어요.
+17232	Minji planted a small seed in a flowerpot.	민지는 작은 씨앗을 화분에 심었어요.
+17233	She watered it every morning.	매일 아침 물을 주었어요.
+17234	to water	물을 주다
+17235	Even after a week, nothing came up.	일주일이 지나도 아무것도 안 나왔어요.
+17236	Minji was a little sad, but she kept waiting.	민지는 조금 슬펐지만 계속 기다렸어요.
+17237	One day a little sprout came up.	어느 날 작은 싹이 나왔어요.
+17238	A month later, a yellow flower bloomed.	한 달 뒤에 노란 꽃이 피었어요.
+17239	"Thank you for waiting." The flower seemed to smile.	"기다려 줘서 고마워." 꽃이 웃는 것 같았어요.
+17240	to seem	-는 것 같다
+17241	'-기로 하다' is used when you decide to do something.	'-기로 하다'는 무엇을 하겠다고 정할 때 써요.
+17242	The birthday song starts with '생일 축하합니다'.	생일 노래는 '생일 축하합니다'로 시작해요.
+17243	Today is Dilnoza's birthday.	오늘은 딜노자 씨 생일이에요.
+17244	I ate a piece of cake at the cafe.	카페에서 케이크 한 조각을 먹었어요.
+17245	I like chocolate cake.	초콜릿 케이크를 좋아해요.
+17246	I bought strawberries at the supermarket.	마트에서 딸기를 샀어요.
+17247	One strawberry milk, please.	딸기 우유 하나 주세요.
+17248	squirrel	다람쥐
+17249	I saw a squirrel in the mountains.	산에서 다람쥐를 봤어요.
+17250	The squirrel went up the tree.	다람쥐가 나무 위로 올라갔어요.
+17251	Today is Teddy's birthday.	오늘은 곰돌이의 생일이에요.
+17252	teddy bear	곰돌이
+17253	His friends decided to make a cake.	친구들이 케이크를 만들기로 했어요.
+17254	friends	친구들
+17255	to decide to	-기로 하다
+17256	The rabbit brought strawberries, and the squirrel brought walnuts.	토끼는 딸기를, 다람쥐는 호두를 가져왔어요.
+17257	walnut	호두
+17258	The cake looked a little strange.	케이크가 조금 이상하게 생겼어요.
+17259	strange	이상하다
+17260	to look (like)	생기다
+17261	But everyone smiled and sang the song.	그래도 모두 웃으면서 노래를 불렀어요.
+17262	still, but	그래도
+17263	"Happy birthday!"	"생일 축하합니다!"
+17264	For Teddy, this cake was the most delicious in the world.	곰돌이는 이 케이크가 세상에서 제일 맛있었어요.
+17265	'무서워하다' is used for other people. For yourself: '무서워요'.	'무서워하다'는 다른 사람이 무서워할 때 써요. 나는 '무서워요'.
+17266	'깜짝 놀라다' = to be suddenly surprised.	'깜짝 놀라다'는 아주 갑자기 놀랄 때 써요.
+17267	forest	숲
+17268	I feel good when I walk in the forest.	숲에서 산책하면 기분이 좋아요.
+17269	to feel good	기분이 좋다
+17270	The air is clean in the forest.	숲속은 공기가 맑아요.
+17271	in the forest	숲속
+17272	air	공기
+17273	clean, clear	맑다
+17274	I saw a lion for the first time at the zoo.	동물원에서 사자를 처음 봤어요.
+17275	Lions eat meat.	사자는 고기를 먹어요.
+17276	mouse	쥐
+17277	There's a mouse in the kitchen!	부엌에 쥐가 있어요!
+17278	The cat caught a mouse.	고양이가 쥐를 잡았어요.
+17279	I can't watch scary movies.	저는 무서운 영화를 못 봐요.
+17280	It's a little scary to walk alone at night.	밤에 혼자 걸으면 좀 무서워요.
+17281	to hide	숨다
+17282	My younger sibling hid behind the door.	동생이 문 뒤에 숨었어요.
+17283	The cat is hiding under the bed.	고양이가 침대 밑에 숨어 있어요.
+17284	A big lion lived in the forest.	숲속에 덩치가 큰 사자가 살았어요.
+17285	build, size	덩치
+17286	But the lion was afraid of mice.	그런데 사자는 쥐를 무서워했어요.
+17287	to be afraid of	무서워하다
+17288	One day a little mouse appeared in front of the lion.	어느 날 작은 쥐가 사자 앞에 나타났어요.
+17289	The lion was startled and hid behind a tree.	사자는 깜짝 놀라 나무 뒤에 숨었어요.
+17290	to be startled	깜짝 놀라다
+17291	The mouse said, "I'm scared too. Shall we be friends?"	쥐가 말했어요. "나도 무서워. 우리 친구 할래?"
+17292	to be friends	친구 하다
+17293	do you want to?	-을래?
+17294	The lion smiled and nodded.	사자는 웃으면서 고개를 끄덕였어요.
+17295	to nod	고개를 끄덕이다
+17296	From that day, the two became best friends.	그날부터 둘은 제일 친한 친구가 되었어요.
+17297	that day	그날
+17298	'눈' has two meanings: snow and eye.	'눈'은 하늘에서 오는 눈(snow)과 얼굴의 눈(eye) 두 뜻이 있어요.
+17299	It doesn't snow in Singapore, but in Korea it often snows in winter.	싱가포르에는 눈이 오지 않지만, 한국은 겨울에 눈이 자주 와요.
+17300	It snowed in Jeonju yesterday.	어제 전주에 눈이 왔어요.
+17301	Sam is from Singapore, so he saw snow for the first time.	샘 씨는 싱가포르에서 와서 눈을 처음 봤어요.
+17302	snowman	눈사람
+17303	I made a snowman with friends in front of the dorm.	친구들과 기숙사 앞에서 눈사람을 만들었어요.
+17304	This snowman is really big.	이 눈사람은 정말 커요.
+17305	I don't like carrots.	저는 당근을 안 좋아해요.
+17306	Gimbap has carrots in it.	김밥에 당근이 들어가요.
+17307	On Sunday I was at home all day.	일요일에는 하루 종일 집에 있었어요.
+17308	home	집
+17309	I go to my hometown during winter vacation.	겨울 방학에 고향에 가요.
+17310	winter vacation	겨울 방학
+17311	White snow fell all night.	밤새 하얀 눈이 내렸어요.
+17312	all night	밤새
+17313	Some friends came outside and made a snowman.	친구들이 밖에 나와 눈사람을 만들었어요.
+17314	They made the nose with a carrot and the eyes with stones.	당근으로 코를, 돌멩이로 눈을 만들었어요.
+17315	stone	돌멩이
+17316	The snowman played with the friends all day.	눈사람은 하루 종일 친구들과 놀았어요.
+17317	In the afternoon, the sun came out.	오후가 되자 해가 나왔어요.
+17318	as soon as	-자
+17319	sun	해
+17320	The snowman got smaller little by little.	눈사람은 조금씩 작아졌어요.
+17321	to get smaller	작아지다
+17322	"It's OK, let's meet again next winter!"	"괜찮아, 내년 겨울에 또 만나자!"
+17323	OK	괜찮다
+17324	'-아/어서' gives a reason: 목이 길어서 = because its neck is long.	'-아/어서'는 이유를 말해요: 목이 길어서 = because its neck is long.
+17325	'-(으)니까' also gives a reason: it tastes better because we eat together.	'-(으)니까'도 이유예요: 같이 먹으니까 더 맛있다.
+17326	The monkey is eating a banana.	원숭이가 바나나를 먹어요.
+17327	The monkeys were the most fun at the zoo.	동물원에서 원숭이가 제일 재미있었어요.
+17328	giraffe	기린
+17329	Giraffes have long necks.	기린은 목이 길어요.
+17330	My younger sibling likes the giraffe doll.	동생이 기린 인형을 좋아해요.
+17331	doll	인형
+17332	I have a cold, so my throat hurts.	감기에 걸려서 목이 아파요.
+17333	throat, neck	목
+17334	I'm thirsty. Water, please.	목이 말라요. 물 주세요.
+17335	to be thirsty	목이 마르다
+17336	I picked persimmons at Grandma's house.	할머니 집에서 감을 땄어요.
+17337	I tried picking strawberries at a farm.	농장에서 딸기를 따 봤어요.
+17338	farm	농장
+17339	I shared a pizza with my friends.	피자를 친구들과 나눠 먹었어요.
+17340	Let's split the snack in half.	과자를 반으로 나눠요.
+17341	to divide, share	나누다
+17342	A monkey and a giraffe were under an apple tree.	원숭이와 기린이 사과나무 밑에 있었어요.
+17343	apple tree	사과나무
+17344	The giraffe had a long neck, so it picked the high apples.	기린은 목이 길어서 높은 사과를 땄어요.
+17345	The monkey climbed the tree and picked apples.	원숭이는 나무에 올라가서 사과를 땄어요.
+17346	"I picked more!" The two fought.	"내가 더 많이 땄어!" 둘이 싸웠어요.
+17347	Just then, an apple fell down with a thud.	그때 사과 하나가 툭 떨어졌어요.
+17348	with a thud	툭
+17349	The two cut the apple in half and shared it.	둘은 그 사과를 반으로 나눠 먹었어요.
+17350	"It tastes better when we eat together!"	"같이 먹으니까 더 맛있다!"
+17351	An old story that every Korean knows. Follow the story as you listen. Order: ❶ Listen to the whole text → ❷ Listen line by line → ❸ Words → ❹ Quiz.	한국 사람이면 누구나 아는 옛이야기예요. 줄거리를 따라가며 들어 보세요. 듣는 순서: ❶ 본문 전체 듣기 → ❷ 한 줄씩 다시 듣기 → ❸ 단어
+17352	It is a story about how good people are rewarded and greedy people are punished.	착한 사람은 복을 받고 욕심쟁이는 벌을 받는다는 이야기예요.
+17353	'일부러' = on purpose.	'일부러'는 알면서 하는 거예요.
+17354	brothers	형제
+17355	How many brothers and sisters do you have?	형제가 몇 명이에요?
+17356	siblings, brothers	형제
+17357	I don't have any brothers or sisters.	저는 형제가 없어요.
+17358	kind, good	착하다
+17359	Minha is really kind.	민하 씨는 정말 착해요.
+17360	I'm happy because I have many kind friends.	착한 친구가 많아서 행복해요.
+17361	swallow (bird)	제비
+17362	When spring comes, swallows come.	봄이 되면 제비가 와요.
+17363	A swallow is flying in the sky.	제비가 하늘을 날아요.
+17364	gourd	박
+17365	They made a bowl from a gourd.	박으로 그릇을 만들었어요.
+17366	There is a big gourd on the roof.	지붕 위에 큰 박이 있어요.
+17367	goblin	도깨비
+17368	Goblins appear a lot in Korean stories.	한국 이야기에는 도깨비가 많이 나와요.
+17369	story	이야기
+17370	Did you watch the goblin drama?	도깨비 드라마를 봤어요?
+17371	drama	드라마
+17372	Long ago, there lived two brothers, Heungbu and Nolbu.	옛날에 흥부와 놀부 형제가 살았어요.
+17373	long ago	옛날
+17374	The older brother Nolbu was greedy, and the younger brother Heungbu was kind.	형 놀부는 욕심이 많고, 동생 흥부는 착했어요.
+17375	to be greedy	욕심이 많다
+17376	Heungbu fixed the swallow's hurt leg.	흥부는 다리가 다친 제비를 고쳐 주었어요.
+17377	to fix, heal	고치다
+17378	The swallow brought him a gourd seed.	제비는 박씨 하나를 물어다 주었어요.
+17379	gourd seed	박씨
+17380	to bring in its beak	물어다 주다
+17381	When he cut open the gourd, gold and silver poured out.	박을 타니까 금과 은이 쏟아져 나왔어요.
+17382	to cut open a gourd	박을 타다
+17383	gold	금
+17384	to pour out	쏟아지다
+17385	Nolbu hurt a swallow's leg on purpose.	놀부는 일부러 제비 다리를 다치게 했어요.
+17386	on purpose	일부러
+17387	to hurt (someone)	다치게 하다
+17388	From Nolbu's gourd, goblins came out and punished him.	놀부의 박에서는 도깨비가 나와서 벌을 주었어요.
+17389	to punish	벌을 주다
+17390	Every Korean knows the line "떡 하나 주면 안 잡아먹지".	"떡 하나 주면 안 잡아먹지"는 한국 사람이면 다 아는 말이에요.
+17391	Tigers often appear in old Korean stories.	호랑이는 한국 옛이야기에 자주 나와요.
+17392	brother and sister	오누이
+17393	That brother and sister get along well.	그 오누이는 사이가 좋아요.
+17394	The brother and sister go to school together.	오누이가 같이 학교에 가요.
+17395	We eat rice cake soup on New Year's Day.	설날에 떡국을 먹어요.
+17396	Lunar New Year	설날
+17397	rice cake soup	떡국
+17398	I bought rice cakes at the market.	시장에서 떡을 샀어요.
+17399	tiger	호랑이
+17400	The tiger is an animal that represents Korea.	호랑이는 한국을 대표하는 동물이에요.
+17401	to represent	대표하다
+17402	animal	동물
+17403	I saw a tiger at the zoo.	동물원에서 호랑이를 봤어요.
+17404	to run away	도망가다
+17405	The cat saw the dog and ran away.	고양이가 개를 보고 도망갔어요.
+17406	The thief ran away quickly.	도둑이 빨리 도망갔어요.
+17407	The sky is really blue today.	오늘은 하늘이 정말 파래요.
+17408	There are many clouds in the sky.	하늘에 구름이 많아요.
+17409	cloud	구름
+17410	A mother and her son and daughter lived in the mountains.	산골에 엄마와 오누이가 살았어요.
+17411	mountain village	산골
+17412	The mother sold rice cakes, and on her way home at night she met a tiger.	엄마는 떡을 팔고 밤에 집에 오다가 호랑이를 만났어요.
+17413	"Give me a rice cake and I won't eat you."	"떡 하나 주면 안 잡아먹지."
+17414	to eat up (prey)	잡아먹다
+17415	The tiger put on the mother's clothes and came to the children's house.	호랑이는 엄마 옷을 입고 오누이의 집에 왔어요.
+17416	The brother and sister ran up a tree and prayed to the sky.	오누이는 나무 위로 도망가서 하늘에 빌었어요.
+17417	to pray	빌다
+17418	A strong rope came down from the sky.	하늘에서 튼튼한 줄이 내려왔어요.
+17419	rope	줄
+17420	The brother became the moon, and the sister became the sun.	오빠는 달이 되고, 동생은 해가 되었어요.
+17421	In Korea there are several rabbit and turtle stories, like 'Byeoljujeon'.	한국에서는 '별주부전'처럼 토끼와 거북이 이야기가 여러 가지 있어요.
+17422	'벌써' = already (earlier than you thought).	'벌써'는 생각보다 일찍이라는 뜻이에요.
+17423	This computer is too slow.	이 컴퓨터는 너무 느려요.
+17424	The internet is slow, so it's frustrating.	인터넷이 느려서 답답해요.
+17425	frustrating	답답하다
+17426	match, race	시합
+17427	There is a soccer match tomorrow.	내일 축구 시합이 있어요.
+17428	match	시합
+17429	Our class won the match.	시합에서 우리 반이 이겼어요.
+17430	Every morning I run on the sports field.	아침마다 운동장을 달려요.
+17431	I ran to catch the bus.	버스를 타려고 달렸어요.
+17432	After class, I rested in the dorm.	수업이 끝나고 기숙사에서 쉬었어요.
+17433	steadily	꾸준히
+17434	I study Korean steadily.	한국어를 꾸준히 공부해요.
+17435	If you exercise regularly, you get healthy.	꾸준히 운동하면 건강해져요.
+17436	steadily, regularly	꾸준히
+17437	The rabbit teased the turtle, "You're too slow."	토끼가 거북이에게 "너는 너무 느려" 하고 놀렸어요.
+17438	to tease	놀리다
+17439	The turtle said, "Then let's have a race."	거북이는 "그럼 달리기 시합을 하자"고 했어요.
+17440	running	달리기
+17441	race, match	시합
+17442	The rabbit ran fast and got halfway up the mountain.	토끼는 빨리 달려서 산 중간까지 갔어요.
+17443	"The turtle is still far behind. I'll sleep a little."	"거북이는 아직 멀었네. 조금 자야지."
+17444	still far	아직 멀다
+17445	I should	-어야지
+17446	The turtle walked slowly without resting.	거북이는 쉬지 않고 천천히 걸었어요.
+17447	When the rabbit woke up, the turtle was already at the top of the mountain.	토끼가 일어났을 때 거북이는 벌써 산꼭대기에 있었어요.
+17448	mountaintop	산꼭대기
+17449	Even if you are slow, you can win if you keep going.	느려도 꾸준히 하면 이길 수 있어요.
+17450	'-냐?' is an old-fashioned way of asking.	'-냐?'는 옛날 말투로 묻는 말이에요.
+17451	It is a story about how people who don't lie are rewarded.	거짓말하지 않는 사람이 복을 받는다는 이야기예요.
+17452	woodcutter	나무꾼
+17453	The woodcutter cuts wood in the mountains.	나무꾼이 산에서 나무를 해요.
+17454	to cut firewood	나무를 하다
+17455	Woodcutters often appear in old stories.	옛날이야기에 나무꾼이 자주 나와요.
+17456	old story	옛날이야기
+17457	axe	도끼
+17458	I cut wood with an axe.	도끼로 나무를 잘라요.
+17459	wood, tree	나무
+17460	An axe is dangerous, so be careful.	도끼는 위험하니까 조심하세요.
+17461	This ring is gold.	이 반지는 금이에요.
+17462	I got a gold necklace as a present.	금 목걸이를 선물로 받았어요.
+17463	honest	정직하다
+17464	John is an honest person.	존 씨는 정직한 사람이에요.
+17465	Please tell me honestly.	정직하게 말해 주세요.
+17466	to tell	말하다
+17467	I lost my umbrella on the bus.	버스에서 우산을 잃어버렸어요.
+17468	A woodcutter was cutting wood beside a pond.	나무꾼이 연못 옆에서 나무를 했어요.
+17469	beside	옆
+17470	But his axe fell into the pond.	그런데 도끼가 연못에 빠졌어요.
+17471	A mountain spirit came out holding a gold axe. "Is this your axe?"	산신령이 금도끼를 들고 나왔어요. "이게 네 도끼냐?"
+17472	mountain spirit	산신령
+17473	gold axe	금도끼
+17474	to hold	들다
+17475	"No, my axe is an iron axe."	"아니요, 제 도끼는 쇠도끼예요."
+17476	iron axe	쇠도끼
+17477	The mountain spirit gave all three axes to the honest woodcutter.	산신령은 정직한 나무꾼에게 도끼 세 개를 다 주었어요.
+17478	three (things)	세 개
+17479	The greedy neighbor threw his axe in on purpose and said, "The gold axe is mine."	욕심쟁이 이웃은 일부러 도끼를 던지고 "금도끼가 제 거예요" 했어요.
+17480	greedy person	욕심쟁이
+17481	That man even lost his own axe.	그 사람은 자기 도끼까지 잃어버렸어요.
+17482	one's own	자기
+17483	even	-까지
+17484	In Korea, the magpie is a bird that brings good news.	한국에서 까치는 좋은 소식을 가져오는 새예요.
+17485	'은혜를 갚다' = to repay a kindness.	'은혜를 갚다'는 받은 도움을 돌려주는 거예요.
+17486	scholar	선비
+17487	Scholars long ago read a lot of books.	옛날 선비는 책을 많이 읽었어요.
+17488	That scholar was honest and kind.	그 선비는 정직하고 착했어요.
+17489	snake	뱀
+17490	I'm really scared of snakes.	저는 뱀이 정말 무서워요.
+17491	Watch out for snakes in the mountains.	산에서 뱀을 조심하세요.
+17492	magpie	까치
+17493	They say if a magpie sings in the morning, something good will happen.	아침에 까치가 울면 좋은 일이 생긴대요.
+17494	to sing (bird)	울다
+17495	good thing	좋은 일
+17496	There are many magpies in the school trees.	학교 나무에 까치가 많아요.
+17497	to save, to rescue	구하다
+17498	The firefighters saved the people.	소방관이 사람들을 구했어요.
+17499	firefighter	소방관
+17500	people	사람들
+17501	I rescued a puppy that fell into the water.	물에 빠진 강아지를 구해 주었어요.
+17502	to rescue	구하다
+17503	bell	종
+17504	The bell is ringing at the church.	교회에서 종이 울려요.
+17505	There is a big bell at the temple.	절에 큰 종이 있어요.
+17506	temple	절
+17507	A young scholar was on his way to Seoul to take the state exam.	젊은 선비가 서울로 과거를 보러 가고 있었어요.
+17508	to take the state exam	과거를 보다
+17509	A big snake was attacking a magpie's nest.	큰 뱀이 까치 둥지를 공격하고 있었어요.
+17510	nest	둥지
+17511	to attack	공격하다
+17512	The scholar shot an arrow and saved the magpie.	선비는 활을 쏘아 까치를 구해 주었어요.
+17513	bow	활
+17514	to shoot	쏘다
+17515	That night the scholar slept in a house in the mountains.	그날 밤 선비는 산속 집에서 잤어요.
+17516	that night	그날 밤
+17517	in the mountains	산속
+17518	A snake appeared and said, "If the bell rings three times, I will let you live."	뱀이 나타나서 "종이 세 번 울리면 살려 주겠다"고 했어요.
+17519	to let live	살려 주다
+17520	At dawn the bell rang three times.	새벽에 종소리가 세 번 울렸어요.
+17521	dawn	새벽
+17522	sound of a bell	종소리
+17523	The magpies hit the bell with their bodies and saved the scholar.	까치들이 몸으로 종을 쳐서 선비를 살린 거예요.
+17524	to ring a bell	종을 치다
+17525	to save (a life)	살리다
+17526	'영감' is an old word for an old man.	'영감'은 나이 많은 남자를 부르는 옛말이에요.
+17527	'금은보화' = gold, silver and all kinds of treasure.	'금은보화'는 금, 은, 보물을 다 말해요.
+17528	cheek	볼
+17529	My cheeks are red from the cold.	추워서 볼이 빨개요.
+17530	It's cold, so my cheeks are cold.	추워서 볼이 차가워요.
+17531	lump	혹
+17532	I bumped my head and got a lump.	머리를 부딪쳐서 혹이 생겼어요.
+17533	to bump	부딪치다
+17534	I had a small lump on my arm, so I went to the hospital.	팔에 작은 혹이 있어서 병원에 갔어요.
+17535	empty house	빈집
+17536	There are many empty houses in this village.	이 마을에는 빈집이 많아요.
+17537	village	마을
+17538	That empty house is a bit scary.	그 빈집은 좀 무서워요.
+17539	to sing a song	노래를 부르다
+17540	Aisha sings well.	아이샤 씨는 노래를 잘 불러요.
+17541	I sang songs with friends at karaoke.	노래방에서 친구들과 노래를 불렀어요.
+17542	exactly the same	똑같이
+17543	We split the bill exactly equally.	우리는 똑같이 나눠서 냈어요.
+17544	Repeat exactly what the professor says.	교수님 말을 똑같이 따라 하세요.
+17545	There lived an old man with a big lump on his cheek.	볼에 큰 혹이 있는 할아버지가 살았어요.
+17546	old man	할아버지
+17547	The old man got lost in the mountains and sang a song in an empty house.	할아버지는 산에서 길을 잃고 빈집에서 노래를 불렀어요.
+17548	to get lost	길을 잃다
+17549	Goblins came and asked, "Where does that beautiful song come from?"	도깨비들이 와서 "그 좋은 노래는 어디서 나와요?" 물었어요.
+17550	from where	어디서
+17551	"It comes from this lump," the old man said.	"이 혹에서 나와요." 할아버지가 말했어요.
+17552	The goblins gave him treasure and took the lump.	도깨비들은 금은보화를 주고 혹을 가져갔어요.
+17553	treasure	금은보화
+17554	The greedy old man did exactly the same, but he got one more lump.	욕심쟁이 할아버지도 똑같이 했지만 혹을 하나 더 받았어요.
+17555	So he ended up with two lumps.	그래서 혹이 두 개가 되었어요.
+17556	so	그래서
+17557	two (things)	두 개
+17558	The 7th day of the 7th lunar month is called '칠석'.	음력 7월 7일을 '칠석'이라고 해요.
+17559	'-래요' is used to pass on something you heard from someone else (they say...).	'-래요'는 다른 사람에게 들은 말을 전할 때 써요.
+17560	A cow is eating grass in the field.	들판에서 소가 풀을 먹고 있어요.
+17561	My older sister is getting married next month.	제 누나가 다음 달에 결혼해요.
+17562	older sister (of a male)	누나
+17563	the Milky Way	은하수
+17564	I saw the Milky Way in the countryside.	시골에서 은하수를 봤어요.
+17565	The Milky Way has very many stars.	은하수는 별이 아주 많아요.
+17566	star	별
+17567	crow	까마귀
+17568	Crows are black.	까마귀는 검은색이에요.
+17569	A crow is cawing on top of the tree.	나무 위에서 까마귀가 울어요.
+17570	to caw, cry	울다
+17571	Tears came when I watched a sad movie.	슬픈 영화를 보고 눈물이 났어요.
+17572	tears come	눈물이 나다
+17573	I'm so happy I'm crying.	기뻐서 눈물이 나요.
+17574	In the kingdom of heaven lived Gyeonu, who raised cows, and Jiknyeo, who wove cloth.	하늘나라에 소를 키우는 견우와 옷감을 짜는 직녀가 살았어요.
+17575	kingdom of heaven	하늘나라
+17576	to weave	짜다
+17577	The two got married and were so happy that they stopped working.	둘은 결혼하고 너무 행복해서 일을 하지 않았어요.
+17578	The king got angry and made them live apart on both sides of the Milky Way.	임금님은 화가 나서 둘을 은하수 양쪽에 떨어져 살게 했어요.
+17579	king	임금님
+17580	to get angry	화가 나다
+17581	both sides	양쪽
+17582	to be apart	떨어지다
+17583	They could meet only once a year, on the 7th day of the 7th month.	일 년에 딱 한 번, 칠월 칠일에만 만날 수 있었어요.
+17584	only, exactly	딱
+17585	July 7th (7/7)	칠월 칠일
+17586	Magpies and crows flew there and made a bridge for them.	까치와 까마귀가 날아와서 다리를 만들어 주었어요.
+17587	to fly in	날아오다
+17588	That bridge is called Ojakgyo.	그 다리를 오작교라고 해요.
+17589	to be called	-라고 하다
+17590	They say that if it rains on the 7th day of the 7th month, it is their tears of joy.	칠월 칠석에 비가 오면 둘이 기뻐서 우는 눈물이래요.
+17591	Chilseok (7/7)	칠석
+17592	'숨다' = to hide yourself, '숨기다' = to hide something.	'숨다'는 내가 숨는 것, '숨기다'는 무엇을 숨게 하는 거예요.
+17593	'-며' is used when you do two things at the same time: 하늘을 보며.	'-며'는 두 가지를 같이 할 때 써요: 하늘을 보며.
+17594	fairy	선녀
+17595	That actress is as pretty as a fairy.	그 배우는 선녀처럼 예뻐요.
+17596	actor, actress	배우
+17597	Grandma told me a fairy story.	할머니가 선녀 이야기를 해 주셨어요.
+17598	deer	사슴
+17599	I fed the deer at the park.	공원에서 사슴에게 먹이를 줬어요.
+17600	feed	먹이
+17601	Deer have long legs.	사슴은 다리가 길어요.
+17602	to hide (something)	숨기다
+17603	My younger sibling hid my snacks.	동생이 제 과자를 숨겼어요.
+17604	I hid the present under the bed.	선물을 침대 밑에 숨겼어요.
+17605	wing	날개
+17606	Birds have wings.	새는 날개가 있어요.
+17607	The butterfly's wings are really pretty.	나비 날개가 정말 예뻐요.
+17608	to miss (someone)	그리워하다
+17609	Ahmad misses his hometown.	아흐마드 씨는 고향을 그리워해요.
+17610	International students miss their families a lot.	유학생들은 가족을 많이 그리워해요.
+17611	In the forest, a woodcutter hid a deer that was running from a hunter.	나무꾼이 숲에서 사냥꾼에게 쫓기는 사슴을 숨겨 주었어요.
+17612	hunter	사냥꾼
+17613	to be chased	쫓기다
+17614	The deer said, "Go to the pond where the fairies bathe."	사슴은 "선녀들이 목욕하는 연못에 가 보세요" 했어요.
+17615	to bathe	목욕하다
+17616	to go and see	가 보다
+17617	The woodcutter hid the fairy's winged robe.	나무꾼은 선녀의 날개옷을 숨겼어요.
+17618	winged robe	날개옷
+17619	The fairy who couldn't go back to the sky married the woodcutter.	하늘로 못 간 선녀는 나무꾼과 결혼했어요.
+17620	After they had two children, the woodcutter showed her the winged robe.	아이가 둘 생긴 뒤에 나무꾼은 날개옷을 보여 주었어요.
+17621	to have (children)	생기다
+17622	The fairy held the children and went up to the sky.	선녀는 아이들을 안고 하늘로 올라갔어요.
+17623	children	아이들
+17624	to hold in arms	안다
+17625	The woodcutter looked at the sky every day and missed his family.	나무꾼은 매일 하늘을 보며 가족을 그리워했어요.
+17626	'콩' = bean, '팥' = red bean. The names have meanings too.	'콩'은 bean, '팥'은 red bean이에요. 이름에도 뜻이 있어요.
+17627	신발 한 짝 = one shoe, 한 켤레 = one pair.	신발 한 짝 = one shoe, 한 켤레 = a pair of shoes.
+17628	large clay jar	독
+17629	There is a kimchi jar at Grandma's house.	할머니 집에 김치 독이 있어요.
+17630	I put water in the jar.	독에 물을 넣었어요.
+17631	hole	구멍
+17632	There's a hole in my sock.	양말에 구멍이 났어요.
+17633	sock	양말
+17634	to get a hole	구멍이 나다
+17635	There is a small hole in my pants.	바지에 작은 구멍이 있어요.
+17636	toad	두꺼비
+17637	I saw a toad on a rainy day.	비 오는 날 두꺼비를 봤어요.
+17638	rainy day	비 오는 날
+17639	Toads are bigger than frogs.	두꺼비는 개구리보다 커요.
+17640	frog	개구리
+17641	party, feast	잔치
+17642	I'm going to my grandfather's birthday party.	할아버지 생신 잔치에 가요.
+17643	birthday (honorific)	생신
+17644	There was a lot of food at the feast.	잔치에 음식이 정말 많았어요.
+17645	one of a pair	짝
+17646	One of my socks is missing.	양말 한 짝이 없어요.
+17647	to be missing	없다
+17648	I lost one of my gloves.	장갑 한 짝을 잃어버렸어요.
+17649	glove	장갑
+17650	Kind Kongjwi lived with her stepmother and her stepsister Patjwi.	착한 콩쥐는 새엄마와 새언니 팥쥐와 살았어요.
+17651	stepmother	새엄마
+17652	stepsister	새언니
+17653	The stepmother told her to fill a jar with a hole with water.	새엄마는 구멍 난 독에 물을 가득 채우라고 했어요.
+17654	to have a hole	구멍 나다
+17655	to tell to	-라고 하다
+17656	A toad came and blocked the hole.	두꺼비가 와서 구멍을 막아 주었어요.
+17657	to block	막다
+17658	On the day of the feast, Kongjwi had a lot of work, so she couldn't go.	잔칫날 콩쥐는 일이 많아서 갈 수 없었어요.
+17659	feast day	잔칫날
+17660	A fairy came down and gave her pretty clothes and flower shoes.	선녀가 내려와 예쁜 옷과 꽃신을 주었어요.
+17661	flower shoes	꽃신
+17662	Kongjwi was in a hurry and lost one of her flower shoes.	콩쥐는 서두르다가 꽃신 한 짝을 잃어버렸어요.
+17663	to hurry	서두르다
+17664	The magistrate found the owner of the flower shoe and married Kongjwi.	원님이 그 꽃신의 주인을 찾아 콩쥐와 결혼했어요.
+17665	magistrate	원님
+17666	'방귀를 뀌다' = to fart (these words go together).	'방귀를 뀌다'는 함께 쓰는 말이에요.
+17667	It's a funny old story, so children love it.	웃긴 옛이야기라서 아이들이 아주 좋아해요.
+17668	daughter-in-law	며느리
+17669	My grandmother really likes her daughter-in-law.	우리 할머니는 며느리를 정말 좋아해요.
+17670	The daughter-in-law cooks with her mother-in-law.	며느리가 시어머니와 같이 요리해요.
+17671	mother-in-law	시어머니
+17672	fart	방귀
+17673	Who farted?	누가 방귀를 뀌었어요?
+17674	to fart	방귀를 뀌다
+17675	The fart was so loud that everyone laughed.	방귀 소리가 너무 커서 다들 웃었어요.
+17676	loud	크다
+17677	to laugh	웃다
+17678	father-in-law	시아버지
+17679	My father-in-law gave me a present.	시아버지께서 선물을 주셨어요.
+17680	My older sister lives with her father-in-law.	제 언니는 시아버지와 같이 살아요.
+17681	older sister (of a female)	언니
+17682	to shake	흔들리다
+17683	The wind is blowing, so the trees are shaking.	바람이 불어서 나무가 흔들려요.
+17684	The bus shook a lot.	버스가 많이 흔들렸어요.
+17685	(a married woman's) parents' home	친정
+17686	My older sister goes to her parents' home on holidays.	누나는 명절에 친정에 가요.
+17687	Her own mother looked after the baby.	친정 엄마가 아기를 봐 주셨어요.
+17688	a married woman's own mother	친정 엄마
+17689	to look after	봐 주다
+17690	Long ago, a newly married daughter-in-law's face became more and more yellow.	옛날에 새로 시집온 며느리가 얼굴이 점점 노래졌어요.
+17691	to marry into (a family)	시집오다
+17692	more and more	점점
+17693	to turn yellow	노래지다
+17694	"Are you sick?" her father-in-law asked.	"어디 아프니?" 시아버지가 물었어요.
+17695	sick	아프다
+17696	"It's because I can't fart."	"방귀를 못 뀌어서 그래요."
+17697	it's because	-어서 그래요
+17698	"It's OK. Fart as much as you like."	"괜찮다. 마음껏 뀌어라."
+17699	as much as you like	마음껏
+17700	to pass (gas)	뀌다
+17701	When she farted, the house shook and her father-in-law flew away.	며느리가 방귀를 뀌자 집이 흔들리고 시아버지가 날아갔어요.
+17702	to fly away	날아가다
+17703	The family was surprised and tried to send her back to her parents' home.	식구들은 놀라서 며느리를 친정에 보내려고 했어요.
+17704	family member	식구
+17705	wife's parents' home	친정
+17706	to try to	-으려고 하다
+17707	But she knocked down all the pears from a tall tree with her fart, and everyone laughed.	그런데 방귀로 높은 나무의 배를 다 따서 모두 웃었어요.
+17708	tall, high	높다
+17709	It is a story about how you can survive danger if you think cleverly.	위험할 때 머리를 잘 쓰면 살 수 있다는 이야기예요.
+17710	'병에 걸리다' = to get sick.	'병에 걸리다'는 아프게 될 때 써요.
+17711	I went to the sea with my friends on the weekend.	주말에 친구들하고 바다에 갔어요.
+17712	The sea is really blue and pretty.	바다가 정말 파랗고 예뻐요.
+17713	to be blue	파랗다
+17714	to be pretty	예쁘다
+17715	illness	병
+17716	My grandmother got sick, so she is in the hospital.	할머니가 병에 걸려서 병원에 계세요.
+17717	to get sick	병에 걸리다
+17718	This illness gets better quickly if you take medicine.	이 병은 약을 먹으면 금방 나아요.
+17719	If you drink a lot of alcohol, your liver gets worse.	술을 많이 마시면 간이 나빠져요.
+17720	The doctor did a liver test.	의사 선생님이 간 검사를 해 봤어요.
+17721	test, check-up	검사
+17722	soft-shelled turtle	자라
+17723	Soft-shelled turtles live both in water and on land.	자라는 물에서도 살고 땅에서도 살아요.
+17724	I saw a small soft-shelled turtle in the river.	강에서 작은 자라를 봤어요.
+17725	land	육지
+17726	The ship crossed the sea and arrived on land.	배가 바다를 건너서 육지에 도착했어요.
+17727	ship	배
+17728	If you live on an island, you can't go to the mainland often.	섬에 살면 육지에 자주 못 가요.
+17729	island	섬
+17730	land, mainland	육지
+17731	The Dragon King under the sea became very ill.	바닷속 용왕님이 큰 병에 걸렸어요.
+17732	Dragon King	용왕
+17733	"If you eat a rabbit's liver, you can get better."	"토끼의 간을 먹으면 나을 수 있습니다."
+17734	The turtle went to land and brought back a rabbit.	자라가 육지에 가서 토끼를 데리고 왔어요.
+17735	to bring (a person)	데리고 오다
+17736	The rabbit was shocked when he found out they wanted to eat his liver.	토끼는 자기 간을 먹으려는 것을 알고 깜짝 놀랐어요.
+17737	to know, find out	알다
+17738	with a start	깜짝
+17739	"I left my liver at home. I'll go and get it."	"제 간은 집에 두고 왔어요. 가져올게요."
+17740	to leave behind	두고 오다
+17741	to bring (a thing)	가져오다
+17742	I will	-(으)ㄹ게요
+17743	The turtle took the rabbit back to land.	자라는 토끼를 다시 육지로 데려다주었어요.
+17744	to take (someone) back	데려다주다
+17745	The rabbit said, "What animal goes around without its liver?" and ran away.	토끼는 "간을 두고 다니는 동물이 어디 있니?" 하고 도망갔어요.
+17746	A conversation between two people. Listen for who, where and what. The first speaker is a woman and the second is a man. Order: ❶ Listen to the whole text → ❷ Listen line by line → ❸ Words → ❹ Quiz.	두 사람의 대화예요. 누가, 어디서, 무엇을 하는지 들어 보세요. 첫 번째 사람은 여자, 두 번째 사람은 남자 목소리예요. 듣는 순서: ❶ 본문
+17747	When Koreans get a compliment, they often answer modestly with '아니에요'.	칭찬을 들으면 '아니에요'라고 겸손하게 대답해요.
+17748	'-(으)ㄴ 지 얼마나 됐어요?' asks how much time has passed.	'-(으)ㄴ 지 얼마나 됐어요?'는 시간이 얼마나 지났는지 묻는 말이에요.
+17749	I like coffee too.	저도 커피를 좋아해요.
+17750	Ahmad came from Pakistan.	아흐마드 씨는 파키스탄에서 왔어요.
+17751	What time are you coming to school tomorrow?	내일 몇 시에 학교에 와요?
+17752	How long does it take from the dorm to school?	기숙사에서 학교까지 얼마나 걸려요?
+17753	How expensive is this bag?	이 가방은 얼마나 비싸요?
+17754	I'm traveling to Seoul next month.	다음 달에 서울에 여행을 가요.
+17755	I read two books a month.	한 달에 책을 두 권 읽어요.
+17756	Dilnoza is learning the guitar these days.	딜노자 씨는 요즘 기타를 배워요.
+17757	guitar	기타
+17758	I learned Korean cooking from Minha.	저는 민하 씨한테서 한국 요리를 배웠어요.
+17759	Hello. I'm Kim Sujin.	안녕하세요? 저는 김수진이에요.
+17760	Hello. I'm Sam. I'm from the USA.	안녕하세요? 저는 샘이에요. 미국에서 왔어요.
+17761	How long has it been since you came to Korea?	한국에 온 지 얼마나 됐어요?
+17762	since	-(으)ㄴ 지
+17763	to become (time passes)	되다
+17764	It's been three months.	석 달 됐어요.
+17765	(time) to pass	되다
+17766	You speak Korean really well.	한국어를 정말 잘하시네요.
+17767	(surprise)	-네요
+17768	Not at all. I'm still learning a lot.	아니에요. 아직 많이 배우고 있어요.
+17769	O/X: 샘은 한국어를 다 배웠다고 했어요.	
+17770	In a restaurant, people are counted with '명' or '분'. '분' is more polite.	식당에서 사람 수는 '명'이나 '분'으로 세요. '분'이 더 높이는 말이에요.
+17771	In Korean restaurants, water and side dishes are usually free.	한국 식당에서는 물과 반찬이 보통 무료예요.
+17772	This restaurant has a lot of menu items.	이 식당은 메뉴가 아주 많아요.
+17773	Maria gave me a birthday present.	마리아 씨가 저에게 생일 선물을 줬어요.
+17774	Please give me two of these apples.	이 사과 두 개 주세요.
+17775	The tteokbokki is too spicy.	떡볶이가 너무 매워요.
+17776	tteokbokki	떡볶이
+17777	I can't eat spicy food well.	저는 매운 음식을 잘 못 먹어요.
+17778	not well	잘 못
+17779	Does it hurt a lot? Are you OK now?	많이 아파요? 이제 괜찮아요?
+17780	Is it OK to meet at three tomorrow?	내일 세 시에 만나도 괜찮아요?
+17781	it's OK to	-아도 괜찮다
+17782	I drink a lot of water after exercising.	운동한 후에 물을 많이 마셔요.
+17783	There is no hot water in the dorm.	기숙사에 따뜻한 물이 안 나와요.
+17784	welcome	어서 오세요
+17785	Here is the menu. What would you like?	메뉴 여기 있어요. 뭐 드릴까요?
+17786	One kimchi stew and one bibimbap, please.	김치찌개 하나하고 비빔밥 하나 주세요.
+17787	The kimchi stew is a bit spicy. Is that OK?	김치찌개는 좀 매운데 괜찮으세요?
+17788	Yes, that's fine. Some water too, please.	네, 괜찮아요. 물도 좀 주세요.
+17789	please give	주세요
+17790	'-아/어 봐도 돼요?' = Can I try...?	'-아/어 봐도 돼요?'는 해도 되는지 물을 때 써요.
+17791	When you choose something, say '이걸로 할게요' (I'll take this one).	물건을 고를 때 '이걸로 할게요'라고 말해요.
+17792	I lost my wallet, so I'm looking for it.	지갑을 잃어버려서 찾고 있어요.
+17793	What color do you like the most?	무슨 색을 제일 좋아해요?
+17794	This bag's color is really pretty.	이 가방은 색이 참 예뻐요.
+17795	Tom is wearing a blue cap.	톰 씨는 파란색 모자를 썼어요.
+17796	cap, hat	모자
+17797	I like blue.	저는 파란색을 좋아해요.
+17798	It's cold today, so I wore a coat.	오늘은 추워서 코트를 입었어요.
+17799	I wear a suit for interviews.	면접 때 정장을 입어요.
+17800	These shoes fit me well.	이 신발은 저한테 잘 맞아요.
+17801	The pants are small, so they don't fit.	바지가 작아서 안 맞아요.
+17802	do you have (honorific)	있으세요
+17803	Do you have this shirt in other colors?	이 셔츠 다른 색도 있어요?
+17804	shirt	셔츠
+17805	We have white and blue.	흰색하고 파란색이 있어요.
+17806	Can I try on the blue one?	파란색으로 입어 봐도 돼요?
+17807	may I	-아도 되다
+17808	Sure, the fitting room is over there.	네, 탈의실은 저쪽이에요.
+17809	It fits perfectly. I'll take this one. How much is it?	딱 맞네요. 이걸로 할게요. 얼마예요?
+17810	to take this one	이걸로 하다
+17811	When you speak to a stranger, start with '실례합니다'.	모르는 사람에게 말을 걸 때 '실례합니다'로 시작해요.
+17812	'-쯤' = about.	'-쯤'은 대략이라는 뜻이에요: 오 분쯤 = about five minutes.
+17813	subway station	지하철역
+17814	Let's meet in front of the subway station.	지하철역 앞에서 만나요.
+17815	My house is close to the subway station.	우리 집은 지하철역에서 가까워요.
+17816	If you go straight along this road, there is the library.	이 길로 쭉 가면 도서관이 있어요.
+17817	Turn right and walk straight ahead.	오른쪽으로 돌아서 쭉 걸어가세요.
+17818	It takes three hours by bus from Jeonju to Seoul.	전주에서 서울까지 버스로 세 시간 걸려요.
+17819	from ~ to	-에서 -까지
+17820	The homework took longer than I thought.	숙제가 생각보다 오래 걸렸어요.
+17821	My right leg hurts.	오른쪽 다리가 아파요.
+17822	Jayu Hall is to the left of the Star Center.	자유관은 스타센터 왼쪽에 있어요.
+17823	to be at	-에 있다
+17824	Go left at the next intersection.	다음 사거리에서 왼쪽으로 가세요.
+17825	Excuse me. Where is the subway station?	실례합니다. 지하철역이 어디에 있어요?
+17826	It takes about five minutes on foot.	걸어서 오 분쯤 걸려요.
+17827	Do I turn right in front of the bank?	은행 앞에서 오른쪽으로 가요?
+17828	No, turn left. It's next to the convenience store.	아니요, 왼쪽으로 가세요. 편의점 옆이에요.
+17829	When you go to a hospital in Korea, bring your residence card or passport.	한국 병원에 갈 때는 외국인 등록증이나 여권을 가져가요.
+17830	'사흘' = 3 days. 하루 (1), 이틀 (2), 사흘 (3).	'사흘'은 3일이에요. 하루, 이틀, 사흘.
+17831	appointment, reservation	예약
+17832	I made a reservation at the restaurant for seven.	식당에 일곱 시로 예약을 했어요.
+17833	to feel uncomfortable	불편하다
+17834	The chair is hard, so it's a little uncomfortable.	의자가 딱딱해서 좀 불편해요.
+17835	Isn't dorm life uncomfortable?	기숙사 생활이 불편하지 않아요?
+17836	I sang a lot, so my throat hurts.	노래를 많이 불러서 목이 아파요.
+17837	I'm thirsty. Please give me some water.	목이 말라요. 물 좀 주세요.
+17838	I caught a cold, so I'm coughing a lot.	감기에 걸려서 기침을 많이 해요.
+17839	If you keep coughing, go to the hospital.	기침이 계속 나면 병원에 가세요.
+17840	continuously	계속
+17841	I have class in the morning.	저는 오전에 수업이 있어요.
+17842	The bank opens at 9 a.m.	은행은 오전 아홉 시에 문을 열어요.
+17843	Hello, this is Hanbit Hospital.	네, 한빛병원입니다.
+17844	it is (formal)	-입니다
+17845	I'd like to make an appointment for tomorrow.	내일 진료 예약하고 싶은데요.
+17846	medical treatment	진료
+17847	to make an appointment	예약하다
+17848	What's wrong? (Where does it bother you?)	어디가 불편하세요?
+17849	I've had a sore throat and a cough for three days.	사흘 전부터 목이 아프고 기침이 나요.
+17850	Is 10 a.m. tomorrow OK?	내일 오전 열 시 괜찮으세요?
+17851	ten o'clock	열 시
+17852	Yes, that's good. I just need to bring my residence card, right?	네, 좋아요. 외국인 등록증을 가져가면 되지요?
+17853	to take (along)	가져가다
+17854	only need to	-면 되다
+17855	'-(으)ㄹ까요?' is used to suggest doing something together.	'-(으)ㄹ까요?'로 같이 하자고 제안해요.
+17856	'-(으)ㄹ게요' = I will do it (a promise).	'-(으)ㄹ게요'는 내가 하겠다고 약속하는 말이에요.
+17857	What do you usually do on the weekend?	주말에 보통 뭐 해요?
+17858	I'm going to Jeonju Hanok Village this weekend.	이번 주말에 전주 한옥마을에 가요.
+17859	Vishal works part-time at a cafe every weekend.	비샬 씨는 주말마다 카페에서 아르바이트해요.
+17860	I like Korean movies.	저는 한국 영화를 좋아해요.
+17861	I watched a movie in the dorm yesterday.	어제 기숙사에서 영화를 봤어요.
+17862	I met Jinha at the library yesterday.	어제 도서관에서 진하 씨를 만났어요.
+17863	Shall we meet at the student cafeteria?	우리 학생식당에서 만날까요?
+17864	shall we	-(으)ㄹ까요?
+17865	to book (tickets)	예매하다
+17866	I booked the train ticket online.	기차표를 인터넷으로 예매했어요.
+17867	You have to book concert tickets in advance.	콘서트 표를 미리 예매해야 해요.
+17868	concert	콘서트
+17869	Junho, are you free this weekend?	준호 씨, 이번 주말에 시간 있어요?
+17870	I work my part-time job on Saturday. Sunday is fine.	토요일은 아르바이트해요. 일요일은 괜찮아요.
+17871	Then shall we see a movie together on Sunday?	그럼 일요일에 같이 영화 볼까요?
+17872	Sounds good. What time shall we meet?	좋아요. 몇 시에 만날까요?
+17873	Let's meet in front of the movie theater at two.	두 시에 영화관 앞에서 만나요.
+17874	OK. I'll book the tickets.	알겠어요. 제가 표를 예매할게요.
+17875	Korean apartments use '동' (building) and '호' (unit number): 101동 302호.	한국 아파트는 '동'과 '호'로 집을 찾아요: 101동 302호.
+17876	'-이세요?' is a polite way to ask about the other person.	'-이세요?'는 상대방을 높여서 묻는 말이에요.
+17877	The parcel I ordered yesterday came today.	어제 주문한 택배가 오늘 왔어요.
+17878	parcel	택배
+17879	I want to send a parcel to my hometown.	고향에 택배를 보내고 싶어요.
+17880	by mistake	잘못
+17881	I wrote the phone number wrong.	전화번호를 잘못 썼어요.
+17882	Please put the clothes in this box.	이 상자에 옷을 넣어 주세요.
+17883	There is a present inside the box.	상자 안에 선물이 있어요.
+17884	My bag is heavy because there are many books in it.	가방에 책이 많아서 무거워요.
+17885	I'll carry the heavy luggage.	무거운 짐은 제가 들게요.
+17886	luggage	짐
+17887	The road is slippery. Be careful.	길이 미끄러워요. 조심하세요.
+17888	Excuse me, do you live in unit 302?	혹시 302호 사세요?
+17889	unit (room number)	호
+17890	Yes, that's right. What is it?	네, 맞아요. 무슨 일이세요?
+17891	A parcel came to our house by mistake.	택배가 저희 집에 잘못 왔어요.
+17892	our (humble)	저희
+17893	Oh, really? Thank you so much.	아, 그래요? 정말 감사합니다.
+17894	really?	그래요?
+17895	The box is a bit heavy. Be careful.	상자가 좀 무거워요. 조심하세요.
+17896	Yes, thanks. I'll give you something tasty next time.	네, 고마워요. 다음에 맛있는 거 드릴게요.
+17897	To take it with you: '가져갈게요'. To drink in the café: '여기서 마실게요'.	커피를 가지고 갈 때는 '가져갈게요', 매장에서 마실 때는 '여기서 마실게요'라고 해요.
+17898	In Korean cafés, when the buzzer rings, you go and get your drink.	한국 카페에서는 진동벨이 울리면 음료를 받으러 가요.
+17899	I ordered food, but it hasn't come out yet.	음식을 주문했는데 아직 안 나왔어요.
+17900	Shall I take your order?	주문 도와드릴까요?
+17901	I drink a cup of coffee every morning.	아침마다 커피를 한 잔 마셔요.
+17902	A glass of water, please.	물 한 잔 주세요.
+17903	one glass	한 잔
+17904	These sneakers are a little big for me.	이 운동화는 저한테 좀 커요.
+17905	Seoul is a really big city.	서울은 정말 큰 도시예요.
+17906	city	도시
+17907	It's hot, so shall we drink something cold?	더우니까 시원한 거 마실까요?
+17908	I lost my student card.	학생 카드를 잃어버렸어요.
+17909	would you (polite)	-시겠어요?
+17910	One iced americano, please.	아이스 아메리카노 한 잔 주세요.
+17911	to do for you	-아 드리다
+17912	A large one, please. I'll drink it here.	큰 걸로 주세요. 여기서 마실게요.
+17913	That's 4,500 won. Please insert your card here.	사천오백 원입니다. 카드 여기 꽂아 주세요.
+17914	OK. I just come when the buzzer rings, right?	네. 진동벨 울리면 오면 되지요?
+17915	just need to	-면 되다
+17916	'켜지다' = to turn on. 안 켜져요 = it won't turn on.	'켜지다'는 저절로 켜지는 거예요: 안 켜져요 = it won't turn on.
+17917	'비를 맞다' = to get caught in the rain.	'비를 맞다'는 비에 젖는 거예요.
+17918	My cell phone battery is dead.	휴대폰 배터리가 다 됐어요.
+17919	Don't look at your cell phone during class.	수업 시간에는 휴대폰을 보지 마세요.
+17920	class time	수업 시간
+17921	don't	-지 마세요
+17922	The computer screen is too small.	컴퓨터 화면이 너무 작아요.
+17923	The photo appears on the screen.	화면에 사진이 나와요.
+17924	It suddenly rained, so my clothes got all wet.	갑자기 비가 와서 옷이 다 젖었어요.
+17925	My stomach suddenly hurt during class.	수업 중에 갑자기 배가 아팠어요.
+17926	My bicycle broke, so I had it repaired.	자전거가 고장 나서 수리했어요.
+17927	How much is it to repair the laptop?	노트북을 수리하는 데 얼마예요?
+17928	I have a lot of worries because of the exam.	시험 때문에 걱정이 많아요.
+17929	Don't worry. Everything will be fine.	걱정하지 마세요. 다 잘될 거예요.
+17930	My phone screen suddenly won't turn on.	휴대폰 화면이 갑자기 안 켜져요.
+17931	Have you dropped it or gotten it wet?	떨어뜨리거나 물에 빠뜨린 적 있으세요?
+17932	to drop into	빠뜨리다
+17933	to have ever	-(으)ㄴ 적 있다
+17934	It got a bit of rain yesterday.	어제 비를 좀 맞았어요.
+17935	to get hit (by rain)	맞다
+17936	It takes about three days to repair.	수리하는 데 사흘쯤 걸려요.
+17937	The photos won't be deleted, right? That's my biggest worry.	사진은 지워지지 않지요? 그게 제일 걱정이에요.
+17938	to be deleted	지워지다
+17939	'-다면서요?' is used to check something you heard.	'-다면서요?'는 들은 말을 확인할 때 써요.
+17940	In Korea, after moving, people invite friends to a '집들이'. Common gifts are toilet paper or detergent.	한국에서는 이사한 뒤 친구를 불러 '집들이'를 해요. 휴지나 세제를 선물해요.
+17941	I'm moving into the dorm next month.	다음 달에 기숙사로 이사해요.
+17942	The house I moved into is very spacious.	이사한 집이 아주 넓어요.
+17943	to be spacious	넓다
+17944	There are many good restaurants near the school.	학교 근처에 맛있는 식당이 많아요.
+17945	Is there a bank near here?	이 근처에 은행이 있어요?
+17946	I packed my things in the suitcase.	여행 가방에 짐을 쌌어요.
+17947	suitcase	여행 가방
+17948	things, luggage	짐
+17949	I had a lot of luggage, so I took a taxi.	짐이 많아서 택시를 탔어요.
+17950	I didn't have enough time, so I couldn't solve all the exam questions.	시간이 부족해서 시험 문제를 다 못 풀었어요.
+17951	I'm not getting enough sleep these days.	요즘 잠이 부족해요.
+17952	I went to Aung's housewarming party on Saturday.	토요일에 아웅 씨 집들이에 갔어요.
+17953	I bought toilet paper as a housewarming gift.	집들이 선물로 휴지를 샀어요.
+17954	gift	선물
+17955	toilet paper	휴지
+17956	Minsu, I heard you're moving next week?	민수 씨, 다음 주에 이사한다면서요?
+17957	I heard that	-다면서요?
+17958	Yes, I'm moving to a one-room near school.	네, 학교 근처 원룸으로 가요.
+17959	Do you have a lot of things? Shall I help?	짐이 많아요? 도와줄까요?
+17960	Thanks. I have a lot of books, so I don't have enough boxes.	고마워요. 책이 많아서 상자가 부족해요.
+17961	We have some empty boxes at home. I'll bring them to you.	우리 집에 빈 상자가 몇 개 있어요. 가져다줄게요.
+17962	to bring (for someone)	가져다주다
+17963	When the move is over, please come to my housewarming party.	이사 끝나면 집들이에 꼭 오세요.
+17964	to be over	끝나다
+17965	Things you hear in Korean class and at school. Listen carefully to the professor and the announcements. Order: ❶ Listen to the whole text → ❷ Listen line by line → ❸ Words → ❹ Quiz.	한국어 교실과 학교에서 듣는 말이에요. 교수님 말과 안내를 잘 들어 보세요. 듣는 순서: ❶ 본문 전체 듣기 → ❷ 한 줄씩 다시 듣기 → ❸ 
+17966	'-지 마세요' = Don't...	'-지 마세요'는 하지 말라는 말이에요.
+17967	'-부터 -까지' = from... to...	'-부터 -까지'는 시작과 끝을 말해요.
+17968	Everyone, please listen carefully.	여러분, 잘 들으세요.
+17969	Everyone, see you again tomorrow.	여러분, 내일 또 만나요.
+17970	I have three classes today.	오늘은 수업이 세 개 있어요.
+17971	Let's eat together after class ends.	수업이 끝나고 같이 밥 먹어요.
+17972	I overslept, so I was late.	늦잠을 자서 지각했어요.
+17973	to oversleep	늦잠을 자다
+17974	The road is jammed, so I think I'll be late again today.	길이 막혀서 오늘도 지각할 것 같아요.
+17975	traffic is jammed	길이 막히다
+17976	I think	-(으)ㄹ 것 같다
+17977	There was a word I didn't know, so I asked the professor.	모르는 단어가 있어서 교수님께 질문했어요.
+17978	Those who want to ask a question, raise your hand.	질문하고 싶은 사람은 손을 드세요.
+17979	to raise a hand	손을 들다
+17980	I introduced myself in Korean in the first class.	첫 수업에서 한국어로 자기소개를 했어요.
+17981	Please give a short self-introduction.	자기소개를 짧게 해 주세요.
+17982	Hello, everyone. I'm Lee Jieun, your Korean professor.	여러분, 안녕하세요? 저는 한국어 교수님 이지은이에요.
+17983	Classes start at 9 a.m. from Monday to Friday.	수업은 월요일부터 금요일까지 아침 아홉 시에 시작해요.
+17984	Please don't be late.	지각하지 마세요.
+17985	If there is anything you don't know, ask any time.	모르는 것이 있으면 언제든지 질문하세요.
+17986	There is a little homework every day.	숙제는 매일 조금씩 있어요.
+17987	Now, shall we introduce ourselves one by one?	자, 이제 한 사람씩 자기소개를 해 볼까요?
+17988	one by one	한 사람씩
+17989	Words you often hear in class: 펴세요, 들으세요, 따라 하세요, 쓰세요.	교실에서 자주 듣는 말: 펴세요, 들으세요, 따라 하세요, 쓰세요.
+17990	'듣다' changes to '들으세요'.	'듣다'는 '들으세요'로 바뀌어요.
+17991	This book has 300 pages.	이 책은 삼백 쪽이에요.
+17992	The homework is on page 15.	숙제는 십오 쪽에 있어요.
+17993	Open your textbooks and let's read together.	교과서를 펴고 같이 읽어요.
+17994	It rained, so I opened my umbrella.	비가 와서 우산을 폈어요.
+17995	to open (spread)	펴다
+17996	Listen to the song and try to sing along.	노래를 듣고 따라 해 보세요.
+17997	I study Korean by repeating drama lines.	저는 드라마 대사를 따라 하면서 한국어를 공부해요.
+17998	lines	대사
+17999	I practice Korean pronunciation every day.	매일 한국어 발음을 연습해요.

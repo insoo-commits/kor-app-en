@@ -1,0 +1,1000 @@
+7000	Sam goes to school.	샘 씨는 학교에 가요.
+7001	I study Korean.	저는 한국어를 공부해요.
+7002	Yesterday I bought fruit at the market.	저는 어제 시장에서 과일을 샀어요.
+7003	at, in (place of action), from	-에서
+7004	I have a big bag.	큰 가방이 있어요.
+7005	I don't drink coffee.	저는 커피를 안 마셔요.
+7006	Sam, what are you doing now?	샘 씨, 지금 뭐 해요?
+7007	I'm studying Korean.	한국어를 공부해요.
+7008	where (place of action)	어디에서
+7009	I study in the dormitory.	기숙사에서 공부해요.
+7010	In Korean, raising your voice at the end makes a question. You do not need to add "do" or change the word order as in English.	In Korean, a sentence becomes a question when you raise your voice at the end. Y
+7011	Raise your voice at the end to make a question; question words come before the verb.	끝을 올리면 질문이 되고, 묻는 말은 동사 앞에 옵니다.
+7012	"-아요/어요" keeps the same form; you just raise your voice at the end. "-습니다" changes to "-습니까?". Question words (뭐 what, 어디 where, 언제 when, 누구 who, 왜 why, 어떻게 how, 얼마 how much, 몇 how many) go in the place of the thing you want to ask about.	"-아요/어요"는 모양이 같고 끝만 올립니다. "-습니다"는 "-습니까?"로 바뀝니다. 묻는 말(뭐, 어디, 언제, 누구, 왜, 어떻게, 얼마,
+7013	In English, the question word usually comes at the start (Where are you going?), but in Korean it comes before the verb (어디에 가요?).	In English, the question word usually comes first (Where are you going?), but in
+7014	Answers start with "네" (yes) or "아니요" (no).	Answers start with "네" (yes) or "아니요" (no).
+7015	If someone asks with "not", like "안 가요?" (Aren't you going?), answer "네, 안 가요" if you are not going, and "아니요, 가요" if you are going.	"안 가요?"처럼 아니라는 말로 물으면, 안 갈 때 "네, 안 가요", 갈 때 "아니요, 가요"라고 대답합니다.
+7016	Have you eaten?	밥 먹었어요?
+7017	What is this in Korean?	이것은 한국어로 뭐예요?
+7018	in Korean	한국어로
+7019	How do I do it?	어떻게 해요?
+7020	Why aren't you going?	왜 안 가요?
+7021	how many	몇
+7022	person (counting word for people)	명
+7023	I'm going to the restaurant. Minha, have you eaten?	식당에 가요. 민하 씨는 밥 먹었어요?
+7024	No, I haven't eaten yet.	아니요, 아직 안 먹었어요.
+7025	Then let's go together.	그럼 같이 가요.
+7026	go.	
+7027	"은/는" shows what you are talking about. English has no word like this. It feels like "as for …".	
+7028	Add "은/는" after the topic you want to talk about. With a final consonant use "은"; without one use "는".	"은/는"은 말하려는 주제 뒤에 붙입니다. 받침이 있으면 "은", 없으면 "는"입니다.
+7029	After a noun with a final consonant, add "은". After a noun without one, add "는".	받침이 있는 명사 뒤에는 "은", 받침이 없는 명사 뒤에는 "는"을 붙입니다.
+7030	It is also used to compare two things: "한국은 추워요. 싱가포르는 더워요." (Korea is cold. Singapore is hot.)	둘을 견줄 때도 씁니다. "한국은 추워요. 싱가포르는 더워요."
+7031	When you introduce yourself, start with "저는". From the next sentence, you can drop "저는".	자기를 소개할 때 처음에는 "저는"으로 시작합니다. 그다음 문장부터는 "저는"을 빼도 됩니다.
+7032	You will learn the difference between "은/는" and "이/가" separately in K7.	"은/는"과 "이/가"의 차이는 K7에서 따로 배웁니다.
+7033	I am a university student.	저는 대학생이에요.
+7034	This is my bag.	이것은 제 가방이에요.
+7035	Today is Sunday.	오늘은 일요일이에요.
+7036	I drink coffee. My younger brother/sister drinks tea.	저는 커피를 마셔요. 동생은 차를 마셔요.
+7037	I (as for me)	저는
+7038	I	
+7039	this (as for this)	이것은
+7040	Sam (as for Sam)	샘 씨는
+7041	Sam	샘 씨
+7042	today (as for today)	오늘은
+7043	Korea (as for Korea)	한국은
+7044	Sam, what do you study?	샘 씨는 무슨 공부를 해요?
+7045	I study hotel management. And you, Minha?	저는 호텔경영학을 공부해요. 민하 씨는요?
+7046	hotel management	호텔경영학
+7047	I study business administration.	저는 경영학을 공부해요.
+7048	business administration	경영학
+7049	And you, Minha?	
+7050	"이/가" marks the subject of the sentence (who, what). English has no word like this.	
+7051	Add "이/가" after the subject. With a final consonant use "이"; without one use "가".	"이/가"는 주어 뒤에 붙입니다. 받침이 있으면 "이", 없으면 "가"입니다.
+7052	After a noun with a final consonant, add "이". After a noun without one, add "가". "저, 나, 누구" become "제가, 내가, 누가".	받침이 있는 명사 뒤에는 "이", 받침이 없는 명사 뒤에는 "가"를 붙입니다. "저, 나, 누구"는 "제가, 내가, 누가"가 됩니다.
+7053	Before "있다, 없다, 좋다, 싫다, 아프다, 필요하다, 되다, 아니다" use "이/가": "돈이 필요해요." (I need money.)	"있다, 없다, 좋다, 싫다, 아프다, 필요하다, 되다, 아니다" 앞에는 "이/가"를 씁니다. "돈이 필요해요."
+7054	When someone asks "누가?" (who?), answer with "이/가": "제가 했어요". Don't say "저는 했어요".	"누가?" 하고 물으면 "이/가"로 대답합니다. "제가 했어요." "저는 했어요"라고 하지 않습니다.
+7055	In speaking, it is often dropped: "비 와요."	말할 때는 자주 뺍니다. "비 와요."
+7056	good, nice	좋다
+7057	It's raining.	비가 와요.
+7058	to fall (rain)	오다
+7059	to hurt, sick	아프다
+7060	Who did it? I did.	누가 했어요? 제가 했어요.
+7061	who (the one who…)	누가
+7062	the weather (subject)	날씨가
+7063	rain (subject)	비가
+7064	time (subject)	시간이
+7065	I (the one who…)	제가
+7066	Who did this assignment?	이 과제 누가 했어요?
+7067	I did it.	제가 했습니다.
+7068	Well done. Which part was difficult?	잘했어요. 어디가 어려웠어요?
+7069	to do well, to be good at	잘하다
+7070	which part, where	어디가
+7071	This part was difficult.	이 부분이 어려웠습니다.
+7072	part	부분
+7073	"을/를" marks the thing that receives the action (the object). English has no word like this.	
+7074	Add "을/를" after the object of the action. With a final consonant use "을"; without one use "를".	"을/를"은 동작을 받는 말 뒤에 붙입니다. 받침이 있으면 "을", 없으면 "를"입니다.
+7075	After a noun with a final consonant, add "을". After a noun without one, add "를".	받침이 있는 명사 뒤에는 "을", 받침이 없는 명사 뒤에는 "를"을 붙입니다.
+7076	English "eat rice" is "밥을 먹어요" in Korean. The object comes before the verb.	English "eat rice" is "밥을 먹어요" in Korean. The object comes before the verb.
+7077	"무엇을" is shortened to "뭘", and "이것을" to "이걸".	"무엇을"은 줄여서 "뭘", "이것을"은 "이걸"이라고 합니다.
+7078	"좋아하다" (to like) takes "을/를", and "좋다" (to be good) takes "이/가": "커피를 좋아해요." "커피가 좋아요."	"좋아하다"는 "을/를", "좋다"는 "이/가"를 씁니다. "커피를 좋아해요." "커피가 좋아요."
+7079	I don't eat breakfast.	저는 아침을 안 먹어요.
+7080	morning, breakfast	아침
+7081	I watch a movie on the weekend.	주말에 영화를 봐요.
+7082	to look for, to find	찾다
+7083	Please move this box.	이 상자를 옮기세요.
+7084	(I) eat a meal	밥을 먹어요
+7085	(I) drink water	물을 마셔요
+7086	(I) drink coffee	커피를 마셔요
+7087	(I) study Korean	한국어를 공부해요
+7088	(I) meet a friend	친구를 만나요
+7089	Sam, what will you eat?	샘 씨, 뭘 먹을래요?
+7090	I'll have bibimbap.	저는 비빔밥을 먹을래요.
+7091	bibimbap (rice mixed with vegetables)	비빔밥
+7092	I'll have naengmyeon.	저는 냉면을 먹을게요.
+7093	"도" means "also, too".	
+7094	"도" is added after a noun and adds the meaning "also, too".	"도" is added after a noun and adds the meaning "also, too".
+7095	Add it after a noun. It goes in the place of "은/는, 이/가, 을/를". After "에, 에서" just add it (에도, 에서도).	명사 뒤에 붙입니다. "은/는, 이/가, 을/를" 자리에 대신 들어갑니다. "에, 에서" 뒤에는 그대로 붙입니다(에도, 에서도).
+7096	In English, "too" comes at the end of the sentence, but "도" comes right after the noun: "저도 가요" = I'm going too.	In English, "too" comes at the end of the sentence, but "도" comes right after th
+7097	Don't say "저는도" or "저를도". Say "저도".	"저는도", "저를도"라고 하지 않습니다. "저도"입니다.
+7098	"저도요" is a short answer: "Me too".	"저도요" is a short answer meaning "Me too".
+7099	I'm going too.	저도 가요.
+7100	I'm Pakistani too.	저도 파키스탄 사람이에요.
+7101	I eat kimchi too.	김치도 먹어요.
+7102	Water too, please.	물도 주세요.
+7103	I also, me too	저도
+7104	this too	이것도
+7105	kimchi too	김치도
+7106	at home too	집에도
+7107	at home	집에
+7108	in Korea too	한국에서도
+7109	in Korea	한국에서
+7110	I'm going to have coffee.	저는 커피를 마실 거예요.
+7111	Me too. Shall we have some bread too?	저도요. 빵도 먹을까요?
+7112	Sounds good. Let's order bread too.	좋아요. 빵도 시켜요.
+7113	I go	
+7114	I go too	
+7115	both A and B	
+7116	I'm going too	
+7117	Me too	
+7118	"만" means "only, just". It means only that one thing, nothing else.	
+7119	"만" is added after a noun and adds the meaning "only that".	"만"은 명사 뒤에 붙어 "그것뿐"이라는 뜻을 더합니다.
+7120	Add it after a noun. The final consonant does not matter.	명사 뒤에 붙입니다. 받침과 관계없습니다.
+7121	In English, "only" comes before the noun, but "만" comes after it: "only water" = "물만".	In English, "only" comes before the noun, but "만" comes after the noun. "only wa
+7122	"잠깐만요" and "잠시만요" mean "Just a moment" and are used very often.	"잠깐만요" and "잠시만요" mean "Just a moment" and are used very often.
+7123	"밖에 + a negative word" has the same meaning: "물밖에 없어요" = There is only water.	"밖에 + a negative word" has the same meaning. "물밖에 없어요" = There is only water.
+7124	Just water, please.	물만 주세요.
+7125	Only I didn't know.	저만 몰랐어요.
+7126	Please wait just a moment.	조금만 기다려 주세요.
+7127	I only rest on weekends.	주말에만 쉬어요.
+7128	only water	물만
+7129	only me	저만
+7130	only one	하나만
+7131	only today	오늘만
+7132	What can I get you?	뭐 드릴까요?
+7133	Won't you have a meal?	식사는 안 하세요?
+7134	Yes, we'll order in a little while.	네, 조금만 있다가 주문할게요.
+7135	Just water, please	
+7136	Just a moment	
+7137	"의" means "'s" or "of". The owner comes first, like English "'s" (my friend's bag), not like "of" (the bag of my friend).	"의" means "'s" or "of". The order is like English "'s" (owner first), not like "
+7138	"Owner + 의 + thing". 저의 becomes "제", and 나의 becomes "내".	"가진 사람 + 의 + 물건"입니다. 저의는 "제", 나의는 "내"입니다.
+7139	The order is "owner + 의 + thing". "저의, 나의, 너의" are shortened to "제, 내, 네".	"가진 사람 + 의 + 물건" 순서입니다. "저의, 나의, 너의"는 "제, 내, 네"로 줄입니다.
+7140	The particle "의" can also be pronounced [에]: 친구의 [친구에].	조사 "의"는 [에]로 소리 내도 됩니다. 친구의 [친구에].
+7141	In speaking, "의" is often dropped: "친구 가방", "한국 음식".	말할 때는 "의"를 자주 뺍니다. "친구 가방", "한국 음식".
+7142	When Koreans talk about their family, home, school or country, they use "우리" (our) more than "제" (my): "우리 집", "우리 학교".	한국 사람은 가족, 집, 학교, 나라를 말할 때 "제"보다 "우리"를 씁니다. "우리 집", "우리 학교".
+7143	This is my friend's bag.	이것은 친구의 가방이에요.
+7144	's, of	-의
+7145	Whose is this?	이거 누구 거예요?
+7146	My mother is in Myanmar.	우리 어머니는 미얀마에 계세요.
+7147	to be (somewhere) (polite)	계시다
+7148	a friend's bag	친구의 가방
+7149	my room	내 방
+7150	I, me (casual)	나
+7151	my (casual)	내
+7152	I (casual)	나
+7153	our school	우리 학교
+7154	the professor's book	교수님의 책
+7155	Whose towel is this?	이 수건 누구 거예요?
+7156	They're mine. Thank you.	제 거예요. 감사합니다.
+7157	Then what about this cup?	그럼 이 컵은요?
+7158	That's Aisha's.	그건 아이샤 씨 거예요.
+7159	It's mine	
+7160	Add "에" after a time word. It is like "at, on, in" in English.	
+7161	Add "에" after time words. Don't add it to 오늘, 내일, 어제.	때를 나타내는 말 뒤에 "에"를 붙입니다. 오늘, 내일, 어제에는 붙이지 않습니다.
+7162	Add it after times, days of the week, dates, months and years. The final consonant does not matter.	시간, 요일, 날짜, 달, 해 뒤에 붙입니다. 받침과 관계없습니다.
+7163	Don't add "에" after "오늘, 내일, 어제, 지금, 언제, 매일": "내일 만나요." (like English "See you tomorrow", not "on tomorrow").	"오늘, 내일, 어제, 지금, 언제, 매일" 뒤에는 "에"를 붙이지 않습니다. "내일 만나요."
+7164	If there are several time words, add it only to the last one: "토요일 오후 세 시에".	때를 나타내는 말이 여럿이면 마지막에만 붙입니다. "토요일 오후 세 시에".
+7165	English often puts the time at the end of the sentence, but Korean puts it near the front.	영어는 때를 문장 끝에 말할 때가 많지만 한국어는 앞쪽에 말합니다.
+7166	I get up at 7 o'clock.	일곱 시에 일어나요.
+7167	I meet a friend on Saturday.	토요일에 친구를 만나요.
+7168	What are you doing in the evening?	저녁에 뭐 해요?
+7169	evening	저녁
+7170	I'm going to Korea next year.	내년에 한국에 가요.
+7171	at 7 o'clock	일곱 시에
+7172	7 o'clock	일곱 시
+7173	on Monday	월요일에
+7174	in the morning	아침에
+7175	on the weekend	주말에
+7176	next year (time)	내년에
+7177	What time does your class start?	몇 시에 수업을 시작해요?
+7178	I start at 9.	아홉 시에 시작해요.
+7179	Then do you have time on the weekend?	그럼 주말에 시간 있어요?
+7180	I'm free on Sunday afternoon.	일요일 오후에 있어요.
+7181	in the evening	
+7182	on Saturday	
+7183	Add "에" after the place where a person or thing is, and after the place you go to or come to.	
+7184	Add "에" after the place where something is and the place you go to.	있는 곳과 가는 곳 뒤에 "에"를 붙입니다.
+7185	Use "place + 에 + 있다/없다" and "place + 에 + 가다/오다/다니다".	"곳 + 에 + 있다/없다", "곳 + 에 + 가다/오다/다니다"로 씁니다.
+7186	In English, "to" comes before the place (go to the market), but in Korean "에" comes after it: "시장에 가요".	In English you put "to" before the place, as in "go to the market", but in Korea
+7187	Position words (위 on/above, 아래 under, 앞 in front of, 뒤 behind, 옆 next to, 안 in, 밖 outside) come after the noun: "on the desk" = "책상 위".	Position words (위, 아래, 앞, 뒤, 옆, 안, 밖) come after the noun. "on the desk" = "책상 위
+7188	"여기에, 거기에, 저기에, 어디에" can also be said without "에": "여기, 거기, 저기, 어디".	"여기에, 거기에, 저기에, 어디에"는 "에"를 빼고 "여기, 거기, 저기, 어디"라고도 합니다.
+7189	I'm at home now.	지금 집에 있어요.
+7190	My passport is in the bag.	가방 안에 여권이 있어요.
+7191	(I) go to school	학교에 가요
+7192	(I) came to Korea	한국에 왔어요
+7193	It's on the desk	책상 위에 있어요
+7194	on the desk, top of the desk	책상 위
+7195	Please put it here	여기에 놓으세요
+7196	Sam, where are you now?	샘 씨, 지금 어디에 있어요?
+7197	I'm in the library.	도서관에 있어요.
+7198	Please come to the department office.	학과 사무실에 좀 오세요.
+7199	to go to…	
+7200	to come to…	
+7201	Where is it? / Where are you?	
+7202	Add "에서" after the place where you do something. It also shows the place you come from (from).	
+7203	For where something is, use "에"; for where you do something, use "에서".	있는 곳은 "에", 무엇을 하는 곳은 "에서"입니다.
+7204	Use "place + 에서 + action (먹다, 공부하다, 일하다, 사다, 만나다)".	"곳 + 에서 + 하는 일(먹다, 공부하다, 일하다, 사다, 만나다)"로 씁니다.
+7205	English "at/in" becomes two forms in Korean. For where you are, use "에" (집에 있어요); for where you do something, use "에서" (집에서 쉬어요).	English "at/in" becomes two words in Korean. For where something is, use "에" (집에
+7206	"살다" (to live) can take both "에" and "에서": "전주에 살아요", "전주에서 살아요".	"살다"는 "에"와 "에서"를 모두 씁니다. "전주에 살아요", "전주에서 살아요".
+7207	In speaking, they are shortened to "여기서, 거기서, 어디서".	말할 때는 "여기서, 거기서, 어디서"로 줄입니다.
+7208	I work part-time at a cafe.	저는 카페에서 아르바이트해요.
+7209	I came from Uzbekistan.	저는 우즈베키스탄에서 왔어요.
+7210	You must not smoke here.	여기에서 담배를 피우면 안 돼요.
+7211	(I) eat at a restaurant	식당에서 먹어요
+7212	(I) study at the library	도서관에서 공부해요
+7213	(I) buy it at the market	시장에서 사요
+7214	(I) came from Uzbekistan	우즈베키스탄에서 왔어요
+7215	Sam, where are you from?	샘 씨는 어디에서 왔어요?
+7216	Where do you usually study?	보통 어디에서 공부해요?
+7217	I study at the library in the Star Center.	스타센터에 있는 도서관에서 공부해요.
+7218	Star Center	스타센터
+7219	am at home	
+7220	rest at home	
+7221	to come from…	
+7222	"(으)로" shows direction (toward), and way or tool (by, with).	
+7223	"(으)로" shows direction, way and tool.	"(으)로"는 쪽과 방법, 도구를 나타냅니다.
+7224	After a noun with a final consonant, add "으로". After a noun with no final consonant or with a ㄹ final consonant, add "로".	받침이 있는 명사 뒤에는 "으로", 받침이 없거나 ㄹ 받침인 명사 뒤에는 "로"를 붙입니다.
+7225	"에 가요" is the place you arrive at; "(으)로 가요" is the direction you go in: "2층으로 올라가세요." (Go up to the 2nd floor.)	"에 가요"는 닿는 곳, "(으)로 가요"는 가는 쪽입니다. "2층으로 올라가세요."
+7226	Changing to something also uses "(으)로": "큰 걸로 바꿔 주세요." (Please change it to a bigger one.)	바꾸는 것도 "(으)로"입니다. "큰 걸로 바꿔 주세요."
+7227	When you choose something, you say "이걸로 주세요" (I'll take this one).	When you choose something, you say "이걸로 주세요" (I'll take this one).
+7228	the right side	오른쪽
+7229	I go to school by bus.	학교에 버스로 가요.
+7230	I eat with chopsticks.	젓가락으로 먹어요.
+7231	to the right	오른쪽으로
+7232	by bus	버스로
+7233	by subway	지하철로
+7234	with your hand, by hand	손으로
+7235	Excuse me. Where is the bank?	실례합니다. 은행이 어디예요?
+7236	to excuse oneself (excuse me)	실례하다
+7237	Turn left at that intersection.	저 사거리에서 왼쪽으로 가세요.
+7238	intersection, crossroads	사거리
+7239	the left side	왼쪽
+7240	Can I walk there?	걸어서 갈 수 있어요?
+7241	It's a bit far. Take the bus.	좀 멀어요. 버스로 가세요.
+7242	to the left	
+7243	It shows the receiver. It is like "to" in English.	
+7244	Add "한테/에게" after the receiver, and "께" after a respected person.	받는 사람 뒤에 "한테/에게", 높이는 사람 뒤에 "께"를 붙입니다.
+7245	Add it after a person or an animal. In speaking use "한테", in writing use "에게", and for a respected person use "께".	사람이나 동물 뒤에 붙입니다. 말할 때는 "한테", 글에서는 "에게", 높이는 사람에게는 "께"를 씁니다.
+7246	If the receiver is a place, school or organization, use "에": "학과 사무실에 전화했어요." (I called the department office.)	받는 쪽이 곳이나 학교, 기관이면 "에"를 씁니다. "학과 사무실에 전화했어요."
+7247	The giver (from) is "한테서, 에게서": "친구한테서 들었어요." In speaking, just "한테" is also fine.	The giver (from) is "한테서, 에게서": "친구한테서 들었어요." (I heard it from a friend.) In spe
+7248	If you use "께", the verb must also be polite. Not "주다" but "드리다": "교수님께 드렸어요."	"께"를 쓰면 동사도 높입니다. "주다"가 아니라 "드리다"입니다. "교수님께 드렸어요."
+7249	I call my friend.	친구한테 전화해요.
+7250	I sent money to my mother.	어머니께 돈을 보냈어요.
+7251	Please give it to me.	저한테 주세요.
+7252	Ask the professor.	교수님께 물어보세요.
+7253	to a friend	친구한테
+7254	to my younger brother/sister	동생에게
+7255	to the professor	교수님께
+7256	to me	저한테
+7257	to whom	누구한테
+7258	Please give these documents to the department head.	이 서류를 학과장님께 드리세요.
+7259	document, papers	서류
+7260	OK. Shall I give some to Aisha too?	네. 아이샤 씨한테도 줄까요?
+7261	No, I'll give them to Aisha myself.	아니요, 아이샤 씨한테는 제가 줄게요.
+7262	It shows the start point and the end point. It is like "from … to/until" in English.	
+7263	For time use "부터 ~ 까지"; for places use "에서 ~ 까지".	때는 "부터 ~ 까지", 곳은 "에서 ~ 까지"입니다.
+7264	In English, "from, until" come before the noun, but in Korean they come after it: "from 9 o'clock" = "아홉 시부터".	In English, "from, until" come before the noun, but in Korean they come after it
+7265	"까지" is often used for deadlines: "금요일까지 내세요." (Hand it in by Friday.)	"까지"는 마감을 말할 때 많이 씁니다. "금요일까지 내세요."
+7266	For turns, you say "저부터 할게요" (I'll go first).	For turns, you say "저부터 할게요" (I'll go first).
+7267	I have classes from 9 to 6.	아홉 시부터 여섯 시까지 수업이 있어요.
+7268	It takes 10 minutes from the dorm to school.	기숙사에서 학교까지 십 분 걸려요.
+7269	Please do it by tomorrow.	내일까지 해 주세요.
+7270	Since when have you learned Korean?	언제부터 한국어를 배웠어요?
+7271	from 9 o'clock	아홉 시부터
+7272	9 o'clock	아홉 시
+7273	until 6 o'clock	여섯 시까지
+7274	6 o'clock	여섯 시
+7275	from Monday to Friday	월요일부터 금요일까지
+7276	from home to school	집에서 학교까지
+7277	from here to there	여기에서 저기까지
+7278	there (over there)	저기
+7279	What time does lunch break start?	점심시간은 몇 시부터예요?
+7280	lunch break	점심시간
+7281	From 12 to 1.	열두 시부터 한 시까지예요.
+7282	Is the student cafeteria far from here?	학생 식당은 여기에서 멀어요?
+7283	student cafeteria	학생 식당
+7284	No, it takes 2 minutes from here to the student cafeteria.	아니요, 여기에서 학생 식당까지 이 분 걸려요.
+7285	from	-에서
+7286	until tomorrow, by tomorrow	
+7287	All three mean "and, with".	
+7288	"하고, 와/과, (이)랑" all mean "and, with".	"하고, 와/과, (이)랑" all mean "and, with".
+7289	"하고" is added with or without a final consonant. "와/과": "와" without a final consonant, "과" with one. "(이)랑": "이랑" with a final consonant, "랑" without one.	"하고"는 받침과 관계없이 붙입니다. "와/과"는 받침이 없으면 "와", 있으면 "과"입니다. "(이)랑"은 받침이 있으면 "이랑", 없으면 "
+7290	In speaking use "하고, (이)랑"; in writing and presentations use "와/과".	말할 때는 "하고, (이)랑", 글과 발표에서는 "와/과"를 씁니다.
+7291	These words connect a noun with a noun. To connect sentences, use "-고" or "그리고".	이 말들은 명사와 명사를 잇습니다. 문장과 문장은 "-고"나 "그리고"로 잇습니다.
+7292	When it means "with (together)", people often add "같이" or "함께": "친구하고 같이".	When it means "with (together)", people often add "같이" or "함께": "친구하고 같이".
+7293	I eat rice and kimchi.	밥하고 김치를 먹어요.
+7294	I go with my friend.	친구하고 같이 가요.
+7295	Get your notebook and pen ready.	공책과 펜을 준비하세요.
+7296	notebook	공책
+7297	to prepare, to get ready	준비하다
+7298	Who do you live with?	누구랑 살아요?
+7299	rice and kimchi	밥하고 김치
+7300	kimchi and rice	김치와 밥
+7301	with a friend	친구랑
+7302	with my younger brother/sister	동생이랑
+7303	What did you do on the weekend?	주말에 뭐 했어요?
+7304	I went to the market with Aisha.	아이샤 씨하고 시장에 갔어요.
+7305	What did you buy?	뭘 샀어요?
+7306	I bought fruit and meat.	과일이랑 고기를 샀어요.
+7307	Used to compare two things. It is like "than" in English.	
+7308	"A가 B보다 ~" means "A is more … than B".	"A가 B보다 ~" means "A is more ~ than B".
+7309	"A가 B보다 (더) ~" means "A is more … than B". Add "보다" after the thing you compare with.	"A가 B보다 (더) ~" means "A is more ~ than B". Add "보다" after the thing you compare 
+7310	In English, "than" comes before the thing you compare with (colder than Bangladesh), but in Korean "보다" comes after it (방글라데시보다 추워요).	In English, "than" comes before the thing you compare with, as in "colder than B
+7311	You can use it with "더" (more) and "덜" (less): "이게 덜 매워요." (This one is less spicy.)	You can use it with "더" (more) and "덜" (less): "이게 덜 매워요."
+7312	For "the most ~", use "제일" or "가장": "제일 싸요." (It's the cheapest.)	가장 ~한 것은 "제일"이나 "가장"으로 말합니다. "제일 싸요."
+7313	Korea is colder than Bangladesh.	한국이 방글라데시보다 추워요.
+7314	Today is hotter than yesterday.	오늘은 어제보다 더워요.
+7315	The subway is faster than the bus.	버스보다 지하철이 더 빨라요.
+7316	Do you have a bigger one than this?	이것보다 큰 거 있어요?
+7317	than Bangladesh	방글라데시보다
+7318	than yesterday	어제보다
+7319	than me	저보다
+7320	than this	이것보다
+7321	How is life in Korea?	한국 생활은 어때요?
+7322	to be how (how is it)	어떻다
+7323	It's much colder than Bangladesh.	방글라데시보다 많이 추워요.
+7324	a lot, much	많이
+7325	What about the food?	음식은요?
+7326	It's less spicy than Bangladeshi food.	방글라데시 음식보다 덜 매워요.
+7327	Korea is colder than Bangladesh	
+7328	It's the cheapest	
+7329	"마다" means "every, each". It means all of them, with none left out.	
+7330	"Noun + 마다" means "every + noun".	"Noun + 마다" means "every + noun".
+7331	In English, "every" comes before the noun, but "마다" comes after it: "every morning" = "아침마다".	In English, "every" comes before the noun, but "마다" comes after it. "every morni
+7332	"매일, 매주, 매달, 매년" mean the same as "날마다, 주마다, 달마다, 해마다".	"매일, 매주, 매달, 매년"은 "날마다, 주마다, 달마다, 해마다"와 같은 뜻입니다.
+7333	I exercise every weekend.	주말마다 운동해요.
+7334	I drink coffee every morning.	아침마다 커피를 마셔요.
+7335	Everyone thinks differently.	사람마다 생각이 달라요.
+7336	thought, idea	생각
+7337	different	다르다
+7338	The bus comes every 10 minutes.	버스는 십 분마다 와요.
+7339	every weekend	주말마다
+7340	every morning	아침마다
+7341	each person	사람마다
+7342	each country	나라마다
+7343	Do you often call home?	고향에 자주 전화해요?
+7344	Yes, I call my mother every Sunday.	네, 일요일마다 어머니께 전화해요.
+7345	Do you send money too?	돈도 보내요?
+7346	Yes, I send it every month.	네, 달마다 보내요.
+7347	this weekend	
+7348	Everyone is different	
+7349	Used when choosing one of two things. It is like "or" in English.	
+7350	"A(이)나 B" means "A or B".	"A(이)나 B" means "A or B".
+7351	After a noun with a final consonant, add "이나". After a noun without one, add "나".	받침이 있는 명사 뒤에는 "이나", 받침이 없는 명사 뒤에는 "나"를 붙입니다.
+7352	Connect nouns with "(이)나" and verbs with "-거나": "쉬거나 운동해요."	명사는 "(이)나", 동사는 "-거나"로 잇습니다. "쉬거나 운동해요."
+7353	After a number, it means "more than expected": "열 명이나 왔어요" = As many as 10 people came.	After a number, it means "more than expected". "열 명이나 왔어요" = As many as 10 peopl
+7354	In a question asking someone to choose one of two, use "아니면": "커피 마실래요, 아니면 차 마실래요?"	묻는 문장에서 둘 가운데 하나를 고르라고 할 때는 "아니면"을 씁니다. "커피 마실래요, 아니면 차 마실래요?"
+7355	I take the bus or the subway.	버스나 지하철을 타요.
+7356	to ride, to take (a bus, boat)	타다
+7357	Let's meet on Saturday or Sunday.	토요일이나 일요일에 만나요.
+7358	Let's have a cup of coffee or something.	커피나 한잔해요.
+7359	to have a drink together	한잔하다
+7360	I waited for three hours!	세 시간이나 기다렸어요.
+7361	the bus or the subway	버스나 지하철
+7362	coffee or tea	커피나 차
+7363	car, tea	차
+7364	rice or bread	밥이나 빵
+7365	Saturday or Sunday	토요일이나 일요일
+7366	What shall we eat this evening?	저녁에 뭐 먹을까요?
+7367	How about samgyeopsal or bulgogi?	삼겹살이나 불고기 어때요?
+7368	Sounds good. Let's eat samgyeopsal.	좋아요. 삼겹살 먹어요.
+7369	or	또는
+7370	"처럼" means "like, as". Use it to say that something is similar to something else.	
+7371	"Noun + 처럼" means "like + noun".	"Noun + 처럼" means "like + noun".
+7372	Add it after a noun. The final consonant does not matter. "같이" is also used with the same meaning.	명사 뒤에 붙입니다. 받침과 관계없습니다. "같이"도 같은 뜻으로 씁니다.
+7373	In English, "like" comes before the noun, but "처럼" comes after it.	In English, "like" comes before the noun, but "처럼" comes after it.
+7374	"처럼" describes verbs and adjectives. To describe a noun, use "같은": "가족 같은 사람". "~ 같아요" means "It's like…".	"처럼" describes verbs and adjectives. To describe a noun, use "같은": "가족 같은 사람" (a
+7375	When teaching cooking or sports, people often say "이렇게, 저처럼 하세요" (Do it like this, like me).	요리나 운동을 가르칠 때 "이렇게, 저처럼 하세요"라고 자주 말합니다.
+7376	(He/She) speaks like a Korean.	한국 사람처럼 말해요.
+7377	like	-처럼
+7378	We get along like family.	우리는 가족처럼 지내요.
+7379	to live, to get along	지내다
+7380	Please make it like this one.	이것처럼 만들어 주세요.
+7381	Today is as hot as summer.	오늘은 여름처럼 더워요.
+7382	like a Korean	한국 사람처럼
+7383	like family	가족처럼
+7384	like this (one)	이것처럼
+7385	like me	저처럼
+7386	Sam, try making coffee like me.	샘 씨, 저처럼 커피를 만들어 보세요.
+7387	to try (-아/어 보다)	보다
+7388	Like this?	이렇게요?
+7389	to be like this	이렇다
+7390	Yes, you're good at it. You do it like someone who has worked here a long time.	네, 잘하네요. 오래 일한 사람처럼 해요.
+7391	Do it like me	
+7392	English does not have this difference. Use "은/는" when you talk about something already known, and "이/가" when you give new information or answer "who? what?".	영어에는 없는 구별입니다. "은/는"은 이미 아는 것에 대해 말할 때, "이/가"는 새로 알리거나 "누가, 무엇이"에 답할 때 씁니다.
+7393	"은/는" is for the topic and for comparing. "이/가" is for new information and the answer to "who?".	"은/는"은 주제와 견주기, "이/가"는 새로 알리는 것과 "누가"의 대답입니다.
+7394	Question words "누가, 무엇이, 어디가" and their answers use "이/가": "누가 했어요?" "제가 했어요."	물음말 "누가, 무엇이, 어디가"와 그 대답에는 "이/가"를 씁니다. "누가 했어요?" "제가 했어요."
+7395	The first time you mention something, use "이/가". After that, use "은/는": "저기 사람이 있어요. 그 사람은 제 룸메이트예요."	처음 말할 때는 "이/가", 그다음부터는 "은/는"입니다. "저기 사람이 있어요. 그 사람은 제 룸메이트예요."
+7396	topic marker	-는
+7397	Today, I'm busy.	오늘은 바빠요.
+7398	Class starts at nine.	수업은 아홉 시에 시작해요.
+7399	subject marker	-이
+7400	to come, to fall (rain)	오다
+7401	The dormitory boiler is broken.	기숙사 보일러가 고장 났어요.
+7402	boiler (heater)	보일러
+7403	breakdown	고장
+7404	to happen (고장 나다 = to break down)	나다
+7405	I (it's me who…)	제가
+7406	I will do it.	제가 하겠습니다.
+7407	I'm Sam. (It's me who is Sam.)	제가 샘입니다.
+7408	I'll clean the dormitory today.	오늘 기숙사 청소는 제가 할게요.
+7409	as for me	저는
+7410	As for me, I'll have coffee.	저는 커피를 마실게요.
+7411	I'm not really sure.	저는 잘 모르겠어요.
+7412	I can't eat pork.	저는 돼지고기를 못 먹어요.
+7413	who (is the one who…)	누가
+7414	Who came?	누가 왔어요?
+7415	Who is the teaching assistant?	누가 조교예요?
+7416	Who took my umbrella?	누가 제 우산을 가져갔어요?
+7417	Who is Sam?	누가 샘 씨예요?
+7418	Which country are you from, Sam?	샘 씨는 어느 나라에서 왔어요?
+7419	at, from	-에서
+7420	I'm from the US.	저는 미국에서 왔습니다.
+7421	the US	미국
+7422	I'm Sam (as for me)	저는 샘이에요
+7423	My brother is tall. As for me, I'm short	형은 커요. 저는 작아요
+7424	It's raining	비가 와요
+7425	I did it (it was me)	제가 했어요
+7426	English "at / in" splits into "에" and "에서" in Korean. Use "에" for where something is, and "에서" for where you do something.	English "at / in" splits into "에" and "에서" in Korean. Use "에" for where somethin
+7427	Where you are and where you go use "에". Where you do something and where you leave from use "에서".	있는 곳과 가는 곳은 "에", 무엇을 하는 곳과 떠나는 곳은 "에서"입니다.
+7428	Look at the verb that comes after. "있다, 없다, 살다, 가다, 오다, 앉다, 놓다" use "에". Other actions use "에서".	뒤에 오는 동사를 봅니다. "있다, 없다, 살다, 가다, 오다, 앉다, 놓다"는 "에", 그 밖의 하는 일은 "에서"입니다.
+7429	"살다" works with both: "전주에 살아요", "전주에서 살아요".	"살다"는 둘 다 됩니다. "전주에 살아요", "전주에서 살아요".
+7430	at, in (where something is)	에 ①
+7431	I live in Jeonju.	저는 전주에 살아요.
+7432	The professor is in his office.	교수님은 연구실에 계세요.
+7433	professor's office	연구실
+7434	to be (honorific)	계시다
+7435	My residence card is in my wallet.	외국인등록증은 지갑에 있어요.
+7436	residence card (for foreigners)	외국인등록증
+7437	to (where you go or come)	에 ②
+7438	I'm going to the hospital tomorrow.	내일 병원에 가요.
+7439	When did you come to Korea?	한국에 언제 왔어요?
+7440	After class, I'm going to the supermarket.	수업이 끝나고 마트에 가요.
+7441	to end	끝나다
+7442	at, in (where you do something)	에서 ①
+7443	at	-에서
+7444	On weekends, I learn Korean at the foreigner support center.	주말에는 외국인센터에서 한국어를 배워요.
+7445	I'm from Pakistan.	파키스탄에서 왔어요.
+7446	It's far from my house to school.	집에서 학교까지 멀어요.
+7447	house	집
+7448	to be far	멀다
+7449	From the dormitory to Star Center is a ten-minute walk.	기숙사에서 스타센터까지 걸어서 십 분이에요.
+7450	at, on (time)	에 ③
+7451	I rest on weekends.	주말에 쉬어요.
+7452	It ends at six o'clock.	여섯 시에 끝나요.
+7453	There's a health checkup on Monday.	월요일에 건강 검진이 있어요.
+7454	Where do you live, Sam?	샘 씨는 어디에 살아요?
+7455	I live in Jeonju. I'm in the school dormitory.	전주에 살아요. 학교 기숙사에 있어요.
+7456	Jeonju	전주
+7457	to be (somewhere)	있다
+7458	Where do you eat dinner?	저녁은 어디에서 먹어요?
+7459	dinner, evening	저녁
+7460	where (do something)	어디에서
+7461	I usually eat at the dormitory cafeteria.	보통 기숙사 식당에서 먹어요.
+7462	I'm at school	학교에 있어요
+7463	I study at school	학교에서 공부해요
+7464	I came to Korea	
+7465	I came from Bangladesh	
+7466	I go to school	학교에 가요
+7467	eseo + oda, chulbalhada	에서 + 오다, 출발하다
+7468	I came from Pakistan	파키스탄에서 왔어요
+7469	It starts at nine	아홉 시에 시작해요
+7470	I came from Nepal	
+7471	Like English "to", it shows the person who receives. The meaning is the same, but the level of speech is different.	Like English "to", it shows the person who receives. The meaning is the same, bu
+7472	Use "한테" in speaking, "에게" in writing, and "께" for people above you.	말할 때는 "한테", 글에서는 "에게", 윗사람에게는 "께"를 씁니다.
+7473	The word order is the same as English "send money to my brother", but in Korean the receiver comes first: "동생한테 돈을 보내요".	The word order is the same as English "send money to my brother", but in Korean 
+7474	When you use "께", the verb is also honorific. Not "교수님께 줬어요" but "교수님께 드렸어요".	"께"를 쓰면 동사도 높입니다. "교수님께 줬어요"가 아니라 "교수님께 드렸어요"입니다.
+7475	If it's not a person, use "에". "학교한테 전화했어요" is wrong.	사람이 아니면 "에"를 씁니다. "학교한테 전화했어요"는 틀립니다.
+7476	to (spoken)	한테
+7477	I sent money to my younger brother.	동생한테 돈을 보냈어요.
+7478	to give (주세요 = please give)	주다
+7479	I told the TA that I can't go to class tomorrow.	조교한테 내일 수업에 못 간다고 말했어요.
+7480	to	-한테
+7481	to say	말하다
+7482	to (formal)	에게
+7483	Please ask a staff member.	직원에게 물어보세요.
+7484	staff member, employee	직원
+7485	I informed everyone.	모두에게 알렸습니다.
+7486	everyone, all	모두
+7487	to let know, to inform	알리다
+7488	We give new students an orientation to the school.	신입생에게 학교 안내를 합니다.
+7489	new student, freshman	신입생
+7490	guidance, orientation	안내
+7491	to (honorific)	께
+7492	I told the professor.	교수님께 말씀드렸어요.
+7493	to tell (humble)	말씀드리다
+7494	I called my parents.	부모님께 전화를 드렸어요.
+7495	I thanked the cafe owner.	카페 사장님께 감사 인사를 드렸어요.
+7496	owner, boss	사장님
+7497	greeting, thanks	인사
+7498	to give (humble)	드리다
+7499	from (a person)	한테서
+7500	I got a call from my mother.	어머니한테서 전화가 왔어요.
+7501	I learned it from a senior student.	선배한테서 배웠어요.
+7502	senior student	선배
+7503	A friend introduced me to a good part-time job.	친구한테서 좋은 아르바이트를 소개받았어요.
+7504	to be good	좋다
+7505	to be introduced to	소개받다
+7506	to (a place, an organization)	에
+7507	I called the hospital.	병원에 전화했어요.
+7508	Please ask the department office.	학과 사무실에 물어보세요.
+7509	department	학과
+7510	I submitted a scholarship application to the school.	학교에 장학금 신청서를 냈어요.
+7511	application form	신청서
+7512	to submit	내다
+7513	Who do I give this assignment to?	이 과제를 누구한테 줘요?
+7514	Please give it to Professor Lim Hyeonjeong.	임현정 교수님께 드리세요.
+7515	The professor isn't here right now.	교수님이 지금 안 계세요.
+7516	Then please leave it with the TA.	그럼 조교한테 맡기세요.
+7517	to leave with	맡기다
+7518	I called a friend	친구한테 전화했어요
+7519	I sent an email to the TA	조교에게 메일을 보냈습니다
+7520	I gave it to the professor	교수님께 드렸습니다
+7521	I called the school	학교에 전화했어요
+7522	hanteseo, egeseo	한테서, 에게서
+7523	I heard it from a friend	친구한테서 들었어요
+7524	Both are used for where you go, but "에" is the place you arrive at, and "(으)로" is the direction. "(으)로" is also used for routes, tools, and materials.	둘 다 가는 곳에 쓰지만, "에"는 닿는 곳이고 "(으)로"는 가는 쪽입니다. "(으)로"는 길, 도구, 재료에도 씁니다.
+7525	The place you arrive at uses "에". Direction, tools, and what something changes into use "(으)로".	닿는 곳은 "에", 가는 쪽과 도구와 바뀐 것은 "(으)로"입니다.
+7526	With no final consonant or a final ㄹ, use "로". With other final consonants, use "으로": 버스로, 지하철로, 오른쪽으로.	받침이 없거나 ㄹ 받침이면 "로", 그 밖의 받침이면 "으로"입니다. 버스로, 지하철로, 오른쪽으로.
+7527	"도착하다" only takes "에". With "쪽" and directions (위, 아래, 왼쪽, 오른쪽), "(으)로" sounds natural.	"도착하다"는 "에"만 씁니다. "쪽"과 방향(위, 아래, 왼쪽, 오른쪽)에는 "(으)로"가 자연스럽습니다.
+7528	toward	로 ①
+7529	Please go to the right.	오른쪽으로 가세요.
+7530	right side	오른쪽
+7531	Please come this way.	이쪽으로 오세요.
+7532	In an emergency, please go out through this door.	비상시에는 이 문으로 나가세요.
+7533	by, with (a tool)	로 ②
+7534	I came by subway.	지하철로 왔어요.
+7535	Please speak in Korean.	한국어로 말해 주세요.
+7536	to say, to tell	말하다
+7537	Please send your assignment by email.	과제는 이메일로 보내 주세요.
+7538	email	이메일
+7539	to give (do for me)	주다
+7540	into (a change)	로 ③
+7541	Please change it to a bigger one.	큰 것으로 바꿔 주세요.
+7542	The class time changed to the afternoon.	수업 시간이 오후로 바뀌었어요.
+7543	to be changed	바뀌다
+7544	I changed dollars into won.	달러를 원으로 바꿨어요.
+7545	at, to	에
+7546	I arrived at the lecture room at three.	세 시에 강의실에 도착했어요.
+7547	lecture room	강의실
+7548	Please put it in the locker.	사물함에 넣으세요.
+7549	The package arrived at the security office.	택배가 경비실에 도착했어요.
+7550	with this one	이걸로
+7551	I'll take this one.	이걸로 할게요.
+7552	For my phone plan, I'll take this one.	휴대폰 요금제는 이걸로 할게요.
+7553	mobile phone	휴대폰
+7554	Excuse me. How do I get to City Hall?	실례합니다. 시청에 어떻게 가요?
+7555	Take the subway. Go out through Exit 2 and go left.	지하철로 가세요. 이 번 출구로 나가서 왼쪽으로 가면 돼요.
+7556	left side	왼쪽
+7557	how much, how long	얼마나
+7558	You'll get to City Hall in twenty minutes.	이십 분이면 시청에 도착해요.
+7559	on the bus	
+7560	I go to the library	도서관에 가요
+7561	I go toward the library	도서관으로 가요
+7562	I go by bus	버스로 가요
+7563	I change won into dollars	원을 달러로 바꿔요
+7564	I'll take this one	이걸로 주세요
+7565	I'll pay by card	
+7566	They all mean English "and, with". The meaning is the same, but where you use them is different.	
+7567	Use "하고" in speaking, "와/과" in writing, and "(이)랑" with close friends.	말할 때는 "하고", 글에서는 "와/과", 친한 사이에는 "(이)랑"을 씁니다.
+7568	With no final consonant, use "와, 랑". With a final consonant, use "과, 이랑": 친구와, 동생과, 친구랑, 동생이랑. "하고" does not change.	받침이 없으면 "와, 랑", 받침이 있으면 "과, 이랑"입니다. 친구와, 동생과, 친구랑, 동생이랑. "하고"는 바뀌지 않습니다.
+7569	Don't use them to join two sentences. "밥을 먹어요 하고 커피를 마셔요" is wrong. Use "먹고" or "그리고".	문장과 문장을 이을 때는 쓰지 않습니다. "밥을 먹어요 하고 커피를 마셔요"는 틀립니다. "먹고" 또는 "그리고"를 씁니다.
+7570	I bought coffee and bread.	커피하고 빵을 샀어요.
+7571	I had lunch with a classmate.	반 친구하고 점심을 먹었어요.
+7572	classmate	반 친구
+7573	with	-하고
+7574	After class, I had dinner with a friend.	수업이 끝나고 친구하고 저녁을 먹었어요.
+7575	dinner	저녁
+7576	and, with (formal)	와, 과
+7577	Please prepare your student ID and something to write with.	학생증과 필기도구를 준비하십시오.
+7578	student ID card	학생증
+7579	writing tools	필기도구
+7580	I had a consultation with the professor.	교수님과 상담을 했습니다.
+7581	consultation, counseling	상담
+7582	Please bring your passport and residence card.	여권과 외국인등록증을 가져오십시오.
+7583	and, with (casual)	랑, 이랑
+7584	I watched a movie with a friend.	친구랑 영화 봤어요.
+7585	to watch, to see	보다
+7586	I live with my older brother.	형이랑 같이 살아요.
+7587	I go grocery shopping with my roommate.	룸메이트랑 같이 장 보러 가요.
+7588	market (장 보다 = to shop for groceries)	장
+7589	Do it with me.	저하고 같이 해요.
+7590	Let's play soccer together this weekend.	이번 주말에 같이 축구해요.
+7591	to play soccer	축구하다
+7592	to fight with	하고 싸우다
+7593	I had a fight with a friend.	친구하고 싸웠어요.
+7594	Who did you talk with?	누구하고 이야기했어요?
+7595	to talk	이야기하다
+7596	I had a fight with my roommate, so I feel bad.	룸메이트하고 싸워서 기분이 안 좋아요.
+7597	to fight	싸우다
+7598	rice and soup	밥하고 국
+7599	hago gachi	하고 같이
+7600	I go with a friend	친구하고 같이 가요
+7601	Both mean English "because, so". But if an order or a suggestion comes after, you can only use "-(으)니까".	
+7602	Facts, thanks, and apologies use "-아서". Reasons for an order or a suggestion use "-(으)니까".	사실과 감사, 사과는 "-아서", 시키거나 권할 때의 까닭은 "-(으)니까"입니다.
+7603	After "-아서", you can't use "-세요, -ㅂ시다, -ㄹ까요". "바빠서 나중에 오세요" is wrong.	"-아서" 뒤에는 "-세요, -ㅂ시다, -ㄹ까요"를 쓸 수 없습니다. "바빠서 나중에 오세요"는 틀립니다.
+7604	Don't put "-았/었-" before "-아서". Not "아팠어서" but "아파서 못 갔어요". With "-(으)니까" it's OK: "먹었으니까".	"-아서" 앞에는 "-았/었-"을 쓰지 않습니다. "아팠어서"가 아니라 "아파서 못 갔어요"입니다. "-(으)니까"는 됩니다. "먹었으니까".
+7605	because, so	-아서, -어서
+7606	I was sick, so I went to the hospital.	아파서 병원에 갔어요.
+7607	road	길
+7608	to be blocked (traffic)	막히다
+7609	It snowed a lot, so the school bus was late.	눈이 많이 와서 학교 버스가 늦었어요.
+7610	to come, to fall (snow)	오다
+7611	school bus	학교 버스
+7612	because (so please…, so let's…)	-니까, -으니까
+7613	It's dangerous, so don't touch it.	위험하니까 만지지 마세요.
+7614	don't (-지 마세요)	말다
+7615	We don't have time, so let's go quickly.	시간이 없으니까 빨리 갑시다.
+7616	to not have, there isn't	없다
+7617	It's cold today, so dress warmly.	오늘은 추우니까 따뜻하게 입으세요.
+7618	to be cold	춥다
+7619	to be warm	따뜻하다
+7620	to wear	입다
+7621	Sorry I'm late	늦어서 죄송합니다
+7622	Sorry I'm late. I missed the bus.	늦어서 죄송합니다. 버스를 놓쳤어요.
+7623	to miss	놓치다
+7624	Sorry for the late reply.	답장이 늦어서 죄송합니다.
+7625	reply	답장
+7626	Sorry I'm late. I didn't hear my alarm.	늦어서 죄송합니다. 알람을 못 들었어요.
+7627	Thank you for helping me	도와주셔서 감사합니다
+7628	Thank you for your help.	도와주셔서 감사합니다.
+7629	Thank you for helping me when I moved.	이사할 때 도와주셔서 감사합니다.
+7630	Thank you for helping me write the scholarship application.	장학금 신청서 쓰는 걸 도와주셔서 감사합니다.
+7631	It's slippery, so be careful	미끄러우니까 조심하세요
+7632	The floor is slippery, so be careful.	바닥이 미끄러우니까 조심하세요.
+7633	It snowed and the road is slippery, so be careful.	눈이 와서 길이 미끄러우니까 조심하세요.
+7634	to fall (snow) (오다 → 와서)	와서
+7635	I just mopped, so it's slippery. Be careful.	방금 걸레질해서 미끄러우니까 조심하세요.
+7636	just now	방금
+7637	Professor, sorry I'm late. The bus didn't come, so I was late.	교수님, 늦어서 죄송합니다. 버스가 안 와서 늦었습니다.
+7638	All right. From next time, please come early.	알았어요. 다음부터는 일찍 오세요.
+7639	to know (알겠습니다 = I understand)	알다
+7640	It's raining and the floor is slippery, so be careful.	비가 와서 바닥이 미끄러우니까 조심해요.
+7641	to be slippery	미끄럽다
+7642	I'm busy, so I can't go	바빠서 못 가요
+7643	I'm busy, so please come later	바쁘니까 나중에 오세요
+7644	It's raining, so let's take a taxi	비가 오니까 택시를 탑시다
+7645	Both can mean English "and then". If the two actions are separate, use "-고". If the first action leads into the second, use "-아서".	Both can mean English "and then". If the two actions are separate, use "-고". If 
+7646	Separate actions use "-고". If the first action leads into the second, use "-아서".	따로 하는 일은 "-고", 앞의 일이 뒤로 이어지면 "-아서"입니다.
+7647	"가다, 오다, 만나다, 사다, 만들다, 앉다, 서다, 일어나다" usually use "-아서" to show order.	"가다, 오다, 만나다, 사다, 만들다, 앉다, 서다, 일어나다"는 차례를 말할 때 보통 "-아서"를 씁니다.
+7648	"친구를 만나고 영화를 봤어요" means you met a friend, then left and watched a movie alone. "만나서" means you watched it together.	"친구를 만나고 영화를 봤어요"는 친구와 헤어진 뒤 혼자 영화를 본 것이고, "만나서"는 같이 본 것입니다.
+7649	and, and then	-고
+7650	I wash my hands and then eat.	손을 씻고 밥을 먹어요.
+7651	I finished my assignment and went home.	과제를 끝내고 집에 갔어요.
+7652	to finish	끝내다
+7653	Change into your gym clothes and then go into the gym.	운동복을 갈아입고 체육관에 들어가세요.
+7654	to change clothes	갈아입다
+7655	to go in	들어가다
+7656	went (and there…)	가서
+7657	I went to the hospital and got medicine.	병원에 가서 약을 받았어요.
+7658	Go to the department office and ask there.	학과 사무실에 가서 물어보세요.
+7659	I went to the immigration office and applied for a visa extension.	출입국 사무소에 가서 비자 연장을 신청했어요.
+7660	to apply	신청하다
+7661	came (오다 → 와서)	와서
+7662	Come here and sit down.	이리 와서 앉으세요.
+7663	here, this way	이리
+7664	I came to Korea and learned Korean.	한국에 와서 한국어를 배웠어요.
+7665	After I came to Korea, I saw snow for the first time.	한국에 와서 처음으로 눈을 봤어요.
+7666	first, the first time	처음
+7667	met (and then…)	만나서
+7668	I met a friend and we watched a movie.	친구를 만나서 영화를 봤어요.
+7669	glad, nice (to meet)	반갑다
+7670	I met a friend from my hometown and we ate Greek food.	고향 친구를 만나서 그리스 음식을 먹었어요.
+7671	bought (and then…)	사서
+7672	I bought bread and ate it.	빵을 사서 먹었어요.
+7673	Buy a ticket and go in.	표를 사서 들어가세요.
+7674	I bought a lunch box at the convenience store and ate it.	편의점에서 도시락을 사서 먹었어요.
+7675	lunch box (dosirak)	도시락
+7676	sitting	앉아서
+7677	At my part-time cafe job, I work standing up.	카페 아르바이트는 서서 일해요.
+7678	Please sit and wait until it's your turn.	순서가 될 때까지 앉아서 기다리세요.
+7679	What are you doing after class?	수업 끝나고 뭐 해요?
+7680	I'm going to the supermarket to buy some meat.	마트에 가서 고기를 좀 살 거예요.
+7681	supermarket (mart)	마트
+7682	Then shall we buy meat and grill it together at the dormitory?	그럼 고기를 사서 기숙사에서 같이 구워 먹을까요?
+7683	Sounds good. Let's wash up and meet at seven.	좋아요. 씻고 일곱 시에 만나요.
+7684	I eat and then go	밥을 먹고 가요
+7685	It's cheap and tasty	싸고 맛있어요
+7686	I go to the market and buy it (there)	시장에 가서 사요
+7687	I make gimbap and eat it (the gimbap I made)	김밥을 만들어서 먹어요
+7688	Both mean English "but". "-지만" shows a clear contrast. "-는데" connects softly and gives background for what you say next.	Both mean English "but". "-지만" shows a clear contrast. "-는데" connects softly and
+7689	A clear contrast uses "-지만". Soft linking or giving background uses "-는데".	또렷한 반대는 "-지만", 부드럽게 잇거나 바탕을 깔 때는 "-는데"입니다.
+7690	Before you ask or request something, first explain the situation with "-는데". It sounds polite: "길을 잘 모르는데 좀 가르쳐 주세요."	부탁하거나 묻기 전에 "-는데"로 사정을 먼저 말하면 공손합니다. "길을 잘 모르는데 좀 가르쳐 주세요."
+7691	Verbs and "있다, 없다" use "-는데", adjectives use "-(으)ㄴ데", and nouns use "인데": 가는데, 없는데, 좋은데, 학생인데.	동사와 "있다, 없다"는 "-는데", 형용사는 "-(으)ㄴ데", 명사는 "인데"입니다. 가는데, 없는데, 좋은데, 학생인데.
+7692	It's hard, but it's fun.	힘들지만 재미있어요.
+7693	hard, tiring	힘들다
+7694	Korean is difficult, but I study hard.	한국어는 어렵지만 열심히 배워요.
+7695	hard, with effort	열심히
+7696	Studying is hard, but my friends are kind.	공부는 힘들지만 친구들이 친절해요.
+7697	to be hard	힘들다
+7698	to be kind	친절하다
+7699	but, and (with verbs)	-는데
+7700	I was eating when I got a phone call.	밥을 먹는데 전화가 왔어요.
+7701	I'm going now. Do you want to come with me?	지금 가는데 같이 갈래요?
+7702	I'm going to the supermarket now. Do you need anything?	지금 마트에 가는데 필요한 거 있어요?
+7703	to need, necessary	필요하다
+7704	but, and (with adjectives)	-ㄴ데, -은데
+7705	It's nice, but a bit expensive.	좋은데 좀 비싸요.
+7706	It's cold, so could you close the window?	날씨가 추운데 창문 좀 닫아 주세요.
+7707	The room is small, but clean.	방은 좁은데 깨끗해요.
+7708	narrow, small (space)	좁다
+7709	I'm sorry, but could you say that again?	죄송하지만 다시 말씀해 주세요.
+7710	to speak (polite)	말씀하다
+7711	Excuse me, may I ask for directions?	죄송하지만 길 좀 묻겠습니다.
+7712	way, directions	길
+7713	Excuse me, is there an English interpreter?	죄송하지만 영어 통역이 있어요?
+7714	interpreting	통역
+7715	Yes? What is it?	그런데요
+7716	I'm Sam. (What is it?)	제가 샘인데요.
+7717	The professor isn't here right now…	교수님은 지금 안 계시는데요.
+7718	Yes, I'm Aisha. What is it?	네, 제가 아이샤인데요. 무슨 일이세요?
+7719	Um, professor. There's something I'd like to tell you.	저, 교수님. 드릴 말씀이 있는데요.
+7720	words (honorific)	말씀
+7721	to have	있다
+7722	Yes, what is it?	네, 뭐예요?
+7723	I have to go to the hospital tomorrow. Could I come to class late?	내일 병원에 가야 하는데 수업에 늦게 와도 될까요?
+7724	There's a quiz tomorrow, but it's the hospital, so go.	내일은 시험이 있지만 병원이니까 다녀와요.
+7725	exam, quiz	시험
+7726	It's expensive, but good	비싸지만 좋아요
+7727	It's expensive, but it's good	비싼데 좋아요
+7728	I'm going to the market. Do you need anything?	시장에 가는데 뭐 필요해요?
+7729	They're not here now…	지금 없는데요
+7730	It's hard, but it's fun	
+7731	Both mean English "will". "-(으)ㄹ게요" is a promise to the listener, and "-(으)ㄹ 거예요" is a plan or a guess.	
+7732	A promise uses "-(으)ㄹ게요". Plans and guesses use "-(으)ㄹ 거예요".	약속은 "-(으)ㄹ게요", 계획과 짐작은 "-(으)ㄹ 거예요"입니다.
+7733	"-(으)ㄹ게요" is only used for "I, we", and you can't ask questions with it. "민하 씨가 할게요" and "할게요?" are wrong.	"-(으)ㄹ게요"는 "나, 우리"에만 쓰고 물을 수 없습니다. "민하 씨가 할게요", "할게요?"는 틀립니다.
+7734	When you answer an order, use "-(으)ㄹ게요" or "-겠습니다": "이거 좀 해 줘요." "네, 할게요." Here "할 거예요" sounds unnatural.	시키는 말에 대답할 때는 "-(으)ㄹ게요"나 "-겠습니다"를 씁니다. "이거 좀 해 줘요." "네, 할게요." 여기서 "할 거예요"는 어색합니다
+7735	I'll do it (promise)	할게요
+7736	I'll do it.	제가 할게요.
+7737	I'll do it by tomorrow.	내일까지 할게요.
+7738	I'll do today's presentation.	오늘 발표는 제가 할게요.
+7739	presentation	발표
+7740	I'm going to do it (plan)	할 거예요
+7741	I'm going to do laundry on the weekend.	주말에 빨래를 할 거예요.
+7742	I'm going to go to Singapore next year.	내년에 싱가포르에 갈 거예요.
+7743	This vacation, I'm going to travel with my family in my home country.	이번 방학에는 고향에서 가족과 여행을 할 거예요.
+7744	this time	이번
+7745	trip	여행
+7746	will probably come	올 거예요
+7747	Minha will be here soon.	민하 씨는 곧 올 거예요.
+7748	soon	곧
+7749	It will probably be cold tomorrow.	내일은 추울 거예요.
+7750	The package will probably come tomorrow afternoon.	택배는 내일 오후에 올 거예요.
+7751	afternoon (p.m.)	오후
+7752	I'll go	갈게요
+7753	I'll go first. (I'm leaving now.)	먼저 갈게요.
+7754	I'll be back.	다녀올게요.
+7755	I'll stop by the bank and then go.	은행에 들렀다가 갈게요.
+7756	I will do (formal)	하겠습니다
+7757	I will do my best.	열심히 하겠습니다.
+7758	I will check again.	다시 확인하겠습니다.
+7759	Next time, I will contact you in advance.	다음부터는 미리 연락하겠습니다.
+7760	from, starting	-부터
+7761	Who will take these books to the department office?	이 책을 누가 학과 사무실로 옮길래요?
+7762	I'll move it.	제가 옮길게요.
+7763	Thanks. What are you going to do this afternoon?	고마워요. 오후에는 뭐 할 거예요?
+7764	thankful	고맙다
+7765	I'm going to do my assignment at the library.	도서관에서 과제를 할 거예요.
+7766	I'll do it	제가 할게요
+7767	I'm going to do it tomorrow	내일 할 거예요
+7768	It will probably rain	비가 올 거예요
+7769	I will do it (formal)	제가 하겠습니다
+7770	This is the difference between English "don't" and "can't". "안" means you don't do it, and "못" means you want to but can't.	This is the difference between English "don't" and "can't". "안" means you don't 
+7771	If you don't do it, use "안". If you can't do it, use "못".	하지 않으면 "안", 할 수 없으면 "못"입니다.
+7772	Like English "can't go", Korean "못" comes before the verb: "못 가요".	Like English "can't go", Korean "못" comes before the verb: "못 가요".
+7773	With "noun + 하다" verbs, put it in the middle: "일 안 해요", "전화 못 해요". "안 일해요" is wrong.	"명사 + 하다" 동사는 가운데에 넣습니다. "일 안 해요", "전화 못 해요". "안 일해요"는 틀립니다.
+7774	I don't drink alcohol.	저는 술을 안 마셔요.
+7775	I'm not busy today.	오늘은 안 바빠요.
+7776	can't	못
+7777	I can't eat spicy food.	매운 음식을 못 먹어요.
+7778	I couldn't sleep last night.	어제 잠을 못 잤어요.
+7779	I can't read Korean, so I couldn't write the documents.	한국어를 못 읽어서 서류를 못 썼어요.
+7780	document	서류
+7781	can't do, not good at	못해요
+7782	I don't speak Korean well.	한국어를 잘 못해요.
+7783	not work	일 안 해요
+7784	I don't work on Sundays.	일요일에는 일 안 해요.
+7785	Today is my day off, so I don't work.	오늘은 쉬는 날이라서 일 안 해요.
+7786	During exam period, I don't work (at my part-time job).	시험 기간에는 일 안 해요.
+7787	exam	시험
+7788	can't work	일 못 해요
+7789	I'm sick, so I can't work.	아파서 일 못 해요.
+7790	I hurt my hand, so I can't work.	손을 다쳐서 일 못 해요.
+7791	I have a high fever, so I can't work today.	열이 많이 나서 오늘은 일 못 해요.
+7792	Sam, are you coming to the club meeting today?	샘 씨, 오늘 동아리 모임에 와요?
+7793	meeting, gathering	모임
+7794	Sorry. I can't go today. I have my part-time job.	죄송해요. 오늘은 못 가요. 아르바이트가 있어요.
+7795	That's too bad. By the way, do you drink, Sam?	아쉽네요. 그런데 샘 씨는 술을 마셔요?
+7796	too bad, a pity	아쉽다
+7797	by the way, but	그런데
+7798	No, I don't drink.	아니요, 저는 술을 안 마셔요.
+7799	I don't go	안 가요
+7800	I can't go	못 가요
+7801	I don't eat	
+7802	I can't eat	
+7803	an + dongsa	안 + 동사
+7804	mot + dongsa	못 + 동사
+7805	-ji anta	-지 않다
+7806	-ji motada	-지 못하다
+7807	an + hyeongyongsa	안 + 형용사
+7808	It's not expensive	안 비싸요
+7809	I can't eat spicy food	
+7810	Both are polite requests. "-(으)세요" suggests something for the listener, and "-아/어 주세요" asks someone to do something for me.	둘 다 공손하게 시키는 말입니다. "-(으)세요"는 듣는 사람을 위해 권하는 말이고, "-아/어 주세요"는 나를 위해 해 달라는 부탁입니다.
+7811	Words for the listener's good use "-(으)세요". Requests for me use "-아/어 주세요".	듣는 사람을 위한 말은 "-(으)세요", 나를 위한 부탁은 "-아/어 주세요"입니다.
+7812	When it helps you, say "-아/어 주세요". "문을 여세요" sounds like an order, and "문 좀 열어 주세요" is a request.	내가 덕을 보는 일은 "-아/어 주세요"로 말합니다. "문을 여세요"는 지시처럼 들리고, "문 좀 열어 주세요"는 부탁입니다.
+7813	When it's good for the listener, use "-(으)세요": "많이 드세요", "쉬세요", "조심하세요". Using "주세요" here sounds unnatural.	듣는 사람에게 좋은 일은 "-(으)세요"로 권합니다. "많이 드세요", "쉬세요", "조심하세요". 여기에 "주세요"를 쓰면 어색합니다.
+7814	please come	오세요
+7815	Welcome.	어서 오세요.
+7816	please (어서 오세요 = welcome)	어서
+7817	Tomorrow, please come wearing gym clothes.	내일은 운동복을 입고 오세요.
+7818	please come (for me)	와 주세요
+7819	Please come early tomorrow.	내일 일찍 와 주세요.
+7820	Please come here.	여기로 와 주세요.
+7821	Water is leaking in my room. Please come quickly.	방에 물이 새요. 빨리 와 주세요.
+7822	to leak	새다
+7823	please eat	드세요
+7824	Enjoy your meal.	많이 드세요.
+7825	Please take this medicine.	이 약을 드세요.
+7826	Please eat it before it gets cold.	식기 전에 드세요.
+7827	please help me	도와주세요
+7828	Please help me.	좀 도와주세요.
+7829	Please hold this for me.	이것 좀 들어 주세요.
+7830	to hold, to lift	들다
+7831	Please help me fill out this document.	이 서류 쓰는 것 좀 도와주세요.
+7832	please teach me, please tell me	가르쳐 주세요
+7833	Please tell me the way.	길 좀 가르쳐 주세요.
+7834	Please teach me Korean.	한국어를 가르쳐 주세요.
+7835	Please tell me how to transfer on the subway.	지하철 갈아타는 방법 좀 가르쳐 주세요.
+7836	to transfer	갈아타다
+7837	please don't	하지 마세요
+7838	Please don't smoke here.	여기에서 담배를 피우지 마세요.
+7839	Don't worry.	걱정하지 마세요.
+7840	Please don't cook in the dormitory.	기숙사에서 요리하지 마세요.
+7841	Welcome. Please sit over here.	어서 오세요. 이쪽으로 앉으세요.
+7842	Thank you. Could I have the menu, please?	감사합니다. 메뉴판 좀 주세요.
+7843	Here you are. Take your time.	여기 있습니다. 천천히 보세요.
+7844	Please recommend a dish that isn't spicy.	안 매운 음식을 추천해 주세요.
+7845	to recommend	추천하다
+7846	please do	
+7847	Please sit down	앉으세요
+7848	-a/eo juseyo	-아/어 주세요
+7849	Please sit down (for me)	앉아 주세요
+7850	myeongsa + juseyo	명사 + 주세요
+7851	Water, please	물 주세요
+7852	-ji maseyo	-지 마세요
+7853	Please don't touch	만지지 마세요
+7854	Don't touch	
+7855	Both are close to English "want to". "-고 싶다" is a wish in your heart, and "-(으)ㄹ래요" is choosing to do it now.	
+7856	Wishes use "-고 싶다". Choosing now and asking friends use "-(으)ㄹ래요".	바람은 "-고 싶다", 지금 고르는 것과 친구에게 묻는 것은 "-(으)ㄹ래요"입니다.
+7857	"-(으)ㄹ래요" is used between close people. "저는 쉴래요" sounds rude to someone above you. Use "쉬고 싶습니다" or "쉬어도 될까요?".	"-(으)ㄹ래요"는 친한 사이의 말입니다. 윗사람에게 "저는 쉴래요"는 버릇없이 들립니다. "쉬고 싶습니다"나 "쉬어도 될까요?"를 씁니다.
+7858	When you ask what someone above you wants, use "-(으)시겠어요?": "뭐 드시겠어요?" Don't use "뭐 먹고 싶어요?" with people above you.	윗사람의 뜻을 물을 때는 "-(으)시겠어요?"를 씁니다. "뭐 드시겠어요?" "뭐 먹고 싶어요?"는 윗사람에게 쓰지 않습니다.
+7859	I want to go	가고 싶어요
+7860	I want to go to my hometown.	고향에 가고 싶어요.
+7861	I want to go to Jeonju.	전주에 가고 싶어요.
+7862	On Seollal, I want to go to my hometown to see my family.	설날에는 가족을 보러 고향에 가고 싶어요.
+7863	I want to eat	먹고 싶어요
+7864	I want to eat Pakistani food.	파키스탄 음식이 먹고 싶어요.
+7865	What do you want to eat?	뭐 먹고 싶어요?
+7866	Today I want to eat rice noodles.	오늘은 쌀국수가 먹고 싶어요.
+7867	I'll eat, I'll have	먹을래요
+7868	bibimbap (mixed rice)	비빔밥
+7869	Do you want to eat together?	같이 먹을래요?
+7870	I'm hungry. Do you want to eat ramyeon?	배고픈데 라면 먹을래요?
+7871	I'll go first.	저는 먼저 갈래요.
+7872	Do you want to go together on the weekend?	주말에 같이 갈래요?
+7873	Do you want to go to the market together after class?	수업 끝나고 같이 시장에 갈래요?
+7874	(someone else) wants to do	하고 싶어 해요
+7875	Aisha wants to do it with us too.	아이샤 씨도 같이 하고 싶어 해요.
+7876	My younger brother wants to learn Korean.	동생이 한국어를 배우고 싶어 해요.
+7877	Tom wants to learn taekwondo.	톰 씨가 태권도를 배우고 싶어 해요.
+7878	taekwondo	태권도
+7879	I would like to rest (formal)	쉬고 싶습니다
+7880	I would like to take one day off tomorrow.	내일 하루 쉬고 싶습니다.
+7881	one day	하루
+7882	I'm not feeling well, so I would like to rest.	몸이 안 좋아서 쉬고 싶습니다.
+7883	good (몸이 안 좋다 = to feel unwell)	좋다
+7884	I have body aches, so I would like to rest today.	몸살이 나서 오늘은 쉬고 싶습니다.
+7885	to come on (몸살이 나다 = to have body aches)	나다
+7886	What will you have for lunch?	점심에 뭐 먹을래요?
+7887	I want something spicy. How about kimchi stew?	매운 게 먹고 싶어요. 김치찌개 어때요?
+7888	to want	싶다
+7889	how (어때요? = how about?)	어떻다
+7890	Sounds good. I'll have kimchi stew too.	좋아요. 저도 김치찌개 먹을래요.
+7891	Professor, what would you like to have?	교수님, 뭐 드시겠어요?
+7892	to eat (honorific)	드시다
+7893	-go sipeoyo	-고 싶어요
+7894	I want to rest	쉬고 싶어요
+7895	I'll rest	쉴래요
+7896	What will you have?	뭐 먹을래요?
+7897	My younger brother wants to come to Korea	동생이 한국에 오고 싶어 해요
+7898	I want to go to my hometown	
+7899	This is the difference between English "if" and "when". "-(으)면" is a condition that may or may not happen, and "-(으)ㄹ 때" is the time when it happens.	This is the difference between English "if" and "when". "-(으)면" is a condition t
+7900	A condition uses "-(으)면". The time when something happens uses "-(으)ㄹ 때".	조건은 "-(으)면", 일이 일어나는 때는 "-(으)ㄹ 때"입니다.
+7901	"-(으)면" is also used for things that will surely happen. Then it means "when…": "방학이 되면 고향에 가요."	"-(으)면"은 꼭 일어나는 일에도 씁니다. 그때는 "…때"라는 뜻입니다. "방학이 되면 고향에 가요."
+7902	For a time in the past, use "-았/었을 때": "한국에 처음 왔을 때 많이 힘들었어요."	지난 일의 때는 "-았/었을 때"입니다. "한국에 처음 왔을 때 많이 힘들었어요."
+7903	if	-면, -으면
+7904	If it rains, I won't go.	비가 오면 안 가요.
+7905	If you don't know, please ask.	모르면 물어보세요.
+7906	If your part-time pay is wrong, tell the owner.	아르바이트비가 틀리면 사장님께 말하세요.
+7907	part-time pay	아르바이트비
+7908	to be wrong	틀리다
+7909	when, at the time	-ㄹ 때, -을 때
+7910	Wear an apron when you cook.	요리할 때 앞치마를 하세요.
+7911	apron	앞치마
+7912	to wear (accessories)	하다
+7913	I got a phone call while I was eating.	밥 먹을 때 전화가 왔어요.
+7914	When you go to the bank, take your residence card.	은행에 갈 때 외국인등록증을 가져가세요.
+7915	if you're sick	아프면
+7916	If you feel sick, tell us right away.	아프면 바로 말하세요.
+7917	If you have a headache, take this medicine.	머리가 아프면 이 약을 드세요.
+7918	to eat, to take (honorific of 먹다)	들다
+7919	If you're sick, don't put up with it. Go to the hospital.	아프면 참지 말고 병원에 가세요.
+7920	when you're sick	아플 때
+7921	When you're sick, take this medicine.	아플 때 이 약을 드세요.
+7922	When I'm sick, I think of my family.	아플 때 가족이 생각나요.
+7923	to come to mind	생각나다
+7924	I bought some medicine to take when I'm sick.	아플 때 먹으려고 약을 사 뒀어요.
+7925	to keep (사 두다 = to buy and keep)	두다
+7926	when it ends, after	끝나면
+7927	I'll call you when class is over.	수업이 끝나면 전화할게요.
+7928	Please let me know when the group meeting is over.	조별 모임이 끝나면 알려 주세요.
+7929	group meeting	조별 모임
+7930	to let know	알리다
+7931	When I finish my studies, I'm going to open a hotel in Bangladesh.	공부가 끝나면 방글라데시에서 호텔을 열 거예요.
+7932	in	-에서
+7933	when I was young	어렸을 때
+7934	When I was young, I lived in the countryside.	어렸을 때 시골에 살았어요.
+7935	countryside	시골
+7936	When I was young, I liked soccer.	어렸을 때 축구를 좋아했어요.
+7937	When I was young, I often went to the park with my father.	어렸을 때 아버지와 자주 공원에 갔어요.
+7938	When you clean the coffee machine, always turn off the power.	커피 머신을 청소할 때는 꼭 전원을 꺼요.
+7939	coffee machine	커피 머신
+7940	always, surely	꼭
+7941	power	전원
+7942	Yes. If I see something strange while cleaning, what should I do?	네. 청소하다가 이상한 게 보이면 어떻게 합니까?
+7943	strange, unusual	이상하다
+7944	to be seen	보이다
+7945	Then don't touch it. Call me right away.	그러면 만지지 말고 바로 저를 불러요.
+7946	I understand. I'll tell you when I'm finished.	알겠습니다. 끝나면 말씀드리겠습니다.
+7947	you can just…	
+7948	you must not…	
+7949	Come if you have time	시간이 있으면 오세요
+7950	Come when you have time	시간이 있을 때 오세요
+7951	-(eu)myeon doeda	-(으)면 되다
+7952	You can just write it here	여기에 쓰면 돼요
+7953	-(eu)myeon an doeda	-(으)면 안 되다
+7954	You must not touch it	만지면 안 돼요
+7955	myeongsa + ttae	명사 + 때
+7956	at lunchtime	점심 때
+7957	This is the polite ending used most in daily life. You can use it for what you are doing now, what you always do, and what you will do soon.	일상에서 가장 많이 쓰는 공손한 말끝입니다. 지금 하는 일, 늘 하는 일, 곧 할 일을 모두 말할 수 있습니다.
+7958	After ㅏ, ㅗ use "-아요"; otherwise use "-어요"; 하다 becomes "해요".	ㅏ, ㅗ 뒤에는 "-아요", 그 밖에는 "-어요", 하다는 "해요"입니다.
+7959	Take off "-다". If the last vowel is ㅏ or ㅗ, add "-아요"; for other vowels add "-어요"; "하다" becomes "해요". If the stem ends in a vowel, it shortens (가+아요 → 가요, 오+아요 → 와요, 마시+어요 → 마셔요, 배우+어요 → 배워요).	"-다"를 떼고, 마지막 모음이 ㅏ나 ㅗ이면 "-아요", 그 밖의 모음이면 "-어요", "하다"는 "해요"가 됩니다. 모음으로 끝나면 줄어듭니다
+7960	English verbs change only a little (go, goes, went), but the endings of Korean verbs change in many ways. In the dictionary, they appear in the "-다" form.	영어 동사는 모양이 조금만 바뀌지만 한국어 동사는 끝이 여러 가지로 바뀝니다. 사전에는 "-다" 모양으로 나옵니다.
+7961	The same form is used to tell, ask, tell someone to do something, and suggest doing it together: 가요. 가요? 빨리 가요! 같이 가요.	같은 모양으로 말하기, 묻기, 시키기, 같이 하자고 하기를 다 합니다. 가요. 가요? 빨리 가요! 같이 가요.
+7962	I'm eating now.	지금 밥을 먹어요.
+7963	My friend is coming tomorrow.	내일 친구가 와요.
+7964	This food is delicious.	이 음식은 맛있어요.
+7965	(I) go	가요
+7966	(I) come	와요
+7967	(I) eat	먹어요
+7968	(I) drink	마셔요
+7969	(I) study	공부해요
+7970	(It's) good	좋아요
+7971	(I) learn	배워요
+7972	I watch Korean dramas.	한국 드라마를 봐요.
+7973	drama (TV series)	드라마
+7974	Is it fun?	재미있어요?
+7975	Yes, it's really fun.	네, 아주 재미있어요.
+7976	This is the formal ending used in official situations. It is used in meetings, presentations, interviews, announcements and the news.	공식적인 자리에서 쓰는 격식 있는 말끝입니다. 수업 발표, 면접, 안내 방송, 뉴스에서 씁니다.
+7977	With a final consonant use "-습니다"; without one use "-ㅂ니다".	받침이 있으면 "-습니다", 없으면 "-ㅂ니다"입니다.
+7978	With a final consonant add "-습니다"; without one add "-ㅂ니다". To ask, use "-습니까?/ㅂ니까?".	받침이 있으면 "-습니다", 받침이 없으면 "-ㅂ니다"를 붙입니다. 물을 때는 "-습니까?/ㅂ니까?"입니다.
+7979	"ㅂ니다" is pronounced [ㅁ니다]: 갑니다 [감니다] (gamnida), 먹습니다 [먹씀니다] (meokseumnida).	"ㅂ니다"는 [ㅁ니다]로 소리 납니다. 갑니다 [감니다], 먹습니다 [먹씀니다].
+7980	The ㄹ final consonant drops: 알다 → 압니다, 만들다 → 만듭니다.	ㄹ 받침은 떨어집니다. 알다 → 압니다, 만들다 → 만듭니다.
+7981	When answering a professor or a customer, "네, 알겠습니다", "감사합니다" and "죄송합니다" are always said in this style.	교수님이나 손님에게 대답할 때 "네, 알겠습니다", "감사합니다", "죄송합니다"는 이 말투로 굳어 있습니다.
+7982	I study business administration at Jeonju University.	저는 전주대학교에서 경영학을 공부합니다.
+7983	I will now start the presentation.	지금 발표를 시작하겠습니다.
+7984	Do you have any questions?	질문이 있습니까?
+7985	I look forward to working with you. / Please treat me well.	잘 부탁드립니다.
+7986	to ask a favor (polite)	부탁드리다
+7987	(I) have, (it) is there	있습니다
+7988	(I) know	압니다
+7989	Sam, is life in Korea OK for you?	샘 씨, 한국 생활은 할 만합니까?
+7990	Yes, it's fine. My friends help me a lot.	네, 괜찮습니다. 친구들이 잘 도와줍니다.
+7991	to be fine, to be OK	괜찮다
+7992	If you have any difficulties, please tell me.	어려운 것이 있으면 말하십시오.
+7993	Used to speak or ask politely about what the listener or a respected person does.	
+7994	Use "-(으)세요" to show respect for what other people do. Don't use it for yourself.	다른 사람이 하는 일을 높일 때 "-(으)세요"를 쓰고, 자기 일에는 쓰지 않습니다.
+7995	With a final consonant add "-으세요"; without one add "-세요". It is a short form of "-(으)시- + -어요".	받침이 있으면 "-으세요", 받침이 없으면 "-세요"를 붙입니다. "-(으)시- + -어요"가 줄어든 모양입니다.
+7996	Don't use it for things you do yourself. If someone asks "어디 가세요?", answer "집에 가요". Saying "집에 가세요" is wrong.	자기가 하는 일에는 쓰지 않습니다. "어디 가세요?" 하고 물으면 "집에 가요"라고 대답합니다. "집에 가세요"라고 하면 틀립니다.
+7997	Some words change completely: 먹다 → 드세요, 자다 → 주무세요, 있다 (a person is somewhere) → 계세요.	몇 낱말은 모양이 아주 바뀝니다. 먹다 → 드세요, 자다 → 주무세요, 있다(사람이) → 계세요.
+7998	The same form is also used to tell someone politely to do something (앉으세요). You will learn this in H-01.	같은 모양으로 공손하게 시킬 때도 씁니다(앉으세요). 이것은 H-01에서 배웁니다.
+7999	Professor, where are you going?	교수님, 어디 가세요?

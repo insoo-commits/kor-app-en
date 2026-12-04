@@ -1,0 +1,1000 @@
+11000	It is there.	거기 있어요.
+11001	Where is that place?	거기가 어디예요?
+11002	Please wait there.	거기에서 기다려 주세요.
+11003	I eat meat.	고기 먹어요.
+11004	I buy meat.	고기를 사요.
+11005	Is this meat from Korea?	이 고기 국산이에요?
+11006	I drink coffee.	커피 마셔요.
+11007	One cup of coffee, please.	커피 한 잔 주세요.
+11008	I will buy the coffee.	커피는 제가 살게요.
+11009	nosebleed	코피
+11010	(blood) to come out	나다
+11011	The nosebleed stopped.	코피가 멈췄어요.
+11012	If your nose bleeds, lower your head.	코피가 나면 고개를 숙이세요.
+11013	to happen, to come out	나다
+11014	The sound is loud.	소리가 커요.
+11015	What is that sound?	무슨 소리예요?
+11016	Please turn the sound down.	소리 좀 줄여 주세요.
+11017	to reduce, to turn down	줄이다
+11018	My mother is in Uzbekistan.	어머니는 우즈베키스탄에 계세요.
+11019	to be (somewhere, honorific)	계시다
+11020	I bought a birthday present for my mother.	어머니 생신 선물을 샀어요.
+11021	Where is the meat?	고기 어디 있어요?
+11022	frost	
+11023	These are ㅡ and ㅜ. ㅜ is like the "oo" in "food". English has no ㅡ: say "oo", but keep your lips flat, as if smiling.	These are ㅡ and ㅜ. ㅜ is like the "oo" in "food". English has no ㅡ: say "oo", but
+11024	ㅡ is "eu" (flat lips), and ㅜ is "u" (like "oo" in "food").	ㅡ is "eu" (flat lips), and ㅜ is "u" (like "oo" in "food").
+11025	For ㅡ, spread your lips to the sides; for ㅜ, round your lips and push them forward.	ㅡ는 입술을 옆으로 펴고, ㅜ는 둥글게 내밉니다.
+11026	Many loanwords end with ㅡ, like "스", "크", "트": 버스, 마스크.	"스", "크", "트"처럼 외래어 끝에 ㅡ가 많이 붙습니다. 버스, 마스크.
+11027	that person	그 사람
+11028	That bag, please.	그 가방 주세요.
+11029	Do you know that person's phone number?	그 사람 전화번호 알아요?
+11030	nine (number)	구
+11031	It is the 9th floor.	구 층이에요.
+11032	nine plus one	구 더하기 일
+11033	plus	더하기
+11034	Take bus number 9.	버스 구 번을 타세요.
+11035	writing, text	글
+11036	I write.	글을 써요.
+11037	I read a text.	글을 읽어요.
+11038	Please read this text for me.	이 글 좀 읽어 주세요.
+11039	The two of us are going.	둘이 가요.
+11040	one, two	하나, 둘
+11041	Two coffees and one juice, please.	커피 둘, 주스 하나 주세요.
+11042	silver	은
+11043	silver ring	은 반지
+11044	ring	반지
+11045	silver necklace	은 목걸이
+11046	necklace	목걸이
+11047	Do banks sell silver necklaces?	은행에서 은 목걸이를 팔아요?
+11048	luck	운
+11049	I am lucky.	운이 좋아요.
+11050	I am unlucky.	운이 나빠요.
+11051	bad	나쁘다
+11052	I was lucky and found a job.	운이 좋아서 일자리를 찾았어요.
+11053	job	일자리
+11054	What floor is it?	몇 층이에요?
+11055	writing	쓰기
+11056	cave	
+11057	field	들판
+11058	Today ㅐ and ㅔ are said almost the same. Tell them apart by spelling and context, not by sound.	
+11059	ㅐ and ㅔ sound the same, so learn them by spelling.	ㅐ와 ㅔ는 소리가 같으니 글자로 외웁니다.
+11060	Even Korean people cannot tell them apart well by sound. So when they say "네가" (you), they say [니가].	Even Korean people cannot tell them apart well by sound. So when they say "네가" (
+11061	People often get these letters wrong in dictation. Learn the spelling of each word.	받아쓰기에서 많이 틀리는 글자입니다. 낱말마다 글자를 외우세요.
+11062	dog; piece (counter)	개
+11063	two apples	사과 두 개
+11064	The dog is barking.	개가 짖어요.
+11065	to bark	짖다
+11066	Three pieces of bread, please.	빵 세 개 주세요.
+11067	I eat crab.	게를 먹어요.
+11068	Soy sauce crab is a little salty.	간장 게장은 조금 짜요.
+11069	It is my bag.	내 가방이에요.
+11070	my friend	내 친구
+11071	Have you seen my phone?	내 휴대폰 못 봤어요?
+11072	yes; four	네
+11073	There are four people.	네 명이에요.
+11074	person (counter)	명
+11075	to be right	맞다
+11076	There is a group meeting at four o'clock.	네 시에 조별 모임이 있어요.
+11077	group meeting (for a class project)	조별 모임
+11078	bird; new	새
+11079	new clothes	새 옷
+11080	The bird is flying.	새가 날아요.
+11081	to fly	날다
+11082	I bought a new phone.	새 휴대폰을 샀어요.
+11083	It is three o'clock.	세 시예요.
+11084	three people	세 명
+11085	Please come by three o'clock.	세 시까지 오세요.
+11086	my bag	
+11087	ㅚ, ㅙ, ㅞ are all said close to [웨]. ㅢ has three sounds depending on its position.	
+11088	ㅚ ㅙ ㅞ are said [웨], and ㅢ is said [의], [이], or [에] depending on its position.	ㅚ ㅙ ㅞ는 [웨], ㅢ는 자리에 따라 [의], [이], [에]입니다.
+11089	The three sounds of ㅢ: at the start of a word [의] 의사; from the second syllable [이] 회의[회이]; "~의" (of, 's) [에] 저의[저에].	The three sounds of ㅢ: at the start of a word [의] 의사; from the second syllable [
+11090	ㅢ written with a consonant is said [이]: 희망[히망].	자음과 함께 쓰인 ㅢ는 [이]입니다. 희망[히망].
+11091	conversation (language class)	회화
+11092	I practice conversation.	회화 연습을 해요.
+11093	The conversation class is fun.	회화 수업이 재미있어요.
+11094	I have a Korean conversation class on Monday.	월요일에 한국어 회화 수업이 있어요.
+11095	Why are you crying?	왜 울어요?
+11096	to cry	울다
+11097	Why don't you answer the phone?	왜 전화를 안 받아요?
+11098	I go abroad.	외국에 가요.
+11099	I see a doctor.	의사를 만나요.
+11100	The doctor told me to rest for a week.	의사가 일주일 쉬라고 했어요.
+11101	There is a team project meeting.	팀 프로젝트 회의가 있어요.
+11102	team project	팀 프로젝트
+11103	The meeting is over.	회의가 끝났어요.
+11104	What time does the meeting start?	회의는 몇 시에 시작해요?
+11105	my house	저의 집
+11106	My dream is to open a shop.	저의 꿈은 가게를 여는 거예요.
+11107	Why aren't you going to the library?	왜 도서관에 안 가요?
+11108	There is no group meeting today.	오늘은 조별 회의가 없어요.
+11109	Tell the final consonants ㄴ, ㅇ, ㅁ apart. They are like the n, ng, m at the end of English "sun", "sung", "sum", so they are easy.	Tell the final consonants ㄴ, ㅇ, ㅁ apart. They are like the n, ng, m at the end o
+11110	Final ㄴ is "n", ㅇ is "ng", and ㅁ is "m".	Final ㄴ is "n", ㅇ is "ng", and ㅁ is "m".
+11111	The sounds are easy, but people often mix up ㄴ and ㅇ when they write them in Hangul.	소리는 쉽지만 한글로 적을 때 ㄴ과 ㅇ을 바꿔 쓰는 실수가 많습니다.
+11112	Final ㄴ can change a little depending on the next consonant. Even if it sounds like 한국[항국], you write "한국".	ㄴ 받침은 뒤에 오는 자음에 따라 소리가 조금 바뀌기도 합니다. 한국[항국]처럼 들려도 "한국"으로 씁니다.
+11113	half; class	반
+11114	half past one	한 시 반
+11115	our class	우리 반
+11116	I eat lunch at half past one.	한 시 반에 점심을 먹어요.
+11117	It is in the room.	방에 있어요.
+11118	The room is small.	방이 작아요.
+11119	I work at night.	밤에 일해요.
+11120	It is late at night.	밤이 깊었어요.
+11121	I work until ten at night.	밤 열 시까지 일해요.
+11122	Take water with you when you go to the mountains.	산에 갈 때 물을 가져가세요.
+11123	to take (with you)	가져가다
+11124	table (for meals); prize	상
+11125	I won a prize.	상을 받았어요.
+11126	I set the table.	상을 차려요.
+11127	to set (the table), to prepare	차리다
+11128	I set the table for a meal.	밥상을 차려요.
+11129	three (number)	삼
+11130	number three	삼 번
+11131	The department office is on the third floor.	삼 층에 학과 사무실이 있어요.
+11132	Nakdong River	낙동강
+11133	The river is wide.	강이 넓어요.
+11134	I ride a bike along the Han River.	한강에서 자전거를 타요.
+11135	What floor is the room on?	방이 몇 층이에요?
+11136	It is the 3rd floor.	삼 층이에요.
+11137	prize	
+11138	liver	간
+11139	Final ㄹ is the sound learners get wrong most often. Do not change it to "n" or "r". End it with [l], with the tip of your tongue held on the gum.	Final ㄹ is the sound learners get wrong most often. Do not change it to "n" or "
+11140	Final ㄹ is not "n" but [l]. Keep the tip of your tongue on the gum at the end.	Final ㄹ is not "n" but [l]. Keep the tip of your tongue on the gum at the end.
+11141	If you say "일" as "인" or "물" as "문", it becomes a different word: 물 (water) and 문 (door).	If you say "일" as "인" or "물" as "문", it becomes a different word: 일 (work) and 인
+11142	When two ㄹ come together, say a long [ll]: 빨리, 몰라요.	ㄹ이 두 번 이어지면 [ll]로 길게 냅니다. 빨리, 몰라요.
+11143	The moon has risen.	달이 떴어요.
+11144	to rise (the moon, the sun)	뜨다
+11145	I am going to Nepal next month.	다음 달에 네팔에 가요.
+11146	Drink water often.	물을 자주 마시세요.
+11147	I work.	일을 해요.
+11148	The work is finished.	일이 끝났어요.
+11149	What kind of work do you do?	무슨 일 해요?
+11150	Please come quickly.	빨리 오세요.
+11151	Eat quickly.	빨리 먹어요.
+11152	Go to the hospital quickly.	빨리 병원에 가세요.
+11153	I don't know	몰라요
+11154	I don't know.	저는 몰라요.
+11155	I don't know the way.	길을 몰라요.
+11156	Sorry, I don't really know.	미안해요, 잘 몰라요.
+11157	can do	할 수 있어요
+11158	I can do it by myself.	혼자 할 수 있어요.
+11159	I can speak Korean.	한국말 할 수 있어요.
+11160	I can do this assignment.	이 과제는 제가 할 수 있어요.
+11161	Can you do this work?	이 일 할 수 있어요?
+11162	Yes, I can. I will do it quickly.	네, 할 수 있어요. 빨리 할게요.
+11163	Final ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ are written differently, but they all sound [ㄷ] (t).	
+11164	Final ㅅ ㅈ ㅊ ㅌ ㅎ sound [ㄷ] alone, but keep their own sound before a vowel.	받침 ㅅ ㅈ ㅊ ㅌ ㅎ은 혼자서는 [ㄷ], 모음 앞에서는 제 소리로 납니다.
+11165	Alone, they all sound [ㄷ], but when a vowel comes after, the original sound comes back: 옷[옫], 옷이[오시], 꽃이[꼬치], 끝에[끄테].	혼자 있을 때는 모두 [ㄷ]이지만, 뒤에 모음이 오면 원래 소리가 살아납니다. 옷[옫], 옷이[오시], 꽃이[꼬치], 끝에[끄테].
+11166	So in dictation, think of the sound with "이" or "에" added after it, and you will know the letter.	그래서 받아쓸 때는 뒤에 "이"나 "에"를 붙인 소리를 떠올리면 글자를 알 수 있습니다.
+11167	I put on clothes.	옷을 입어요.
+11168	The clothes are pretty.	옷이 예뻐요.
+11169	The clothes are small. Please change them for a bigger size.	옷이 작아요. 큰 걸로 바꿔 주세요.
+11170	to change, to exchange	바꾸다
+11171	I sleep during the day.	낮에 자요.
+11172	It is hot during the day.	낮에 더워요.
+11173	I work during the day and study at night.	낮에는 일하고 밤에는 공부해요.
+11174	The flowers have bloomed.	꽃이 피었어요.
+11175	Where is the flower shop?	꽃집이 어디에 있어요?
+11176	I do it to the end.	끝까지 해요.
+11177	The end of the movie is sad.	영화 끝이 슬퍼요.
+11178	sad	슬프다
+11179	Please stand at the end of the line.	줄 끝에 서세요.
+11180	line, queue	줄
+11181	to have; to be (there)	있다
+11182	(I) am at home.	집에 있다.
+11183	(I) have time.	시간이 있다.
+11184	There is a pharmacy nearby.	근처에 약국이 있다.
+11185	It tastes good.	맛이 좋아요.
+11186	What flavor is it?	무슨 맛이에요?
+11187	How are these clothes?	이 옷 어때요?
+11188	It is pretty because it has flowers on it.	꽃이 있어서 예뻐요.
+11189	sickle	
+11190	When ㄴ or ㅁ comes after final ㅂ ㄷ ㄱ, the final consonant changes to ㅁ ㄴ ㅇ. This is why "합니다" is read [함니다].	받침 ㅂ ㄷ ㄱ 뒤에 ㄴ이나 ㅁ이 오면, 받침이 ㅁ ㄴ ㅇ으로 바뀝니다. "합니다"를 [함니다]로 읽는 이유입니다.
+11191	Final ㅂ ㄷ ㄱ sound like ㅁ ㄴ ㅇ before ㄴ ㅁ.	받침 ㅂ ㄷ ㄱ은 ㄴ ㅁ 앞에서 ㅁ ㄴ ㅇ으로 소리 납니다.
+11192	Rule: ㅂ → ㅁ, ㄷ → ㄴ, ㄱ → ㅇ. 합니다[함니다], 닫는[단는], 한국말[한궁말].	규칙: ㅂ → ㅁ, ㄷ → ㄴ, ㄱ → ㅇ. 합니다[함니다], 닫는[단는], 한국말[한궁말].
+11193	The spelling does not change. You write "합니다"; only when you read it is it [함니다].	글자는 바꾸지 않습니다. 쓸 때는 "합니다", 읽을 때만 [함니다]입니다.
+11194	do (formal)	합니다
+11195	I will contact you again tomorrow.	내일 다시 연락합니다.
+11196	am, is, are (formal)	입니다
+11197	I am Sam.	저는 샘입니다.
+11198	I am the person in charge today.	오늘 담당자는 저입니다.
+11199	Thank you for using our service.	이용해 주셔서 감사합니다.
+11200	Korean is difficult.	한국말이 어려워요.
+11201	I don't speak Korean well. Please speak slowly.	한국말을 잘 못해요. 천천히 말해 주세요.
+11202	to be bad at, cannot do	못하다
+11203	I came last year.	작년에 왔어요.
+11204	last summer	작년 여름
+11205	I came to Korea for the first time last year.	작년에 한국에 처음 왔어요.
+11206	one hundred thousand	십만
+11207	It is 100,000 won.	십만 원이에요.
+11208	100,000 dollars	십만 달러
+11209	I sent 100,000 won to Pakistan.	파키스탄에 십만 원을 보냈어요.
+11210	What country are you from?	어느 나라 사람입니까?
+11211	I am from Singapore.	싱가포르 사람입니다.
+11212	When ㄱ ㄷ ㅂ ㅅ ㅈ come after final ㄱ ㄷ ㅂ, they sound like ㄲ ㄸ ㅃ ㅆ ㅉ.	
+11213	ㄱ ㄷ ㅂ ㅅ ㅈ after final ㄱ ㄷ ㅂ become tense sounds.	받침 ㄱ ㄷ ㅂ 뒤의 ㄱ ㄷ ㅂ ㅅ ㅈ은 된소리가 됩니다.
+11214	Say them like the "k", "t", "p" after "s" in English "skin", "stop", "spin" (no puff of air). The "당" in 식당 sounds like [땅].	Say them like the "k", "t", "p" after "s" in English "skin", "stop", "spin" (no 
+11215	Let's meet in front of the school.	학교 앞에서 만나요.
+11216	I work at a restaurant.	식당에서 일해요.
+11217	The school cafeteria opens at twelve o'clock.	학교 식당은 열두 시에 열어요.
+11218	I have a lot of homework.	숙제가 많아요.
+11219	I do my homework.	숙제를 해요.
+11220	I help my younger sibling with homework.	동생 숙제를 도와줘요.
+11221	It is on the desk.	책상 위에 있어요.
+11222	The desk is big.	책상이 커요.
+11223	Please put the documents on my desk.	서류는 제 책상에 놓아 주세요.
+11224	(I) have money.	돈이 있다.
+11225	There is a club meeting today.	오늘 동아리 모임이 있다.
+11226	club (student club)	동아리
+11227	Where is the entrance?	입구가 어디예요?
+11228	Let's meet at the entrance.	입구에서 만나요.
+11229	Come out of subway exit number 1.	지하철 일 번 입구로 나오세요.
+11230	Where is the restaurant?	식당이 어디예요?
+11231	It is at the school entrance.	학교 입구에 있어요.
+11232	When ㅎ meets ㄱ ㄷ ㅂ ㅈ, the two join and sound like ㅋ ㅌ ㅍ ㅊ.	
+11233	ㅎ + ㄱ ㄷ ㅂ ㅈ become ㅋ ㅌ ㅍ ㅊ.	ㅎ + ㄱ ㄷ ㅂ ㅈ은 ㅋ ㅌ ㅍ ㅊ이 됩니다.
+11234	It is the same whether ㅎ comes first or second: 좋다[조타], 축하[추카], 입학[이팍], 못하다[모타다].	ㅎ이 앞에 있어도 뒤에 있어도 같습니다. 좋다[조타], 축하[추카], 입학[이팍], 못하다[모타다].
+11235	Say them like a strong English "k", "t", "p", "ch", with a puff of air.	Say them like a strong English "k", "t", "p", "ch", with a puff of air.
+11236	The weather is good.	날씨가 좋다.
+11237	I feel good.	기분이 좋다.
+11238	feeling, mood	기분
+11239	This room gets good sunlight.	이 방은 햇빛이 좋다.
+11240	Congratulations.	축하합니다.
+11241	marriage, wedding	결혼
+11242	How do I use this?	이거 어떻게 사용해요?
+11243	There are many cars in the morning.	아침 시간에는 차가 많다.
+11244	Congratulations on entering school.	입학을 축하해요.
+11245	entrance exam	입학 시험
+11246	My younger sibling starts university this year.	동생이 올해 대학교에 입학해요.
+11247	I can't speak Korean well.	한국말을 못해요.
+11248	Thank you. I feel good.	감사합니다. 기분이 좋아요.
+11249	If a vowel comes after final ㅎ, the ㅎ is silent. ㅎ between vowels also sounds weak.	
+11250	Final ㅎ is silent before a vowel.	받침 ㅎ은 모음 앞에서 소리 나지 않습니다.
+11251	When said fast, "전화" and "은행" sound like [저놔] and [으냉]. When said slowly, the ㅎ is pronounced.	"전화", "은행"은 빨리 말하면 [저놔], [으냉]처럼 들립니다. 천천히 말할 때는 ㅎ을 냅니다.
+11252	Is this time OK? Yes, that's good.	이 시간 괜찮아요? 네, 좋아요.
+11253	to be OK, to be fine	괜찮다
+11254	Please eat a lot.	많이 드세요.
+11255	Does it hurt a lot?	많이 아파요?
+11256	Did you wait long?	많이 기다렸어요?
+11257	it's OK	괜찮아요
+11258	I'm OK.	저는 괜찮아요.
+11259	Did you get hurt? Are you OK?	다쳤어요? 괜찮아요?
+11260	Please call me.	전화 주세요.
+11261	There is a phone call.	전화가 왔어요.
+11262	I will call you again later.	나중에 다시 전화할게요.
+11263	I don't like it, I don't want to	싫어요
+11264	I don't like it.	저는 싫어요.
+11265	I don't like spicy food.	매운 음식은 싫어요.
+11266	I don't want alcohol. Juice, please.	술은 싫어요. 주스 주세요.
+11267	put (it)	놓으세요
+11268	Please put it here.	여기에 놓으세요.
+11269	Please put your bags over there.	짐은 저쪽에 놓으세요.
+11270	bags, luggage	짐
+11271	No, it's OK.	아니요, 괜찮아요.
+11272	When "이" comes after final ㄷ ㅌ, they sound [지], [치].	
+11273	Final ㄷ ㅌ become [ㅈ], [ㅊ] before "이".	ㄷ ㅌ 받침은 "이" 앞에서 [ㅈ], [ㅊ]이 됩니다.
+11274	You hear "같이" very often at school. It is not [가티] but [가치].	"같이"는 학교에서 아주 자주 듣습니다. [가티]가 아니라 [가치]입니다.
+11275	Shall we eat together after class?	수업 끝나고 같이 밥 먹을까요?
+11276	(not) necessarily, go out of your way to	굳이
+11277	You don't have to come.	굳이 안 와도 돼요.
+11278	Don't bother buying it.	굳이 사지 마세요.
+11279	You don't have to do it today.	굳이 오늘 안 해도 돼요.
+11280	Please stick it here.	여기에 붙이세요.
+11281	I put a stamp on it.	우표를 붙여요.
+11282	stamp	우표
+11283	Please stick the photo here.	사진을 여기에 붙이세요.
+11284	sunrise	해돋이
+11285	I watch the sunrise.	해돋이를 봐요.
+11286	The sunrise is beautiful.	해돋이가 아름다워요.
+11287	On New Year's Day, I go to see the sunrise.	새해 첫날 해돋이를 보러 가요.
+11288	end (+ 이)	끝이
+11289	There is no end.	끝이 없어요.
+11290	to come (to an end)	나다
+11291	I will contact you when the work is finished.	일이 끝이 나면 연락할게요.
+11292	Let's have lunch together.	점심 같이 먹어요.
+11293	Good. Let's go together.	좋아요. 같이 가요.
+11294	When ㄴ and ㄹ meet, both sound like ㄹ.	
+11295	When ㄴ and ㄹ meet, they sound [ㄹㄹ].	ㄴ과 ㄹ이 만나면 [ㄹㄹ]로 소리 납니다.
+11296	[ㄹㄹ] is a long [ll] with the tip of the tongue held on the gum.	[ㄹㄹ]은 혀끝을 붙인 채 길게 내는 [ll]입니다.
+11297	Please contact me.	연락 주세요.
+11298	There is no news.	연락이 없어요.
+11299	Please contact me when you arrive.	도착하면 연락해 주세요.
+11300	I rest on Seollal.	설날에 쉬어요.
+11301	We eat rice cake soup on Seollal.	설날에 떡국을 먹어요.
+11302	There are no classes on Seollal.	설날에는 학교가 쉬어요.
+11303	one year	일 년
+11304	I studied Korean for one year.	일 년 동안 한국어를 공부했어요.
+11305	for, during	동안
+11306	One year has passed.	일 년이 지났어요.
+11307	The visa is valid for one year.	비자는 일 년 동안 유효해요.
+11308	management, care	관리
+11309	time management	시간 관리
+11310	health care	건강 관리
+11311	Please ask the dormitory management office.	기숙사 관리 사무실에 물어보세요.
+11312	convenient	편리하다
+11313	Transportation is convenient.	교통이 편리해요.
+11314	traffic, transportation	교통
+11315	The subway is convenient.	지하철이 편리해요.
+11316	It is convenient to have a transportation card.	교통 카드가 있으면 편리하다.
+11317	Yes, I will contact you.	네, 연락할게요.
+11318	Sentences ending in "-아요/어요" look the same, but if the end goes up, it is a question; if it goes down, it is an answer.	"-아요/어요"로 끝나는 말은 글자가 같아도 끝을 올리면 묻는 말, 내리면 답하는 말입니다.
+11319	If the end goes up, it is a question; if it goes down, it is an answer.	끝을 올리면 묻는 말, 내리면 답하는 말입니다.
+11320	English often adds "do" or changes the word order to ask a question, but Korean adds no word. You just raise your voice at the end.	English often adds "do" or changes the word order to ask a question, but Korean 
+11321	Korean has no tones. Even if the pitch of a word is different, the meaning does not change.	한국어에는 성조가 없습니다. 낱말의 높낮이가 달라도 뜻은 바뀌지 않습니다.
+11322	Are you going home?	집에 가요?
+11323	Are you going to school?	학교에 가요?
+11324	Does this bus go to the airport?	이 버스 공항에 가요?
+11325	I am going.	가요.
+11326	Yes, I am going home.	네, 집에 가요.
+11327	I am going now.	지금 가요.
+11328	Yes, it goes to the airport.	네, 공항에 가요.
+11329	Are you a student?	학생이에요?
+11330	Is your younger brother/sister a student?	동생은 학생이에요?
+11331	Are you a student at a Korean language academy?	한국어 학원 학생이에요?
+11332	academy, private school	학원
+11333	My younger brother/sister is a student.	동생은 학생이에요.
+11334	Yes, I am a student.	네, 저는 학생이에요.
+11335	Do you have it?	있어요?
+11336	Do you have time?	시간 있어요?
+11337	Do you have a small size?	작은 사이즈 있어요?
+11338	Yes, I ate.	네, 먹었어요.
+11339	In questions with "어디, 뭐, 언제", say that word high and strong, and raise or lower the end only a little.	
+11340	If there is a question word, say it strongly.	의문사가 있으면 의문사를 세게 말합니다.
+11341	Even "어디 가요?" means "Are you going somewhere?" if you raise the end high.	Even "어디 가요?" means "어딘가에 가요?" (Are you going somewhere?) if you raise the end h
+11342	In English, the question word comes at the start of the sentence (Where are you going?), but in Korean it comes right before the verb (어디 가요).	In English, the question word comes at the start of the sentence (Where are you 
+11343	Where are you going now?	지금 어디 가요?
+11344	Where are you going on the weekend?	주말에 어디 가요?
+11345	What are you doing today?	오늘 뭐 해요?
+11346	What are you doing now?	지금 뭐 해요?
+11347	What do you do on your day off?	쉬는 날에 뭐 해요?
+11348	When is the professor coming?	교수님은 언제 와요?
+11349	When is your friend coming?	친구가 언제 와요?
+11350	When does the package come?	택배는 언제 와요?
+11351	Who is this person?	이분은 누구예요?
+11352	this person (polite)	이분
+11353	Who is in charge?	담당자가 누구예요?
+11354	How much is one apple?	사과 하나에 얼마예요?
+11355	How much is the taxi fare?	택시비가 얼마예요?
+11356	I am going to a restaurant.	식당에 가요.
+11357	When are you coming back?	언제 와요?
+11358	The same "-세요" can be a request or an order, depending on the tone. Let's practice hearing the tone at school and at a part-time job.	같은 "-세요"도 말투에 따라 부탁이 되기도 하고 지시가 되기도 합니다. 학교와 아르바이트하는 곳에서 말투를 알아듣는 연습입니다.
+11359	Soft and long is a request; short and cut off is an order.	부드럽게 늘이면 부탁, 짧게 끊으면 지시입니다.
+11360	If the end is soft and long, it is a request. If it is short and strong, it is an order.	끝을 부드럽게 늘이면 부탁, 짧고 세게 끊으면 지시입니다.
+11361	When Koreans speak fast and strongly, it often means they are in a hurry, not angry.	한국 사람의 빠르고 센 말투는 화난 것이 아니라 급하다는 뜻일 때가 많습니다.
+11362	One bag, please.	봉투 하나 주세요.
+11363	envelope, bag	봉투
+11364	do (polite)	하세요
+11365	Be careful.	조심하세요.
+11366	Wash your hands well before you do it.	손을 깨끗이 씻고 하세요.
+11367	clean, cleanly	깨끗이
+11368	please do (formal)	하십시오
+11369	Please separate your recycling in the dormitory.	기숙사에서는 분리수거를 하십시오.
+11370	separating recycling	분리수거
+11371	Please be quiet.	조용히 하십시오.
+11372	Please do your course registration by tomorrow.	수강 신청은 내일까지 하십시오.
+11373	Just a moment, please wait.	잠깐만요, 기다려 주세요.
+11374	Excuse me, I'm coming through.	잠깐만요, 지나갈게요.
+11375	to pass by	지나가다
+11376	Just a moment, I'll write it down.	잠깐만요, 메모할게요.
+11377	to write down, to take a note	메모하다
+11378	hurry	빨리요
+11379	Hurry, hurry!	빨리요, 빨리!
+11380	Hurry, the bus is coming!	빨리요, 버스가 와요!
+11381	Hurry, the door is closing!	빨리요, 문 닫아요!
+11382	Just a moment. Please help me with this.	잠깐만요. 이것 좀 도와주세요.
+11383	Yes, what should I do?	네, 뭐 할까요?
+11384	Listen again to the confusing pairs of sounds you have learned and choose.	
+11385	Learn confusing sounds by listening and speaking in pairs.	헷갈리는 소리는 짝으로 듣고 말하며 익힙니다.
+11386	Three things English speakers should be most careful about: tell apart plain, strong and tight sounds (ㄱ ㅋ ㄲ), do not add a vowel after a final consonant, and do not say ㅓ and ㅗ (or ㅡ and ㅜ) the same.	Three things English speakers should be most careful about: tell apart plain, st
+11387	Almost every place where spelling and sound differ can be explained by four rules: linking, nasal sounds, tense sounds, and strong (aspirated) sounds.	글자와 소리가 다른 곳은 연음, 콧소리, 된소리, 거센소리 네 가지 규칙으로 거의 다 설명됩니다.
+11388	I turn off the light.	불 꺼요.
+11389	Fire! Get outside!	불이야! 밖으로 나가세요!
+11390	There is a lot of grass.	풀이 많아요.
+11391	I stick the documents with glue.	서류를 풀로 붙여요.
+11392	The water is not coming out.	물이 안 나와요.
+11393	I open the door.	문 열어요.
+11394	The door is broken.	문이 고장 났어요.
+11395	I wash the rice.	쌀 씻어요.
+11396	We are out of rice.	쌀이 다 떨어졌어요.
+11397	to fall; to run out	떨어지다
+11398	I am twenty years old.	스무 살이에요.
+11399	I gained weight after coming to Korea.	한국에 와서 살이 쪘어요.
+11400	Did you turn off the light?	불 껐어요?
+11401	Yes, I closed the door too.	네, 문도 닫았어요.
+11402	Learn words for size and amount in pairs of opposites. Like in English, the describing word comes before the noun.	크기와 양을 나타내는 말을 반대말과 짝지어 배웁니다. 영어와 같이 꾸미는 말이 명사 앞에 옵니다.
+11403	For size use "크다·작다"; for amount use "많다·적다".	크기는 "크다·작다", 양은 "많다·적다"입니다.
+11404	Before a noun they become "큰, 작은, 많은, 적은, 긴, 짧은, 높은, 낮은, 넓은, 좁은": "big box" = "큰 상자".	Before a noun they become "큰, 작은, 많은, 적은, 긴, 짧은, 높은, 낮은, 넓은, 좁은". "big box" = "큰
+11405	"작다" (small in size) and "적다" (little in amount) sound similar, but they are different words.	"작다" (small in size) and "적다" (little in amount) sound similar, but they are dif
+11406	This box is big.	이 상자는 커요.
+11407	This T-shirt is too big. Please change it for a smaller size.	티셔츠가 커요. 작은 걸로 바꿔 주세요.
+11408	The shoes are too small.	신발이 작아요.
+11409	Your voice is quiet. Please speak loudly.	목소리가 작아요. 크게 말해 주세요.
+11410	The letters are small, so I can't see them well.	글씨가 작아서 잘 안 보여요.
+11411	handwriting, letters	글씨
+11412	to be seen, can see	보이다
+11413	I have a lot of homework today.	오늘은 숙제가 많아요.
+11414	There are many people at the market.	시장에 사람이 많아요.
+11415	There are many people at the supermarket on weekends.	주말에는 마트에 사람이 많아요.
+11416	few, little	적다
+11417	My allowance is small.	용돈이 적어요.
+11418	pocket money, allowance	용돈
+11419	There are few customers today.	오늘은 손님이 적어요.
+11420	I had few part-time hours this month, so my part-time pay went down.	이번 달은 아르바이트 시간이 적어서 아르바이트비가 줄었어요.
+11421	to decrease, to go down	줄다
+11422	These pants are long.	이 바지는 길어요.
+11423	The line is too long.	줄이 너무 길어요.
+11424	line (of people)	줄
+11425	The line at the bank was long, so I waited for an hour.	은행에 줄이 길어서 한 시간 기다렸어요.
+11426	rope, line	줄
+11427	The break is short.	쉬는 시간이 짧아요.
+11428	I cut my hair short.	머리를 짧게 잘랐어요.
+11429	hair, head	머리
+11430	Lunch break is short, so I have to eat quickly.	점심시간이 짧아서 빨리 먹어야 해요.
+11431	That building is tall.	저 건물은 높아요.
+11432	The shelf is high, so I need a ladder.	선반이 높아서 사다리가 필요해요.
+11433	ladder	사다리
+11434	low	낮다
+11435	The ceiling is low.	천장이 낮아요.
+11436	ceiling	천장
+11437	The chair is a little low.	의자가 좀 낮아요.
+11438	The temperature is low today, so dress warmly.	오늘은 기온이 낮으니까 따뜻하게 입으세요.
+11439	temperature (air)	기온
+11440	wide, spacious	넓다
+11441	The room is spacious.	방이 넓어요.
+11442	The school sports field is wide.	학교 운동장이 넓어요.
+11443	sports field	운동장
+11444	The new dorm rooms are spacious, so it's nice.	새 기숙사는 방이 넓어서 좋아요.
+11445	The road is narrow.	길이 좁아요.
+11446	The dorm room is small.	기숙사 방이 좁아요.
+11447	The hallway is narrow, so don't run.	복도가 좁으니까 뛰지 마세요.
+11448	Sam, please bring the big box.	샘 씨, 큰 상자를 가져오세요.
+11449	This one? Is this one too small?	이거요? 이건 너무 작아요?
+11450	Yes, there are a lot of books, so we need a bigger one.	네, 책이 많으니까 더 큰 게 필요해요.
+11451	short (height)	
+11452	big ↔ small	크다
+11453	many ↔ few	많다
+11454	long ↔ short	길다
+11455	high ↔ low	높다
+11456	wide ↔ narrow	넓다
+11457	big box	
+11458	Learn words for price, weight and thickness in pairs of opposites.	
+11459	For price use "비싸다·싸다", for weight "무겁다·가볍다", for thickness "두껍다·얇다".	값은 "비싸다·싸다", 무게는 "무겁다·가볍다", 두께는 "두껍다·얇다"입니다.
+11460	"무겁다, 가볍다, 두껍다" are ㅂ irregular: 무거워요, 가벼워요, 두꺼워요, 무거운, 가벼운, 두꺼운.	"무겁다, 가볍다, 두껍다"는 ㅂ 불규칙입니다. 무거워요, 가벼워요, 두꺼워요, 무거운, 가벼운, 두꺼운.
+11461	When you bargain, say "너무 비싸요. 좀 싸게 해 주세요" (It's too expensive. Please give me a discount).	값을 깎을 때 "너무 비싸요. 좀 싸게 해 주세요"라고 합니다.
+11462	"싸다" means "cheap" and is used only for prices. For "right, correct" Korean uses "맞다".	"싸다" means "cheap" and is used only for prices. For "right, correct" use "맞다".
+11463	Taxis are expensive. Take the bus.	택시는 비싸요. 버스를 타요.
+11464	Exchanging money at the airport is expensive.	공항에서 환전하면 비싸요.
+11465	to exchange money	환전하다
+11466	These clothes are cheap and good.	이 옷은 싸고 좋아요.
+11467	If you go late in the evening, side dishes at the supermarket are cheap.	저녁 늦게 가면 마트 반찬이 싸요.
+11468	This box is heavy.	이 상자는 무거워요.
+11469	My bag is heavy, so it's hard.	가방이 무거워서 힘들어요.
+11470	If it's heavy, lift it together, two people.	무거우면 둘이서 같이 드세요.
+11471	light (weight)	가볍다
+11472	This bag is light.	이 가방은 가벼워요.
+11473	This box is light, so I can lift it alone.	이 상자는 가벼우니까 혼자 들 수 있어요.
+11474	Stack the light boxes on top.	가벼운 상자는 위에 쌓으세요.
+11475	to stack, to pile up	쌓다
+11476	In winter we wear thick clothes.	겨울에는 두꺼운 옷을 입어요.
+11477	The book is very thick.	책이 아주 두꺼워요.
+11478	In winter you need a thick blanket.	겨울에는 두꺼운 이불이 필요해요.
+11479	This paper is thin.	이 종이는 얇아요.
+11480	If you wear thin clothes, you will be cold.	얇은 옷을 입으면 추워요.
+11481	cold (weather)	춥다
+11482	Thin gloves tear quickly.	얇은 장갑은 금방 찢어져요.
+11483	to tear, to rip	찢어지다
+11484	How much is this jacket?	이 점퍼 얼마예요?
+11485	jacket (padded jumper)	점퍼
+11486	It's 120,000 won. It's thick and light.	십이만 원이에요. 두껍고 가벼워요.
+11487	It's a bit expensive. Do you have a cheaper one?	좀 비싸네요. 더 싼 거 있어요?
+11488	cheap (price)	싸다
+11489	This one is 80,000 won, but it's a little thin.	이건 팔만 원인데 조금 얇아요.
+11490	eighty thousand	팔만
+11491	expensive ↔ cheap	비싸다
+11492	heavy ↔ light	무겁다
+11493	thick ↔ thin	두껍다
+11494	English uses "hot" and "cold" for both weather and things, but Korean uses different words for weather and for things.	English uses "hot" and "cold" for both weather and things, but Korean uses diffe
+11495	For weather use "덥다·춥다"; for things use "뜨겁다·차갑다".	날씨는 "덥다·춥다", 물건은 "뜨겁다·차갑다"입니다.
+11496	English "hot" is two words in Korean. For weather use "덥다"; for things you touch and feel use "뜨겁다". Don't say "날씨가 뜨거워요".	English "hot" is two words in Korean. For weather use "덥다"; for things you touch
+11497	Koreans eat hot soup and say "시원하다". It means their stomach feels good and they feel refreshed.	한국 사람은 뜨거운 국을 먹고 "시원하다"고 합니다. 속이 풀려서 개운하다는 뜻입니다.
+11498	Four of the six words are ㅂ irregular: 더워요, 추워요, 뜨거워요, 차가워요.	여섯 낱말 가운데 넷이 ㅂ 불규칙입니다. 더워요, 추워요, 뜨거워요, 차가워요.
+11499	If it's hot, rest in the shade during your break.	더우면 쉬는 시간에 그늘에서 쉬세요.
+11500	Winter in Korea is cold.	한국의 겨울은 추워요.
+11501	of, 's	-의
+11502	It's cold, so wear a lot of clothes.	추우니까 옷을 많이 입으세요.
+11503	Even if it's cold, don't turn the boiler up too high.	추워도 보일러를 너무 세게 틀지 마세요.
+11504	strong (세게 = strongly, high)	세다
+11505	hot (things)	뜨겁다
+11506	A bowl taken out of the microwave is hot.	전자레인지에서 꺼낸 그릇은 뜨거워요.
+11507	bowl, dish	그릇
+11508	cold (things)	차갑다
+11509	If you drink too much cold water, you'll get a stomachache.	차가운 물을 너무 많이 마시면 배가 아파요.
+11510	Warm water, please.	따뜻한 물을 주세요.
+11511	The weather is warm today.	오늘은 날씨가 따뜻해요.
+11512	If you catch a cold, drink warm water often.	감기에 걸리면 따뜻한 물을 자주 드세요.
+11513	a cold (illness)	감기
+11514	A glass of cool water, please.	시원한 물 한 잔 주세요.
+11515	glass, cup	잔
+11516	After class, let's have a cool drink.	수업 끝나고 시원한 음료수 한잔해요.
+11517	It's really cold today, isn't it?	오늘 정말 춥지요?
+11518	Yes, my hands are so cold.	네, 손이 너무 차가워요.
+11519	Do you want to drink some warm coffee?	따뜻한 커피 마실래요?
+11520	Sounds good. It's hot, so I'll drink it slowly.	좋아요. 뜨거우니까 천천히 마실게요.
+11521	hot ↔ cold	날씨, 몸의 느낌
+11522	warm ↔ cool	기분 좋은 온도
+11523	Learn words for good and bad in pairs of opposites.	
+11524	English often makes opposites with "not" or "un-" (not good, unhappy), but Korean often has a separate word (나쁘다). "안 좋아요" can also be used, and it sounds softer.	English often makes opposites with "not" or "un-" (not good, unhappy), but Korea
+11525	Pairs with "있다 ↔ 없다": 재미있다·재미없다, 맛있다·맛없다. Words that become opposite with "불-": 편하다·불편하다, 가능하다·불가능하다.	"있다 ↔ 없다"로 짝이 되는 말: 재미있다·재미없다, 맛있다·맛없다. "불-"이 붙어 반대가 되는 말: 편하다·불편하다, 가능하다·불가능하다.
+11526	This department has a good atmosphere.	이 학과는 분위기가 좋아요.
+11527	atmosphere, mood	분위기
+11528	This app is good because the transfer fee is cheap.	이 앱을 쓰면 송금 수수료가 싸서 좋아요.
+11529	Smoking is bad for your health.	담배는 몸에 나빠요.
+11530	cigarette, tobacco	담배
+11531	I'm in a bad mood today.	오늘은 기분이 나빠요.
+11532	On days with bad fine dust, wear a mask.	미세먼지가 나쁜 날은 마스크를 쓰세요.
+11533	This assignment is easy.	이 과제는 쉬워요.
+11534	It was hard at first, but now it's easy.	처음에는 어려웠는데 지금은 쉬워요.
+11535	difficult, hard	어렵다
+11536	Korean pronunciation is difficult.	한국어 발음이 어려워요.
+11537	This question is too difficult.	이 문제는 너무 어려워요.
+11538	question, problem	문제
+11539	If the documents are difficult, take them to the center.	서류가 어려우면 센터에 가져가세요.
+11540	center	센터
+11541	This movie is fun.	이 영화는 재미있어요.
+11542	Life in Korea is fun.	한국 생활이 재미있어요.
+11543	Studying with Korean dramas is fun.	한국 드라마로 공부하면 재미있어요.
+11544	drama, TV series	드라마
+11545	boring, not fun	재미없다
+11546	That book is boring.	그 책은 재미없어요.
+11547	Being alone is boring.	혼자 있으면 재미없어요.
+11548	Only studying is boring, so let's go out on the weekend.	공부만 하면 재미없으니까 주말에 놀러 가요.
+11549	to play, to hang out	놀다
+11550	These shoes are comfortable.	이 신발은 편해요.
+11551	Dorm life is comfortable.	기숙사 생활이 편해요.
+11552	If you live near the school, getting to school is easy.	학교 근처에 살면 학교 다니기가 편해요.
+11553	nearby, near	근처
+11554	to go (regularly)	다니다
+11555	uncomfortable, inconvenient	불편하다
+11556	Transportation is inconvenient.	교통이 불편해요.
+11557	transportation, traffic	교통
+11558	We don't understand each other's language, so it's hard.	말이 안 통해서 불편해요.
+11559	language, words	말
+11560	to get through, to understand each other	통하다
+11561	If anything is inconvenient, please tell me.	불편한 점이 있으면 말씀하세요.
+11562	point, thing	점
+11563	How is your new part-time job? Is it hard?	새 아르바이트는 어때요? 어려워요?
+11564	No, it's easy. But the uniform is a bit uncomfortable.	아니요, 쉬워요. 그런데 유니폼이 좀 불편해요.
+11565	uniform	유니폼
+11566	Are the people you work with nice?	같이 일하는 사람들은 좋아요?
+11567	Yes, they are all nice and fun.	네, 모두 좋고 재미있어요.
+11568	all, everyone	모두
+11569	good ↔ bad	좋다
+11570	easy ↔ difficult	쉽다
+11571	fun ↔ boring	재미있다
+11572	comfortable, convenient ↔ inconvenient	편하다
+11573	Learn words for the condition of things and people in pairs of opposites.	
+11574	"빠르다" is 르 irregular (빨라요), "바쁘다" drops ㅡ (바빠요), and "더럽다, 시끄럽다" are ㅂ irregular (더러워요, 시끄러워요).	"빠르다"는 르 불규칙(빨라요), "바쁘다"는 ㅡ 탈락(바빠요), "더럽다, 시끄럽다"는 ㅂ 불규칙(더러워요, 시끄러워요)입니다.
+11575	To describe a verb: 빨리 (quickly), 천천히 (slowly), 깨끗이 (cleanly), 조용히 (quietly): "조용히 하세요."	To describe a verb: 빨리 (quickly), 천천히 (slowly), 깨끗이 (cleanly), 조용히 (quietly). "조
+11576	The room is clean.	방이 깨끗해요.
+11577	Wash your hands clean.	손을 깨끗하게 씻으세요.
+11578	In restaurant work, your hands must be clean.	식당 일은 손이 깨끗해야 해요.
+11579	My sneakers are dirty.	운동화가 더러워요.
+11580	The floor is dirty. Please clean it.	바닥이 더러워요. 청소하세요.
+11581	Put dirty clothes in the laundry basket.	더러운 옷은 세탁 바구니에 넣으세요.
+11582	basket	바구니
+11583	Sam works fast with his hands.	샘 씨는 손이 빨라요.
+11584	If you're in a hurry, a taxi is faster.	급하면 택시가 빨라요.
+11585	urgent, in a hurry	급하다
+11586	The internet is slow.	인터넷이 느려요.
+11587	The bus is too slow.	버스가 너무 느려요.
+11588	The dorm Wi-Fi is slow.	기숙사 와이파이가 느려요.
+11589	I'm busy these days because of exams.	요즘 시험 때문에 바빠요.
+11590	I was busy, so I couldn't eat.	바빠서 밥을 못 먹었어요.
+11591	At the end of the semester there are many assignments, so I'm busy.	학기 말에는 과제가 많아서 바빠요.
+11592	I'm free in the afternoon.	오후에는 한가해요.
+11593	I'm free on weekends.	주말에는 한가해요.
+11594	When I'm free, I study Korean.	한가할 때 한국어 공부를 해요.
+11595	The dorm is quiet.	기숙사가 조용해요.
+11596	Please be quiet in the library.	도서관에서는 조용히 하세요.
+11597	Please be quiet after 10 p.m.	밤 열 시 이후에는 조용히 해 주세요.
+11598	noisy, loud	시끄럽다
+11599	The noise from the next room is loud.	옆방 소리가 시끄러워요.
+11600	the room next door	옆방
+11601	It was noisy outside, so I couldn't sleep.	밖이 시끄러워서 못 잤어요.
+11602	It's hard to study in a noisy place.	시끄러운 곳에서는 공부하기 어려워요.
+11603	Sam, the table is a bit dirty. Please wipe it clean.	샘 씨, 테이블이 좀 더러워요. 깨끗하게 닦아 주세요.
+11604	Okay. I'm busy now. Can I do it a little later?	네. 지금 바쁜데 조금 이따가 해도 돼요?
+11605	a little later	이따가
+11606	Yes, do it when you're free.	네, 한가할 때 하세요.
+11607	clean ↔ dirty	깨끗하다
+11608	fast ↔ slow	빠르다
+11609	busy ↔ free	바쁘다
+11610	quiet ↔ noisy, loud	조용하다
+11611	Learn words for states you check and talk about at school and in the dorm, in pairs of opposites.	
+11612	Use "다르다" (different) and "틀리다" (wrong) correctly. Koreans also often mix them up, but the meanings are different.	Use "다르다" (different) and "틀리다" (wrong) correctly. Koreans also often mix them u
+11613	When checking, ask "맞아요?" (Is it right?) or "이거하고 같아요?" (Is it the same as this?). When you compare answers with a friend, say "제 답은 달라요" (My answer is different).	확인할 때 "맞아요?", "이거하고 같아요?"라고 묻습니다. 친구와 답을 맞혀 볼 때 "제 답은 달라요"라고 말합니다.
+11614	This road is safe.	이 길이 안전해요.
+11615	Korea is safe even at night.	한국은 밤에도 안전해요.
+11616	At night it's safer to take the main road.	밤에는 큰길로 가는 게 안전해요.
+11617	Looking at your phone while riding a bike is dangerous.	자전거를 타면서 휴대폰을 보면 위험해요.
+11618	It's dangerous to go alone.	혼자 가면 위험해요.
+11619	Motorbikes are dangerous on rainy days.	비 오는 날 오토바이는 위험해요.
+11620	The answer was right.	답이 맞았어요.
+11621	wrong	틀리다
+11622	The number is wrong.	숫자가 틀렸어요.
+11623	number, figure	숫자
+11624	The address was wrong.	주소가 틀렸어요.
+11625	If the account number is wrong, the money won't go through.	계좌 번호가 틀리면 돈이 안 가요.
+11626	same	같다
+11627	The two are the same size.	두 개가 크기가 같아요.
+11628	I'll have the same, please.	저도 같은 걸로 주세요.
+11629	The colors are different.	색이 달라요.
+11630	Korea and Myanmar have different cultures.	한국과 미얀마는 문화가 달라요.
+11631	In Korea, the garbage day is different in each neighborhood.	한국은 쓰레기 버리는 날이 동네마다 달라요.
+11632	garbage, trash	쓰레기
+11633	every, each	-마다
+11634	The box is full.	상자가 가득해요.
+11635	The fridge is full of food.	냉장고에 음식이 가득해요.
+11636	If the trash can is full, please empty it.	쓰레기통이 가득하면 비워 주세요.
+11637	to empty	비우다
+11638	empty	비다
+11639	This box is empty.	이 상자는 비었어요.
+11640	Is there an empty seat?	빈자리가 있어요?
+11641	Collect empty bottles separately and throw them away.	빈 병은 따로 모아서 버려요.
+11642	to collect, to gather	모으다
+11643	Sam, is this answer the same as mine?	샘 씨, 이 답, 제 답하고 같아요?
+11644	The first part is the same, but the end is a little different.	앞부분은 같은데 끝이 조금 달라요.
+11645	first part	앞부분
+11646	That's right. My answer was wrong. I'll solve it again.	맞아요. 제 답이 틀렸어요. 다시 풀어 볼게요.
+11647	full box	
+11648	empty box	
+11649	safe ↔ dangerous	안전하다
+11650	right ↔ wrong	맞다
+11651	same ↔ different	같다
+11652	full ↔ empty	가득하다
+11653	Learn verbs of movement in pairs of opposites.	
+11654	It is made like English "go in, come out, go up": 들다 (in) + 가다 (go) = 들어가다. So there are also "들어오다, 나가다, 올라오다, 내려오다".	It is made like English "go in, come out, go up": 들다 (in) + 가다 (go) = 들어가다. So t
+11655	Choose "가다" or "오다" from where the speaker is. On the phone say "지금 갈게요" (I'm coming now), not "올게요". In English you say "coming", but in Korean you "go" to the other person.	Choose "가다" or "오다" from where the speaker is. On the phone say "지금 갈게요" (I'm co
+11656	I go to the market on the weekend.	주말에 시장에 가요.
+11657	If you are sick, don't put up with it. Go to the hospital.	아프면 참지 말고 병원에 가세요.
+11658	A friend is coming to my house.	친구가 집에 와요.
+11659	If a package comes, please leave it at the security office.	택배가 오면 경비실에 맡겨 주세요.
+11660	to leave (with someone)	맡기다
+11661	Please go into the department office.	학과 사무실에 들어가세요.
+11662	Take off your shoes and go into the room.	신발을 벗고 방에 들어가요.
+11663	Knock when you go into a room.	방에 들어갈 때 노크하세요.
+11664	Please come outside.	밖으로 나오세요.
+11665	I came out of the lecture room.	강의실에서 나왔어요.
+11666	Come out of subway exit 3.	지하철 삼 번 출구로 나오세요.
+11667	Go up by elevator.	엘리베이터로 올라가세요.
+11668	Go up the stairs, and the department office is right there.	계단으로 올라가면 바로 학과 사무실이에요.
+11669	I go down the stairs.	계단으로 내려가요.
+11670	Please go down to the basement.	지하로 내려가세요.
+11671	basement, underground	지하
+11672	If there is a fire, go down the stairs.	불이 나면 계단으로 내려가세요.
+11673	to break out (fire)	나다
+11674	I go by subway.	지하철을 타고 가요.
+11675	I take the school shuttle bus at 7:30.	학교 셔틀버스는 일곱 시 반에 타요.
+11676	to press, to push	누르다
+11677	We leave at 8.	여덟 시에 출발해요.
+11678	The bus has left.	버스가 출발했어요.
+11679	Please call me before you leave.	출발하기 전에 전화 주세요.
+11680	I arrived at school.	학교에 도착했어요.
+11681	What time do you arrive?	몇 시에 도착해요?
+11682	Please text me when you arrive.	도착하면 문자 보내 주세요.
+11683	Where do I get off to go to City Hall?	시청에 가려면 어디에서 내려요?
+11684	where, at where	어디에서
+11685	Take bus number 10 and get off at the third stop.	십 번 버스를 타고 세 번째 정류장에서 내리세요.
+11686	About how many minutes does it take?	몇 분쯤 걸려요?
+11687	If you leave now, you'll arrive in 20 minutes.	지금 출발하면 이십 분 후에 도착해요.
+11688	go in	
+11689	come in	
+11690	go out	
+11691	come out	
+11692	go ↔ come	가다
+11693	go in ↔ come out	들어가다
+11694	go up ↔ go down	올라가다
+11695	get on ↔ get off	타다
+11696	depart ↔ arrive	출발하다
+11697	go up	
+11698	Learn verbs of giving and receiving in pairs.	
+11699	For the receiver use "한테/에게"; for the giver (from) use "한테서/에게서": "친구한테 줬어요", "친구한테서 받았어요".	For the person you give to, use "한테/에게"; for the person who gave (from), use "한테
+11700	When you give something to an older or higher person, use "드리다". "교수님께 드렸어요."	윗사람에게 줄 때는 "드리다"입니다. "교수님께 드렸어요."
+11701	"빌리다" is to borrow, "빌려주다" is to lend: "돈을 빌렸어요" (I borrowed money), "돈을 빌려줬어요" (I lent money).	"빌리다" is to borrow, "빌려주다" is to lend. "돈을 빌렸어요" (I borrowed money), "돈을 빌려줬어요" 
+11702	I gave my friend a present.	친구에게 선물을 줬어요.
+11703	My roommate gave me rice cakes on Seollal.	룸메이트가 설날에 떡을 줬어요.
+11704	I got my scholarship today.	오늘 장학금을 받았어요.
+11705	I got a letter from a friend.	친구한테서 편지를 받았어요.
+11706	When you get the package, please take a photo and send it.	택배를 받으면 사진 찍어 보내 주세요.
+11707	I bought fruit at the market.	시장에서 과일을 샀어요.
+11708	I bought a used bicycle cheaply.	중고 자전거를 싸게 샀어요.
+11709	This shop sells Myanmar food.	이 가게에서 미얀마 음식을 팔아요.
+11710	This shop sells bread.	이 가게는 빵을 팔아요.
+11711	Before going back to my country, I sold the things I used.	귀국하기 전에 쓰던 물건을 팔았어요.
+11712	to return to one's country	귀국하다
+11713	I borrowed an umbrella.	우산을 빌렸어요.
+11714	I borrowed money from a friend.	친구한테 돈을 빌렸어요.
+11715	to give back, to return	돌려주다
+11716	I'll give it back tomorrow.	내일 돌려줄게요.
+11717	I returned the book I borrowed.	빌린 책을 돌려줬어요.
+11718	Return the laptop you borrowed by today.	빌린 노트북은 오늘 안에 돌려주세요.
+11719	to ask, to try asking	물어보다
+11720	I asked the way.	길을 물었어요.
+11721	I ask my senior about words I don't know.	모르는 단어는 선배에게 물어요.
+11722	Answer loudly.	크게 대답하세요.
+11723	Please answer the question.	질문에 대답해 주세요.
+11724	When your name is called, answer "네".	이름을 부르면 "네"라고 대답하세요.
+11725	Aisha, can you lend me a charger?	아이샤 씨, 충전기 좀 빌려줄 수 있어요?
+11726	charger	충전기
+11727	Sure, here. It's the one I got from a senior.	네, 여기요. 선배한테서 받은 거예요.
+11728	Thanks. I'll use it and give it back right away.	고마워요. 쓰고 바로 돌려줄게요.
+11729	thankful, thank you	고맙다
+11730	give ↔ receive	주다
+11731	buy ↔ sell	사다
+11732	borrow ↔ give back	빌리다
+11733	ask ↔ answer	묻다
+11734	lend	
+11735	Like English "open, close" and "turn on, turn off", Korean uses different words for doors and for machines.	
+11736	For doors use "열다·닫다"; for electricity use "켜다·끄다".	문은 "열다·닫다", 전기는 "켜다·끄다"입니다.
+11737	"불을 열어요" (open the light) is wrong. For things that use electricity, use "켜다, 끄다" (turn on, turn off).	Don't say "불을 열어요" for turning on a light. That is wrong. For things that use el
+11738	Opening and closing hours of shops and banks also use "열다, 닫다". "은행은 네 시에 문을 닫아요."	가게와 은행의 영업도 "열다, 닫다"입니다. "은행은 네 시에 문을 닫아요."
+11739	"끄다" becomes 꺼요, "잠그다" becomes 잠가요 (ㅡ drops), and "열다, 풀다" become 여세요, 푸세요 (ㄹ drops).	"끄다"는 꺼요, "잠그다"는 잠가요(ㅡ 탈락), "열다, 풀다"는 여세요, 푸세요(ㄹ 탈락)입니다.
+11740	to open (a door)	열다
+11741	Open the window.	창문을 여세요.
+11742	The shop opens at nine.	가게는 아홉 시에 문을 열어요.
+11743	The supermarket opens at 10 a.m.	마트는 아침 열 시에 열어요.
+11744	The post office closes at six, so go quickly.	우체국은 여섯 시에 닫으니까 빨리 가세요.
+11745	to turn on (light, machine)	켜다
+11746	Turn on the light.	불을 켜세요.
+11747	If it's hot, turn on the fan.	더우면 선풍기를 켜세요.
+11748	to turn off (light, machine)	끄다
+11749	Turn off the computer.	컴퓨터를 끄세요.
+11750	Please turn off your phone.	휴대폰을 꺼 주세요.
+11751	During class, turn off your phone's sound.	수업 중에는 휴대폰 소리를 끄세요.
+11752	Put it in the box.	상자에 넣으세요.
+11753	Don't put too much detergent in the washing machine.	세탁기에 세제를 너무 많이 넣지 마세요.
+11754	I took my passport out of my bag.	가방에서 여권을 꺼냈어요.
+11755	I took water out of the fridge.	냉장고에서 물을 꺼냈어요.
+11756	Take your alien registration card out of your wallet.	지갑에서 외국인등록증을 꺼내세요.
+11757	alien registration card (ARC)	외국인등록증
+11758	to lock, to shut off (a valve)	잠그다
+11759	Be sure to lock the door.	문을 꼭 잠그세요.
+11760	Shut off the gas valve.	가스 밸브를 잠그세요.
+11761	gas	가스
+11762	valve	밸브
+11763	Lock your room door when you go out.	외출할 때 방문을 잠그세요.
+11764	to undo, to unlock, to solve	풀다
+11765	Unfasten your seatbelt.	안전벨트를 푸세요.
+11766	seatbelt	안전벨트
+11767	I solved the test questions.	시험 문제를 풀었어요.
+11768	I forgot my password, so I can't unlock it.	비밀번호를 잊어서 잠금을 못 풀어요.
+11769	to raise, to put up, to post	올리다
+11770	Flip the switch up.	스위치를 올리세요.
+11771	switch	스위치
+11772	I posted a photo in the group chat.	사진을 단체방에 올렸어요.
+11773	I posted my vacation photos in the group chat.	휴가 사진을 단체방에 올렸어요.
+11774	to lower, to turn down	내리다
+11775	Lower the temperature.	온도를 내리세요.
+11776	Please turn the sound down a little.	소리를 좀 내려 주세요.
+11777	Don't set the air conditioner temperature too low.	에어컨 온도를 너무 내리지 마세요.
+11778	What do you need to check before leaving the lecture room?	강의실에서 나가기 전에 뭘 확인해야 해요?
+11779	Turn off the computer, turn off the lights and close the windows.	컴퓨터를 끄고, 불을 끄고, 창문을 닫습니다.
+11780	Put the remote control in the box and lock the door.	리모컨을 상자에 넣고 문을 잠급니다.
+11781	remote control	리모컨
+11782	open ↔ close	문, 창문, 상자, 가게
+11783	turn on ↔ turn off	불, 컴퓨터, 텔레비전
+11784	put in ↔ take out	안과 밖
+11785	lock ↔ unlock	자물쇠, 밸브, 단추
+11786	raise ↔ lower	위와 아래
+11787	turn off the computer	
+11788	Learn verbs often used when you move house or put things in order, in pairs of opposites.	
+11789	"풀다" is used for things that are tied, tightened or locked. In English it is "untie, loosen, unlock".	"풀다" is used for undoing anything tied, tightened or locked. In English it can b
+11790	"싣다" is ㄷ irregular: 실어요, 실으세요, 실었어요.	"싣다"는 ㄷ 불규칙입니다. 실어요, 실으세요, 실었어요.
+11791	"내리다" has many meanings: 차에서 내리다 (get off a car), 짐을 내리다 (unload), 온도를 내리다 (lower), 비가 내리다 (rain falls).	"내리다" has many meanings: 차에서 내리다 (get off a car), 짐을 내리다 (unload), 온도를 내리다 (lowe
+11792	I loaded the moving boxes into the car.	이삿짐을 차에 실었어요.
+11793	things for moving house	이삿짐
+11794	All the moving things can go in a small truck.	이삿짐은 작은 트럭에 다 실을 수 있어요.
+11795	to unload	내리다
+11796	Unload the things from the truck.	짐을 트럭에서 내리세요.
+11797	load, luggage, things	짐
+11798	Unload the boxes carefully.	상자를 조심해서 내리세요.
+11799	Be careful when you take your bags off the bus.	버스에서 짐을 내릴 때 조심하세요.
+11800	Tie it tightly with a string.	끈으로 단단히 묶으세요.
+11801	string, cord	끈
+11802	tightly, firmly	단단히
+11803	Tie your hair back.	머리를 묶으세요.
+11804	Tie back long hair when you exercise.	운동할 때는 긴 머리를 묶으세요.
+11805	to untie, to loosen	풀다
+11806	Untie the string.	끈을 푸세요.
+11807	I loosened my tie.	넥타이를 풀었어요.
+11808	necktie	넥타이
+11809	The knot is tied too tight, so I can't untie it.	매듭이 너무 꽉 묶여서 못 풀겠어요.
+11810	tightly	꽉
+11811	to tighten	조이다
+11812	Tighten the screw.	나사를 조이세요.
+11813	screw, bolt	나사
+11814	Tighten the belt.	벨트를 조이세요.
+11815	belt	벨트
+11816	I tightened the bolts on my bicycle wheel.	자전거 바퀴 나사를 조였어요.
+11817	wheel	바퀴
+11818	Put a sticker on the box.	상자에 스티커를 붙이세요.
+11819	sticker	스티커
+11820	I put a poster on the wall.	벽에 포스터를 붙였어요.
+11821	wall	벽
+11822	poster	포스터
+11823	Put your name on your food in the fridge.	냉장고 음식에 이름을 붙이세요.
+11824	to take off, to peel off	떼다
+11825	Peel off the tape.	테이프를 떼세요.
+11826	tape	테이프
+11827	Please take off the price tag.	가격표를 떼 주세요.
+11828	It's a present, so please take off the price tag.	선물이니까 가격표를 떼 주세요.
+11829	The professor starts class at nine.	교수님이 아홉 시에 수업을 시작해요.
+11830	I start studying Korean next week.	다음 주부터 한국어 공부를 시작해요.
+11831	I eat breakfast and then start studying.	아침을 먹고 나서 공부를 시작해요.
+11832	Finish by five.	다섯 시까지 끝내세요.
+11833	I have to finish this assignment by Friday.	이 과제는 금요일까지 끝내야 해요.
+11834	Sam, tie these boxes and load them into the car.	샘 씨, 이 상자들을 묶어서 차에 실으세요.
+11835	Okay. Should I put stickers on them too?	네. 스티커도 붙일까요?
+11836	Yes, take off the old stickers and put on new ones.	네, 옛날 스티커는 떼고 새 걸 붙이세요.
+11837	old days, old	옛날
+11838	Understood. I'll finish by three.	알겠습니다. 세 시까지 끝내겠습니다.
+11839	tighten	
+11840	loosen	
+11841	finish	
+11842	load ↔ unload	싣다
+11843	tie ↔ untie	묶다
+11844	tighten ↔ loosen	조이다
+11845	attach ↔ take off	붙이다
+11846	start ↔ finish	시작하다
+11847	Learn everyday actions in pairs of opposites.	
+11848	English "wear / put on" is different verbs in Korean, depending on the body part. Clothes: "입다", shoes and socks: "신다", hats and glasses: "쓰다", gloves and rings: "끼다". To take any of them off, use "벗다".	English "wear / put on" is different verbs in Korean, depending on the body part
+11849	In Korean homes, some restaurants and dorms, you take off your shoes before going in.	한국 집과 일부 식당, 기숙사에서는 신발을 벗고 들어갑니다.
+11850	"잊어버리다" (to forget) and "잃어버리다" (to lose) sound similar: "약속을 잊어버렸어요", "지갑을 잃어버렸어요".	"잊어버리다" (to forget) and "잃어버리다" (to lose) sound similar. "약속을 잊어버렸어요", "지갑을 잃어버렸
+11851	Put on your uniform.	유니폼을 입으세요.
+11852	If it's cold, wear a coat.	추우면 외투를 입으세요.
+11853	coat, outerwear	외투
+11854	It will be below zero tomorrow, so wear thermal underwear.	내일은 영하니까 내복을 입으세요.
+11855	Take off your shoes and come in.	신발을 벗고 들어오세요.
+11856	Take off your hat.	모자를 벗으세요.
+11857	In Korean homes, people take off their shoes.	한국 집에서는 신발을 벗어요.
+11858	Sit on the chair and wait.	의자에 앉아서 기다리세요.
+11859	On the bus, don't sit in the seats for the elderly and the weak.	버스에서 노약자석에는 앉지 마세요.
+11860	I stood the whole time on the bus.	버스에서 계속 서 있었어요.
+11861	On the escalator, stand on the right.	에스컬레이터에서는 오른쪽에 서세요.
+11862	I go to bed at eleven.	열한 시에 자요.
+11863	During exam period, I go to bed late at night.	시험 기간에는 밤늦게 자요.
+11864	I get up at six.	여섯 시에 일어나요.
+11865	Please get up from the chair.	의자에서 일어나세요.
+11866	I have to set two alarms to wake up.	알람을 두 개 맞춰야 일어나요.
+11867	to laugh, to smile	웃다
+11868	My friend is laughing.	친구가 웃어요.
+11869	Smile when we take a photo.	사진 찍을 때 웃으세요.
+11870	Greet customers with a smile.	손님께 웃으면서 인사하세요.
+11871	to greet	인사하다
+11872	My younger sibling is crying.	동생이 울어요.
+11873	I cried after watching the movie.	영화를 보고 울었어요.
+11874	after seeing (보다 + -고)	보고
+11875	I cried during a video call with my family.	가족과 영상 통화하다가 울었어요.
+11876	to remember	기억하다
+11877	Do you remember my name?	제 이름을 기억하세요?
+11878	I still remember that day.	그날을 아직 기억해요.
+11879	Be sure to remember the dorm address.	기숙사 주소를 꼭 기억하세요.
+11880	I forgot my password.	비밀번호를 잊어버렸어요.
+11881	I left my umbrella on the bus.	우산을 버스에 잊어버렸어요.
+11882	I left my alien registration card in my room.	외국인등록증을 방에 두고 잊어버렸어요.
+11883	to leave, to put	두다
+11884	Sam, you must wear indoor shoes when you go into the practice room.	샘 씨, 실습실에 들어갈 때는 실내화를 신어야 해요.
+11885	practice room, lab	실습실
+11886	indoor shoes	실내화
+11887	to wear (shoes, socks)	신다
+11888	Put on your uniform and your cap too. Be sure to remember.	유니폼도 입고 모자도 쓰세요. 꼭 기억하세요.
+11889	put on ↔ take off	입다
+11890	sit ↔ stand	앉다
+11891	sleep ↔ get up	자다
+11892	laugh ↔ cry	웃다
+11893	remember ↔ forget	기억하다
+11894	Words for position come in the opposite order to English. Korean says "noun + position word".	
+11895	Korean uses the order "noun + 앞/뒤/위/아래/안/밖".	한국어는 "명사 + 앞/뒤/위/아래/안/밖" 순서입니다.
+11896	Korean has three pointing words: 여기 (near the speaker), 거기 (near the listener), 저기 (far from both). 이것·그것·저것 work the same way.	한국어는 가리키는 말이 셋입니다. 여기(말하는 사람 가까이), 거기(듣는 사람 가까이), 저기(둘 다에게서 멂). 이것·그것·저것도 같습니다.
+11897	Also learn "옆" (next to), "사이" (between), "가운데" (middle), "맞은편" (across from), "근처" (near).	Also learn "옆" (next to), "사이" (between), "가운데" (middle), "맞은편" (across from), "
+11898	"밑" is also used with the same meaning as "아래": "책상 밑".	"밑"도 "아래"와 같은 뜻으로 씁니다. "책상 밑".
+11899	There is a convenience store in front of my house.	집 앞에 편의점이 있어요.
+11900	I take the shuttle bus in front of the convenience store.	편의점 앞에서 셔틀버스를 타요.
+11901	Don't walk behind the bus.	버스 뒤로 지나가지 마세요.
+11902	Put it on the desk.	책상 위에 놓으세요.
+11903	The key is on top of the fridge.	냉장고 위에 열쇠가 있어요.
+11904	The bag is under the chair.	의자 아래에 가방이 있어요.
+11905	Look under the desk.	책상 아래를 보세요.
+11906	The fire extinguisher is under the stairs.	소화기는 계단 아래에 있어요.
+11907	fire extinguisher	소화기
+11908	inside, in	안
+11909	What's in the box?	상자 안에 뭐가 있어요?
+11910	The wallet is in the bag.	가방 안에 지갑이 있어요.
+11911	In winter it's very cold inside the lecture room.	겨울에는 강의실 안이 아주 추워요.
+11912	Smoke outside the building.	담배는 건물 밖에서 피우세요.
+11913	Go to the left.	왼쪽으로 가세요.
+11914	Go in through the left door.	왼쪽 문으로 들어가세요.
+11915	In Korea cars drive on the right, so look left first.	한국은 차가 오른쪽으로 다니니까 왼쪽을 먼저 보세요.
+11916	to go, to travel (regularly)	다니다
+11917	The restroom is on the right.	화장실은 오른쪽에 있어요.
+11918	restroom, bathroom	화장실
+11919	Turn right.	오른쪽으로 도세요.
+11920	When you come out of the bank and go right, there is a pharmacy.	은행에서 나와서 오른쪽으로 가면 약국이 있어요.
+11921	Write your name here.	여기에 이름을 쓰세요.
+11922	Where is this?	여기가 어디예요?
+11923	Just sign here.	여기에 사인하시면 됩니다.
+11924	There is a bank over there.	저기에 은행이 있어요.
+11925	The building you can see over there is the library.	저기 보이는 건물이 도서관이에요.
+11926	The blue building you can see over there is the Star Center.	저기 보이는 파란 건물이 스타센터예요.
+11927	Star Center (building)	스타센터
+11928	Excuse me. Where is the library?	실례합니다. 도서관이 어디에 있어요?
+11929	It's behind this building. It's to the right of the parking lot.	이 건물 뒤에 있어요. 주차장 오른쪽이에요.
+11930	behind	뒤
+11931	Where is the printer?	프린터는 어디에 있어요?
+11932	In the library, on the desk next to the door.	도서관 안, 문 옆 책상 위에 있어요.
+11933	there (near the listener)	
+11934	that way (over there)	
+11935	Learn words for time in pairs.	
+11936	"아침, 점심, 저녁" are both times and meal names: "아침을 먹었어요" = I ate breakfast.	"아침, 점심, 저녁" are times of day and also names of meals. "아침을 먹었어요" = I ate breakf
+11937	Learn the days in order: 그저께 (the day before yesterday), 어제, 오늘, 내일, 모레 (the day after tomorrow).	Learn the days in order: 그저께 (the day before yesterday), 어제, 오늘, 내일, 모레 (the day
+11938	Put "오전, 오후" before the time so it is not confusing: "오후 세 시" (3 p.m.).	Put "오전, 오후" before the time so it is clear: "오후 세 시" (3 p.m.).
+11939	I went to the hospital yesterday.	어제 병원에 갔어요.
+11940	The weather was cold yesterday.	어제는 날씨가 추웠어요.
+11941	The money I sent yesterday hasn't arrived yet.	어제 보낸 돈이 아직 안 들어갔어요.
+11942	Tomorrow is a day off.	내일은 쉬는 날이에요.
+11943	I exercise in the morning.	아침에 운동해요.
+11944	Taking classes without breakfast is hard.	아침을 안 먹고 수업을 들으면 힘들어요.
+11945	I'll call you in the evening.	저녁에 전화할게요.
+11946	In the evening I have a video call with my family in Nepal.	저녁에 네팔 가족과 영상 통화를 해요.
+11947	It's hot during the day.	낮에는 더워요.
+11948	I take classes during the day and work part-time at night.	낮에는 수업을 듣고 밤에는 아르바이트를 해요.
+11949	On summer days, it's hard to exercise outside.	여름 낮에는 밖에서 운동하기 힘들어요.
+11950	I study at night.	밤에 공부해요.
+11951	Don't call late at night.	밤늦게 전화하지 마세요.
+11952	Don't go out alone at night.	밤에 혼자 다니지 마세요.
+11953	morning (a.m.)	오전
+11954	Class starts at 9 a.m.	수업은 오전 아홉 시에 시작해요.
+11955	I go to the hospital in the morning.	오전에 병원에 가요.
+11956	If you go to the bank in the morning, there are few people.	은행은 오전에 가면 사람이 적어요.
+11957	There is a group meeting at 2 p.m.	오후 두 시에 조별 모임이 있어요.
+11958	It will rain in the afternoon.	오후에는 비가 와요.
+11959	I have a hospital appointment in the afternoon, so I can't go to class.	오후에 병원 예약이 있어서 수업에 못 가요.
+11960	I came 10 minutes ago.	십 분 전에 왔어요.
+11961	Go to the airport two hours before your flight leaves.	비행기 출발 두 시간 전에 공항에 가세요.
+11962	Please come back in an hour.	한 시간 후에 다시 오세요.
+11963	Let's meet after class.	수업이 끝난 후에 만나요.
+11964	Sam, do you have more morning classes or afternoon classes this semester?	샘 씨는 이번 학기에 오전 수업이 많아요, 오후 수업이 많아요?
+11965	More afternoon classes. And I work part-time from 6 to 10 p.m.	오후 수업이 많아요. 그리고 저녁 여섯 시부터 밤 열 시까지 아르바이트를 해요.
+11966	Then get a good sleep in the morning.	그럼 아침에는 푹 자요.
+11967	deeply, well (sleep)	푹
+11968	this morning	
+11969	tonight	오늘 밤
+11970	yesterday ↔ tomorrow	어제
+11971	morning ↔ evening	아침
+11972	daytime ↔ night	낮
+11973	a.m. ↔ p.m.	오전
+11974	before ↔ after	전
+11975	in an hour	
+11976	Learn words for order and speed in pairs. In Korean, these words come before the verb.	
+11977	먼저·나중에, 처음·마지막, 일찍·늦게, 빨리·천천히 come before the verb.	먼저·나중에, 처음·마지막, 일찍·늦게, 빨리·천천히는 동사 앞에 옵니다.
+11978	In English these words come after the verb (go first, speak slowly), but in Korean they come before the verb (먼저 가요, 천천히 말해요).	In English these words come after the verb ("go first", "speak slowly"), but in 
+11979	One of the words you hear most in Korea is "빨리빨리" (quickly, quickly). Still, go slowly and carefully on the street.	한국에서 가장 많이 듣는 말 가운데 하나가 "빨리빨리"입니다. 그래도 길에서는 천천히, 조심해서 다니세요.
+11980	Please go first.	먼저 가세요.
+11981	Wash your hands first and then come.	먼저 손을 씻고 오세요.
+11982	If you are sick, tell the professor first.	아프면 먼저 교수님께 알리세요.
+11983	Let's talk later.	나중에 이야기해요.
+11984	I'm busy now, so I'll call you later.	지금 바쁘니까 나중에 전화할게요.
+11985	first, first time	처음
+11986	It was hard at first.	처음에는 어려웠어요.
+11987	If it's your first visit, take a number ticket.	처음 오셨으면 번호표를 뽑으세요.
+11988	number ticket	번호표
+11989	to take, to pull out	뽑다
+11990	Today is the last day.	오늘이 마지막 날이에요.
+11991	The last bus is at eleven.	마지막 버스는 열한 시예요.
+11992	The last person, please turn off the lights and leave.	마지막 사람이 불을 끄고 나가세요.
+11993	It finished early today.	오늘은 일찍 끝났어요.
+11994	It's your first day, so come 10 minutes early.	첫날이니까 십 분 일찍 오세요.
+11995	I went to bed late yesterday.	어제 늦게 잤어요.
+11996	The bus came late.	버스가 늦게 왔어요.
+11997	If you'll be late, let us know in advance.	늦게 오면 미리 연락하세요.
+11998	Come quickly.	빨리 오세요.
+11999	Get well soon.	빨리 나으세요.

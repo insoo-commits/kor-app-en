@@ -1,0 +1,1000 @@
+12000	to get better (from illness)	낫다
+12001	If there is a fire, go outside quickly.	불이 나면 빨리 밖으로 나가세요.
+12002	Please eat slowly.	천천히 드세요.
+12003	Walk slowly on snowy roads.	눈길에서는 천천히 걸으세요.
+12004	snowy road	눈길
+12005	Boss, I'll be going now.	사장님, 먼저 가 보겠습니다.
+12006	boss (of a shop)	사장님
+12007	Okay. Can you come a little early tomorrow?	그래요. 내일은 조금 일찍 올 수 있어요?
+12008	Yes, I'll come 30 minutes early.	네, 삼십 분 일찍 오겠습니다.
+12009	Thanks. Take care on your way.	고마워요. 천천히 조심해서 가요.
+12010	at the end	
+12011	first ↔ later	먼저
+12012	first ↔ last	처음
+12013	early ↔ late	일찍
+12014	quickly ↔ slowly	빨리
+12015	Korean adds a counting word when counting things, like English "a sheet of" or "a pair of". The counting word changes with the shape and type of the thing.	한국어는 물건을 셀 때 세는 말을 붙입니다. 영어의 "a sheet of, a pair of"와 비슷합니다. 물건의 모양과 종류에 따라 세는 말
+12016	Most things use "개", paper "장", books "권", computers and cars "대", clothes "벌", shoes "켤레".	보통 물건은 "개", 종이는 "장", 책은 "권", 컴퓨터와 차는 "대", 옷은 "벌", 신발은 "켤레"입니다.
+12017	The order is different from English: "noun + number + counter". 3 apples = 사과 세 개.	The order is different from English: "noun + number + counter". 3 apples = 사과 세 
+12018	For numbers use "하나, 둘, 셋"; before a counter they change to "한, 두, 세, 네". 스물 becomes "스무" (스무 개).	수는 "하나, 둘, 셋"을 쓰고 세는 말 앞에서 "한, 두, 세, 네"로 바뀝니다. 스물은 "스무"가 됩니다(스무 개).
+12019	If you don't know which counter to use, use "개". It works in most cases.	어떤 세는 말을 써야 할지 모르면 "개"를 씁니다. 대부분 통합니다.
+12020	item, piece (general counter)	개
+12021	How many boxes are there?	상자가 몇 개 있어요?
+12022	Five packs of ramyeon are 4,000 won.	라면 다섯 개에 사천 원이에요.
+12023	sheet (counter for paper)	장
+12024	A sheet of paper, please.	종이 한 장 주세요.
+12025	I bought two tickets.	표 두 장 샀어요.
+12026	I need two ID photos.	증명사진 두 장이 필요해요.
+12027	volume (counter for books)	권
+12028	I bought two books.	책을 두 권 샀어요.
+12029	Do you have a notebook?	공책 한 권 있어요?
+12030	I bought a Korean textbook.	한국어 교재 한 권을 샀어요.
+12031	counter for cars and machines	대
+12032	Three trucks came.	트럭 세 대가 왔어요.
+12033	One computer broke down.	컴퓨터 한 대가 고장 났어요.
+12034	to happen (고장 나다 = break down)	나다
+12035	There are ten cars in the parking lot.	주차장에 차가 열 대 있어요.
+12036	counter for clothes (suit, set)	벌
+12037	I got two uniforms.	유니폼 두 벌을 받았어요.
+12038	I bought a set of clothes.	옷 한 벌 샀어요.
+12039	I need a suit to wear for interviews.	면접 때 입을 정장 한 벌이 필요해요.
+12040	interview	면접
+12041	suit	정장
+12042	pair	켤레
+12043	A pair of gloves, please.	장갑 한 켤레 주세요.
+12044	Three pairs of socks are 5,000 won.	양말 세 켤레에 오천 원이에요.
+12045	I bought a pair of sneakers.	운동화 한 켤레를 샀어요.
+12046	Sam, bring 20 boxes and 100 sheets of paper from the department office.	샘 씨, 학과 사무실에서 상자 스무 개하고 종이 백 장 가져오세요.
+12047	sheet	장
+12048	Okay. How many rolls of tape do you need?	네. 테이프는 몇 개 필요합니까?
+12049	Three. And bring two books too.	세 개요. 그리고 책도 두 권 가져오세요.
+12050	item, piece	보통 물건
+12051	volume (book)	책, 공책
+12052	vehicle, machine	차, 컴퓨터, 전화
+12053	set of clothes	옷
+12054	Korean also adds counting words for people and animals. The order is different from English, and the way of saying numbers is different too.	한국어는 사람과 동물을 셀 때도 세는 말을 붙입니다. 영어와 순서가 다르고, 수를 말하는 법도 다릅니다.
+12055	People use "명", "분" when polite, animals "마리", and numbers are "한, 두, 세, 네".	사람은 "명", 높일 때는 "분", 동물은 "마리"이고, 수는 "한, 두, 세, 네"로 말합니다.
+12056	The order is different from English: "noun + number + counter".	순서는 영어와 다릅니다. "이름 + 수 + 세는 말"입니다.
+12057	Count with "하나, 둘, 셋", not "일, 이, 삼", and the form changes before a counter: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.	수는 "일, 이, 삼"이 아니라 "하나, 둘, 셋"으로 세고, 세는 말 앞에서 모양이 바뀝니다. 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 
+12058	counter for people	명
+12059	There are three students.	학생이 세 명 있어요.
+12060	Our team has five people.	우리 팀은 다섯 명이에요.
+12061	Three people share our dorm room.	우리 기숙사 방은 세 명이 써요.
+12062	counter for people (polite)	분
+12063	How many people are in your party?	몇 분이세요?
+12064	Two guests have come.	손님 두 분이 오셨어요.
+12065	Five guests are coming to our department today.	오늘 손님 다섯 분이 학과에 오세요.
+12066	Come in one at a time.	한 사람씩 들어오세요.
+12067	Two people lift it together.	두 사람이 같이 들어요.
+12068	Two people have to do this assignment together.	이 과제는 두 사람이 같이 해야 해요.
+12069	counter for animals	마리
+12070	I bought two chickens.	닭 두 마리를 샀어요.
+12071	How many cows are there?	소가 몇 마리 있어요?
+12072	There are fifty monkeys at the zoo.	동물원에 원숭이가 쉰 마리 있어요.
+12073	zoo	동물원
+12074	monkey	원숭이
+12075	Four. One more will come a little later.	네 명이에요. 조금 이따가 한 명 더 와요.
+12076	Then five in total. Please come this way.	그럼 모두 다섯 분이시네요. 이쪽으로 오세요.
+12077	Is a whole chicken in samgyetang?	삼계탕에는 닭 한 마리가 다 들어가요?
+12078	to go in (be an ingredient)	들어가다
+12079	Yes, a whole chicken goes in.	네, 한 마리가 들어갑니다.
+12080	person (polite)	높이는 사람
+12081	3 students)	noun + number + counter (학생 세 명
+12082	There are 3 chickens	
+12083	Food and drinks are counted by the container they are in, like English "a glass of, a cup of, a bowl of, a plate of".	Food and drinks are counted by their container, like English "a glass of, a cup 
+12084	Things in bottles are counted with "병", in cups "잔", rice and soup "그릇", and meat "인분".	병에 든 것은 "병", 잔에 든 것은 "잔", 밥과 국은 "그릇", 고기는 "인분"으로 셉니다.
+12085	Only "인분" is counted with "일, 이, 삼": 일 인분, 이 인분, 삼 인분. Others use "한, 두, 세".	"인분"만 "일, 이, 삼"으로 셉니다. 일 인분, 이 인분, 삼 인분. 다른 것은 "한, 두, 세"입니다.
+12086	"한잔하다" means to go for a drink (alcohol): "오늘 한잔할까요?" (Shall we have a drink today?)	"한잔하다"는 술을 마시자는 뜻입니다. "오늘 한잔할까요?"
+12087	At Korean BBQ restaurants, you usually have to order at least two servings.	고깃집에서는 흔히 이 인분부터 주문할 수 있습니다.
+12088	A bottle of water, please.	물 한 병 주세요.
+12089	Two more bottles of beer, please.	맥주 두 병 더 주세요.
+12090	I'll drink just one bottle of soju and go home.	소주 한 병만 마시고 들어갈게요.
+12091	Would you like a cup of coffee?	커피 한 잔 마실래요?
+12092	Just a glass of water, please.	물 한 잔만 주세요.
+12093	I drink only two cups of coffee a day.	커피는 하루에 두 잔만 마셔요.
+12094	one day, a day	하루
+12095	Please add one more bowl of rice.	공깃밥 한 그릇 추가해 주세요.
+12096	bowl of steamed rice	공깃밥
+12097	to add	추가하다
+12098	serving, portion (for … people)	인분
+12099	Three servings of samgyeopsal, please.	삼겹살 삼 인분 주세요.
+12100	This is for two people.	이건 이 인분이에요.
+12101	There are four of us, so let's order four servings of meat.	네 명이니까 고기 사 인분 시켜요.
+12102	One more plate of kimchi, please.	김치 한 접시 더 주세요.
+12103	How much is a plate of dumplings?	만두 한 접시에 얼마예요?
+12104	mandu (dumplings)	만두
+12105	Please wrap up a plate of dumplings to go.	만두 한 접시 포장해 주세요.
+12106	to wrap, to pack (to go)	포장하다
+12107	piece, slice	조각
+12108	A piece of cake, please.	케이크 한 조각 주세요.
+12109	I ate two slices of pizza.	피자 두 조각 먹었어요.
+12110	pizza	피자
+12111	Have a piece of watermelon.	수박 한 조각 드세요.
+12112	Are you ready to order?	주문하시겠어요?
+12113	Two servings of bulgogi and two bowls of rice, please.	불고기 이 인분하고 밥 두 그릇 주세요.
+12114	And drinks?	음료는요?
+12115	One bottle of cola and two glasses of water, please.	콜라 한 병하고 물 두 잔 주세요.
+12116	cola	콜라
+12117	serving, portion	한 사람이 먹을 양
+12118	These are words for counting things by package, not one by one. They are used in supermarkets, convenience stores and shops.	물건을 낱개가 아니라 포장 단위로 셀 때 쓰는 말입니다. 마트, 편의점, 가게에서 씁니다.
+12119	Packages are counted with "상자, 봉지, 묶음, 통", and "씩" means "each, per".	Packages are counted with "상자, 봉지, 묶음, 통", and "씩" means "each, per".
+12120	"씩" means "each, per": "열 개씩" (ten at a time), "한 사람씩" (one person at a time). You often hear it in class too: "두 명씩 앉으세요." (Sit in twos.)	"씩" means "each, per". "열 개씩" (ten at a time), "한 사람씩" (one person at a time). Y
+12121	A tray of eggs is 30 eggs.	달걀 한 판은 서른 개입니다.
+12122	Pattern for dividing things: "(number) 개씩 한 (봉지/상자)에 넣으세요."	나눌 때의 틀: "(수) 개씩 한 (봉지/상자)에 넣으세요."
+12123	box, case	상자
+12124	I bought a box of ramyeon.	라면 한 상자를 샀어요.
+12125	When I moved, I packed five boxes of things.	이사할 때 짐을 다섯 상자 쌌어요.
+12126	to pack	싸다
+12127	How many go in one box?	한 상자에 몇 개 들어가요?
+12128	bag (plastic bag)	봉지
+12129	I bought two bags of snacks.	과자 두 봉지 샀어요.
+12130	snack, cookies	과자
+12131	Put the trash in a bag.	쓰레기를 봉지에 넣으세요.
+12132	Garbage bags are sold at convenience stores.	쓰레기 봉지는 편의점에서 팔아요.
+12133	bundle	묶음
+12134	Tie them in bundles of ten.	열 개씩 한 묶음으로 묶으세요.
+12135	A bunch of green onions, please.	파 한 묶음 주세요.
+12136	These ballpoint pens come in bundles of 10.	이 볼펜은 열 개가 한 묶음이에요.
+12137	ballpoint pen	볼펜
+12138	roll, line (counter for gimbap)	줄
+12139	gimbap (rice roll in seaweed)	김밥
+12140	Stand in one line.	한 줄로 서세요.
+12141	I ate a roll of gimbap for lunch.	점심으로 김밥 한 줄 먹었어요.
+12142	tray (of eggs), block (of tofu)	판
+12143	A tray of eggs, please.	달걀 한 판 주세요.
+12144	I ordered a tray of tofu.	두부 한 판을 주문했어요.
+12145	A tray of eggs lasts me a week.	달걀 한 판이면 일주일 먹어요.
+12146	can, tub, container	통
+12147	I bought two tubs of ice cream.	아이스크림 두 통을 샀어요.
+12148	ice cream	아이스크림
+12149	I got a tub of kimchi.	김치 한 통을 받았어요.
+12150	Please bring one more container of water.	물 한 통 더 갖다 주세요.
+12151	Put five of these snacks in each bag.	이 과자는 다섯 개씩 한 봉지에 넣으세요.
+12152	Okay. How many bags do we need to make in total?	네. 모두 몇 봉지를 만들어야 합니까?
+12153	Fifty bags. Put ten bags in each box.	오십 봉지요. 열 봉지씩 한 상자에 넣으세요.
+12154	fifty	오십
+12155	one by one, single items	
+12156	in bundles	
+12157	one at a time	
+12158	one box at a time	
+12159	line, roll	길게 늘어선 것, 김밥
+12160	can, tub	둥근 그릇에 담은 것
+12161	10 at a time	
+12162	These are units for length, weight and volume, and words for counting times and order. Korea uses the international (metric) units used in most countries.	길이, 무게, 부피를 재는 단위와 횟수, 차례를 세는 말입니다. 단위는 세계에서 많이 쓰는 국제 단위를 씁니다.
+12163	Measuring units are read with "일, 이, 삼"; "번" for times is read with "한, 두, 세".	재는 단위는 "일, 이, 삼", 횟수 "번"은 "한, 두, 세"로 읽습니다.
+12164	Measuring units (미터, 킬로그램, 리터) are read with "일, 이, 삼", and "번" for times is read with "한, 두, 세".	재는 단위(미터, 킬로그램, 리터)는 "일, 이, 삼"으로 읽고, 횟수 "번"은 "한, 두, 세"로 읽습니다.
+12165	"번" has two uses: "세 번" (three times) and "삼 번" (number 3): "삼 번 버스를 세 번 탔어요." (I took bus number 3 three times.)	"번" has two uses: "세 번" (three times) and "삼 번" (number 3). "삼 번 버스를 세 번 탔어요."
+12166	It is 2 meters long.	길이가 이 미터예요.
+12167	Go about 50 meters.	오십 미터쯤 가세요.
+12168	It's 300 meters from the dorm to the library.	기숙사에서 도서관까지 삼백 미터예요.
+12169	centimeter	센티미터
+12170	Cut it into 10-centimeter pieces.	십 센티미터로 자르세요.
+12171	I am 170 centimeters tall.	키가 백칠십 센티미터예요.
+12172	Set the space between them to 5 centimeters.	간격은 오 센티미터로 맞추세요.
+12173	This box is 20 kilograms.	이 상자는 이십 킬로그램이에요.
+12174	I bought 10 kilograms of rice.	쌀 십 킬로그램을 샀어요.
+12175	Checked bags on the plane can be up to 23 kilograms.	비행기 짐은 이십삼 킬로그램까지 돼요.
+12176	liter	리터
+12177	Put in 2 liters of water.	물 이 리터를 넣으세요.
+12178	A liter of milk, please.	우유 일 리터 주세요.
+12179	Drink 2 liters of water a day.	하루에 물을 이 리터 마시세요.
+12180	time(s) (how often)	번
+12181	I take medicine three times a day.	하루에 세 번 약을 먹어요.
+12182	Try one more time.	한 번 더 해 보세요.
+12183	Stand in the second line.	두 번째 줄에 서세요.
+12184	Go in through the first door.	첫 번째 문으로 들어가세요.
+12185	The second room on the right is my room.	오른쪽 두 번째 방이 제 방이에요.
+12186	The department office is on the 3rd floor.	학과 사무실은 삼 층에 있어요.
+12187	How many floors does this building have?	이 건물은 몇 층까지 있어요?
+12188	The elevator broke down, so I walked up to the 7th floor.	엘리베이터가 고장 나서 칠 층까지 걸어갔어요.
+12189	Cut this paper into 30-centimeter pieces.	이 종이를 삼십 센티미터씩 자르세요.
+12190	Okay. How many do you need?	네. 몇 개 필요합니까?
+12191	Twenty. Check the length twice for each.	스무 개요. 길이를 두 번씩 확인하세요.
+12192	three times	
+12193	number 3	
+12194	bus number 3	삼 번 버스
+12195	Before a counter, the form of the number changes. English doesn't have this rule, so you need to practice it.	
+12196	Before a counter, 하나·둘·셋·넷·스물 become 한·두·세·네·스무.	세는 말 앞에서 하나·둘·셋·넷·스물은 한·두·세·네·스무가 됩니다.
+12197	Only five numbers change: 하나, 둘, 셋, 넷, 스물. The last part also changes, like 열하나 → 열한 개, 스물둘 → 스물두 명.	바뀌는 것은 하나, 둘, 셋, 넷, 스물 다섯 개뿐입니다. 열하나 → 열한 개, 스물둘 → 스물두 명처럼 끝자리도 바뀝니다.
+12198	When you say only the number without a counter, use "하나, 둘": "몇 개 드릴까요?" "하나 주세요."	세는 말 없이 수만 말할 때는 "하나, 둘"입니다. "몇 개 드릴까요?" "하나 주세요."
+12199	From 100, people usually use the "일, 이, 삼" numbers: "백 개, 이백 명".	보통 백부터는 "일, 이, 삼" 계열을 씁니다. "백 개, 이백 명".
+12200	one (item)	한 개
+12201	Do you deliver even if I buy just one?	한 개만 사도 배달돼요?
+12202	two people	두 명
+12203	Two people live together.	두 명이 같이 살아요.
+12204	Do you have a table for two?	두 명 자리 있어요?
+12205	It's easy if two people lift it together.	두 명이 같이 들면 쉬워요.
+12206	three (animals)	세 마리
+12207	I have three cats.	고양이 세 마리를 키워요.
+12208	cat	고양이
+12209	to raise, to keep (a pet)	키우다
+12210	I bought three chickens.	닭 세 마리를 샀어요.
+12211	I ordered three fried chickens.	치킨 세 마리 시켰어요.
+12212	four bottles	네 병
+12213	I bought four bottles of water.	물 네 병을 샀어요.
+12214	Four bottles of beer, please.	맥주 네 병 주세요.
+12215	Please load four bottles of water into the car.	물 네 병을 차에 실어 주세요.
+12216	20 years old	스무 살
+12217	My younger brother is 20 years old.	동생은 스무 살이에요.
+12218	I came to Korea at 20.	스무 살에 한국에 왔어요.
+12219	I first came to Korea when I was 20.	스무 살 때 처음 한국에 왔어요.
+12220	How many are in the box?	상자에 몇 개 들어 있어요?
+12221	to be in, to be contained	들다
+12222	How many are left?	남은 거 몇 개예요?
+12223	to be left, to remain	남다
+12224	Four apples and two pears, please.	사과 네 개하고 배 두 개 주세요.
+12225	pear (Korean pear)	배
+12226	How many bags do you need?	봉지는 몇 장 필요하세요?
+12227	Just one, please.	하나만 주세요.
+12228	How many?	
+12229	Korean has two sets of numbers. To tell the time, "시" (hour) is read with "한, 두, 세" and "분" (minute) with "일, 이, 삼".	한국어는 수를 세는 말이 두 가지입니다. 시각을 말할 때 "시"는 "한, 두, 세"로, "분"은 "일, 이, 삼"으로 읽습니다.
+12230	"시" is read with 한·두·세, and "분" with 일·이·삼.	"시"는 한·두·세로, "분"은 일·이·삼으로 읽습니다.
+12231	You mix the two number sets in one phrase, like "세 시 삼 분". Saying "삼 시" or "세 분" is wrong.	"세 시 삼 분"처럼 한 문장 안에서 두 가지 수를 섞어 씁니다. "삼 시"나 "세 분"이라고 하면 틀립니다.
+12232	"시" (o'clock, a point in time) and "시간" (hours, length of time) are different: "세 시에 만나요", "세 시간 공부했어요".	"시" (o'clock, a point in time) and "시간" (hours, how long) are different. "세 시에 만
+12233	Let's meet at 1:30.	한 시 삼십 분에 만나요.
+12234	Lunch break is until 1:30.	점심시간은 한 시 삼십 분까지예요.
+12235	My hospital appointment is at 1:30.	병원 예약은 한 시 삼십 분이에요.
+12236	half past twelve	열두 시 반
+12237	I have lunch at half past twelve.	열두 시 반에 점심을 먹어요.
+12238	The bus comes at half past twelve.	열두 시 반에 버스가 와요.
+12239	If you go to the cafeteria by 12:30, the line is short.	열두 시 반까지 식당에 가면 줄이 짧아요.
+12240	ten to three	세 시 십 분 전
+12241	It's ten to three now.	지금 세 시 십 분 전이에요.
+12242	Come by ten to three.	세 시 십 분 전까지 오세요.
+12243	The break ends at ten to three.	세 시 십 분 전에 쉬는 시간이 끝나요.
+12244	What time does your class end?	몇 시에 수업이 끝나요?
+12245	Until what time is the supermarket open?	마트는 몇 시까지 해요?
+12246	exactly (o'clock)	정각
+12247	We start at nine o'clock sharp.	아홉 시 정각에 시작해요.
+12248	The bus leaves exactly on time.	버스는 정각에 출발해요.
+12249	The shuttle bus leaves on time, so don't be late.	셔틀버스는 정각에 떠나니까 늦지 마세요.
+12250	8 a.m.	오전 여덟 시
+12251	Come by 8 a.m.	오전 여덟 시까지 오세요.
+12252	There is a group meeting at 8 a.m.	오전 여덟 시에 조별 모임이 있어요.
+12253	The library opens at 8 a.m.	오전 여덟 시부터 도서관 문을 열어요.
+12254	It's 2:40.	두 시 사십 분이에요.
+12255	What time does class start?	수업이 몇 시에 시작해요?
+12256	At three o'clock. There are 20 minutes left.	세 시 정각이에요. 이십 분 남았어요.
+12257	Age is said with "살" or "세", and dates are read with "일, 이, 삼".	
+12258	Age is "스무 살" or "이십 세", and dates go "year → month → day".	나이는 "스무 살" 또는 "이십 세", 날짜는 "해 → 달 → 날" 순서입니다.
+12259	Dates go in the order "year → month → day", which is different from English (13 November 2026 / November 13, 2026): 2026년 11월 13일.	Dates go in the order "year → month → day". This is different from English (13 N
+12260	Month names add "월" to the number. Only two months change sound: June is "유월" and October is "시월".	달 이름은 수에 "월"을 붙입니다. 두 달만 소리가 바뀝니다. 6월은 "유월", 10월은 "시월"입니다.
+12261	To ask an older person's age, say "연세가 어떻게 되세요?". Koreans often ask your age to decide how politely to speak.	윗사람의 나이는 "연세가 어떻게 되세요?"라고 묻습니다. 한국 사람은 말씨를 정하려고 나이를 자주 묻습니다.
+12262	My younger sibling turned 20 this year.	동생이 올해 스무 살이 됐어요.
+12263	You have to be over 20 to buy alcohol.	스무 살이 넘어야 술을 살 수 있어요.
+12264	to be over, to pass	넘다
+12265	20 years old (formal)	이십 세
+12266	Only people aged 20 or older can apply.	만 이십 세 이상만 신청할 수 있습니다.
+12267	or more, at least	이상
+12268	People under 20 cannot buy alcohol.	이십 세 미만은 술을 살 수 없습니다.
+12269	under, less than	미만
+12270	On the form, write your age as '이십 세'.	서류에 나이는 '이십 세'라고 쓰세요.
+12271	How old is your younger sibling?	동생이 몇 살이에요?
+12272	In Korea, people often ask your age when they first meet you.	한국에서는 처음 만나면 몇 살인지 자주 물어요.
+12273	November 13	십일월 십삼 일
+12274	Today is November 13.	오늘은 십일월 십삼 일이에요.
+12275	Let's meet on November 13.	십일월 십삼 일에 만나요.
+12276	Come and pick up your alien registration card on November 13.	외국인등록증은 십일월 십삼 일에 찾으러 오세요.
+12277	to pick up, to find	찾다
+12278	What date is the exam?	시험이 며칠이에요?
+12279	Happy birthday!	생일 축하해요!
+12280	My roommate gave me a cake on my birthday.	룸메이트가 생일에 케이크를 줬어요.
+12281	What is your date of birth?	생년월일이 어떻게 되세요?
+12282	date of birth	생년월일
+12283	June 15, 2000.	이천 년 유월 십오 일입니다.
+12284	Then you are 26 now.	그럼 지금 스물여섯 살이시네요.
+12285	Money and phone numbers are read with "일, 이, 삼". Unlike English, big numbers are split into units of "만" (ten thousand).	Money and phone numbers are read with "일, 이, 삼". Unlike English, big numbers are
+12286	Money is read in units of "만", and 0 in phone numbers is "공".	돈은 "만" 단위로 읽고, 전화번호의 0은 "공"입니다.
+12287	Korean splits numbers every four digits (만, 억). English has "hundred thousand, million", and Korean says "십만, 백만": 백만 = one million, 십만 = one hundred thousand.	Korean splits numbers every four digits (만, 억). English has "hundred thousand, m
+12288	10,000 is not "일만", just "만". 1,000 is "천" and 100 is "백".	10,000은 "일만"이 아니라 그냥 "만"이라고 합니다. 1,000도 "천", 100도 "백"입니다.
+12289	15,000 won	만 오천 원
+12290	This is 15,000 won.	이건 만 오천 원이에요.
+12291	Lunch was 15,000 won.	점심값은 만 오천 원이었어요.
+12292	lunch money, price of lunch	점심값
+12293	A haircut is 15,000 won.	머리 자르는 데 만 오천 원이에요.
+12294	300 dollars	삼백 달러
+12295	My monthly allowance is 300 dollars.	한 달 용돈은 삼백 달러예요.
+12296	This phone is 300 dollars.	이 휴대폰은 삼백 달러예요.
+12297	The plane ticket was 300 dollars.	비행기 표가 삼백 달러였어요.
+12298	2,000,000 won	이백만 원
+12299	I received 2,000,000 won as a scholarship.	장학금으로 이백만 원을 받았어요.
+12300	My parents sent me 2,000,000 won.	부모님이 이백만 원을 보내 주셨어요.
+12301	It takes three months to save 2,000,000 won.	이백만 원을 모으려면 석 달 걸려요.
+12302	My number is 010-1234-5678.	제 번호는 공일공 일이삼사 오육칠팔이에요.
+12303	Korean cell phone numbers start with 010.	한국 휴대폰 번호는 공일공으로 시작해요.
+12304	Please say the numbers after 010 slowly.	공일공 다음 숫자를 천천히 말해 주세요.
+12305	I changed my phone number.	전화번호를 바꿨어요.
+12306	If your phone number changes, be sure to tell the department office.	전화번호가 바뀌면 학과 사무실에 꼭 알려 주세요.
+12307	How much is it in total?	모두 얼마예요?
+12308	How much is the transfer fee to Pakistan?	파키스탄까지 송금 수수료가 얼마예요?
+12309	How much would you like to send?	얼마를 보내시겠어요?
+12310	I want to send 1,000,000 won to Bangladesh.	백만 원을 방글라데시로 보내고 싶어요.
+12311	one million	백만
+12312	The fee is 5,000 won. Please write the receiver's phone number.	수수료는 오천 원입니다. 받는 분 전화번호를 써 주세요.
+12313	hundred thousand	100,000
+12314	ten million	10,000,000
+12315	hundred million	100,000,000
+12316	million	
+12317	Even the same number is read differently when counting things and when saying a number (name).	
+12318	For how many, use "한, 두, 세"; for numbers, use "일, 이, 삼".	개수는 "한, 두, 세", 번호는 "일, 이, 삼"입니다.
+12319	To say how many, use "한, 두, 세"; for numbers used like names, use "일, 이, 삼".	얼마나 많은지를 말할 때는 "한, 두, 세", 이름처럼 붙은 번호는 "일, 이, 삼"입니다.
+12320	Words used with numbers: 번 (bus, turn), 호 (room, subway line), 층 (floor), 동 (apartment or dorm building), 번지 (address), 반 (class group).	번호에 붙는 말: 번(버스, 차례), 호(방, 지하철 호선), 층(건물), 동(아파트, 기숙사), 번지(주소), 반(수업 반).
+12321	Korean buildings have basement floors. "지하 일 층" is B1.	한국 건물에는 지하층이 있습니다. "지하 일 층"은 B1입니다.
+12322	three apples	사과 세 개
+12323	I bought three apples.	사과 세 개를 샀어요.
+12324	Three apples are 5,000 won.	사과 세 개에 오천 원이에요.
+12325	I shared three apples with my roommates.	사과 세 개를 룸메이트들과 나눠 먹었어요.
+12326	Take bus number 3.	삼 번 버스를 타세요.
+12327	Bus number 3 stops in front of the school.	삼 번 버스가 학교 앞에 서요.
+12328	Bus number 3 comes every 20 minutes.	삼 번 버스는 이십 분마다 와요.
+12329	one floor (how many)	한 층
+12330	Go up one more floor.	한 층 더 올라가세요.
+12331	Go down one floor by the stairs.	계단으로 한 층 내려가세요.
+12332	If you only go up one floor, use the stairs, not the elevator.	한 층만 올라가면 엘리베이터 말고 계단을 쓰세요.
+12333	The cafeteria is on the 1st floor.	식당은 일 층에 있어요.
+12334	I'll wait on the 1st floor.	일 층에서 기다릴게요.
+12335	Pick up packages at the security office on the 1st floor.	택배는 일 층 경비실에서 찾으세요.
+12336	Line 2 (subway)	이 호선
+12337	I take subway Line 2.	지하철 이 호선을 타요.
+12338	Transfer to Line 2.	이 호선으로 갈아타세요.
+12339	to transfer, to change (trains)	갈아타다
+12340	Line 2 is green.	이 호선은 초록색이에요.
+12341	Room 305	삼백오 호
+12342	My room is 305.	제 방은 삼백오 호예요.
+12343	A package came for Room 305.	삼백오 호에 택배가 왔어요.
+12344	I lost the key to Room 305.	삼백오 호 열쇠를 잃어버렸어요.
+12345	Take bus number 7 and go three stops.	칠 번 버스를 타고 세 정거장 가세요.
+12346	stop (bus stop)	정거장
+12347	What floor is the office on?	사무소는 몇 층에 있어요?
+12348	It's the 2nd floor. Just go up one floor.	이 층이에요. 한 층만 올라가면 돼요.
+12349	For lengths of time we also use the two number sets. Many of them can be said in two ways with the same meaning.	걸리는 동안을 말할 때도 두 가지 수를 씁니다. 같은 뜻을 두 가지로 말할 수 있는 것이 많습니다.
+12350	In speaking use "한 달, 하루"; in documents use "일 개월, 일 일".	말할 때는 "한 달, 하루", 서류에서는 "일 개월, 일 일"을 씁니다.
+12351	"한 달" is used in speaking, and "일 개월" in documents and formal speech. Visa documents use "개월".	"한 달"은 말할 때, "일 개월"은 서류와 격식 있는 말에서 씁니다. 비자 서류에는 "개월"로 나옵니다.
+12352	"하루, 이틀, 사흘, 나흘" are native Korean words for counting days. From 나흘 (4 days), people use "사 일, 오 일" more.	"하루, 이틀, 사흘, 나흘" are native Korean words for counting days. From 나흘 (4 days), "사
+12353	It's been a month since I came to Korea.	한국에 온 지 한 달 됐어요.
+12354	I call home once a month.	한 달에 한 번 집에 전화해요.
+12355	Life in Korea was hard for the first month.	처음 한 달은 한국 생활이 힘들었어요.
+12356	one month (formal)	일 개월
+12357	The language course is three months long.	어학연수 기간은 삼 개월입니다.
+12358	language course	어학연수
+12359	Please come back in one month.	일 개월 후에 다시 오세요.
+12360	If you don't use the card for over a month, it gets blocked.	일 개월 이상 안 쓰면 카드가 정지돼요.
+12361	two hours	두 시간
+12362	I studied in the library for two hours.	도서관에서 두 시간 공부했어요.
+12363	I waited for two hours.	두 시간 동안 기다렸어요.
+12364	After studying two hours, I rest for ten minutes.	두 시간 공부하면 십 분 쉬어요.
+12365	two weeks	이 주일
+12366	I'm on vacation for two weeks.	이 주일 동안 휴가예요.
+12367	The results will come out in two weeks.	이 주일 후에 결과가 나와요.
+12368	A visa extension takes about two weeks.	비자 연장은 이 주일쯤 걸려요.
+12369	On weekends I work part-time five hours a day.	주말에는 하루에 다섯 시간 아르바이트를 해요.
+12370	It rained all day.	하루 종일 비가 왔어요.
+12371	all day	종일
+12372	If you want a day off, tell us in advance.	하루 쉬고 싶으면 미리 말하세요.
+12373	two days	이틀
+12374	I rested for two days.	이틀 동안 쉬었어요.
+12375	We leave in two days.	이틀 후에 출발해요.
+12376	The package will arrive in two days.	택배는 이틀 후에 도착해요.
+12377	Please come back in three days.	사흘 후에 다시 오세요.
+12378	I was sick for three days.	사흘 동안 아팠어요.
+12379	We get three days off for Seollal.	설날에는 사흘 동안 쉬어요.
+12380	three years	삼 년
+12381	I have studied at Jeonju University for three years.	전주대학교에서 삼 년 공부했어요.
+12382	I lived in Korea for three years.	한국에서 삼 년 살았어요.
+12383	I'll study hard for three years and get a job at a hotel.	삼 년 동안 열심히 공부해서 호텔에 취직할 거예요.
+12384	Sam, how long has it been since you came to Korea?	샘 씨는 한국에 온 지 얼마나 됐어요?
+12385	how long, how much	얼마나
+12386	It's been one year and six months.	일 년 육 개월 됐습니다.
+12387	month(s)	개월
+12388	How long is left until graduation?	졸업까지 얼마나 남았어요?
+12389	About a year and a half.	일 년 반쯤 남았습니다.
+12390	2 days	
+12391	English "older brother, older sister" becomes different words in Korean depending on whether the speaker is a man or a woman.	English "older brother, older sister" changes in Korean depending on whether the
+12392	Men say "형, 누나"; women say "오빠, 언니".	남자는 "형, 누나", 여자는 "오빠, 언니"라고 부릅니다.
+12393	Unlike English, Korean uses "형, 오빠, 누나, 언니" for close older people who are not family. At school, too, people call close seniors "형" or "언니".	영어와 달리 한국어는 가족이 아닌 친한 윗사람도 "형, 오빠, 누나, 언니"라고 부릅니다. 학교에서도 친해지면 선배를 "형, 언니"라고 부릅니다
+12394	"아빠, 엄마" are used by children or between close people. When talking to others, "아버지, 어머니" sounds more polite.	"아빠, 엄마"는 아이나 친한 사이에서 쓰는 말이고, 남에게 말할 때는 "아버지, 어머니"가 점잖습니다.
+12395	Call younger siblings by name. Don't call "동생!". Add "아/야" after the name: "민하야", "샘아".	동생은 이름으로 부릅니다. "동생!" 하고 부르지 않습니다. 이름 뒤에 "아/야"를 붙입니다. "민하야", "샘아".
+12396	My older brother helped me a lot.	형이 많이 도와줬어요.
+12397	Hey (older brother), do you want to go to Nepal together next month?	형, 다음 달에 같이 네팔 갈래?
+12398	My older brother is a graduate student.	오빠는 대학원생이에요.
+12399	Let's go together, oppa.	오빠, 같이 가요.
+12400	Oppa, can you look at this document for me?	오빠, 이 서류 좀 봐 줄 수 있어?
+12401	My older sister lives in Singapore.	누나가 싱가포르에 살아요.
+12402	Thank you, noona.	누나, 고마워요.
+12403	My older sister got married, so I sent wedding money.	누나가 결혼해서 축의금을 보냈어요.
+12404	My older sister is two years older than me.	언니는 저보다 두 살 많아요.
+12405	years (of age)	살
+12406	Unni, where did you buy this makeup?	언니, 이 화장품 어디서 샀어요?
+12407	I have two younger siblings.	동생이 두 명 있어요.
+12408	My younger sibling goes to school.	동생은 학교에 다녀요.
+12409	I send money for my younger sibling's school fees.	동생 학비를 제가 보내요.
+12410	farming	농사
+12411	to farm, to build	짓다
+12412	I miss my father.	아버지가 보고 싶어요.
+12413	(보고 싶다 = to miss, want to see)	보다
+12414	I had a video call with my father on his birthday.	아버지 생신에 영상 통화를 했어요.
+12415	My mother's food is the most delicious.	어머니 음식이 제일 맛있어요.
+12416	The gochujang my mother sent has arrived.	어머니가 보내 주신 고추장이 왔어요.
+12417	My parents are in Bangladesh.	부모님은 방글라데시에 계세요.
+12418	I sent photos to my parents.	부모님께 사진을 보냈어요.
+12419	I worry most about my parents' health.	부모님 건강이 제일 걱정돼요.
+12420	Sam, how many brothers and sisters do you have?	샘 씨는 형제가 어떻게 돼요?
+12421	brothers, siblings	형제
+12422	I have one older brother, one older sister and one younger sister.	형이 한 명, 누나가 한 명, 여동생이 한 명 있어요.
+12423	Where are your parents?	부모님은 어디에 계세요?
+12424	They live in Dhaka with my older brother.	형하고 같이 다카에 사세요.
+12425	Dhaka	다카
+12426	At Korean universities, people call each other by titles like "교수님" and "선배님" more than by name. This is different from English, where people often use first names.	At Korean universities, people use titles like "교수님" and "선배님" more than names. 
+12427	Call professors "family name + 교수님", and classmates "name + 씨".	교수님은 "성 + 교수님", 같은 과 친구는 "이름 + 씨"로 부릅니다.
+12428	Calling an older or higher person "name + 씨" is very rude. Don't say "임 씨" or "현정 씨"; say "임 교수님" or "교수님".	윗사람을 "이름 + 씨"로 부르면 큰 실례입니다. "임 씨", "현정 씨"가 아니라 "임 교수님", "교수님"이라고 부릅니다.
+12429	In Korean names, the family name comes first. In "김민하", "김" is the family name and "민하" is the given name. Job titles go after the family name.	한국 이름은 성이 앞에 옵니다. "김민하"에서 "김"이 성이고 "민하"가 이름입니다. 직함은 성 뒤에 붙입니다.
+12430	The professor bought us lunch.	교수님이 점심을 사 주셨어요.
+12431	I've finished the assignment. (to the TA)	조교님, 과제 다 했습니다.
+12432	The TA taught me how to register for classes.	조교님이 수강 신청 방법을 가르쳐 주셨어요.
+12433	Until what time is the department office open today? (to the TA)	조교님, 오늘 학과 사무실은 몇 시까지 열어요?
+12434	Please ask the head of the department.	학과장님께 여쭤보세요.
+12435	The head of the department is in class now.	학과장님은 지금 수업 중이세요.
+12436	in the middle of	중
+12437	I handed in my scholarship application form. (to the department head)	학과장님, 장학금 신청서 냈습니다.
+12438	Please teach me this, senior.	선배님, 이것 좀 가르쳐 주세요.
+12439	Thanks to you (my senior), I got used to it well.	선배님 덕분에 잘 적응했어요.
+12440	to get used to, to adapt	적응하다
+12441	I'll buy you a meal next time. (to a senior)	선배님, 다음에 밥 한번 살게요.
+12442	Sam, come here, please.	샘 씨, 이리 오세요.
+12443	this way, here	이리
+12444	Where are you from, Aisha?	아이샤 씨는 어디에서 왔어요?
+12445	Aisha, the professor is looking for you.	아이샤 씨, 교수님이 찾으세요.
+12446	honorific title (after a name or job title)	님
+12447	Kim Minha, please come in.	김민하 님, 들어오세요.
+12448	Please wait a moment, ma'am/sir.	고객님, 잠시만 기다려 주세요.
+12449	customer (bank, service center)	고객님
+12450	Tom, please come to window 2.	톰 님, 이 번 창구로 오세요.
+12451	Sam, this is Professor Im Hyeonjeong, who just joined us.	샘 씨, 이분은 새로 오신 임현정 교수님이세요.
+12452	Nice to meet you, Professor. My name is Sam.	처음 뵙겠습니다, 교수님. 샘이라고 합니다.
+12453	Nice to meet you, Sam. Let's have a good semester.	반가워요, 샘 씨. 잘 부탁해요.
+12454	These are words for calling people you don't know. Korean borrows family words for this, like "uncle" or "aunt".	These are words for calling people you don't know. Korean borrows family words, 
+12455	Call strangers "저기요", staff in restaurants "여기요", and shop owners "사장님".	모르는 사람은 "저기요", 식당에서는 "여기요", 가게 주인은 "사장님"이라고 부릅니다.
+12456	The safest words are "저기요" and "여기요". You can use them with anyone. To call staff in a restaurant, say "여기요".	가장 안전한 말은 "저기요"와 "여기요"입니다. 누구에게나 쓸 수 있습니다. 식당에서 직원을 부를 때는 "여기요"입니다.
+12457	"아줌마" can sound rude, so use "아주머니", "이모님" or "사장님". Young women don't like being called "아주머니".	"아줌마"는 낮추는 느낌이 있어서 "아주머니"나 "이모님", "사장님"을 씁니다. 젊은 여자에게 "아주머니"라고 하면 기분 나빠합니다.
+12458	Shop owners, men or women, like being called "사장님".	가게 주인은 남자든 여자든 "사장님"이라고 부르면 좋아합니다.
+12459	shop owner	사장님
+12460	Excuse me (owner), how much is this?	사장님, 이거 얼마예요?
+12461	Excuse me, the check, please.	사장님, 여기 계산해 주세요.
+12462	to pay, to calculate the bill	계산하다
+12463	Please give me a discount on this.	사장님, 이거 좀 깎아 주세요.
+12464	auntie (in restaurants)	이모님
+12465	Auntie, more kimchi, please.	이모님, 여기 김치 좀 더 주세요.
+12466	Auntie, some water, please.	이모님, 물 좀 주세요.
+12467	Auntie, the side dishes are really good.	이모님, 반찬 정말 맛있어요.
+12468	sir, mister	아저씨
+12469	Sir, please let me off in front of City Hall.	아저씨, 시청 앞에서 내려 주세요.
+12470	Sir, is this the right way?	아저씨, 이 길이 맞아요?
+12471	Sir, please open the trunk.	아저씨, 트렁크 좀 열어 주세요.
+12472	ma'am	아주머니
+12473	Ma'am, does this bus go to the market?	아주머니, 이 버스 시장에 가요?
+12474	Ma'am, how much is this fruit?	아주머니, 이 과일 얼마예요?
+12475	Ma'am, is there a pharmacy near here?	아주머니, 이 근처에 약국 있어요?
+12476	Many customers have come.	손님이 많이 오셨어요.
+12477	Excuse me, you left your umbrella.	손님, 우산 두고 가셨어요.
+12478	May I see your ID, please?	고객님, 신분증 보여 주시겠어요?
+12479	How may I help you?	고객님, 무엇을 도와드릴까요?
+12480	Please enter your bankbook PIN.	고객님, 통장 비밀번호를 눌러 주세요.
+12481	excuse me (to call someone)	저기요
+12482	Excuse me, may I ask the way?	저기요, 길 좀 묻겠습니다.
+12483	Excuse me, you dropped your wallet.	저기요, 지갑 떨어뜨리셨어요.
+12484	to drop	떨어뜨리다
+12485	Excuse me, does this bus go to City Hall?	저기요, 이 버스 시청 가요?
+12486	excuse me, over here (to call staff)	여기요
+12487	Excuse me, some water, please.	여기요, 물 좀 주세요.
+12488	Excuse me, I'd like to pay.	여기요, 계산할게요.
+12489	Excuse me!	여기요!
+12490	Yes, what can I get you?	네, 손님. 뭐 드릴까요?
+12491	Auntie, one doenjang jjigae and one bowl of rice, please.	이모님, 된장찌개 하나하고 공깃밥 하나 주세요.
+12492	auntie	이모님
+12493	doenjang jjigae (soybean paste stew)	된장찌개
+12494	Okay, I'll bring it right away.	네, 금방 가져다드릴게요.
+12495	to bring (polite)	가져다드리다
+12496	An action a person does (문을 열다) and something that happens by itself (문이 열리다) use different words. English uses "open" for both, but Korean has a pair.	An action a person does (문을 열다) and something that happens by itself (문이 열리다) us
+12497	If a person does it, "을/를 열다"; if it happens by itself, "이/가 열리다".	사람이 하면 "을/를 열다", 저절로 되면 "이/가 열리다"입니다.
+12498	The particle shows the difference. For what a person does, use "을/를"; for what happens by itself, use "이/가": "문을 열어요", "문이 열려요".	조사로 가립니다. 사람이 하는 일은 "을/를", 저절로 되는 것은 "이/가"입니다. "문을 열어요", "문이 열려요".
+12499	When you report a problem, use the "by itself" verb: "문이 안 열려요", "컴퓨터가 안 켜져요", "불이 안 꺼져요".	고장을 알릴 때는 저절로 되는 쪽 동사를 씁니다. "문이 안 열려요", "컴퓨터가 안 켜져요", "불이 안 꺼져요".
+12500	to open (someone does it)	열다
+12501	I opened the door.	제가 문을 열었어요.
+12502	Don't open the fridge door.	냉장고 문을 열지 마세요.
+12503	It smells, so please open the window.	냄새가 나니까 창문을 열어 주세요.
+12504	to open (by itself), to be opened	열리다
+12505	The door opened by itself.	문이 저절로 열렸어요.
+12506	by itself	저절로
+12507	The door opens when you touch your card.	카드를 대면 문이 열려요.
+12508	to close (someone does it)	닫다
+12509	Close the window.	창문을 닫으세요.
+12510	Close the door when you go out.	나갈 때 문을 닫으세요.
+12511	Close the door when you turn on the air conditioner.	에어컨 켤 때는 문을 닫으세요.
+12512	to close (by itself), to be closed	닫히다
+12513	The door closed.	문이 닫혔어요.
+12514	The door closed because of the wind.	바람 때문에 문이 닫혔어요.
+12515	Don't put your hand in when the elevator door is closing.	엘리베이터 문이 닫힐 때 손을 넣지 마세요.
+12516	Please turn on the light.	불을 켜 주세요.
+12517	I turned on the computer.	컴퓨터를 켰어요.
+12518	If it's dark, turn on your phone's flashlight.	어두우면 휴대폰 손전등을 켜세요.
+12519	to turn on (by itself), to come on	켜지다
+12520	The computer won't turn on.	컴퓨터가 안 켜져요.
+12521	The lights turn on automatically.	불이 자동으로 켜져요.
+12522	When night comes, the streetlights come on.	밤이 되면 가로등이 켜져요.
+12523	streetlight	가로등
+12524	Turn off the lights when you leave the lecture room.	강의실에서 나갈 때 불을 끄세요.
+12525	I turn off the light before I go to sleep.	자기 전에 불을 꺼요.
+12526	Be sure to turn off the electric blanket when you go out.	외출할 때 전기장판을 꼭 끄세요.
+12527	to go off, to go out (light, machine)	꺼지다
+12528	Suddenly the lights went out.	갑자기 불이 꺼졌어요.
+12529	The battery ran out, so my phone turned off.	배터리가 없어서 휴대폰이 꺼졌어요.
+12530	battery	배터리
+12531	The lecture room door won't open. (to the TA)	조교님, 강의실 문이 안 열립니다.
+12532	Did you open it with the key?	열쇠로 열었어요?
+12533	Yes, I tried with the key, but it won't open.	네, 열쇠로 열어 봤는데 안 열립니다.
+12534	Really? Are the lights on inside?	그래요? 안에 불은 켜져 있어요?
+12535	to be on (light)	켜지다
+12536	open the door ↔ the door opens	문을 열다
+12537	close the door ↔ the door closes	문을 닫다
+12538	turn on the light ↔ the light comes on	불을 켜다
+12539	turn off the light ↔ the light goes out	불을 끄다
+12540	The computer won't turn on	
+12541	When things break, snap or fall, Korean shows whether someone did it or it happened by itself.	
+12542	If you did it, "깼어요, 떨어뜨렸어요"; if it happened by itself, "깨졌어요, 떨어졌어요".	내가 했으면 "깼어요, 떨어뜨렸어요", 저절로 됐으면 "깨졌어요, 떨어졌어요"입니다.
+12543	When you report a mistake, say it honestly: "제가 ~을/를 ~했습니다". "제가 컵을 깼습니다. 죄송합니다."	잘못을 알릴 때는 "제가 ~을/를 ~했습니다"라고 솔직하게 말합니다. "제가 컵을 깼습니다. 죄송합니다."
+12544	When you don't know who did it, or it happened by itself, say "~이/가 ~졌습니다": "유리가 깨져 있었습니다." (The glass was already broken.)	누가 그랬는지 모르거나 저절로 된 일은 "~이/가 ~졌습니다"라고 합니다. "유리가 깨져 있었습니다."
+12545	to break (something)	깨다
+12546	I broke a plate. I'm sorry.	접시를 깼어요. 죄송해요.
+12547	I broke a bowl while washing the dishes.	설거지하다가 그릇을 깼어요.
+12548	to break, to be broken	깨지다
+12549	The glass broke.	유리가 깨졌어요.
+12550	glass (material)	유리
+12551	My phone screen cracked.	휴대폰 화면이 깨졌어요.
+12552	Wrap broken glass in newspaper and throw it away.	깨진 유리는 신문지에 싸서 버리세요.
+12553	to cut, to hang up, to quit	끊다
+12554	I hung up the phone.	전화를 끊었어요.
+12555	I quit smoking.	담배를 끊었어요.
+12556	Since I quit drinking, I'm saving money.	술을 끊으니까 돈이 모여요.
+12557	to be saved, to gather	모이다
+12558	to break, to be cut off	끊어지다
+12559	The rope broke.	줄이 끊어졌어요.
+12560	The call was cut off.	전화가 끊어졌어요.
+12561	The internet went down, so I can't make the call.	인터넷이 끊어져서 통화가 안 돼요.
+12562	I dropped my wallet.	지갑을 떨어뜨렸어요.
+12563	I dropped my phone.	휴대폰을 떨어뜨렸어요.
+12564	I dropped my phone in the toilet.	휴대폰을 변기에 떨어뜨렸어요.
+12565	to fall, to drop	떨어지다
+12566	A box fell.	상자가 떨어졌어요.
+12567	The leaves are falling.	나뭇잎이 떨어져요.
+12568	leaf	나뭇잎
+12569	A button came off.	단추가 떨어졌어요.
+12570	I fixed my laptop.	노트북을 고쳤어요.
+12571	I fixed my bicycle.	자전거를 고쳤어요.
+12572	Please fix my room's door handle.	방 문고리를 고쳐 주세요.
+12573	The printer broke down.	프린터가 고장 났어요.
+12574	The washing machine broke down.	세탁기가 고장 났어요.
+12575	The dorm boiler broke down.	기숙사 보일러가 고장 났어요.
+12576	boiler (heating)	보일러
+12577	Boss, I'm sorry. I dropped a box of cups.	사장님, 죄송합니다. 제가 컵 상자를 떨어뜨렸습니다.
+12578	Did you get hurt anywhere?	다친 데는 없어요?
+12579	No, I'm okay. But two cups broke.	네, 괜찮습니다. 그런데 컵 두 개가 깨졌습니다.
+12580	Okay. Thanks for telling me right away. Be careful next time.	알았어요. 바로 말해 줘서 고마워요. 다음부터 조심해요.
+12581	break (something) ↔ break (by itself)	깨다
+12582	cut ↔ be cut off	끊다
+12583	drop ↔ fall	떨어뜨리다
+12584	fix ↔ break down	고치다
+12585	smash ↔ be smashed	부수다
+12586	The printer broke down	
+12587	Words for starting and ending also come in pairs: what a person does and what happens by itself.	
+12588	If a person does it, "시작하다, 끝내다, 바꾸다"; if it happens by itself, "시작되다, 끝나다, 바뀌다".	사람이 하면 "시작하다, 끝내다, 바꾸다", 저절로 되면 "시작되다, 끝나다, 바뀌다"입니다.
+12589	"몇 시에 끝나요?" asks when the class ends; "몇 시까지 끝내요?" asks by when you have to finish it.	"몇 시에 끝나요?"는 수업이 끝나는 때를 묻고, "몇 시까지 끝내요?"는 내가 끝내야 하는 때를 묻습니다.
+12590	Notices and announcements often use the "by itself" verbs: "수업 시간이 바뀌었습니다", "시험 날짜가 정해졌습니다". They don't say who decided.	공지와 안내는 저절로 되는 쪽 동사를 많이 씁니다. "수업 시간이 바뀌었습니다", "시험 날짜가 정해졌습니다". 누가 정했는지는 말하지 않습니다
+12591	to start (something)	시작하다
+12592	Let's start the presentation.	발표를 시작하겠습니다.
+12593	Let's start the class.	수업을 시작하겠습니다.
+12594	I start a part-time job next week.	다음 주부터 아르바이트를 시작해요.
+12595	to start, to begin (by itself)	시작되다
+12596	The exam has started.	시험이 시작됐어요.
+12597	The movie will start soon.	영화가 곧 시작돼요.
+12598	When the rainy season starts, it gets very humid.	장마가 시작되면 습기가 많아요.
+12599	rainy season (monsoon)	장마
+12600	I finished all my assignments.	과제를 다 끝냈어요.
+12601	Please finish it by today.	오늘 안에 끝내 주세요.
+12602	Finish tidying up, then go home.	정리까지 끝내고 집에 가세요.
+12603	tidying up, putting in order	정리
+12604	until, even	-까지
+12605	The exams are all over.	시험이 다 끝났어요.
+12606	What time does the class end?	수업이 몇 시에 끝나요?
+12607	When the semester ends, I'll go back to my hometown.	학기가 끝나면 고향에 돌아갈 거예요.
+12608	to go back, to return	돌아가다
+12609	I changed my part-time job hours.	아르바이트 시간을 바꿨어요.
+12610	I changed my money into dollars.	돈을 달러로 바꿨어요.
+12611	I changed my phone plan to a cheaper one.	휴대폰 요금제를 싼 걸로 바꿨어요.
+12612	to be changed, to change	바뀌다
+12613	The class time changed.	수업 시간이 바뀌었어요.
+12614	The password was changed.	비밀번호가 바뀌었어요.
+12615	The shuttle bus times will change from next month.	다음 달부터 셔틀버스 시간이 바뀌어요.
+12616	to decide, to set	정하다
+12617	I set the date.	날짜를 정했어요.
+12618	Did you decide where to travel?	여행 장소를 정했어요?
+12619	We decide the presentation date together with our group members.	발표 날짜는 조원들과 같이 정해요.
+12620	The date has been decided.	날짜가 정해졌어요.
+12621	The date of the department retreat (MT) has been decided.	엠티 날짜가 정해졌어요.
+12622	MT (department retreat)	엠티
+12623	When your date for going home is decided, let me know.	귀국 날짜가 정해지면 알려 주세요.
+12624	going back to one's country	귀국
+12625	What time does today's special lecture end? (to the TA)	조교님, 오늘 특강은 몇 시에 끝납니까?
+12626	special lecture	특강
+12627	Usually at six, but the time changed today. We finish at eight.	원래 여섯 시인데 오늘은 시간이 바뀌었어요. 여덟 시에 끝나요.
+12628	originally, usually	원래
+12629	By when do I have to finish this assignment?	이 과제는 언제까지 끝내야 합니까?
+12630	by when	언제까지
+12631	Finish by Friday.	금요일까지 끝내세요.
+12632	start (something) ↔ (something) starts	시작하다
+12633	finish (something) ↔ (something) ends	끝내다
+12634	change (something) ↔ be changed	바꾸다
+12635	decide ↔ be decided	정하다
+12636	It's like English "go, come", but Korean strictly decides by where the speaker is now. "다니다" means going back and forth regularly.	It's like English "go, come", but Korean strictly decides by where the speaker i
+12637	Moving away is "가다", coming closer is "오다", and going back and forth regularly is "다니다".	멀어지면 "가다", 가까워지면 "오다", 늘 오가면 "다니다"입니다.
+12638	When you go to someone who is calling you, Korean says "가요": "샘 씨, 이리 와요!" "네, 지금 가요." Don't say "와요" like English "I'm coming!"	When you go to someone who is calling you, Korean says "가요": "샘 씨, 이리 와요!" "네, 지
+12639	About your school, "전주대학교에 다녀요" means you are a student there. "학교에 가요" means you are on your way there now.	학교를 말할 때 "전주대학교에 다녀요"는 그 학교 학생이라는 뜻입니다. "학교에 가요"는 지금 가는 길이라는 뜻입니다.
+12640	I'm going to the cafeteria now.	지금 식당에 가요.
+12641	I'm going to the immigration office tomorrow.	내일 출입국 사무소에 가요.
+12642	What time are you coming tomorrow?	내일 몇 시에 와요?
+12643	My friend is coming to Korea this month.	친구가 이번 달에 한국에 와요.
+12644	to go regularly (to work, school)	다니다
+12645	I go to Jeonju University.	저는 전주대학교에 다녀요.
+12646	I go to a Korean class on weekends.	주말에 한국어 교실에 다녀요.
+12647	classroom, class	교실
+12648	I go to church every weekend.	주말마다 교회에 다녀요.
+12649	Have a good trip. (Come back safely.)	잘 다녀오세요.
+12650	I'll go to the pharmacy and come back.	약국에 다녀오겠습니다.
+12651	to go and come back (spoken)	갔다 오다
+12652	I'll go to the bank and come back.	은행에 갔다 올게요.
+12653	I'll go to the convenience store. Do you want me to buy anything?	편의점에 갔다 올게요. 뭐 사 올까요?
+12654	I'm going back to Greece next year.	내년에 그리스로 돌아가요.
+12655	When class ends, I go back to the dormitory.	수업이 끝나면 기숙사로 돌아가요.
+12656	Vacation is starting, so I'm going back to my home country next month.	방학이 돼서 다음 달에 고향으로 돌아가요.
+12657	Sam, which school do you go to?	샘 씨는 어느 학교에 다녀요?
+12658	I go to Jeonju University. I'm a Hotel Management student.	전주대학교에 다녀요. 호텔경영학과 학생이에요.
+12659	I'm going to the bank. I'll be right back.	은행에 가요. 금방 다녀올게요.
+12660	soon, in a moment	금방
+12661	I come to school	학교에 와요
+12662	I attend the school (go every day)	학교에 다녀요
+12663	I went to the hospital (and came back)	병원에 다녀왔어요
+12664	저는 전주대학교에 (   ). (I'm a student there) 가요 / 다녀요	
+12665	Have a good trip	
+12666	I went to the hospital	
+12667	These are English "give" and "receive". If the receiver is someone above you, use "드리다" instead of "주다".	
+12668	When I give, use "주다". When I give to someone above me, use "드리다". When I receive, use "받다".	내가 주면 "주다", 윗사람에게 주면 "드리다", 내가 받으면 "받다"입니다.
+12669	Like English "do something for someone", Korean adds "give" after a verb: "-아/어 주다", "-아/어 드리다": "도와줘요", "도와드릴게요".	Like English "do something for someone", Korean adds "give" after a verb: "-아/어 
+12670	The giver is shown with "한테서, 에게서" (for an organization, "에서"): "학교에서 장학금을 받아요", "친구한테서 선물을 받았어요".	준 사람은 "한테서, 에게서"로 나타냅니다. 기관은 "에서"입니다. "학교에서 장학금을 받아요", "친구한테서 선물을 받았어요".
+12671	When you give something to or receive something from someone above you, use both hands.	윗사람에게 물건을 드리거나 받을 때는 두 손으로 합니다.
+12672	The school gave me a student ID card.	학교에서 학생증을 줬어요.
+12673	from (an organization)	-에서
+12674	I gave my parents some pocket money.	부모님께 용돈을 드렸어요.
+12675	pocket money	용돈
+12676	Would you like the receipt?	영수증 드릴까요?
+12677	On Teachers' Day, I gave flowers to my professor.	스승의 날에 교수님께 꽃을 드렸어요.
+12678	Teachers' Day	스승의 날
+12679	The professor gave me a book.	교수님이 책을 주셨어요.
+12680	My mother gave me pocket money.	어머니가 용돈을 주셨어요.
+12681	The cafe owner gave me a birthday present.	카페 사장님이 생일 선물을 주셨어요.
+12682	present	선물
+12683	When you get your part-time pay, be sure to check it.	아르바이트비를 받으면 꼭 확인하세요.
+12684	I sent money home.	고향에 돈을 보냈어요.
+12685	I sent a photo to my friend.	친구에게 사진을 보냈어요.
+12686	I sent money to Uzbekistan with an app.	앱으로 우즈베키스탄에 돈을 보냈어요.
+12687	I paid back the money I borrowed.	빌린 돈을 돌려줬어요.
+12688	I'll give the umbrella back tomorrow.	우산을 내일 돌려줄게요.
+12689	When you go back to your country, they return the dormitory deposit.	귀국할 때 기숙사 보증금을 돌려줘요.
+12690	Professor, here is my assignment.	교수님, 과제 여기 있습니다.
+12691	Yes, I got it. Did you send it to the TA too?	네, 받았어요. 조교한테도 보냈어요?
+12692	Yes, I sent it yesterday.	네, 어제 보냈습니다.
+12693	All right. I'll let you know your score next week.	알았어요. 다음 주에 점수를 알려 줄게요.
+12694	I give money to my younger brother	동생에게 돈을 줘요
+12695	I give the assignment to the professor	교수님께 과제를 드려요
+12696	The professor gave me a present	교수님이 선물을 주셨어요
+12697	I received a present	선물을 받았어요
+12698	I got a scholarship	
+12699	Korean separates English "know" and "understand". "모르다" is a separate word that means the opposite of "알다".	Korean separates English "know" and "understand". "모르다" is a separate word that 
+12700	The opposite of "알다" is "모르다", and you answer instructions with "알겠습니다".	"알다"의 반대는 "모르다"이고, 지시에는 "알겠습니다"로 대답합니다.
+12701	Don't say "안 알아요". Say "몰라요".	"안 알아요"라고 하지 않습니다. "몰라요"입니다.
+12702	When you answer an instruction, say "알겠습니다", not "알아요". "알아요" sounds like "I already know", so it's rude.	When you answer an instruction, say "알겠습니다", not "알아요". "알아요" sounds like "I alr
+12703	In "알다", the ㄹ sometimes drops: 압니다, 아세요, 아는 사람. "모르다" changes to "몰라요, 몰랐어요".	"알다"는 ㄹ이 빠질 때가 있습니다. 압니다, 아세요, 아는 사람. "모르다"는 "몰라요, 몰랐어요"로 바뀝니다.
+12704	I know that restaurant.	저는 그 식당을 알아요.
+12705	Do you know the phone number?	전화번호를 알아요?
+12706	Do you know a cheap restaurant near here?	이 근처에 싼 식당 알아요?
+12707	I don't know this word.	이 단어를 모르겠어요.
+12708	If you don't know the way, look at a map app.	길을 모르면 지도 앱을 보세요.
+12709	I don't understand.	이해가 안 돼요.
+12710	Did you understand everything in class?	수업 내용을 다 이해했어요?
+12711	content	내용
+12712	I understand (yes, sir)	알겠습니다
+12713	Yes, I understand. I'll do that.	네, 알겠습니다. 그렇게 하겠습니다.
+12714	like that, so	그렇다
+12715	I understand. I'll send it by tomorrow.	알겠습니다. 내일까지 보내겠습니다.
+12716	I understand. I'll bring the assignment tomorrow.	알겠습니다. 내일 과제 가지고 오겠습니다.
+12717	to take, to have	가지다
+12718	to understand (what you hear)	알아듣다
+12719	You spoke fast, so I didn't catch it.	말이 빨라서 못 알아들었어요.
+12720	speech, words	말
+12721	Now I understand a little spoken Korean.	이제 한국말을 조금 알아들어요.
+12722	Korean (spoken language)	한국말
+12723	I still don't understand dialects well.	사투리는 아직 잘 못 알아들어요.
+12724	to let someone know	알려 주다
+12725	Please tell me the address.	주소를 알려 주세요.
+12726	Please tell me the phone number.	전화번호 좀 알려 주세요.
+12727	Please tell me the Wi-Fi password.	와이파이 비밀번호 좀 알려 주세요.
+12728	Do you know how to use this printer?	이 프린터 쓰는 방법 알아요?
+12729	No, I don't really know.	아니요, 잘 모릅니다.
+12730	Put your student ID here and press this button. Do you understand?	여기에 학생증을 대고 이 버튼을 누르면 돼요. 이해했어요?
+12731	to put against	대다
+12732	I'm sorry. I didn't catch that. Please show me once more.	죄송합니다. 못 알아들었습니다. 다시 한번 보여 주세요.
+12733	sorry (polite)	죄송하다
+12734	I know that person	그 사람을 알아요
+12735	I don't know the way	길을 몰라요
+12736	I understood the explanation	설명을 이해했어요
+12737	Yes, I understand	네, 알겠습니다
+12738	I didn't catch it	못 알아들었어요
+12739	"하다" is what I do (do), and "되다" is what happens or gets done (become, be done, can). "되다" is also used for permission and "not allowed".	"하다" is what I do (do), and "되다" is what happens or gets done (become, be done, 
+12740	When I do it, use "하다". When it gets done, use "되다". Permission is "돼요", and "not allowed" is "안 돼요".	내가 하면 "하다", 이루어지면 "되다", 허락은 "돼요", 금지는 "안 돼요"입니다.
+12741	Like English "can / may", "돼요" shows permission and possibility. "Can I?" is "돼요?", and "You can't" is "안 돼요".	Like English "can / may", "돼요" shows permission and possibility. "Can I?" is "돼요
+12742	When a thing doesn't work, say "안 돼요": "카드가 안 돼요", "전화가 안 돼요".	물건이 잘 안 될 때 "안 돼요"라고 합니다. "카드가 안 돼요", "전화가 안 돼요".
+12743	I did my homework.	숙제를 했어요.
+12744	On my day off, I do laundry and clean.	쉬는 날에는 빨래하고 청소해요.
+12745	to do laundry	빨래하다
+12746	to be done, to be ready	되다 ①
+12747	The rice is ready.	밥이 다 됐어요.
+12748	Everything is ready.	준비가 다 됐습니다.
+12749	The laundry is done. Please take it out.	빨래가 다 됐어요. 꺼내 주세요.
+12750	to become, to reach	되다 ②
+12751	I want to become an interpreter.	통역사가 되고 싶어요.
+12752	interpreter	통역사
+12753	It's already twelve o'clock.	벌써 열두 시가 됐어요.
+12754	It's already been a year since I came to Korea.	한국에 온 지 벌써 일 년이 됐어요.
+12755	OK, can	돼요
+12756	Yes, you can.	네, 돼요.
+12757	no, not allowed	안 돼요
+12758	You can't take photos here.	여기에서 사진을 찍으면 안 돼요.
+12759	The internet isn't working.	인터넷이 안 돼요.
+12760	You must not let friends sleep over in the dormitory.	기숙사에 친구를 재우면 안 돼요.
+12761	no thanks, that's enough	됐어요
+12762	No thanks. I'm fine.	됐어요. 괜찮아요.
+12763	That's enough. You don't need to give me more.	됐어요. 더 안 주셔도 돼요.
+12764	No thanks. I don't need a bag.	됐어요. 봉투는 필요 없어요.
+12765	Professor, I'm all ready for the presentation.	교수님, 발표 준비가 다 됐습니다.
+12766	Good work. Then let's start.	수고했어요. 그럼 시작해요.
+12767	Um, may I go to the restroom for a moment?	저, 잠깐 화장실에 다녀와도 됩니까?
+12768	Yes, you may. Come back quickly.	네, 돼요. 빨리 다녀와요.
+12769	no, can't	
+12770	I prepare	준비를 해요
+12771	It's ready	준비가 됐어요
+12772	I became the class representative	과대표가 됐어요
+12773	You can go	가도 돼요
+12774	No, you can't	안 돼요
+12775	This separates English "look, see, show". Looking on purpose is "보다", something coming into your eyes by itself is "보이다", and letting others see is "보여 주다".	This separates English "look, see, show". Looking on purpose is "보다", something 
+12776	Looking on purpose is "보다", seeing by itself is "보이다", and letting others see is "보여 주다".	일부러 보면 "보다", 저절로 보이면 "보이다", 남에게 보게 하면 "보여 주다"입니다.
+12777	The particles are different: "산을 봐요" (I look at the mountain), "산이 보여요" (I can see the mountain). "산을 보여요" is wrong.	The particles are different: "산을 봐요" (I look at the mountain), "산이 보여요" (I can s
+12778	"보다" has many other meanings too: 시험을 보다 (to take an exam), 장을 보다 (to shop for groceries), 면접을 보다 (to have an interview), 아이를 보다 (to look after a child).	"보다" has many other meanings too: 시험을 보다 (to take an exam), 장을 보다 (to shop for g
+12779	TV	텔레비전
+12780	Please look here.	여기 좀 보세요.
+12781	After class, I watch Korean lessons on YouTube.	수업이 끝나고 유튜브로 한국어 강의를 봐요.
+12782	lecture, lesson	강의
+12783	I can't see the letters.	글씨가 안 보여요.
+12784	I can see the bank over there.	저기 은행이 보여요.
+12785	Because of the fog, I can't see well ahead.	안개 때문에 앞이 잘 안 보여요.
+12786	Please show me your ID card.	신분증을 보여 주세요.
+12787	Show the doctor where you got hurt.	다친 곳을 의사에게 보여 주세요.
+12788	to show (humble)	보여 드리다
+12789	I'll show you.	제가 보여 드릴게요.
+12790	I'll show you a photo.	사진을 보여 드릴게요.
+12791	I showed photos of my hometown to my professor.	고향 사진을 교수님께 보여 드렸어요.
+12792	to look good	좋아 보이다
+12793	You look happy.	기분이 좋아 보여요.
+12794	It looks delicious.	맛있어 보여요.
+12795	You look well today.	오늘 얼굴이 좋아 보여요.
+12796	to try doing	해 보다
+12797	Give it a try.	한번 해 보세요.
+12798	Can I try it on?	입어 봐도 돼요?
+12799	to wear, to put on (clothes)	입다
+12800	It's my first time, but I'll give it a try.	처음이지만 한번 해 볼게요.
+12801	Please show me your residence card.	외국인등록증을 보여 주세요.
+12802	Here you are.	여기 있습니다.
+12803	Please look at this screen. Is your name correct?	이쪽 화면을 보세요. 이름이 맞아요?
+12804	to be correct, right	맞다
+12805	I'm sorry. The letters are small, so I can't see well.	죄송합니다. 글씨가 작아서 잘 안 보여요.
+12806	to look, to watch	
+12807	I watch a movie	영화를 봐요
+12808	I can see a mountain	산이 보여요
+12809	Please show me your passport	여권을 보여 주세요
+12810	English "have" and "be (somewhere)" are both "있다" in Korean. You can tell the meaning by the particle in front.	English "have" and "be (somewhere)" are both "있다" in Korean. You can tell the me
+12811	"이/가 있다" is "have", "에 있다" is "be (somewhere)", and the opposite of both is "없다".	"이/가 있다"는 가지고 있다는 뜻, "에 있다"는 어느 곳에 있다는 뜻입니다. 둘 다 반대말은 "없다"입니다.
+12812	Look at the particle to know the meaning. "이/가 있다" is "have", and "에 있다" is "be (somewhere)".	Look at the particle to know the meaning. "이/가 있다" is "have", and "에 있다" is "be 
+12813	The opposite for both meanings is "없다" (not have, not be there). Don't say "안 있다".	반대말은 둘 다 "없다"입니다. "안 있다"라고 하지 않습니다.
+12814	The honorific form splits into two: "be (somewhere)" is "계시다", and "have" is "있으시다".	The honorific form splits into two: "be (somewhere)" is "계시다", and "have" is "있으
+12815	I have a younger brother.	저는 동생이 있어요.
+12816	Do you have time tomorrow? Let's eat together.	내일 시간 있어요? 같이 밥 먹어요.
+12817	The restroom is on the 2nd floor.	화장실은 2층에 있어요.
+12818	The first-aid kit is in the department office.	구급상자는 학과 사무실에 있어요.
+12819	first-aid kit	구급상자
+12820	to not have, to not be (somewhere)	없다
+12821	I don't have money.	돈이 없어요.
+12822	The TA isn't in the office now.	조교는 지금 사무실에 없어요.
+12823	I didn't have change, so I paid by card.	잔돈이 없어서 카드로 냈어요.
+12824	small change	잔돈
+12825	Is the owner in?	사장님 계세요?
+12826	My parents are in Nepal.	부모님은 네팔에 계세요.
+12827	Is Professor Hwang Insu in his office now?	황인수 교수님 지금 연구실에 계세요?
+12828	to have (honorific)	있으시다
+12829	Do you have any other questions?	다른 질문 있으세요?
+12830	Is the professor in his office?	교수님 연구실에 계세요?
+12831	No, he's not here now. He's in the lecture room.	아니요, 지금 없어요. 강의실에 계세요.
+12832	to not be (somewhere)	없다
+12833	Do you happen to have the professor's phone number?	혹시 교수님 전화번호 있어요?
+12834	by any chance	혹시
+12835	Yes, I do. Just a moment.	네, 있어요. 잠깐만요.
+12836	to be (somewhere) (normal)	
+12837	to have (normal)	
+12838	I have money	돈이 있어요
+12839	I'm at home	집에 있어요
+12840	I don't have money	돈이 없어요
+12841	I'm not at home	집에 없어요
+12842	I have a younger brother	
+12843	"지금 집에 있어요"의 "있다"는? have / be (somewhere)	
+12844	be (somewhere)	
+12845	Listening on purpose is "듣다" (to listen), and sound coming into your ears by itself is "들리다" (to hear). "듣다" and "묻다" change to "들어요, 물어요", so they are easy to confuse.	Listening on purpose is "듣다" (to listen), and sound coming into your ears by its
+12846	Listening on purpose is "듣다", hearing by itself is "들리다", and asking about what you don't know is "묻다".	일부러 들으면 "듣다", 저절로 들리면 "들리다", 모르는 것은 "묻다"입니다.
+12847	In "듣다, 묻다, 걷다", ㄷ changes to ㄹ before a vowel: 들어요, 물어요, 걸어요. But "듣고, 묻고, 걷고" stay the same.	"듣다, 묻다, 걷다"는 모음 앞에서 ㄷ이 ㄹ로 바뀝니다. 들어요, 물어요, 걸어요. 그러나 "듣고, 묻고, 걷고"는 그대로입니다.
+12848	In noisy places, say "안 들려요" or "크게 말해 주세요". It's dangerous to say "네" when you didn't hear.	시끄러운 곳에서는 "안 들려요", "크게 말해 주세요"라고 말합니다. 못 듣고 "네"라고 하면 위험합니다.
+12849	"말을 듣다" also means "to obey": "동생이 말을 안 들어요." "수업을 듣다" means "to take a class".	"말을 듣다" also means "to obey": "동생이 말을 안 들어요." "수업을 듣다" means "to take a class".
+12850	I listen to the radio.	라디오를 들어요.
+12851	radio	라디오
+12852	On my way to school, I listen to Korean listening practice.	학교에 갈 때 한국어 듣기를 들어요.
+12853	to be heard, can hear	들리다
+12854	I hear a strange sound.	이상한 소리가 들려요.
+12855	You're wearing a mask, so I can't hear you well.	마스크를 써서 말이 잘 안 들려요.
+12856	I asked their name.	이름을 물었어요.
+12857	Excuse me, may I ask you something?	말씀 좀 묻겠습니다.
+12858	words (polite)	말씀
+12859	A stranger asked about my visa.	처음 보는 사람이 제 비자를 물었어요.
+12860	I'll ask the professor.	교수님께 물어볼게요.
+12861	Please ask the bus driver.	버스 기사님께 물어보세요.
+12862	loud, big	크다
+12863	When your name is called, answer.	이름을 부르면 대답하세요.
+12864	If you don't know, say that you don't know.	모르면 모른다고 대답하세요.
+12865	I didn't hear, I didn't catch it	못 들었어요
+12866	Sorry. I didn't catch that.	죄송해요. 못 들었어요.
+12867	It was noisy, so I didn't hear it.	시끄러워서 못 들었어요.
+12868	I didn't hear the announcement. Please say it again.	안내 방송을 못 들었어요. 다시 말해 주세요.
+12869	Sam, can you hear me?	샘 씨, 내 말 들려요?
+12870	I can't hear well because of the coffee machine noise.	커피 머신 소리 때문에 잘 안 들립니다.
+12871	Come over here and listen. If there's anything you don't know, ask.	이쪽으로 와서 들어요. 모르는 게 있으면 물어보고요.
+12872	Yes, may I ask one thing?	네, 하나 여쭤보겠습니다.
+12873	to hear	듣다
+12874	I listen to music	음악을 들어요
+12875	I hear a sound	소리가 들려요
+12876	I ask the way	길을 물어요
+12877	Please ask a staff member	직원에게 물어보세요
+12878	I answer the question	질문에 대답해요
+12879	This separates English "put, leave, put in". Putting on top is "놓다", leaving something where it is is "두다", and putting inside is "넣다".	This separates English "put, leave, put in". Putting on top is "놓다", leaving som
+12880	On top is "놓다", leaving as it is is "두다", and inside is "넣다".	위에는 "놓다", 그대로는 "두다", 안에는 "넣다"입니다.
+12881	"-아/어 놓다, -아/어 두다" mean doing something in advance: "문을 열어 놓았어요", "미리 준비해 두세요".	"-아/어 놓다, -아/어 두다"는 미리 해 둔다는 뜻입니다. "문을 열어 놓았어요", "미리 준비해 두세요".
+12882	"넣다" is used for many things, not only objects: 설탕을 넣다 (to add sugar), 돈을 넣다 (to deposit money), 기름을 넣다 (to fill up with gas), 전원을 넣다 (to turn on the power).	"넣다" is used for many things, not only objects: 설탕을 넣다 (to add sugar), 돈을 넣다 (to
+12883	I put my bag on the chair.	가방을 의자 위에 놓았어요.
+12884	Please put it down on the floor.	바닥에 내려놓으세요.
+12885	to put down	내려놓다
+12886	I'll put the key on the shoe cabinet.	열쇠는 신발장 위에 놓을게요.
+12887	to leave, to keep	두다
+12888	I left my umbrella at home.	우산을 집에 두고 왔어요.
+12889	Just leave it.	그냥 두세요.
+12890	Leave your phone in the locker room and go in.	휴대폰을 탈의실에 두고 들어가세요.
+12891	locker room, changing room	탈의실
+12892	I put a book in my bag.	가방에 책을 넣었어요.
+12893	Put it in the fridge.	냉장고에 넣으세요.
+12894	Put food waste in this bin.	음식물 쓰레기는 이 통에 넣으세요.
+12895	trash, waste	쓰레기
+12896	bin, container	통
+12897	I took my wallet out of my pocket.	주머니에서 지갑을 꺼냈어요.
+12898	pocket	주머니
+12899	Take the book out of your bag.	가방에서 책을 꺼내세요.
+12900	Take the laundry out of the washing machine right away.	세탁기에서 빨래를 바로 꺼내세요.
+12901	to put up on	올려놓다
+12902	Put the box up on the shelf.	상자를 선반에 올려놓으세요.
+12903	I put the cup on the desk.	컵을 책상 위에 올려놓았어요.
+12904	Put wet shoes on top of the shoe cabinet.	젖은 신발은 신발장 위에 올려놓으세요.
+12905	wet	젖다
+12906	to clear away, to tidy	치우다
+12907	Before the exam, clear the books off your desk.	시험 보기 전에 책상 위의 책을 치우세요.
+12908	to take (an exam)	보다
+12909	After a meal, I clear the table.	식사 후에 상을 치워요.
+12910	(dining) table	상
+12911	After eating, please clear the table.	먹고 나서 식탁을 치워 주세요.
+12912	Boss, where should I put these cups?	사장님, 이 컵은 어디에 둘까요?
+12913	to put, to keep	두다
+12914	Put them in the blue box and put it up on the shelf.	파란 상자에 넣어서 선반 위에 올려놓아요.
+12915	Shall I put the apron on the desk?	앞치마는 책상 위에 놓을까요?
+12916	No, always keep the apron in its own place.	아니요, 앞치마는 꼭 제자리에 둬요.
+12917	its own place	제자리
+12918	to put up	
+12919	to take down	
+12920	I put it on the desk	책상에 놓아요
+12921	Leave it here	여기에 두세요
+12922	I put it in the box	상자에 넣어요
+12923	I take it out of the box	상자에서 꺼내요
+12924	I put it up on the shelf	선반에 올려요
+12925	I left my umbrella at home	
+12926	to fill up with gas	
+12927	"쓰다" is several words with the same sound. In English they are all different: "write, wear, use, bitter". You know the meaning from the word in front.	"쓰다" is several words with the same sound. In English they are all different: "w
+12928	"쓰다" has five meanings: write, wear, use, bitter, hold up (an umbrella).	"쓰다"에는 다섯 가지 뜻이 있습니다. 글을 쓰다, 모자를 쓰다, 돈을 쓰다, 맛이 쓰다, 우산을 쓰다.
+12929	"쓰다" changes to "써요, 썼어요, 쓰세요". All five meanings have the same forms.	"쓰다"는 "써요, 썼어요, 쓰세요"로 바뀝니다. 다섯 가지 뜻이 모두 같은 모양입니다.
+12930	On notices, you will see "사용하다" instead of "쓰다" (use), "착용하다" instead of "쓰다" (wear), and "기입하다, 작성하다" instead of "쓰다" (write).	On notices, you will see "사용하다" instead of "쓰다" (use), "착용하다" instead of "쓰다" (w
+12931	Write your address here.	여기에 주소를 쓰세요.
+12932	Please write it in Hangeul.	한글로 써 주세요.
+12933	Write your English name on the application form.	신청서에 영어 이름을 쓰세요.
+12934	to wear, to put on (head, face)	쓰다 ②
+12935	It's cold, so wear a hat.	추우니까 모자를 쓰세요.
+12936	The sun is strong, so wear sunglasses when you go out.	햇빛이 강하니까 선글라스를 쓰고 나가세요.
+12937	to be strong	강하다
+12938	sunglasses	선글라스
+12939	How do you use this printer?	이 프린터는 어떻게 써요?
+12940	I spent too much money.	돈을 너무 많이 썼어요.
+12941	After using the shared washing machine, clean it.	공용 세탁기를 쓰고 나면 청소하세요.
+12942	shared, public	공용
+12943	This coffee is too bitter.	이 커피는 너무 써요.
+12944	The medicine is bitter, so I don't want to take it.	약이 써서 먹기 싫어요.
+12945	to dislike, to not want	싫다
+12946	The Korean herbal medicine is too bitter. I can't take it.	한약이 너무 써서 못 먹겠어요.
+12947	to hold up (an umbrella)	쓰다 ⑤
+12948	It was raining, so I used an umbrella.	비가 와서 우산을 썼어요.
+12949	to fall (rain) (오다 → 와서)	와서
+12950	The sun was strong, so I used a parasol.	햇빛이 강해서 양산을 썼어요.
+12951	parasol	양산
+12952	Even when it rains, don't ride a bike holding an umbrella.	비가 와도 우산을 쓰고 자전거를 타지 마세요.
+12953	to ride, to take (a vehicle)	타다
+12954	to use (formal)	사용하다
+12955	Please do not use this door.	이 문을 사용하지 마십시오.
+12956	Can I use this computer?	이 컴퓨터를 사용해도 돼요?
+12957	Do not use the elevator in case of fire.	엘리베이터는 화재 시 사용하지 마십시오.
+12958	Write your name and phone number here.	여기에 이름하고 전화번호를 쓰세요.
+12959	May I use a pen?	볼펜 좀 써도 될까요?
+12960	Yes, go ahead. And please wear a mask inside.	네, 쓰세요. 그리고 안에서는 마스크를 써 주세요.
+12961	to put on a hat	
+12962	to take off a hat	
+12963	I write my name	이름을 써요
+12964	I wear a hat	모자를 써요
+12965	I spend money	돈을 써요
+12966	The medicine is bitter	약이 써요
+12967	I use an umbrella	우산을 써요
+12968	"모자를 쓰다"의 "쓰다"는? write / wear	
+12969	wear	
+12970	"돈을 쓰다"의 "쓰다"는? use / bitter	
+12971	On notices, what word is used instead of "쓰다" (use)?	
+12972	English uses one word, "put on, wear", but Korean uses different verbs for different parts of the body.	
+12973	Clothes are "입다", shoes and socks are "신다", and hats and glasses are "쓰다".	옷은 "입다", 신발과 양말은 "신다", 모자와 안경은 "쓰다"입니다.
+12974	"신발을 입다" and "모자를 입다" are wrong. Don't translate English "put on, wear" directly.	"신발을 입다" and "모자를 입다" are wrong. Don't translate English "put on, wear" directly
+12975	To describe what someone is wearing now, use "-고 있다" or "-았/었-": "빨간 옷을 입고 있어요", "안경을 썼어요".	지금 걸치고 있는 모습은 "-고 있다"나 "-았/었-"으로 말합니다. "빨간 옷을 입고 있어요", "안경을 썼어요".
+12976	In Korean homes and some restaurants, you take off your shoes before going in. It's the same in Myanmar.	한국 집과 일부 식당에서는 신발을 벗고 들어갑니다. 미얀마와 같습니다.
+12977	Wear a suit during hotel practice.	호텔 실습 때는 정장을 입으세요.
+12978	practice, training	실습
+12979	Dress warmly.	따뜻하게 입으세요.
+12980	On the day of your interview, wear clean clothes.	면접 날에는 깨끗한 옷을 입으세요.
+12981	to wear, to put on (shoes, socks)	신다
+12982	I put on sneakers.	운동화를 신었어요.
+12983	Put on socks.	양말을 신으세요.
+12984	On rainy days, wear rain boots.	비 오는 날은 장화를 신고 오세요.
+12985	to wear, to put on (hat, glasses)	쓰다
+12986	I put on a hat.	모자를 썼어요.
+12987	I wear glasses.	저는 안경을 써요.
+12988	glasses	안경
+12989	My eyes are bad, so I wear glasses when I study.	눈이 나빠서 공부할 때 안경을 써요.
+12990	to be bad	나쁘다
+12991	Take off your shoes before you go into the room.	방에 들어가기 전에 신발을 벗으세요.
+12992	I'll go change my clothes and come back.	옷을 갈아입고 올게요.
+12993	Change into your gym clothes.	운동복으로 갈아입으세요.
+12994	If you sweated a lot, change your clothes.	땀을 많이 흘렸으면 옷을 갈아입으세요.
+12995	sweat	땀
+12996	to shed (sweat)	흘리다
+12997	to try on	입어 보다
+12998	Can I try on these clothes?	이 옷 입어 봐도 돼요?
+12999	I tried on a hanbok.	한복을 입어 봤어요.

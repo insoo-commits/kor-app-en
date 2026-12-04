@@ -1,0 +1,1000 @@
+16000	Ramyeon is over there.	라면은 저쪽에 있어요.
+16001	Milk is at the very bottom of that fridge.	우유는 저쪽 냉장고 맨 아래에 있어요.
+16002	very bottom	맨 아래
+16003	It's sold out right now	지금 다 떨어졌어요
+16004	It's sold out right now.	지금 다 떨어졌어요.
+16005	Sorry, that milk is sold out right now.	죄송해요, 그 우유는 지금 다 떨어졌어요.
+16006	It's sold out now, but more comes in tomorrow morning.	지금 다 떨어졌는데 내일 아침에 들어와요.
+16007	It's on sale (special offer)	행사 중이에요
+16008	This is on special offer.	이거 행사 중이에요.
+16009	promotion	행사
+16010	This drink is buy one get one free.	이 음료는 원 플러스 원 행사 중이에요.
+16011	If you buy two, you get one more free.	두 개 사시면 하나 더 드리는 행사 중이에요.
+16012	Please bring one more	하나 더 가져오세요
+16013	Please bring one more.	하나 더 가져오세요.
+16014	It's 1+1, so please bring one more.	원 플러스 원이라서 하나 더 가져오세요.
+16015	because it's	-이라서
+16016	If it's the same price, you can bring another flavor.	같은 가격이면 다른 맛으로 하나 더 가져오셔도 돼요.
+16017	flavor	맛
+16018	Excuse me, where is the milk?	저기요, 우유 어디 있어요?
+16019	It's in that fridge over there.	저쪽 냉장고에 있어요.
+16020	Isn't there any chocolate milk?	초코 우유는 없어요?
+16021	Sorry, it's sold out right now. It comes in tomorrow.	죄송해요, 지금 다 떨어졌어요. 내일 들어와요.
+16022	Then I'll take this coffee.	그럼 이 커피 주세요.
+16023	That's buy one get one free. Please bring one more.	그건 원 플러스 원 행사 중이에요. 하나 더 가져오세요.
+16024	It's on special offer	
+16025	To work at a cafe you need to know the menu words.	
+16026	You can talk about cafe drinks, ice, sizes and extra shots.	카페 메뉴, 얼음, 사이즈, 샷 추가를 말할 수 있어요.
+16027	따뜻한 거 means hot and 차가운 거 or 아이스 means iced.	"따뜻한 거"는 hot, "차가운 거"나 "아이스"는 iced예요.
+16028	Take a photo of the menu and memorize it to learn fast.	메뉴 사진을 찍어서 외우면 빨리 배울 수 있어요.
+16029	If a customer asks about allergies, tell them the exact ingredients.	알레르기를 물어보는 손님에게는 재료를 정확하게 말하세요.
+16030	One americano, please.	아메리카노 한 잔 주세요.
+16031	Iced americano sells the most.	아이스 아메리카노가 제일 많이 팔려요.
+16032	For an americano, pull the shot first and add water.	아메리카노는 샷을 먼저 뽑고 물을 넣어요.
+16033	shot	샷
+16034	to pull (a shot)	뽑다
+16035	latte	라테
+16036	A latte, please.	라테 주세요.
+16037	You make a latte by steaming milk.	라테는 우유를 데워서 만들어요.
+16038	to heat	데우다
+16039	A latte with soy milk costs 500 won more.	두유로 바꾼 라테는 오백 원 더 받아요.
+16040	soy milk	두유
+16041	Lots of ice, please.	얼음 많이 주세요.
+16042	Just a little ice, please.	얼음은 조금만 넣어 주세요.
+16043	only a little	조금만
+16044	We ran out of ice, so I checked the ice machine.	얼음이 다 떨어져서 제빙기를 확인했어요.
+16045	ice machine	제빙기
+16046	extra shot	샷 추가
+16047	An extra shot, please.	샷 추가해 주세요.
+16048	An extra shot is 500 won.	샷 추가는 오백 원이에요.
+16049	Mark extra-shot orders on the cup.	샷 추가 주문은 컵에 표시해 두세요.
+16050	to mark	표시하다
+16051	A large size, please.	큰 사이즈로 주세요.
+16052	If you change the size, the price changes.	사이즈를 바꾸시면 가격이 달라져요.
+16053	dessert	디저트
+16054	Do you have desserts too?	디저트도 있어요?
+16055	Today's dessert is cheesecake.	오늘 디저트는 치즈 케이크예요.
+16056	Take the dessert out of the fridge and put it on a plate.	디저트는 냉장고에서 꺼내서 접시에 담아요.
+16057	Maria, it's your first day, right? Let's start with the menu.	마리아 씨, 오늘 처음이죠? 메뉴부터 배워요.
+16058	OK. An americano is shots and water, right?	네. 아메리카노는 샷하고 물이죠?
+16059	Right. A latte has milk.	맞아요. 라테는 우유를 넣어요.
+16060	How much is an extra shot?	샷 추가는 얼마예요?
+16061	500 won. Desserts are in the fridge.	오백 원이에요. 디저트는 냉장고에 있어요.
+16062	large	
+16063	Learn the phrases for taking orders at a cafe.	
+16064	At a cafe, ask the drink, hot or iced, for here or to go, and give the buzzer.	카페에서 메뉴, 온도, 매장·포장을 묻고 진동벨을 줘요.
+16065	Many cafes use mugs instead of disposable cups for customers staying in.	매장 안에서는 일회용 컵 대신 머그잔을 주는 카페가 많아요.
+16066	Repeat the order back to the customer to avoid mistakes.	주문을 받고 다시 한번 말해서 확인하면 실수가 적어요.
+16067	Many shops use kiosks. Help customers who find them difficult.	키오스크로 주문하는 가게도 많아요. 손님이 어려워하면 도와주세요.
+16068	May I take your order?	주문하시겠어요?
+16069	Hello, may I take your order?	안녕하세요, 주문하시겠어요?
+16070	Look at the menu and take your time ordering.	메뉴 보시고 천천히 주문하세요.
+16071	Hot or iced?	따뜻한 거 드릴까요, 차가운 거 드릴까요?
+16072	Would you like it hot or iced?	따뜻한 거 드릴까요, 차가운 거 드릴까요?
+16073	Would you like the latte hot?	라테는 따뜻한 거 드릴까요?
+16074	I'll make it iced. Normal ice?	차가운 걸로 드릴게요. 얼음은 보통으로 넣을까요?
+16075	normal	보통
+16076	to eat, drink (polite)	드시다
+16077	If you're drinking in the store, I'll give it to you in a mug.	매장에서 드시면 머그잔에 드릴게요.
+16078	mug	머그잔
+16079	Come when the buzzer rings	진동벨이 울리면 오세요
+16080	Come when the buzzer rings.	진동벨이 울리면 오세요.
+16081	Here's your buzzer. Come when it rings.	여기 진동벨이에요. 울리면 오세요.
+16082	The buzzer rings when your drink is ready, so have a seat and wait.	음료가 나오면 진동벨이 울리니까 앉아서 기다리세요.
+16083	Your drink is ready	주문하신 음료 나왔습니다
+16084	Your drink is ready.	주문하신 음료 나왔습니다.
+16085	Customer number 35, your drink is ready.	35번 손님, 주문하신 음료 나왔습니다.
+16086	Your drink is ready. It's hot, so be careful.	주문하신 음료 나왔습니다. 뜨거우니까 조심하세요.
+16087	Please wait a moment	잠시만 기다려 주세요
+16088	It's busy, so it'll take a bit long. Please wait a moment.	손님이 많아서 조금 오래 걸려요. 잠시만 기다려 주세요.
+16089	to take long	오래 걸리다
+16090	I'll bring the cake out. Please wait a moment.	케이크를 꺼내 올게요. 잠시만 기다려 주세요.
+16091	One latte, please.	라테 한 잔 주세요.
+16092	Iced. To go.	차가운 거요. 가지고 갈게요.
+16093	OK, one iced latte to go. Come when the buzzer rings.	네, 아이스 라테 한 잔 포장이요. 진동벨이 울리면 오세요.
+16094	At closing time you clean and tidy up. Learn the words for closing.	
+16095	At closing you wash dishes, clean the machine, sort recycling and tidy up.	마감 때 설거지, 머신 청소, 분리수거, 정리를 해요.
+16096	Closing work is working time. You should be paid for the time you work after closing.	마감 일도 근무 시간이에요. 마감 후에 일한 시간도 시급을 받아야 해요.
+16097	Separate food waste, general waste and recycling.	음식물 쓰레기, 일반 쓰레기, 재활용을 나눠서 버려요.
+16098	Take a photo of the closing checklist; it's handy.	마감 체크리스트를 사진으로 찍어 두면 편해요.
+16099	closing (time)	마감
+16100	I'm doing the closing today.	오늘 마감은 제가 해요.
+16101	Closing is at 10 p.m.	마감은 밤 열 시예요.
+16102	Before closing, write down how many cakes are left.	마감 전에 남은 케이크 개수를 적어요.
+16103	to be left	남다
+16104	number of items	개수
+16105	washing dishes	설거지
+16106	I did the dishes.	설거지를 했어요.
+16107	Please wash the mugs right away.	머그잔은 바로 설거지해 주세요.
+16108	On busy days the dishes keep piling up.	손님이 많은 날은 설거지가 계속 쌓여요.
+16109	I turned off the coffee machine.	커피 머신을 껐어요.
+16110	Clean the coffee machine last.	커피 머신 청소는 마지막에 해요.
+16111	The coffee machine is hot, so wear gloves.	커피 머신이 뜨거우니까 장갑을 끼세요.
+16112	cloth (for wiping)	행주
+16113	I wipe with a cloth.	행주로 닦아요.
+16114	Wash the cloth and hang it up.	행주를 빨아서 걸어 두세요.
+16115	to wash (cloth)	빨다
+16116	We use separate cloths for tables and for the bar.	테이블 행주하고 바 행주는 따로 써요.
+16117	I sort the recycling.	분리수거를 해요.
+16118	Rinse plastic cups and put them in recycling.	플라스틱 컵은 씻어서 분리수거해요.
+16119	In Jeonju, the days and times for recycling are fixed.	전주에서는 분리수거 하는 날과 시간이 정해져 있어요.
+16120	to tidy up, organize	정리하다
+16121	I tidied the tables.	테이블을 정리했어요.
+16122	Please arrange the cups by size.	컵을 크기별로 정리해 주세요.
+16123	by size	크기별로
+16124	Tidy the ingredients and leave a note for the next person.	다음 사람을 위해 재료를 정리하고 메모를 남겨요.
+16125	ingredient	재료
+16126	to leave a note	메모를 남기다
+16127	Tom, let's do the closing together today.	톰 씨, 오늘 마감 같이 해요.
+16128	closing	마감
+16129	OK. I'll start with the dishes.	네. 저는 설거지부터 할게요.
+16130	Good. I'll clean the coffee machine.	좋아요. 저는 커피 머신 청소할게요.
+16131	Where do we put the recycling?	분리수거는 어디에 버려요?
+16132	Behind the shop. When you're done, please wash the cloths too.	가게 뒤에 버려요. 끝나면 행주도 빨아 주세요.
+16133	opening	
+16134	Learn phrases for greeting guests in a restaurant.	
+16135	Greet guests, ask how many and about reservations, then show them to a table.	손님을 맞을 때 인사하고, 인원과 예약을 묻고, 자리로 안내해요.
+16136	Say 어서 오세요 clearly when guests come in.	손님이 들어오면 큰 소리로 "어서 오세요" 해요.
+16137	분 is the polite word for 사람; ask guests 몇 분이세요?	"분"은 "사람"의 높임말이에요. 손님에게는 "몇 분"이라고 해요.
+16138	Many restaurants bring water and a wet towel first.	물과 물수건을 먼저 드리는 식당이 많아요.
+16139	menu (board, card)	메뉴판
+16140	Here's the menu.	메뉴판 여기 있어요.
+16141	For dishes not on the menu, I'll ask the boss.	메뉴판에 없는 음식은 사장님께 물어볼게요.
+16142	Welcome	어서 오세요
+16143	Welcome. Please come in.	어서 오세요. 안으로 들어오세요.
+16144	Welcome. We have a few seats right now.	어서 오세요. 지금 자리가 조금 있어요.
+16145	Hello, how many people?	안녕하세요, 몇 분이세요?
+16146	How many? If you're four, the inner seats are good.	몇 분이세요? 네 분이면 안쪽 자리가 좋아요.
+16147	inner side	안쪽
+16148	Please sit here	이쪽으로 앉으세요
+16149	Please sit this way.	이쪽으로 앉으세요.
+16150	Please sit by the window.	창가 쪽으로 앉으세요.
+16151	We're cleaning, so please sit here in a moment.	지금 청소하고 있으니까 잠시 후에 이쪽으로 앉으세요.
+16152	in a moment	잠시 후
+16153	Do you have a reservation?	예약하셨어요?
+16154	Do you have a reservation? What's your name?	예약하셨어요? 성함이 어떻게 되세요?
+16155	There are many reservations today, so you'll have to wait 30 minutes.	오늘은 예약 손님이 많아서 삼십 분 기다리셔야 해요.
+16156	I'll clear the table. Please wait a moment.	자리를 치울게요. 잠시만 기다려 주세요.
+16157	to clear	치우다
+16158	Please write your name on the waiting list and wait a moment.	대기 명단에 이름을 쓰시고 잠시만 기다려 주세요.
+16159	waiting list	대기 명단
+16160	Three.	세 명이요.
+16161	No.	아니요.
+16162	That's fine. Please sit here. Here's the menu.	괜찮아요. 이쪽으로 앉으세요. 메뉴판 여기 있어요.
+16163	Please sit here (this way)	
+16164	Learn phrases for taking orders and serving food in a restaurant.	
+16165	Take the order, confirm it, serve the food and offer more side dishes.	주문을 받고, 확인하고, 음식을 내고, 반찬을 더 드려요.
+16166	Jeonju has many bibimbap and bean sprout soup restaurants. Learn those menu names.	전주에는 비빔밥, 콩나물국밥 식당이 많아요. 메뉴 이름을 익혀 두세요.
+16167	Repeat the order to confirm: 비빔밥 두 개, 맞으세요?	주문을 받으면 다시 말해서 확인해요: "비빔밥 두 개, 맞으세요?"
+16168	Always carry hot bowls on a tray.	뜨거운 그릇은 꼭 쟁반에 올려서 날라요.
+16169	What would you like, sir/madam?	손님, 뭐 드릴까요?
+16170	What would you like to drink? We have cola and cider.	음료는 뭐 드릴까요? 콜라, 사이다가 있어요.
+16171	How many servings?	몇 인분 드릴까요?
+16172	serving	인분
+16173	How many servings of pork belly?	삼겹살 몇 인분 드릴까요?
+16174	pork belly	삼겹살
+16175	For two people, most order three servings.	두 분이시면 보통 삼 인분 드세요.
+16176	Here you are (the food is ready)	나왔습니다
+16177	Here's your bibimbap.	비빔밥 나왔습니다.
+16178	Here's the bean sprout soup with rice you ordered.	주문하신 콩나물국밥 나왔습니다.
+16179	bean sprout soup with rice	콩나물국밥
+16180	All your food is here. Enjoy your meal.	음식 다 나왔습니다. 맛있게 드세요.
+16181	Enjoy your meal	맛있게 드세요
+16182	to be delicious	맛있다
+16183	Thank you. Enjoy your meal.	감사합니다. 맛있게 드세요.
+16184	Call me if you need anything. Enjoy.	더 필요하시면 부르세요. 맛있게 드세요.
+16185	It's hot, so be careful	뜨거우니까 조심하세요
+16186	It's hot, so be careful.	뜨거우니까 조심하세요.
+16187	The bowl is hot, so be careful.	그릇이 뜨거우니까 조심하세요.
+16188	The stone pot is very hot, so don't touch it.	돌솥이 아주 뜨거우니까 만지지 마세요.
+16189	stone pot	돌솥
+16190	Would you like more side dishes?	반찬 더 드릴까요?
+16191	More side dishes?	반찬 더 드릴까요?
+16192	Would you like more kimchi?	김치 더 드릴까요?
+16193	You can get more side dishes from the self-serve corner.	반찬은 셀프 코너에서 더 가져가셔도 돼요.
+16194	self-serve	셀프
+16195	Two bibimbap and one bean sprout soup, please.	비빔밥 두 개하고 콩나물국밥 하나 주세요.
+16196	bean sprout soup	콩나물국밥
+16197	OK, two bibimbap and one bean sprout soup, right?	네, 비빔밥 두 개, 콩나물국밥 하나 맞으세요?
+16198	Here's your food. It's hot, so be careful.	주문하신 음식 나왔습니다. 뜨거우니까 조심하세요.
+16199	Thanks. A bit more kimchi, please.	감사합니다. 김치 좀 더 주세요.
+16200	Learn words for working as a kitchen helper.	
+16201	In the kitchen you wash your hands, cut and boil ingredients and tidy the dishes.	주방에서는 손을 씻고, 재료를 썰고, 끓이고, 그릇을 정리해요.
+16202	The kitchen has knives and fire, so it's dangerous. Ask if you're not sure.	주방은 칼과 불이 있어서 위험해요. 모르면 꼭 물어보세요.
+16203	The floor can be slippery; wear non-slip shoes.	바닥이 미끄러우니 미끄럽지 않은 신발을 신으세요.
+16204	If you get hurt at work, industrial accident insurance can cover treatment (see K5-K).	일하다가 다치면 산재보험으로 치료받을 수 있어요 (K5-K 참고).
+16205	ingredients	재료
+16206	I prepare the ingredients.	재료를 준비해요.
+16207	We're out of ingredients.	재료가 떨어졌어요.
+16208	Before opening, take out the ingredients for today.	가게 문을 열기 전에 오늘 쓸 재료를 꺼내 놓아요.
+16209	to slice, cut	썰다
+16210	I slice onions.	양파를 썰어요.
+16211	Please slice the green onions thinly.	파를 얇게 썰어 주세요.
+16212	thinly	얇게
+16213	Be careful with your hands when cutting with a knife.	칼로 썰 때는 손을 조심하세요.
+16214	Please wash the vegetables well.	채소를 깨끗이 씻어 주세요.
+16215	You must wash your hands after using the toilet.	화장실에 다녀오면 손을 꼭 씻어야 해요.
+16216	There are many dishes.	그릇이 많아요.
+16217	Please put the dishes back in place.	그릇을 제자리에 놓아 주세요.
+16218	original place	제자리
+16219	Don't touch broken dishes with bare hands.	깨진 그릇은 맨손으로 만지지 마세요.
+16220	bare hand	맨손
+16221	I put on an apron.	앞치마를 입어요.
+16222	The shop gives you an apron.	앞치마는 가게에서 줘요.
+16223	Before going into the kitchen, put on an apron and a cap.	주방에 들어가기 전에 앞치마하고 모자를 써요.
+16224	cap	모자
+16225	I boil water.	물을 끓여요.
+16226	Boil the broth for ten minutes.	국물을 십 분 동안 끓이세요.
+16227	broth	국물
+16228	When boiling a big pot, two people move it together.	큰 냄비를 끓일 때는 둘이서 같이 옮겨요.
+16229	Vishal, please help in the kitchen today.	비샬 씨, 오늘은 주방을 도와주세요.
+16230	OK. What should I do first?	네. 뭐부터 할까요?
+16231	first, from	-부터
+16232	Wash your hands and put on an apron. Then please slice some onions.	손 씻고 앞치마 입으세요. 그다음에 양파 좀 썰어 주세요.
+16233	to slice	썰다
+16234	How many should I slice?	몇 개 썰까요?
+16235	Five. Be careful with the knife.	다섯 개요. 칼 조심하세요.
+16236	Some jobs are not allowed for international students. Always check before you start.	
+16237	Delivery riding, manufacturing and construction are generally not permitted for students.	배달 대행, 제조업, 건설 일은 보통 유학생에게 허가가 안 돼요.
+16238	For D-2 part-time work, jobs like manufacturing, construction and delivery-agency riding are generally not permitted.	유학생 시간제 취업에서 제조업, 건설업, 배달 대행 라이더 같은 일은 보통 허가가 안 돼요.
+16239	Don't take a job just because the pay is high. Illegal work can cause visa problems.	시급이 높다는 말만 듣고 일하지 마세요. 불법 취업이 되면 비자에 문제가 생겨요.
+16240	If you're not sure whether a job is allowed, check with the international office and the immigration office.	어떤 일이 되는지 모르면 국제교류처와 출입국 사무소에 꼭 확인하세요.
+16241	restriction, limit	제한
+16242	There is a restriction.	제한이 있어요.
+16243	International students have restrictions on where they can work.	유학생은 일하는 곳에 제한이 있어요.
+16244	Ask the international office which jobs are restricted.	어떤 일에 제한이 있는지 국제교류처에 물어보세요.
+16245	delivery agency (rider work)	배달 대행
+16246	I'd like to try delivery rider work.	배달 대행 일을 해 보고 싶어요.
+16247	International students must not work as delivery agency riders.	유학생은 배달 대행 라이더 일을 하면 안 돼요.
+16248	rider	라이더
+16249	A friend suggested delivery work, but I said it isn't permitted.	친구가 배달 대행을 권했지만 허가가 안 된다고 했어요.
+16250	to suggest	권하다
+16251	manufacturing	제조업
+16252	This company is in manufacturing.	이 회사는 제조업이에요.
+16253	International students usually can't work in manufacturing factories.	유학생은 보통 제조업 공장에서 일할 수 없어요.
+16254	factory	공장
+16255	Factory work may not be permitted even if the pay is high.	공장 일은 시급이 높아도 허가가 안 될 수 있어요.
+16256	construction site	건설 현장
+16257	Construction sites are dangerous.	건설 현장은 위험해요.
+16258	Construction work is not permitted for international students.	건설 현장 일은 유학생에게 허가가 안 돼요.
+16259	Even if the daily pay is high, don't do construction work.	하루 일당이 많아도 건설 현장 일은 하지 마세요.
+16260	daily pay	일당
+16261	Please show me the business registration certificate.	사업자 등록증을 보여 주세요.
+16262	The business registration shows the type of business.	사업자 등록증에 가게 업종이 나와요.
+16263	type of business	업종
+16264	When you apply for permission, you need the boss's business registration.	허가를 신청할 때 사장님의 사업자 등록증이 필요해요.
+16265	Jinha, they say delivery rider jobs pay well.	진하 씨, 배달 대행 알바가 시급이 높대요.
+16266	delivery agency	배달 대행
+16267	But international students aren't allowed to work as delivery riders.	그런데 유학생은 배달 대행 라이더 일을 하면 안 돼요.
+16268	Really? What about factory work?	정말요? 공장 일은요?
+16269	Manufacturing is usually not permitted either.	제조업도 보통 허가가 안 돼요.
+16270	Then I'll ask the international office first.	그럼 국제교류처에 먼저 물어볼게요.
+16271	permitted	
+16272	restricted	
+16273	restriction	
+16274	Some students sort boxes at a logistics center in vacation. First check that the workplace can be permitted.	
+16275	At a logistics center you sort boxes by label. Check permission first.	물류 센터에서는 송장을 보고 상자를 분류해요. 먼저 허가를 확인해요.
+16276	Whether a warehouse job can be permitted depends on the company's business type. A factory's warehouse may count as manufacturing.	물류 센터도 회사 업종에 따라 허가가 안 될 수 있어요. 공장 안 창고면 제조업일 수 있어요.
+16277	Day jobs through staffing agencies can be hard to get permitted. Always check first.	인력 회사를 통한 하루 일은 허가가 어려울 수 있어요. 꼭 먼저 확인하세요.
+16278	Lift heavy things together so you don't hurt your back.	허리를 다치지 않게 무거운 것은 같이 들어요.
+16279	logistics center, warehouse	물류 센터
+16280	I work at a logistics center.	물류 센터에서 일해요.
+16281	There are logistics centers near Jeonju too.	전주 근처에도 물류 센터가 있어요.
+16282	Check the type of business before applying to a logistics center.	물류 센터에 지원하기 전에 업종을 확인하세요.
+16283	The box is big.	상자가 커요.
+16284	Please stack the boxes over there.	상자를 저기에 쌓아 주세요.
+16285	If a box is torn, tape it up again.	상자가 찢어졌으면 테이프로 다시 붙여요.
+16286	to be torn	찢어지다
+16287	I sort boxes.	상자를 분류해요.
+16288	I look at the address and sort by area.	주소를 보고 지역별로 분류해요.
+16289	by area	지역별로
+16290	If you sort it wrong, the parcel arrives late.	잘못 분류하면 택배가 늦게 도착해요.
+16291	shipping label	송장
+16292	I check the shipping label.	송장을 확인해요.
+16293	The label has the receiver's name.	송장에 받는 사람 이름이 있어요.
+16294	Put boxes whose label fell off aside.	송장이 떨어진 상자는 따로 두세요.
+16295	to come off	떨어지다
+16296	Two people lift heavy boxes.	무거운 상자는 둘이서 들어요.
+16297	to lift	들다
+16298	When lifting something heavy, bend your knees and lift slowly.	무거운 물건을 들 때는 무릎을 굽히고 천천히 드세요.
+16299	safety shoes	안전화
+16300	I wear safety shoes.	안전화를 신어요.
+16301	The center lends you safety shoes.	안전화는 센터에서 빌려줘요.
+16302	If you don't wear safety shoes, you can hurt your feet.	안전화를 안 신으면 발을 다칠 수 있어요.
+16303	I want to work at a logistics center in vacation.	방학에 물류 센터에서 일하고 싶어요.
+16304	logistics center	물류 센터
+16305	Did you check first that it can be permitted?	허가가 되는 곳인지 먼저 확인했어요?
+16306	Yes, the international office checked the business registration and said it's OK.	네, 국제교류처에서 사업자 등록증을 보고 괜찮다고 했어요.
+16307	business registration	사업자 등록증
+16308	Great. What will you do?	잘됐네요. 무슨 일을 해요?
+16309	I'll sort boxes by their labels.	송장을 보고 상자를 분류해요.
+16310	The boxes are heavy, so be sure to wear safety shoes.	상자가 무거우니까 안전화 꼭 신으세요.
+16311	to be light	
+16312	Inside a restaurant, you pack delivery-app orders and hand them to the rider. Learn the phrases.	
+16313	In the shop you check delivery orders, pack them and hand them to riders.	가게 안에서 배달 주문을 확인하고 포장해서 라이더에게 줘요.
+16314	Packing orders inside the shop is restaurant work. Don't do the delivery riding yourself.	가게 안에서 포장하는 일은 식당 일이에요. 오토바이로 직접 배달하는 일은 하지 마세요.
+16315	Always read the request notes (spice level, cutlery, allergies) before packing.	요청 사항(맵기, 수저, 알레르기)을 꼭 읽고 포장해요.
+16316	A delivery order came in	배달 주문 들어왔어요
+16317	A delivery order came in.	배달 주문 들어왔어요.
+16318	Boss, two delivery orders came in.	사장님, 배달 주문 두 개 들어왔어요.
+16319	A delivery order came in; the request says not spicy.	배달 주문 들어왔는데 요청 사항에 맵지 않게 해 달래요.
+16320	request	요청 사항
+16321	The packing is done	포장 다 됐어요
+16322	The packing is done.	포장 다 됐어요.
+16323	packing	포장
+16324	Order number three is packed.	삼 번 주문 포장 다 됐어요.
+16325	It's packed, including spoons and side dishes.	숟가락하고 반찬까지 넣어서 포장 다 됐어요.
+16326	including	-까지
+16327	Which order number is it?	몇 번 주문이에요?
+16328	Excuse me (rider), which order is it?	라이더님, 몇 번 주문이에요?
+16329	rider (polite)	라이더님
+16330	Which order? Please tell me the last four digits.	몇 번 주문이에요? 끝 번호 네 자리 말씀해 주세요.
+16331	last digits	끝 번호
+16332	digit	자리
+16333	Shall I add cutlery?	수저 넣어 드릴까요?
+16334	spoon and chopsticks	수저
+16335	The request said no cutlery.	요청 사항에 수저 빼 달라고 했어요.
+16336	Always ask take-out customers if they want cutlery.	포장 손님에게는 수저 넣어 드릴까요 하고 꼭 물어보세요.
+16337	take-out customer	포장 손님
+16338	Please wait just a little	조금만 기다려 주세요
+16339	Please wait just a little.	조금만 기다려 주세요.
+16340	The food is almost ready. Please wait a little.	음식이 거의 다 됐어요. 조금만 기다려 주세요.
+16341	It'll be ready in two minutes. Please wait a little.	라이더님, 이 분 후에 나와요. 조금만 기다려 주세요.
+16342	A delivery order came in. Two jajangmyeon.	배달 주문 들어왔어요. 짜장면 두 개요.
+16343	jajangmyeon	짜장면
+16344	Are there any requests?	요청 사항이 있어요?
+16345	They said no cutlery.	수저 빼 달래요.
+16346	cutlery	수저
+16347	Hello, I'm here to pick up a delivery.	안녕하세요, 배달 가지러 왔어요.
+16348	to come to get	가지러 오다
+16349	Which order number?	몇 번 주문이에요?
+16350	It's 2753.	이칠오삼이요.
+16351	spoon and chopsticks (cutlery)	
+16352	Private English tutoring and academy teaching are hard to get permitted as student part-time work. Know the facts.	영어 과외나 학원 강사 일은 유학생 아르바이트로 허가가 어려워요. 바른 정보를 알아 두세요.
+16353	Paid English tutoring and academy teaching are generally not allowed for students. Check first.	돈 받는 영어 과외나 학원 강사 일은 유학생에게 보통 허가가 안 돼요. 먼저 확인해요.
+16354	D-2 students generally can't work as academy English teachers or do paid private tutoring; teaching foreign-language conversation is work for other visas such as E-2.	유학생(D-2)은 영어 학원 강사나 돈을 받는 개인 과외를 보통 할 수 없어요. 외국어 회화 지도는 E-2 같은 다른 비자의 일이에요.
+16355	Don't trust "It's fine, everyone does it." You could face fines or visa problems.	"괜찮아요, 다들 해요"라는 말을 믿지 마세요. 걸리면 벌금이나 비자 문제가 생길 수 있어요.
+16356	There can be exceptions, so if you get an offer, check with the international office and immigration first.	예외가 있을 수 있으니 제안을 받으면 국제교류처와 출입국 사무소에 먼저 확인하세요.
+16357	private tutoring	과외
+16358	Do you do private tutoring?	과외를 해요?
+16359	Someone asked me to tutor English.	영어 과외를 해 달라는 부탁을 받았어요.
+16360	Paid private tutoring is hard to do with part-time work permission.	돈을 받고 과외를 하는 것은 시간제 취업 허가로 하기 어려워요.
+16361	private academy, hagwon	학원
+16362	I go to an academy.	학원에 다녀요.
+16363	There are many English academies in Seosin-dong.	서신동에 영어 학원이 많아요.
+16364	Even if an academy is looking for a conversation teacher, check permission first.	학원에서 회화 강사를 구한다고 해도 먼저 허가를 확인하세요.
+16365	instructor	강사
+16366	I teach English conversation.	영어 회화를 가르쳐요.
+16367	Korean conversation class is fun.	한국어 회화 수업이 재미있어요.
+16368	Teaching foreign-language conversation usually needs a different visa.	외국어 회화 지도는 보통 다른 비자가 필요한 일이에요.
+16369	teaching	지도
+16370	instructor, teacher	강사
+16371	I'm not an instructor.	저는 강사가 아니에요.
+16372	to not be	아니다
+16373	Academy teachers need experience.	학원 강사는 경력이 필요해요.
+16374	Native-speaker teachers usually work on an E-2 visa.	원어민 강사는 보통 E-2 비자로 일해요.
+16375	native speaker	원어민
+16376	scope of permission	허가 범위
+16377	I check the scope of my permission.	허가 범위를 확인해요.
+16378	You must not do work outside the scope of your permission.	허가 범위 밖의 일은 하면 안 돼요.
+16379	I asked the immigration office whether tutoring falls within my permission.	과외가 허가 범위에 들어가는지 출입국 사무소에 물어봤어요.
+16380	Minha, my neighbor asked me to tutor a middle school student in English.	민하 씨, 이웃이 중학생 영어 과외를 해 달래요.
+16381	middle school student	중학생
+16382	tutoring	과외
+16383	Will you get paid?	돈을 받아요?
+16384	Yes, 30,000 won an hour.	네, 한 시간에 삼만 원이래요.
+16385	For international students, paid tutoring may be outside the scope of permission.	유학생은 돈 받는 과외가 허가 범위 밖일 수 있어요.
+16386	Really? I should ask the immigration office first.	그래요? 출입국 사무소에 먼저 물어봐야겠네요.
+16387	academy	
+16388	An unpaid language exchange is a great way to make Korean friends.	
+16389	In a language exchange you teach each other without money.	돈을 받지 않고 서로 언어를 가르쳐 주는 것이 언어 교환이에요.
+16390	An unpaid language exchange is a friendship activity, not a job.	돈을 받지 않는 언어 교환은 일이 아니라 친구 활동이에요.
+16391	Ask the international office about buddy programs and language exchange groups.	학교 버디 프로그램이나 언어 교환 모임을 국제교류처에서 알아보세요.
+16392	Meet in public places like campus or a cafe the first time.	처음 만날 때는 학교 안이나 카페 같은 공공장소에서 만나세요.
+16393	Do you want to do a language exchange?	언어 교환 할래요?
+16394	Want to do an English–Korean exchange with me?	저랑 영어하고 한국어로 언어 교환 할래요?
+16395	Want to do a language exchange once a week at the library?	일주일에 한 번 도서관에서 언어 교환 할래요?
+16396	I'll teach you English	제가 영어를 가르쳐 줄게요
+16397	I'll teach you English.	제가 영어를 가르쳐 줄게요.
+16398	I'll teach you English. Please teach me Korean.	제가 영어를 가르쳐 줄게요. 한국어를 가르쳐 주세요.
+16399	When you prepare your presentation, I'll teach you English phrases.	발표 준비할 때 제가 영어 표현을 가르쳐 줄게요.
+16400	I don't take money	돈은 안 받아요
+16401	I don't take money.	돈은 안 받아요.
+16402	It's a language exchange, so no money.	언어 교환이라서 돈은 안 받아요.
+16403	You can buy me coffee, but I don't take money.	커피는 사 줘도 되지만 돈은 안 받아요.
+16404	Let's do an hour each	한 시간씩 해요
+16405	Let's do an hour each.	한 시간씩 해요.
+16406	Thirty minutes of English and thirty of Korean.	영어 삼십 분, 한국어 삼십 분씩 해요.
+16407	At first, let's try talking in Korean for an hour each time.	처음에는 한국어로 한 시간씩 이야기해 봐요.
+16408	Please correct me if I'm wrong	틀리면 고쳐 주세요
+16409	Please correct me if I'm wrong.	틀리면 고쳐 주세요.
+16410	Please correct my Korean if it's wrong.	제 한국어가 틀리면 고쳐 주세요.
+16411	Please correct my pronunciation right away if it's wrong.	발음이 틀리면 바로 고쳐 주세요.
+16412	Aisha, I want to study English.	아이샤 씨, 저 영어 공부하고 싶어요.
+16413	Then shall we do a language exchange? I want to learn Korean.	그럼 언어 교환 할래요? 저는 한국어를 배우고 싶어요.
+16414	Great! How much should I pay?	좋아요! 돈은 얼마 드려야 해요?
+16415	No, I don't take money. Let's do an hour each.	아니요, 돈은 안 받아요. 한 시간씩 해요.
+16416	Then let's meet at the library on Wednesday.	그럼 수요일에 도서관에서 만나요.
+16417	OK. Please correct my Korean if it's wrong.	네. 제 한국어가 틀리면 고쳐 주세요.
+16418	Phrases for helping someone learn, for example in a language exchange or campus mentoring.	
+16419	Have the learner repeat, praise them, try again and take questions.	따라 하게 하고, 칭찬하고, 다시 해 보고, 질문을 받아요.
+16420	When helping someone learn, speak slowly with easy words.	가르칠 때는 쉬운 말로 천천히 말하세요.
+16421	Teaching for money needs permission; see K5-H-01.	돈을 받고 가르치는 일은 허가가 필요해요. K5-H-01을 다시 보세요.
+16422	Please repeat after me	따라 해 보세요
+16423	Please repeat after me.	따라 해 보세요.
+16424	I'll read first. Repeat after me.	제가 먼저 읽을게요. 따라 해 보세요.
+16425	Repeat this sentence slowly three times.	이 문장을 천천히 세 번 따라 해 보세요.
+16426	Well done	잘했어요
+16427	Well done!	잘했어요!
+16428	Your pronunciation was really good.	발음 정말 잘했어요.
+16429	You did much better than yesterday.	어제보다 훨씬 잘했어요.
+16430	much more	훨씬
+16431	Shall we try once more?	다시 한번 해 볼까요?
+16432	Almost right. Shall we try again?	거의 맞았어요. 다시 한번 해 볼까요?
+16433	This time, shall we try again without the book?	이번에는 책을 안 보고 다시 한번 해 볼까요?
+16434	Any questions?	질문 있어요?
+16435	Any questions so far?	여기까지 질문 있어요?
+16436	up to here	여기까지
+16437	If there's a word you don't know, please ask.	모르는 단어가 있으면 질문해 주세요.
+16438	For example, you say it like this.	예를 들면 이렇게 말해요.
+16439	like this	이렇게
+16440	For example, there's "How are you?".	예를 들면 "How are you?"가 있어요.
+16441	For example, you use this when ordering at a cafe.	예를 들면 카페에서 주문할 때 이 표현을 써요.
+16442	Today we learn cafe English. Repeat after me: "Can I get a latte?"	오늘은 카페 영어를 배워요. 따라 해 보세요. "Can I get a latte?"
+16443	Um… Can I get a latte?	음… Can I get a latte?
+16444	Well done! Shall we try once more?	잘했어요! 다시 한번 해 볼까요?
+16445	OK. Can I get a latte, please?	네. Can I get a latte, please?
+16446	Good. Any questions?	좋아요. 질문 있어요?
+16447	What does "to go" mean?	"to go"는 무슨 뜻이에요?
+16448	There are part-time jobs on campus too. Learn the words for campus work.	
+16449	Campus jobs include office work, library work and event helping.	교내 아르바이트는 사무실, 도서관, 행사 도우미 같은 일이 있어요.
+16450	Ask the international office whether a campus job also needs part-time work permission.	교내 아르바이트도 시간제 취업 허가가 필요한지 국제교류처에 꼭 물어보세요.
+16451	Campus work may also count toward your weekly hour limit.	교내 일도 일하는 시간 제한에 들어갈 수 있어요.
+16452	Good English helps for international events and guiding new students.	영어를 잘하면 국제 행사나 외국인 학생 안내 일에 도움이 돼요.
+16453	on campus	교내
+16454	I eat at the campus cafeteria.	교내 식당에서 밥을 먹어요.
+16455	Campus job ads are on the school website.	교내 아르바이트 공고가 홈페이지에 있어요.
+16456	Campus work is convenient because you can do it between classes.	교내 일은 수업 사이에 할 수 있어서 편해요.
+16457	work-study student	근로 장학생
+16458	I'm a work-study student.	저는 근로 장학생이에요.
+16459	Work-study students work in school offices.	근로 장학생은 학교 사무실에서 일해요.
+16460	Don't miss the work-study application period.	근로 장학생 모집 기간을 놓치지 마세요.
+16461	Which floor is the office on?	사무실이 몇 층이에요?
+16462	I work in the international office.	국제교류처 사무실에서 일해요.
+16463	When the office phone rings, answer "Yes, international office."	사무실 전화가 오면 "네, 국제교류처입니다" 하고 받아요.
+16464	to answer the phone	전화를 받다
+16465	filing papers	서류 정리
+16466	I file papers.	서류 정리를 해요.
+16467	I filed student papers in name order.	학생 서류를 이름 순서대로 정리했어요.
+16468	in order	순서대로
+16469	Be careful when filing papers with personal information.	개인 정보가 있는 서류 정리는 조심해야 해요.
+16470	personal information	개인 정보
+16471	helper, assistant	도우미
+16472	I'm an event helper.	저는 행사 도우미예요.
+16473	I was a helper at freshman orientation.	신입생 오리엔테이션 도우미를 했어요.
+16474	freshman	신입생
+16475	An international student helper explains dorm life.	외국인 학생 도우미가 기숙사 생활을 알려 줘요.
+16476	Jinha, did you see the campus job ad?	진하 씨, 교내 아르바이트 공고 봤어요?
+16477	ad	공고
+16478	Yes, the library is looking for work-study students.	네, 도서관 근로 장학생을 모집해요.
+16479	Can international students apply too?	외국인 학생도 지원할 수 있어요?
+16480	The ad says yes.	공고에는 된다고 써 있어요.
+16481	Then I'll ask the international office about permission and apply.	그럼 국제교류처에 허가도 물어보고 지원할게요.
+16482	off campus	
+16483	helper	
+16484	Jeonju has many festivals and events. Learn words for event work.	
+16485	At events you handle registration, name tags, booths and guiding.	행사에서는 등록, 명찰, 부스, 안내 일을 해요.
+16486	Event jobs also need part-time work permission, even for one day.	행사 일도 시간제 취업 허가가 필요해요. 하루만 일해도 마찬가지예요.
+16487	Work through staffing agencies can be hard to get permitted. Check first.	행사 회사가 아니라 인력 업체를 통한 일은 허가가 어려울 수 있어요. 먼저 확인하세요.
+16488	Memorize the map and schedule before the event; guiding becomes easy.	행사 전에 지도와 시간표를 외워 두면 안내하기 쉬워요.
+16489	There's an event at school today.	오늘 학교에 행사가 있어요.
+16490	I worked at an international culture event on the weekend.	주말에 국제 문화 행사에서 일했어요.
+16491	Come an hour before the event starts to prepare.	행사 시작 한 시간 전에 와서 준비해요.
+16492	The festival is fun.	축제가 재미있어요.
+16493	A film festival is held in Jeonju in spring.	봄에 전주에서 영화 축제가 열려요.
+16494	During the festival there are many people, so they often ask for directions.	축제 기간에는 사람이 많아서 길을 자주 물어봐요.
+16495	Where is the booth?	부스가 어디예요?
+16496	I'm at the information booth.	저는 안내 부스에 있어요.
+16497	At the booth I hand out brochures and answer questions.	부스에서 팸플릿을 나눠 주고 질문에 대답해요.
+16498	Registration is here.	등록은 여기에서 해요.
+16499	Please write your name when you register.	등록하실 때 이름을 써 주세요.
+16500	If you pre-registered, please show your QR code.	사전 등록한 분은 큐알 코드를 보여 주세요.
+16501	I wear a name tag.	명찰을 달아요.
+16502	to wear (attach)	달다
+16503	Staff must wear name tags.	스태프는 명찰을 꼭 해야 해요.
+16504	I gave name tags to the registered guests.	등록한 손님에게 명찰을 나눠 줬어요.
+16505	guidance, information	안내
+16506	The information desk is next to the entrance.	안내 데스크는 입구 옆에 있어요.
+16507	I guided foreign guests through the event in English.	외국인 손님에게 영어로 행사 안내를 했어요.
+16508	Hello, are you here to register?	안녕하세요, 등록하러 오셨어요?
+16509	Yes, I pre-registered.	네, 사전 등록했어요.
+16510	Please show your QR code. Here's your name tag.	큐알 코드를 보여 주세요. 여기 명찰이에요.
+16511	Thanks. Where is the event?	감사합니다. 행사는 어디에서 해요?
+16512	In the main hall on this floor. I'll show you.	이 층 대강당이에요. 제가 안내해 드릴게요.
+16513	main hall	대강당
+16514	Learn phrases for helping foreign visitors and interpreting.	
+16515	When interpreting, ask people to speak slowly and ask again if unsure.	통역할 때는 천천히 말해 달라고 하고, 모르면 다시 물어봐요.
+16516	Don't pretend to understand; ask again.	모르는 말은 아는 척하지 말고 다시 물어보세요.
+16517	For paid interpreting or translation work, check the scope of your permission first.	돈을 받는 통역·번역 일은 허가 범위를 먼저 확인하세요.
+16518	When interpreting, say 그분이 ~라고 하셨어요 (They said that ...).	통역할 때는 "그분이 ~라고 하셨어요"로 말해요.
+16519	Do you need an interpreter?	통역이 필요해요?
+16520	I interpreted English at the event.	행사에서 영어 통역을 했어요.
+16521	When I interpret, please speak in short parts.	통역할 때는 짧게 끊어서 말해 주세요.
+16522	briefly	짧게
+16523	to break off	끊다
+16524	I'll interpret for you	제가 통역해 드릴게요
+16525	I'll interpret for you.	제가 통역해 드릴게요.
+16526	If you don't know Korean well, I'll interpret for you.	한국어를 잘 모르시면 제가 통역해 드릴게요.
+16527	I'll interpret what the doctor says.	의사 선생님 말씀을 제가 통역해 드릴게요.
+16528	Sorry, please speak a little more slowly.	죄송하지만 조금 천천히 말씀해 주세요.
+16529	I have to interpret, so please speak slowly.	통역해야 하니까 천천히 말씀해 주세요.
+16530	Shall I explain in English?	영어로 설명해 드릴까요?
+16531	Shall I explain this map in English?	이 지도를 영어로 설명해 드릴까요?
+16532	Shall I explain the event schedule in English?	행사 순서를 영어로 설명해 드릴까요?
+16533	order, program	순서
+16534	The entrance is over there	입구는 저쪽이에요
+16535	The entrance is over there.	입구는 저쪽이에요.
+16536	The toilet is over there.	화장실은 저쪽이에요.
+16537	The bus stop is in front of the main gate. Go that way.	버스 타는 곳은 정문 앞이에요. 저쪽으로 가세요.
+16538	Could you say that again?	다시 한번 말씀해 주시겠어요?
+16539	Sorry. Could you say that again?	죄송해요. 다시 한번 말씀해 주시겠어요?
+16540	It's noisy, so I didn't hear well. Could you say that again?	시끄러워서 잘 못 들었어요. 다시 한번 말씀해 주시겠어요?
+16541	This person doesn't speak Korean. Do you speak English?	이분이 한국어를 못 하세요. 혹시 영어 하세요?
+16542	Yes, I'll interpret for you.	네, 제가 통역해 드릴게요.
+16543	The event starts at two and the entrance is over there.	행사는 두 시에 시작하고 입구는 저쪽이에요.
+16544	Please speak slowly. … The event starts at two, and the entrance is over there.	천천히 말씀해 주세요. … The event starts at two, and the entrance is over there.
+16545	Learn basic phrases for speaking kindly to customers.	
+16546	Use kind phrases and polite speech when helping customers.	손님을 도울 때 친절한 표현과 높임말을 써요.
+16547	Smile and make eye contact; customers like it.	웃으면서 눈을 보고 말하면 손님이 좋아해요.
+16548	If you don't know, say 확인해 보겠습니다 and ask. Not knowing is OK.	모르면 "확인해 보겠습니다"라고 하고 물어보세요. 모르는 것은 괜찮아요.
+16549	Use -세요, -드릴까요 and -습니다 with customers.	손님에게는 "-세요", "-드릴까요", "-습니다"를 써요.
+16550	Hello, how can I help you?	안녕하세요, 무엇을 도와드릴까요?
+16551	How can I help you? Are you looking for a size?	손님, 무엇을 도와드릴까요? 사이즈를 찾으세요?
+16552	I'll check	확인해 보겠습니다
+16553	I'll check.	확인해 보겠습니다.
+16554	I'll check if it's in stock.	재고가 있는지 확인해 보겠습니다.
+16555	I'm not sure, so I'll check with the boss.	제가 잘 몰라서 사장님께 확인해 보겠습니다.
+16556	to not know well	잘 모르다
+16557	Thank you, come again	감사합니다, 또 오세요
+16558	Thank you, come again.	감사합니다, 또 오세요.
+16559	goodbye	안녕히 가세요
+16560	It's raining, so go safely. Come again.	비 오니까 조심히 가세요. 또 오세요.
+16561	carefully	조심히
+16562	Please come this way	이쪽으로 오세요
+16563	Please come this way to pay.	계산은 이쪽으로 오세요.
+16564	Your seat is ready. This way, please.	자리 준비됐어요. 이쪽으로 오세요.
+16565	Let me know if anything is wrong	불편한 점 있으면 말씀해 주세요
+16566	Let me know if anything is uncomfortable.	불편한 점 있으면 말씀해 주세요.
+16567	Let me know if the air conditioning is too cold.	에어컨이 추우면 말씀해 주세요.
+16568	If anything is wrong during your meal, tell me any time.	식사하시다가 불편한 점 있으면 언제든지 말씀해 주세요.
+16569	Do you have this T-shirt in a large size?	이 티셔츠 큰 사이즈 있어요?
+16570	I'll check. One moment.	확인해 보겠습니다. 잠시만요.
+16571	We have it. The fitting room is this way.	있어요. 탈의실은 이쪽으로 오세요.
+16572	Let me know if there's any problem.	불편한 점 있으면 말씀해 주세요.
+16573	Come again	
+16574	Learn calm phrases for when customers complain.	
+16575	When there's a complaint, apologize first, then fix it or ask the boss.	불만이 있으면 먼저 사과하고, 바꿔 드리거나 사장님께 여쭤봐요.
+16576	Even if the customer is angry, say 죄송합니다 first and listen to the end.	손님이 화가 나도 먼저 "죄송합니다" 하고 이야기를 끝까지 들어요.
+16577	Don't decide alone about money or refunds; ask the boss.	돈이나 환불은 혼자 결정하지 말고 사장님께 여쭤보세요.
+16578	If a customer swears or becomes dangerous, call the boss or a coworker.	손님이 욕을 하거나 위험하면 사장님이나 동료를 부르세요.
+16579	I'd like a refund, please.	환불해 주세요.
+16580	You can get a refund if you have the receipt.	영수증이 있으면 환불할 수 있어요.
+16581	I can't do refunds, so I'll ask the boss.	환불은 제가 할 수 없어서 사장님께 여쭤볼게요.
+16582	Can I exchange it?	교환할 수 있어요?
+16583	Size exchanges are possible within a week.	사이즈 교환은 일주일 안에 가능해요.
+16584	to be possible	가능하다
+16585	The wrong dish came out, so I swapped it for another.	음식이 잘못 나와서 다른 음식으로 교환해 드렸어요.
+16586	I'm sorry.	죄송합니다.
+16587	I'm sorry for the inconvenience.	불편을 드려서 죄송합니다.
+16588	I'm really sorry for making you wait.	기다리시게 해서 정말 죄송합니다.
+16589	I'll change it right away	바로 바꿔 드리겠습니다
+16590	I'll change it right away.	바로 바꿔 드리겠습니다.
+16591	Your drink came out wrong. I'll change it right away.	음료가 잘못 나왔네요. 바로 바꿔 드리겠습니다.
+16592	I'll replace it with a new one. Please wait a little.	새 걸로 바로 바꿔 드리겠습니다. 조금만 기다려 주세요.
+16593	new one	새 것
+16594	Sorry for the delay	늦어서 죄송합니다
+16595	Sorry for the delay.	늦어서 죄송합니다.
+16596	Sorry the food is late. It'll be out soon.	음식이 늦어서 죄송합니다. 곧 나와요.
+16597	We have many orders, so it's taking longer. Sorry for the delay.	주문이 많아서 늦어지고 있어요. 늦어서 죄송합니다.
+16598	to become late	늦어지다
+16599	I'll ask the boss	사장님께 여쭤볼게요
+16600	I'll ask the boss.	사장님께 여쭤볼게요.
+16601	I'll ask the boss about the refund.	환불은 사장님께 여쭤볼게요.
+16602	I can't decide, so I'll ask the boss and get back to you.	제가 결정할 수 없어서 사장님께 여쭤보고 말씀드릴게요.
+16603	Excuse me, I ordered an iced latte, but I got a hot one.	저기요, 이거 아이스 라테 시켰는데 따뜻한 게 나왔어요.
+16604	I'm sorry. I'll change it right away.	죄송합니다. 바로 바꿔 드리겠습니다.
+16605	Please hurry. I have class.	빨리 해 주세요. 수업이 있어요.
+16606	Yes, please wait a little.	네, 조금만 기다려 주세요.
+16607	Here's your iced latte. Sorry for the delay.	주문하신 아이스 라테 나왔습니다. 늦어서 죄송합니다.
+16608	Learn phrases for answering the shop's phone.	
+16609	Answer with the shop name, give hours and bookings, and pass difficult calls to the boss.	가게 이름으로 전화를 받고, 영업시간과 예약을 안내하고, 모르면 사장님을 바꿔 드려요.
+16610	On the phone people can't see you, so speak slowly and clearly.	전화는 얼굴이 안 보여서 더 천천히, 크게 말해요.
+16611	Always repeat numbers (time, people, phone number) to confirm.	숫자(시간, 인원, 전화번호)는 꼭 다시 말해서 확인해요.
+16612	Keep a notepad and pen next to the phone.	메모지와 펜을 전화 옆에 두세요.
+16613	Hello, this is ...	네, ○○입니다
+16614	Hello, Jeonju Cafe.	네, 전주 카페입니다.
+16615	Thank you for calling, Seosin-dong Chicken.	감사합니다, 서신동 치킨입니다.
+16616	Hello, Hyoja-dong gimbap shop. How can I help you?	네, 효자동 김밥집입니다. 무엇을 도와드릴까요?
+16617	Until what time are you open?	몇 시까지 해요?
+16618	Until when are you open today?	오늘 몇 시까지 해요?
+16619	We're open until 10 p.m. and closed on Mondays.	저희는 밤 열 시까지 하고 월요일은 쉬어요.
+16620	to rest, be closed	쉬다
+16621	I'd like to make a reservation	예약하고 싶어요
+16622	I'd like to make a reservation.	예약하고 싶어요.
+16623	I'd like to reserve for four on Friday at 7 p.m.	금요일 저녁 일곱 시에 네 명 예약하고 싶어요.
+16624	If you tell me your name and number, I'll book it.	성함하고 전화번호를 알려 주시면 예약해 드릴게요.
+16625	I'll put the boss on	사장님 바꿔 드릴게요
+16626	I'll put the boss on.	사장님 바꿔 드릴게요.
+16627	to switch	바꾸다
+16628	One moment, I'll get the boss.	잠시만요, 사장님 바꿔 드릴게요.
+16629	one moment	잠시만요
+16630	I'm not sure about that, so I'll put the boss on.	그건 제가 잘 몰라서 사장님 바꿔 드릴게요.
+16631	Leave your number and we'll call you back	전화번호 남겨 주시면 연락드릴게요
+16632	Leave your number and we'll call you.	전화번호 남겨 주시면 연락드릴게요.
+16633	The boss isn't here, so leave your number and we'll call you.	사장님이 안 계셔서 전화번호 남겨 주시면 연락드릴게요.
+16634	to be (polite)	계시다
+16635	I'll check and call you within an hour.	확인하고 한 시간 안에 연락드릴게요.
+16636	Vishal, can you answer the phone?	비샬 씨, 전화 좀 받아 줄래요?
+16637	Hello, Jeonju Cafe. How can I help you?	네, 전주 카페입니다. 무엇을 도와드릴까요?
+16638	until what time	몇 시까지
+16639	Until 10 p.m.	밤 열 시까지 해요.
+16640	Can I order a cake?	케이크 주문도 돼요?
+16641	One moment, I'll put the boss on.	잠시만요, 사장님 바꿔 드릴게요.
+16642	I'll contact you	
+16643	During exams or when you're sick you may need to change your shift. Learn polite ways to ask.	
+16644	Ask early and politely when you need to change shifts or take a day off.	시간을 바꾸거나 쉴 때는 미리, 정중하게 부탁해요.
+16645	If you need to change, calling or telling the boss in person is better than just a text.	바꾸고 싶으면 문자보다 먼저 전화나 직접 말하는 것이 좋아요.
+16646	If you find a substitute, tell the boss who is coming.	대타를 구하면 사장님께 누가 오는지 꼭 알려 드려요.
+16647	If you add hours, check that you don't go over your permitted weekly limit.	근무 시간을 늘릴 때는 허가 시간 제한을 넘지 않는지 확인하세요.
+16648	substitute (shift cover)	대타
+16649	I found someone to cover my shift.	대타를 구했어요.
+16650	Jinha covered my shift.	진하 씨가 대타를 해 줬어요.
+16651	to do for	해 주다
+16652	If you can't find cover, you must tell the boss in advance.	대타를 못 구하면 사장님께 미리 말씀드려야 해요.
+16653	Next week is the exam period.	다음 주는 시험 기간이에요.
+16654	I want to work less during exams.	시험 기간에는 일을 줄이고 싶어요.
+16655	I told the boss my exam dates a month ahead.	시험 기간 일정을 한 달 전에 사장님께 알려 드렸어요.
+16656	to inform (polite)	알려 드리다
+16657	Could I change my working hours?	근무 시간을 바꿔도 될까요?
+16658	Could I change my hours just this week?	이번 주만 근무 시간을 바꿔도 될까요?
+16659	My class times changed. Could I change my hours?	수업 시간이 바뀌어서 근무 시간을 바꿔도 될까요?
+16660	Could I take a day off?	하루 쉬어도 될까요?
+16661	I have an exam. Could I take Friday off?	시험이 있어서 금요일에 쉬어도 될까요?
+16662	I'm not feeling well. Could I take today off? I'm sorry.	몸이 안 좋아서 오늘 하루 쉬어도 될까요? 죄송합니다.
+16663	to feel unwell	몸이 안 좋다
+16664	I think I'll be a bit late today	오늘 좀 늦을 것 같아요
+16665	I think I'll be a bit late today.	오늘 좀 늦을 것 같아요.
+16666	The bus hasn't come, so I'll be about ten minutes late.	버스가 안 와서 십 분쯤 늦을 것 같아요.
+16667	Class ended late, so I'll be a bit late. Sorry.	수업이 늦게 끝나서 오늘 좀 늦을 것 같아요. 죄송해요.
+16668	I'll let you know in advance	미리 말씀드릴게요
+16669	Next time I'll tell you in advance.	다음에는 미리 말씀드릴게요.
+16670	When my exam schedule comes out, I'll tell you in advance.	시험 일정이 나오면 미리 말씀드릴게요.
+16671	If I go home in vacation, I'll tell you a month ahead.	방학에 고향에 가면 한 달 전에 미리 말씀드릴게요.
+16672	Boss, next week is exams. Could I change my hours?	사장님, 다음 주 시험 기간이라서 근무 시간을 바꿔도 될까요?
+16673	When is it hard for you?	언제가 어려워요?
+16674	Wednesday and Thursday. I can work Saturday instead.	수요일하고 목요일이요. 대신 토요일에 일할 수 있어요.
+16675	Then I'll ask Jinha to cover Wednesday.	그럼 수요일은 진하 씨한테 대타 부탁해 볼게요.
+16676	substitute	대타
+16677	Thank you. Next time I'll tell you earlier.	감사합니다. 다음에는 더 미리 말씀드릴게요.
+16678	If you get hurt at work, report it right away and get treatment. Learn the words.	
+16679	If you get hurt at work, report it, get treatment and you can claim accident insurance.	일하다가 다치면 바로 알리고, 치료받고, 산재보험을 신청할 수 있어요.
+16680	Industrial accident insurance covers part-timers and foreign workers too; you can apply even if the employer didn't enroll. Contact 근로복지공단 (COMWEL, 1588-0075).	산재보험은 아르바이트생과 외국인 근로자도 받을 수 있어요. 사장님이 가입을 안 했어도 신청할 수 있어요.
+16681	Write down the date, time and place, and take photos.	다친 날, 시간, 장소를 적고 사진을 찍어 두세요.
+16682	For serious injuries, call 119.	많이 다치면 119에 전화하세요.
+16683	I hurt my back lifting a box.	상자를 들다가 허리를 다쳤어요.
+16684	If you get hurt at work, tell the boss right away.	일하다가 다치면 바로 사장님께 말씀드리세요.
+16685	I got a burn.	화상을 입었어요.
+16686	to suffer	입다
+16687	I burned my hand with hot water.	뜨거운 물에 손에 화상을 입었어요.
+16688	If you get burned, hold it under cold water for a long time.	화상을 입으면 찬물에 오래 대세요.
+16689	to put to	대다
+16690	I cut my finger.	손가락이 베였어요.
+16691	I got cut with a knife and I'm bleeding.	칼에 베여서 피가 나요.
+16692	I got cut cleaning up a broken cup.	깨진 컵을 치우다가 베였어요.
+16693	Where's the first-aid kit?	구급상자 어디 있어요?
+16694	The first-aid kit is on the kitchen shelf.	구급상자는 주방 선반에 있어요.
+16695	The kit ran out of bandages, so I told the boss.	구급상자에 밴드가 다 떨어져서 사장님께 말씀드렸어요.
+16696	bandage	밴드
+16697	industrial accident insurance	산재보험
+16698	What is industrial accident insurance?	산재보험이 뭐예요?
+16699	Part-time workers can also get industrial accident insurance.	아르바이트도 산재보험을 받을 수 있어요.
+16700	International students who get hurt at work can also apply for it.	외국인 유학생도 일하다 다치면 산재보험을 신청할 수 있어요.
+16701	I got a medical certificate.	진단서를 받았어요.
+16702	Please get a medical certificate at the hospital.	병원에서 진단서를 떼어 주세요.
+16703	to get (a document)	떼다
+16704	You need a medical certificate to apply for accident insurance.	산재를 신청할 때 진단서가 필요해요.
+16705	industrial accident	산재
+16706	Ouch! I cut my finger.	아! 손가락이 베였어요.
+16707	Are you OK? Is it bleeding a lot?	괜찮아요? 피가 많이 나요?
+16708	A little. Where's the first-aid kit?	조금 나요. 구급상자 어디 있어요?
+16709	Here. Let's tell the boss right away too.	여기요. 사장님께도 바로 말씀드려요.
+16710	If it hurts a lot, go to the hospital. It can be handled as a work accident.	많이 아프면 병원에 가요. 산재로 처리할 수 있어요.
+16711	If you aren't paid, don't worry alone. Get advice.	
+16712	If you aren't paid, gather evidence and call 1350 or file a report.	알바비를 못 받으면 증거를 모으고 1350에 상담하거나 신고해요.
+16713	The Ministry of Employment and Labor helpline is 1350 (weekdays 9–18; foreign-language help available).	고용노동부 고객상담센터는 국번 없이 1350이에요 (평일 9시~18시, 외국어 상담 있음).
+16714	The Immigration Contact Center 1345 also gives advice in many languages.	법무부 외국인종합안내센터 1345에서도 여러 언어로 상담할 수 있어요.
+16715	Keep your contract, pay slips, work records and messages.	근로계약서, 급여 명세서, 근무 기록, 문자를 버리지 말고 모아 두세요.
+16716	unpaid wages	임금 체불
+16717	Not paying wages is illegal.	임금 체불은 불법이에요.
+16718	My friend is struggling because of unpaid wages.	친구가 임금 체불 때문에 힘들어해요.
+16719	to have a hard time	힘들어하다
+16720	If wages are unpaid, you can report it to the Ministry of Employment and Labor.	임금 체불이 있으면 고용노동부에 신고할 수 있어요.
+16721	I called the Ministry of Employment and Labor.	고용노동부에 전화했어요.
+16722	The Ministry's helpline is 1350.	고용노동부 상담 번호는 1350이에요.
+16723	You can file a complaint on the Ministry's website.	고용노동부 홈페이지에서 진정서를 낼 수 있어요.
+16724	complaint (petition)	진정서
+16725	counseling, consultation	상담
+16726	I'd like some advice.	상담을 받고 싶어요.
+16727	You can get advice in English at 1350.	1350에서 영어로 상담을 받을 수 있어요.
+16728	Before counseling, prepare your contract and work records.	상담하기 전에 근로계약서와 근무 기록을 준비하세요.
+16729	work record	근무 기록
+16730	evidence, proof	증거
+16731	Do you have proof?	증거가 있어요?
+16732	Texts and photos can be evidence.	문자와 사진이 증거가 될 수 있어요.
+16733	Writing down your hours every day makes good evidence.	일한 시간을 매일 적어 두면 좋은 증거가 돼요.
+16734	to report (officially)	신고하다
+16735	I reported it.	신고했어요.
+16736	I reported the unpaid wages to the labor office.	임금 체불을 노동청에 신고했어요.
+16737	regional labor office	노동청
+16738	Students can report too, and they must not be fired for reporting.	유학생도 신고할 수 있어요. 신고했다고 해고하면 안 돼요.
+16739	to fire	해고하다
+16740	Minha, I still haven't been paid for last month.	민하 씨, 지난달 알바비를 아직 못 받았어요.
+16741	Did you ask the boss?	사장님께 물어봤어요?
+16742	Yes, he said next week, but this is the third time.	네, 다음 주에 준다고 했는데 벌써 세 번째예요.
+16743	That's wage theft. Call 1350 for advice.	그건 임금 체불이에요. 1350에 전화해서 상담 받아 보세요.
+16744	Can I do it in English?	영어로도 돼요?
+16745	Yes. Prepare your contract and work records.	네. 근로계약서하고 일한 기록을 준비하세요.
+16746	evidence	
+16747	When you quit a part-time job, tell the boss politely and early.	
+16748	Give notice, get your last pay, and get new permission for a new job.	그만둘 때는 미리 말하고, 마지막 알바비를 받고, 새 일은 다시 허가를 받아요.
+16749	It's polite to tell the boss two weeks to a month ahead.	보통 2주~한 달 전에 미리 말하는 것이 예의예요.
+16750	Remaining wages should be paid within 14 days after you leave. If not, call 1350.	그만둔 뒤 14일 안에 남은 알바비를 받아야 해요. 못 받으면 1350에 상담하세요.
+16751	To work at a new place, you must get part-time work permission again.	새 곳에서 일하려면 시간제 취업 허가를 다시 받아야 해요.
+16752	I quit my part-time job.	알바를 그만뒀어요.
+16753	The semester is starting, so I'm going to quit.	학기가 시작돼서 알바를 그만두려고 해요.
+16754	If you quit suddenly, it's hard for the shop.	갑자기 그만두면 가게가 힘들어요.
+16755	last day	마지막 날
+16756	Today is my last day.	오늘이 마지막 날이에요.
+16757	My last day is the 28th.	마지막 날은 이십팔 일이에요.
+16758	You must also be paid for work up to your last day.	마지막 날에 일한 알바비도 꼭 받아야 해요.
+16759	I'd like to quit	그만두고 싶어요
+16760	Boss, I'm sorry, but I'd like to quit.	사장님, 죄송하지만 그만두고 싶어요.
+16761	Because of my studies, I'd like to work until the end of this month and quit.	공부 때문에 이번 달까지만 하고 그만두고 싶어요.
+16762	only until	-까지만
+16763	I'm graduating and going home, so I'd like to quit next month.	졸업하고 고향에 돌아가서 다음 달에 그만두고 싶어요.
+16764	I'll work until you find someone	다음 사람을 구할 때까지 일할게요
+16765	I'll work until you find someone new.	다음 사람을 구할 때까지 일할게요.
+16766	I'll work weekends until you find a new part-timer.	새 알바생을 구할 때까지 주말에 일할게요.
+16767	part-timer	알바생
+16768	If you need, I'll teach the new person the job.	필요하시면 새 사람에게 일을 가르쳐 줄게요.
+16769	Thank you for everything	그동안 감사했습니다
+16770	Boss, thank you so much for everything.	사장님, 그동안 정말 감사했습니다.
+16771	I learned a lot here. Thank you.	그동안 많이 배웠어요. 감사했습니다.
+16772	Boss, I have something to tell you.	사장님, 드릴 말씀이 있어요.
+16773	I have many classes next semester, so I'd like to work until the end of this month and quit.	다음 학기에 수업이 많아서 이번 달까지만 하고 그만두고 싶어요.
+16774	That's a pity. Can you help until I find someone?	아쉽네요. 새 사람 구할 때까지 도와줄 수 있어요?
+16775	to be a pity	아쉽다
+16776	Yes, I'll work until you find someone. Thank you for everything.	네, 다음 사람을 구할 때까지 일할게요. 그동안 감사했습니다.
+16777	yet	아직
+16778	may	-아/어도 되다
+16779	me too	나도
+16780	in order to	-으려고
+16781	from ... to	-에서 -으로
+16782	to be OK	괜찮다
+16783	they say	-래요
+16784	only at	-에서만
+16785	to try	-아/어 보다
+16786	times	번
+16787	near	근처
+16788	item	상품
+16789	to insert	꽂다
+16790	Are you looking for something?	찾으시는 거 있으세요?
+16791	ramyeon	라면
+16792	one more	하나 더
+16793	chocolate	초콜릿
+16794	americano	아메리카노
+16795	What size would you like?	사이즈는 어떻게 해 드릴까요?
+16796	to take away	가져가다
+16797	store	가게
+16798	buzzer	진동벨
+16799	to ring	울리다
+16800	keep, continuously	계속
+16801	to pile up	쌓이다
+16802	plastic	플라스틱
+16803	recycling	재활용
+16804	cloth	옷감
+16805	window side	창가
+16806	for (time)	동안
+16807	piece	조각
+16808	to stack	쌓다
+16809	to stick	붙다
+16810	to be heavy	무겁다
+16811	to buy for	사 주다
+16812	to repeat after	따라 하다
+16813	cafeteria	식당
+16814	life	생활
+16815	to be held	열리다
+16816	information	안내
+16817	name tag	이름표
+16818	to be uncomfortable	불편하다
+16819	any time	언제든지
+16820	inconvenience	불편
+16821	"Are you looking for something?"을 한국어로?	
+16822	"무겁다"의 뜻은?	
+16823	Announcements you hear at school. Listen carefully for dates, times and places. Order: ❶ Listen to the whole text → ❷ Listen line by line → ❸ Words → ❹ Quiz.	학교에서 듣는 안내 방송이에요. 날짜, 시간, 장소를 잘 들어 보세요. 듣는 순서: ❶ 본문 전체 듣기 → ❷ 한 줄씩 다시 듣기 → ❸ 단어 
+16824	At Korean universities, popular courses fill up so fast that people call it the 'course registration war'.	한국 대학교에서는 인기 과목이 아주 빨리 마감돼서 '수강 신청 전쟁'이라고도 해요.
+16825	'-니까' gives a reason: they close fast, so plan ahead.	'-니까'는 이유를 말할 때 써요: 빨리 마감되니까 미리 짜 두세요.
+16826	Have you already registered for courses?	수강 신청을 벌써 했어요?
+16827	Course registration is so hard.	수강 신청이 너무 어려워요.
+16828	The exam schedule is out.	시험 일정이 나왔어요.
+16829	My schedule this week is so busy.	이번 주 일정이 너무 바빠요.
+16830	The application deadline is tomorrow.	신청 마감이 내일이에요.
+16831	That course is already full.	그 과목은 벌써 마감됐어요.
+16832	I made my timetable for this semester.	이번 학기 시간표를 짰어요.
+16833	to plan (a timetable)	짜다
+16834	I have too many classes on Monday.	월요일에 수업이 너무 많아요.
+16835	If you're late, contact us in advance.	늦으면 미리 연락하세요.
+16836	I contacted the professor by e-mail.	교수님께 이메일로 연락했어요.
+16837	Students, here is the course registration schedule.	학생 여러분께 수강 신청 일정을 알려 드립니다.
+16838	to inform (honorific)	알려 드리다
+16839	Registration starts on February 15 at 10 a.m.	수강 신청은 이월 십오 일 오전 열 시에 시작합니다.
+16840	a.m.	오전
+16841	Log in to the school website and register.	학교 홈페이지에 로그인해서 신청하세요.
+16842	Popular courses fill up fast, so plan your timetable in advance.	인기 있는 과목은 빨리 마감되니까 미리 시간표를 짜 두세요.
+16843	English-track students, check the English-taught courses first.	영어 트랙 학생은 영어 강의를 먼저 확인하세요.
+16844	If you have problems, contact the academic affairs team.	문제가 있으면 학사 지원팀으로 연락하세요.
+16845	'-기 바랍니다' is a more formal way than '-세요' to ask something in announcements.	'-기 바랍니다'는 방송에서 '-세요'보다 더 정중하게 부탁할 때 써요.
+16846	Korean dormitories usually have a curfew and room inspections.	한국 기숙사는 보통 통금 시간이 있고, 방 점검도 해요.
+16847	dorm resident	기숙사생
+16848	Dorm residents must come back by 12.	기숙사생은 열두 시까지 들어와야 해요.
+16849	There's a dorm residents' meeting.	기숙사생 회의가 있어요.
+16850	hot water	온수
+16851	There's no hot water.	온수가 안 나와요.
+16852	Hot water comes well in the morning.	아침에는 온수가 잘 나와요.
+16853	inspection	점검
+16854	There's an elevator inspection today.	오늘 엘리베이터 점검이 있어요.
+16855	Keep your room clean for the room inspection.	방 점검 때 방을 깨끗하게 해 두세요.
+16856	drill, training	훈련
+16857	Be sure to take part in the fire drill.	소방 훈련에 꼭 참여하세요.
+16858	The drill takes about 30 minutes.	훈련은 삼십 분쯤 걸려요.
+16859	I go up by the stairs.	계단으로 올라가요.
+16860	In a fire, use the stairs, not the elevator.	불이 나면 엘리베이터 말고 계단을 쓰세요.
+16861	a fire breaks out	불이 나다
+16862	not ... but	말고
+16863	Dorm residents, here is an announcement.	기숙사생 여러분, 안내 말씀 드립니다.
+16864	to say (humble)	말씀 드리다
+16865	There will be no hot water tonight from 10 to 12.	오늘 밤 열 시부터 열두 시까지 온수가 나오지 않습니다.
+16866	This is because of a boiler inspection.	보일러 점검이 있기 때문입니다.
+16867	boiler	보일러
+16868	Please take your shower before then.	샤워는 그 전에 해 주시기 바랍니다.
+16869	shower	샤워
+16870	please (formal)	-십시오
+16871	Also, there is a fire drill tomorrow at 9 a.m.	그리고 내일 아침 아홉 시에 소방 훈련이 있습니다.
+16872	fire drill	소방 훈련
+16873	When the alarm rings, come out by the stairs.	경보가 울리면 계단으로 나와 주세요.
+16874	alarm	알람
+16875	'하루, 이틀, 사흘, 나흘' are native Korean words for counting days (1, 2, 3, 4 days).	'하루, 이틀, 사흘, 나흘'은 날을 세는 고유어예요.
+16876	Famous singers often perform at Korean university festivals.	한국 대학교 축제에는 유명한 가수가 와서 공연을 자주 해요.
+16877	A singer comes during the festival.	축제 때 가수가 와요.
+16878	We sold tteokbokki at the festival.	축제에서 떡볶이를 팔았어요.
+16879	tteokbokki (spicy rice cakes)	떡볶이
+16880	I invited my friend to my birthday party.	친구를 생일 파티에 초대했어요.
+16881	Come visit our department's booth.	우리 학과 부스에 놀러 오세요.
+16882	to come and hang out	놀러 오다
+16883	We played a game at the booth.	부스에서 게임을 했어요.
+16884	performance, concert	공연
+16885	The concert was really cool.	공연이 정말 멋있었어요.
+16886	to be cool	멋있다
+16887	I bought a concert ticket.	공연 표를 샀어요.
+16888	It rained for three days.	사흘 동안 비가 왔어요.
+16889	for (a time)	동안
+16890	The exam is three days away.	시험이 사흘 남았어요.
+16891	to remain	남다
+16892	We invite you to the Jeonju University autumn festival!	전주대학교 가을 축제에 여러분을 초대합니다!
+16893	The festival runs for three days from October 20.	축제는 시월 이십 일부터 사흘 동안 열립니다.
+16894	During the day there are department booths and food trucks.	낮에는 학과별 부스와 푸드 트럭이 있습니다.
+16895	food truck	푸드 트럭
+16896	In the evening at 7, the concert starts on the sports field.	저녁 일곱 시에는 운동장에서 공연이 시작됩니다.
+16897	concert, show	공연
+16898	The international students' booth sells food from many countries.	유학생 부스에서는 여러 나라 음식을 팝니다.
+16899	Be sure to come with your friends!	친구들과 함께 꼭 오세요!
+16900	Students often shorten 학생 식당 to '학식'.	학생 식당은 줄여서 '학식'이라고 많이 말해요.
+16901	'드시다' is the honorific form of '먹다' (to eat).	'드시다'는 '먹다'의 높임말이에요.
+16902	I'll look at the menu and choose.	메뉴를 보고 고를게요.
+16903	vegetarian food	채식
+16904	I'm vegetarian.	저는 채식을 해요.
+16905	Is there a vegetarian menu?	채식 메뉴가 있어요?
+16906	It's cheap and tasty.	가격이 싸고 맛있어요.
+16907	to be tasty	맛있다
+16908	to run, to operate	운영하다
+16909	The library is open until 10 p.m.	도서관은 밤 열 시까지 운영해요.
+16910	The cafeteria is closed during vacation.	방학에는 식당을 운영하지 않아요.
+16911	I got the discount and ate for 4,500 won.	할인 받아서 사천오백 원에 먹었어요.
+16912	Here is today's cafeteria menu.	오늘의 학생 식당 메뉴를 알려 드립니다.
+16913	Lunch is bibimbap and seaweed soup.	점심 메뉴는 비빔밥과 미역국입니다.
+16914	seaweed soup	미역국
+16915	There is also a vegetarian menu for students who don't eat meat.	고기를 안 드시는 학생을 위해 채식 메뉴도 있습니다.
+16916	The price is 5,000 won per bowl.	가격은 한 그릇에 오천 원입니다.
+16917	The cafeteria is open from 11:30 to 1:30.	식당은 열한 시 반부터 한 시 반까지 운영합니다.
+16918	to operate	운영하다
+16919	Show your student ID for 500 won off.	학생증을 보여 주시면 오백 원 할인됩니다.
+16920	'-마다' means 'every': 삼십 분마다 (every 30 minutes), 날마다 (every day).	'-마다'는 '매번, 같은 간격으로'라는 뜻이에요: 삼십 분마다, 날마다.
+16921	You often hear '운행하다' (to run) for buses and '영업하다' (to be open) for shops.	버스 안내에서는 '운행하다'를, 가게 안내에서는 '영업하다'를 자주 들어요.
+16922	I took the shuttle bus to the station.	셔틀버스를 타고 역에 갔어요.
+16923	The shuttle just left.	셔틀버스가 방금 떠났어요.
+16924	to depart	출발하다
+16925	What time does the train leave?	기차가 몇 시에 출발해요?
+16926	We leave tomorrow morning.	우리 내일 아침에 출발해요.
+16927	This event is free.	이 행사는 무료예요.
+16928	The dorm Wi-Fi is free.	기숙사 와이파이는 무료예요.
+16929	I wait for the bus at the stop.	정류장에서 버스를 기다려요.
+16930	Get off at the next stop.	다음 정류장에서 내리세요.
+16931	There are no classes on public holidays.	공휴일에는 수업이 없어요.
+16932	Next Monday is a public holiday.	다음 주 월요일은 공휴일이에요.
+16933	This is information about the shuttle bus.	셔틀버스 이용 안내입니다.
+16934	The shuttle runs between Jeonju Station and the school.	셔틀버스는 전주역과 학교 사이를 다닙니다.
+16935	to run (go back and forth)	다니다
+16936	It leaves every 30 minutes from 8 a.m.	아침 여덟 시부터 삼십 분마다 출발합니다.
+16937	It's free; just tap your student ID and get on.	요금은 무료이고, 학생증을 찍고 타면 됩니다.
+16938	The stop is in front of the student union.	타는 곳은 학생회관 앞 정류장입니다.
+16939	student union	학생회관
+16940	It does not run on weekends and holidays.	주말과 공휴일에는 운행하지 않습니다.
+16941	to run (a vehicle)	운행하다
+16942	'학점' is used for both 'credits' and 'grades (GPA)'.	'학점'은 '수업 단위(credit)'와 '성적(grade)' 두 뜻으로 다 써요.
+16943	Scholarship notices are usually posted on the school website and the International Office's KakaoTalk channel.	장학금 공지는 보통 학교 홈페이지와 국제교류원 카카오톡 채널에 올라와요.
+16944	I got a scholarship!	장학금을 받았어요!
+16945	Thanks to the scholarship, my tuition is half.	장학금 덕분에 등록금이 반이에요.
+16946	average	평균
+16947	What's the average score?	평균 점수가 몇 점이에요?
+16948	The average on this exam is high.	이번 시험 평균이 높아요.
+16949	credit; grade (GPA)	학점
+16950	I'm taking 18 credits this semester.	이번 학기에 십팔 학점을 들어요.
+16951	You need good grades to get a scholarship.	학점이 좋아야 장학금을 받아요.
+16952	We'll start when ten or more people come.	열 명 이상 오면 시작해요.
+16953	Attendance must be 80 percent or more.	출석이 팔십 퍼센트 이상이어야 해요.
+16954	Be sure to read the notices.	공지 사항을 꼭 읽으세요.
+16955	Class cancellations are posted in the notices.	휴강은 공지 사항에 올라와요.
+16956	The International Office announces scholarship applications.	국제교류원에서 장학금 신청을 안내합니다.
+16957	This scholarship is for international students with excellent grades.	이번 장학금은 성적 우수 유학생을 위한 장학금입니다.
+16958	excellent	우수
+16959	Your GPA last semester must be 3.5 or higher.	지난 학기 평균 학점이 삼 점 오 이상이어야 합니다.
+16960	Please also submit your TOPIK score report.	토픽 성적표도 함께 내 주세요.
+16961	score report	성적표
+16962	The application period is from March 2 to 10.	신청 기간은 삼월 이 일부터 십 일까지입니다.
+16963	For details, see the notices on the school website.	자세한 내용은 학교 홈페이지 공지 사항을 보세요.
+16964	to be detailed	자세하다
+16965	'-아도/어도 괜찮다' means something is allowed: 물은 마셔도 괜찮습니다 (it's fine to drink water).	'-아도/어도 괜찮다'는 해도 된다는 뜻이에요: 물은 마셔도 괜찮습니다.
+16966	At the school health center, you can get simple medicine for free.	학교 보건실에서는 간단한 약을 무료로 받을 수 있어요.
+16967	health center (school clinic)	보건실
+16968	I had a headache, so I went to the health center.	머리가 아파서 보건실에 갔어요.
+16969	I got medicine at the health center.	보건실에서 약을 받았어요.
+16970	check-up	검진
+16971	I get a check-up once a year.	일 년에 한 번 검진을 받아요.
+16972	a year	일 년
+16973	My check-up results are good.	검진 결과가 좋아요.
+16974	the day before	전날
+16975	I go to bed early the day before an exam.	시험 전날에는 일찍 자요.
+16976	I packed the day before the trip.	여행 전날에 짐을 쌌어요.
+16977	nothing (with a negative)	아무것도
+16978	I didn't eat anything this morning.	아침에 아무것도 안 먹었어요.
+16979	I don't understand anything.	아무것도 모르겠어요.
+16980	The exam results are out.	시험 결과가 나왔어요.
+16981	They let you know the result by text.	결과는 문자로 알려 줘요.
+16982	The health center announces health check-ups for new students.	보건실에서 신입생 건강 검진을 안내합니다.
+16983	health center	보건실
+16984	health check-up	건강 검진
+16985	Check-ups are Monday to Wednesday next week on the 2nd floor of the student union.	검진은 다음 주 월요일부터 수요일까지 학생회관 이 층에서 합니다.
+16986	Do not eat anything from 9 p.m. the night before.	검진 전날 밤 아홉 시부터는 아무것도 드시지 마세요.
+16987	nothing	아무것도
+16988	A little water is fine.	물은 조금 마셔도 괜찮습니다.
+16989	to be okay	괜찮다
+16990	Results will be sent by e-mail two weeks later.	결과는 이 주 뒤에 이메일로 보내 드립니다.
+16991	to send (honorific)	보내 드리다
+16992	The check-up is free, so be sure to get it.	검진은 무료이니 꼭 받으세요.
+16993	Alien registration must be done within 90 days of arriving in Korea.	외국인 등록은 한국에 온 지 구십 일 안에 해야 해요.
+16994	'그동안 잘 지냈어요?' is a greeting for someone you haven't seen in a while.	'그동안 잘 지냈어요?'는 오랜만에 만난 사람에게 하는 인사예요.
+16995	freshman, new student	신입생
+16996	There's a welcome party for new students.	신입생 환영회가 있어요.
+16997	I'm a freshman this year.	저는 올해 신입생이에요.
+16998	We took a group photo.	단체 사진을 찍었어요.
+16999	There's a discount if you go as a group.	단체로 가면 할인돼요.

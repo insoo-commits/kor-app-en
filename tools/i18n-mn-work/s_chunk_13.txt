@@ -1,0 +1,1000 @@
+13000	hanbok (traditional Korean clothes)	한복
+13001	Try on the department T-shirt to see if the size fits.	과 티셔츠 사이즈가 맞는지 입어 보세요.
+13002	Sir/Ma'am, please try on these pants.	손님, 이 바지 한번 입어 보세요.
+13003	customer	손님
+13004	Yes. Can I try on these sneakers too?	네. 이 운동화도 신어 봐도 돼요?
+13005	Of course. Try on the hat too. It suits you well.	그럼요. 모자도 한번 써 보세요. 잘 어울려요.
+13006	to put on	
+13007	I put on clothes	옷을 입어요
+13008	I put on shoes	신발을 신어요
+13009	I put on a hat	모자를 써요
+13010	I take off clothes	옷을 벗어요
+13011	Things on your hands, arms, and neck also have their own verbs. Things you slip on are "끼다", things you strap around are "차다", things you tie are "매다", and accessories are "하다".	손과 팔, 목에 걸치는 것도 동사가 따로 있습니다. 끼우는 것은 "끼다", 둘러 채우는 것은 "차다", 묶는 것은 "매다", 장신구는 "하다"입
+13012	Gloves and rings are "끼다", watches are "차다", ties and seat belts are "매다", and accessories are "하다".	장갑과 반지는 "끼다", 시계는 "차다", 넥타이와 안전띠는 "매다", 장신구는 "하다"입니다.
+13013	If you're not sure, "하다" also works. People will understand "장갑을 해요" or "넥타이를 해요".	모르겠으면 "하다"를 써도 통합니다. "장갑을 해요", "넥타이를 해요"라고 해도 알아듣습니다.
+13014	During exams, you may be told to take off your watch. You must not wear a smartwatch.	시험을 볼 때는 시계를 풀라고 할 때가 있습니다. 스마트 워치는 차면 안 됩니다.
+13015	When you get in a car, you'll hear "안전띠를 매세요". In Korea, you must wear a seat belt in every seat.	차에 타면 "안전띠를 매세요"라고 합니다. 한국은 모든 자리에서 안전띠를 매야 합니다.
+13016	to put on (gloves, rings)	끼다
+13017	Wear gloves when it's cold.	추울 때 장갑을 끼세요.
+13018	I put on a ring.	반지를 꼈어요.
+13019	Wear rubber gloves when you wash the dishes.	설거지할 때 고무장갑을 끼세요.
+13020	to wear (a watch, a belt)	차다
+13021	I put on my watch.	시계를 찼어요.
+13022	watch, clock	시계
+13023	Put on your belt.	벨트를 차세요.
+13024	Don't wear a smartwatch during the exam.	시험 볼 때는 스마트 워치를 차지 마세요.
+13025	smartwatch	스마트 워치
+13026	to not do (-지 마세요)	말다
+13027	to tie, to fasten	매다
+13028	Fasten your seat belt.	안전띠를 매세요.
+13029	seat belt	안전띠
+13030	I tied my shoelaces.	신발 끈을 맸어요.
+13031	In a taxi, fasten your seat belt even in the back seat.	택시를 타면 뒷자리에서도 안전띠를 매세요.
+13032	I wore earrings.	귀걸이를 했어요.
+13033	earrings	귀걸이
+13034	It's cold, so wear a scarf when you go out.	추우니까 목도리를 하고 나가세요.
+13035	to carry on your back or shoulder	메다
+13036	I came carrying a backpack.	배낭을 메고 왔어요.
+13037	backpack	배낭
+13038	I carry my bag on my back to school.	가방을 메고 학교에 가요.
+13039	Carry a heavy bag on both shoulders.	무거운 가방은 두 어깨에 메세요.
+13040	to carry (in your hand)	들다
+13041	I'm holding a bag.	가방을 들고 있어요.
+13042	I'll carry your heavy bags for you.	무거운 짐을 들어 줄게요.
+13043	I'll carry your groceries for you.	장 본 거 제가 들어 드릴게요.
+13044	Sam, did you put on your hygiene gloves?	샘 씨, 위생 장갑 꼈어요?
+13045	hygiene	위생
+13046	Take off that watch. You must not wear a watch when you cook.	그 시계는 풀어요. 요리할 때는 시계를 차면 안 돼요.
+13047	watch	시계
+13048	to take off (a watch)	풀다
+13049	to wear (a watch)	차다
+13050	I understand. I'll put it in my locker and come back.	알겠습니다. 사물함에 넣고 오겠습니다.
+13051	I put on gloves	장갑을 껴요
+13052	I put on a watch	시계를 차요
+13053	I put on a tie	넥타이를 매요
+13054	I put on a necklace	목걸이를 해요
+13055	I carry a bag on my back	가방을 메요
+13056	I carry a backpack	
+13057	The verb for taking off also depends on the verb for putting on. 입다·신다·쓰다 use "벗다", 차다·매다 use "풀다", and 끼다 uses "빼다".	벗는 말도 입는 말에 따라 달라집니다. 입다·신다·쓰다는 "벗다", 차다·매다는 "풀다", 끼다는 "빼다"입니다.
+13058	Clothes, shoes, and hats are "벗다", watches and ties are "풀다", and gloves and rings are "빼다".	옷, 신발, 모자는 "벗다", 시계와 넥타이는 "풀다", 장갑과 반지는 "빼다"입니다.
+13059	"풀다" has many meanings: 끈을 풀다 (to untie a string), 문제를 풀다 (to solve a problem), 짐을 풀다 (to unpack), 피로를 풀다 (to relieve tiredness).	"풀다" has many meanings: 끈을 풀다 (to untie a string), 문제를 풀다 (to solve a problem), 
+13060	"빼다" means taking out something that is inside: 이름을 빼다 (to take a name off a list), 살을 빼다 (to lose weight), 돈을 빼다 (to withdraw money).	"빼다" means taking out something that is inside: 이름을 빼다 (to take a name off a lis
+13061	The classroom was hot, so I took off my jacket.	교실이 더워서 점퍼를 벗었어요.
+13062	to be hot	덥다
+13063	Take off your hat indoors.	실내에서는 모자를 벗으세요.
+13064	indoors	실내
+13065	When you go into a restaurant, take off your coat and hang it up.	식당에 들어가면 외투를 벗어서 걸어요.
+13066	coat	외투
+13067	to hang	걸다
+13068	to untie, to undo	풀다
+13069	Don't unfasten your seat belt.	안전띠를 풀지 마세요.
+13070	Don't unfasten your seat belt before the car stops.	차가 멈추기 전에 안전띠를 풀지 마세요.
+13071	to take out, to pull off	빼다
+13072	Take off your gloves and wash your hands.	장갑을 빼고 손을 씻으세요.
+13073	Unplug it.	플러그를 빼세요.
+13074	plug	플러그
+13075	When charging is done, unplug the charger.	충전이 다 되면 충전기를 빼세요.
+13076	charging	충전
+13077	to button up, to lock	잠그다
+13078	Button up.	단추를 잠그세요.
+13079	I locked the door.	문을 잠갔어요.
+13080	The wind is cold, so button up your coat.	바람이 차니까 외투 단추를 잠그세요.
+13081	cold (차다 → 차니까)	차
+13082	to zip up	올리다
+13083	Zip it up.	지퍼를 올리세요.
+13084	zipper	지퍼
+13085	Zip up your pants.	바지 지퍼를 올리세요.
+13086	If it's cold, zip your jacket all the way up.	추우면 점퍼 지퍼를 끝까지 올리세요.
+13087	Hang your clothes on a hanger.	옷을 옷걸이에 거세요.
+13088	hanger	옷걸이
+13089	I hung a calendar on the wall.	벽에 달력을 걸었어요.
+13090	calendar	달력
+13091	Hang wet gym clothes outside to dry.	젖은 운동복은 밖에 걸어서 말리세요.
+13092	to dry	말리다
+13093	Practice is over. May I take off my chef's hat?	실습이 끝났는데 조리모를 벗어도 됩니까?
+13094	chef's hat	조리모
+13095	Yes, you may. Take off your gloves too.	네, 벗어도 돼요. 장갑도 빼요.
+13096	to take off, to remove	빼다
+13097	Should I take off my practice shoes too?	실습화도 벗을까요?
+13098	practice shoes	실습화
+13099	No, keep your shoes on.	아니요, 신발은 그대로 신고 있어요.
+13100	I take off my shoes	신발을 벗어요
+13101	I take off my watch	시계를 풀어요
+13102	I take off my ring	반지를 빼요
+13103	I undo the buttons	단추를 풀어요
+13104	Things you wear in practice rooms or for sports each use a different verb. Signs and notices use "착용하다" for all of them.	실습실이나 운동할 때 걸치는 것도 저마다 동사가 다릅니다. 안내문에서는 모두 "착용하다"라고 씁니다.
+13105	A chef's hat and goggles are "쓰다", indoor slippers are "신다", gloves are "끼다", a tie is "매다", and signs say "착용".	조리모와 물안경은 "쓰다", 실내화는 "신다", 장갑은 "끼다", 넥타이는 "매다"이고 안내문에서는 "착용"입니다.
+13106	"조리모 착용" on a sign means the same as "조리모를 쓰세요". When you see "착용", look at the word before it to see what you must wear.	안내판의 "조리모 착용"은 "조리모를 쓰세요"와 같은 뜻입니다. "착용"이 보이면 무엇을 걸쳐야 하는지 앞의 낱말을 봅니다.
+13107	If your practice uniform or gloves are missing or torn, say so before practice starts: "장갑이 찢어졌습니다. 새것을 주십시오."	실습복이나 장갑이 없거나 찢어졌으면 실습을 시작하기 전에 말합니다. "장갑이 찢어졌습니다. 새것을 주십시오."
+13108	Every pool has its own rules. Many pools say you must wear a swim cap.	수영장마다 규칙이 다릅니다. 수영모를 꼭 착용해야 하는 곳이 많습니다.
+13109	to wear a chef's hat	조리모를 쓰다
+13110	Always wear a chef's hat in the cooking lab.	조리 실습실에서는 꼭 조리모를 쓰세요.
+13111	always, must	꼭
+13112	You can't go in if you don't wear a chef's hat.	조리모를 쓰지 않으면 들어갈 수 없어요.
+13113	Wear a chef's hat so your hair doesn't get into the food.	머리카락이 음식에 들어가지 않게 조리모를 쓰세요.
+13114	hair	머리
+13115	to wear indoor slippers	실내화를 신다
+13116	Wear indoor slippers in the dormitory.	기숙사에서는 실내화를 신으세요.
+13117	indoor slippers	실내화
+13118	Indoor slippers are comfortable for your feet.	실내화를 신으면 발이 편해요.
+13119	Put on indoor slippers before you go into the practice room.	실습실에 들어가기 전에 실내화를 신으세요.
+13120	to wear a mask	마스크를 쓰다
+13121	There is a lot of fine dust, so wear a mask.	미세먼지가 많으니까 마스크를 쓰세요.
+13122	fine dust	미세먼지
+13123	I caught a cold, so I wore a mask.	감기에 걸려서 마스크를 썼어요.
+13124	Wear a mask during cooking practice.	조리 실습 때는 마스크를 쓰세요.
+13125	time, when	때
+13126	to wear gloves	장갑을 끼다
+13127	Wear hygiene gloves when you make food.	음식을 만들 때는 위생 장갑을 끼세요.
+13128	It was cold, so I wore gloves.	추워서 장갑을 꼈어요.
+13129	It snowed, so I put on thick gloves and went out.	눈이 와서 두꺼운 장갑을 끼고 나갔어요.
+13130	to be thick	두껍다
+13131	to wear earplugs	귀마개를 끼다
+13132	My roommate snores, so I sleep with earplugs.	룸메이트가 코를 골아서 귀마개를 끼고 자요.
+13133	When you wear earplugs, you can't hear well.	귀마개를 끼면 잘 안 들려요.
+13134	It's good to wear earplugs when you study for exams.	시험 공부를 할 때 귀마개를 끼면 좋아요.
+13135	to wear a tie	넥타이를 매다
+13136	You must wear a tie during hotel practice.	호텔 실습 때는 넥타이를 매야 합니다.
+13137	tie	넥타이
+13138	I don't know how to tie a tie.	넥타이를 매는 방법을 몰라요.
+13139	On presentation day, I wear a suit and a tie.	발표하는 날에는 정장을 입고 넥타이를 매요.
+13140	to wear swimming goggles	물안경을 쓰다
+13141	Wear goggles when you swim.	수영할 때 물안경을 쓰세요.
+13142	swimming goggles	물안경
+13143	If you don't wear goggles, your eyes hurt.	물안경을 안 쓰면 눈이 아파요.
+13144	At the pool, wear a swim cap and goggles.	수영장에서는 수영모와 물안경을 쓰세요.
+13145	swimming pool	수영장
+13146	swim cap	수영모
+13147	to wear (formal)	착용하다
+13148	Please wear your practice uniform.	실습복을 착용하십시오.
+13149	practice uniform	실습복
+13150	Please wear a chef's hat in the practice room.	실습실에서는 조리모를 착용하십시오.
+13151	Always wear a swim cap inside the pool.	수영장 안에서는 수영모를 항상 착용하십시오.
+13152	We check your outfit before practice starts. Did you put on your chef's hat?	실습 시작 전에 복장 확인합니다. 조리모 썼어요?
+13153	outfit	복장
+13154	Yes, I did. I'm wearing indoor slippers too.	네, 썼습니다. 실내화도 신었습니다.
+13155	to wear (on the head)	쓰다
+13156	What about gloves?	장갑은요?
+13157	I don't have gloves. Please give me a pair.	장갑이 없습니다. 하나 주십시오.
+13158	swimming goggles, mask	물안경, 마스크
+13159	gloves, earplugs	장갑, 귀마개
+13160	practice uniform, suit	실습복, 정장
+13161	wear a chef's hat	
+13162	How to tell "good" and "like" apart. "좋다" says what something is like and uses "이/가". "좋아하다" is something you do, so it uses "을/를".	영어 "good"과 "like"의 구별입니다. "좋다"는 그것이 어떠한지를 말하고 "이/가"를 쓰며, "좋아하다"는 내가 하는 일이라서 "을/를
+13163	Use the right particle: "커피가 좋아요", "커피를 좋아해요". "커피를 좋아요" is wrong.	조사를 맞춥니다. "커피가 좋아요", "커피를 좋아해요". "커피를 좋아요"는 틀립니다.
+13164	For other people's feelings, use only "좋아하다": "아이샤 씨는 커피를 좋아해요." "아이샤 씨는 커피가 좋아요" sounds unnatural.	다른 사람의 마음은 "좋아하다"로만 말합니다. "아이샤 씨는 커피를 좋아해요." "아이샤 씨는 커피가 좋아요"는 어색합니다.
+13165	The food at this restaurant is good.	이 식당은 음식이 좋아요.
+13166	This neighborhood has good transportation.	이 동네는 교통이 좋아요.
+13167	I like soccer.	저는 축구를 좋아해요.
+13168	What food do you like?	무슨 음식을 좋아하세요?
+13169	My Pakistani friends like spicy food.	파키스탄 친구들은 매운 음식을 좋아해요.
+13170	okay, good	좋아요
+13171	Okay. Let's do that.	좋아요. 그렇게 해요.
+13172	Shall we meet tomorrow? Okay.	내일 만나요? 좋아요.
+13173	Saturday at seven in the evening? Okay.	토요일 저녁 일곱 시요? 좋아요.
+13174	to like (it), to be pleased with	마음에 들다
+13175	I like these clothes.	이 옷이 마음에 들어요.
+13176	I like my new room.	새 방이 마음에 들어요.
+13177	I like the new dormitory.	새 기숙사가 마음에 들어요.
+13178	to be in a good mood	기분이 좋다
+13179	I'm in a good mood today.	오늘 기분이 좋아요.
+13180	I got a scholarship, so I'm in a good mood.	장학금을 받아서 기분이 좋아요.
+13181	I got praise, so I feel good.	칭찬을 들어서 기분이 좋아요.
+13182	Sam, do you like Korean food?	샘 씨는 한국 음식 좋아해요?
+13183	Yes, I do. I especially like bulgogi.	네, 좋아해요. 특히 불고기가 좋아요.
+13184	especially	특히
+13185	Then shall we eat bulgogi this evening?	그럼 오늘 저녁에 불고기 먹을까요?
+13186	I like coffee.	저는 커피가 좋아요
+13187	Okay, let's go.	좋아요, 갑시다
+13188	to like (something)	
+13189	Words for good feelings. Compare them with "glad, fun, happy" in English.	
+13190	For good news use "기쁘다", while doing something "즐겁다", when excited "신나다", and for a deep feeling "행복하다".	좋은 일에는 "기쁘다", 하는 동안에는 "즐겁다", 들뜨면 "신나다", 깊은 마음은 "행복하다"입니다.
+13191	In English, "fun" is used widely, but Korean separates it: a movie is "재미있다", a trip or a party is "즐겁다", excitement is "신나다".	영어 "fun"은 넓게 쓰지만 한국어는 가립니다. 영화는 "재미있다", 여행과 모임은 "즐겁다", 들뜬 마음은 "신나다"입니다.
+13192	"기쁘다" becomes "기뻐요", and "즐겁다" becomes "즐거워요".	"기쁘다"는 "기뻐요", "즐겁다"는 "즐거워요"로 바뀝니다.
+13193	When you are glad to meet someone, use "반갑다" rather than "기쁘다".	사람을 만나 좋을 때는 "기쁘다"보다 "반갑다"를 씁니다.
+13194	glad, pleased	기쁘다
+13195	I'm glad I passed the exam.	시험에 합격해서 기뻐요.
+13196	to pass (an exam)	합격하다
+13197	Nice to meet you. (formal)	만나서 기쁩니다.
+13198	I'm glad my visa was extended.	비자 연장이 돼서 기뻐요.
+13199	Have a nice weekend.	즐거운 주말 보내세요.
+13200	The school sports day was fun.	학교 체육대회가 즐거웠어요.
+13201	excited, thrilled	신나다
+13202	I'm excited because I have tomorrow off.	내일 쉬어서 신나요.
+13203	Listening to music makes me excited.	노래를 들으면 신나요.
+13204	song, music	노래
+13205	I'm excited because a long holiday starts tomorrow.	내일부터 연휴라서 신나요.
+13206	holidays (several days off)	연휴
+13207	happy	행복하다
+13208	I'm happy because I'm with my family.	가족과 같이 있어서 행복해요.
+13209	I'm really happy now.	지금 정말 행복해요.
+13210	I'm happy because my family came to my graduation.	졸업식에 가족이 와서 행복해요.
+13211	It's fun to hang out with friends.	친구들과 노는 게 재미있어요.
+13212	It was fun to go to a karaoke room with my Korean friends.	한국 친구들과 노래방에 가니까 재미있었어요.
+13213	Long time no see. I'm really glad to see you.	오랜만이에요. 정말 반가워요.
+13214	a long time (since)	오랜만
+13215	I was really glad to meet someone from my hometown.	고향 사람을 만나서 정말 반가웠어요.
+13216	Sam, did something good happen? You look excited.	샘 씨, 좋은 일 있어요? 신나 보여요.
+13217	excited	신나다
+13218	Yes, I passed the Korean exam. I'm really glad.	네, 한국어 시험에 합격했어요. 정말 기뻐요.
+13219	Congratulations! Shall we go out together this weekend?	축하해요! 주말에 같이 놀러 갈까요?
+13220	Sounds good. It will be a fun time.	좋아요. 즐거운 시간이 되겠네요.
+13221	glad	기쁘다
+13222	fun	재미있다
+13223	boring	
+13224	How to tell "hard, difficult, tired" apart. When your body or mind feels heavy, use "힘들다"; when something is hard to figure out, use "어렵다"; when you want to rest, use "피곤하다".	영어 "hard, difficult, tired"의 구별입니다. 몸이나 마음이 버거우면 "힘들다", 머리로 풀기 힘들면 "어렵다", 쉬고 싶으면
+13225	If it's heavy going, use "힘들다"; if it's hard to work out, "어렵다"; if you want to rest, "피곤하다".	버거우면 "힘들다", 머리로 풀기 힘들면 "어렵다", 쉬고 싶으면 "피곤하다"입니다.
+13226	English "tired / tiring" can be both "힘들다" and "피곤하다". If the work you are doing now is hard, say "힘들어요"; if your body wants to rest, say "피곤해요".	영어 "tired(tiring)"는 "힘들다"와 "피곤하다" 둘 다 됩니다. 지금 하는 일이 버거우면 "힘들어요", 쉬고 싶은 몸 상태는 "피곤
+13227	"무겁다" is about how heavy a thing is; "힘들다" means doing it is hard: "상자가 무거워서 힘들어요."	"무겁다"는 물건의 무게이고, "힘들다"는 그 일을 하기가 버겁다는 뜻입니다. "상자가 무거워서 힘들어요."
+13228	hard, tough	힘들다
+13229	Working part-time and studying is hard.	아르바이트하고 공부하니까 힘들어요.
+13230	Things are very hard these days.	요즘 많이 힘들어요.
+13231	If things are hard, don't keep it to yourself. Get counseling.	힘들면 혼자 참지 말고 상담하세요.
+13232	to get advice, to consult	상담하다
+13233	This question is difficult.	이 문제는 어려워요.
+13234	The bank app is in Korean, so it's difficult.	은행 앱이 한국어라서 어려워요.
+13235	I went to bed late yesterday, so I'm tired.	어제 늦게 자서 피곤해요.
+13236	If you're tired, take a rest.	피곤하면 좀 쉬세요.
+13237	Don't drive when you're tired.	피곤하면 운전하지 마세요.
+13238	It's easier than I thought.	생각보다 쉬워요.
+13239	This printer is easy to use.	이 프린터는 사용하기 쉬워요.
+13240	This app also has English, so it's easy to use.	이 앱은 영어도 있어서 쓰기 쉬워요.
+13241	The box is heavy.	상자가 무거워요.
+13242	My bag is heavy, so my shoulder hurts.	가방이 무거워서 어깨가 아파요.
+13243	Move heavy luggage together with a friend.	무거운 짐은 친구하고 같이 옮기세요.
+13244	luggage, load	짐
+13245	to be worn out, exhausted	지치다
+13246	I'm so worn out.	너무 지쳤어요.
+13247	The heat has worn me out.	더위에 지쳤어요.
+13248	heat	더위
+13249	When I'm worn out, eating food from home gives me energy.	지쳤을 때는 고향 음식을 먹으면 힘이 나요.
+13250	Sam, how is your part-time job going?	샘 씨, 아르바이트는 할 만해요?
+13251	The work isn't difficult, but I stand while I work, so it's a bit hard.	일은 어렵지 않은데 서서 하니까 좀 힘들어요.
+13252	Everyone feels that way at first. If you're tired, be sure to rest during breaks.	처음에는 다 그래요. 피곤하면 쉬는 시간에 꼭 쉬어요.
+13253	surely, always, must	꼭
+13254	The work is hard.	일이 힘들어요
+13255	My body is tired.	몸이 피곤해요
+13256	This job is easy.	이 일은 쉬워요
+13257	How to tell "scared, worried, surprised" apart.	
+13258	When frightened use "무섭다", when you can't relax "걱정되다", and when something is sudden "놀라다".	겁이 나면 "무섭다", 마음이 놓이지 않으면 "걱정되다", 갑자기는 "놀라다"입니다.
+13259	In English, "afraid" can also mean worried ("I'm afraid it will rain"), but Korean says "비가 올까 봐 걱정돼요". Use "무섭다" only when you are really scared.	영어 "afraid"는 걱정의 뜻(I'm afraid it will rain)으로도 쓰지만 한국어는 "비가 올까 봐 걱정돼요"라고 합니다. "무
+13260	"무섭다" becomes "무서워요", and "놀라다" becomes "놀랐어요". Being surprised has already happened, so use "-았/었-".	"무섭다"는 "무서워요", "놀라다"는 "놀랐어요"로 씁니다. 놀란 것은 이미 일어난 일이라서 "-았/었-"을 씁니다.
+13261	At school or in the dorm, if you feel scared or in danger, say so right away: "이 길은 밤에 위험해 보여요. 무서워요."	학교나 기숙사에서 무섭거나 위험하다고 느끼면 바로 말합니다. "이 길은 밤에 위험해 보여요. 무서워요."
+13262	scary, scared	무섭다
+13263	I'm scared of high places.	높은 곳이 무서워요.
+13264	Walking at night is scary.	밤길이 무서워요.
+13265	street at night	밤길
+13266	At first, living alone was scary.	처음에는 혼자 사는 게 무서웠어요.
+13267	I'm worried about my parents' health.	부모님 건강이 걱정돼요.
+13268	I'm worried about my test results.	시험 결과가 걱정돼요.
+13269	A typhoon hit my hometown, so I'm worried about my family.	고향에 태풍이 와서 가족이 걱정돼요.
+13270	Don't worry too much.	너무 걱정하지 마세요.
+13271	My mother worries about my health.	어머니가 제 건강을 걱정하세요.
+13272	My mother worries about whether I eat well.	어머니가 제가 잘 먹는지 걱정하세요.
+13273	to be surprised, startled	놀라다
+13274	I was startled by a loud noise.	큰 소리에 깜짝 놀랐어요.
+13275	suddenly (startled)	깜짝
+13276	I was surprised when I watched the news.	뉴스를 보고 놀랐어요.
+13277	after watching (보다 + -고)	보고
+13278	I was surprised that winter was so cold.	겨울에 너무 추워서 놀랐어요.
+13279	It's my first class, so I'm nervous.	첫 수업이라서 긴장돼요.
+13280	I'm nervous because of the job interview.	면접 때문에 긴장돼요.
+13281	It's the day of my Korean exam, so I'm nervous.	한국어 시험 날이라서 긴장돼요.
+13282	anxious, uneasy	불안하다
+13283	I feel uneasy when I'm alone.	혼자 있으면 불안해요.
+13284	My visa has run out, so I'm anxious.	비자가 끝나서 불안해요.
+13285	My scholarship hasn't come in, so I'm anxious.	장학금이 안 들어와서 불안해요.
+13286	I have a part-time job interview tomorrow, so I'm very nervous.	내일 아르바이트 면접이 있어서 너무 긴장돼요.
+13287	Don't worry. Sam, you'll do well.	걱정하지 마세요. 샘 씨는 잘할 거예요.
+13288	I'm worried that I won't understand Korean.	한국어를 못 알아들을까 봐 걱정돼요.
+13289	(-을까 봐 = worried that, in case)	보다
+13290	Then you can ask them to say it again.	그럴 때는 다시 말해 달라고 하면 돼요.
+13291	to ask (-아/어 달라고 = ask someone to)	달다
+13292	worried	
+13293	relieved	
+13294	scared	
+13295	is scared	
+13296	I'm scared of dogs.	개가 무서워요
+13297	I'm worried about the exam.	시험이 걱정돼요
+13298	I was startled.	깜짝 놀랐어요
+13299	I'm nervous because of the interview.	면접이라서 긴장돼요
+13300	It's dangerous to go out alone at night.	밤에 혼자 다니면 위험해요
+13301	"괜찮아요" has many meanings, much like "It's okay" in English: it's fine, no thanks, I'm not hurt, and you may do it.	"괜찮아요"는 영어 "It's okay"처럼 여러 뜻으로 씁니다. 좋다, 필요 없다, 다치지 않았다, 해도 된다는 뜻이 있습니다.
+13302	"괜찮아요" is used to mean "it's okay", "no, thanks" and "not bad".	"괜찮아요"는 It's okay, No thanks, Not bad의 뜻으로 씁니다.
+13303	When you refuse something, "괜찮아요" means "No, thanks." If you want more food, you must say "네, 주세요".	사양할 때의 "괜찮아요"는 "No, thanks"입니다. 음식을 더 받고 싶으면 "네, 주세요"라고 말해야 합니다.
+13304	Don't say "괜찮아요" when you are hurt or sick. If you are in pain during class or at your part-time job, say right away: "안 괜찮습니다. 여기가 아픕니다".	다쳤거나 아픈데 "괜찮아요"라고 하지 않습니다. 수업이나 아르바이트 중에 아프면 "안 괜찮습니다. 여기가 아픕니다"라고 바로 말합니다.
+13305	It's okay to be a little late.	조금 늦어도 괜찮아요.
+13306	I'm okay. It's just a little scratch.	괜찮아요. 조금 긁힌 거예요.
+13307	No, thanks. / I'm fine.	괜찮아요 ②
+13308	No, thanks. I'm full.	아니요, 괜찮아요. 배불러요.
+13309	to be full (after eating)	배부르다
+13310	Would you like some coffee? No, thanks.	커피 드릴까요? 아니요, 괜찮아요.
+13311	That's okay. I'll walk.	괜찮아요. 저는 걸어갈게요.
+13312	Are you okay? Did you get hurt anywhere?	괜찮아요? 어디 다쳤어요?
+13313	You're coughing a lot. Are you okay?	기침을 많이 하네요. 괜찮아요?
+13314	fine, not bad	괜찮다
+13315	The things at this shop are pretty good.	이 가게 물건이 괜찮아요.
+13316	things, goods	물건
+13317	The food at this restaurant tastes pretty good.	이 식당 음식 맛이 괜찮아요.
+13318	This phone plan is cheap and pretty good.	이 휴대폰 요금제가 싸고 괜찮아요.
+13319	It's okay. (formal)	괜찮습니다
+13320	I'm fine.	저는 괜찮습니다.
+13321	It's okay. I can do it alone.	괜찮습니다. 혼자 할 수 있습니다.
+13322	Oh, sorry! I stepped on your foot. Are you okay?	아, 미안해요! 발을 밟았네요. 괜찮아요?
+13323	to step on	밟다
+13324	Yes, I'm okay.	네, 괜찮아요.
+13325	I'm really sorry. Can I buy you a cup of coffee?	정말 미안해요. 커피 한 잔 살까요?
+13326	to buy (for someone)	사다
+13327	No, that's okay. I just had some.	아니에요, 괜찮아요. 방금 마셨어요.
+13328	answer to an apology	사과에 대답
+13329	polite refusal	사양
+13330	asking how someone is	안부
+13331	not bad	나쁘지 않다
+13332	"더 드릴까요?" "괜찮아요."의 뜻은? Yes, please / No, thanks	
+13333	Yes, please	
+13334	No, thanks	
+13335	It is a pair just like "좋다·좋아하다". "싫다" uses "이/가", and "싫어하다" uses "을/를". They mean "dislike, hate".	
+13336	It is "이/가 싫다" and "을/를 싫어하다", and the soft way is "별로 안 좋아해요".	"이/가 싫다", "을/를 싫어하다"이고, 부드럽게는 "별로 안 좋아해요"입니다.
+13337	"싫어요" is a very strong word. It is rude to say "싫어요" when you refuse an offer. Use "괜찮습니다" or "별로 안 좋아해요".	"싫어요"는 아주 센 말입니다. 권하는 것을 거절할 때 "싫어요"라고 하면 실례입니다. "괜찮습니다"나 "별로 안 좋아해요"를 씁니다.
+13338	But against unwanted touching or harassment, say clearly: "싫어요", "하지 마세요".	그러나 싫은 접촉이나 괴롭힘에는 또렷하게 "싫어요", "하지 마세요"라고 말합니다.
+13339	I don't like cold weather.	저는 추운 날씨가 싫어요.
+13340	I don't like eating alone.	혼자 밥 먹는 게 싫어요.
+13341	I don't like morning classes, but I have to take them.	아침 수업은 싫지만 꼭 들어야 해요.
+13342	surely, must	꼭
+13343	My younger brother doesn't like vegetables.	동생은 야채를 싫어해요.
+13344	Cats don't like water.	고양이는 물을 싫어해요.
+13345	The professor hates lateness the most.	교수님은 지각을 제일 싫어하세요.
+13346	to not like much	안 좋아하다
+13347	I don't really like alcohol.	저는 술을 별로 안 좋아해요.
+13348	(not) really, (not) very	별로
+13349	I don't really like drinking parties.	저는 술자리를 별로 안 좋아해요.
+13350	drinking party	술자리
+13351	to not want to do	하기 싫다
+13352	anything (with a negative)	아무것
+13353	I don't want to clean.	청소하기 싫어요.
+13354	It's cold, so I don't want to get up in the morning.	추워서 아침에 일어나기 싫어요.
+13355	I don't really like it.	별로 안 좋아해요.
+13356	It's not great.	별로예요.
+13357	This restaurant is expensive, but the food is not great.	이 식당은 비싼데 맛은 별로예요.
+13358	Sam, will you have a drink at the club gathering?	샘 씨, 동아리 모임에서 술 한잔할래요?
+13359	I'm sorry. I don't really like alcohol.	죄송합니다. 저는 술을 별로 안 좋아합니다.
+13360	Really? Then have a soft drink.	그래요? 그럼 음료수 마셔요.
+13361	Okay, thank you.	네, 감사합니다.
+13362	I don't like spicy things.	매운 게 싫어요
+13363	I don't really like spicy things.	매운 걸 안 좋아해요
+13364	I don't want to go.	가기 싫어요
+13365	I don't want to go	
+13366	All of them are close to "very, really" in English. They differ a little in strength and style.	
+13367	"아주" is polite, "너무" is too much, "정말, 진짜" mean truly, and "많이" is for amount.	점잖게는 "아주", 지나치면 "너무", 참말이면 "정말, 진짜", 양은 "많이"입니다.
+13368	Like "very" in English, Korean puts it before the word: "very expensive" is "아주 비싸요".	영어 "very"처럼 한국어도 꾸미는 말 앞에 옵니다. "very expensive"는 "아주 비싸요"입니다.
+13369	"많이" goes with verbs (많이 먹어요), and "아주" goes with adjectives (아주 커요). "아주 먹어요" is wrong.	"많이"는 동사와 쓰고(많이 먹어요), "아주"는 형용사와 씁니다(아주 커요). "아주 먹어요"는 틀립니다.
+13370	With older people or bosses, "정말" is more polite than "진짜".	윗사람에게는 "진짜"보다 "정말"이 점잖습니다.
+13371	Very good.	아주 좋습니다.
+13372	You did very well.	아주 잘했어요.
+13373	This month's results are very good.	이번 달 실적이 아주 좋습니다.
+13374	too, so (much)	너무
+13375	It's so delicious.	너무 맛있어요.
+13376	It's too hot inside the lecture room, so I have a headache.	강의실 안이 너무 더워서 머리가 아파요.
+13377	Really?	정말이에요?
+13378	Korean winters are really cold.	한국 겨울은 정말 추워요.
+13379	really, for real	진짜
+13380	Are we really off tomorrow?	진짜 내일 쉬어요?
+13381	A lot of customers come to the cafe these days.	요즘 카페에 손님이 많이 와요.
+13382	very (written)	매우
+13383	It is very dangerous.	매우 위험합니다.
+13384	The weather is very cold.	날씨가 매우 춥습니다.
+13385	This chemical is very dangerous, so be careful.	이 약품은 매우 위험하니 주의하십시오.
+13386	chemicals, medicine	약품
+13387	The kimchi stew at this restaurant is really delicious.	이 식당 김치찌개가 진짜 맛있어요.
+13388	It really is. But it's too spicy for me.	정말이네요. 그런데 저한테는 너무 매워요.
+13389	Really? Drink a lot of water.	그래요? 물 많이 마셔요.
+13390	too much; in speech it can also mean "very"	너무
+13391	really (spoken)	진짜
+13392	a lot (amount)	많이
+13393	very expensive	
+13394	All of them mean "a little". "좀" is short for "조금", but it is also used to make a request softer.	
+13395	For amount use "조금, 약간"; to make a request softer use "좀".	양은 "조금, 약간", 부탁을 부드럽게 할 때는 "좀"입니다.
+13396	"좀" in a request has no meaning of amount. "이것 좀 보세요" does not mean "look a little"; it means "Please look at this."	부탁의 "좀"은 양의 뜻이 없습니다. "이것 좀 보세요"는 "조금만 보세요"가 아니라 "Please look at this"입니다.
+13397	Koreans use "좀" to soften bad news. "좀 비싸네요" really means "It's expensive," and "좀 어렵겠는데요" often means "No, I can't."	한국 사람은 나쁜 말을 "좀"으로 부드럽게 합니다. "좀 비싸네요"는 사실 "It's expensive"라는 뜻이고, "좀 어렵겠는데요"는 "N
+13398	We finish a little early today.	오늘은 조금 일찍 끝나요.
+13399	a little; please (softener)	좀
+13400	Could you open the window, please?	창문 좀 열어 주세요.
+13401	slightly, a bit	약간
+13402	The color is slightly different.	색이 약간 달라요.
+13403	It's a bit spicy.	약간 매워요.
+13404	I have a slight fever.	열이 약간 있어요.
+13405	Just a little rice, please.	밥은 조금만 주세요.
+13406	Do just a little more.	조금만 더 하세요.
+13407	Just a little more and you're done. Hang in there.	조금만 더 하면 끝나요. 힘내요.
+13408	to cheer up, to hang in there	힘내다
+13409	My Korean is getting better little by little.	한국어가 조금씩 늘어요.
+13410	to improve, to increase	늘다
+13411	Add the water little by little.	물을 조금씩 넣으세요.
+13412	I'm saving a little at a time from my pocket money.	용돈에서 조금씩 저금하고 있어요.
+13413	to save (money)	저금하다
+13414	Sam, you speak Korean well.	샘 씨, 한국어 잘하네요.
+13415	Not at all. I can only speak a little.	아닙니다. 조금밖에 못 합니다.
+13416	Could you try reading this notice?	이 안내문 좀 읽어 볼래요?
+13417	notice, information sheet	안내문
+13418	Sure. But it's a bit difficult for me.	네. 그런데 저한테는 약간 어렵습니다.
+13419	It's a little spicy.	조금 매워요
+13420	It's a bit expensive.	좀 비싸요
+13421	It's slightly different.	약간 달라요
+13422	Just a little, please.	조금만 주세요
+13423	물 (   ) 주세요. (Some water, please.) 좀 / 약간	
+13424	Just a little, please	
+13425	"좀 어렵겠는데요"의 속뜻은? Yes / No	
+13426	Yes	
+13427	No	
+13428	Words that say how often you do something. Like in English, they come before the verb.	
+13429	"전혀, 별로, 절대" must always go with "안, 못, 없다". "전혀 마셔요" is wrong.	"전혀, 별로, 절대"는 반드시 "안, 못, 없다"와 같이 씁니다. "전혀 마셔요"는 틀립니다.
+13430	Position: "I often call my parents" is "부모님께 자주 전화해요". "자주" comes before the verb.	자리: "I often call my parents"는 "부모님께 자주 전화해요"로, "자주"가 동사 앞에 옵니다.
+13431	Tell "자주" (often) and "자꾸" (again and again, for bad things) apart: "자꾸 잊어버려요."	"자주"(often)와 "자꾸"(again and again, for bad things)를 가립니다. "자꾸 잊어버려요."
+13432	The professor always comes early.	교수님은 항상 일찍 오세요.
+13433	Always be careful.	항상 조심하세요.
+13434	Always carry your residence card with you.	외국인등록증은 항상 가지고 다니세요.
+13435	to have, to bring (가지고 오다 = to bring)	가지다
+13436	to carry (with you) (가지고 다니다)	다니다
+13437	I usually get up at seven.	보통 일곱 시에 일어나요.
+13438	On weekends, I usually rest at home.	주말에는 보통 집에서 쉬어요.
+13439	On Sundays, I usually go grocery shopping.	일요일에는 보통 장을 봐요.
+13440	market (장을 보다 = to go grocery shopping)	장
+13441	to do (the shopping) (장을 보다)	보다
+13442	I often call my parents.	부모님께 자주 전화해요.
+13443	Wash your hands often.	손을 자주 씻으세요.
+13444	Sometimes I cook Nepali food.	가끔 네팔 음식을 만들어요.
+13445	to make, to cook	만들다
+13446	Sometimes I meet my friends.	가끔 친구를 만나요.
+13447	Sometimes I video call my friends back home.	가끔 고향 친구들과 영상 통화를 해요.
+13448	(not) at all	전혀
+13449	I don't drink alcohol at all.	술은 전혀 안 마셔요.
+13450	I don't know Korean at all.	한국어를 전혀 몰라요.
+13451	At first, I couldn't speak Korean at all.	처음에는 한국어를 전혀 못했어요.
+13452	can't do, to be bad at	못하다
+13453	I exercise every morning.	매일 아침 운동해요.
+13454	Every morning, we do stretching exercises and then start work.	매일 아침 체조를 하고 일을 시작해요.
+13455	Sam, what do you usually do on weekends?	샘 씨는 주말에 보통 뭐 해요?
+13456	I usually rest in the dormitory. Sometimes I play soccer with my friends.	보통 기숙사에서 쉬어요. 가끔 친구들하고 축구를 해요.
+13457	Yes, almost every day.	네, 거의 매일 해요.
+13458	not at all	아니에요
+13459	sometimes, now and then	가끔
+13460	(not) at all, never	전혀, 절대 (+ 안)
+13461	How to tell "already" and "yet / still" apart. If it is sooner than you thought, use "벌써"; if it is already finished, "이미"; if it isn't finished, "아직".	영어 "already"와 "yet, still"의 구별입니다. 생각보다 빠르면 "벌써", 끝난 일이면 "이미", 끝나지 않았으면 "아직"입니다.
+13462	If it's fast, "벌써"; if it's finished, "이미"; if it's not finished, "아직".	빠르면 "벌써", 끝난 일은 "이미", 안 끝났으면 "아직"입니다.
+13463	To answer "Not yet" to "다 했어요?", say "아직이요" or "아직 안 했어요".	"다 했어요?"에 "Not yet"이라고 대답하려면 "아직이요" 또는 "아직 안 했어요"라고 합니다.
+13464	"아직 안 했어요" means "I haven't done it yet," and "아직 안 해요" is closer to "I'm not doing it." Usually use "-았/었-".	"아직 안 했어요"는 "I haven't done it yet"이고, "아직 안 해요"는 "I'm not doing it"에 가깝습니다. 보통 
+13465	It's already twelve o'clock!	벌써 열두 시예요.
+13466	Have you finished everything already?	벌써 다 했어요?
+13467	Is it vacation already?	벌써 방학이에요?
+13468	The bus has already left.	버스가 이미 떠났어요.
+13469	to leave	떠나다
+13470	I've already eaten.	이미 밥을 먹었어요.
+13471	The application period has already ended.	신청 기간이 이미 끝났어요.
+13472	period (of time)	기간
+13473	I haven't eaten yet.	아직 밥을 안 먹었어요.
+13474	There's still a long way to go.	아직 멀었어요.
+13475	My scholarship hasn't come in yet.	장학금이 아직 안 들어왔어요.
+13476	still	아직도
+13477	Does it still hurt?	아직도 아파요?
+13478	Are you still working?	아직도 일하고 있어요?
+13479	Do you still work part-time at that cafe?	아직도 그 카페에서 아르바이트해요?
+13480	I'm okay now.	이제 괜찮아요.
+13481	I'm going home now.	이제 집에 가요.
+13482	Now I'm used to taking the subway.	이제 지하철 타는 게 익숙해요.
+13483	to be used to	익숙하다
+13484	Sam, have you finished the presentation slides?	샘 씨, 발표 자료 다 했어요?
+13485	I'm not done yet. Please give me just ten more minutes.	아직 다 못 했어요. 십 분만 더 주세요.
+13486	not yet, still	아직
+13487	Okay. What about Aisha?	그래요. 아이샤 씨는요?
+13488	I've already finished.	저는 벌써 끝냈어요.
+13489	It's finished already?	벌써 끝났어요
+13490	It's already over.	이미 끝났어요
+13491	It isn't finished yet.	아직 안 끝났어요
+13492	I'm still working.	아직 일해요
+13493	Let's go now.	이제 갑시다
+13494	Not yet	
+13495	Words for a time close to now. They show whether it was a moment ago or will be in a moment.	
+13496	A moment ago is "방금, 아까", a little later is "곧, 이따가", and quickly is "금방".	조금 전은 "방금, 아까", 조금 뒤는 "곧, 이따가", 빨리는 "금방"입니다.
+13497	"이따가" is for later today, and "나중에" is for some later day that isn't fixed.	"이따가"는 오늘 안의 일이고, "나중에"는 언제인지 정해지지 않은 뒷날입니다.
+13498	"방금" is used only for the past. "방금 갈게요" is wrong; "금방 갈게요" is right.	"방금"은 지난 일에만 씁니다. "방금 갈게요"는 틀리고 "금방 갈게요"가 맞습니다.
+13499	When Koreans say "금방", it is quite fast. If you said "금방 갈게요", hurry.	한국 사람의 "금방"은 꽤 빠릅니다. "금방 갈게요"라고 했으면 서두릅니다.
+13500	I just ate.	방금 밥을 먹었어요.
+13501	I just arrived.	방금 왔어요.
+13502	I just got a delivery text.	방금 택배 문자가 왔어요.
+13503	earlier, a while ago	아까
+13504	I called you earlier.	아까 전화했어요.
+13505	Who was that person earlier?	아까 그 사람이 누구예요?
+13506	The teaching assistant was looking for you earlier.	아까 조교님이 찾으셨어요.
+13507	teaching assistant (polite)	조교님
+13508	to look for (polite)	찾으시다
+13509	I'll be right there.	금방 갈게요.
+13510	It'll be done soon.	금방 끝나요.
+13511	Ramyeon cooks quickly.	라면은 금방 끓여요.
+13512	Class will start soon.	수업이 곧 시작됩니다.
+13513	to start, to begin	시작되다
+13514	I'll arrive soon.	곧 도착해요.
+13515	It will be lunchtime soon.	곧 점심시간이에요.
+13516	later (today)	이따가
+13517	See you later.	이따가 봐요.
+13518	Let's talk later during the break.	이따가 쉬는 시간에 이야기해요.
+13519	later, some other time	나중에
+13520	Let's talk about it later.	나중에 이야기해요.
+13521	Let's have a meal together sometime.	나중에 같이 밥 먹어요.
+13522	I want to save money and open a shop later.	돈을 모아서 나중에 가게를 하고 싶어요.
+13523	Sam, have you seen Professor Hwang Insu?	샘 씨, 황인수 교수님 못 봤어요?
+13524	can't, didn't	못
+13525	He just went to the department office. He'll be back soon.	방금 학과 사무실로 가셨어요. 곧 오실 거예요.
+13526	Really? Then I'll come back later.	그래요? 그럼 이따가 다시 올게요.
+13527	right away, soon	금방
+13528	Like "fast" and "early" in English, Korean has two different words. For fast movement use "빨리"; for an early time use "일찍".	영어 "fast"와 "early"처럼 한국어도 둘로 가립니다. 움직임이 빠르면 "빨리", 때가 이르면 "일찍"입니다.
+13529	For movement use "빨리·천천히", and for time use "일찍·늦게".	움직임은 "빨리·천천히", 때는 "일찍·늦게"입니다.
+13530	The same goes for "slowly" and "late". For slow movement use "천천히"; for a late time use "늦게".	영어 "slowly"와 "late"처럼 한국어도 둘로 가립니다. 움직임이 느리면 "천천히", 때가 늦으면 "늦게"입니다.
+13531	"빨리 일어나세요" means get up quickly right now, and "일찍 일어나세요" means get up at an early time.	"빨리 일어나세요"는 지금 얼른 일어나라는 뜻이고, "일찍 일어나세요"는 이른 시간에 일어나라는 뜻입니다.
+13532	In Korea you often hear "빨리빨리". But it's better to do assignments slowly and carefully: "천천히 정확하게 하겠습니다."	한국에서는 "빨리빨리"를 자주 듣습니다. 그러나 과제는 천천히 정확하게 하는 것이 좋습니다. "천천히 정확하게 하겠습니다."
+13533	fast, quickly (speed)	빨리
+13534	You speak too fast.	말이 너무 빨라요.
+13535	Someone is hurt. Please come quickly!	다친 사람이 있어요. 빨리 와 주세요!
+13536	Come to school early tomorrow.	내일은 일찍 학교에 오세요.
+13537	My classes finish early today.	오늘은 수업이 일찍 끝나요.
+13538	Go to bed early so you won't be tired tomorrow.	일찍 자야 내일 안 피곤해요.
+13539	It's okay to go slowly, so do it correctly.	천천히 해도 괜찮으니까 정확하게 하세요.
+13540	My part-time job finishes late today.	오늘 아르바이트가 늦게 끝나요.
+13541	If you come back late from the library, the dormitory cafeteria is closed.	도서관에서 늦게 오면 기숙사 식당이 닫아요.
+13542	restaurant, cafeteria	식당
+13543	It's already late.	벌써 시간이 늦었어요.
+13544	If you think you'll be late, email the professor.	늦을 것 같으면 교수님께 이메일을 보내세요.
+13545	to seem (-을 것 같다)	같다
+13546	Time really flies.	시간이 정말 빨라요.
+13547	Deliveries in Korea are really fast.	한국은 택배가 정말 빨라요.
+13548	We'll have a lot of customers tomorrow, so come in thirty minutes early.	내일은 손님이 많으니까 삼십 분 일찍 나와요.
+13549	a lot, many	많다
+13550	to come in (to work)	나오다
+13551	Okay, I'll be here by seven thirty.	네, 일곱 시 반까지 오겠습니다.
+13552	And put these milk boxes in the fridge quickly. We open soon.	그리고 이 우유 상자들 빨리 냉장고에 넣어요. 곧 문을 열어요.
+13553	I walk fast.	빨리 걸어요
+13554	I get up early.	일찍 일어나요
+13555	I speak slowly.	천천히 말해요
+13556	I go to bed late.	늦게 자요
+13557	Both mean "again" in English. "다시" means doing something over from the start, and "또" means the same thing happens one more time.	둘 다 영어 "again"입니다. "다시"는 처음부터 새로 하는 것이고, "또"는 같은 일이 한 번 더 일어나는 것입니다.
+13558	For doing over use "다시", for repeating "또", and for adding "더".	새로 하면 "다시", 거듭되면 "또", 보태면 "더"입니다.
+13559	When you didn't understand, say "다시 한번 말씀해 주세요". "또 말해 주세요" sounds unnatural.	못 알아들었을 때는 "다시 한번 말씀해 주세요"입니다. "또 말해 주세요"는 어색합니다.
+13560	"또" often comes up when someone is scolding: "또 늦었어요?", "또 틀렸네요."	"또"는 꾸짖는 말에 자주 나옵니다. "또 늦었어요?", "또 틀렸네요."
+13561	When you mean adding more, like "more" in English, use "더": "하나 더 주세요."	영어 "more"처럼 양을 보태는 뜻이면 "더"입니다. "하나 더 주세요."
+13562	again, over	다시
+13563	That's wrong. Do it again.	틀렸어요. 다시 하세요.
+13564	Please enter your password again.	비밀번호를 다시 입력해 주세요.
+13565	It's raining again.	또 비가 와요.
+13566	My laptop froze again.	또 노트북이 멈췄어요.
+13567	to stop, to freeze	멈추다
+13568	Can I have a little more rice, please?	밥 좀 더 주세요.
+13569	Please speak louder.	더 크게 말해 주세요.
+13570	One more glass of water, please.	물 한 잔 더 주세요.
+13571	one more time	한 번 더
+13572	Check it one more time.	한 번 더 확인하세요.
+13573	Try it one more time.	한 번 더 해 보세요.
+13574	Please check the account number one more time.	계좌 번호를 한 번 더 확인해 주세요.
+13575	Contact us by phone or text.	전화 또는 문자로 연락하세요.
+13576	Pay in cash or by card.	현금 또는 카드로 내세요.
+13577	Please show your passport or residence card.	여권 또는 외국인등록증을 보여 주세요.
+13578	The format of this report is wrong. Write it again.	이 보고서는 형식이 틀렸어요. 다시 써요.
+13579	report (paper)	보고서
+13580	format	형식
+13581	You can't get it wrong again. Check it one more time, too.	또 틀리면 안 돼요. 한 번 더 확인하고요.
+13582	Do it again (from the start).	다시 하세요
+13583	He came again.	또 왔어요
+13584	Give me more.	더 주세요
+13585	Do it one more time.	한 번 더 해요
+13586	Do it again	
+13587	All of them mean "all". "다" is the most common in speech, and it also means "completely, to the end".	
+13588	For "to the end" use "다", for all people or things "모두", and for counting a total "전부".	끝까지는 "다", 사람과 물건 전체는 "모두", 셈은 "전부"입니다.
+13589	"다 했어요?" is a question you often hear when doing group assignments. Answer "네, 다 했습니다", "거의 다 했습니다", or "아직 못 했습니다".	"다 했어요?"는 조별 과제를 할 때 자주 듣는 물음입니다. "네, 다 했습니다", "거의 다 했습니다", "아직 못 했습니다"로 대답합니다.
+13590	"모두" and "전부" can also be used like nouns: "모두가 알아요", "전부를 주세요". "다" is not used that way.	"모두"와 "전부"는 명사처럼도 씁니다. "모두가 알아요", "전부를 주세요". "다"는 그렇게 쓰지 않습니다.
+13591	all, completely	다
+13592	I ate all my food.	밥을 다 먹었어요.
+13593	It's all done.	다 됐어요.
+13594	I've prepared all the documents.	서류는 다 준비했어요.
+13595	Everyone, please gather here.	모두 모이세요.
+13596	How many people are there in total?	모두 몇 명이에요?
+13597	people (counter)	명
+13598	Everyone, gather near the emergency exit.	모두 비상구 쪽으로 모이세요.
+13599	all, in total	전부
+13600	That's 30,000 won in total.	전부 삼만 원입니다.
+13601	This is all there is.	이게 전부예요.
+13602	How much is all my shopping in total?	장 본 게 전부 얼마예요?
+13603	Everyone has gone home.	다들 집에 갔어요.
+13604	Is everyone doing well?	다들 잘 지내요?
+13605	Everyone went to have dinner.	다들 저녁 먹으러 갔어요.
+13606	We're almost there.	거의 다 왔어요.
+13607	The work is almost finished.	일이 거의 끝났어요.
+13608	The bus is almost here.	버스가 거의 다 왔어요.
+13609	(not) a single one	하나도
+13610	There isn't a single one.	하나도 없어요.
+13611	It doesn't hurt at all.	하나도 안 아파요.
+13612	I didn't understand anything in the class.	수업 내용을 하나도 못 알아들었어요.
+13613	class, lesson	수업
+13614	Is everyone here?	다들 모였어요?
+13615	Yes, everyone is here. There are eight people in total.	네, 모두 왔습니다. 전부 여덟 명입니다.
+13616	Is the group assignment all finished?	조별 과제는 다 끝났어요?
+13617	group assignment	조별 과제
+13618	Almost done. Only the presentation practice is left.	거의 다 했습니다. 발표 연습만 남았습니다.
+13619	not a single one	
+13620	all done	
+13621	almost done	
+13622	I've done it all.	다 했어요
+13623	Everyone came.	모두 왔어요
+13624	Where did everyone go?	다들 어디 갔어요?
+13625	I'm almost done.	거의 다 했어요
+13626	I've done it all	
+13627	Words that link one sentence to another. "그리고" adds something (and, and then), and "그래서" links a reason and a result (so, that's why).	문장과 문장을 잇는 말입니다. "그리고"는 보태는 말(and, and then)이고 "그래서"는 까닭과 결과를 잇는 말(so, that's wh
+13628	Use "그리고" to add something and "그래서" to say a result.	보탤 때는 "그리고", 결과를 말할 때는 "그래서"입니다.
+13629	When you join them into one sentence, "그리고" becomes "-고", and "그래서" becomes "-아서/어서": "비가 와서 안 가요."	한 문장으로 이으면 "그리고"는 "-고", "그래서"는 "-아서/어서"가 됩니다. "비가 와서 안 가요."
+13630	To join two words, use "하고" rather than "그리고": "빵하고 우유".	낱말과 낱말을 이을 때는 "그리고"보다 "하고"를 씁니다. "빵하고 우유".
+13631	I'm Sam. And this is Aisha.	저는 샘이에요. 그리고 이 사람은 아이샤예요.
+13632	I ate. And then I had coffee.	밥을 먹었어요. 그리고 커피를 마셨어요.
+13633	I bought rice at the supermarket. And I bought chili peppers too.	마트에서 쌀을 샀어요. 그리고 고추도 샀어요.
+13634	I was sick yesterday. So I couldn't go to school.	어제 아팠어요. 그래서 학교에 못 갔어요.
+13635	It rained. So I stayed home.	비가 왔어요. 그래서 집에 있었어요.
+13636	I missed the bus. So I took a taxi.	버스를 놓쳤어요. 그래서 택시를 탔어요.
+13637	after that, next	그다음에
+13638	Turn off the power. After that, clean it.	전원을 끄세요. 그다음에 청소하세요.
+13639	power (switch)	전원
+13640	Wash your hands. Then let's eat.	손을 씻으세요. 그다음에 밥을 먹어요.
+13641	First take a number ticket. Then wait.	먼저 번호표를 뽑으세요. 그다음에 기다리세요.
+13642	And then? What happened?	그래서요? 어떻게 됐어요?
+13643	And then? What did the professor say?	그래서요? 교수님이 뭐라고 하셨어요?
+13644	And then? Did you go to the hospital?	그래서요? 병원에 갔어요?
+13645	and after that	그러고 나서
+13646	I did my homework. After that, I went to bed.	숙제를 했어요. 그러고 나서 잤어요.
+13647	I took a shower. After that, I ate.	샤워했어요. 그러고 나서 밥을 먹었어요.
+13648	Work finished. After that, I took a shower.	일이 끝났어요. 그러고 나서 샤워했어요.
+13649	Sam, why did you leave early yesterday?	샘 씨, 어제 왜 일찍 갔어요?
+13650	I had a bad headache. So I went to the hospital.	머리가 많이 아팠습니다. 그래서 병원에 갔습니다.
+13651	Are you okay now?	지금은 괜찮아요?
+13652	Yes, I took medicine. And I slept well.	네, 약을 먹었습니다. 그리고 푹 잤습니다.
+13653	deeply, soundly	푹
+13654	also, besides	또
+13655	All of them mean "but". "그런데" is also used to change the topic (by the way).	
+13656	For a contrast use "하지만, 그렇지만", and to change the topic use "그런데".	반대는 "하지만, 그렇지만", 말머리를 돌릴 때는 "그런데"입니다.
+13657	When you join them into one sentence, they become "-지만" or "-는데": "비싸지만 맛있어요."	한 문장으로 이으면 "-지만"이나 "-는데"가 됩니다. "비싸지만 맛있어요."
+13658	Starting with "그런데" is a sign that you are bringing up something new: "그런데요, 교수님…"	"그런데"로 말을 시작하면 새 이야기를 꺼낸다는 신호입니다. "그런데요, 교수님…"
+13659	If you answer an older person or boss right away with "하지만", it can sound like you are arguing. Start softly with "네, 그런데요…".	윗사람의 말에 "하지만"으로 바로 받으면 대드는 것처럼 들릴 수 있습니다. "네, 그런데요…"로 부드럽게 시작합니다.
+13660	but, however	하지만
+13661	It's expensive. But it's delicious.	비싸요. 하지만 맛있어요.
+13662	Korean is difficult. But it's fun.	한국어는 어려워요. 하지만 재미있어요.
+13663	Korea is cold. But the snow is pretty.	한국은 추워요. 하지만 눈이 예뻐요.
+13664	It's hard. But it's fun.	힘들어요. 그렇지만 재미있어요.
+13665	There's a lot of work. But it's okay.	일이 많아요. 그렇지만 괜찮아요.
+13666	The pay at my part-time job is low. But the work is easy.	아르바이트비는 적어요. 그렇지만 일이 쉬워요.
+13667	pay for a part-time job	아르바이트비
+13668	little, few, low	적다
+13669	but; by the way	그런데
+13670	By the way, what time is it now?	그런데 지금 몇 시예요?
+13671	By the way, who is that person?	그런데 그 사람은 누구예요?
+13672	By the way, is next semester's timetable out?	그런데 다음 학기 시간표 나왔어요?
+13673	by the way (casual)	근데
+13674	By the way, where are you going?	근데 어디 가요?
+13675	By the way, did you eat?	근데 밥 먹었어?
+13676	By the way, are you off tomorrow?	근데 너 내일 쉬어?
+13677	still, even so	그래도
+13678	I'm tired. But I still have to go.	피곤해요. 그래도 가야 해요.
+13679	It's raining. But I'm still going.	비가 와요. 그래도 가요.
+13680	It's hard. Still, when I think of my family, I feel stronger.	힘들어요. 그래도 가족을 생각하면 힘이 나요.
+13681	The room is small. But it's clean.	방은 좁아요. 하지만 깨끗해요.
+13682	That's good. By the way, have you had dinner?	다행이네요. 그런데 저녁은 먹었어요?
+13683	relief, good luck	다행
+13684	Not yet. Shall we eat together?	아직이요. 같이 먹을까요?
+13685	but, however (written)	그러나
+13686	It means "then, in that case". "그럼" is short for "그러면", but it is also used as an answer meaning "of course".	
+13687	"그럼" means "then", and "그럼요" means "of course".	"그럼"은 then, "그럼요"는 of course입니다.
+13688	When saying goodbye, start with "그럼": "그럼, 안녕히 계세요", "그럼 들어가세요".	헤어질 때 "그럼"으로 말을 시작합니다. "그럼, 안녕히 계세요", "그럼 들어가세요".
+13689	"그럼요" is a happy "yes". With older people or bosses, "네, 물론입니다" is more polite.	"그럼요"는 흔쾌히 "네"라고 하는 대답입니다. 윗사람에게는 "네, 물론입니다"가 더 점잖습니다.
+13690	When you join it into one sentence, it becomes "-(으)면": "시간이 없으면 내일 하세요."	한 문장으로 이으면 "-(으)면"입니다. "시간이 없으면 내일 하세요."
+13691	Then what should we do?	그러면 어떻게 할까요?
+13692	Then let's meet tomorrow.	그러면 내일 만나요.
+13693	Then I'll come back tomorrow morning.	그러면 내일 아침에 다시 올게요.
+13694	Then see you tomorrow.	그럼 내일 봐요.
+13695	Well then, I'll be going now.	그럼 먼저 가 보겠습니다.
+13696	(먼저 가 보겠습니다 = I'll be leaving first)	보다
+13697	Then I'll contact you again next week.	그럼 다음 주에 다시 연락할게요.
+13698	Of course. I'll help you.	그럼요. 도와드릴게요.
+13699	Can I go with you? Of course.	같이 가도 돼요? 그럼요.
+13700	Of course. Ask me any time.	그럼요. 언제든지 물어보세요.
+13701	please do, go ahead	그러세요
+13702	Can I go first? Yes, go ahead.	먼저 가도 돼요? 네, 그러세요.
+13703	I see.	그렇군요
+13704	I see. I didn't know.	그렇군요. 몰랐어요.
+13705	Oh, so that's how they do it in Korea. I see.	아, 한국에서는 그렇게 하는군요. 그렇군요.
+13706	Boss, we've run out of milk today.	사장님, 오늘은 우유가 다 떨어졌습니다.
+13707	Really? Then let's clean up and finish early today.	그래요? 그럼 오늘은 청소하고 일찍 끝냅시다.
+13708	Should I come in at the usual time tomorrow?	내일은 평소처럼 나오면 됩니까?
+13709	usual, ordinary times	평소
+13710	like, as	-처럼
+13711	Of course. Come by eight.	그럼요. 여덟 시까지 와요.
+13712	if so, in that case (formal)	그렇다면
+13713	"가도 돼요?" "(   )." (Of course.)	
+13714	Then see you tomorrow	
+13715	"그러니까" gives the reason first and then the result (so), and "왜냐하면" gives the result first and then the reason (because).	"그러니까"는 까닭을 먼저 말하고 결과를 잇는 말(so)이고, "왜냐하면"은 결과를 먼저 말하고 까닭을 대는 말(because)입니다.
+13716	To give the result use "그러니까", and to give the reason use "왜냐하면".	결과를 이을 때는 "그러니까", 까닭을 댈 때는 "왜냐하면"입니다.
+13717	Before an order or a suggestion, use "그러니까", not "그래서".	시키는 말과 권하는 말 앞에는 "그래서"가 아니라 "그러니까"를 씁니다.
+13718	"때문에" is for bad results, and "덕분에" is for good results: "교수님 덕분에 잘 배웠습니다."	"때문에"는 나쁜 결과에, "덕분에"는 좋은 결과에 씁니다. "교수님 덕분에 잘 배웠습니다."
+13719	so, therefore	그러니까
+13720	We don't have time. So hurry up.	시간이 없어요. 그러니까 빨리 하세요.
+13721	It's raining. So take an umbrella.	비가 와요. 그러니까 우산을 가져가세요.
+13722	They say it will rain tomorrow. So bring an umbrella.	내일 비가 온대요. 그러니까 우산 챙기세요.
+13723	because	왜냐하면
+13724	I can't go today. Because I have my part-time job.	오늘은 못 가요. 왜냐하면 아르바이트가 있거든요.
+13725	I came to Korea. Because I wanted to earn money.	한국에 왔어요. 왜냐하면 돈을 벌고 싶었거든요.
+13726	to earn	벌다
+13727	I'm going home next month. Because my younger brother is getting married.	다음 달에 고향에 가요. 왜냐하면 동생이 결혼하거든요.
+13728	I was late because of the rain.	비 때문에 늦었어요.
+13729	I'm busy because of work.	일 때문에 바빠요.
+13730	The shuttle bus isn't coming because of the snow.	눈 때문에 통근 버스가 안 와요.
+13731	Thanks to you, it ended well.	덕분에 잘 끝났어요.
+13732	I passed the exam thanks to my professor.	교수님 덕분에 시험에 합격했어요.
+13733	Thanks to my friends in my department, I got used to life in Korea quickly.	같은 과 친구들 덕분에 한국 생활에 빨리 적응했어요.
+13734	the same department	같은 과
+13735	to adjust, to get used to	적응하다
+13736	Exactly. / I know, right?	그러니까요
+13737	Exactly. I think so too.	그러니까요. 저도 그렇게 생각해요.
+13738	It's so hot, isn't it? I know, right?	날씨가 너무 덥지요? 그러니까요.
+13739	I know. Prices have gone up so much these days.	그러니까요. 요즘 물가가 너무 올랐어요.
+13740	This blender's blade is sharp. So when you wash it, always turn off the power first.	이 믹서기는 날이 날카로워요. 그러니까 씻을 때 꼭 전원을 먼저 꺼요.
+13741	blender	믹서기
+13742	blade	날
+13743	sharp	날카롭다
+13744	Okay. But why do we turn off the power first?	네. 그런데 왜 전원을 먼저 끕니까?
+13745	Because it can move suddenly.	왜냐하면 갑자기 움직일 수 있거든요.
+13746	I understand. Thanks to you, I'm learning a lot.	알겠습니다. 사장님 덕분에 많이 배웁니다.
+13747	so (for facts)	그래서
+13748	because (formal)	-기 때문에
+13749	Question words for "what, which, what kind of". Some are used alone, and some come before a noun.	
+13750	Use "뭐" alone, "무슨" for type, "어떤" for what something is like, and "어느" for choosing.	혼자는 "뭐", 종류는 "무슨", 성질은 "어떤", 고를 때는 "어느"입니다.
+13751	The place of the question word is different from English. English puts it first ("What are you doing?"), but Korean puts it before the verb: "뭐 해요?"	물음말의 자리가 영어와 다릅니다. 영어는 "What are you doing?"처럼 물음말이 맨 앞에 오지만, 한국어는 "뭐 해요?"처럼 동사 
+13752	"뭐" is short for "무엇". Use "뭐" when speaking, and "무엇" in writing or formal speech.	"뭐"는 "무엇"의 준말입니다. 말할 때는 "뭐", 글이나 격식 있는 말에서는 "무엇"을 씁니다.
+13753	"무슨 일 있어요?" is a caring question: "Is something wrong?"	"무슨 일 있어요?"는 "Is something wrong?"라는 걱정의 말입니다.
+13754	What's on the lunch menu today?	오늘 점심 메뉴가 뭐예요?
+13755	What do you do (for work)?	무슨 일 하세요?
+13756	what kind of	어떤
+13757	What kind of food do you like?	어떤 음식을 좋아해요?
+13758	What color do you like?	어떤 색을 좋아해요?
+13759	What kind of work have you done?	어떤 일을 해 봤어요?
+13760	Which way do I go?	어느 쪽으로 가요?
+13761	Which one is better?	어느 것이 좋아요?
+13762	Which bank has cheap fees for sending money abroad?	어느 은행이 송금 수수료가 싸요?
+13763	Sorry, what?	뭐라고요?
+13764	Excuse me. What did you say?	죄송합니다. 뭐라고 하셨어요?
+13765	Sorry, what? Please say it again.	뭐라고요? 다시 말해 주세요.
+13766	What? I can't hear you because of the music.	뭐라고요? 음악 소리 때문에 안 들려요.
+13767	I'm from Greece.	그리스에서 왔습니다.
+13768	What are you studying in Korea?	한국에서 무슨 공부를 해요?
+13769	I study hotel management.	호텔경영을 공부합니다.
+13770	What work do you do?	무슨 일을 해요?
+13771	What kind of person is he?	어떤 사람이에요?
+13772	How to tell "how many, how much, how long" apart. For things you can count use "몇", for prices "얼마", and for time or degree "얼마나".	영어 "how many, how much, how long"의 구별입니다. 셀 수 있으면 "몇", 값은 "얼마", 시간이나 정도는 "얼마나"입니
+13773	For numbers use "몇", for prices "얼마", and for time and degree "얼마나".	수는 "몇", 값은 "얼마", 시간과 정도는 "얼마나"입니다.
+13774	"몇" must always be followed by a counter: 몇 개, 몇 명, 몇 시, 몇 살, 몇 번, 몇 층.	"몇" 뒤에는 꼭 세는 말이 옵니다. 몇 개, 몇 명, 몇 시, 몇 살, 몇 번, 몇 층.
+13775	Don't write "몇 일"; write "며칠": "몇 월 며칠이에요?"	"몇 일"이라고 쓰지 않고 "며칠"이라고 씁니다. "몇 월 며칠이에요?"
+13776	The sound of "몇" changes with the next word: 몇 명 [면 명], 몇 개 [멷 깨], 몇 월 [며 둴].	"몇"의 소리는 뒤의 말에 따라 달라집니다. 몇 명 [면 명], 몇 개 [멷 깨], 몇 월 [며 둴].
+13777	how many (things)	몇 개
+13778	How many apples did you buy?	사과를 몇 개 샀어요?
+13779	How many do we have to make today?	오늘 몇 개 만들어야 해요?
+13780	how many people	몇 명
+13781	How many people are coming from Myanmar this time?	이번에 미얀마에서 몇 명 와요?
+13782	What time does the shuttle bus come?	통근 버스가 몇 시에 와요?
+13783	How much is the hourly pay?	시급이 얼마예요?
+13784	How much is the dormitory fee per month?	기숙사비는 한 달에 얼마예요?
+13785	How long does it take from here?	여기에서 얼마나 걸려요?
+13786	How long have you been in Korea?	한국에 얼마나 있었어요?
+13787	How long does a visa extension take?	비자 연장은 얼마나 걸려요?
+13788	how many days	며칠
+13789	How many days are you off?	며칠 동안 쉬어요?
+13790	How many days were you in Korea?	한국에 며칠 있었어요?
+13791	How many days is the summer vacation?	여름 방학은 며칠 동안이에요?
+13792	It's 1,500 won. How many would you like?	천오백 원이에요. 몇 개 드릴까요?
+13793	Five, please. How long does it take from here to City Hall?	다섯 개 주세요. 여기에서 시청까지 얼마나 걸려요?
+13794	It takes about ten minutes on foot.	걸어서 십 분쯤 걸려요.
+13795	How many are there?	몇 개예요?
+13796	Questions about time, place and people: "when, where, who". Their form changes a little when a particle is added.	때, 곳, 사람을 묻는 말입니다. 영어 "when, where, who"입니다. 조사가 붙으면 모양이 조금 달라집니다.
+13797	For time use "언제", for place "어디", for people "누구", and "누구 + 가" is "누가".	때는 "언제", 곳은 "어디", 사람은 "누구"이고 "누구 + 가"는 "누가"입니다.
+13798	It is "누가", not "누구가": "누가 왔어요?"	"누구가"가 아니라 "누가"입니다. "누가 왔어요?"
+13799	Don't add "에" to "언제". "언제에 와요?" is wrong. You can add it to "어디": "어디에 가요?"	"언제"에는 "에"를 붙이지 않습니다. "언제에 와요?"는 틀립니다. "어디"에는 붙입니다. "어디에 가요?"
+13800	When does the semester start?	개강이 언제예요?
+13801	When does your employment contract end?	근로계약은 언제 끝나요?
+13802	Where is the nearest counseling center for foreigners?	가까운 외국인 상담 센터가 어디예요?
+13803	near, close	가깝다
+13804	that person (polite)	저분
+13805	Who are you looking for?	누구를 찾으세요?
+13806	Who is in charge of the dormitory?	기숙사 담당자가 누구예요?
+13807	who (subject)	누가
+13808	Who is the department representative?	누가 과대표예요?
+13809	department (class) representative	과대표
+13810	Who called?	누가 전화했어요?
+13811	Who is on duty today?	누가 오늘 당번이에요?
+13812	until when, by when	언제까지
+13813	By when do I have to do it?	언제까지 해야 해요?
+13814	Until when will you be in Korea?	언제까지 한국에 있어요?
+13815	By when do I have to hand in the documents?	서류를 언제까지 내야 해요?
+13816	Where did you like the most?	어디가 제일 좋았어요?
+13817	Where does it hurt? Here?	어디가 아프세요? 여기요?
+13818	Excuse me. Where is Professor Sim Yeongguk?	실례합니다. 심영국 교수님이 어디에 계세요?
+13819	to be (somewhere, polite)	계시다
+13820	He's in class now. Who are you?	지금 수업 중이세요. 누구세요?
+13821	I'm Sam from the Department of Hotel Management. When does the class end?	호텔경영학과 샘입니다. 수업이 언제 끝납니까?
+13822	It will end around three o'clock.	세 시쯤 끝날 거예요.
+13823	Where is it?	어디에 있어요?
+13824	Who did it?	누가 했어요?
+13825	Whose is it?	누구 거예요?
+13826	Questions about reasons, ways and feelings: "why, how, how is it".	
+13827	For reasons use "왜", for ways "어떻게", and for feelings "어때요".	까닭은 "왜", 방법은 "어떻게", 느낌은 "어때요"입니다.
+13828	"왜요?" can sound like a challenge, depending on your tone. With older people or bosses, "무슨 일이십니까?" or "이유를 여쭤봐도 될까요?" is better.	"왜요?"는 말투에 따라 따지는 것처럼 들립니다. 윗사람에게는 "무슨 일이십니까?", "이유를 여쭤봐도 될까요?"가 좋습니다.
+13829	"어떻게" asks how to do something, and "어때요" asks about feelings or opinions: "어떻게 가요?" (how to get there), "거기 어때요?" (Is it nice there?).	"어떻게"는 하는 방법을, "어때요"는 느낌이나 생각을 묻습니다. "어떻게 가요?"(how to get there), "거기 어때요?"(Is i
+13830	Why is my part-time pay so low this month?	이번 달 아르바이트비가 왜 적어요?
+13831	How do I sort the recycling?	분리수거는 어떻게 해요?
+13832	How about this one?	이건 어때요?
+13833	I lost my wallet. What should I do?	지갑을 잃어버렸어요. 어떻게 해요?
+13834	How does this washing machine work?	이 세탁기는 어떻게 해요?
+13835	I lost my residence card. What should I do?	외국인등록증을 잃어버렸어요. 어떻게 해요?
+13836	How is it? (polite)	어떠세요?
+13837	How are you feeling?	몸은 좀 어떠세요?
+13838	How about this color?	이 색은 어떠세요?
+13839	How is your injured hand?	다친 손은 좀 어떠세요?
+13840	I'd like to open a bank account. What should I do?	통장을 만들고 싶은데 어떻게 하면 돼요?
+13841	Just fill out this application form. How about this account?	이 신청서를 쓰시면 됩니다. 이 통장은 어떠세요?
+13842	Why isn't he coming?	왜 안 와요?
+13843	All of them are close to "work" in English. In speech use "일"; work you hand in for a class is "과제"; a job students do for money is "아르바이트"; and working fixed hours at a place is "근무".	모두 영어 "work"와 가깝습니다. 말할 때는 "일", 수업에서 내는 일은 "과제", 학생이 돈을 버는 일은 "아르바이트", 정해진 시간에 나
+13844	In speech use "일"; for work you hand in for a class "과제"; for a student's paid job "아르바이트"; and for working fixed hours "근무".	말로는 "일", 수업에서 내는 것은 "과제", 학생이 돈을 버는 일은 "아르바이트", 정해진 시간에 나가서 일하는 것은 "근무"입니다.
+13845	On signs, "근무 중" means "On duty", and "수업 중" means "Class in session".	안내판에서 "근무 중"은 "On duty", "수업 중"은 "Class in session"입니다.
+13846	"일" can also mean "matter, thing": "무슨 일이에요?" (What's the matter?), "일이 생겼어요" (Something came up).	"일"은 "matter, thing"의 뜻도 있습니다. "무슨 일이에요?"(What's the matter?), "일이 생겼어요"(Somethi
+13847	When you start a part-time job, be sure to check "근무 장소, 근무 시간, 시급" (workplace, working hours, hourly wage) in the employment contract.	아르바이트를 시작할 때 근로계약서에서 "근무 장소, 근무 시간, 시급"을 꼭 확인합니다.
+13848	I have a lot of work today.	오늘 일이 많아요.
+13849	What do you do for work?	무슨 일을 하세요?
+13850	When work is over, let's have dinner together.	일이 끝나면 같이 저녁 먹어요.
+13851	assignment, coursework	과제
+13852	I have too many assignments.	과제가 너무 많아요.
+13853	Hand in the assignment by Friday.	과제는 금요일까지 내세요.
+13854	I do assignments with a friend at the library.	도서관에서 친구와 같이 과제를 해요.
+13855	I only work part-time on weekends.	아르바이트는 주말에만 해요.
+13856	Because of my part-time job, I have no time for assignments.	아르바이트 때문에 과제할 시간이 없어요.
+13857	to do an assignment	과제하다
+13858	work, shift	근무
+13859	This week I'm on the weekend shift.	이번 주는 주말 근무예요.
+13860	The working hours are long.	근무 시간이 길어요.
+13861	Check next week's work schedule.	다음 주 근무표를 확인하세요.
+13862	job, occupation	직업
+13863	What is your job?	직업이 뭐예요?
+13864	What job do you want after you graduate?	졸업하고 어떤 직업을 갖고 싶어요?
+13865	to have, to get	갖다
+13866	I have homework today.	오늘 숙제가 있어요.
+13867	Did you finish your homework?	숙제를 다 했어요?
+13868	There is Korean homework every day.	한국어 숙제는 매일 있어요.
+13869	From next week, Sam is on the weekend shift.	다음 주부터 샘 씨는 주말 근무예요.
+13870	From 10 a.m. to 4 p.m. on Saturday. The work is the same.	토요일 오전 열 시부터 오후 네 시까지예요. 일은 같아요.
+13871	I understand. Then I'll do my assignments on weekdays.	알겠습니다. 그럼 과제는 평일에 하겠습니다.
+13872	to hand in an assignment	과제를 내다
+13873	weekend shift	주말 근무
+13874	to do homework	숙제를 하다
+13875	"무슨 일이에요?"의 "일"은? work / matter	
+13876	matter	일
+13877	Words for the money a student gets. Money from your parents is "용돈", money from the school is "장학금", money from a part-time job is "아르바이트비", and pay for one hour is "시급".	학생이 받는 돈을 가리키는 말입니다. 부모님께 받는 돈은 "용돈", 학교에서 받는 돈은 "장학금", 아르바이트를 하고 받는 돈은 "아르바이트비"
+13878	From parents it's "용돈", from the school "장학금", from a part-time job "아르바이트비", and per hour "시급".	부모님께 받으면 "용돈", 학교에서 받으면 "장학금", 아르바이트로 받으면 "아르바이트비", 한 시간에는 "시급"입니다.
+13879	Learn them with their partner verbs: "장학금을 받다" (to get a scholarship), "등록금을 내다" (to pay tuition), "용돈을 쓰다" (to spend pocket money).	"장학금을 받다", "등록금을 내다", "용돈을 쓰다"처럼 짝이 되는 말과 같이 외웁니다.
+13880	Not getting your part-time pay on time is called "임금 체불" (unpaid wages). You can ask the Ministry of Employment and Labor at 1350.	아르바이트비를 제때 못 받는 것을 "임금 체불"이라고 합니다. 고용노동부 1350에 물어볼 수 있습니다.
+13881	International students need permission before they start a part-time job. Ask the international student office at your school first.	유학생은 아르바이트를 시작하기 전에 허가를 받아야 합니다. 학교의 유학생 담당 사무실에 먼저 물어봅니다.
+13882	I got pocket money from my parents.	부모님께 용돈을 받았어요.
+13883	from (a person, polite)	-께
+13884	I've already spent all of this month's allowance.	이번 달 용돈을 벌써 다 썼어요.
+13885	to spend, to use	쓰다
+13886	My allowance isn't enough, so I work part-time.	용돈이 부족해서 아르바이트를 해요.
+13887	If your grades are good, you get a scholarship.	성적이 좋으면 장학금이 나와요.
+13888	to be paid, to come out	나오다
+13889	Scholarship applications are due by next week.	장학금 신청은 다음 주까지예요.
+13890	pay from a part-time job	아르바이트비
+13891	My part-time pay went into my bank account.	아르바이트비가 통장으로 들어왔어요.
+13892	I get my part-time pay on the 10th of every month.	아르바이트비는 매달 십 일에 받아요.
+13893	day (of the month)	일
+13894	If you don't get your part-time pay, ask the Ministry of Employment and Labor at 1350.	아르바이트비를 못 받으면 고용노동부 1350에 물어보세요.
+13895	Ministry of Employment and Labor	고용노동부
+13896	What is the hourly wage?	시급이 얼마예요?
+13897	The hourly wage is higher at night.	야간에는 시급이 더 높아요.
+13898	A part-time job's hourly wage must not be lower than the minimum wage.	아르바이트 시급이 최저 임금보다 적으면 안 돼요.
+13899	lowest, minimum	최저
+13900	wages	임금
+13901	You pay tuition every semester.	등록금은 학기마다 내요.
+13902	I got a scholarship, so my tuition was cut in half.	장학금을 받아서 등록금이 반으로 줄었어요.
+13903	living expenses	생활비
+13904	How much are your living expenses a month?	한 달 생활비가 얼마예요?
+13905	Living costs in Jeonju are lower than in Seoul.	전주는 서울보다 생활비가 싸요.
+13906	If you live in the dorm, you can save on living costs.	기숙사에 살면 생활비를 아낄 수 있어요.
+13907	to save, to spare	아끼다
+13908	Boss, I looked at this month's part-time pay and I have a question.	사장님, 이번 달 아르바이트비를 봤는데 질문이 있습니다.
+13909	The hourly pay is less than last month.	시급이 지난달보다 적습니다.
+13910	last month	지난달
+13911	I'll check. Let's look at your work records together.	확인해 볼게요. 근무 기록을 같이 봅시다.
+13912	record	기록
+13913	to pay tuition	
+13914	to get a scholarship	
+13915	"휴(休)" means rest. A fixed day off is "휴일", days off you ask for are "휴가", and a short rest while you study or work is "휴식".	"휴(休)"는 쉰다는 뜻입니다. 정해진 쉬는 날은 "휴일", 내가 신청해서 쉬는 날은 "휴가", 공부하다가 잠깐 쉬는 것은 "휴식"입니다.
+13916	Fixed days are "휴일", days you ask for are "휴가", and a short break is "휴식".	정해진 날은 "휴일", 신청하는 날은 "휴가", 잠깐은 "휴식"입니다.
+13917	People say "휴가를 내다, 휴가를 쓰다, 휴가를 받다": "내일 휴가를 내고 싶습니다."	"휴가를 내다, 휴가를 쓰다, 휴가를 받다"처럼 말합니다. "내일 휴가를 내고 싶습니다."
+13918	The red days on the calendar are "공휴일" (public holidays). For Seollal and Chuseok, you get three days off each.	달력의 빨간 날이 "공휴일"입니다. 설날과 추석은 사흘씩 쉽니다.
+13919	The "휴게" in "휴게실" (break room) and "휴게 시간" (break time) is the same "휴".	"휴게실"(break room), "휴게 시간"(break time)의 "휴게"도 같은 "휴"입니다.
+13920	day off	쉬는 날
+13921	When is your next day off?	다음 쉬는 날은 언제예요?
+13922	Let's go to the beach together on our day off.	쉬는 날에 같이 바다에 가요.
+13923	sea, beach	바다
+13924	This Friday is a public holiday.	이번 주 금요일은 공휴일이에요.
+13925	The library is open even on holidays.	휴일에도 도서관은 문을 열어요.
+13926	On holidays, the student cafeteria is closed.	휴일에는 학생 식당이 문을 닫아요.
+13927	leave, vacation	휴가
+13928	I'd like to ask for time off.	휴가를 신청하고 싶습니다.
+13929	I'm going to my hometown during my vacation.	휴가 때 고향에 가요.
+13930	Plane tickets are expensive during the vacation season.	휴가 기간에 비행기 표가 비싸요.
+13931	rest, break	휴식
+13932	We'll take a ten-minute break.	십 분 동안 휴식하겠습니다.
+13933	You need enough rest.	충분한 휴식이 필요해요.
+13934	On hot days, they give more break time.	더운 날에는 휴식 시간을 더 줘요.
+13935	When does vacation start?	방학이 언제부터예요?
+13936	I go to my hometown during vacation.	방학 때 고향에 가요.
+13937	Winter vacation is about two months.	겨울 방학은 두 달쯤이에요.
+13938	free period (no class)	공강
+13939	I have no classes this afternoon.	오늘은 오후가 공강이에요.
+13940	I rest at the library during my free period.	공강 시간에 도서관에서 쉬어요.
+13941	I have no classes on Friday, so I work part-time.	금요일은 공강이라서 아르바이트를 해요.
+13942	Take a short rest and then do it.	좀 쉬었다가 하세요.
+13943	I had a good rest on the weekend.	주말에 푹 쉬었어요.
+13944	If you have a headache, take a short rest and then continue.	머리가 아프면 잠깐 쉬었다가 하세요.
+13945	Boss, I'd like to take some time off next month.	사장님, 다음 달에 휴가를 쓰고 싶습니다.
+13946	For how many days?	며칠 동안이요?
+13947	Five days. It's vacation, so I'm planning to go home.	닷새입니다. 방학이라서 고향에 가려고 합니다.
+13948	five days	닷새
+13949	Okay. Then I'll ask someone else for that week.	알겠어요. 그럼 그 주는 다른 사람한테 부탁할게요.
+13950	to know (알겠어요 = okay, I see)	알다
+13951	day off (spoken)	쉬는 날
+13952	public holiday	공휴일
+13953	to take time off	휴가를 내다
+13954	break time	휴식 시간
+13955	summer vacation	여름 방학
+13956	free period	공강 시간
+13957	I'd like to ask for time off	
+13958	All are close to "customer, guest" in English. People who come to a shop or a home are "손님"; the polite word banks and big stores use is "고객"; and a customer who comes often is a "단골".	모두 영어 "customer, guest"와 가깝습니다. 가게와 집에 온 사람은 "손님", 은행이나 큰 가게에서 높여 부르는 말은 "고객", 자
+13959	Shops and homes have "손님", banks and big stores have "고객", and a customer who comes often is a "단골".	가게와 집은 "손님", 은행과 큰 가게는 "고객", 자주 오는 손님은 "단골"입니다.
+13960	When you call someone, say "손님" or "고객님". Don't say "손님님". "손님" already has "님" in it.	부를 때는 "손님", "고객님"이라고 합니다. "손님님"이라고 하지 않습니다. "손님"에 이미 "님"이 들어 있습니다.
+13961	If you work part-time at a cafe or restaurant, you often hear "손님" and "단골". When you take an order by phone, always write down the name and the menu items.	카페나 식당에서 아르바이트를 하면 "손님"과 "단골"을 자주 듣습니다. 전화로 주문을 받으면 이름과 메뉴를 꼭 적습니다.
+13962	guest, customer	손님
+13963	There are a lot of customers today.	오늘 손님이 많아요.
+13964	We have guests at home.	집에 손님이 오셨어요.
+13965	When guests come, greet them first.	손님이 오시면 먼저 인사하세요.
+13966	customer, client	고객
+13967	Call the customer service center.	고객 센터에 전화하세요.
+13968	How may I help you? (to a customer)	고객님, 무엇을 도와드릴까요?
+13969	dear customer (at banks, shops)	고객님
+13970	If you call the customer center, they will interpret for you.	고객 센터에 전화하면 통역을 해 줘요.
+13971	regular customer	단골
+13972	I'm a regular at this restaurant.	저는 이 식당 단골이에요.
+13973	Regular customers get a discount.	단골손님에게는 할인해 줘요.
+13974	The owner of my regular shop speaks a little English.	단골 가게 사장님이 영어를 조금 해요.
+13975	visitor	방문객
+13976	Visitors, please register on the first floor.	방문객은 일 층에서 등록하십시오.
+13977	There are a lot of visitors today.	오늘 방문객이 많아요.
+13978	Visitors, please write your name at the information desk.	방문객은 안내 데스크에서 이름을 쓰세요.
+13979	information desk	안내 데스크
+13980	A lot of orders came in at the cafe.	카페에 주문이 많이 들어왔어요.
+13981	I'd like to cancel my order.	주문을 취소하고 싶어요.
+13982	Orders have piled up, so we're busy this week.	주문이 밀려서 이번 주는 바빠요.
+13983	Boss, one of our regular customers is here.	사장님, 단골손님이 오셨어요.
+13984	Which one?	어느 분이에요?
+13985	It's the customer who comes every morning. He ordered an iced americano again today.	매일 아침에 오시는 손님이에요. 오늘도 아이스 아메리카노를 주문하셨어요.
+13986	Thanks. Give him a cookie on the house.	고마워요. 쿠키 하나 서비스로 드려요.
+13987	cookie	쿠키
+13988	something free, on the house	서비스
+13989	guest	
+13990	host, owner	
+13991	customer (formal)	고객
+13992	Words for places in school life: "school, university, campus, department".	
+13993	In general use "학교"; for school after high school, "대학교"; for the grounds and buildings, "캠퍼스"; and for your major, "학과".	넓게는 "학교", 고등학교 다음은 "대학교", 학교의 땅과 건물은 "캠퍼스", 전공은 "학과"입니다.
+13994	"학과" is often shortened to "과": "같은 과 친구" (a friend in the same department), "과대표" (department representative).	"학과"는 "과"라고 줄여서 말합니다. "같은 과 친구"(a friend in the same department), "과대표"(departme
+13995	"캠퍼스" means all the grounds and buildings of a school. Jeonju University's campus has buildings such as 지역혁신관, 스타센터 and 자유관.	"캠퍼스"는 학교의 모든 땅과 건물입니다. 전주대학교 캠퍼스에는 지역혁신관, 스타센터, 자유관 같은 건물이 있습니다.
+13996	Our school is in Jeonju.	우리 학교는 전주에 있어요.
+13997	Write down the school address in Korean.	학교 주소를 한국어로 써 두세요.
+13998	to keep (써 두다 = to write down and keep)	두다
+13999	I'm a student at Jeonju University.	저는 전주대학교 학생이에요.

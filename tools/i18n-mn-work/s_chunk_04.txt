@@ -1,0 +1,1000 @@
+4000	다음 달부터 배우려고 (plans to learn from next month). Not learning yet now.	다음을 읽고 내용이 같은 것을 고르십시오.
+4001	항상 7시에 나옵니다. Home is far, takes the bus, class starts at 9.	다음을 읽고 내용이 같은 것을 고르십시오.
+4002	My younger sibling bought shoes. I didn't buy anything.	다음을 읽고 내용이 같은 것을 고르십시오.
+4003	My friend likes spicy food a lot. I can't really eat spicy food.	다음을 읽고 내용이 같은 것을 고르십시오.
+4004	처음 (first time), comes this weekend, we will see Seoul together.	다음을 읽고 내용이 같은 것을 고르십시오.
+4005	토요일에 아르바이트를 합니다 (work); Sunday at home.	다음을 읽고 내용이 같은 것을 고르십시오.
+4006	서로 가르쳐 줍니다 (each other).	다음을 읽고 내용이 같은 것을 고르십시오.
+4007	열두 시까지 (later in exam time).	다음을 읽고 내용이 같은 것을 고르십시오.
+4008	Read and choose the main idea.	다음을 읽고 중심 생각을 고르십시오.
+4009	-고 싶습니다 in the last sentence: wants to rest.	다음을 읽고 중심 생각을 고르십시오.
+4010	-(으)려고 합니다: the writer's plan.	다음을 읽고 중심 생각을 고르십시오.
+4011	-기로 했습니다: decided to save money.	다음을 읽고 중심 생각을 고르십시오.
+4012	-아야겠습니다: I should say sorry to my friend.	다음을 읽고 중심 생각을 고르십시오.
+4013	-(으)면 좋겠습니다: wants other people to try hiking.	다음을 읽고 중심 생각을 고르십시오.
+4014	-(으)려고 합니다: plans to go to class every evening.	다음을 읽고 중심 생각을 고르십시오.
+4015	-고 싶습니다 at the end: wants to speak well.	다음을 읽고 중심 생각을 고르십시오.
+4016	다음 달부터 수영을 배울 겁니다: wants to start exercising.	다음을 읽고 중심 생각을 고르십시오.
+4017	고향 음식이 먹고 싶습니다 → misses home food.	다음을 읽고 중심 생각을 고르십시오.
+4018	-면 좋겠습니다 → a wish.	다음을 읽고 중심 생각을 고르십시오.
+4019	Read and answer the questions.	다음을 읽고 물음에 답하십시오.
+4020	Adding one more rule → 그리고.	
+4021	Sort the trash by type (종류별로).	
+4022	Studying together → result: got better → 그래서.	
+4023	I teach English and my friend teaches Korean: we teach each other. Twice a week, since last month.	
+4024	If you do this → you will become close easily: 그러면.	
+4025	Culture when moving house (이사).	
+4026	After the blank comes an example → 예를 들면.	
+4027	You can exercise in your daily life.	
+4028	Many people → result: you must reserve → 그래서.	
+4029	It was easy … but (그런데) now there is a problem.	
+4030	Good and cheap → so popular: 그래서.	
+4031	Reason → custom: 그래서.	
+4032	Can cook … but not after 11 → 하지만.	
+4033	Food → 먹었습니다; then 맛있었습니다.	
+4034	No staff → you pay by machine: 계산합니다.	
+4035	Hard at first, but now better → 그렇지만.	
+4036	Many attractions → so crowded: 그래서.	
+4037	Thanks to the helper → adapted quickly: 빨리.	
+4038	To get on well with neighbours → 잘 지내다.	
+4039	Choose the correct order.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4040	(나) no linking word → (다) 그런데 → (가) 그래서 → (라) 그 재료로.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4041	Wake up → 먼저 eat breakfast → 그 후에 go to university → after class, go to the library.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4042	(나) go to Hanok Village → (라) 먼저 a restaurant → (가) 그곳에서 eat → (다) 마지막으로.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4043	Likes dramas (다) → 그래서 studies (가) → hard at first (라) → now can watch them (나).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4044	Going to start university (나) → 그래서 looks for a house nearby (라) → 그런데 it is expensive (가) → 결국 got a room a little far away (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4045	Introduction (나) → 먼저 (라) → 그다음에 (가) → 마지막으로 (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4046	(가) the trip → (다) 그런데 problem → (나) 그래서 → (라) 지금은.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4047	(나) the plan → (가) 그래서 → (라) 그런데 → (다) result.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4048	(다) topic → (가) 그래서 → (나) 처음에는 → (라) 지금은.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4049	(나) moved in → (라) 그런데 → (가) 그래서 → (다) 이제.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4050	(라) the start → (가) 그런데 → (다) 그래서 → (나) 다음부터는.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4051	Illness → 그래서 → medicine → 지금은.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4052	늦잠 → 그래서 → 그런데 → then.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4053	Wish → 그래서 → first class → 다음에는.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4054	Time order of the trip.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4055	News → plan → 그래서 → wish.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4056	Lost → 그래서 → 다행히 → today.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4057	Habit → 처음에는 → 하지만 → 지금은.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4058	Topic → members → 처음에는 → 그렇지만.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4059	Bought → 그런데 → 그래서 → 이제는.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4060	Occasion → 그래서 → bought → today.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4061	Topic → 특히 → benefit → wish.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4062	Time order of the day.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4063	Before → why → 그런데 → 그 후로.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4064	Festival → what was there → I ate → 밤에는.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4065	Exam → 그래서 → 특히 → goal.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4066	Invited → took fruit → food → 다음에는.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4067	Problem → 그래서 → decision → plan.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4068	New shop → sale → 그래서 → me too.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4069	Journey in time order.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4070	Worried → at that time a student came to help (그때) → he showed the way. It goes in ㉡.	
+4071	Korean people showed the way kindly.	
+4072	'Fast fast' culture → 예를 들면 fast shops and deliveries → details. It goes in ㉠.	
+4073	Foreigners are surprised (놀랍니다).	
+4074	At first wrote in English → 하지만 changed → now writes in Korean. It goes in ㉡.	
+4075	덕분에 writing got better.	
+4076	No textbook → [보기] so I borrowed one → 그래서 지금은 …	
+4077	Ordered too much → [보기] we couldn't eat it all → 그래서 포장했습니다.	
+4078	Forms were hard → [보기] asked for help → the clerk explained.	
+4079	Broken air conditioner → [보기] too hot → 그래서 the library.	
+4080	Name the place → [보기] explains what it is → what I do there.	
+4081	Rain → [보기] got wet → 그래서 went into a café.	
+4082	Record and listen → [보기] and compare → at first funny.	
+4083	Inconvenient before → [보기] why → 요즘은 the app.	
+4084	A match next month → [보기] 그래서 practising more.	
+4085	Name MT → [보기] what it stands for → what it is.	
+4086	Bought → [보기] didn't try them on → 그런데 too small at home.	
+4087	Foreign residents come → [보기] me too → weekend events.	
+4088	-아도 될까요? → asks if the work can be handed in late: a request.	
+4089	To thank (고마웠어요) and invite her to dinner.	
+4090	제가 한국 음식을 만들게요 (Minha will cook).	
+4091	To inform (알리다) that there is no class.	
+4092	공사 때문에 쉽니다. Class starts again on Friday.	
+4093	Place moved to 학생회관 2층; the time is the same.	
+4094	지갑을 찾습니다: looking for a lost wallet.	
+4095	학생증과 외국인 등록증이 들어 있습니다. Lost in the 학생 식당.	
+4096	못 갈 것 같아요 + 금요일은 어때요? → change the plan.	
+4097	찾아가도 될까요? → asks for a meeting.	
+4098	어디가 좋아요? → asking opinions.	
+4099	죄송합니다 → apology.	
+4100	There are restaurants and places to sleep → you can stay long: 머무를 수 있습니다.	
+4101	After that, the senior gave the writer a soft drink at meetings → the senior understood.	
+4102	솔직하게 말씀드렸습니다 (I spoke honestly).	
+4103	혼밥 = eating alone.	
+4104	You can learn (배울 수 있습니다) about hanok and food.	
+4105	Whenever I have time (-ㄹ 때마다) I water the plants.	
+4106	Living there you get used to it: 익숙해집니다.	
+4107	Thinking calmly → 마음이 편해졌습니다.	
+4108	Many services → an essential place: 없으면 안 되는.	
+4109	Language exchange → you also make friends.	
+4110	Self-service → 직접 (yourself).	
+4111	With the app it was easy.	
+4112	Speech level depends on age → to decide how to speak.	
+4113	A relaxed, cheap place → for chatting with friends.	
+4114	Discount → 값을 깎아 주다.	
+4115	Hands cold but heart (마음은) happy.	
+4116	Listen and choose the picture.	다음을 듣고 알맞은 그림을 고르십시오.
+4117	The man (staff) suggests trying it on; the woman (customer) asks for the fitting room.	다음을 듣고 알맞은 그림을 고르십시오.
+4118	Listen and choose the graph.	다음을 듣고 알맞은 그래프를 고르십시오.
+4119	Language (언어) is 1st, food is 2nd (그 뒤를 이었습니다), weather is the lowest.	다음을 듣고 알맞은 그래프를 고르십시오.
+4120	10만 → 20만 = 두 배 (2 times), going up (늘고 있습니다).	다음을 듣고 알맞은 그래프를 고르십시오.
+4121	같이 들어 줄래요? (can you help me carry it together?) → two people carry it.	다음을 듣고 알맞은 그림을 고르십시오.
+4122	휴식 (rest) is almost half (절반 가까이) → 48%, followed by exercise and study.	다음을 듣고 알맞은 그래프를 고르십시오.
+4123	택배 왔습니다 + 사인해 주세요 → the woman delivers, the man signs.	다음을 듣고 알맞은 그림을 고르십시오.
+4124	신어 봐도 돼요? → the woman tries on sneakers (운동화).	다음을 듣고 알맞은 그림을 고르십시오.
+4125	매년 꾸준히 늘었습니다 → the line goes up every year.	다음을 듣고 알맞은 그림을 고르십시오.
+4126	건물 뒤에 자전거 보관소 → a bike rack behind the building.	다음을 듣고 알맞은 그림을 고르십시오.
+4127	주문하신 커피 나왔습니다 → she hands him the coffee.	다음을 듣고 알맞은 그림을 고르십시오.
+4128	책상 밑에 → under the desk.	다음을 듣고 알맞은 그림을 고르십시오.
+4129	찍어 드릴까요? → she takes his photo.	다음을 듣고 알맞은 그림을 고르십시오.
+4130	발목이 아파요 → the doctor checks her ankle.	다음을 듣고 알맞은 그림을 고르십시오.
+4131	반납하다 → returning books at the library desk.	다음을 듣고 알맞은 그림을 고르십시오.
+4132	열어도 될까요? → he opens it.	다음을 듣고 알맞은 그림을 고르십시오.
+4133	같이 옮겨 → together.	다음을 듣고 알맞은 그림을 고르십시오.
+4134	현금으로 → cash.	다음을 듣고 알맞은 그림을 고르십시오.
+4135	우산을 사다 → buying one in a shop.	다음을 듣고 알맞은 그림을 고르십시오.
+4136	앉으세요 → he sits down by her.	다음을 듣고 알맞은 그림을 고르십시오.
+4137	The man explains the problem to her.	다음을 듣고 알맞은 그림을 고르십시오.
+4138	Listen and choose the right graph.	다음을 듣고 알맞은 그래프를 고르십시오.
+4139	카페 → 편의점 → 학원 order.	다음을 듣고 알맞은 그래프를 고르십시오.
+4140	매년 늘어 → a steady rise.	다음을 듣고 알맞은 그래프를 고르십시오.
+4141	10대 longest, 60대 shortest.	다음을 듣고 알맞은 그래프를 고르십시오.
+4142	봄 most, 겨울 least.	다음을 듣고 알맞은 그래프를 고르십시오.
+4143	맛 first, 가격 second.	다음을 듣고 알맞은 그래프를 고르십시오.
+4144	계속 줄었습니다 → a steady fall.	다음을 듣고 알맞은 그래프를 고르십시오.
+4145	Choose what is said next.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4146	The police called (they found the bag) → 다행이네요.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4147	She has looked unwell since morning → it seems she is sick: 아픈가 봐요.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4148	It is going to rain → put it off to next week.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4149	There probably won't be seats (없을걸요) → book now.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4150	벌써 sent it → praise for being fast.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4151	She prepared a lot → but she is still worried: 그래도 걱정이 돼요.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4152	Not started yet → advice to start now.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4153	Lost a library book → tell the library first.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4154	Nervous before an interview → encouragement.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4155	No washing machine → go to a laundromat (빨래방).	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4156	Cold weather → dress warmly.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4157	Good news → congratulate (축하해요).	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4158	No time → offer help.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4159	It already ended → surprise.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4160	Broken again → contact the office.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4161	Liked it → glad.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4162	Lost in a taxi → ask if they called.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4163	Lots of boxes → offer help.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4164	Can't sleep → advice.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4165	Good news → congratulations.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4166	Too fast → suggest recording.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4167	Late → suggest a taxi.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4168	A friend leaving → sympathy.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4169	Nervous → encourage.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4170	Risky habit → advice.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4171	Too many → drop one in the change period.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4172	New experience → ask how it went.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4173	Forgot ID → go again.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4174	Late delivery → ask the seller.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4175	A plan → support.	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4176	What will the woman do next?	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4177	일단 마트에 다녀올게요. The food is already made; the man will set the table.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4178	먼저 교수님께 확인할게요: the thing she does right away. The order will be done later.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4179	지금 해 볼게요 = she will call the store now.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4180	The documents are already given (이미), the email will be sent later. Now she checks the attached file.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4181	그럼 가지고 올게요 → she goes to get paper.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4182	충전부터 해 보세요 → she charges it.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4183	금방 쓸게요 → fill in the form.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4184	First tape the box.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4185	물 드릴까요? → she gives water. (여자의 행동)	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4186	She will cross to the other side.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4187	맞춤법만 확인하고 → first check spelling.	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4188	유통 기한이 지났어요 (it is past the expiry date). An exchange, not a refund.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4189	한 시간 만에 꺼졌고. No one was hurt; they are looking for the cause.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4190	5 students → more than 100. She has taught for 10 years.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4191	Adults +150원, children no change, from tomorrow.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4192	The place changes; the time stays the same (그대로).	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4193	백 원 오릅니다, from today. Students 1,000 won; a card is 50 won cheaper.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4194	학생증만 있으면 하루 동안. Late → no loans for a week.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4195	설치는 무료 (free). Delivery is in the afternoon.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4196	이번 주까지 계좌로. 20,000 won a semester.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4197	매주 목요일; over 30 people; only the ingredients cost money.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4198	한 달에 만 원 → cheap.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4199	10시~2시 = 4 hours.	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4200	After -긴 하지만: 그냥 쓰는 편이 나아요.	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4201	-지 않을까요? = an opinion: a light walk is better.	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4202	시간도 돈: a shorter travel time is also important.	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4203	학업이 우선이에요 (study comes first).	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4204	-는 게 좋아요 → the main idea.	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4205	30분은 너무 짧아요 → it was 30 minutes before.	
+4206	일주일에 이틀 (2 days a week).	
+4207	수강 신청을 너무 많이 해서 힘들어요. It is still the add/drop period.	
+4208	작년처럼 음식을 팔면 … → they sold food last year.	
+4209	근로 장학생 → time and grades.	
+4210	예약 + 연장 → fair use.	
+4211	사장님, 식당 → restaurant owner.	
+4212	꼭 함께해 주시기 바랍니다 → persuading people to join.	
+4213	Suggests a way: set times together and then give praise.	
+4214	관람객들에게 전시를 설명하는 일 = a museum guide (해설사).	
+4215	사장님 + 빵을 직접 만들어요 → the bakery owner.	
+4216	남은 빵은 근처 복지관에 보내요. She bakes the same day at 4 a.m.	
+4217	가게를 시작 → owner.	
+4218	저와 미술 대학 학생들이 함께 그렸어요 → an artist leading them.	
+4219	걱정되는 점 → concerned (우려하다).	
+4220	문제도 있습니다 (a problem) + 같이 써야 (a fix).	
+4221	도움이 될 겁니다. 하지만 … → careful (신중한).	
+4222	저는 찬성합니다. 다만 … (a condition).	
+4223	찬성하기 어렵습니다 → keep it.	
+4224	오지 않는 학생이 늘 것 → predicted problems.	
+4225	해외 사례 + 시범적으로 → cautious support.	
+4226	무조건 막는 것은 답이 아니라 → an alternative.	
+4227	더 바람직하다 → criticises current spending.	
+4228	걱정됩니다 + 차라리 → concern + alternative.	
+4229	그렇지는 않습니다 → corrects a misunderstanding.	
+4230	이해는 됩니다. 하지만 → partly understands, disagrees.	
+4231	맞습니다 + 리필 가게 → agrees, proposes.	
+4232	장점 + 그렇지만 + 나누어 → a compromise.	
+4233	The role of bees and their falling numbers.	
+4234	How 온돌 works and its effect on apartments.	
+4235	Less sleep → worse memory. 100 university students.	
+4236	연구 결과가 나왔습니다 → introducing research results.	
+4237	작년보다 삼십 퍼센트 증가. Evenings sell most; more healthy menus planned.	
+4238	잠을 자는 동안 정리 → sleep and memory.	
+4239	배우기 쉬워서 널리 퍼졌고. Some scholars were against it.	
+4240	History → its meaning today.	
+4241	공정 무역 (fair trade): reasons and goals.	
+4242	Problem (farmers earn little) → solution (공정 무역).	
+4243	4분 → a concrete number for emphasis.	
+4244	한때 → 2005년 → 오늘날 → process and result.	
+4245	보통 … 하지만 + 예 → refutes a common belief.	
+4246	소개 + 다만 → a caution.	
+4247	Choose the best words for ㉠.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4248	방이 커서 → 너무 넓습니다. Example for ㉡: 연락해 주시기 바랍니다.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4249	Choose the best words for ㉡.	㉡에 들어갈 가장 알맞은 말을 고르십시오.
+4250	A phone number comes after it → asking people to contact: 연락해 주시기 바랍니다.	㉡에 들어갈 가장 알맞은 말을 고르십시오.
+4251	Wants to visit (to ask about the job) → 찾아가도 되겠습니까? ㉡: 알려 주시겠습니까?	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4252	Asking the teacher to tell the time → 알려 주시겠습니까? (polite).	㉡에 들어갈 가장 알맞은 말을 고르십시오.
+4253	Whoever lost a wallet → asked to come and get it: 사무실로 오시기 바랍니다.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4254	Laughing → good mood, so when you feel bad, laugh on purpose.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4255	Having energy → you can focus well. After 반면에 comes the opposite.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4256	After 그러나: mistakes help you get better → 따라서 try speaking.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4257	Plants listen to music → grow well → farms play music for them.	㉠에 들어갈 가장 알맞은 말을 고르십시오.
+4258	Change it into the written style for question 52.	다음 문장을 52번 답안에 맞게 바꾼 것을 고르십시오.
+4259	Question 52 uses -(ㄴ/는)다: 줄어든다.	다음 문장을 52번 답안에 맞게 바꾼 것을 고르십시오.
+4260	Which sentence describes the first graph correctly?	첫 번째 그래프를 바르게 설명한 문장을 고르십시오.
+4261	Which sentence describes the second graph correctly?	두 번째 그래프를 바르게 설명한 문장을 고르십시오.
+4262	20% → 35%: up 15%p.	두 번째 그래프를 바르게 설명한 문장을 고르십시오.
+4263	Which sentence is NOT right for question 53?	53번 답안에 쓰기에 알맞지 않은 문장을 고르십시오.
+4264	Personal opinion + -아요: not right.	53번 답안에 쓰기에 알맞지 않은 문장을 고르십시오.
+4265	What is the order of a question 53 text?	53번 글의 순서로 알맞은 것을 고르십시오.
+4266	The 4-step structure.	53번 글의 순서로 알맞은 것을 고르십시오.
+4267	How do you write 100 → 200?	'100명에서 200명이 되었다'를 바르게 쓴 것은?
+4268	100 → 200 = 2 times.	'100명에서 200명이 되었다'를 바르게 쓴 것은?
+4269	How do you describe 60%?	'60%'를 설명하는 말로 알맞은 것은?
+4270	1st is the bus, 2nd is the subway.	1위는 '버스', 2위는 '지하철'입니다. 알맞은 문장은?
+4271	Change it into a written expression.	'앞으로 더 늘 것이다'를 53번 표현으로 바꾼 것은?
+4272	How do you write the cause?	'원인'을 쓰는 문장으로 알맞은 것은?
+4273	How do you write 'reached 400,000 people'?	'40만 명까지 되었다'를 바르게 쓴 것은?
+4274	~에 이르렀다 = reached.	'40만 명까지 되었다'를 바르게 쓴 것은?
+4275	How do you write 20,000 → 10,000?	'2만 명에서 1만 명이 되었다'를 바르게 쓴 것은?
+4276	Went down by half (절반).	'2만 명에서 1만 명이 되었다'를 바르게 쓴 것은?
+4277	The first sentence of question 53?	53번 첫 문장으로 가장 알맞은 것은?
+4278	~을/를 대상으로 조사한 결과 = a good start.	53번 첫 문장으로 가장 알맞은 것은?
+4279	What do you write in the introduction?	54번 서론에 들어갈 내용으로 알맞은 것은?
+4280	서론 = introduce the topic, raise the issue.	54번 서론에 들어갈 내용으로 알맞은 것은?
+4281	There are 3 questions. How should you write?	제시된 질문이 3개입니다. 어떻게 써야 합니까?
+4282	If you miss any question, you lose many content points.	제시된 질문이 3개입니다. 어떻게 써야 합니까?
+4283	Which expression fits the conclusion?	결론에 쓰기 좋은 표현을 고르십시오.
+4284	따라서 ~해야 할 것이다 = concluding and suggesting.	결론에 쓰기 좋은 표현을 고르십시오.
+4285	How many characters do you write for question 54?	54번은 몇 자로 씁니까?
+4286	Which expression starts the body?	본론을 시작하는 표현으로 알맞은 것은?
+4287	먼저 ~ 이유는 → starts answering the first question.	본론을 시작하는 표현으로 알맞은 것은?
+4288	Change it into the written style.	'스마트폰은 좋은 점이 있어요'를 54번 문장으로 바꾼 것은?
+4289	-다 + written expression: 긍정적인 영향을 미친다.	'스마트폰은 좋은 점이 있어요'를 54번 문장으로 바꾼 것은?
+4290	Choose the linking word.	빈칸에 알맞은 연결어를 고르십시오.
+4291	Good point → bad point: 반면에.	빈칸에 알맞은 연결어를 고르십시오.
+4292	Adding another good point: 그뿐만 아니라.	빈칸에 알맞은 연결어를 고르십시오.
+4293	Choose the right word.	'독서는 생각하는 힘을 키우는 데 ( ).'
+4294	-는 데 도움이 된다 (-다 style).	'독서는 생각하는 힘을 키우는 데 ( ).'
+4295	How do you start the conclusion?	결론의 첫 표현으로 알맞은 것은?
+4296	이처럼 = like this: sums up what you wrote.	결론의 첫 표현으로 알맞은 것은?
+4297	Verb with a final consonant + 는다: 읽는다.	'사람들이 책을 읽어요'를 문어체로 바꾼 것은?
+4298	No final consonant + ㄴ다: 오른다.	'물가가 많이 올라요'를 문어체로 바꾼 것은?
+4299	Which word is NOT right in written text?	글에 쓰기에 알맞지 않은 말은?
+4300	진짜 = spoken language. Use 매우 or 상당히 instead.	글에 쓰기에 알맞지 않은 말은?
+4301	How do you start a new paragraph on manuscript paper?	원고지에서 새 문단을 시작할 때 어떻게 합니까?
+4302	첫 칸을 비운다: leave the first box empty.	원고지에서 새 문단을 시작할 때 어떻게 합니까?
+4303	Reason + advice → -(으)니까.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4304	A bad cause, not on purpose → -는 바람에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4305	Busy studying, so couldn't go → -느라고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4306	On the way, met a friend → -다가.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4307	So that people can hear → -도록.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4308	Instead of eating rice → -는 대신에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4309	Reason → 싶어서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4310	Traffic jam (not on purpose) → -는 바람에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4311	A plan decided in advance → -기로 했다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4312	Almost happened but didn't → -(으)ㄹ 뻔했다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4313	Purpose (so that … not) → -지 않도록.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4314	As soon as → -자마자.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4315	Decision for oneself → -아야겠다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4316	Good result thanks to someone → 덕분에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4317	After doing → -고 나서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4318	Famous for → -기로 유명하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4319	No matter how → 아무리 -아도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4320	Without earning → -지 않고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4321	Became able to → -게 되면서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4322	Seems that (guess) → -(으)ㄴ지.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4323	Unexpected bad result → -는 바람에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4324	Reason for a suggestion → -(으)니까.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4325	Reason → -아서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4326	Must → 반드시.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4327	Despite → -(으)ㄴ데도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4328	The closer … the more → -(으)ㄹ수록.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4329	Don't … → -지 말고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4330	Unexpected cause → -는 바람에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4331	Feels like I've seen → -(으)ㄴ 것 같다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4332	Choose the one with a meaning similar to the underlined part.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4333	-기 마련이다 ≈ naturally, it is normal.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4334	-는 김에 ≈ taking the chance.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4335	-(으)ㄹ 뻔했다 = almost… but didn't.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4336	-(으)ㄴ 셈이다 ≈ it is the same as.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4337	-기는커녕 ≈ -기는 고사하고 (far from …).	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4338	-(으)ㄹ 수밖에 없다 ≈ it is natural (당연하다).	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4339	-게 되다 = came to (a change) ≈ 할 수 있게 되었다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4340	A 겸 B 겸 = for both A and B ≈ -기도 하고.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4341	Far from (being sad) → -기는커녕 ≈ -기는 고사하고.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4342	As much as → 만큼 ≈ 정도로.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4343	As soon as → -자마자 ≈ -는 대로.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4344	I'll do it (intention) → -(으)ㄹ 테니까 ≈ -(으)ㄹ 거니까.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4345	Bad cause → -는 바람에 ≈ -는 탓에.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4346	As if → -(으)ㄴ 듯이 ≈ -(으)ㄴ 것처럼.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4347	Contrast → -지만 ≈ -는데.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4348	While I'm at it → -는 김에 ≈ the chance.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4349	Naturally → -기 마련이다 ≈ 당연하다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4350	Had no choice → -(으)ㄹ 수밖에 없다 ≈ -아야만 했다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4351	Cause → -는 바람에 ≈ -아서.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4352	Since coming → -(으)ㄴ 지 ≈ -(으)ㄴ 후로.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4353	After → -고 나서 ≈ -(으)ㄴ 후에.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4354	Instead of answering → -지 않고.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4355	Could not help being surprised → -(으)ㄹ 수밖에 없었다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4356	Even if → -더라도 ≈ -아도.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4357	Purpose → -(으)려고 ≈ -기 위해서.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4358	Worth doing → -(으)ㄹ 만하다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4359	Pretends → -(으)ㄴ 척하다.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4360	What is this text about?	다음은 무엇에 대한 글인지 고르십시오.
+4361	충전 (charging), 노트북.	다음은 무엇에 대한 글인지 고르십시오.
+4362	Unplug, protect the earth → saving energy.	다음은 무엇에 대한 글인지 고르십시오.
+4363	Not allowed, please turn off → warnings.	다음은 무엇에 대한 글인지 고르십시오.
+4364	바꿔 드립니다 = we will exchange it → 교환.	다음은 무엇에 대한 글인지 고르십시오.
+4365	수영장 (swimming pool).	다음은 무엇에 대한 글인지 고르십시오.
+4366	Download the app, scan the QR code → how to use.	다음은 무엇에 대한 글인지 고르십시오.
+4367	헌혈 = donating blood: a campaign.	다음은 무엇에 대한 글인지 고르십시오.
+4368	Opening hours → 이용 시간.	다음은 무엇에 대한 글인지 고르십시오.
+4369	환승 (transfer), 버스·지하철 → a transport card.	다음은 무엇에 대한 글인지 고르십시오.
+4370	사진, 예약 → a photo studio.	다음은 무엇에 대한 글인지 고르십시오.
+4371	Helping hands at a children's centre → volunteering.	다음은 무엇에 대한 글인지 고르십시오.
+4372	Books back in place, talk outside, be quiet → library manners.	다음은 무엇에 대한 글인지 고르십시오.
+4373	버스·지하철 + 충전 → transport card.	다음은 무엇에 대한 글인지 고르십시오.
+4374	Delivered fresh to the door by morning.	다음은 무엇에 대한 글인지 고르십시오.
+4375	Used batteries → separate collection.	다음은 무엇에 대한 글인지 고르십시오.
+4376	원두 → coffee.	다음은 무엇에 대한 글인지 고르십시오.
+4377	Open hours + 책 → library (reading place).	다음은 무엇에 대한 글인지 고르십시오.
+4378	Crosswalk + phone → traffic safety.	다음은 무엇에 대한 글인지 고르십시오.
+4379	응급실 → hospital.	다음은 무엇에 대한 글인지 고르십시오.
+4380	일자리 → job centre.	다음은 무엇에 대한 글인지 고르십시오.
+4381	Take leftovers → reduce food waste.	다음은 무엇에 대한 글인지 고르십시오.
+4382	Sound + noise cancelling → earphones.	다음은 무엇에 대한 글인지 고르십시오.
+4383	Bring things you don't use → flea market.	다음은 무엇에 대한 글인지 고르십시오.
+4384	항공권 + 숙소 → travel package.	다음은 무엇에 대한 글인지 고르십시오.
+4385	Leave at the door → parcels.	다음은 무엇에 대한 글인지 고르십시오.
+4386	Clean water + filter → water purifier.	다음은 무엇에 대한 글인지 고르십시오.
+4387	투표소 → election.	다음은 무엇에 대한 글인지 고르십시오.
+4388	Drowsy driving → driving safety.	다음은 무엇에 대한 글인지 고르십시오.
+4389	모종 판매 → selling plants.	다음은 무엇에 대한 글인지 고르십시오.
+4390	인화 → photo studio.	다음은 무엇에 대한 글인지 고르십시오.
+4391	교통카드를 새로 발급. Intercity buses are not included.	다음을 읽고 내용이 같은 것을 고르십시오.
+4392	October, 550,000 people: the highest.	다음을 읽고 내용이 같은 것을 고르십시오.
+4393	연체 → 대출 정지 (no more borrowing).	다음을 읽고 내용이 같은 것을 고르십시오.
+4394	노트북 지참 = bring a laptop. 3rd–4th years, 2 p.m., first 50.	다음을 읽고 내용이 같은 것을 고르십시오.
+4395	38% 한국어 수업 is the highest.	다음을 읽고 내용이 같은 것을 고르십시오.
+4396	4 → 5 → 6 hours: it keeps going up.	다음을 읽고 내용이 같은 것을 고르십시오.
+4397	3월 한 달 + 100m 이동.	다음을 읽고 내용이 같은 것을 고르십시오.
+4398	Problem (나) → 그래서 new bread (라) → 이러한 변화 (다) → 그 결과 (가).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4399	Increase (나) → 그런데 a problem (다) → 이에 따라 (가) → 이 교육 (라).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4400	Trend (나) → reason (라) → 반면 (가) → 따라서 (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4401	Holding an event (나) → 300 photos (라) → 이 사진들 (가) → 한편 (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4402	Office workers (나) → 이들 (라) → 그러나 (가) → 그러므로 (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4403	(나) no exercise → (라) 그러다 보니 → (가) 그래서 → (다) result.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4404	Problem (나) + 또 (라) → 이 때문에 (가) → reaction (다).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4405	(나) expectation → (라) 그래서 → (가) 하지만 막상 → (다) 덕분에.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4406	(다) problem → (나) 그래서 → (라) how → (가) 그 결과.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4407	(나) habit → (라) at first → (다) after a year → (가) 이처럼 (conclusion).	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4408	Trend → reason → 하지만 → 따라서.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4409	Start → action → effect → result.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4410	Fact → 그러나 → effect → 그러므로.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4411	Problem → plan → 그러자 → 지금.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4412	Fear → 그래서 → help → 덕분에.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4413	Trend → how → effect → response.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4414	Event → complaint → response → result.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4415	Past → 그러나 → 최근 → reason.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4416	Problem → 그래서 → more effort → result.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4417	Question → method → 한 그룹에만 → 그 결과.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4418	Situation → feeling → 그래서 → 이제.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4419	Activity → spring → summer → lesson.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4420	Term → meaning → merit → 하지만.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4421	Lost → call → news → thanks.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4422	Fact → harm → term → 그래서.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4423	Before → need → 처음에는 → 지금.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4424	Fact → explanation → effect → 그러므로.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4425	New → 처음에는 → 그런데 → 결국.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4426	Belief → 그러나 → reason → 이에 따라.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4427	Activity → what → 처음에는 → 하지만.	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4428	Thought it would be easy → when actually starting (막상) it was harder.	
+4429	Expected to feel less tired, but on the contrary felt more tired → 오히려.	
+4430	Tears, missing family → 그립다, 뭉클하다.	
+4431	Adding another good point → 더구나 (moreover). 게다가 is also possible.	
+4432	Adds one more good point → 게다가 (besides).	
+4433	Expected the opposite: not tired but more energetic → 오히려.	
+4434	Good points, but a caution → 다만.	
+4435	The problem is when it builds up too much → 지나치게.	
+4436	처음에는 … 요즘은 (contrast in time).	
+4437	Rule to stop using it → 보지 않기로 하는.	
+4438	Not just games → a unique cultural space.	
+4439	Habits differ → agree on living rules.	
+4440	Even if not thirsty → 마르지 않아도.	
+4441	Balance is valued → 중요하게 여기는.	
+4442	Hesitated, but then relaxed → 하지만.	
+4443	Choose the one that best explains the headline.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4444	북적 = crowded.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4445	급증 = sharp increase.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4446	꼭짓점 = the peak.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4447	제자리걸음 = no change, no progress.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4448	급등 + 빨간불 = prices rising fast, a danger to the cost of living.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4449	훈풍 = a good sign.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4450	도마에 오르다 = to be brought up and criticized.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4451	거북이걸음 = moving very slowly (like a turtle).	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4452	고공 행진 = prices keep going up (high-flying).	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4453	열기 후끈 = the atmosphere was very lively.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4454	뚝 = a sharp drop; 한산 = quiet, not crowded.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4455	역대 최대 = the largest ever.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4456	껑충 = a sharp jump; 우려 = concern.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4457	뚝 = a sudden drop.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4458	불티나다 = sell like hot cakes.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4459	자제 당부 = ask to refrain.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4460	주춤 = paused; 활짝 = wide open.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4461	울상 = a long face.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4462	두 마리 토끼 = two benefits at once.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4463	전쟁 = very hard; 들썩 = rising.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4464	돌파 = break through (a number).	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4465	꿀잠 = sound sleep.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4466	몸살 = suffering; 시급 = urgent.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4467	우뚝 = stand tall (become notable).	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4468	진땀 = sweating (struggling).	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4469	거북이 운행 = crawling traffic.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4470	확대 + 지적도 = a criticism too.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4471	급증 = a sudden rise.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4472	개통 = opened; 쌩쌩 = fast.	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4473	Choose the main topic.	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4474	After 따라서 = the topic.	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4475	결국 … 한 사람 한 사람의 몫 (each person's job).	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4476	Language and culture cannot be separated.	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4477	따라서 … 좋다 → the topic.	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4478	-아야/어야 한다 at the end.	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4479	Choose where the sentence fits.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4480	이는 = using a spoon + chopsticks, mentioned before. Then another reason (국물). It goes in ㉡.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4481	Plan → reason (-기 위해서이다) → 이를 위해 the budget. It goes in ㉡.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4482	Lost her sight → people thought she couldn't do it → 그럼에도 she didn't give up. It goes in ㉡.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4483	Problem (abandoning pets) → 따라서 think first: the conclusion at the end, ㉣.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4484	After 과잠 is explained (㉡): same jacket → you know the department; then 소속감.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4485	It explains '인사하지 않는 경우' → fits at ㉢, before 그래서.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4486	An example (예를 들어) of the programmes → after 체험 프로그램 … ㉣.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4487	Explains 냄새를 없애는 데 쓸 수 있다 → right after it, at ㉢.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4488	Gifts → [보기] why these? → meaning.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4489	Merit 1 (cheap) → [보기] merit 2 (또) → 하지만 drawback.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4490	Slow → [보기] reason → 그런데 later.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4491	Dance → [보기] what it tells → others find it.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4492	Shortage → [보기] reason → 그래서 app.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4493	Description ends → [보기] recent trend last.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4494	Mechanism → [보기] 그래서 a consequence.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4495	Boss corrected kindly → [보기] 덕분에 → now praised.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4496	Wash hands → [보기] 특히 when → reason.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4497	Drummer's 추임새 → [보기] audience too (도).	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4498	Got kimchi → [보기] it became my side dish.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4499	Plants adapted → [보기] example: cactus.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4500	Feature: 콩나물 → [보기] grown a lot → 이는 because of water.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4501	Nobody at first → [보기] 그러나 after promotion → now daily.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4502	Don't look → [보기] 대신 what to do.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4503	Reality busy → [보기] detail → 그래도.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4504	Problem → [보기] suggestion at the end.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4505	Help for foreigners → [보기] not one-way → Koreans benefit too.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4506	Hard for AI → [보기] 하지만 it won.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4507	Inborn → [보기] 따라서 conclusion.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4508	Made by hand every dawn → [보기] never used machines → taste the same.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4509	Jeonju designated → [보기] what you can enjoy there.	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4510	Choose the meaning.	'뿌듯하다'의 뜻으로 알맞은 것을 고르십시오.
+4511	뿌듯하다 = proud after finishing something.	'뿌듯하다'의 뜻으로 알맞은 것을 고르십시오.
+4512	망설이다 = to hesitate.	'망설이다'의 뜻으로 알맞은 것을 고르십시오.
+4513	A lump in the throat but warm inside → moved (감동스럽다).	
+4514	화면 속에서 어머니 → a video call.	
+4515	-(으)ㄹ걸 = if I had known, I should have… → regret.	
+4516	The numbers were wrong; she didn't check the table.	
+4517	서운하다 = sad and a little hurt because someone let you down.	'서운하다'의 뜻으로 알맞은 것을 고르십시오.
+4518	홀가분하다 = feeling light after finishing a burden.	'홀가분하다'의 뜻으로 알맞은 것을 고르십시오.
+4519	설레다 = to feel a flutter of excitement.	'설레다'의 뜻으로 알맞은 것을 고르십시오.
+4520	억울하다 = to feel unfairly treated.	'억울하다'의 뜻으로 알맞은 것을 고르십시오.
+4521	민망하다 = awkward, embarrassed.	'민망하다'의 뜻으로 알맞은 것을 고르십시오.
+4522	아쉽다 = a pity, sad to miss or end.	'아쉽다'의 뜻으로 알맞은 것을 고르십시오.
+4523	막막하다 = hopeless, no idea what to do.	'막막하다'의 뜻으로 알맞은 것을 고르십시오.
+4524	가슴이 벅차다 = full of emotion.	'벅차다'의 뜻으로 알맞은 것을 고르십시오.
+4525	Holding the snack from home → missing home, lonely.	
+4526	Unexpected applause → moved.	
+4527	No apology + slammed the door → angry.	
+4528	Passed → jumping around → overjoyed.	
+4529	Standing there long after → sad to part.	
+4530	어깨가 으쓱 → proud.	
+4531	Sweaty hands, drinking water → nervous.	
+4532	Done, wind feels fresh → relieved.	
+4533	촉구하다 = to strongly call for.	'촉구하다'의 뜻으로 알맞은 것을 고르십시오.
+4534	-아야 할 것이다 → calls for (촉구) measures.	
+4535	이해할 만하다. 그러나 … 대책은 거의 보이지 않는다 → points out a problem.	
+4536	Not banning it, but teaching the right way to use it.	
+4537	우려된다 + 대안 (teach how to use it).	
+4538	우려하다 = to worry (formal, in editorials).	'우려하다'의 뜻으로 알맞은 것을 고르십시오.
+4539	비판하다 = to point out what is wrong.	'비판하다'의 뜻으로 알맞은 것을 고르십시오.
+4540	주장하다 = to put forward a claim.	'주장하다'의 뜻으로 알맞은 것을 고르십시오.
+4541	지적하다 = to point out a problem.	'지적하다'의 뜻으로 알맞은 것을 고르십시오.
+4542	제안하다 = to suggest.	'제안하다'의 뜻으로 알맞은 것을 고르십시오.
+4543	강조하다 = to stress.	'강조하다'의 뜻으로 알맞은 것을 고르십시오.
+4544	회의적 = doubting it will work.	'회의적이다'의 뜻으로 알맞은 것을 고르십시오.
+4545	옹호하다 = to stand up for.	'옹호하다'의 뜻으로 알맞은 것을 고르십시오.
+4546	신중하다 = careful.	'신중하다'의 뜻으로 알맞은 것을 고르십시오.
+4547	대책 없이 … 안 될 것이다 → asks for protection.	
+4548	그러나 … 분명하지 않다 → concern.	
+4549	문화 공간 → defends it.	
+4550	-아야 한다 → urges.	
+4551	하지만 → refutes.	
+4552	제도를 생각해 볼 만하다 → a proposal.	
+4553	상품권 제도 → an alternative.	
+4554	물론 … 신중하게 → cautious.	
+4555	의미가 사라진 셈 → criticism.	
+4556	Choose the right meaning.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4557	흐리다 = cloudy (many clouds). 맑다 = clear, sunny.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4558	갈아타다 = to transfer (e.g. 2호선으로 갈아타세요).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4559	거스름돈 = change (money you get back).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4560	설거지 = washing the dishes.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4561	열이 나다 = to have a fever.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4562	깎다 = to bargain (lower the price).	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4563	시간이 걸리다 = to take time.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4564	역에서 내리다 = to get off at the station.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4565	질문 = question.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4566	낫다 → 나을 거예요 (you will get better).	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4567	가볍다 = light. 무겁다 = heavy.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4568	내리다 = to get off (a bus); 타다 = to get on.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4569	빌리다 = to borrow; 빌려주다 = to lend.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4570	시끄럽다 = noisy. 조용하다 = quiet.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4571	늦잠을 자다 = to oversleep.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4572	시원하다 = cool, refreshing.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4573	배고프다 = hungry; 배부르다 = full.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4574	깨끗하다 = clean; 더럽다 = dirty.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4575	빌려주다 = to lend; 빌리다 = to borrow.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4576	졸업하다 = to graduate; 입학하다 = to enter.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4577	약속 = an appointment or promise.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4578	주소 = address.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4579	어렵다 = difficult; 쉽다 = easy.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4580	기다리다 = to wait.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4581	가깝다 = near; 멀다 = far.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4582	감기에 걸리다 = to catch a cold.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4583	선물 = a gift.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4584	바쁘다 = busy.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4585	잊어버리다 = to forget.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4586	냉장고 = fridge.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4587	Reason (past) → -아서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4588	Reason + command → -(으)니까. -아서 cannot be used with a command.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4589	Spicy but tasty → -지만.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4590	Condition → -(으)면.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4591	Before eating → -기 전에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4592	Ability → -(으)ㄹ 수 있다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4593	Suggesting to try → -아/어 보세요.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4594	Doing it right now → -고 있다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4595	Duty → -아야/어야 하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4596	After class → -(으)ㄴ 후에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4597	Sequence (met, then watched) → -아서/어서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4598	Can't (ability) → 못.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4599	Not allowed → -(으)면 안 돼요.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4600	Guess + advice → -(으)ㄹ 것 같으니까.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4601	Time since → -(으)ㄴ 지 (time) 되다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4602	Liking an activity → -는 것을 좋아하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4603	Purpose with 오다/가다 → -(으)러.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4604	Suggestion → -(으)ㄹ까요?	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4605	After eating → -(으)ㄴ 후에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4606	Prohibition → -지 마세요.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4607	Permission → -아/어도 돼요?	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4608	Intention → -(으)려고 하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4609	Comparison → 보다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4610	Reason + command → -(으)니까.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4611	Only if → -아야.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4612	Progressive → -고 있다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4613	Listing two qualities → -고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4614	Not only tasty but also cheap → -(으)ㄹ 뿐만 아니라.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4615	Even if it is hard → -더라도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4616	While someone is away → -는 동안.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4617	Since coming → -(으)ㄴ 지 + time.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4618	Busy watching dramas → -느라고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4619	Was walking and then fell → -다가.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4620	-는 바람에 ≈ -아서 (reason).	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4621	Which sentence cannot use -느라고?	'-느라고'를 쓸 수 없는 문장을 고르십시오.
+4622	-느라고 is used with action verbs a person does. 춥다 (an adjective) cannot → 추워서.	'-느라고'를 쓸 수 없는 문장을 고르십시오.
+4623	-(으)ㄹ 뿐만 아니라 ≈ -고 (and also).	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4624	So much that … → -(으)ㄹ 정도이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4625	Reason (someone did it for me) → -아/어 줘서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4626	Purpose → -기 위해서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4627	Doing A, then B interrupts → -다가.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4628	By doing it again and again → -다 보니까.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4629	Time since → -(으)ㄴ 지.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4630	Rather (tendency) → -(으)ㄴ 편이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4631	Doing A, then B happened → -다가.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4632	If you keep going → -다 보면.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4633	Must → -아야 한다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4634	Reason (someone did for me) → -아 줘서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4635	Good result → 덕분에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4636	Background + contrast → -았는데.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4637	The more … the more → -(으)ㄹ수록.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4638	Worried it might → -(으)ㄹ까 봐.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4639	Not allowed → -(으)면 안 되다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4640	Only does → -기만 하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4641	As soon as → -는 대로.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4642	Leaving it as it is → -(으)ㄴ 채로.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4643	Honest → there is no way he lied: -(으)ㄹ 리가 없다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4644	Not only couldn't save money, but is in debt → -기는커녕.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4645	As long as you don't give up → -는 한.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4646	90% → as good as everyone: -(으)ㄴ 셈이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4647	-기 마련이다 ≈ naturally.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4648	-(으)ㄹ 뻔했다 = almost.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4649	-(으)ㄴ 김에 ≈ taking the chance.	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4650	Far from saying thanks, he got angry → -기는커녕.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4651	Almost disappointed my friend → -(으)ㄹ 뻔했다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4652	Confident prediction → -(으)ㄹ 것이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4653	Not only hard but also … → -(으)ㄹ 뿐만 아니라.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4654	Afraid that … → -(으)ㄹ까 봐.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4655	It would be better to … → -는 편이 좋겠다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4656	Even in the middle of → 와중에도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4657	-고도 남는다 = more than enough.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4658	Worth / quite possible → -(으)ㄹ 만하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4659	Inevitable → -(으)ㄹ 수밖에 (없다).	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4660	Depending on whether → 여부에 따라.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4661	To the point of → -(으)ㄹ 지경이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4662	Plain negative statement.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4663	Not necessarily → 반드시 -는 것은 아니다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4664	Because → -기 때문이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4665	Pretend → -(으)ㄴ 척하다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4666	Because busy doing → -느라고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4667	Anyone → 누구든지.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4668	Good cause → 덕분에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4669	Despite → -는데도 + negative result.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4670	Naturally → -기 마련이다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4671	감 (decrease) → 감소.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4672	확 (expand) → 확대.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4673	대책 = measure (to deal with a problem).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4674	Which words have the same character 增 (increase)?	같은 한자(增)가 들어간 단어끼리 묶은 것을 고르십시오.
+4675	증가, 급증: 증 = increase.	같은 한자(增)가 들어간 단어끼리 묶은 것을 고르십시오.
+4676	Which pair has opposite meanings?	반대 뜻인 단어끼리 묶은 것을 고르십시오.
+4677	확대 (expansion) ↔ 축소 (reduction).	반대 뜻인 단어끼리 묶은 것을 고르십시오.
+4678	Announcing measures (대책).	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4679	제도를 실시하다 = to put a system into practice.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4680	영향을 주다 = to influence.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4681	The time gets shorter → 단축.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4682	현상 = phenomenon.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4683	증 (add) → 증가 = increase. 감소 = decrease.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4684	실시하다 = to put into action (a survey, a test).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4685	원인 = cause; 결과 = result.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4686	급 (sudden) + 증 (increase) → 급증.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4687	발표하다 = to announce (news), to present (class).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4688	하락 = fall; 상승 = rise.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4689	유지하다 = to maintain, keep as it is.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4690	발생하다 = to happen (사고가 발생하다).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4691	예방 = prevention.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4692	시행하다 = to enforce (a law/rule).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4693	피해 = damage, harm.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4694	조사 = survey.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4695	주민 = residents.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4696	급격히 = sharply.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4697	지원하다 = to support.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4698	비율 = proportion.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4699	개선 = improvement.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4700	우려 = worry, concern.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4701	도입하다 = to bring in.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4702	부족 = lack.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4703	Answering 누가 → 이/가.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4704	Working at a place → 에서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4705	Being at a place → 에.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4706	A suggestion (-아요/어요 as 'let's') → -(으)니까. -아서 cannot be used.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4707	Go and then buy there: connected → -아서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4708	Eat and then go (two separate actions, time order) → -고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4709	Comparing two people → 은/는.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4710	Hanging out (an activity) at a friend's house → 에서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4711	Choose the wrong sentence.	틀린 문장을 고르십시오.
+4712	-아서 + a command (-세요) is not possible → 오니까.	틀린 문장을 고르십시오.
+4713	있다 is used with 에: 도서관에 있어요.	틀린 문장을 고르십시오.
+4714	Comparison → -보다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4715	Even students → -도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4716	By (a deadline) → -까지.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4717	Every vacation → -마다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4718	Giving to a person → -에게.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4719	Topic → 는.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4720	From a place → 에서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4721	To a person → 에게.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4722	By means of → (으)로.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4723	With → 와/과.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4724	Only → 만.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4725	Also → 도.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4726	From (time) → 부터.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4727	Softening a request → 좀.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4728	Like → 처럼.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4729	Either way → -든지 -든지.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4730	Two actions at once → -(으)면서.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4731	And (listing) → -고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4732	Purpose → -(으)려고.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4733	발이 넓다 = to know many people.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4734	A decision (작심) that lasts 3 days (삼일).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4735	Eating cold porridge = easy.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4736	A lot of work → very busy.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4737	Cooks a lot of food → 손이 크다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4738	Getting two things at once → 일석이조.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4739	Very hard → 하늘의 별 따기.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4740	Keeps secrets → 입이 무겁다.	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4741	Which meaning is closest?	'티끌 모아 태산'과 뜻이 가까운 것은?
+4742	Small things add up to something big.	'티끌 모아 태산'과 뜻이 가까운 것은?
+4743	말 = words (not 'horse').	'가는 말이 고와야 오는 말이 곱다'의 뜻은?
+4744	손이 크다 = to be generous, to make or give a lot.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4745	No time to open your eyes and nose → extremely busy.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4746	Picking a star from the sky → nearly impossible.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4747	일 (one) 석 (stone) 이 (two) 조 (birds).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4748	귀가 얇다 = easily believes what others say.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4749	입이 무겁다 = discreet.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4750	손을 떼다 = to wash one's hands of.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4751	눈이 높다 = picky.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4752	얼굴이 두껍다 = thick-skinned, shameless.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4753	귀가 따갑다 = sick of hearing it.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4754	Proverb: after suffering comes happiness.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4755	Specks of dust make a mountain.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4756	Even a sheet of paper is better lifted together.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4757	Kind words return kind words.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4758	A frog in a well.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4759	Even 금강산 is after a meal.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4760	The navel bigger than the belly.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4761	유비 (prepared) 무환 (no trouble).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4762	Asked east, answers west.	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4763	다다 (many) 익선 (better).	다음 단어의 뜻으로 알맞은 것을 고르십시오.
+4764	For 있어요? you must answer 있어요 or 없어요. → Review: Listening: yes/no answers	다음을 듣고 알맞은 대답을 고르십시오.
+4765	왜 → a reason: 아파서 (because I am sick). → Review: Listening: who·what·where questions	다음을 듣고 알맞은 대답을 고르십시오.
+4766	The person leaving says 안녕히 계세요; the person staying answers 안녕히 가세요. → Review: Listening: greetings and set phrases	다음을 듣고 이어지는 말을 고르십시오.
+4767	돈을 바꾸다 (to exchange money) → 은행. → Review: Listening: choosing the place	여기는 어디입니까? 알맞은 것을 고르십시오.
+4768	몇 살 (how old) → 나이. → Review: Listening: what is it about?	무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.
+4769	The woman (staff) gives the 영수증 (receipt), the man (customer) receives it. ② is the opposite. → Review: Listening: choosing the picture	다음을 듣고 알맞은 그림을 고르십시오.
+4770	The man will go to Seoul next week (갈 거예요). The woman has an exam, so she can't go. → Review: Listening: choosing what matches	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4771	The part after -는 게 좋겠어요 is the main idea. → Review: Listening: main idea	여자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4772	From 9 to 12 a.m. you cannot use the elevator → use the stairs. → Review: Listening: announcements	다음을 듣고 물음에 답하십시오. 들은 내용과 같은 것을 고르십시오.
+4773	He wanted to eat Myanmar food, but there was no restaurant, so he opened one himself. → Review: Listening: interviews	다음을 듣고 물음에 답하십시오. 남자가 식당을 시작한 이유를 고르십시오.
+4774	Comes from Yangon → hometown (고향). → Review: Reading: what is it about?	무엇에 대한 내용입니까? 알맞은 것을 고르십시오.
+4775	Doing an activity at a place → 에서. → Review: Reading: blanks	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4776	It rained yesterday but today is sunny: opposite → 그런데. → Review: Reading: blanks	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4777	밥은 무료 (extra rice is free). → Review: Reading: notices and ads	다음을 읽고 맞지 않는 것을 고르십시오.
+4778	다음 달부터 배우려고 (plans to learn from next month). Not learning yet now. → Review: Reading: short texts, choose what matches	다음을 읽고 내용이 같은 것을 고르십시오.
+4779	-기로 했습니다: decided to save money. → Review: Reading: main idea	다음을 읽고 중심 생각을 고르십시오.
+4780	Studying together → result: got better → 그래서. → Review: Reading: blank + content (set)	다음을 읽고 물음에 답하십시오. ( )에 들어갈 알맞은 말을 고르십시오.
+4781	(나) go to Hanok Village → (라) 먼저 a restaurant → (가) 그곳에서 eat → (다) 마지막으로. → Review: Reading: putting sentences in order	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4782	-아도 될까요? → asks if the work can be handed in late: a request. → Review: Reading: texts·emails, the purpose	다음을 읽고 물음에 답하십시오. 왜 이 글을 썼는지 고르십시오.
+4783	혼밥 = eating alone. → Review: Reading: long texts (set)	다음을 읽고 물음에 답하십시오. 무엇에 대한 글인지 고르십시오.
+4784	10만 → 20만 = 두 배 (2 times), going up (늘고 있습니다). → Review: Listening: choosing the picture·graph	다음을 듣고 알맞은 그래프를 고르십시오.
+4785	She has looked unwell since morning → it seems she is sick: 아픈가 봐요. → Review: Listening: what is said next	다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.
+4786	일단 마트에 다녀올게요. The food is already made; the man will set the table. → Review: Listening: what the person will do next	여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.
+4787	한 시간 만에 꺼졌고. No one was hurt; they are looking for the cause. → Review: Listening: choosing what matches (conversation·news·announcement)	다음을 듣고 들은 내용과 같은 것을 고르십시오.
+4788	After -긴 하지만: 그냥 쓰는 편이 나아요. → Review: Listening: main idea (TOPIK II)	남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4789	한 시간으로 늘리는 게 좋겠어요. → Review: Listening: conversation with 2 questions	다음을 듣고 물음에 답하십시오. 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.
+4790	꼭 함께해 주시기 바랍니다 → persuading people to join. → Review: Listening: interviews, who is speaking and why	다음을 듣고 물음에 답하십시오. 남자의 의도로 알맞은 것을 고르십시오.
+4791	걱정되는 점 → concerned (우려하다). → Review: Listening: debates, attitude and claims	다음을 듣고 물음에 답하십시오. 여자의 태도로 알맞은 것을 고르십시오.
+4792	The role of bees and their falling numbers. → Review: Listening: lectures·documentaries	다음을 듣고 물음에 답하십시오. 무엇에 대한 내용인지 고르십시오.
+4793	연구 결과가 나왔습니다 → introducing research results. → Review: Listening: lectures·documentaries	다음을 듣고 물음에 답하십시오. 여자의 말하는 방식으로 알맞은 것을 고르십시오.
+4794	A bad cause, not on purpose → -는 바람에. → Review: Reading: grammar in the blank	( )에 들어갈 가장 알맞은 것을 고르십시오.
+4795	-는/(으)ㄴ 탓에 ≈ -기 때문에. → Review: Reading: expressions with similar meaning	밑줄 친 부분과 의미가 비슷한 것을 고르십시오.
+4796	Unplug, protect the earth → saving energy. → Review: Reading: what is the ad about?	다음은 무엇에 대한 글인지 고르십시오.
+4797	교통카드를 새로 발급. Intercity buses are not included. → Review: Reading: graphs·notices, choose what matches	다음을 읽고 내용이 같은 것을 고르십시오.
+4798	Increase (나) → 그런데 a problem (다) → 이에 따라 (가) → 이 교육 (라). → Review: Reading: putting sentences in order (TOPIK II)	다음을 순서대로 맞게 배열한 것을 고르십시오.
+4799	Thought it would be easy → when actually starting (막상) it was harder. → Review: Reading: blank + content (set)	다음을 읽고 물음에 답하십시오. ( )에 들어갈 알맞은 말을 고르십시오.
+4800	제자리걸음 = no change, no progress. → Review: Reading: newspaper headlines	다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.
+4801	무엇보다 … 중요하다. → Review: Reading: finding the main topic	다음 글의 주제로 가장 알맞은 것을 고르십시오.
+4802	Lost her sight → people thought she couldn't do it → 그럼에도 she didn't give up. It goes in ㉡. → Review: Reading: inserting a sentence (TOPIK II)	주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.
+4803	-(으)ㄹ걸 = if I had known, I should have… → regret. → Review: Reading: stories, the character's feelings	다음을 읽고 물음에 답하십시오. 밑줄 친 부분에 나타난 '나'의 심정으로 알맞은 것을 고르십시오.
+4804	Does my answer to 53 have 200~300 characters?	내 53번 답안은 200~300자입니까?
+4805	Always check this. Fewer than 200 or more than 300 loses points. (This is a checklist item: O = pass)	내 53번 답안은 200~300자입니까?
+4806	Does every sentence end with -다?	모든 문장을 '-다'로 끝냈습니까?
+4807	Mixing in -아요/-습니다 loses points.	모든 문장을 '-다'로 끝냈습니까?
+4808	Did you write your own opinion in 53?	53번에 내 의견(좋다, 나쁘다)을 썼습니까?
+4809	You should not (X is correct). 53 = describe the data only.	53번에 내 의견(좋다, 나쁘다)을 썼습니까?
+4810	Did you answer all 3 questions in 54?	54번에서 질문 세 개에 모두 답했습니까?
+4811	If any question is missing, the content is not complete.	54번에서 질문 세 개에 모두 답했습니까?
+4812	Does 54 have an introduction·body·conclusion?	54번에 서론·본론·결론이 있습니까?
+4813	The 3-part structure helps your structure score.	54번에 서론·본론·결론이 있습니까?
+4814	Did you use spoken words like 너무, 진짜, 근데?	'너무, 진짜, 근데' 같은 말을 썼습니까?
+4815	You should not (X is correct). Use 매우, 그러나 instead.	'너무, 진짜, 근데' 같은 말을 썼습니까?
+4816	Why is this choice wrong?	왜 틀렸는지 고르십시오.
+4817	어제 봤다 → 내일 볼 것이다: time changed.	왜 틀렸는지 고르십시오.
+4818	Man → woman: person changed.	왜 틀렸는지 고르십시오.
+4819	가끔 → 항상: too strong.	왜 틀렸는지 고르십시오.
+4820	The date of something else was mixed in.	왜 틀렸는지 고르십시오.
+4821	맛있다 is right, 싸다 is wrong: only half true.	왜 틀렸는지 고르십시오.
+4822	You heard 책, but the place and action are different.	왜 틀렸는지 고르십시오.
+4823	일부 (some) ↔ 모든 (all).	왜 틀렸는지 고르십시오.
+4824	Which choice should you be most careful with?	가장 조심해야 할 선택지는?
+4825	Words that say too much are often traps.	가장 조심해야 할 선택지는?
+4826	The speaking test is separate from TOPIK I·II.	말하기 평가는 TOPIK I·II와 다른 별도의 시험이다.
+4827	O. You apply for it and take it separately.	말하기 평가는 TOPIK I·II와 다른 별도의 시험이다.
+4828	In the speaking test, you talk face to face with a proctor.	말하기 평가에서는 감독관과 얼굴을 보고 이야기한다.
+4829	X. You speak into a microphone and the computer records your voice.	말하기 평가에서는 감독관과 얼굴을 보고 이야기한다.
+4830	Each question has preparation time.	각 문제에는 준비 시간이 있다.
+4831	O. Use the preparation time to note key words and the order.	각 문제에는 준비 시간이 있다.
+4832	The test format will never change.	말하기 평가의 시험 방식은 앞으로도 절대 바뀌지 않는다.
+4833	X. It can change: always check topik.go.kr.	말하기 평가의 시험 방식은 앞으로도 절대 바뀌지 않는다.
+4834	Which is the best answer?	질문 '고향이 어디예요?'에 대한 가장 좋은 대답은?
+4835	A full sentence + extra information.	질문 '고향이 어디예요?'에 대한 가장 좋은 대답은?
+4836	How do you start the last picture?	그림 이야기에서 마지막 장면을 시작할 때 알맞은 말은?
+4837	결국 = in the end.	그림 이야기에서 마지막 장면을 시작할 때 알맞은 말은?
+4838	Which expression adds a reason?	의견을 말할 때 이유를 덧붙이는 표현은?
+4839	What should you do during preparation time?	준비 시간에 하면 좋은 것은?
+4840	Note only key words; no need to write full sentences.	준비 시간에 하면 좋은 것은?
+4841	What does it mean?	무슨 뜻이에요?
+4842	These are words you use when you prepare to come to Jeonju University as an international student.	
+4843	To study abroad you need a passport, a letter of admission, a visa and several certificates.	유학에는 여권, 입학 허가서, 비자, 여러 증명서가 필요합니다.
+4844	"서류를 떼다" means to get an official certificate from an office: 졸업 증명서를 뗐어요 (I got my graduation certificate).	"서류를 떼다"는 기관에서 증명서를 받아 오는 것을 말합니다. 졸업 증명서를 뗐어요.
+4845	Required documents, translation and confirmation differ by country. Always check Jeonju University's admission guide and the International Office (국제교류원).	나라마다 필요한 서류와 번역, 확인 방법이 다릅니다. 전주대학교 모집 요강과 국제교류원 안내를 꼭 확인합니다.
+4846	studying abroad	유학
+4847	I'm coming to Korea to study.	한국으로 유학을 와요.
+4848	I'm preparing to study abroad.	유학 준비를 하고 있어요.
+4849	You need a lot of documents to study abroad.	유학을 오려면 서류가 많이 필요해요.
+4850	Please submit the documents.	서류를 내세요.
+4851	All the documents are ready.	서류가 다 준비됐어요.
+4852	The documents must be prepared in English or Korean.	서류는 영어나 한국어로 준비해야 해요.
+4853	I got a passport.	여권을 만들었어요.
+4854	A passport photo is needed.	여권 사진이 필요해요.
+4855	Keep your passport safe so you don't lose it.	여권은 잃어버리지 않게 잘 두세요.
+4856	to keep, put	두다
+4857	I got a student visa.	학생 비자를 받았어요.
+4858	You apply for the visa at the Korean embassy.	비자 신청은 한국 대사관에서 해요.
+4859	When the visa is issued, I'll buy a plane ticket.	비자가 나오면 비행기 표를 사요.
+4860	plane ticket	비행기 표
+4861	letter of admission	입학 허가서
+4862	My letter of admission came.	입학 허가서가 왔어요.
+4863	You need a letter of admission to get a visa.	비자를 받으려면 입학 허가서가 있어야 해요.
+4864	I received a letter of admission from Jeonju University.	전주대학교에서 입학 허가서를 받았어요.
+4865	certificate of graduation	졸업 증명서
+4866	Submit your high school graduation certificate.	고등학교 졸업 증명서를 내세요.
+4867	The graduation certificate has to be translated.	졸업 증명서는 번역해야 해요.
+4868	The graduation certificate may need an apostille or consular confirmation.	졸업 증명서는 아포스티유나 영사 확인이 필요할 수 있어요.
+4869	apostille	아포스티유
+4870	confirmation	확인
+4871	bank balance certificate	은행 잔고 증명서
+4872	A bank balance certificate is needed.	은행 잔고 증명서가 필요해요.
+4873	Can the bank balance certificate be in my parents' name?	은행 잔고 증명서는 부모님 이름으로 해도 돼요?
+4874	I went to the bank and got a balance certificate.	은행에 가서 잔고 증명서를 뗐어요.
+4875	How's your preparation for studying abroad going?	유학 준비는 잘 돼요?
+4876	Good. I got my letter of admission. Now I'm applying for my visa.	네, 입학 허가서를 받았어요. 이제 비자를 신청해요.
+4877	Did you also prepare the bank balance certificate?	은행 잔고 증명서도 준비했어요?
+4878	Yes, I got it in Nepal yesterday.	네, 어제 네팔에서 뗐어요.
+4879	to submit documents	
+4880	to receive documents	
+4881	These are words you hear when you first enter university. As a new student, you learn about campus life at orientation.	대학교에 처음 들어가서 듣는 말입니다. 신입생이 되면 오리엔테이션에서 학교 생활을 배웁니다.
+4882	New students start campus life with the entrance ceremony and orientation.	신입생은 입학식과 오리엔테이션에서 학교 생활을 시작합니다.
+4883	At Jeonju University, the English track is run by the Department of Hotel Management (호텔경영학과) and the Department of Business Administration (경영학과). Practise saying your department's name in Korean.	전주대학교 영어 트랙은 호텔경영학과와 경영학과에서 운영합니다. 내 학과 이름을 한국어로 말할 수 있게 연습합니다.
+4884	Korean universities usually start the 1st semester in March and the 2nd semester in September.	한국 대학교는 보통 삼월에 1학기, 구월에 2학기가 시작합니다.
+4885	"몇 학번이에요?" is also used to ask what year someone entered: 26학번 = entered in 2026.	"몇 학번이에요?"는 몇 년에 입학했는지 묻는 말로도 씁니다. 26학번 = 2026년 입학.
+4886	entering school, admission	입학
+4887	I start school in March.	삼월에 입학해요.
+4888	to enter school	입학하다
+4889	Congratulations on your admission.	입학을 축하해요.
+4890	I entered the English track at Jeonju University.	전주대학교 영어 트랙에 입학했어요.
+4891	The entrance ceremony is tomorrow.	입학식이 내일이에요.
+4892	My parents came to the entrance ceremony.	입학식에 부모님이 오셨어요.
+4893	People take a lot of photos on the day of the entrance ceremony.	입학식 날에는 사진을 많이 찍어요.
+4894	I'm a new student.	저는 신입생이에요.
+4895	There are many new students this year.	올해 신입생이 많아요.
+4896	New students must come to orientation.	신입생은 오리엔테이션에 꼭 와야 해요.
+4897	orientation	오리엔테이션
+4898	must, surely	꼭
+4899	What time is orientation?	오리엔테이션이 몇 시예요?
+4900	They introduce the school at orientation.	오리엔테이션에서 학교를 소개해요.
+4901	The international student orientation is also held in English.	유학생 오리엔테이션은 영어로도 해요.
+4902	I'm an international student from Pakistan.	저는 파키스탄에서 온 유학생이에요.
+4903	The International Office helps international students.	유학생은 국제교류원에서 도와줘요.
+4904	International Office (JJU)	국제교류원
+4905	I'm a business administration student.	경영학과 학생이에요.
+4906	What floor is the Hotel Management department office on?	호텔경영학과 사무실은 몇 층에 있어요?
+4907	student ID number	학번
+4908	What's your student ID number?	학번이 몇 번이에요?
+4909	what number	몇 번
+4910	Write your student number on the test paper.	시험지에 학번을 쓰세요.
+4911	test paper	시험지
+4912	Your student number is on your student ID card.	학번은 학생증에 있어요.
+4913	Hi! Are you a new student?	안녕하세요? 신입생이에요?
+4914	Yes, I'm an international student from Pakistan. I'm in the Hotel Management English track.	네, 파키스탄에서 온 유학생이에요. 호텔경영학과 영어 트랙이에요.
+4915	Nice to meet you. I'm Minha. Do you know where orientation is?	반가워요. 저는 민하예요. 오리엔테이션 장소 알아요?
+4916	I heard it's in the Star Center.	스타센터라고 들었어요.
+4917	Star Center (building name)	스타센터
+4918	I'm going too. Let's go together.	저도 가요. 같이 가요.
+4919	These are words about alien registration, which you must do within 90 days of arriving in Korea.	
+4920	Register at the immigration office within 90 days, and extend before your period of stay ends.	구십 일 안에 출입국 사무소에서 외국인 등록을 하고, 체류 기간이 끝나기 전에 연장합니다.
+4921	Foreigners staying in Korea longer than 90 days must register within 90 days of entry. If you are late, you may have to pay a fine.	한국에 구십 일보다 오래 머무르는 외국인은 입국한 날부터 구십 일 안에 외국인 등록을 해야 합니다. 늦으면 과태료를 낼 수 있습니다.
+4922	Make immigration office reservations and check fees on HiKorea (hikorea.go.kr). If unsure, ask the International Office (국제교류원).	출입국 사무소 예약과 수수료 안내는 "하이코리아"(hikorea.go.kr)에서 봅니다. 모르면 국제교류원에 물어봅니다.
+4923	You make a reservation before going to the immigration office.	출입국 사무소는 예약하고 가요.
+4924	to reserve	예약하다
+4925	I did my alien registration at the Jeonju immigration office.	전주 출입국 사무소에서 외국인 등록을 했어요.
+4926	My residence card has been issued.	외국인 등록증이 나왔어요.
+4927	I showed my residence card at the bank.	은행에서 외국인 등록증을 보여 줬어요.
+4928	It's easier to open a phone plan when you have a residence card.	외국인 등록증이 있어야 휴대폰을 개통하기 쉬워요.
+4929	to open (a phone line)	개통하다
+4930	Fill in the application form.	신청서를 쓰세요.
+4931	Attach a photo to the application form.	신청서에 사진을 붙이세요.
+4932	to attach	붙이다
+4933	You fill in the form in Korean or English.	신청서는 한국어나 영어로 써요.
+4934	You pay the fee with a revenue stamp.	수수료는 수입인지로 내요.
+4935	revenue stamp	수입인지
+4936	Check the fee on HiKorea in advance.	수수료는 하이코리아에서 미리 확인하세요.
+4937	HiKorea (immigration website)	하이코리아
+4938	period of stay	체류 기간
+4939	Until when is your period of stay?	체류 기간이 언제까지예요?
+4940	until when	언제까지
+4941	I extended my period of stay.	체류 기간을 연장했어요.
+4942	Apply for an extension before your period of stay ends.	체류 기간이 끝나기 전에 연장 신청을 하세요.
+4943	I want to extend my visa.	비자를 연장하고 싶어요.
+4944	You can also apply for an extension online.	연장은 인터넷으로도 할 수 있어요.
+4945	You need a certificate of enrollment for an extension.	연장할 때 재학 증명서가 필요해요.
+4946	Please issue me a certificate of enrollment.	재학 증명서를 떼 주세요.
+4947	You can also get a certificate of enrollment from the self-service machine.	재학 증명서는 무인 발급기에서도 떼요.
+4948	self-service certificate machine	무인 발급기
+4949	The bank asked for a certificate of enrollment.	은행에서 재학 증명서를 달라고 했어요.
+4950	to ask for	달라고 하다
+4951	I came to do my alien registration.	외국인 등록을 하러 왔어요.
+4952	Please give me the application form, your passport and your certificate of enrollment.	신청서와 여권, 재학 증명서를 주세요.
+4953	Here they are. How do I pay the fee?	여기 있어요. 수수료는 어떻게 내요?
+4954	Buy a revenue stamp and attach it to the form.	수입인지를 사서 신청서에 붙이세요.
+4955	to issue	
+4956	entering a country	
+4957	leaving a country	
+4958	At Jeonju University, the International Office (국제교류원) helps international students. These are expressions for asking for help there.	전주대학교에서 유학생을 돕는 곳은 국제교류원입니다. 국제교류원에서 도움을 부탁할 때 쓰는 표현입니다.
+4959	Ask the International Office about visas, documents and deadlines, and bring the documents you need.	비자, 서류, 마감은 국제교류원에 묻고, 필요한 서류를 준비해서 갑니다.
+4960	The International Office gives guidance on visas, alien registration, work permits, insurance and international student events. When in doubt, ask there first.	국제교류원은 비자, 외국인 등록, 아르바이트 허가, 보험, 유학생 행사 등을 안내합니다. 모르는 것이 있으면 먼저 국제교류원에 묻습니다.
+4961	When you visit the staff, bring your passport, residence card and student ID card; things will go faster.	직원에게 갈 때는 여권, 외국인 등록증, 학생증을 가지고 가면 일이 빨리 끝납니다.
+4962	Where is the International Office?	국제교류원이 어디에 있어요?
+4963	Excuse me, where is the International Office?	실례지만 국제교류원이 어디에 있어요?
+4964	Where is the International Office? I'm new here, so I don't know.	국제교류원이 어디에 있어요? 처음 와서 잘 몰라요.
+4965	Where is the International Office? I need to submit my visa documents.	국제교류원이 어디에 있어요? 비자 서류를 내야 해요.
+4966	I'd like to get advice	상담하고 싶어요
+4967	I'd like advice about a visa problem.	비자 문제로 상담하고 싶어요.
+4968	I'd like advice about a work permit.	아르바이트 허가에 대해 상담하고 싶어요.
+4969	permit	허가
+4970	I'd like to get advice before I take a leave of absence.	휴학하기 전에 상담하고 싶어요.
+4971	to take a leave of absence	휴학하다
+4972	May I speak in English?	영어로 말해도 돼요?
+4973	Sorry, may I speak in English?	죄송하지만 영어로 말해도 돼요?
+4974	sorry, but	죄송하지만
+4975	My Korean isn't good enough. May I speak in English?	제 한국어가 부족해요. 영어로 말해도 돼요?
+4976	May I say just this part in English?	이 부분만 영어로 말해도 돼요?
+4977	What documents do I need for a visa extension?	비자 연장에 어떤 서류가 필요해요?
+4978	visa extension	비자 연장
+4979	What documents do I need for alien registration?	외국인 등록을 하려면 어떤 서류가 필요해요?
+4980	What documents do I need to apply for a scholarship?	장학금을 신청하려면 어떤 서류가 필요해요?
+4981	By when do I have to submit it?	언제까지 내야 해요?
+4982	By when do I have to submit this document?	이 서류는 언제까지 내야 해요?
+4983	By when do I have to hand in the application?	신청서를 언제까지 내야 해요?
+4984	I don't want to be late. By when do I have to submit it?	늦으면 안 되니까요. 언제까지 내야 해요?
+4985	May I come back?	다시 와도 될까요?
+4986	May I prepare the documents and come back tomorrow?	서류를 준비해서 내일 다시 와도 될까요?
+4987	May I come back after lunchtime?	점심시간 후에 다시 와도 될까요?
+4988	If you're busy now, may I come back later?	지금 바쁘시면 다시 와도 될까요?
+4989	Hello. I'm here about my visa extension.	안녕하세요. 비자 연장 때문에 왔어요.
+4990	OK. Until when is your period of stay?	네, 체류 기간이 언제까지예요?
+4991	Until the 15th of next month. What documents do I need?	다음 달 십오 일까지예요. 어떤 서류가 필요해요?
+4992	You need a certificate of enrollment, a transcript, your passport and your residence card.	재학 증명서, 성적 증명서, 여권, 외국인 등록증이 필요해요.
+4993	transcript	성적 증명서
+4994	Yes, please come.	네, 오세요.
+4995	to guide, inform	
+4996	I'd like to get advice.	
+4997	Words for getting a Korean phone line and verifying your identity.	
+4998	In Korea you often verify your identity by phone to join bank, delivery and shopping apps. It is easier if the phone line is in your own name.	한국에서는 은행, 배달, 쇼핑 앱에 가입할 때 휴대폰 본인 인증을 많이 합니다. 휴대폰이 내 이름으로 되어 있으면 편합니다.
+4999	Some plans can be opened with just a passport, but after you get your residence card you have more choices.	여권만으로 개통할 수 있는 요금제도 있지만, 외국인 등록증이 나온 뒤에 개통하면 고르기가 더 쉽습니다.

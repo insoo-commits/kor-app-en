@@ -1,0 +1,500 @@
+500	M|half
+501	M|times (×2, ×3)
+502	M|to reach
+503	M|to be expected
+504	T|Writing question 54: opinion essay
+505	T|A topic with 2~3 questions. Write 600~700 characters in the -다 style. 50 points. You must answer every question.
+506	T|Structure: ⟦1⟧ (introduction: raise the issue) → ⟦2⟧ (body: answer questions 1, 2) → ⟦3⟧ (conclusion: suggestion).
+507	T|Sample topic
+508	T|Outline (개요)
+509	T|Sample opening
+510	M|introduction
+511	M|main body
+512	M|conclusion
+513	M|today, nowadays
+514	M|in conclusion
+515	T|Writing question 54: expressions by topic
+516	T|Common topics
+517	T|Environment, education, technology, relationships, jobs. Write about good points·bad points and solutions.
+518	T|to have a good effect
+519	T|to have a bad effect
+520	T|to…, you need…
+521	T|it helps to…
+522	T|on the other hand
+523	T|not only that, also
+524	T|like this
+525	M|positive
+526	M|negative
+527	M|to have an effect
+528	M|solution
+529	M|not only that
+530	T|Writing: manuscript paper rules and written style
+531	T|⟦1⟧ (manuscript paper)
+532	T|1. When you start a new paragraph, leave 1 box empty.
+533	T|2. 1 syllable = 1 box. Marks like . , also take 1 box.
+534	T|3. Numbers and English letters: 2 in 1 box.
+535	T|4. In IBT you type without boxes, but you still need to count characters.
+536	T|⟦1⟧ (written style)
+537	T|Use ⟦1⟧ in every sentence.
+538	T|Don't use spoken words: ⟦1⟧.
+539	M|manuscript paper
+540	M|written style
+541	M|spoken language
+542	M|also, moreover
+543	M|quite, considerably
+544	T|Reading: grammar in the blank
+545	T|Choose the grammar for the blank. Look at how the two parts are connected: reason, contrast, purpose, time.
+546	T|because of (something bad, not on purpose)
+547	T|because I was busy…ing
+548	T|while…ing, then (change)
+549	T|so that…
+550	T|instead of…
+551	T|because (+ command)
+552	M|because of (by accident)
+553	M|instead
+554	M|oversleeping
+555	M|to miss
+556	T|Reading: expressions with similar meaning
+557	T|⟦1⟧: choose the grammar with a meaning close to the underlined part. Learn them as pairs.
+558	T|⟦1⟧ (because, something bad)
+559	T|⟦1⟧ (worth it)
+560	T|⟦1⟧ (naturally)
+561	T|⟦1⟧ (while you are at it)
+562	T|⟦1⟧ / ⟦2⟧ (so that)
+563	T|⟦1⟧ (it is the same as)
+564	T|⟦1⟧ (almost)
+565	M|it is natural that
+566	M|it is as good as
+567	M|almost
+568	M|while (taking the chance)
+569	M|fault, cause
+570	T|Reading: what is the ad about?
+571	T|This question type (questions 5~8)
+572	T|A short ad of 1~2 lines. Choose what it is about: a product, a place, a campaign, a warning, how to use something.
+573	T|Look for key words: ⟦1⟧ → a drink, ⟦2⟧ → a campaign.
+574	M|campaign
+575	M|product information
+576	M|how to use
+577	M|warnings, cautions
+578	M|exchange
+579	T|Reading: graphs·notices, choose what matches
+580	T|Event notices, graphs, short news. Choose the one that matches. Check the target group, the period and the percentages.
+581	T|for whom
+582	T|period
+583	T|or more / or less
+584	T|but (condition)
+585	T|except
+586	M|period
+587	M|ratio, rate
+588	M|or more
+589	M|except
+590	T|Reading: putting sentences in order (TOPIK II)
+591	T|This question type (questions 13~15)
+592	T|Like TOPIK I, but the sentences are longer. Use pointing words and linking words as clues.
+593	T|points back to something before → not the first sentence
+594	T|result
+595	T|accordingly
+596	T|meanwhile
+597	M|this kind of
+598	M|as a result
+599	M|accordingly
+600	M|meanwhile
+601	T|This question type (questions 16~24)
+602	T|Explanatory texts or life stories. Questions: what goes in the blank, an adverb or linking word, the writer's feelings, the content.
+603	T|rather, on the contrary
+604	T|moreover
+605	T|although… but
+606	T|in the end
+607	T|when it actually comes to it
+608	T|anyway
+609	M|on the contrary
+610	M|moreover
+611	M|although
+612	M|in the end
+613	M|when it actually comes to it
+614	M|anyway
+615	T|Reading: newspaper headlines
+616	T|This question type (questions 25~27)
+617	T|Headlines are short, with shortened words and figurative words. Change them into a full sentence in your head.
+618	T|the peak
+619	T|no progress, standing still
+620	T|rise fast / fall fast
+621	T|to hold back
+622	T|to be criticized
+623	T|a good sign (warm wind)
+624	T|a danger sign (red light)
+625	T|crowded
+626	T|slowing down
+627	M|sharp increase
+628	M|sharp fall
+629	M|no progress
+630	M|danger sign
+631	M|good sign
+632	M|slowing down
+633	T|Reading: finding the main topic
+634	T|This question type (questions 35~38)
+635	T|Read 1 paragraph and choose the ⟦1⟧ (what the writer wants to say). It is usually after ⟦2⟧ or in a sentence with ⟦3⟧.
+636	T|Careful: a choice that is a detail may be true but is not the main topic.
+637	M|main topic
+638	M|above all
+639	M|we should…
+640	T|Reading: inserting a sentence (TOPIK II)
+641	T|This question type (questions 39~41)
+642	T|Choose the place ㉠~㉣ where the [보기] sentence fits. Find what the pointing words in the sentence (⟦1⟧) point to.
+643	M|this
+644	M|for this
+645	M|even so
+646	M|unlike this
+647	T|Reading: stories, the character's feelings
+648	T|This question type (questions 42~43)
+649	T|A part of a novel. Questions: the feelings of '나' in the underlined part, and the content. The texts in this app are newly written short stories.
+650	T|Look at actions and descriptions: tears, a beating heart, looking down…
+651	T|hurt, disappointed
+652	T|calm, unmoved
+653	T|to hesitate
+654	T|awkward, in a difficult spot
+655	T|proud, satisfied
+656	T|regretful
+657	T|flustered, confused
+658	T|relieved, light
+659	M|hurt, disappointed
+660	M|calm
+661	M|to hesitate
+662	M|awkward
+663	M|proud
+664	M|regretful
+665	T|Reading: opinion texts, the writer's attitude (a taste)
+666	T|This question type (questions 44~50)
+667	T|Opinion pieces or newspaper columns. Questions: the purpose (criticize, call for action, analyze) and the writer's attitude. Levels 5~6: just a taste.
+668	T|to urge, call for
+669	T|to point out a problem
+670	T|to defend, to support
+671	T|careful, cautious
+672	M|to urge
+673	M|to point out
+674	M|to support, defend
+675	M|careful
+676	M|the writer
+677	T|Essential TOPIK I words by topic
+678	T|How to study
+679	T|TOPIK I words come in topic groups. Learn them in groups, and keep studying in the ⟦1⟧ section of this app, which has example sentences and audio.
+680	T|Weather ⟦1⟧
+681	M|clear, sunny
+682	M|cloudy
+683	M|to snow
+684	M|the wind blows
+685	M|warm
+686	M|cool, refreshing
+687	T|Shopping ⟦1⟧
+688	M|to buy
+689	M|to sell
+690	M|cheap
+691	M|expensive
+692	M|to bargain
+693	M|change (money)
+694	T|Transportation ⟦1⟧
+695	M|to ride, to get on
+696	M|to get off
+697	M|to transfer
+698	M|bus stop
+699	M|station
+700	M|to take (time)
+701	T|Health ⟦1⟧
+702	M|sick, hurt
+703	M|to have a fever
+704	M|cough
+705	M|to take medicine
+706	M|to rest
+707	M|to get better
+708	T|School ⟦1⟧
+709	M|homework
+710	M|exam
+711	M|school vacation
+712	M|classroom
+713	M|to ask a question
+714	M|to answer
+715	T|Housework ⟦1⟧
+716	M|to clean
+717	M|to do laundry
+718	M|to wash the dishes
+719	M|to cook
+720	M|to tidy up
+721	M|to throw away
+722	T|Essential TOPIK I grammar
+723	T|These grammar points often appear in TOPIK I. Details and examples are in the ⟦1⟧ section of this app.
+724	T|want to… · ⟦1⟧
+725	T|because / and then… · ⟦1⟧
+726	T|because (+ command) · ⟦1⟧
+727	T|if… · ⟦1⟧
+728	T|but · ⟦1⟧
+729	T|can… · ⟦1⟧
+730	T|try… · ⟦1⟧
+731	T|before… · ⟦1⟧
+732	T|after… · ⟦1⟧
+733	T|be …ing · ⟦1⟧
+734	T|will… · ⟦1⟧
+735	T|have to… · ⟦1⟧
+736	T|TOPIK II level 3 grammar
+737	T|Learn them in pairs with similar meanings and remember the differences.
+738	T|because (by accident, bad result)
+739	T|because I was busy…ing (bad result)
+740	T|not only… but also…
+741	T|while…ing, then change
+742	T|while…
+743	T|since… (time passed)
+744	T|TOPIK II level 4 grammar
+745	T|These appear a lot in reading questions 3~4 (similar meaning) and in writing.
+746	T|it is as good as…
+747	T|it is natural that…
+748	T|there is no way that…
+749	T|as long as…
+750	T|far from…, not even…
+751	T|even though…
+752	T|almost…
+753	T|while you are at it…
+754	T|Sino-Korean words in the news
+755	T|Most news words come from Chinese characters. Learn the sound of each character and you can guess new words. See the ⟦1⟧ section of this app too.
+756	M|increase
+757	M|decrease
+758	M|expansion
+759	M|reduction
+760	M|carrying out
+761	M|measure
+762	M|effect
+763	M|system
+764	T|Confusing particles·endings
+765	T|For English speakers
+766	T|English has no particles (it uses word order and prepositions), so these are easy to confuse. These pairs come up often. Details are in the ⟦1⟧ and ⟦2⟧ sections.
+767	T|은/는 = topic, contrast · 이/가 = new information, the doer (question 누가 → 이/가)
+768	T|에 = place where you are or go · 에서 = place where you do an activity
+769	T|-아서 cannot take a command·suggestion · -(으)니까 can
+770	T|-고 = and (two separate actions) · -아서 = and then (connected actions: 가서 만나다)
+771	M|topic
+772	M|subject
+773	M|at, to
+774	M|at, in (place of action)
+775	T|Proverbs·idioms
+776	T|Why they matter
+777	T|They appear in TOPIK II reading and listening. The meaning is not the same as the words, so you must learn them. If there is a similar English saying, learn them as a pair.
+778	T|to know many people
+779	T|generous, gives a lot
+780	T|very busy
+781	T|keeps secrets
+782	T|kill two birds with one stone
+783	T|a decision that lasts only 3 days
+784	T|very easy (a piece of cake)
+785	T|very hard
+786	T|speak kindly and you will hear kind words back
+787	T|little things add up to something big
+788	M|proverb
+789	M|idiom
+790	M|four-character idiom
+791	M|to know many people
+792	M|generous
+793	T|Random practice
+794	T|Pick an area and 10 or 20 questions. The questions come from the question bank of all TOPIK lessons (more than 100 per area) in a random order, and the choices are mixed too. You will not see the same question again until you have seen every question of the area.
+795	T|TOPIK I practice test
+796	T|How to do it
+797	T|20 questions: listening 10 + reading 10, one of each type, drawn at random from the question bank. Press <b>New test</b> ⟦1⟧ for a different test. Time yourself, about 30 minutes. After you answer, the explanation tells you which lesson to review.
+798	T|Your total score is shown at the end of the page. 16 or more = ready for level 2, 8~15 = level 1, lower = review the basic lessons first (this is only a rough guide).
+799	T|Questions 1~10
+800	T|Listening: answers, places, topics, pictures, content, main idea, announcements, interviews
+801	T|Questions 11~20
+802	T|Reading: topics, blanks, notices, content, order, messages, long texts
+803	T|TOPIK II practice test
+804	T|20 questions at levels 3~4: listening 10 + reading 10, one of each type, drawn at random from the question bank. Press <b>New test</b> ⟦1⟧ for a different test. Time yourself, about 40 minutes. The explanations tell you which lesson to review.
+805	T|16 or more = close to level 4, 10~15 = level 3 (a rough guide). Writing is practiced in the next lesson.
+806	T|Listening: graphs, what is said next, actions, news, main idea, interviews, debates, lectures
+807	T|Reading: grammar, similar meaning, ads, graphs, order, headlines, topics, inserting sentences, stories
+808	T|Writing practice for questions 53·54 + sample answers
+809	T|1. Read the topic and write your own answer on paper or type it (53: 30 minutes including 51~52, 54: 30 minutes). 2. Compare with the sample. 3. Check with the checklist (questions below).
+810	T|Question 53
+811	T|Sample answer 53
+812	T|Question 54
+813	T|<b>요즘 많은 사람들이 SNS를 사용한다. 'SNS의 장점과 단점'에 대해 600~700자로 쓰시오.</b><br>· SNS의 장점은 무엇인가?<br>· SNS의 단점은 무엇인가?<br>· SNS를 바르게 사용하려면 어떻게 해야 하는가?
+814	T|Sample answer 54 (shortened)
+815	M|level of satisfaction
+816	M|response (survey)
+817	M|to be named, to be picked
+818	M|to communicate
+819	M|critical
+820	T|Trap choices
+821	T|Common traps
+822	T|If you know the patterns of wrong choices, you can cross them out fast.
+823	T|① Same words you heard
+824	T|It has words you heard, but the meaning is different
+825	T|② Person changed
+826	T|The man did it → the choice says the woman did it
+827	T|③ Time changed
+828	T|⟦1⟧ (did) ↔ ⟦2⟧ (will do)
+829	T|④ Too strong
+830	T|⟦1⟧ that the text did not say
+831	T|⑤ Partly true
+832	T|Half right, half wrong
+833	T|⑥ Numbers changed
+834	T|Dates, prices, amounts
+835	M|trap
+836	M|all
+837	M|never, absolutely
+838	M|must, surely
+839	M|some, a part
+840	T|Introduction to the TOPIK speaking test
+841	T|What is it?
+842	T|The ⟦1⟧ is a separate test from TOPIK I·II. It is done on a computer: you see the question on the screen, speak into a microphone, and the system records your voice (⟦2⟧).
+843	T|There are about 6 questions. Each question has ⟦1⟧ (preparation time) and then ⟦2⟧ (answer time). Results are given as a level.
+844	T|The number of questions, time and test places can change, and some countries do not have it yet. Check topik.go.kr first.
+845	T|⟦1⟧ · answer simple questions about yourself
+846	T|⟦1⟧ · look at a picture and play a role
+847	T|⟦1⟧ · tell a story from several pictures
+848	T|⟦1⟧ · listen and continue the conversation
+849	T|⟦1⟧ · explain a graph
+850	T|⟦1⟧ · give your opinion
+851	M|speaking
+852	M|recording
+853	M|preparation time
+854	M|answer
+855	M|assessment
+856	T|Answering questions·speaking from pictures
+857	T|Answering questions
+858	T|Answer in full sentences and add 1 reason. Don't just answer '네'.
+859	T|Telling a story from pictures
+860	T|Use order words: ⟦1⟧.
+861	T|Giving your opinion
+862	T|Sample answers
+863	M|to think
+864	T|Country Name and Flag
+865	T|Quick facts ⟦1⟧
+866	T|The Korean flag ⟦1⟧ ⟦2⟧
+867	T|Official name
+868	T|⟦1⟧ ⟦2⟧<br>Republic of Korea
+869	T|Short name
+870	T|In English
+871	T|Republic of Korea (South Korea)
+872	T|National flag
+873	T|National anthem
+874	T|National flower
+875	T|⟦1⟧ ⟦2⟧ (a pink or light purple flower)
+876	T|The flag ⟦1⟧
+877	T|The white background means peace and purity. The red and blue circle in the middle means two opposite things that live together (yin and yang).
+878	T|The 4 groups of black lines in the 4 corners mean sky, earth, water and fire.
+879	T|The name "Korea"
+880	T|The word Korea comes from the name of an old kingdom, ⟦1⟧ ⟦2⟧. In English, people say "Korea" or "South Korea".
+881	T|Koreans often call their own country ⟦1⟧ or ⟦2⟧ ⟦3⟧, which means "our country".
+882	T|Anthem and national flower
+883	T|The national anthem ⟦1⟧ has 4 verses. It is played at ceremonies and before sports games.
+884	T|The ⟦1⟧ flower blooms for many months, from summer to autumn. Its name means "never ending", and it stands for the patience and strength of Korean people.
+885	T|Good to know ⟦1⟧
+886	T|On important national days, like March 1 and August 15, many homes and offices put up the ⟦1⟧.
+887	T|Useful sentences ⟦1⟧
+888	T|I am American. I am learning Korean.
+889	T|The Korean flag has white, red, blue and black.
+890	T|Learn more⟦1⟧
+891	T|The flag and anthem ⟦1⟧
+892	T|When the anthem ⟦1⟧ is played at a ceremony, Koreans stand up and put their right hand on their chest. Foreigners can just stand quietly.
+893	T|Where does "Korea" come from? ⟦1⟧
+894	T|The name Korea comes from the kingdom of ⟦1⟧ (918–1392). Koreans call their country ⟦2⟧ or ⟦3⟧ (our country).
+895	T|South Korea and North Korea ⟦1⟧
+896	T|This app talks about ⟦1⟧ (South Korea). North Korea is called ⟦2⟧. The two sides became separate between 1945 and 1953.
+897	T|Say it like this ⟦1⟧
+898	T|Saying where you are from
+899	T|I am from Nepal.
+900	T|Asking someone's country
+901	T|Where are you from?
+902	T|Asking the name of something
+903	T|What is the name of this flower?
+904	T|Words ⟦1⟧
+905	M|Republic of Korea
+906	M|Korea
+907	M|Korean flag
+908	M|national anthem
+909	M|national flower
+910	M|our country
+911	T|Capital and Population
+912	T|The capital ⟦1⟧ ⟦2⟧ and the ⟦3⟧ ⟦4⟧ river
+913	T|Capital
+914	T|⟦1⟧ ⟦2⟧ (Seoul)
+915	T|People in Seoul
+916	T|about 9 million
+917	T|Total population
+918	T|about 51 million
+919	T|Area
+920	T|about 100,000 km² (a little bigger than Portugal)
+921	T|Language
+922	T|Korean ⟦1⟧ ⟦2⟧
+923	T|Writing system
+924	T|Seoul
+925	T|The ⟦1⟧ river flows through the middle of the city. Seoul has been the capital since 1394.
+926	T|The city has old palaces, tall buildings and many subway lines. Almost half of the country's people live in Seoul and the cities around it.
+927	T|People
+928	T|More than 8 in 10 Koreans live in cities. Now very few babies are born, and the number of old people is growing.
+929	T|More than 2 million foreigners live in Korea to work or study.
+930	T|Language and writing
+931	T|The whole country uses one language, Korean, written in ⟦1⟧. Many words come from Chinese, and now there are many words from English too.
+932	T|The name ⟦1⟧ is a native Korean word meaning "capital". Most other cities have names that come from Chinese characters.
+933	T|Korea is a small country, but it has a lot of people: about 51 million, almost as many as England, in a smaller area.
+934	T|Seoul is the capital of Korea.
+935	T|There are really a lot of people in Seoul.
+936	T|Getting around Seoul ⟦1⟧
+937	T|The subway ⟦1⟧ has more than 20 lines, with signs in English. Use a ⟦2⟧ (T-money) card: buy it at a convenience store and top it up. If you change between bus and subway within 30 minutes, it is free or costs only a little more.
+938	T|Registering as a foreigner ⟦1⟧
+939	T|Foreigners who stay more than 90 days must register at the immigration office ⟦1⟧ within 90 days and get an ⟦2⟧ (residence card). You need this card to open a bank account and to get a SIM card.
+940	T|Must-have apps ⟦1⟧
+941	T|Maps: ⟦1⟧ or ⟦2⟧ (Google Maps does not work well in Korea). Chat: ⟦3⟧. Taxi: ⟦4⟧.
+942	T|Asking the way to the station
+943	T|Where is the subway station?
+944	T|Topping up your card
+945	T|Please top up my T-money card. 10,000 won.
+946	T|Asking which subway line
+947	T|Which line do I take to Gangnam Station?
+948	M|capital city
+949	M|population
+950	M|city
+951	M|countryside
+952	M|Korean (language)
+953	M|foreigner
+954	T|Government and Economy
+955	T|The National Assembly building ⟦1⟧ ⟦2⟧ by the Han River
+956	T|System
+957	T|Democratic republic
+958	T|Leader
+959	T|President ⟦1⟧ ⟦2⟧: elected by the people for 5 years, only one term
+960	T|Parliament
+961	T|Money
+962	T|Bills
+963	T|1,000 · 5,000 · 10,000 · 50,000 won
+964	T|Coins
+965	T|10 · 50 · 100 · 500 won
+966	T|Main exports
+967	T|computer chips, cars, phones, ships
+968	T|Economy
+969	T|After the war ended in 1953, Korea was very poor. Later the economy grew very fast, and Korea became an industrial country.
+970	T|Companies you probably know, like Samsung, Hyundai, LG and Kia, are Korean companies.
+971	T|Korea and the world
+972	T|Korea trades with almost every country in the world, and its products are sold everywhere.
+973	T|Many international students come to Korea to study and work, and many Korean tourists travel abroad.
+974	T|Money and prices
+975	T|The pictures on the bills are important people in history: the 10,000 won bill shows King Sejong, and the 50,000 won bill shows ⟦1⟧ ⟦2⟧.
+976	T|Prices in Korea may be higher than in your country. One meal at a restaurant is about 9,000–12,000 won, and one bus ride is about 1,500 won.
+977	T|1,000 won is read ⟦1⟧ ⟦2⟧, and 10,000 won is read ⟦3⟧ ⟦4⟧. Korean counts in units of ten thousand ⟦5⟧. English has no single word for this, so 10,000 is "one 만", not "ten thousand".
+978	T|How much is this?
+979	T|It's 10,000 won.
+980	T|Changing money ⟦1⟧
+981	T|It is often best to bring US dollars and change them into ⟦1⟧ in Korea. Money exchange shops ⟦2⟧ in the city (for example in Myeongdong) usually give a better rate than the airport. Take your passport with you.
+982	T|Opening a bank account ⟦1⟧
+983	T|You need your residence card, a Korean phone number and a document from your university or workplace. Banks are open 9:00–16:00, Monday to Friday. A ⟦1⟧ (debit card) works almost everywhere.
+984	T|Sending money home ⟦1⟧
+985	T|To send money to your country, use a bank or an international transfer service ⟦1⟧ in an app. Check the fee and the exchange rate before you send.
+986	T|At a money exchange
+987	T|Please change dollars into won.
+988	T|At the bank
+989	T|I'd like to open an account.
+990	T|Asking the price
+991	M|president
+992	M|government
+993	M|National Assembly
+994	M|Korean money
+995	M|money
+996	M|economy
+997	T|Land and Sea
+998	T|Mount ⟦1⟧ ⟦2⟧ in the east
+999	T|Location

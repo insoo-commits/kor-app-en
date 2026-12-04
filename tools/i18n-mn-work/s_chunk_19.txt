@@ -1,0 +1,1000 @@
+19000	My older brother works in Seoul.	우리 오빠는 서울에서 일해요.
+19001	my, our	우리
+19002	Jinha has two older brothers.	진하 씨는 오빠가 두 명 있어요.
+19003	Busan is in the south of Korea.	부산은 한국의 남쪽에 있어요.
+19004	In winter, birds go south.	겨울에는 새들이 남쪽으로 가요.
+19005	Aisha dances well.	아이샤 씨는 춤을 잘 춰요.
+19006	I danced with my friends at the festival.	축제에서 친구들과 춤을 췄어요.
+19007	I have classes in the daytime and work part-time at night.	낮에는 수업이 있고 밤에는 아르바이트를 해요.
+19008	In summer the days are long.	여름에는 낮이 길어요.
+19009	I studied until late last night.	어젯밤에 늦게까지 공부했어요.
+19010	Don't walk alone at night.	밤에 혼자 걷지 마세요.
+19011	Gangnam Style is a song by PSY released in 2012.	강남스타일은 이천십이 년에 나온 싸이의 노래예요.
+19012	It became famous around the world for its horse-riding dance.	말을 타는 것 같은 춤으로 전 세계에서 유명해졌어요.
+19013	horse	말
+19014	to seem like	-는 것 같다
+19015	to become famous	유명해지다
+19016	Gangnam is the area south of the Han River in Seoul.	강남은 서울 한강의 남쪽 지역이에요.
+19017	Han River	한강
+19018	area	지역
+19019	The song talks about a person who is warm in the day and hot at night.	노래에서는 낮에는 따뜻하고 밤에는 뜨거운 사람을 이야기해요.
+19020	to talk about	이야기하다
+19021	Every Korean sings along to '오빤 강남스타일'.	'오빤 강남스타일'은 한국 사람이면 누구나 따라 해요.
+19022	older brother (from a woman)	오빠
+19023	to follow along	따라 하다
+19024	'아파트' is short for the English word apartment.	한국어 '아파트'는 [아파트]로 읽어요. 영어 apartment를 줄인 말이에요.
+19025	'따라 부르다' = to sing along.	'따라 부르다' = 노래를 같이 부르다.
+19026	My friend lives in an apartment near the school.	제 친구는 학교 근처 아파트에 살아요.
+19027	This apartment building has fifteen floors.	이 아파트는 십오 층이에요.
+19028	I played games with friends on the weekend.	주말에 친구들과 게임을 했어요.
+19029	to do, to play	하다
+19030	Don't play too many phone games.	휴대폰 게임을 너무 많이 하지 마세요.
+19031	If you have a question, raise your hand.	질문이 있으면 손을 드세요.
+19032	to raise one's hand	손을 들다
+19033	I stacked the boxes in the corner of the room.	상자를 방 구석에 쌓았어요.
+19034	corner	구석
+19035	I want to gain a lot of good experience in Korea.	한국에서 좋은 경험을 많이 쌓고 싶어요.
+19036	to be excited, fun	신나다
+19037	Vacation has started, so I'm really excited.	방학이 시작돼서 정말 신나요.
+19038	to be excited	신나다
+19039	Listening to upbeat music makes me feel good.	신나는 음악을 들으면 기분이 좋아요.
+19040	fun, upbeat	신나다
+19041	mood	기분
+19042	APT. is a song sung by BLACKPINK's Rosé and Bruno Mars.	APT.는 블랙핑크 로제와 브루노 마스가 함께 부른 노래예요.
+19043	BLACKPINK	블랙핑크
+19044	The title comes from '아파트', a Korean drinking game.	제목은 한국의 술자리 게임 '아파트'에서 왔어요.
+19045	to come from	-에서 오다
+19046	Several people stack their hands while singing '아파트, 아파트'.	여러 사람이 손을 쌓으면서 '아파트, 아파트' 하고 노래해요.
+19047	several	여러
+19048	The song is very easy and fun, so people all over the world sang along.	노래가 아주 쉽고 신나서 전 세계 사람들이 따라 불렀어요.
+19049	fun, exciting	신나다
+19050	to sing along	따라 부르다
+19051	In Korean, '아파트' is a big building with many homes in it.	한국어로 '아파트'는 큰 건물에 여러 집이 있는 곳이에요.
+19052	'힘을 주다' = to encourage, to give strength.	'힘을 주다' = 용기를 주다, to encourage.
+19053	'방탄' = bulletproof. 방탄소년단 = Bulletproof Boy Scouts.	'방탄'은 총알을 막는다는 뜻이에요. 방탄소년단 = Bulletproof Boy Scouts.
+19054	My favorite singer is IU.	제가 제일 좋아하는 가수는 아이유예요.
+19055	My dream is to become a singer.	제 꿈은 가수가 되는 거예요.
+19056	lyrics	가사
+19057	I really like the lyrics of this song.	이 노래 가사가 너무 좋아요.
+19058	I study Korean while reading the lyrics.	가사를 보면서 한국어를 공부해요.
+19059	strength, energy	힘
+19060	I feel energized after eating.	밥을 먹으니까 힘이 나요.
+19061	to feel energized	힘이 나다
+19062	This box is heavy, so it takes a lot of strength.	이 상자는 무거워서 힘이 많이 들어요.
+19063	to take effort	힘이 들다
+19064	This room is bright because the window is big.	이 방은 창문이 커서 밝아요.
+19065	Maria has a cheerful personality.	마리아 씨는 성격이 밝아요.
+19066	bright, cheerful	밝다
+19067	fan	팬
+19068	I'm a fan of a soccer team.	저는 축구 팀 팬이에요.
+19069	There are a lot of fans in front of the concert hall.	공연장 앞에 팬들이 많이 있어요.
+19070	Dynamite is a song BTS released in 2020.	Dynamite는 방탄소년단이 이천이십 년에 낸 노래예요.
+19071	BTS	방탄소년단
+19072	to release	내다
+19073	The lyrics are all in English, but it is a song by Korean singers.	가사는 모두 영어지만 한국 가수의 노래예요.
+19074	It is a bright song made to give people strength during hard times.	힘든 시기에 사람들에게 힘을 주려고 만든 밝은 노래예요.
+19075	period, time	시기
+19076	strength	힘
+19077	In English, 방탄소년단 is called BTS.	방탄소년단은 영어로 BTS라고 해요.
+19078	The fans are called '아미' (ARMY).	팬들은 '아미'라고 불러요.
+19079	Dynamite는 몇 년에 나왔어요?	
+19080	BTS 팬은 무엇이라고 불러요?	
+19081	'보고 싶어요' = I miss you.	'보고 싶어요'는 그리운 사람에게 하는 말이에요. 영어 'I miss you'와 같아요.
+19082	'봄날' = 봄 (spring) + 날 (day).	'봄날'은 봄 + 날(날짜, day)이에요.
+19083	In spring, many flowers bloom.	봄에는 꽃이 많이 피어요.
+19084	Jeonju University is very pretty in spring.	전주대학교는 봄에 아주 예뻐요.
+19085	I'm going to America during winter vacation.	겨울 방학에 미국에 가요.
+19086	America	미국
+19087	I miss my family back home.	고향에 있는 가족이 보고 싶어요.
+19088	I really want to see that movie.	그 영화를 정말 보고 싶어요.
+19089	to want to see	보고 싶다
+19090	I'm waiting for a friend at the bus stop.	버스 정류장에서 친구를 기다려요.
+19091	I'm sad because my friend went back home.	친구가 고향으로 돌아가서 슬퍼요.
+19092	Yesterday I watched a sad movie and cried.	어제 슬픈 영화를 보고 울었어요.
+19093	Spring Day (봄날) is a quiet, sad song by BTS.	봄날은 방탄소년단의 조용하고 슬픈 노래예요.
+19094	spring day	봄날
+19095	It sings about waiting for a friend you miss.	보고 싶은 친구를 기다리는 마음을 노래해요.
+19096	It says we can meet again when winter is over and spring comes.	겨울이 지나고 봄이 오면 다시 만날 수 있다고 해요.
+19097	In Korea, many people listen to this song in winter.	한국에서는 겨울에 이 노래를 많이 들어요.
+19098	'보고 싶다' appears very often in songs.	'보고 싶다'는 노래에 아주 자주 나오는 말이에요.
+19099	Korean has many words that copy sounds: 뚜두뚜두, 쿵쿵, 똑똑.	한국어에는 소리를 흉내 내는 말이 많아요: 뚜두뚜두, 쿵쿵, 똑똑.
+19100	'인기가 많다' = very popular.	'인기가 많다' = 많은 사람이 좋아하다.
+19101	gun	총
+19102	Police officers carry guns.	경찰은 총을 가지고 다녀요.
+19103	You can't buy a gun in Korea.	한국에서는 총을 살 수 없어요.
+19104	There's a strange sound coming from outside.	밖에서 이상한 소리가 나요.
+19105	Please turn up the TV a little.	텔레비전 소리를 좀 키워 주세요.
+19106	to turn up	키우다
+19107	to imitate	흉내 내다
+19108	Tom imitated the professor's voice.	톰 씨가 교수님 목소리를 흉내 냈어요.
+19109	My friend imitates a cat's sound.	친구가 고양이 소리를 흉내 내요.
+19110	shape	모양
+19111	This bread is star-shaped.	이 빵은 별 모양이에요.
+19112	The shape is the same, but the color is different.	모양은 같지만 색이 달라요.
+19113	I like fruit. I especially like strawberries.	저는 과일을 좋아해요. 특히 딸기를 좋아해요.
+19114	It's especially hot today.	오늘은 특히 더워요.
+19115	DDU-DU DDU-DU is a song BLACKPINK released in 2018.	뚜두뚜두는 블랙핑크가 이천십팔 년에 낸 노래예요.
+19116	DDU-DU DDU-DU	뚜두뚜두
+19117	The title copies the sound of a gun.	제목은 총소리를 흉내 낸 말이에요.
+19118	gunshot sound	총소리
+19119	The dance where you make a gun shape with your fingers is famous.	손가락으로 총 모양을 만드는 춤이 유명해요.
+19120	BLACKPINK has four members: Jisoo, Jennie, Rosé and Lisa.	블랙핑크는 지수, 제니, 로제, 리사 네 명이에요.
+19121	Lisa is from Thailand, so the group is especially popular in Southeast Asia.	리사는 태국 사람이라서 동남아시아에서 특히 인기가 많아요.
+19122	'-만에' = within (a time).	'-만에'는 시간이 얼마 걸렸는지 말해요: 하루 만에 = within one day.
+19123	Like the longyi in Myanmar, Korea has traditional clothes called hanbok.	미얀마의 론지처럼 한국에도 한복이라는 전통 옷이 있어요.
+19124	The sunlight is strong today.	오늘은 햇빛이 강해요.
+19125	Sam is strong, so he doesn't catch colds easily.	샘 씨는 몸이 강해서 감기에 잘 안 걸려요.
+19126	heart, mind	마음
+19127	I got a present, so my heart feels warm.	선물을 받아서 마음이 따뜻해요.
+19128	heart	마음
+19129	Dilnoza is kind-hearted.	딜노자 씨는 마음이 착해요.
+19130	I get up at seven every day.	저는 매일 일곱 시에 일어나요.
+19131	Please stand up from your seat.	자리에서 일어나 주세요.
+19132	hanbok	한복
+19133	I wore hanbok at the Jeonju Hanok Village.	전주 한옥마을에서 한복을 입었어요.
+19134	How much is it to rent a hanbok?	한복을 빌리는 데 얼마예요?
+19135	to rent	빌리다
+19136	Kimchi is a traditional Korean food.	김치는 한국의 전통 음식이에요.
+19137	Uzbekistan's traditional food is plov.	우즈베키스탄의 전통 음식은 플로프예요.
+19138	How You Like That is a BLACKPINK song released in 2020.	How You Like That은 이천이십 년에 나온 블랙핑크의 노래예요.
+19139	It sings about a strong heart that gets up again even after hard times.	힘든 일이 있어도 다시 일어나는 강한 마음을 노래해요.
+19140	In the music video, they wear hanbok.	뮤직비디오에는 한복을 입은 모습이 나와요.
+19141	music video	뮤직비디오
+19142	appearance	모습
+19143	Hanbok is Korea's traditional clothing.	한복은 한국의 전통 옷이에요.
+19144	This music video was watched by a huge number of people in just one day.	이 뮤직비디오는 하루 만에 아주 많은 사람이 봤어요.
+19145	'여러 번' = many times.	'여러 번' = 많은 번, many times.
+19146	'-아/어 봐요' = let's try it.	'-아/어 봐요'는 한번 해 보자는 말이에요.
+19147	There are ten members in our club.	우리 동아리에는 멤버가 열 명 있어요.
+19148	Which member of this group do you like most?	이 그룹에서 어느 멤버를 제일 좋아해요?
+19149	Students come from many countries around the world.	세계 여러 나라에서 학생들이 와요.
+19150	I want to travel around the world.	저는 세계 여행을 하고 싶어요.
+19151	This cafe has a nice atmosphere.	이 카페는 분위기가 좋아요.
+19152	atmosphere	분위기
+19153	It's before the exam, so the classroom is quiet.	시험 전이라서 교실 분위기가 조용해요.
+19154	The class time changes from next week.	수업 시간이 다음 주부터 바뀌어요.
+19155	The traffic light turned green.	신호등이 초록색으로 바뀌었어요.
+19156	The higher the level, the harder this game gets.	이 게임은 단계가 높을수록 어려워요.
+19157	Try it slowly, starting from the first step.	첫 번째 단계부터 천천히 해 보세요.
+19158	Next Level is a song aespa sang in 2021.	Next Level은 에스파가 이천이십일 년에 부른 노래예요.
+19159	aespa	에스파
+19160	aespa has four members, and they tell a story about a virtual world.	에스파는 멤버가 네 명이고, 가상 세계의 이야기를 해요.
+19161	virtual	가상
+19162	The mood changes several times during the song.	노래 중간에 분위기가 여러 번 바뀌어요.
+19163	several times	여러 번
+19164	The title means 'the next stage'.	제목은 '다음 단계'라는 뜻이에요.
+19165	stage, level	단계
+19166	Let's go to the next level in studying Korean too!	한국어를 공부할 때도 다음 단계로 가 봐요!
+19167	'부끄러워하다' is used for other people.	'부끄러워하다'는 다른 사람이 부끄러워할 때 써요.
+19168	'십 대' = ages 10–19, '이십 대' = ages 20–29.	'십 대' = 10~19살, '이십 대' = 20~29살.
+19169	shy	부끄럽다
+19170	I'm shy about speaking in front of people.	사람들 앞에서 말하는 게 부끄러워요.
+19171	in front of	앞
+19172	shy, embarrassed	부끄럽다
+19173	I was embarrassed by my wrong pronunciation.	틀린 발음이 부끄러웠어요.
+19174	embarrassed	부끄럽다
+19175	sport	운동
+19176	The professor speaks too fast.	교수님 말씀이 너무 빨라요.
+19177	This laptop is good because it's light.	이 노트북은 가벼워서 좋아요.
+19178	I eat light in the morning.	아침에는 가볍게 먹어요.
+19179	Summer in Korea is hot and rainy.	한국의 여름은 덥고 비가 많이 와요.
+19180	I want to go to the beach during summer vacation.	여름 방학에 바다에 가고 싶어요.
+19181	Super Shy is a song NewJeans released in summer 2023.	Super Shy는 뉴진스가 이천이십삼 년 여름에 낸 노래예요.
+19182	NewJeans	뉴진스
+19183	It sings about feeling shy in front of someone you like.	좋아하는 사람 앞에서 부끄러워하는 마음을 노래해요.
+19184	to feel shy	부끄러워하다
+19185	feeling	마음
+19186	It has a fast and light rhythm.	빠르고 가벼운 리듬이 특징이에요.
+19187	rhythm	리듬
+19188	characteristic	특징
+19189	'shy' in Korean is '부끄럽다'.	'shy'는 한국어로 '부끄럽다'예요.
+19190	NewJeans is very popular with teens and people in their twenties.	뉴진스는 십 대와 이십 대에게 인기가 많아요.
+19191	teens	십 대
+19192	twenties	이십 대
+19193	'shy'는 한국어로?	
+19194	'세계적으로' = worldwide.	'-적으로'는 '-한 면에서'라는 뜻이에요: 세계적으로 = worldwide.
+19195	'-기 좋아요' = good for...ing: 듣기 좋아요 (good to listen to).	'-기 좋아요'는 하기에 좋다는 말이에요: 듣기 좋아요.
+19196	Parents' love is really great.	부모님의 사랑은 정말 커요.
+19197	This movie is a love story.	이 영화는 사랑 이야기예요.
+19198	arrow	화살
+19199	The arrow hit the center of the target.	화살이 과녁 가운데에 맞았어요.
+19200	target	과녁
+19201	Follow the arrow on the sign.	표지판의 화살을 따라 가세요.
+19202	sign	표지판
+19203	Today I'll treat you to coffee.	오늘은 제가 커피를 쏠게요.
+19204	to treat (slang)	쏘다
+19205	I tried shooting a bow at the festival.	축제에서 활을 쏘아 봤어요.
+19206	In class, three people made one group.	수업에서 세 명이 한 그룹이 됐어요.
+19207	We do the group presentation next week.	그룹 발표를 다음 주에 해요.
+19208	soft, gentle	부드럽다
+19209	This bread is very soft.	이 빵은 아주 부드러워요.
+19210	soft	부드럽다
+19211	Professor Sim Yeongguk has a gentle voice.	심영국 교수님은 목소리가 부드러워요.
+19212	gentle	부드럽다
+19213	Cupid is a song FIFTY FIFTY sang in 2023.	Cupid는 피프티피프티가 이천이십삼 년에 부른 노래예요.
+19214	FIFTY FIFTY	피프티피프티
+19215	Cupid is a god who shoots arrows of love.	큐피드는 사랑의 화살을 쏘는 신이에요.
+19216	Cupid	큐피드
+19217	god	신
+19218	The song talks about wanting to find love.	노래는 사랑을 찾고 싶은 마음을 이야기해요.
+19219	They were a new group from a small entertainment agency, but they became famous worldwide.	작은 기획사의 새 그룹이었지만 세계적으로 유명해졌어요.
+19220	entertainment agency	기획사
+19221	worldwide	세계적으로
+19222	It's a soft, easy song, so it's good to listen to while studying.	부드럽고 편한 노래라서 공부할 때 듣기 좋아요.
+19223	comfortable, easy	편하다
+19224	'용기 있다' = brave.	'용기 있다'는 겁내지 않는다는 뜻이에요.
+19225	'누군가' = someone.	'누군가'는 모르는 어떤 사람이에요.
+19226	Japan	일본
+19227	I'm going on a trip to Japan during vacation.	방학에 일본으로 여행을 가요.
+19228	Of Japanese foods, I like sushi.	일본 음식 중에서 초밥을 좋아해요.
+19229	sushi	초밥
+19230	courage	용기
+19231	I worked up the courage and asked the professor a question.	용기를 내서 교수님께 질문했어요.
+19232	to muster courage	용기를 내다
+19233	I needed courage when I first came to Korea.	처음 한국에 올 때 용기가 필요했어요.
+19234	First wash your hands, then eat.	먼저 손을 씻고 밥을 먹어요.
+19235	colorful, fancy	화려하다
+19236	The wedding clothes are really fancy.	결혼식 옷이 정말 화려해요.
+19237	fancy	화려하다
+19238	The streets of Seoul are very colorful at night.	밤에 서울 거리는 아주 화려해요.
+19239	colorful, flashy	화려하다
+19240	A new music video came out today.	새 뮤직비디오가 오늘 나왔어요.
+19241	This music video was filmed in Jeonju.	이 뮤직비디오는 전주에서 찍었어요.
+19242	to film	찍다
+19243	FANCY is a song TWICE released in 2019.	FANCY는 트와이스가 이천십구 년에 낸 노래예요.
+19244	TWICE	트와이스
+19245	TWICE has nine members from Korea, Japan and Taiwan.	트와이스는 한국, 일본, 대만 멤버 아홉 명이에요.
+19246	Taiwan	대만
+19247	'fancy' means to like someone.	'fancy'는 누군가를 좋아한다는 뜻이에요.
+19248	someone	누군가
+19249	It's a brave song about telling someone you like them first.	좋아하는 마음을 먼저 말하는 용기 있는 노래예요.
+19250	The colorful music video is famous too.	색이 화려한 뮤직비디오도 유명해요.
+19251	colorful	화려하다
+19252	'fancy'의 뜻은?	
+19253	Goodbye (to the person leaving)	안녕히 가십시오
+19254	Good night	안녕히 주무십시오
+19255	What's your name?	성함이 어떻게 되십니까?
+19256	Please give me…	주십시오
+19257	Please help	도와주십시오
+19258	Don't do it	하지 마십시오
+19259	Understood	
+19260	That's right	맞습니다
+19261	prohibition	
+19262	my intention	
+19263	suggestion (let's)	
+19264	reason	
+19265	negation	
+19266	can't do	
+19267	behind the house	집 뒤
+19268	under the desk	책상 아래
+19269	in the box	상자 안
+19270	tray	
+19271	thousand	
+19272	younger brother	남동생
+19273	Choose the one that does not match the content	
+19274	Choose the one that matches the content	
+19275	Put them in the right order	
+19276	Choose the topic	
+19277	The correct one	
+19278	The longest one	
+19279	The first one	
+19280	The wrong one (not correct)	
+19281	Main idea (what the speaker most wants to say)	
+19282	New words	
+19283	Place	
+19284	Time	
+19285	Topic of the text	
+19286	The correct order	
+19287	The answer that follows	
+19288	Where to put the sentence	
+19289	What is said next	
+19290	What the person will do next	
+19291	Question	
+19292	Words of thanks	
+19293	Something already done	
+19294	The next words	
+19295	Reason	
+19296	Where is this place?	
+19297	What are they talking about?	
+19298	Who is speaking?	
+19299	Why do they say it?	
+19300	The writer	
+19301	The date it was written	
+19302	The purpose of the writing	
+19303	Where it was written	
+19304	Submit → choose answers → check	
+19305	Log in → choose answers → check → submit	
+19306	Check → log in → submit	
+19307	Choose answers → log in → submit	
+19308	Listen again	
+19309	Submit your answers	
+19310	Delete your answer	
+19311	Go to the next question	
+19312	Time already used	
+19313	Time left	
+19314	Test start time	
+19315	Break time	
+19316	Read both questions first, then read the text	
+19317	Read only the second question	
+19318	Guess without reading	
+19319	Read the text three times	
+19320	Your friend's name	
+19321	Answer sheet: all filled in and the numbers match	
+19322	Your phone	
+19323	Study the 'main idea' lesson and practice that type of question	
+19324	Study only new words	
+19325	Stop studying listening	
+19326	Take the test again right away	
+19327	Causes → future → results	
+19328	Survey → results → causes → future	
+19329	Opinion → results	
+19330	Future → survey	
+19331	Raise the topic and the issue	
+19332	Detailed examples	
+19333	The final suggestion	
+19334	A long personal story	
+19335	Answer only the easy questions	
+19336	Answer all 3 questions in the body	
+19337	Answer only the first question	
+19338	No need to answer; write whatever you like	
+19339	Leave 1 box empty	
+19340	Leave 3 lines	
+19341	Write big letters	
+19342	Underline it	
+19343	Proud, satisfied	
+19344	Hurt, disappointed	
+19345	Hesitating	
+19346	Scared	
+19347	Happy	
+19348	Hesitating, can't decide	
+19349	Angry	
+19350	Sleeping	
+19351	Hurt, a little sad (feeling let down)	
+19352	Excited	
+19353	Relieved	
+19354	Light and free (a burden is gone)	
+19355	Jealous	
+19356	Embarrassed	
+19357	Lonely	
+19358	Tired	
+19359	Bored	
+19360	Excited (heart fluttering)	
+19361	Relaxed	
+19362	Grateful	
+19363	Feeling wronged (unfairly blamed)	
+19364	Proud	
+19365	Calm	
+19366	Delighted	
+19367	Embarrassed (awkward)	
+19368	Hungry	
+19369	Satisfied	
+19370	Sorry it's over; a pity	
+19371	Comfortable	
+19372	Sure	
+19373	At a loss (don't know what to do)	
+19374	Nervous	
+19375	Empty	
+19376	Overwhelmed (with joy or too much)	
+19377	To call for action	
+19378	To praise	
+19379	To refuse	
+19380	To forget	
+19381	To agree with	
+19382	To celebrate	
+19383	To be concerned about	
+19384	To ignore	
+19385	To explain kindly	
+19386	To report neutrally	
+19387	To criticize	
+19388	To insist, to argue	
+19389	To agree	
+19390	To ask	
+19391	To point out (a problem)	
+19392	To decide	
+19393	To hide	
+19394	To propose	
+19395	To apologise	
+19396	To complain	
+19397	To emphasise	
+19398	To delay	
+19399	To doubt	
+19400	Neutral	
+19401	Hopeful	
+19402	Doubtful, sceptical	
+19403	To defend, to support	
+19404	To avoid	
+19405	To question	
+19406	To attack	
+19407	Careful, cautious	
+19408	Careless	
+19409	Quick	
+19410	Rude	
+19411	Sunny	
+19412	Cloudy	
+19413	Hot	
+19414	Cold	
+19415	To get off	
+19416	To transfer	
+19417	To drive	
+19418	To park	
+19419	Salary	
+19420	Change (money)	
+19421	Fare	
+19422	Gift	
+19423	Doing laundry	
+19424	Washing the dishes	
+19425	Mopping the floor	
+19426	Cooking	
+19427	Light (not heavy)	
+19428	Heavy	
+19429	Bright	
+19430	Cheap	
+19431	To wait	
+19432	To get on	
+19433	To walk	
+19434	To borrow	
+19435	To buy	
+19436	To lend	
+19437	To return	
+19438	Dirty	
+19439	Busy	
+19440	Noisy	
+19441	Quiet	
+19442	A nap	
+19443	Oversleeping	
+19444	Staying up late	
+19445	Getting up early	
+19446	Wet	
+19447	Dark	
+19448	Cool (pleasantly)	
+19449	Full	
+19450	Sleepy	
+19451	Thirsty	
+19452	Clean	
+19453	Wide	
+19454	To sell	
+19455	To study abroad	
+19456	To skip class	
+19457	To enter school	
+19458	To graduate	
+19459	A plan for a trip	
+19460	A letter	
+19461	A meeting room	
+19462	An appointment, a promise	
+19463	Phone number	
+19464	Address	
+19465	Name	
+19466	Age	
+19467	Easy	
+19468	Difficult	
+19469	Boring	
+19470	Funny	
+19471	To call	
+19472	To leave	
+19473	To arrive	
+19474	Big	
+19475	Near	
+19476	Far	
+19477	A headache	
+19478	Medicine	
+19479	A fever	
+19480	A cold	
+19481	Money	
+19482	A party	
+19483	A present	
+19484	Free	
+19485	Lazy	
+19486	To learn	
+19487	To lose weight	
+19488	To remember	
+19489	Washing machine	
+19490	Microwave	
+19491	Refrigerator	
+19492	Air conditioner	
+19493	Increase	
+19494	Decrease	
+19495	Expansion	
+19496	Measure	
+19497	Reduction	
+19498	Effect	
+19499	Phenomenon	
+19500	Target group	
+19501	Measures to solve it	
+19502	Impact	
+19503	System	
+19504	Result	
+19505	Stop	
+19506	To cancel	
+19507	To carry out	
+19508	To report	
+19509	A result	
+19510	A rumour	
+19511	A complaint	
+19512	A cause	
+19513	No change	
+19514	A sharp rise	
+19515	A small rise	
+19516	A slow fall	
+19517	To announce	
+19518	A stop	
+19519	A fall (in price or rate)	
+19520	A rise	
+19521	To reduce	
+19522	To give up	
+19523	To change	
+19524	To keep (the same)	
+19525	To end	
+19526	To occur	
+19527	To prevent	
+19528	Prevention	
+19529	Diagnosis	
+19530	Recovery	
+19531	Treatment	
+19532	To review	
+19533	To put into effect	
+19534	Help	
+19535	Plan	
+19536	Profit	
+19537	Damage	
+19538	A meeting	
+19539	A contract	
+19540	A survey, an investigation	
+19541	Students	
+19542	Tourists	
+19543	Workers	
+19544	Residents	
+19545	Rarely	
+19546	Slowly	
+19547	Sharply, rapidly	
+19548	Slightly	
+19549	To compete	
+19550	To support (with money/help)	
+19551	A total	
+19552	A rank	
+19553	A ratio, a rate	
+19554	A price	
+19555	Decline	
+19556	Delay	
+19557	Improvement	
+19558	Pride	
+19559	Hope	
+19560	Joy	
+19561	Concern	
+19562	To introduce (a system)	
+19563	To export	
+19564	To abolish	
+19565	Balance	
+19566	Surplus	
+19567	Growth	
+19568	Shortage	
+19569	Has big feet	
+19570	Knows many people	
+19571	Walks fast	
+19572	Decides to do something but soon quits	
+19573	Does 3 things at once	
+19574	Rests for 3 days	
+19575	Works hard	
+19576	Very hard	
+19577	Very easy	
+19578	Eating porridge	
+19579	Saving a little money every day becomes a lot of money	
+19580	Climbing a high mountain	
+19581	A lot of dust	
+19582	Doing things fast	
+19583	If you speak kindly to others, you get kind words back	
+19584	A beautiful horse	
+19585	Traveling far	
+19586	It is better to speak less	
+19587	Strong	
+19588	Generous (gives or cooks a lot)	
+19589	Has big hands	
+19590	Rich	
+19591	Very angry	
+19592	Very sleepy	
+19593	Very bored	
+19594	Extremely busy	
+19595	Very hard to get	
+19596	Very expensive	
+19597	A dream come true	
+19598	Once in a lifetime	
+19599	One step at a time	
+19600	Killing two birds with one stone	
+19601	Two heads are better than one	
+19602	Easily persuaded	
+19603	Shy	
+19604	Hears well	
+19605	Doesn't listen	
+19606	Is shy	
+19607	Talks a lot	
+19608	Eats a lot	
+19609	Keeps secrets well	
+19610	To help	
+19611	To start	
+19612	To quit (stop being involved)	
+19613	To shake hands	
+19614	Sees well	
+19615	Is tall	
+19616	Has high standards	
+19617	Is proud	
+19618	Very kind	
+19619	Very shy	
+19620	Shameless, not easily embarrassed	
+19621	Has a big face	
+19622	Tired of hearing the same thing	
+19623	Has an ear ache	
+19624	Don't work too hard	
+19625	After hardship comes joy	
+19626	Joy doesn't last	
+19627	Hard work never ends	
+19628	Dust is dirty	
+19629	Save nothing	
+19630	Mountains are high	
+19631	Many small things add up to a lot	
+19632	Even easy work is easier together	
+19633	Work alone	
+19634	Paper is light	
+19635	Don't lift heavy things	
+19636	Speak kindly and you'll be spoken to kindly	
+19637	Speak quickly	
+19638	Don't talk much	
+19639	Horses are pretty	
+19640	A quiet person	
+19641	A person with a narrow view	
+19642	A good swimmer	
+19643	A lucky person	
+19644	Travel is expensive	
+19645	Don't eat on trips	
+19646	Mountains are beautiful	
+19647	Eat first, then sightsee	
+19648	A big stomach	
+19649	The extra costs more than the main thing	
+19650	Cheap is best	
+19651	Eat too much	
+19652	Time is money	
+19653	Never give up	
+19654	Slow and steady	
+19655	Be prepared and you'll have nothing to worry about	
+19656	An irrelevant answer	
+19657	A long answer	
+19658	No answer	
+19659	A correct answer	
+19660	One at a time	
+19661	Quality over quantity	
+19662	Less is more	
+19663	The more the better	
+19664	Person changed	
+19665	Time changed	
+19666	Too strong	
+19667	Numbers changed	
+19668	Partly true	
+19669	Place changed	
+19670	Numbers changed (date)	
+19671	Time changed (past/future)	
+19672	Correct	
+19673	Short choices	
+19674	The last choice	
+19675	Only choices with numbers	
+19676	Note key words and the order you will speak in	
+19677	Write every sentence	
+19678	Turn off the screen	
+19679	order (command)	
+19680	request (asking)	
+19681	to take (time off)	내다
+19682	to greet, to welcome	맞다
+19683	to see, to look at	보다
+19684	to look at, to check	보다
+19685	to wear (a cap)	쓰다
+19686	to make (a fire)	피우다
+19687	market, groceries (장을 보다)	장
+19688	to do (grocery shopping) (장을 보다)	보다
+19689	to gain (weight)	찌다
+19690	to stamp (a seal)	찍다
+19691	ahead, the future (앞으로)	앞
+19692	to build, to make	짓다
+19693	lock (screen lock)	잠금
+19694	to take (medicine) (polite form of 먹다)	들다
+19695	to wrap	싸다
+19696	to get stuck, to jam	걸리다
+19697	to spend (money)	쓰다
+19698	Ask "어느 나라 사람이에요?" (Where are you from?) and answer "저는 ○○ 사람이에요" (I am from ○○).	"어느 나라 사람이에요?"로 묻고 "저는 ○○ 사람이에요"로 답합니다.
+19699	After "-(으)려면" usually comes what you must do, such as "-아/어야 해요" (have to) or "필요해요" (need).	"-(으)려면" 뒤에는 보통 "-아/어야 해요", "필요해요"처럼 해야 할 일이 옵니다.
+19700	(I see, realising)	-군요
+19701	(calling a friend, casual)	-야
+19702	(honorific: respect for the listener)	-(으)시-
+19703	(very polite formal question)	-(으)십니까?
+19704	I (= 저 + 가)	제가
+19705	I will (casual)	-ㄹ게
+19706	I will (promise)	-ㄹ게요
+19707	at, on, to (time, place)	-에
+19708	because it is	-이라
+19709	bringing in	반입
+19710	by, with; toward	-로
+19711	construction work	공사
+19712	deep, (night) late	깊다
+19713	did (past of 하다)	했어요
+19714	did (past, casual)	-았어/었어
+19715	did (past, polite)	-았어요/었어요
+19716	do (polite form of 하다)	해요
+19717	done, ready (= 되었어요)	됐어요
+19718	eleven	십일
+19719	filming, taking photos	촬영
+19720	filter	필터
+19721	five thousand	오천
+19722	formal ending	-ㅂ니다
+19723	frozen	냉동
+19724	gap, spacing	간격
+19725	is it? (formal)	-입니까?
+19726	made in Korea, domestic	국산
+19727	must, have to	-아야/어야 되다
+19728	object marker	-를
+19729	one thousand five hundred	천오백
+19730	only at, only in	-에만
+19731	person (polite counter)	분
+19732	please (do it for me)	-아/어 주세요
+19733	please (polite request)	-세요
+19734	polite ending	-요
+19735	polite ending (present)	-아요/어요
+19736	shall I? shall we?	-(으)ㄹ까요?
+19737	taxi fare	택시비
+19738	that (thing over there)	저것
+19739	that (thing)	그거
+19740	thing (= 것)	거
+19741	thirteen	십삼
+19742	this (= 이것은)	이건
+19743	this (= 이것이)	이게
+19744	this one (= 이것으로)	이걸로
+19745	to be (polite, after a consonant)	-이에요
+19746	to be (polite, after a vowel)	-예요
+19747	to be possible, to work	되다
+19748	to come out, to happen	나다
+19749	to do for you (polite)	-아/어 드리다
+19750	to go numb, to tingle	저리다
+19751	to set, to match	맞추다
+19752	to sprain	삐다
+19753	twenty-five	스물다섯
+19754	two thousand twenty-six	이천이십육
+19755	tyre	타이어
+19756	um, excuse me (to get attention)	저
+19757	uncle	삼촌
+19758	upset stomach	배탈
+19759	will (formal)	-겠습니다
+19760	without permission	무단
+19761	yeah (casual)	응
+19762	These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	한글의 기본 모음 여섯 개입니다. 모음만 쓸 때는 앞에 소리 없는 ㅇ을 붙입니다.
+19763	These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	ㅐ와 ㅔ입니다. 요즘 한국 사람은 두 소리를 거의 같게 냅니다.
+19764	If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	기본 모음에 획을 하나 더하면 앞에 [y] 소리가 붙습니다.
+19765	If you join another vowel to ㅗ or ㅜ, a [w] sound (as in "we") comes in front. Listen to the audio several times and say each word out loud after the speaker.	ㅗ나 ㅜ에 다른 모음을 붙이면 앞에 [w] 소리가 납니다.
+19766	These are ㅚ, ㅟ, ㅢ. ㅚ sounds almost the same as ㅙ and ㅞ. Listen to the audio several times and say each word out loud after the speaker.	ㅚ, ㅟ, ㅢ입니다. ㅚ는 ㅙ, ㅞ와 거의 같은 소리로 냅니다.
+19767	These are the basic consonants ㄱ ㄴ ㄷ ㄹ ㅁ. A consonant needs a vowel to make a sound. Listen to the audio several times and say each word out loud after the speaker.	기본 자음 ㄱ ㄴ ㄷ ㄹ ㅁ입니다. 자음은 모음과 함께 써야 소리가 납니다.
+19768	These are the basic consonants ㅂ ㅅ ㅇ ㅈ ㅎ. Listen to the audio several times and say each word out loud after the speaker.	기본 자음 ㅂ ㅅ ㅇ ㅈ ㅎ입니다.
+19769	ㅋ ㅌ ㅍ ㅊ are ㄱ ㄷ ㅂ ㅈ with one more stroke. Say them with a strong puff of air. Listen to the audio several times and say each word out loud after the speaker.	ㅋ ㅌ ㅍ ㅊ은 ㄱ ㄷ ㅂ ㅈ에 획을 하나 더한 글자입니다. 숨을 세게 내보내며 소리 냅니다.
+19770	ㄲ ㄸ ㅃ ㅆ ㅉ are the same consonant written twice. Tighten your throat and say them with no puff of air. Listen to the audio several times and say each word out loud after the speaker.	ㄲ ㄸ ㅃ ㅆ ㅉ은 같은 자음을 두 번 쓴 글자입니다. 목에 힘을 주고 숨이 나오지 않게 소리 냅니다.
+19771	A consonant written under a syllable is called 받침 (final consonant). First, ㅁ and ㅇ. Listen to the audio several times and say each word out loud after the speaker.	글자 아래에 쓰는 자음을 받침이라고 합니다. 먼저 ㅁ과 ㅇ입니다.
+19772	In Hangul, consonants and vowels are written together in one square block. One block is one syllable. Listen to the audio several times and say each word out loud after the speaker.	한글은 자음과 모음을 네모 칸 하나에 모아 씁니다. 한 칸이 한 음절입니다.
+19773	Let's read some first words with the letters you have learned. Listen to the audio several times and say each word out loud after the speaker.	지금까지 배운 글자로 처음 만나는 낱말을 읽어 봅니다.
+19774	These are ㅂ, ㅍ, ㅃ. ㅍ is like the "p" in "pin", and ㅃ is like the "p" in "spin" but tighter. Listen to the audio several times and say each word out loud after the speaker.	These are ㅂ, ㅍ, ㅃ. ㅍ is like the "p" in "pin", and ㅃ is like the "p" in "spin" b
+19775	These are ㅈ, ㅊ, ㅉ. English has only "j" and "ch", so you need to practice all three. Listen to the audio several times and say each word out loud after the speaker.	These are ㅈ, ㅊ, ㅉ. English has only "j" and "ch", so you need to practice all th
+19776	These are ㅅ and ㅆ. Say ㅆ as a clear, strong "s", like in "see". Say ㅅ softly, with some breath. Listen to the audio several times and say each word out loud after the speaker.	These are ㅅ and ㅆ. Say ㅆ as a clear, strong "s", like in "see". Say ㅅ softly, wi
+19777	Today ㅐ and ㅔ are said almost the same. Tell them apart by spelling and context, not by sound. Listen to the audio several times and say each word out loud after the speaker.	ㅐ와 ㅔ는 요즘 거의 같은 소리로 냅니다. 소리가 아니라 글자와 문맥으로 구별합니다.
+19778	ㅚ, ㅙ, ㅞ are all said close to [웨]. ㅢ has three sounds depending on its position. Listen to the audio several times and say each word out loud after the speaker.	ㅚ, ㅙ, ㅞ는 모두 [웨]에 가깝게 냅니다. ㅢ는 자리에 따라 세 가지로 소리 납니다.
+19779	Final ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ are written differently, but they all sound [ㄷ] (t). Listen to the audio several times and say each word out loud after the speaker.	받침 ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ은 글자는 달라도 모두 [ㄷ]으로 소리 납니다.
+19780	When ㄱ ㄷ ㅂ ㅅ ㅈ come after final ㄱ ㄷ ㅂ, they sound like ㄲ ㄸ ㅃ ㅆ ㅉ. Listen to the audio several times and say each word out loud after the speaker.	받침 ㄱ ㄷ ㅂ 뒤에 오는 ㄱ ㄷ ㅂ ㅅ ㅈ은 ㄲ ㄸ ㅃ ㅆ ㅉ으로 소리 납니다.
+19781	When ㅎ meets ㄱ ㄷ ㅂ ㅈ, the two join and sound like ㅋ ㅌ ㅍ ㅊ. Listen to the audio several times and say each word out loud after the speaker.	ㅎ이 ㄱ ㄷ ㅂ ㅈ과 만나면 둘이 합쳐져 ㅋ ㅌ ㅍ ㅊ으로 소리 납니다.
+19782	If a vowel comes after final ㅎ, the ㅎ is silent. ㅎ between vowels also sounds weak. Listen to the audio several times and say each word out loud after the speaker.	받침 ㅎ 뒤에 모음이 오면 ㅎ은 소리 나지 않습니다. 모음 사이의 ㅎ도 약하게 들립니다.
+19783	When "이" comes after final ㄷ ㅌ, they sound [지], [치]. Listen to the audio several times and say each word out loud after the speaker.	받침 ㄷ ㅌ 뒤에 "이"가 오면 [지], [치]로 소리 납니다.
+19784	When ㄴ and ㄹ meet, both sound like ㄹ. Listen to the audio several times and say each word out loud after the speaker.	ㄴ과 ㄹ이 만나면 둘 다 ㄹ로 소리 납니다.
+19785	In questions with "어디, 뭐, 언제", say that word high and strong, and raise or lower the end only a little. Listen to the audio several times and say each word out loud after the speaker.	"어디, 뭐, 언제"가 있는 물음은 그 낱말을 높고 세게 말하고, 끝은 조금만 올리거나 내립니다.
+19786	Listen again to the confusing pairs of sounds you have learned and choose. Listen to the audio several times and say each word out loud after the speaker.	지금까지 배운 헷갈리는 소리의 짝을 다시 듣고 고릅니다.
+19787	Very easy greetings for when you meet someone for the first time and when you say goodbye. Listen to the example sentences and say them aloud until you can use them without looking.	처음 만났을 때와 헤어질 때 하는 아주 쉬운 인사입니다.
+19788	Words for saying thank you and sorry, and how to answer them. Listen to the example sentences and say them aloud until you can use them without looking.	고마울 때, 미안할 때 하는 말과 그 대답입니다.
+19789	Easy words for asking and answering about names and age. Listen to the example sentences and say them aloud until you can use them without looking.	이름과 나이를 묻고 답하는 쉬운 말입니다.
+19790	Easy words for saying which country you are from and which language you speak. Listen to the example sentences and say them aloud until you can use them without looking.	어느 나라 사람인지, 무슨 말을 하는지 말하는 쉬운 말입니다.
+19791	Easy words for saying how you feel in one word. Listen to the example sentences and say them aloud until you can use them without looking.	기분이나 느낌을 한마디로 말하는 쉬운 말입니다.
+19792	Ask with "뭐 (what), 어디 (where), 누구 (who), 언제 (when), 얼마 (how much)" and give short answers. Listen to the example sentences and say them aloud until you can use them without looking.	"뭐, 어디, 누구, 언제, 얼마"로 묻고 짧게 답하는 말입니다.
+19793	Words for talking about marriage and brothers and sisters. Listen to the example sentences and say them aloud until you can use them without looking.	결혼과 형제에 대해 말할 때 쓰는 낱말입니다.
+19794	Words for describing how people look. Listen to the example sentences and say them aloud until you can use them without looking.	사람의 생김새를 말하는 낱말입니다.
+19795	Words about friends, neighbors and making friends. Listen to the example sentences and say them aloud until you can use them without looking.	친구와 이웃, 사람을 사귀는 것에 대한 낱말입니다.
+19796	"하나, 둘, 셋" are used to count things and people, and to say the hour and age. Listen to the example sentences and say them aloud until you can use them without looking.	물건이나 사람을 세고 시간과 나이를 말할 때 쓰는 "하나, 둘, 셋"입니다.
+19797	How to say dates and days of the week. Korean goes from big to small: year, month, day. Listen to the example sentences and say them aloud until you can use them without looking.	날짜와 요일을 말하는 법입니다. 한국어는 년, 월, 일 순서로 큰 것부터 말합니다.
+19798	Words for talking about time, based on today. Listen to the example sentences and say them aloud until you can use them without looking.	오늘을 기준으로 때를 말하는 낱말입니다.
+19799	How to say the hour and minutes. "시" and "분" use different numbers. Listen to the example sentences and say them aloud until you can use them without looking.	몇 시 몇 분인지 말하는 법입니다. "시"와 "분"에 쓰는 숫자가 다릅니다.
+19800	Verbs for the things you do from morning to night. Listen to the example sentences and say them aloud until you can use them without looking.	아침부터 밤까지 하는 일을 말하는 동사입니다.
+19801	How to count Korean money and say prices. US money is called "달러" (dollars). Listen to the example sentences and say them aloud until you can use them without looking.	한국 돈을 세고 값을 말하는 법입니다. 미국 돈은 "달러"라고 합니다.
+19802	Names of foods you often see at Korean restaurants and cafeterias. Listen to the example sentences and say them aloud until you can use them without looking.	한국 식당과 구내식당에서 자주 만나는 음식 이름입니다.
+19803	Names of drinks and snacks. Listen to the example sentences and say them aloud until you can use them without looking.	마실 것과 간단히 먹는 것의 이름입니다.
+19804	Words for calling the staff and ordering food at a Korean restaurant. Listen to the example sentences and say them aloud until you can use them without looking.	한국 식당에서 종업원을 부르고 음식을 주문할 때 쓰는 말입니다.
+19805	Words for the taste and temperature of food. Listen to the example sentences and say them aloud until you can use them without looking.	음식의 맛과 온도를 말하는 낱말입니다.
+19806	Words for paying at a restaurant or shop. Listen to the example sentences and say them aloud until you can use them without looking.	식당이나 가게에서 돈을 낼 때 쓰는 말입니다.
+19807	Words for ordering food to your home or dormitory. Listen to the example sentences and say them aloud until you can use them without looking.	음식을 집이나 기숙사로 시킬 때 쓰는 말입니다.
+19808	Names of meat, fish and other protein foods we often eat. Listen to the example sentences and say them aloud until you can use them without looking.	고기와 생선, 자주 먹는 단백질 재료의 이름입니다.
+19809	Verbs for how to cook food. Listen to the example sentences and say them aloud until you can use them without looking.	음식을 만드는 방법을 말하는 동사입니다.
+19810	Basic words about places to shop and buying things. Listen to the example sentences and say them aloud until you can use them without looking.	물건을 사는 곳과 살 때 쓰는 기본 낱말입니다.
+19811	Words for talking about prices and asking for a discount. Listen to the example sentences and say them aloud until you can use them without looking.	값이 어떤지 말하고 깎을 때 쓰는 말입니다.
+19812	Names of clothes, shoes and things you wear. Listen to the example sentences and say them aloud until you can use them without looking.	옷과 신발, 몸에 걸치는 것의 이름입니다.
+19813	Names of colors. Use them to choose things or to talk about clothes, bags and signs. Listen to the example sentences and say them aloud until you can use them without looking.	색깔 이름입니다. 물건을 고르거나 옷, 가방, 표시를 말할 때 씁니다.
+19814	Words for saying if clothes or shoes fit, and for trying them on. Listen to the example sentences and say them aloud until you can use them without looking.	옷이나 신발이 맞는지 말하고 입어 볼 때 쓰는 말입니다.
+19815	Names of fruits and vegetables you often buy at the market and supermarket. Listen to the example sentences and say them aloud until you can use them without looking.	시장과 마트에서 자주 사는 과일과 채소의 이름입니다.
+19816	Words for exchanging something you bought or getting your money back. Listen to the example sentences and say them aloud until you can use them without looking.	산 물건을 바꾸거나 돈을 돌려받을 때 쓰는 말입니다.
+19817	Names of transportation and the verbs for getting on and off. Listen to the example sentences and say them aloud until you can use them without looking.	타고 다니는 것의 이름과 타고 내리는 동사입니다.
+19818	Words that say where a thing or place is. Listen to the example sentences and say them aloud until you can use them without looking.	물건이나 장소가 어디에 있는지 말하는 낱말입니다.
+19819	Words for asking the way and understanding directions. Listen to the example sentences and say them aloud until you can use them without looking.	길을 묻고 방향을 알아듣는 말입니다.
+19820	Words for taking buses and the subway. Listen to the example sentences and say them aloud until you can use them without looking.	버스와 지하철을 탈 때 쓰는 낱말입니다.
+19821	Names of places you go every day and places you must know. Listen to the example sentences and say them aloud until you can use them without looking.	날마다 가는 곳과 꼭 알아야 하는 곳의 이름입니다.
+19822	Words for saying how far something is and how long it takes. Listen to the example sentences and say them aloud until you can use them without looking.	얼마나 멀고 시간이 얼마나 걸리는지 말하는 낱말입니다.
+19823	Words for the different parts of a home. Listen to the example sentences and say them aloud until you can use them without looking.	집 안의 곳곳을 가리키는 낱말입니다.
+19824	Names of furniture and electrical appliances in a room. Listen to the example sentences and say them aloud until you can use them without looking.	방에 있는 가구와 전기 제품의 이름입니다.
+19825	Verbs for the chores you do at home and in the dormitory. Listen to the example sentences and say them aloud until you can use them without looking.	집과 기숙사에서 하는 일을 말하는 동사입니다.
+19826	Words for living with roommates and neighbors. More about dormitory life is in University Life > Housing. Listen to the example sentences and say them aloud until you can use them without looking.	룸메이트나 이웃과 같이 살 때 쓰는 말입니다. 기숙사 생활은 '대학 생활 > 주거'에 더 있습니다.
+19827	Words for finding a room and signing a contract. In Korea there is a large sum of money called "보증금". Listen to the example sentences and say them aloud until you can use them without looking.	방을 구하고 계약할 때 나오는 낱말입니다. 한국에는 "보증금"이라는 큰돈이 있습니다.
+19828	Names of things you use every day. These are the first things to buy when you arrive in Korea. Listen to the example sentences and say them aloud until you can use them without looking.	날마다 쓰는 물건의 이름입니다. 한국에 처음 가면 가장 먼저 사야 하는 것들입니다.
+19829	Names of parts of the body. You need them when you are sick or hurt. Listen to the example sentences and say them aloud until you can use them without looking.	몸의 여러 곳의 이름입니다. 아플 때와 다쳤을 때 꼭 필요합니다.
+19830	Expressions for saying how you feel sick. Listen to the example sentences and say them aloud until you can use them without looking.	몸이 어떻게 아픈지 말하는 표현입니다.
+19831	Words you hear when you check in and see a doctor at a hospital. Listen to the example sentences and say them aloud until you can use them without looking.	병원에서 접수하고 진료받을 때 듣는 낱말입니다.
+19832	Words for buying medicine at a pharmacy and hearing how to take it. Listen to the example sentences and say them aloud until you can use them without looking.	약국에서 약을 사고 먹는 법을 들을 때 쓰는 말입니다.
+19833	Words for saying how you got hurt. If you get hurt, you must tell someone near you right away. Listen to the example sentences and say them aloud until you can use them without looking.	다쳤을 때 어떻게 다쳤는지 말하는 낱말입니다. 다치면 바로 주위 사람에게 알려야 합니다.
+19834	Words for opening a bank account and taking out money at the bank. Listen to the example sentences and say them aloud until you can use them without looking.	은행에서 통장을 만들고 돈을 찾을 때 쓰는 낱말입니다.
+19835	Words for sending money home and changing money. Listen to the example sentences and say them aloud until you can use them without looking.	고향에 돈을 보내고 돈을 바꿀 때 쓰는 낱말입니다.
+19836	Words for sending and receiving things. Listen to the example sentences and say them aloud until you can use them without looking.	물건을 부치고 받을 때 쓰는 낱말입니다.
+19837	Words you need for using a cell phone and paying the bill. Listen to the example sentences and say them aloud until you can use them without looking.	휴대전화를 쓰고 요금을 낼 때 필요한 낱말입니다.
+19838	Words for talking about the weather. Koreans often talk about the weather, like a greeting. Listen to the example sentences and say them aloud until you can use them without looking.	날씨를 말하는 낱말입니다. 한국 사람은 인사처럼 날씨 이야기를 자주 합니다.
+19839	Korea has four seasons. This is very different from the dry and rainy seasons in Myanmar. Listen to the example sentences and say them aloud until you can use them without looking.	한국에는 계절이 넷 있습니다. 미얀마의 건기, 우기와 많이 다릅니다.
+19840	Words you need to understand the weather forecast and choose your clothes. Listen to the example sentences and say them aloud until you can use them without looking.	일기 예보를 듣고 옷을 준비할 때 필요한 낱말입니다.
+19841	Words for things you like and things you do in your free time. Listen to the example sentences and say them aloud until you can use them without looking.	좋아하는 일과 시간이 있을 때 하는 일을 말하는 낱말입니다.
+19842	Names of sports and how to say what you are good or bad at. Listen to the example sentences and say them aloud until you can use them without looking.	운동 이름과 잘하고 못하는 것을 말하는 법입니다.
+19843	Words for what you do on your days off and how often you do it. Listen to the example sentences and say them aloud until you can use them without looking.	쉬는 날에 무엇을 하는지, 얼마나 자주 하는지 말하는 낱말입니다.
+19844	Words for traveling and sightseeing. Listen to the example sentences and say them aloud until you can use them without looking.	여행을 가고 구경할 때 쓰는 낱말입니다.
+19845	Words for going to see a movie or a show. Listen to the example sentences and say them aloud until you can use them without looking.	영화나 공연을 보러 갈 때 쓰는 낱말입니다.
+19846	Words for setting a time and place to meet. Listen to the example sentences and say them aloud until you can use them without looking.	만날 때와 곳을 정하는 말입니다.
+19847	Words for inviting people and visiting someone's home. Listen to the example sentences and say them aloud until you can use them without looking.	사람을 부르고 집에 찾아갈 때 쓰는 낱말입니다.
+19848	Words for saying no to plans or changing them. It is important to say it softly. Listen to the example sentences and say them aloud until you can use them without looking.	약속을 거절하거나 바꿀 때 쓰는 말입니다. 부드럽게 말하는 법이 중요합니다.
+19849	Words about Korea's big holidays, Seollal and Chuseok. Schools and shops close for a few days at these times. Listen to the example sentences and say them aloud until you can use them without looking.	한국의 큰 명절인 설날과 추석에 대한 낱말입니다. 이때는 학교와 가게가 며칠 쉽니다.
+19850	Rules you must follow in places that many people share. If you break them, you may have to pay a fine. Listen to the example sentences and say them aloud until you can use them without looking.	여러 사람이 함께 쓰는 곳에서 지켜야 하는 규칙입니다. 어기면 돈을 낼 수 있습니다.
+19851	These are words you use when you prepare to come to Jeonju University as an international student. Practice them here first so you can use them right away at the university.	전주대학교에 유학을 오려고 준비할 때 쓰는 낱말입니다.
+19852	These are words about alien registration, which you must do within 90 days of arriving in Korea. Practice them here first so you can use them right away at the university.	한국에 와서 구십 일 안에 해야 하는 외국인 등록과 관련된 말입니다.
+19853	Words for getting a Korean phone line and verifying your identity. Practice them here first so you can use them right away at the university.	한국에 와서 휴대폰을 개통하고 본인 인증을 할 때 쓰는 말입니다.
+19854	Words about National Health Insurance for international students and medical costs. Practice them here first so you can use them right away at the university.	유학생이 가입하는 국민건강보험과 병원비에 대한 말입니다.
+19855	Words about reporting your new address, which you must do within 15 days of moving. Practice them here first so you can use them right away at the university.	이사하면 십오 일 안에 해야 하는 체류지 변경 신고에 대한 말입니다.
+19856	Words for when you lose something or have an emergency. Practice them here first so you can use them right away at the university.	물건을 잃어버리거나 급한 일이 생겼을 때 쓰는 말입니다.
+19857	Words about the apps you need for daily life in Korea. Practice them here first so you can use them right away at the university.	한국 생활에 꼭 필요한 앱과 관련된 말입니다.
+19858	These are expressions for talking about dorm rules and making requests. Practice them here first so you can use them right away at the university.	기숙사에서 규칙을 말하거나 부탁할 때 쓰는 표현입니다.
+19859	These are words for finding a room and living off campus. Practice them here first so you can use them right away at the university.	기숙사 밖에서 방을 구해 살 때 쓰는 말입니다.
+19860	These are words for going to Jeonju University by city bus or the school commuter bus in Jeonju. Practice them here first so you can use them right away at the university.	전주에서 시내버스나 학교 통학버스를 타고 전주대학교에 갈 때 쓰는 말입니다.
+19861	These are expressions for going out in Jeonju on the weekend, asking for directions and taking a taxi. Practice them here first so you can use them right away at the university.	주말에 전주 시내에 나가서 길을 묻고 택시를 탈 때 쓰는 표현입니다.
+19862	These are words for using your student ID card and other campus services. Practice them here first so you can use them right away at the university.	학생증과 학교 안의 여러 서비스를 이용할 때 쓰는 말입니다.
+19863	These are expressions for finding buildings and classrooms on campus. Practice them here first so you can use them right away at the university.	캠퍼스에서 건물과 강의실을 찾을 때 쓰는 표현입니다.
+19864	English-track students also take Korean classes. These are words used in Korean class. Practice them here first so you can use them right away at the university.	영어 트랙 학생도 한국어 수업을 듣습니다. 한국어 수업에서 쓰는 낱말입니다.
+19865	These are words you meet on the test paper and instructions when you take a Korean test such as TOPIK. Practice them here first so you can use them right away at the university.	한국어 시험(TOPIK 등)을 볼 때 문제지와 안내에서 만나는 낱말입니다.
+19866	These are words for choosing and registering for courses each semester. Practice them here first so you can use them right away at the university.	학기마다 들을 과목을 고르고 신청할 때 쓰는 말입니다.
+19867	These words describe the university year and school years. Practice them here first so you can use them right away at the university.	대학교의 한 해와 학년을 나타내는 말입니다.
+19868	These words are about coming to and missing class. Attendance is very important in English-track classes too. Practice them here first so you can use them right away at the university.	수업에 나오고 빠지는 것과 관련된 말입니다. 영어 트랙 수업도 출석이 아주 중요합니다.
+19869	Words for taking a break from school, coming back, and correcting grades. Practice them here first so you can use them right away at the university.	학교를 잠시 쉬거나 다시 다닐 때, 성적을 고칠 때 쓰는 말입니다.
+19870	Words for changing or dropping courses after registration, based on Jeonju University's course handbook. Practice them here first so you can use them right away at the university.	수강 신청을 한 뒤 과목을 바꾸거나 취소할 때 쓰는 말입니다. 전주대 수강 편람을 바탕으로 했습니다.
+19871	These are expressions for asking questions and giving opinions in class. Practice them here first so you can use them right away at the university.	수업 시간에 질문하고 의견을 말할 때 쓰는 표현입니다.
+19872	Words for what English-track students must take to graduate, based on Jeonju University's course handbook. Practice them here first so you can use them right away at the university.	영어 트랙 학생이 졸업하려면 무엇을 들어야 하는지 알아보는 말입니다. 전주대 수강 편람을 바탕으로 했습니다.
+19873	These words are about writing assignments (reports) and submitting them on the Cyber Campus. Practice them here first so you can use them right away at the university.	과제(리포트)를 쓰고 사이버캠퍼스에 내는 것과 관련된 말입니다.
+19874	These are words for group assignments (team projects) where several students work together. Practice them here first so you can use them right away at the university.	여러 학생이 한 조가 되어 함께 하는 과제(팀 프로젝트)에서 쓰는 말입니다.
+19875	These are words for university exams and the exam period. Practice them here first so you can use them right away at the university.	대학교 시험과 시험 기간에 쓰는 말입니다.
+19876	These are words for getting and checking your grades. Practice them here first so you can use them right away at the university.	성적을 받고 확인할 때 쓰는 말입니다.
+19877	These are polite expressions for emailing or texting a professor. Practice them here first so you can use them right away at the university.	교수님께 이메일이나 문자를 보낼 때 쓰는 높임 표현입니다.
+19878	These are words for visiting a professor for advice and asking for documents. Practice them here first so you can use them right away at the university.	교수님을 찾아가 상담하고 서류를 부탁할 때 쓰는 말입니다.
+19879	These are words for people who entered school before you and after you. Practice them here first so you can use them right away at the university.	학교에서 먼저 들어온 사람과 나중에 들어온 사람을 부르는 말입니다.
+19880	These are expressions for visiting Professor Hwang Insu during office hours to ask questions and get advice. Practice them here first so you can use them right away at the university.	황인수 교수님의 면담 시간(오피스 아워)에 찾아가서 질문하고 상담할 때 쓰는 표현입니다.
+19881	These words are about clubs, groups of students with the same hobbies. Practice them here first so you can use them right away at the university.	같은 취미를 가진 학생들의 모임인 동아리와 관련된 말입니다.
+19882	These words are about university events. Jeonju University holds a spring festival called 대동제. Practice them here first so you can use them right away at the university.	대학교의 여러 행사와 관련된 말입니다. 전주대학교에서는 봄에 대동제라는 축제를 엽니다.
+19883	These are expressions for becoming friends with Korean students. Practice them here first so you can use them right away at the university.	학교에서 한국 친구와 친해질 때 쓰는 표현입니다.
+19884	These are words about the tuition you pay each semester. Practice them here first so you can use them right away at the university.	학기마다 내는 학비와 관련된 말입니다.
+19885	These are words for preparing to graduate. Practice them here first so you can use them right away at the university.	졸업을 준비할 때 쓰는 말입니다.
+19886	These are words for deciding your path after graduation and finding a job. Practice them here first so you can use them right away at the university.	졸업한 뒤의 길을 정하고 일자리를 찾을 때 쓰는 말입니다.
+19887	These are farewells to professors and friends when you graduate or go back home. Practice them here first so you can use them right away at the university.	졸업하거나 고향에 돌아갈 때 교수님, 친구에게 하는 인사입니다.
+19888	International students must get permission before they start a part-time job. Learn the key words. Practice them out loud so you can say them calmly at work.	유학생은 아르바이트를 하기 전에 허가를 받아야 합니다. 꼭 필요한 낱말을 배워요.
+19889	International students have a limit on working hours. The semester and the vacation are different. Practice them out loud so you can say them calmly at work.	유학생은 일할 수 있는 시간이 정해져 있어요. 학기 중과 방학이 달라요.
+19890	To get permission you need the school's confirmation and some papers. Learn what to say when you apply. Practice them out loud so you can say them calmly at work.	허가를 받으려면 학교 확인과 서류가 필요해요. 신청할 때 쓰는 말을 배워요.
+19891	Job ads show the hourly wage, hours and place. Learn words often seen in ads. Practice them out loud so you can say them calmly at work.	알바 공고에는 시급, 시간, 장소가 나와요. 공고에 자주 나오는 낱말을 배워요.
+19892	You call the shop after seeing an ad. Learn phrases for that call. Practice them out loud so you can say them calmly at work.	공고를 보고 가게에 전화해요. 전화할 때 쓰는 표현을 배워요.
+19893	In a part-time job interview you introduce yourself and say when you can work. Practice them out loud so you can say them calmly at work.	알바 면접에서는 자기소개와 가능한 시간을 말해요.
+19894	Part-time jobs also need a written work contract. Learn the words on a contract. Practice them out loud so you can say them calmly at work.	아르바이트도 근로계약서를 써야 해요. 계약서에 나오는 낱말을 배워요.
+19895	Part-time pay is counted by the hour. Also learn about the minimum wage and weekly holiday pay. Practice them out loud so you can say them calmly at work.	알바비는 시급으로 계산해요. 최저임금과 주휴수당도 알아 두세요.
+19896	Part-time pay usually goes into your bank account. Learn words about payday and pay slips. Practice them out loud so you can say them calmly at work.	알바비는 보통 통장으로 받아요. 월급날과 명세서에 대한 낱말을 배워요.
+19897	Convenience store jobs are popular with students. Learn the words used there. Practice them out loud so you can say them calmly at work.	편의점 알바는 유학생에게 인기가 많아요. 편의점에서 쓰는 낱말을 배워요.
+19898	Learn what to say to customers at the convenience store register. Practice them out loud so you can say them calmly at work.	편의점 계산대에서 손님에게 하는 말을 배워요.
+19899	Learn what to say when a customer is looking for something. Practice them out loud so you can say them calmly at work.	손님이 물건을 찾을 때 도와주는 말을 배워요.
+19900	To work at a cafe you need to know the menu words. Practice them out loud so you can say them calmly at work.	카페 알바를 하려면 메뉴 이름을 알아야 해요.
+19901	Learn the phrases for taking orders at a cafe. Practice them out loud so you can say them calmly at work. At the end, check yourself with the quiz.	카페에서 주문을 받을 때 쓰는 표현을 배워요.
+19902	At closing time you clean and tidy up. Learn the words for closing. Practice them out loud so you can say them calmly at work.	카페 마감 때는 청소와 정리를 해요. 마감에 쓰는 낱말을 배워요.
+19903	Learn phrases for greeting guests in a restaurant. Practice them out loud so you can say them calmly at work. At the end, check yourself with the quiz.	식당 홀에서 손님을 맞을 때 쓰는 표현을 배워요.
+19904	Learn phrases for taking orders and serving food in a restaurant. Practice them out loud so you can say them calmly at work.	식당에서 주문을 받고 음식을 낼 때 쓰는 표현을 배워요.
+19905	Learn words for working as a kitchen helper. Practice them out loud so you can say them calmly at work. At the end, check yourself with the quiz.	식당 주방에서 보조로 일할 때 쓰는 낱말을 배워요.
+19906	Some jobs are not allowed for international students. Always check before you start. Practice them out loud so you can say them calmly at work.	유학생이 할 수 없는 일도 있어요. 일을 시작하기 전에 꼭 확인해요.
+19907	Some students sort boxes at a logistics center in vacation. First check that the workplace can be permitted. Practice them out loud so you can say them calmly at work.	방학에 물류 센터에서 상자를 분류하는 학생도 있어요. 먼저 허가가 되는 곳인지 확인해요.
+19908	Inside a restaurant, you pack delivery-app orders and hand them to the rider. Learn the phrases. Practice them out loud so you can say them calmly at work.	식당 안에서 배달 앱 주문을 포장해서 라이더에게 줘요. 이때 쓰는 표현을 배워요.
+19909	An unpaid language exchange is a great way to make Korean friends. Practice them out loud so you can say them calmly at work.	돈을 받지 않는 언어 교환은 한국 친구를 사귀는 좋은 방법이에요.
+19910	Phrases for helping someone learn, for example in a language exchange or campus mentoring. Practice them out loud so you can say them calmly at work.	언어 교환이나 학교 멘토링에서 다른 사람을 도와줄 때 쓰는 표현이에요.
+19911	There are part-time jobs on campus too. Learn the words for campus work. Practice them out loud so you can say them calmly at work.	학교 안에서도 아르바이트를 할 수 있어요. 교내 일에 쓰는 낱말을 배워요.
+19912	Jeonju has many festivals and events. Learn words for event work. Practice them out loud so you can say them calmly at work.	전주에는 축제와 행사가 많아요. 행사 일에 쓰는 낱말을 배워요.
+19913	Learn phrases for helping foreign visitors and interpreting. Practice them out loud so you can say them calmly at work.	외국인 손님을 돕거나 통역할 때 쓰는 표현을 배워요.
+19914	Learn basic phrases for speaking kindly to customers. Practice them out loud so you can say them calmly at work.	손님에게 친절하게 말하는 기본 표현을 배워요.
+19915	Learn calm phrases for when customers complain. Practice them out loud so you can say them calmly at work.	손님이 불만을 말할 때 침착하게 대답하는 표현을 배워요.
+19916	Learn phrases for answering the shop's phone. Practice them out loud so you can say them calmly at work. At the end, check yourself with the quiz.	가게 전화를 받을 때 쓰는 표현을 배워요.
+19917	During exams or when you're sick you may need to change your shift. Learn polite ways to ask. Practice them out loud so you can say them calmly at work.	시험 기간이나 아플 때 근무 시간을 바꿔야 해요. 정중하게 부탁하는 표현을 배워요.
+19918	If you get hurt at work, report it right away and get treatment. Learn the words. Practice them out loud so you can say them calmly at work.	일하다가 다치면 바로 알리고 치료를 받아요. 필요한 낱말을 배워요.
+19919	If you aren't paid, don't worry alone. Get advice. Practice them out loud so you can say them calmly at work. At the end, check yourself with the quiz.	알바비를 못 받으면 혼자 걱정하지 말고 상담을 받아요.
+19920	When you quit a part-time job, tell the boss politely and early. Practice them out loud so you can say them calmly at work.	아르바이트를 그만둘 때도 예의 있게 미리 말해요.
+19921	Used to say "… is …". It is like "am/is/are" in English, but it comes at the end of the sentence. Read the example sentences, then try making your own sentence with this pattern.	Used to say "A is B". It is like "am/is/are" in English, but it comes at the end
+19922	"~이/가 아니다" means "is not". Read the example sentences, then try making your own sentence with this pattern.	"~이/가 아니다" means "is not".
+19923	"있어요" means "have" or "be (somewhere)", and "없어요" means "don't have" or "not be (there)". Read the example sentences, then try making your own sentence with this pattern.	"있어요" means "have" or "be (somewhere)", and "없어요" means "don't have" or "not be 
+19924	"은/는" shows what you are talking about. English has no word like this. It feels like "as for …". Read the example sentences, then try making your own sentence with this pattern.	"은/는" shows what you are talking about (the topic). English has no word like thi
+19925	"이/가" marks the subject of the sentence (who, what). English has no word like this. Read the example sentences, then try making your own sentence with this pattern.	"이/가"는 문장의 주어(누가, 무엇이)를 나타냅니다. 영어에는 없는 말입니다.
+19926	"을/를" marks the thing that receives the action (the object). English has no word like this. Read the example sentences, then try making your own sentence with this pattern.	"을/를"은 동작을 받는 것(무엇을)을 나타냅니다. 영어에는 없는 말입니다.
+19927	"도" means "also, too". Read the example sentences, then try making your own sentence with this pattern. At the end, check yourself with the quiz.	"도" means "also, too".
+19928	"만" means "only, just". It means only that one thing, nothing else. Read the example sentences, then try making your own sentence with this pattern.	"만" means "only, just". It means only that one thing, nothing else.
+19929	Add "에" after a time word. It is like "at, on, in" in English. Read the example sentences, then try making your own sentence with this pattern.	Add "에" after a time word. It is like "at, on, in" in English (at 7, on Monday, 
+19930	Add "에" after the place where a person or thing is, and after the place you go to or come to. Read the example sentences, then try making your own sentence with this pattern.	사람이나 물건이 있는 곳, 그리고 가거나 오는 곳 뒤에 "에"를 붙입니다.
+19931	Add "에서" after the place where you do something. It also shows the place you come from (from). Read the example sentences, then try making your own sentence with this pattern.	Add "에서" after the place where you do something. It also shows the place you com
+19932	"(으)로" shows direction (toward), and way or tool (by, with). Read the example sentences, then try making your own sentence with this pattern.	"(으)로" shows direction (toward), and way or tool (by, with).
+19933	It shows the receiver. It is like "to" in English. Read the example sentences, then try making your own sentence with this pattern.	It shows the person who receives something. It is like "to" in English (give it 
+19934	It shows the start point and the end point. It is like "from … to/until" in English. Read the example sentences, then try making your own sentence with this pattern.	It shows the start and the end. It is like "from … to/until" in English.
+19935	All three mean "and, with". Read the example sentences, then try making your own sentence with this pattern.	All three mean "and, with".
+19936	Used to compare two things. It is like "than" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to compare two things. It is like "than" in English.
+19937	"마다" means "every, each". It means all of them, with none left out. Read the example sentences, then try making your own sentence with this pattern.	"마다" means "every, each". It means all of them, with none left out.
+19938	Used when choosing one of two things. It is like "or" in English. Read the example sentences, then try making your own sentence with this pattern.	Used when choosing one of two things. It is like "or" in English.
+19939	"처럼" means "like, as". Use it to say that something is similar to something else. Read the example sentences, then try making your own sentence with this pattern.	"처럼" means "like, as". Use it to say that something is similar to something else
+19940	They all mean English "and, with". The meaning is the same, but where you use them is different. Compare the example sentences to see when each word is used.	They all mean English "and, with". The meaning is the same, but where you use th
+19941	Both mean English "because, so". But if an order or a suggestion comes after, you can only use "-(으)니까". Compare the example sentences to see when each word is used.	Both mean English "because, so". But if an order or a suggestion comes after, yo
+19942	Both mean English "will". "-(으)ㄹ게요" is a promise to the listener, and "-(으)ㄹ 거예요" is a plan or a guess. Compare the example sentences to see when each word is used.	Both mean English "will". "-(으)ㄹ게요" is a promise to the listener, and "-(으)ㄹ 거예요
+19943	Both are close to English "want to". "-고 싶다" is a wish in your heart, and "-(으)ㄹ래요" is choosing to do it now. Compare the example sentences to see when each word is used.	Both are close to English "want to". "-고 싶다" is a wish in your heart, and "-(으)ㄹ
+19944	Used to speak or ask politely about what the listener or a respected person does. Read the example sentences, then try making your own sentence with this pattern.	듣는 사람이나 높이는 사람이 하는 일을 높여서 말하거나 물을 때 씁니다.
+19945	This is the respectful form of "이/가". Use it when a respected person is the subject. Read the example sentences, then try making your own sentence with this pattern.	"이/가"의 높임말입니다. 높이는 사람이 주어일 때 씁니다.
+19946	These are honorific nouns used when talking about things related to older or higher people. Listen to the example sentences and say them aloud until you can use them without looking.	윗사람과 관계있는 것을 말할 때 쓰는 높임 명사입니다.
+19947	Questions also have three speech styles. If the listener is older or higher, also add "-(으)시-". Listen to the example sentences and say them aloud until you can use them without looking.	묻는 말도 세 가지 말씨가 있습니다. 듣는 사람이 윗사람이면 "-(으)시-"도 넣습니다.
+19948	Requests and instructions also have three speech styles. The more polite a request is, the longer it gets. Listen to the example sentences and say them aloud until you can use them without looking.	부탁하거나 시키는 말도 세 가지 말씨가 있습니다. 부탁은 공손할수록 길어집니다.
+19949	Answers also change with the speech style. In class and at a part-time job, it is important to answer clearly. Listen to the example sentences and say them aloud until you can use them without looking.	대답하는 말도 말씨에 따라 달라집니다. 수업과 아르바이트에서는 대답을 또렷하게 하는 것이 중요합니다.
+19950	Tells what you are doing right now. It is like "be + -ing" in English. Read the example sentences, then try making your own sentence with this pattern.	Talks about what you are doing right now. It is like "be + -ing" in English.
+19951	Says whether you have or have not done something up to now. It is like "have ever (done)" in English. Read the example sentences, then try making your own sentence with this pattern.	Says whether you have ever done something or not. It is like "have ever (done)" 
+19952	"안" means "not, don't". It means you don't do something or something is not so. Read the example sentences, then try making your own sentence with this pattern.	"안" means "not, don't". It means you don't do something or something is not so.
+19953	It means "not", the same as "안". It is a little more formal and used a lot in writing. Read the example sentences, then try making your own sentence with this pattern.	It means "not", the same as "안". It is a little more formal and used a lot in wr
+19954	"못" means you want to do something but cannot. It is like "can't" in English. Read the example sentences, then try making your own sentence with this pattern.	"못" means you cannot do something even if you want to. It is like "can't" in Eng
+19955	It means the same as "못". It is a little more formal and used a lot in writing. Read the example sentences, then try making your own sentence with this pattern.	"못"과 뜻이 같습니다. 조금 더 격식 있고 글에서 많이 씁니다.
+19956	Says whether you are able to, or have the chance to, do something. It is like "can / can't" in English. Read the example sentences, then try making your own sentence with this pattern.	Says whether you have the ability or the chance to do something. It is like "can
+19957	Says what you want to do. It is like "want to" in English. Read the example sentences, then try making your own sentence with this pattern.	Says what you want to do. It is like "want to" in English.
+19958	Used when you promise the listener you will do something. It feels like "I'll … (for you)". Read the example sentences, then try making your own sentence with this pattern.	Used when you promise the listener that you will do something. It feels like "I'
+19959	Used to suggest doing something together (Shall we …?) or to ask if you should do something (Shall I …?). Read the example sentences, then try making your own sentence with this pattern.	Used to suggest doing something together (Shall we …?) or to ask if you should d
+19960	Used to suggest doing something together. It is like "Let's …" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to suggest doing something together. It is like "Let's …" in English.
+19961	Tells what you intend to do. It is like "plan to, be going to" in English. Read the example sentences, then try making your own sentence with this pattern.	Talks about something you have decided to do. It is like "plan to, be going to" 
+19962	It means you have agreed or promised to do something. It is like "decide to, agree to" in English. Read the example sentences, then try making your own sentence with this pattern.	It means you have decided or agreed to do something. It is like "decide to, agre
+19963	A soft way to suggest doing something. It is like "How about …?" or "Why don't you …?" in English. Read the example sentences, then try making your own sentence with this pattern.	A soft way to suggest something. It is like "How about …?" or "Why don't you …?"
+19964	Used to tell or advise someone politely. It is like "Please …" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to tell or ask someone politely to do something. It is like "Please …" in E
+19965	Used when you ask someone to do something for you. It is like "Please … (for me)" in English. Read the example sentences, then try making your own sentence with this pattern.	Used when you ask someone to do something for you. It is like "Please … (for me)
+19966	Used to tell someone politely not to do something. It is like "Please don't …" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to tell someone politely not to do something. It is like "Don't …" or "Plea
+19967	Says what you must not do or what is not allowed. It is like "must not…, can't…" in English. Read the example sentences, then try making your own sentence with this pattern.	Says what you must not do or what is not allowed. It is like "must not…, can't…"
+19968	Says what you must do. It is like "must, have to" in English. Read the example sentences, then try making your own sentence with this pattern.	Says what you must do. It is like "must, have to" in English.
+19969	It is used in two ways: ① "-도록 하세요" is a polite instruction. ② "-도록" means "so that…, so as not to…". Read the example sentences, then try making your own sentence with this pattern.	It is used in two ways: ① "-도록 하세요" is a polite instruction. ② "-도록" means "so t
+19970	Joins two sentences with "and". Used to list two similar actions or qualities side by side. Read the example sentences, then try making your own sentence with this pattern.	Joins two sentences with "and". Used to list two similar actions or qualities si
+19971	Means you finish the first action and then do the next one. It is like "…and then…, after…ing" in English. Read the example sentences, then try making your own sentence with this pattern.	Means you finish the first action and then do the next one. It is like "…and the
+19972	Means "before doing…". It is like "before" in English. Read the example sentences, then try making your own sentence with this pattern.	Means "before doing…". It is like "before" in English.
+19973	Means "after doing…". It is like "after" in English. Read the example sentences, then try making your own sentence with this pattern.	Means "after doing…". It is like "after" in English.
+19974	Means doing two things at the same time. It is like "while …ing" in English. Read the example sentences, then try making your own sentence with this pattern.	Means doing two things at the same time. It is like "while …ing" in English.
+19975	Means during the time something is going on. It is like "while, during" in English. Read the example sentences, then try making your own sentence with this pattern.	Means during the time something is going on. It is like "while, during" in Engli
+19976	Used when the first and second parts contrast. It is like "but" in English. Read the example sentences, then try making your own sentence with this pattern.	Used when the first and second parts contrast. It is like "but" in English.
+19977	Used when choosing one of two actions. It is like "or" in English. Read the example sentences, then try making your own sentence with this pattern.	Used when choosing one of two actions. It is like "or" in English.
+19978	Used to give a reason. It is like "because…, so…" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to give a reason. It is like "because…, so…" in English.
+19979	Gives a condition. It is like "if" in English. Read the example sentences, then try making your own sentence with this pattern.	Gives a condition. It is like "if" in English.
+19980	Means "if you want to…". Used to tell how to reach a goal. It is like "if you want to…, (in order) to…" in English. Read the example sentences, then try making your own sentence with this pattern.	Means "if you want to…". Used to tell how to reach a goal. It is like "if you wa
+19981	Tells the purpose of going or coming. It is like "go/come to + verb" (go to eat) in English. Read the example sentences, then try making your own sentence with this pattern.	Tells the purpose of going or coming. It is like "go/come to + verb" (go to eat)
+19982	Tells the purpose of an action. It is like "to…, in order to…" in English. Read the example sentences, then try making your own sentence with this pattern.	Tells the purpose of an action. It is like "to…, in order to…" in English.
+19983	Used to give the reason for a good result, with thanks. It is like "thanks to…" in English. Read the example sentences, then try making your own sentence with this pattern.	좋은 결과가 생긴 까닭을 고마워하며 말할 때 씁니다. 영어 "thanks to…"입니다.
+19984	Lets a verb be used like a noun. It is like "…ing" (cooking) or "to…" in English. Read the example sentences, then try making your own sentence with this pattern.	Lets a verb be used like a noun. It is like "…ing" (cooking) or "to…" in English
+19985	"-기" also turns a verb into a noun. Before "쉽다, 어렵다, 좋다, 편하다, 힘들다" it means "easy/hard/good… to do". Read the example sentences, then try making your own sentence with this pattern.	"-기"도 동사를 명사처럼 만듭니다. "쉽다, 어렵다, 좋다, 편하다, 힘들다" 앞에서 "~하기에 어떠하다"는 뜻으로 씁니다.
+19986	Turns an adjective into a word that tells "how" something is done. It is like "-ly" (safely, loudly) in English. Read the example sentences, then try making your own sentence with this pattern.	Turns an adjective into a word that tells "how" something is done. It is like "-
+19987	Tells the time when something happens. It is like "when" in English. Read the example sentences, then try making your own sentence with this pattern.	Tells the time when something happens. It is like "when" in English.
+19988	Tells a guess based on what you see or hear. It is like "I think…, It seems…" in English. Read the example sentences, then try making your own sentence with this pattern.	Tells a guess based on what you see or hear. It is like "I think…, It seems…" in
+19989	A guess that something will happen. It is like "I think … will…, It looks like… will…, probably" in English. Read the example sentences, then try making your own sentence with this pattern.	A guess that something will happen. It is like "I think … will…, It looks like… 
+19990	Means it seems so from the outside. It is like "look…" (look tired) in English. Read the example sentences, then try making your own sentence with this pattern.	Means it seems so from the outside. It is like "look…" (look tired) in English.
+19991	Used to remind the listener of something they already know. It feels like "…, you know" or "As you know…". Read the example sentences, then try making your own sentence with this pattern.	Used to remind the listener of something they already know. It feels like "…, yo
+19992	Shows the feeling "Oh, I see" about something you have just learned. It is like "Oh, I see. / So…!" in English. Read the example sentences, then try making your own sentence with this pattern.	Shows the feeling "Oh, I see" about something you have just learned. It is like 
+19993	Used to pass on someone else's order. It is like "(He) told me to…" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to pass on someone else's order. It is like "(He) told me to…" in English.
+19994	Used to pass on a suggestion. It is like "(He) suggested…, (He) said let's…" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to pass on a suggestion. It is like "(He) suggested…, (He) said let's…" in 
+19995	Used to pass on someone else's question. It is like "(He) asked…" in English. Read the example sentences, then try making your own sentence with this pattern.	Used to pass on someone else's question. It is like "(He) asked…" in English.
+19996	These are short forms of reported speech. In speaking, these short forms are used much more. Read the example sentences, then try making your own sentence with this pattern.	전하는 말을 줄인 모양입니다. 말할 때는 이 짧은 모양을 훨씬 많이 씁니다.
+19997	Means that after something is done, the state stays. It is like "is open, is sitting" in English. Read the example sentences, then try making your own sentence with this pattern.	Means that after something is done, the state stays. It is like "is open, is sit
+19998	When a word's stem ends in "ㅡ", the "ㅡ" drops when "-아/어" is added. Read the example sentences, then try making your own sentence with this pattern.	어간이 "ㅡ"로 끝나는 낱말은 "-아/어"가 붙을 때 "ㅡ"가 떨어집니다.
+19999	When a word's stem ends in a ㄹ 받침, the ㄹ drops before endings that start with ㄴ, ㅂ, ㅅ. Read the example sentences, then try making your own sentence with this pattern.	어간이 ㄹ 받침으로 끝나는 낱말은 ㄴ, ㅂ, ㅅ으로 시작하는 말끝 앞에서 ㄹ이 떨어집니다.

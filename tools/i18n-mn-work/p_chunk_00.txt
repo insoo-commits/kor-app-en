@@ -1,0 +1,500 @@
+0	T|What is TOPIK?
+1	T|Name
+2	T|⟦1⟧ (TOPIK, Test of Proficiency in Korean)
+3	T|What it is
+4	T|A test of Korean language level for foreigners
+5	T|2 types
+6	T|⟦1⟧ = levels 1~2 (beginner)<br>⟦2⟧ = levels 3~6 (intermediate~advanced)
+7	T|Valid for
+8	T|2 years from the day results are announced
+9	T|Website
+10	T|www.topik.go.kr
+11	T|TOPIK I ⟦1⟧
+12	T|⟦1⟧ listening 30 questions (40 minutes) + ⟦2⟧ reading 40 questions (60 minutes). Full score 200.
+13	T|80 points or more = ⟦1⟧, 140 points or more = ⟦2⟧. No writing.
+14	T|TOPIK II ⟦1⟧
+15	T|⟦1⟧ 50 questions, ⟦2⟧ writing 4 questions, ⟦3⟧ 50 questions. Full score 300.
+16	T|120 or more = ⟦1⟧, 150 = ⟦2⟧, 190 = ⟦3⟧, 230 = ⟦4⟧.
+17	T|What is it used for?
+18	T|Entering a university in Korea (many need level 3 or higher), applying for scholarships, visas and jobs at Korean companies.
+19	T|The TOPIK section of this app focuses on levels 1~4. Some lessons have a 'taste' of levels 5~6.
+20	T|Information (number of questions, time, scores) can change. Always check the TOPIK website before you apply.
+21	T|Words
+22	M|test, exam
+23	M|level
+24	M|score
+25	M|listening
+26	M|reading
+27	M|writing
+28	M|valid period
+29	T|Test day
+30	T|Before test day
+31	T|Apply online (TOPIK website) or ask the test center in your country. Some places test on paper (PBT), some test on computer (IBT).
+32	T|Print your ⟦1⟧ (admission ticket) and prepare your ⟦2⟧ (ID card or passport).
+33	T|In the test room
+34	T|Arrive before the ⟦1⟧ (entry time). Turn off your phone and give it to the ⟦2⟧ (proctor). Smartwatches are not allowed.
+35	T|Fill in answers on the ⟦1⟧ with a ⟦2⟧ (computer marking pen), filling the circle ● completely. If you make a mistake, use ⟦3⟧ (correction tape).
+36	T|Time
+37	T|TOPIK I: listening and reading together, 100 minutes. TOPIK II: Part 1 listening + writing (110 minutes), break, Part 2 reading (70 minutes).
+38	T|You cannot replay the listening audio. Read the choices before the audio starts.
+39	M|admission ticket
+40	M|ID card
+41	M|question paper
+42	M|answer sheet
+43	M|proctor
+44	M|entering the room
+45	M|test site
+46	T|Reading the test directions
+47	T|Why you need this
+48	T|Every question starts with directions in Korean. If you understand them fast, you will have more time. Careful: some questions ask you to choose the CORRECT one, and some ask for the one that is NOT correct.
+49	T|Choose the right one
+50	T|Where is this place?
+51	T|What are they talking about?
+52	T|The one that matches the content
+53	T|The one that is NOT correct (careful!)
+54	T|The word that goes in the blank
+55	T|The correct order
+56	T|Main idea: what the speaker most wants to say
+57	T|What is said next
+58	T|What the person will do next
+59	T|The purpose of the writing
+60	M|to choose
+61	M|to be right, suitable
+62	M|content
+63	M|to be the same, to match
+64	M|to be correct
+65	M|to arrange
+66	M|to follow, to continue
+67	T|IBT: the computer test
+68	T|What is IBT?
+69	T|⟦1⟧ = taking TOPIK on a computer at a test center. Some countries already use it; others still test on paper (PBT). The number of questions and time in IBT may be different from PBT.
+70	T|Screen
+71	T|The question is in the middle; the question number and time left (⟦1⟧) are at the top
+72	T|Choosing answers
+73	T|Click (⟦1⟧) a choice. You can change it before you submit
+74	T|Listening
+75	T|Wear headphones. The audio plays by itself in order
+76	T|Writing (II)
+77	T|Type with a Korean keyboard (⟦1⟧). Practice typing before the test
+78	T|Submit
+79	T|⟦1⟧ = submit your answers. After you submit, you cannot change them
+80	T|Get ready
+81	T|Practice typing Korean on your phone and computer. The TOPIK website has an IBT practice version to try (check topik.go.kr).
+82	M|screen
+83	M|click
+84	M|submission
+85	M|time left
+86	M|typing, input
+87	M|headphones
+88	T|Time management and test strategies
+89	T|1. Before the audio starts, read the ⟦1⟧ (choices) first and guess what you will hear.
+90	T|2. For questions with 2 questions (a set), read both questions first.
+91	T|3. If you miss it, choose quickly and go to the next question. Do not think about the old one.
+92	T|Reading
+93	T|1. Read the question first, then the text. Look for ⟦1⟧ (key words).
+94	T|2. For hard questions, ⟦1⟧ (skip them first) and come back later.
+95	T|3. The last questions (long texts) need more time: do not use all your time on the early questions.
+96	T|The last 5 minutes
+97	T|Check the answer sheet: did you fill in every question, and do the numbers match? Wrong answers do not lose points, so do not leave any question empty.
+98	M|choices
+99	M|key word
+100	M|to skip
+101	M|to check
+102	M|time management
+103	T|Calculating your score and setting a goal
+104	T|Set a goal
+105	T|Before the test, set a goal: which level do you want, and how many points do you need in each section?
+106	T|Total 80 or more (e.g. listening 40 + reading 40)
+107	T|Total 140 or more (e.g. listening 70 + reading 70)
+108	T|Total 120 or more (e.g. listening 50 + writing 20 + reading 50)
+109	T|Total 150 or more (e.g. listening 60 + writing 30 + reading 60)
+110	T|Find your ⟦1⟧ (weak points)
+111	T|After a practice test, count which type you got wrong most: places? main idea? blanks? Then go back and study that lesson in this app.
+112	T|Each section is worth 100 points. Writing in TOPIK II is hard, so many people get most of their points from listening and reading.
+113	M|goal
+114	M|passing a test
+115	M|section, area
+116	M|weak point
+117	M|total score
+118	T|Listening: yes/no answers
+119	T|This question type (questions 1~2)
+120	T|You hear one short question that is answered with ⟦1⟧ or ⟦2⟧.
+121	T|Careful
+122	T|Wrong choices often use ⟦1⟧ with a negative verb, or change the noun. Check both 네/아니요 and the verb.
+123	M|yes
+124	M|no
+125	M|not (before a verb)
+126	M|to not be
+127	M|to have, there is
+128	M|to not have, there isn't
+129	T|Listening: who·what·where questions
+130	T|This question type (questions 3~4)
+131	T|The question has a ⟦1⟧ (question word). As soon as you hear it, think about what kind of answer it needs.
+132	T|a person
+133	T|a time, a day
+134	T|a place
+135	T|a thing
+136	T|a price
+137	T|a number + counter
+138	T|a reason (-아서)
+139	T|a way, method
+140	M|who
+141	M|when
+142	M|where
+143	M|how much (price)
+144	M|how many
+145	M|why
+146	M|how
+147	T|Listening: greetings and set phrases
+148	T|This question type (questions 5~6)
+149	T|You hear a short everyday phrase and choose the right reply. Learn them as pairs.
+150	M|to excuse oneself, to bother
+151	M|just a moment
+152	M|long time no see
+153	M|to work hard
+154	M|glad to meet
+155	T|Listening: choosing the place
+156	T|This question type (questions 7~10)
+157	T|Listen to a short conversation and answer ⟦1⟧ Look for key words that tell you the place.
+158	M|restaurant
+159	M|bank
+160	M|post office
+161	M|library
+162	M|bookstore
+163	M|pharmacy
+164	M|hair salon
+165	M|airport
+166	T|Listening: what is it about?
+167	T|This question type (questions 11~14)
+168	T|Listen to a 2-sentence conversation and choose the topic (one noun). The words you hear are often not the answer itself: think of the group they belong to.
+169	T|Example: ⟦1⟧ → ⟦2⟧.
+170	M|family
+171	M|weather
+172	M|hobby
+173	M|season
+174	M|job
+175	M|age
+176	M|price
+177	M|transportation
+178	T|Listening: choosing the picture
+179	T|This question type (questions 15~16)
+180	T|Listen to a conversation and choose the matching picture. The real test has drawings; this app uses emoji and short descriptions.
+181	T|Look at: who does what, who gives·who receives, sitting·standing, holding·wearing.
+182	M|to be …ing
+183	M|to sit
+184	M|to stand
+185	M|to give
+186	M|to receive
+187	M|to hold, to carry
+188	M|to wear (clothes)
+189	T|Listening: choosing what matches
+190	T|This question type (questions 17~21)
+191	T|Listen to a 3~4 sentence conversation and choose the one that matches what you heard.
+192	T|How to solve
+193	T|1. Read the choices first. 2. Take short notes: what the man does, what the woman does.
+194	T|Wrong choices change the person (man ↔ woman), the time (⟦1⟧ already done ↔ ⟦2⟧ will do) or the place.
+195	M|man
+196	M|woman
+197	M|together
+198	M|first
+199	M|later
+200	M|will…
+201	T|Listening: main idea
+202	T|This question type (questions 22~24)
+203	T|Choose ⟦1⟧: what the woman most wants to say. Listen carefully to her last sentence.
+204	T|it would be better to…
+205	T|you have to…
+206	T|it would be nice if… (I wish)
+207	T|I think…
+208	M|thought
+209	M|to be important
+210	M|to be needed
+211	M|health
+212	T|Listening: announcements
+213	T|This question type (questions 25~26)
+214	T|Listen to an announcement at a store, school or apartment. 2 questions: ⟦1⟧ (purpose: to inform·ask·advertise) and the content.
+215	T|Take short notes: time, place, who, what to do.
+216	M|we would like to inform you
+217	M|information, guidance
+218	M|to use
+219	M|to take part
+220	M|to apply
+221	M|management office
+222	T|Listening: reasons and intentions
+223	T|This question type (questions 27~28)
+224	T|A longer conversation, 2 questions: ⟦1⟧ / ⟦2⟧ and the content.
+225	T|Listen for ⟦1⟧, ⟦2⟧ (because), ⟦3⟧ (to plan to).
+226	M|because
+227	M|because, since
+228	M|in order to
+229	M|to ask a favor
+230	M|to ask
+231	M|to change
+232	T|Listening: interviews
+233	T|This question type (questions 29~30)
+234	T|An interview with a working person. Questions: why they started this work (⟦1⟧) and the content.
+235	T|The reason often comes after ⟦1⟧, ⟦2⟧, ⟦3⟧.
+236	M|first, beginning
+237	M|reason for starting
+238	M|sense of reward
+239	M|from now on
+240	M|customer, guest
+241	T|Reading: what is it about?
+242	T|This question type (questions 31~33)
+243	T|Read 2 short sentences and choose the topic. Look for words in the same group: ⟦1⟧ → ⟦2⟧.
+244	M|fruit
+245	M|exercise, sports
+246	M|weekend
+247	M|hometown
+248	T|Reading: blanks
+249	T|This question type (questions 34~39)
+250	T|Choose a particle, noun, verb, adjective or adverb for the blank. Read the whole sentence, before and after the blank.
+251	T|go to/be at a place, time: 학교에 가요, 3시에
+252	T|doing something at a place: 학교에서 공부해요
+253	T|object: 밥을 먹어요
+254	T|also, too
+255	T|and, with
+256	M|very
+257	M|often
+258	M|so
+259	M|but, by the way
+260	T|Reading: notices and ads
+261	T|This question type (questions 40~42)
+262	T|Read an invitation, menu, movie ticket or ad. Most ask for the one that is ⟦1⟧ (not correct). Check the date, time, place and price.
+263	M|place
+264	M|date and time
+265	M|fee
+266	M|free
+267	M|discount
+268	M|inquiries
+269	M|every week
+270	T|Reading: short texts, choose what matches
+271	T|This question type (questions 43~45)
+272	T|Read a 3~4 sentence text about daily life and choose the one that matches.
+273	T|always
+274	T|often
+275	T|sometimes
+276	T|not really
+277	T|not at all
+278	T|not yet
+279	T|Wrong choices often change the frequency word (⟦1⟧) or change there is ↔ there isn't.
+280	M|always
+281	M|sometimes
+282	M|not really
+283	M|not at all
+284	M|still, yet
+285	T|Reading: main idea
+286	T|This question type (questions 46~48)
+287	T|Read a short text and choose what the writer most wants to say. It is usually in the last sentence.
+288	T|want to…
+289	T|plan to…
+290	T|decide to…
+291	T|I'd better…, I should…
+292	M|plan
+293	M|to make up one's mind
+294	M|to save money
+295	T|Reading: blank + content (set)
+296	T|This question type (questions 49~56)
+297	T|One text has 2 questions: a blank and the content or topic. Read both questions first.
+298	T|The blank is often a linking word: see how the sentences before and after are connected.
+299	T|cause → result
+300	T|contrast
+301	T|adding
+302	T|then, if so
+303	T|example
+304	M|but, however
+305	M|then, if so
+306	M|for example
+307	M|recycling
+308	T|Reading: putting sentences in order
+309	T|This question type (questions 57~58)
+310	T|There are 4 sentences (가)(나)(다)(라). Choose the correct order.
+311	T|1. The first sentence does not start with ⟦1⟧ or ⟦2⟧.
+312	T|2. The choices have only 2 options for the first sentence: choose one, then check the rest.
+313	T|Order words
+314	T|⟦1⟧ first · ⟦2⟧ next · ⟦3⟧ after that · ⟦4⟧ finally
+315	M|next
+316	M|after that
+317	M|finally
+318	M|that place
+319	T|Reading: putting a sentence in the right place
+320	T|This question type (questions 59~60)
+321	T|You get 1 sentence. Choose where it fits: ㉠㉡㉢㉣. Then there is 1 more question about the content.
+322	T|Look at the linking and pointing words (⟦1⟧) in the given sentence: it must connect to the sentence before it.
+323	M|at that time
+324	M|the reason is
+325	M|but
+326	M|thanks to (good result)
+327	T|Reading: texts·emails, the purpose
+328	T|This question type (questions 61~64)
+329	T|Read a text message or email. Questions: ⟦1⟧ (to thank, invite, ask, inform, apologize) and the content.
+330	T|The purpose is often at the end: ⟦1⟧.
+331	M|to invite
+332	M|to thank
+333	M|to inform
+334	M|to apologize
+335	T|Reading: long texts (set)
+336	T|This question type (questions 65~70)
+337	T|The longest texts in TOPIK I. Each text has 2 questions (blank, content, topic).
+338	T|Read the questions first, then read the text once. Little time left? Read the first and last sentences of the text first.
+339	M|to introduce
+340	M|feature
+341	M|way, method
+342	M|reason
+343	M|good point
+344	M|bad point
+345	T|Listening: choosing the picture·graph
+346	T|This question type (questions 1~3)
+347	T|Questions 1~2: choose the picture of the situation. Question 3: listen to short news about a survey and choose the graph.
+348	T|Listen for rank (⟦1⟧), percent (%), up·down (⟦2⟧).
+349	T|survey results
+350	T|rank
+351	T|to increase / to decrease
+352	T|to take up (…%)
+353	T|to come next in rank
+354	M|survey
+355	M|result
+356	M|to increase
+357	M|to decrease
+358	M|to take up
+359	M|to come next
+360	T|Listening: what is said next
+361	T|This question type (questions 4~8)
+362	T|Listen to a short conversation and choose the reply that follows naturally. Listen to the last sentence: an invitation? a refusal? a worry?
+363	T|it seems…
+364	T|probably…
+365	T|then I guess I'll have to…
+366	T|that's a relief, good
+367	M|to be lucky, a relief
+368	M|to worry
+369	M|already (sooner than expected)
+370	T|Listening: what the person will do next
+371	T|This question type (questions 9~12)
+372	T|Choose what the woman will do right after the conversation. The answer is often in her last sentence: ⟦1⟧.
+373	T|Careful: things she has ⟦1⟧ (already) done and things she will do ⟦2⟧ (later) are not the answer.
+374	M|I will…
+375	M|first of all
+376	M|a little later
+377	M|in advance
+378	M|already
+379	T|Listening: choosing what matches (conversation·news·announcement)
+380	T|This question type (questions 13~16)
+381	T|4 types: conversation, announcement, short news, interview. Choose the one that matches.
+382	T|Careful: numbers, dates and causes are changed in the wrong choices.
+383	M|to happen
+384	M|damage
+385	M|cause
+386	M|to carry out
+387	M|to be planned
+388	M|injured person
+389	T|Listening: main idea (TOPIK II)
+390	T|This question type (questions 17~20)
+391	T|Choose the man's main idea. He may agree a little first, then give his real opinion after ⟦1⟧, ⟦2⟧.
+392	T|it is true that… but
+393	T|even if…
+394	T|it is better to…
+395	T|shouldn't we…?
+396	M|no matter how
+397	M|rather, instead
+398	M|to be better
+399	M|to remember
+400	T|Listening: conversation with 2 questions
+401	T|This question type (questions 21~24)
+402	T|A conversation at school or in daily life, 2 questions. Before the audio starts, read both questions and the choices.
+403	M|meeting
+404	M|report
+405	M|schedule
+406	M|person in charge
+407	M|to review
+408	M|opinion
+409	T|Listening: interviews, who is speaking and why
+410	T|This question type (questions 25~30)
+411	T|Questions: ⟦1⟧ (job), ⟦2⟧ (why he says it: to raise a problem, suggest a solution, persuade, stress…).
+412	T|You can tell the job from work words: ⟦1⟧ → doctor, ⟦2⟧ → professor.
+413	M|intention
+414	M|to suggest
+415	M|to persuade
+416	M|to stress
+417	M|to raise a problem
+418	T|Listening: debates, attitude and claims
+419	T|This question type (questions 31~36)
+420	T|Two people have different opinions. Questions: the claim (⟦1⟧) and the attitude (⟦2⟧: agree, oppose, worry, criticize).
+421	T|to agree
+422	T|to oppose
+423	T|to be concerned
+424	T|to criticize
+425	T|positive
+426	M|to claim, to argue
+427	M|position, standpoint
+428	M|grounds, evidence
+429	M|to be concerned
+430	M|to agree
+431	T|Listening: lectures·documentaries
+432	T|This question type (questions 37~44)
+433	T|Educational programs and documentaries about science, society and culture. Questions: topic, content, what came before.
+434	T|The first and last sentences often tell you the topic. There are many Sino-Korean words: study them in the 'news words' lesson of the vocabulary·grammar section.
+435	M|research
+436	M|phenomenon
+437	M|influence, effect
+438	M|role
+439	M|value
+440	T|Listening: advanced lectures (a taste)
+441	T|This question type (questions 45~50)
+442	T|Lectures on academic topics, history and economics. Levels 5~6: in this app, just a taste.
+443	T|A special question: ⟦1⟧ (how the speaker talks): giving examples, comparing, analyzing, criticizing, predicting.
+444	T|to explain with examples
+445	T|to compare
+446	T|to analyze
+447	T|to predict the future
+448	M|case, example
+449	M|to analyze
+450	M|to compare
+451	M|to criticize
+452	M|to predict
+453	T|Writing question 51: notices·emails
+454	T|This question type
+455	T|A notice, email or message board post has 2 blanks ㉠ ㉡. Write 1 sentence in each blank. 10 points.
+456	T|Use the polite ⟦1⟧ style like the text. Read the sentences before and after each blank: they must connect.
+457	T|please… (we ask you to)
+458	T|can…
+459	T|could you please…?
+460	T|Example
+461	M|to hope, to ask
+462	M|to give back
+463	M|to contact
+464	M|to look for
+465	M|to attend
+466	T|Writing question 52: explanatory text
+467	T|A short explanatory text has 2 blanks. Write in the ⟦1⟧ style, not -습니다. 10 points.
+468	T|Look at the linking words: ⟦1⟧ (contrast), ⟦2⟧ (therefore), ⟦3⟧ (on the other hand).
+469	T|it is because…
+470	T|it is necessary to…
+471	T|sometimes also…
+472	T|it is good to…
+473	M|therefore
+474	M|on the other hand
+475	M|like this
+476	M|on purpose
+477	M|influence
+478	T|Writing question 53: describing a graph
+479	T|Look at a graph or table and write 200~300 characters in the ⟦1⟧ style. Do not write your own opinion. 30 points.
+480	T|4-step structure: ① who did the survey, of whom → ② results (how much up·down) → ③ causes → ④ the future.
+481	T|Made-up data for practice · 이유: 한국 문화에 대한 관심 증가, 장학금 제도 다양화
+482	T|Sample answer
+483	T|Made-up data · 원인: 결혼 연령 상승, 고령화
+484	M|according to the survey
+485	M|to appear, to show
+486	M|outlook
+487	T|Writing question 53: useful expressions
+488	T|Expressions for each situation
+489	T|Learn the expressions as sets and change only the numbers and nouns.
+490	T|Start
+491	T|Increase
+492	T|Decrease
+493	T|Times
+494	T|Share
+495	T|Rank
+496	T|Highest
+497	T|Cause
+498	T|Future
+499	M|target group

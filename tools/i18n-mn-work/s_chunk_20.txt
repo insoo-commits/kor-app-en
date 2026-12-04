@@ -1,0 +1,250 @@
+20000	Many adjectives whose stem ends in a ㅂ 받침 change ㅂ to "우" before a vowel. Read the example sentences, then try making your own sentence with this pattern.	어간이 ㅂ 받침으로 끝나는 형용사 가운데 많은 낱말은 모음 앞에서 ㅂ이 "우"로 바뀝니다.
+20001	Some verbs whose stem ends in a ㄷ 받침 change ㄷ to ㄹ before a vowel. Read the example sentences, then try making your own sentence with this pattern.	어간이 ㄷ 받침으로 끝나는 몇몇 동사는 모음 앞에서 ㄷ이 ㄹ로 바뀝니다.
+20002	For words whose stem ends in "르", before "-아/어" the "ㅡ" drops and one more ㄹ is added. Read the example sentences, then try making your own sentence with this pattern.	어간이 "르"로 끝나는 낱말은 "-아/어" 앞에서 "ㅡ"가 떨어지고 ㄹ이 하나 더 생깁니다.
+20003	Some words whose stem ends in a ㅅ 받침 drop the ㅅ before a vowel. Read the example sentences, then try making your own sentence with this pattern.	어간이 ㅅ 받침으로 끝나는 몇몇 낱말은 모음 앞에서 ㅅ이 떨어집니다.
+20004	Color words and "이렇다, 그렇다, 저렇다, 어떻다" drop ㅎ and change form before a vowel. Read the example sentences, then try making your own sentence with this pattern.	색깔을 나타내는 말과 "이렇다, 그렇다, 저렇다, 어떻다"는 모음 앞에서 ㅎ이 떨어지고 모양이 바뀝니다.
+20005	Learn words for price, weight and thickness in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	값, 무게, 두께를 나타내는 말을 반대말과 짝지어 배웁니다.
+20006	Learn words for good and bad in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	좋고 나쁨을 나타내는 말을 반대말과 짝지어 배웁니다.
+20007	Learn words for the condition of things and people in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	사물과 사람의 상태를 나타내는 말을 반대말과 짝지어 배웁니다.
+20008	Learn words for states you check and talk about at school and in the dorm, in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	학교와 기숙사에서 확인하고 말할 때 쓰는 상태의 말을 반대말과 짝지어 배웁니다.
+20009	Learn verbs of movement in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	움직임을 나타내는 동사를 반대말과 짝지어 배웁니다.
+20010	Learn verbs of giving and receiving in pairs. Listen to the example sentences and say them aloud until you can use them without looking.	주고받는 동작을 나타내는 동사를 짝지어 배웁니다.
+20011	Like English "open, close" and "turn on, turn off", Korean uses different words for doors and for machines. Listen to the example sentences and say them aloud until you can use them without looking.	Like English "open, close" and "turn on, turn off", Korean uses different words 
+20012	Learn verbs often used when you move house or put things in order, in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	이사하거나 물건을 정리할 때 많이 쓰는 동사를 반대말과 짝지어 배웁니다.
+20013	Learn everyday actions in pairs of opposites. Listen to the example sentences and say them aloud until you can use them without looking.	날마다 하는 동작을 반대말과 짝지어 배웁니다.
+20014	Words for position come in the opposite order to English. Korean says "noun + position word". Listen to the example sentences and say them aloud until you can use them without looking.	자리를 나타내는 말은 영어와 순서가 반대입니다. 한국어는 "명사 + 자리 말"입니다.
+20015	Learn words for time in pairs. Listen to the example sentences and say them aloud until you can use them without looking.	때를 나타내는 말을 짝지어 배웁니다.
+20016	Learn words for order and speed in pairs. In Korean, these words come before the verb. Listen to the example sentences and say them aloud until you can use them without looking.	순서와 빠르기를 나타내는 말을 짝지어 배웁니다. 한국어에서는 이런 말이 동사 앞에 옵니다.
+20017	Before a counter, the form of the number changes. English doesn't have this rule, so you need to practice it. Listen to the example sentences and say them aloud until you can use them without looking.	세는 말 앞에서 수의 모양이 바뀝니다. 영어에는 없는 규칙이어서 따로 익혀야 합니다.
+20018	Age is said with "살" or "세", and dates are read with "일, 이, 삼". Listen to the example sentences and say them aloud until you can use them without looking.	나이는 "살"과 "세" 두 가지로 말하고, 날짜는 "일, 이, 삼"으로 읽습니다.
+20019	Even the same number is read differently when counting things and when saying a number (name). Listen to the example sentences and say them aloud until you can use them without looking.	같은 수라도 개수를 셀 때와 번호를 말할 때 읽는 법이 다릅니다.
+20020	When things break, snap or fall, Korean shows whether someone did it or it happened by itself. Listen to the example sentences and say them aloud until you can use them without looking.	물건이 깨지고 끊어지고 떨어지는 것을 말할 때, 누가 그랬는지와 저절로 그렇게 됐는지를 가려 말합니다.
+20021	Words for starting and ending also come in pairs: what a person does and what happens by itself. Listen to the example sentences and say them aloud until you can use them without looking.	일을 시작하고 끝내는 말도 사람이 하는 것과 저절로 되는 것이 짝을 이룹니다.
+20022	These are English "give" and "receive". If the receiver is someone above you, use "드리다" instead of "주다". Compare the example sentences to see when each word is used.	These are English "give" and "receive". If the receiver is someone above you, us
+20023	English uses one word, "put on, wear", but Korean uses different verbs for different parts of the body. Compare the example sentences to see when each word is used.	English uses one word, "put on, wear", but Korean uses different verbs for diffe
+20024	Words for good feelings. Compare them with "glad, fun, happy" in English. Compare the example sentences to see when each word is used.	좋은 기분을 나타내는 말입니다. 영어 "glad, fun, happy"와 견주어 봅니다.
+20025	How to tell "scared, worried, surprised" apart. Compare the example sentences to see when each word is used.	영어 "scared, worried, surprised"의 구별입니다.
+20026	It is a pair just like "좋다·좋아하다". "싫다" uses "이/가", and "싫어하다" uses "을/를". They mean "dislike, hate". Compare the example sentences to see when each word is used.	"좋다·좋아하다"와 같은 짝입니다. "싫다"는 "이/가", "싫어하다"는 "을/를"을 씁니다. 영어 "dislike, hate"입니다.
+20027	All of them are close to "very, really" in English. They differ a little in strength and style. Compare the example sentences to see when each word is used.	모두 영어 "very, really"와 가깝습니다. 세기와 말씨가 조금씩 다릅니다.
+20028	All of them mean "a little". "좀" is short for "조금", but it is also used to make a request softer. Compare the example sentences to see when each word is used.	모두 영어 "a little"입니다. "좀"은 "조금"의 준말이지만 부탁을 부드럽게 하는 말로도 씁니다.
+20029	Words that say how often you do something. Like in English, they come before the verb. Compare the example sentences to see when each word is used.	얼마나 자주 하는지를 나타내는 말입니다. 영어처럼 동사 앞에 옵니다.
+20030	Words for a time close to now. They show whether it was a moment ago or will be in a moment. Compare the example sentences to see when each word is used.	지금과 가까운 때를 나타내는 말입니다. 조금 전인지 조금 뒤인지를 가립니다.
+20031	All of them mean "all". "다" is the most common in speech, and it also means "completely, to the end". Compare the example sentences to see when each word is used.	모두 영어 "all"입니다. "다"는 말에서 가장 많이 쓰고 "남김없이 끝까지"라는 뜻도 있습니다.
+20032	All of them mean "but". "그런데" is also used to change the topic (by the way). Compare the example sentences to see when each word is used.	모두 영어 "but"입니다. "그런데"는 말머리를 돌릴 때(by the way)도 씁니다.
+20033	It means "then, in that case". "그럼" is short for "그러면", but it is also used as an answer meaning "of course". Compare the example sentences to see when each word is used.	영어 "then, in that case"입니다. "그럼"은 "그러면"의 준말인데, "of course"라는 대답으로도 씁니다.
+20034	Question words for "what, which, what kind of". Some are used alone, and some come before a noun. Compare the example sentences to see when each word is used.	영어 "what, which, what kind of"에 해당하는 물음말입니다. 혼자 쓰는 말과 명사 앞에 쓰는 말을 가립니다.
+20035	Questions about reasons, ways and feelings: "why, how, how is it". Compare the example sentences to see when each word is used.	까닭, 방법, 느낌을 묻는 말입니다. 영어 "why, how, how is it"입니다.
+20036	Words for places in school life: "school, university, campus, department". Compare the example sentences to see when each word is used.	학교 생활에서 쓰는 곳을 가리키는 말입니다. 영어 "school, university, campus, department"입니다.
+20037	"-생" means a person who learns. It is like "student" in English, but it goes at the end of the word. Knowing this part helps you guess the meaning of many new words.	"-생" means a person who learns. It is like "student" in English, but it goes at 
+20038	"-실" means room. It is like "room" in English (classroom, restroom), and it also goes at the end of the word. Knowing this part helps you guess the meaning of many new words.	"-실" means room. It is like "room" in English (classroom, restroom), and it also
+20039	"-소" is a place that does a service for you, and "-점" is a shop that sells things. Knowing this part helps you guess the meaning of many new words.	"-소"는 어떤 일을 해 주는 곳이고, "-점"은 물건을 파는 가게입니다.
+20040	"-관" is a large building or institution, and "-원" is a place that cares for or teaches people, or a garden. Knowing this part helps you guess the meaning of many new words.	"-관"은 큰 건물이나 기관이고, "-원"은 사람을 돌보거나 가르치는 곳, 또는 뜰입니다.
+20041	These endings go on places that do the work of the country or the local area. Knowing this part helps you guess the meaning of many new words.	나라와 지역의 일을 하는 곳에 붙는 말입니다.
+20042	"-비" is money you spend on something. It is like "fee" or "cost" in English, but it goes at the end. Knowing this part helps you guess the meaning of many new words.	"-비" is money you spend on something. It is like "fee" or "cost" in English, but
+20043	"-증" is a small document or card that proves a fact. It is close to English "card", "certificate" or "license". Knowing this part helps you guess the meaning of many new words.	"-증" is a small document or card that proves a fact. It is close to English "car
+20044	"-서" is a written document, and "-표" is a table or slip you can understand at a glance. Knowing this part helps you guess the meaning of many new words.	"-서"는 글로 쓴 문서이고, "-표"는 한눈에 보이게 만든 표나 쪽지입니다.
+20045	"학(學)" means "to learn". It is in many words about school and studying. Knowing this part helps you guess the meaning of many new words.	"학(學)"은 배운다는 뜻입니다. 학교와 공부에 관한 많은 낱말에 들어 있습니다.
+20046	"안전" means "safety" in English. It goes in front of words for things and rules that keep you safe. Knowing this part helps you guess the meaning of many new words.	"안전" means "safety" in English. It goes in front of words for things and rules t
+20047	"금(禁)" means "do not". If you see "금" or "금지" on a sign, you must not do that thing. Knowing this part helps you guess the meaning of many new words.	"금(禁)"은 하지 말라는 뜻입니다. 안내판에서 "금"이나 "금지"를 보면 그것을 하면 안 됩니다.
+20048	"-기(機, 器)" means a machine or tool. It is like "-er" in English (washer, cleaner), and it also goes at the end. Knowing this part helps you guess the meaning of many new words.	"-기(機, 器)" means a machine or tool. It is like "-er" in English (washer, cleaner
+20049	"학(學)" means to learn. It is like "study, learn" in English. Knowing this part helps you guess the meaning of many new words.	"학(學)" means to learn. It is like "study, learn" in English.
+20050	"식(食)" means to eat. It is in words about food and meals. Knowing this part helps you guess the meaning of many new words.	"식(食)"은 먹는다는 뜻입니다. 밥과 관계있는 낱말에 들어 있습니다.
+20051	"회(會)" means to gather. It is in words where people get together to talk and do things together. Knowing this part helps you guess the meaning of many new words.	"회(會)"는 모인다는 뜻입니다. 사람들이 모여 이야기하고 함께 활동하는 낱말에 들어 있습니다.
+20052	"시(時)" means time. It is like "time" or "o'clock" in English. Knowing this part helps you guess the meaning of many new words.	"시(時)" means time. It is like "time" or "o'clock" in English.
+20053	"한(韓)" means Korea. It goes in front of words for Korean things. Knowing this part helps you guess the meaning of many new words.	"한(韓)"은 한국이라는 뜻입니다. 한국의 것을 가리키는 낱말 앞에 붙습니다.
+20054	"전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" means electricity, like "electric" in English. It is in the names of thin
+20055	Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	Some words with "하다" show a state, not an action. They are like English adjectiv
+20056	We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	K8에서 배운 헷갈리는 짝을 한자리에 모았습니다. 표를 보고 고르는 까닭을 말해 봅니다.
+20057	You can read ㅊ like English "s". True → O, false → X	
+20058	어디 가요? ↗ Are you going somewhere?	
+20059	하세요 (polite)	
+20060	하십시오 (formal)	
+20061	주세요 (request)	
+20062	줘 (to a friend)	
+20063	형 (said by a man)	
+20064	오빠 (said by a woman)	
+20065	누나 (said by a man)	
+20066	언니 (said by a woman)	
+20067	시키다 (similar meaning)	
+20068	고추장 (spicy)	
+20069	된장 (not spicy)	
+20070	입어 보다 (clothes)	
+20071	신어 보다 (shoes)	
+20072	예약 (restaurant, room)	
+20073	예매 (tickets)	
+20074	결혼식 wedding (축의금)	
+20075	장례식 funeral (조의금)	
+20076	I eat rice	
+20077	my friend's bag	
+20078	일곱 시 7 o'clock	
+20079	아홉 시 9 o'clock	
+20080	여섯 시 6 o'clock	
+20081	저는 샘이에요 (introducing yourself)	
+20082	제가 샘이에요 (answering "Who is Sam?")	
+20083	도서관에 가요 (destination)	
+20084	도서관으로 가요 (direction)	
+20085	먹고 가요 (two separate actions)	
+20086	가서 먹어요 (go and eat there)	
+20087	비싸지만 좋아요 (clear contrast)	
+20088	비싼데 좋아요 (soft)	
+20089	제가 할게요 (promise)	
+20090	제가 할 거예요 (plan)	
+20091	앉으세요 (invitation)	
+20092	앉아 주세요 (request)	
+20093	먹고 싶어요 (wish)	
+20094	먹을래요 (choice)	
+20095	아프면 (if you're sick)	
+20096	아플 때 (when you're sick)	
+20097	안녕히 가세요 (to the person leaving)	
+20098	안녕히 계세요 (to the person staying)	
+20099	eat, drink → 드시다	
+20100	sleep → 주무시다	
+20101	be (somewhere) → 계시다	
+20102	speak → 말씀하시다	
+20103	be sick → 편찮으시다	
+20104	give → 드리다	
+20105	ask → 여쭙다, 여쭤보다	
+20106	meet → 뵙다	
+20107	take (someone) → 모시고 가다	
+20108	tell → 말씀드리다	
+20109	name → 성함	
+20110	age → 연세	
+20111	house → 댁	
+20112	meal → 진지, 식사	
+20113	words → 말씀	
+20114	person → 분	
+20115	speech style; 예 (Have you eaten?)	
+20116	삼 년 3 years	
+20117	-지만 (clear "but")	
+20118	고장 났어요 (sure)	
+20119	고장 난 것 같아요 (guess)	
+20120	일요일이에요 (telling)	
+20121	일요일이잖아요 (reminding)	
+20122	걷다 to walk → 걸어요	
+20123	걸다 to hang → 걸어요	
+20124	want to go	
+20125	can go	
+20126	시 (o'clock)	
+20127	분 (minute)	
+20128	초 (second)	
+20129	시간 (hour)	
+20130	개수 (number of things)	
+20131	번호 (number, ID)	
+20132	층 수 (number of floors)	
+20133	몇째 층 (which floor)	
+20134	횟수 (number of times)	
+20135	하루 1 day	
+20136	이틀 2 days	
+20137	사흘 3 days	
+20138	제가 깼어요 (I did it)	
+20139	깨졌어요 (it happened by itself)	
+20140	학교에 가요 (now)	
+20141	학교에 다녀요 (regularly)	
+20142	알아요 (I already know)	
+20143	알겠습니다 (I understand)	
+20144	힘들다 (work, situation)	
+20145	피곤하다 (body)	
+20146	괜찮아요 (No, thanks)	
+20147	네, 주세요 (Yes, please)	
+20148	싫어해요 (strong)	
+20149	별로 안 좋아해요 (soft)	
+20150	아주 좋아요 (general)	
+20151	너무 좋아요 (stronger)	
+20152	정말 (polite)	
+20153	진짜 (casual)	
+20154	조금 (full form)	
+20155	좀 (short form)	
+20156	벌써 (surprised)	
+20157	이미 (fact)	
+20158	방금, 아까 (past)	
+20159	곧, 이따가 (coming)	
+20160	이따가 (today)	
+20161	나중에 (another day)	
+20162	다시 하세요 (do it over)	
+20163	또 하세요 (do it once more)	
+20164	또 (times)	
+20165	더 (amount)	
+20166	그리고 (adding)	
+20167	그래서 (result)	
+20168	하지만 (general)	
+20169	그러나 (written)	
+20170	근데 (short form)	
+20171	그러면 (full form)	
+20172	그럼 (short form)	
+20173	그럼 (then)	
+20174	그럼요 (of course)	
+20175	그러니까 (reason → result)	
+20176	왜냐하면 (result → reason)	
+20177	때문에 (bad result)	
+20178	덕분에 (good result)	
+20179	뭐 (used alone)	
+20180	무슨 (before a noun)	
+20181	어떤 (what kind)	
+20182	어느 (choosing)	
+20183	몇 개 (number)	
+20184	얼마 (price)	
+20185	얼마나 (time, degree)	
+20186	누구 (who)	
+20187	누가 (who + subject)	
+20188	어디에 (where is, where to)	
+20189	어디에서 (where you do something, where from)	
+20190	어떻게 (how to)	
+20191	어때요 (how is it)	
+20192	용돈 (from parents)	
+20193	장학금 (from school)	
+20194	휴일 (fixed)	
+20195	휴가 (you ask for it)	
+20196	휴식 (short)	
+20197	휴가 (several days)	
+20198	손님 (shop, home)	
+20199	고객 (bank, big store)	
+20200	교체 (replace with new)	
+20201	교환 (exchange)	
+20202	사장 (job title)	
+20203	사장님 (how you call them)	
+20204	-실 room (사무실, 회의실)	
+20205	-장 place, field (주차장, 운동장)	
+20206	-소 (service)	
+20207	-점 (selling things)	
+20208	병원 (place)	
+20209	은행원 (person)	
+20210	보험료 (you pay)	
+20211	보험금 (you receive)	
+20212	-서 (document)	
+20213	-표 (table, ticket)	
+20214	학교 (school)	
+20215	학원 (private academy)	
+20216	식사 (polite)	
+20217	밥 (everyday word)	
+20218	식당 (place)	
+20219	식사 (eating, meal)	
+20220	세 시 3 o'clock	
+20221	세 시간 3 hours	
+20222	한국어 (language)	
+20223	한글 (letters)	
+20224	일 (noun)	
+20225	일하다 (verb)	
+20226	준비하다 (we prepare)	
+20227	준비되다 (it is ready)	
+20228	취소하다 (we cancel)	
+20229	취소되다 (it is canceled)	
+20230	알바 (short form)	
+20231	-비, -료 (you pay)	
+20232	-금 (you pay or receive)	
+20233	Uses a word you heard (책) but the meaning is different	
+20234	Too strong (일부 → 모두)	
+20235	Choices with 반드시, 절대, 항상	
+20236	(silent) / ng	
+20237	ch (with a strong puff of air)	
+20238	ss (strong)	
+20239	jj (strong)	
+20240	(I)	
+20241	if (you)	
+20242	정류장 (bus) stop	
+20243	있다 to be (somewhere), have	
+20244	가요 (I) go	
+20245	해요 (I) do	
+20246	알아요 (I) know	
+20247	있으면 if (you) have	
+20248	가면 if (you) go	
+20249	if (you) go	

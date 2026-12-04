@@ -1,0 +1,500 @@
+2500	T|It's OK, I'll have water.
+2501	M|a full table (of food)
+2502	M|beer
+2503	M|rice wine
+2504	M|kettle
+2505	M|cheers
+2506	T|Street Snacks and the Night Market
+2507	T|the Hanok Village streets and the Nambu Market night market
+2508	T|Famous souvenir
+2509	T|Jeonju ⟦1⟧ ⟦2⟧: a big handmade chocolate pie from a famous local bakery
+2510	T|Popular snacks
+2511	T|skewers, grilled cheese, dumplings, crispy fried snacks, sweet rice cakes
+2512	T|a soupy, spicy black-bean noodle that Jeonju is known for
+2513	T|Snack walk 먹방 산책
+2514	T|In the Hanok Village you can walk and eat: skewers, egg bread, ice cream in fish-shaped cones and more.
+2515	T|Night market 야시장
+2516	T|On Friday and Saturday evenings, stalls fill Nambu Market with food from Korea and the world. Some stalls are run by people from other countries.
+2517	T|Take some home
+2518	T|The Jeonju chocopie is the city's most famous gift. Students bring boxes home for their families during vacation.
+2519	T|A Jeonju chocopie is the perfect thank-you gift for your Korean buddy or a professor who helped you.
+2520	T|This looks delicious.
+2521	T|One box of chocopie, please.
+2522	T|Trash ⟦1⟧
+2523	T|There are few trash cans on the street. Keep your trash until you find a bin, or ask the shop.
+2524	T|Lines ⟦1⟧
+2525	T|Popular snacks have lines. Wait your turn: Koreans line up carefully.
+2526	T|Asking what's popular
+2527	T|What sells the best?
+2528	T|Taking it to go
+2529	T|To go, please.
+2530	M|snack
+2531	M|street
+2532	M|night market
+2533	M|line, queue
+2534	M|wrapping, take-out
+2535	T|Hanji: Korean Paper
+2536	T|⟦1⟧ ⟦2⟧: traditional Korean paper
+2537	T|traditional Korean paper made by hand
+2538	T|Made from
+2539	T|the bark of the paper mulberry tree ⟦1⟧ ⟦2⟧
+2540	T|Strong
+2541	T|an old saying: “paper lasts 1,000 years, silk 500” ⟦1⟧ ⟦2⟧
+2542	T|Jeonju
+2543	T|one of the most famous places for hanji since the Joseon Dynasty
+2544	T|Uses
+2545	T|books, windows, lamps, fans, boxes, even clothes
+2546	T|Paper that breathes
+2547	T|Hanji lets air pass but keeps the wind out. In old hanok houses, the doors and windows are covered with it, and the light comes through softly.
+2548	T|Jeonju hanji
+2549	T|In the Joseon Dynasty, the best paper for the king's office came from Jeonju. Today, hanji from Jeonju is used to repair old books and art around the world.
+2550	T|Try it yourself
+2551	T|In the Hanok Village you can make hanji, or make a fan, a lamp or a card from it. It takes about an hour.
+2552	T|Make a hanji lamp or fan in a class or workshop: it is a beautiful, light souvenir to bring home in your suitcase.
+2553	T|I made a fan from hanji.
+2554	T|I want to try a hanji activity.
+2555	T|Hanji museum ⟦1⟧
+2556	T|Jeonju has a hanji museum where you can see how paper is made, step by step.
+2557	T|Five colors ⟦1⟧
+2558	T|Colored hanji in the five traditional colors is used for gift wrapping and crafts.
+2559	T|Booking a class
+2560	T|Can I book a hanji class?
+2561	M|paper
+2562	M|to make
+2563	M|hand fan
+2564	M|lamp
+2565	M|hands-on experience
+2566	T|Pansori and the Daesaseup Contest
+2567	T|one singer and one drummer tell a long story in song
+2568	T|UNESCO
+2569	T|Intangible Cultural Heritage of Humanity (2003)
+2570	T|a famous contest for traditional music, from the Joseon Dynasty
+2571	T|Jeonju International Sori Festival, every autumn
+2572	T|Region
+2573	T|⟦1⟧ ⟦2⟧ is called the home of pansori
+2574	T|One voice, a whole story
+2575	T|A singer ⟦1⟧ ⟦2⟧ sings, talks and acts with only a fan. A drummer ⟦3⟧ ⟦4⟧ keeps the beat and shouts to encourage the singer.
+2576	T|Shout along!
+2577	T|The audience joins in with shouts like ⟦1⟧ ⟦2⟧ and ⟦3⟧ ⟦4⟧. That's called ⟦5⟧ ⟦6⟧, and it is welcome.
+2578	T|Jeonju's big contest
+2579	T|Since the Joseon Dynasty, singers have come to Jeonju to compete. Winning here is one of the highest honors in Korean traditional music.
+2580	T|During the Sori Festival, Jeonju is full of music from Korea and the world. Many shows are free and outdoors: great for a night out with friends.
+2581	T|I heard pansori for the first time.
+2582	T|Eolssu! (a shout of encouragement)
+2583	T|Famous stories ⟦1⟧
+2584	T|The five classic pansori include ⟦1⟧ ⟦2⟧ (a love story from Namwon) and ⟦3⟧ ⟦4⟧ (two brothers and a swallow).
+2585	T|Long! ⟦1⟧
+2586	T|A full pansori can last many hours. Concerts usually sing just one famous part.
+2587	T|Cheering at a concert
+2588	T|Great job!
+2589	M|sound, voice, song
+2590	M|drum
+2591	M|performance
+2592	M|contest
+2593	M|audience
+2594	T|Roots of the Joseon Dynasty
+2595	T|Joseon Dynasty
+2596	T|1392 to 1897 (then the Korean Empire to 1910)
+2597	T|Royal family
+2598	T|the ⟦1⟧ ⟦2⟧ Lee family from Jeonju
+2599	T|the royal portrait of King Taejo, kept at Gyeonggijeon
+2600	T|the Annals of the Joseon Dynasty, a UNESCO Memory of the World
+2601	T|the history archive in Jeonju that saved the Annals
+2602	T|Hometown of kings
+2603	T|Jeonju was the hometown of the royal family. That is why the city has a royal shrine and a special name in Korean history.
+2604	T|How Jeonju saved history
+2605	T|In 1592 a war burned the other copies of the Annals. Only the Jeonju copy survived: two local scholars carried the books into the mountains of Naejangsan and protected them.
+2606	T|Thanks to Jeonju, we can still read 500 years of Joseon history.
+2607	T|See it today
+2608	T|At Gyeonggijeon you can visit the Royal Portrait Museum and the rebuilt archive building.
+2609	T|Studying Korean history or culture? Jeonju is a living textbook, and you can visit it on a free afternoon.
+2610	T|Jeonju is the hometown of the Joseon royal family.
+2611	T|The story of protecting the Annals is moving.
+2612	T|Dramas ⟦1⟧
+2613	T|Korean historical dramas ⟦1⟧ ⟦2⟧ often show King Taejo and the start of Joseon. Now you know where his family came from!
+2614	T|UNESCO list ⟦1⟧
+2615	T|The Annals of the Joseon Dynasty were added to UNESCO's Memory of the World in 1997.
+2616	T|Asking a guide
+2617	T|Who is in this painting?
+2618	M|record
+2619	M|to protect
+2620	M|heritage
+2621	T|Jeonju International Film Festival
+2622	T|Started
+2623	T|every spring (around late April to May), about 10 days
+2624	T|independent, new and creative films from around the world
+2625	T|⟦1⟧ ⟦2⟧ “Film Street” in downtown Jeonju
+2626	T|Tickets
+2627	T|cheap, and many outdoor events are free
+2628	T|A festival for real film fans
+2629	T|JIFF shows hundreds of films from dozens of countries, many with English subtitles. You might find a film from your own country!
+2630	T|The whole city joins
+2631	T|Film Street fills with pop-up stages, food trucks, music and talks with directors. It feels like a big party in spring.
+2632	T|Volunteer!
+2633	T|The festival looks for volunteers ⟦1⟧ ⟦2⟧ every year. It is a great way to use English and Korean and to make friends.
+2634	T|JIFF is in the middle of the spring semester. Book tickets online early, and go with classmates after class.
+2635	T|Two movie tickets, please.
+2636	T|Does it have English subtitles?
+2637	T|Reading the schedule ⟦1⟧
+2638	T|⟦1⟧ ⟦2⟧ means screening. ⟦3⟧ means a talk with the director after the movie.
+2639	T|Cinema town ⟦1⟧
+2640	T|Even outside the festival, Film Street has cinemas, cafés and cheap restaurants for students.
+2641	T|Buying a ticket
+2642	T|Are there still seats for this movie?
+2643	M|movie, film
+2644	M|film festival
+2645	M|director
+2646	M|subtitles
+2647	M|ticket
+2648	M|advance booking
+2649	T|Jeonju Festivals Through the Year
+2650	T|Festival of Korean Intangible Cultural Heritage in Jeonju
+2651	T|Spring
+2652	T|Jeonju International Film Festival, Hanji Culture Festival
+2653	T|Autumn
+2654	T|Jeonju International Sori Festival, Bibimbap Festival
+2655	T|Year round
+2656	T|street performances and events in the Hanok Village
+2657	T|many events are free
+2658	T|Hanji Culture Festival 한지문화축제
+2659	T|A hanji fashion show (yes, clothes made of paper!), workshops and craft markets.
+2660	T|Sori Festival 세계소리축제
+2661	T|Traditional Korean music meets world music. Concerts in the Hanok Village, in parks and at the cultural center.
+2662	T|Bibimbap Festival 비빔밥축제
+2663	T|Watch a giant bibimbap being mixed for hundreds of people, then share it. Free tasting is part of the fun.
+2664	T|Hanok Village nights
+2665	T|On weekends and holidays there are often traditional games, music and lantern events.
+2666	T|A semester in Jeonju always has a festival. Follow the city's social media and check the posters on campus.
+2667	T|There's a festival this weekend.
+2668	T|Do you want to go see the festival together?
+2669	T|Festival food ⟦1⟧
+2670	T|Festivals always have food stalls: try local food you haven't tried yet.
+2671	T|Free events ⟦1⟧
+2672	T|Look for ⟦1⟧ ⟦2⟧ (free) and ⟦3⟧ ⟦4⟧ (first come, first served) on posters.
+2673	T|Asking about a festival
+2674	T|Until when is the festival?
+2675	M|free (of charge)
+2676	M|show, performance
+2677	M|poster
+2678	T|Festivals Around Jeonbuk
+2679	T|The dragon at ⟦1⟧ ⟦2⟧, ⟦3⟧ ⟦4⟧
+2680	T|Gimje Horizon Festival: rice farming culture, in autumn
+2681	T|a spring festival for Korea's most famous love story
+2682	T|Muju Firefly Festival, in late summer
+2683	T|Other
+2684	T|many town festivals for local food, like cheese, berries and gochujang
+2685	T|Gimje Horizon Festival
+2686	T|Gimje is the only place in Korea where you can see the horizon ⟦1⟧ ⟦2⟧ over land. Try rice farming, ride an ox cart and fly kites near an ancient reservoir ⟦3⟧ ⟦4⟧.
+2687	T|Namwon Chunhyang Festival
+2688	T|Celebrate the love story of Chunhyang and Mongnyong with performances, a beauty pageant, swings and traditional games.
+2689	T|Muju Firefly Festival
+2690	T|Muju's clean nature still has fireflies. Join a night walk to see them glowing in the dark.
+2691	T|These festivals are 1 or 2 hours from Jeonju by bus. Plan a day trip with friends; it's a great way to see the real countryside.
+2692	T|I saw fireflies for the first time.
+2693	T|The horizon is really wide.
+2694	T|Festival buses ⟦1⟧
+2695	T|Big festivals often have free shuttle buses ⟦1⟧ ⟦2⟧ from the bus terminal.
+2696	T|Country manners ⟦1⟧
+2697	T|In small towns, greet older people with 안녕하세요: they will be very happy to meet you.
+2698	T|Asking for directions
+2699	T|How do I get to the festival grounds?
+2700	M|horizon
+2701	M|firefly
+2702	M|love
+2703	M|traditional games
+2704	T|Gunsan
+2705	T|⟦1⟧ ⟦2⟧ Modern History Museum
+2706	T|a port city on the West Sea, about 1 hour from Jeonju
+2707	T|modern history streets, old bakeries, islands
+2708	T|streets with buildings from about 100 years ago
+2709	T|a beautiful island you can reach by car or bus over bridges
+2710	T|Walk back in time
+2711	T|In the early 1900s, rice from the plains was shipped from Gunsan to Japan. Old banks, houses and a temple from that time still stand. The city tells this sad history honestly.
+2712	T|Movie places
+2713	T|A small photo studio from a famous Korean movie and many old streets make Gunsan a favorite place for photos.
+2714	T|⟦1⟧ ⟦2⟧ is a group of islands. On ⟦3⟧ ⟦4⟧ you can ride a bike, walk on the beach and watch the sunset.
+2715	T|A Gunsan day trip is easy and cheap by intercity bus. Don't leave without trying the bread from its famous old bakery!
+2716	T|I took a day trip to Gunsan.
+2717	T|The sea is really beautiful.
+2718	T|Bakery town ⟦1⟧
+2719	T|Gunsan has one of the oldest bakeries in Korea. People line up for its red-bean and vegetable breads.
+2720	T|Sunset ⟦1⟧
+2721	T|The West Sea is famous for sunsets ⟦1⟧ ⟦2⟧. Check the sunset time before you go.
+2722	T|At the bus terminal
+2723	T|One ticket to Gunsan, please.
+2724	M|bridge
+2725	M|day trip
+2726	M|modern (era)
+2727	M|bread
+2728	T|Namwon
+2729	T|southeast of Jeonju, about 1 hour by bus
+2730	T|the love story ⟦1⟧ ⟦2⟧
+2731	T|a beautiful garden with a pavilion, ponds and a stone bridge
+2732	T|Nature
+2733	T|the gate to ⟦1⟧ ⟦2⟧, one of Korea's great mountains
+2734	T|Korea's Romeo and Juliet
+2735	T|⟦1⟧ ⟦2⟧, a young woman from Namwon, and ⟦3⟧ ⟦4⟧, a nobleman's son, fall in love at Gwanghallu. They are separated, but Chunhyang stays faithful, and in the end love wins.
+2736	T|Gwanghallu garden
+2737	T|Cross the ⟦1⟧ ⟦2⟧ bridge with someone special. A legend says couples who cross it together stay together.
+2738	T|Namwon is an entrance to Jirisan National Park. Easy valley walks and hard hikes are both possible.
+2739	T|A perfect spring trip: go during the Chunhyang Festival, try the swing in hanbok and eat Namwon's famous loach soup.
+2740	T|Chunhyangjeon is a love story.
+2741	T|Let's cross the Ojakgyo bridge together.
+2742	T|Local food ⟦1⟧
+2743	T|Namwon ⟦1⟧ ⟦2⟧ is a thick soup made from loach, a small river fish. Healthy and warm.
+2744	T|Pansori ⟦1⟧
+2745	T|The story is also a famous pansori song: Chunhyangga.
+2746	T|What should I eat in Namwon?
+2747	M|story
+2748	M|lovers, couple
+2749	M|legend
+2750	M|hiking
+2751	T|Muju
+2752	T|⟦1⟧ ⟦2⟧ in winter
+2753	T|in the mountains, east of Jeonju, about 1 hour 30 minutes
+2754	T|a high mountain; the top, Hyangjeokbong, is 1,614 m
+2755	T|Ski resort
+2756	T|one of Korea's big ski resorts, with a gondola
+2757	T|a huge center for taekwondo, Korea's martial art
+2758	T|Clean nature
+2759	T|so clean that fireflies still live here
+2760	T|Snow mountain
+2761	T|In winter, ride the gondola almost to the top of Deogyusan and walk through trees white with frost. In summer it is cool and green.
+2762	T|Ski and snowboard
+2763	T|Many students learn to ski for the first time in Muju. Rent everything there; lessons ⟦1⟧ ⟦2⟧ are available.
+2764	T|Taekwondowon
+2765	T|Watch exciting taekwondo shows, try kicking and breaking a board, and learn about the sport that Korea gave the world.
+2766	T|Ski trips with friends in the winter vacation are a classic memory. Muju is close enough to go and come back in one day.
+2767	T|I tried skiing for the first time.
+2768	T|I took the gondola to the top.
+2769	T|Warm clothes ⟦1⟧
+2770	T|It is much colder on the mountain than in Jeonju. Bring gloves, a hat and layers.
+2771	T|Muju apples ⟦1⟧
+2772	T|Muju is also famous for sweet apples in the autumn.
+2773	T|Renting skis
+2774	T|I'd like to rent ski equipment.
+2775	M|ski, skiing
+2776	M|top, peak
+2777	M|taekwondo
+2778	M|equipment
+2779	T|Buan and Gochang
+2780	T|⟦1⟧ ⟦2⟧ in Buan
+2781	T|a national park where the mountains meet the sea
+2782	T|cliffs that look like thousands of stacked books
+2783	T|an old temple at the end of a fir tree path
+2784	T|ancient stone tombs, a UNESCO World Heritage site (2000)
+2785	T|a temple famous for red camellia flowers and autumn leaves
+2786	T|Buan by the sea
+2787	T|Walk on the rocks at Chaeseokgang at low tide and watch the sunset over the West Sea. The nearby beaches are quiet and beautiful.
+2788	T|A forest path
+2789	T|The road to ⟦1⟧ ⟦2⟧ passes through tall fir trees. Even in summer it is cool and fresh.
+2790	T|Gochang's giant stones
+2791	T|Korea has the most dolmens ⟦1⟧ ⟦2⟧ in the world, and Gochang has hundreds of them in one place. They are about 2,500 years old or more.
+2792	T|For a weekend away, Buan and Gochang give you sea, forest, temples and world heritage in one trip, all within Jeonbuk.
+2793	T|The rocks look like stacked books.
+2794	T|Dolmens are very old tombs.
+2795	T|Tide times ⟦1⟧
+2796	T|Check the low tide time ⟦1⟧ ⟦2⟧ before you visit Chaeseokgang. At high tide you can't walk on the rocks.
+2797	T|Temple stay ⟦1⟧
+2798	T|Some temples let you stay overnight, meditate and eat temple food.
+2799	T|At a temple
+2800	T|Please be quiet.
+2801	T|Asking about the tide
+2802	T|What time is low tide?
+2803	M|rock
+2804	M|tomb
+2805	M|sunset glow
+2806	M|national park
+2807	T|Getting Around Jeonju
+2808	T|⟦1⟧ ⟦2⟧: Jeonju Station
+2809	T|City buses
+2810	T|⟦1⟧ ⟦2⟧: they go all over Jeonju, including JJ University
+2811	T|Card
+2812	T|pay with a transportation card ⟦1⟧ ⟦2⟧ and get free or cheap transfers
+2813	T|KTX
+2814	T|⟦1⟧ ⟦2⟧ to Seoul (Yongsan) about 1 hour 40 minutes
+2815	T|Express bus
+2816	T|to Seoul about 2 hours 40 minutes
+2817	T|Airport
+2818	T|direct buses to Incheon Airport, about 3 to 4 hours
+2819	T|Around the city
+2820	T|City buses are the easiest way to get around. Check arrival times on a map app. Taxis are cheap compared with many countries.
+2821	T|Out of the city
+2822	T|Trains leave from ⟦1⟧ ⟦2⟧; nearby ⟦3⟧ ⟦4⟧ has even more KTX trains. Buses leave from the express and intercity bus terminals.
+2823	T|For flights, take the airport bus from Jeonju to Incheon. It is comfortable and you can sleep on the way.
+2824	T|See the lesson 전주 시내 나가기 (University Life) to practice talking to a taxi driver. From campus, downtown and the Hanok Village are close by bus or taxi.
+2825	T|Use Korean map apps like Naver Map or Kakao Map. Google Maps does not give full directions in Korea.
+2826	T|Does this bus go to Jeonju Station?
+2827	T|I get off at the next stop.
+2828	T|Transfers ⟦1⟧
+2829	T|Tap your card when you get off, too. Then your next bus ⟦1⟧ ⟦2⟧ is free or cheaper.
+2830	T|Trains app ⟦1⟧
+2831	T|Book KTX tickets on the Korail app. Weekend trains to Seoul sell out fast.
+2832	T|One KTX ticket to Seoul, please.
+2833	T|In a taxi
+2834	T|To Jeonju University, please.
+2835	M|bus terminal
+2836	M|transfer
+2837	T|Living Costs and Shopping
+2838	T|Cost of living
+2839	T|lower than Seoul, especially rent and food
+2840	T|Eat out
+2841	T|a full Korean meal is often about 8,000 to 12,000 won
+2842	T|Markets
+2843	T|traditional markets ⟦1⟧ ⟦2⟧ like Nambu Market and Moraenae Market
+2844	T|Big stores
+2845	T|supermarkets and department stores downtown
+2846	T|Delivery
+2847	T|food and shopping delivery apps work everywhere in the city
+2848	T|Save money in Jeonju
+2849	T|Student restaurants, set menus and generous side dishes mean you eat well for little money. Many students say they spend less here than they expected.
+2850	T|Market shopping
+2851	T|Traditional markets have fresh fruit and vegetables at good prices. Sellers often add a little extra for regulars.
+2852	T|Everyday shopping
+2853	T|For quick things, convenience stores ⟦1⟧ ⟦2⟧ are open 24 hours. For bigger shopping, go to a supermarket on the weekend.
+2854	T|JJ University's student cafeteria is one of the cheapest ways to eat a good meal. Ask your buddy about scholarships and part-time job rules too (see University Life and Part-time Jobs).
+2855	T|I don't need a bag.
+2856	T|Plastic bags ⟦1⟧
+2857	T|Shops charge for plastic bags. Bring your own bag.
+2858	T|1+1 deals ⟦1⟧
+2859	T|Look for ⟦1⟧ ⟦2⟧ (buy one, get one free) at convenience stores.
+2860	T|At the checkout
+2861	T|I'll pay by card.
+2862	T|Asking for a receipt
+2863	T|A receipt, please.
+2864	M|living costs
+2865	M|grocery shopping
+2866	M|receipt
+2867	T|Jeonju Dialect
+2868	T|Dialect
+2869	T|⟦1⟧ ⟦2⟧: the local way of speaking
+2870	T|Jeolla dialect
+2871	T|⟦1⟧ ⟦2⟧: warm, friendly and full of feeling
+2872	T|Who uses it
+2873	T|older people, market sellers, and young people with friends
+2874	T|Should I use it?
+2875	T|Learn standard Korean first, but knowing some dialect makes people smile
+2876	T|Words you will hear
+2877	T|⟦1⟧ ⟦2⟧ = very (매우): 겁나 맛있어! “Super tasty!”
+2878	T|⟦1⟧ ⟦2⟧ = “that thing, you know”: used when you can't think of the word.
+2879	T|⟦1⟧ ⟦2⟧ = too much, amazing or tiresome.
+2880	T|Endings you will hear
+2881	T|⟦1⟧ ⟦2⟧: a soft ending: 그래잉 “OK~”.
+2882	T|⟦1⟧ ⟦2⟧ = -다니까 “I told you”: 맛있당께!
+2883	T|Feelings
+2884	T|⟦1⟧ ⟦2⟧ and ⟦3⟧ ⟦4⟧ are surprise words like “wow” or “oh my”. You will hear them at the market!
+2885	T|Try saying 겁나 맛있어요! at a Jeonju restaurant. The owner will laugh and probably give you extra side dishes.
+2886	T|It's super delicious! (dialect)
+2887	T|Wow, you gave me so much!
+2888	T|Standard Korean ⟦1⟧
+2889	T|⟦1⟧ ⟦2⟧ (standard Korean) is based on Seoul speech. TOPIK and classes use it.
+2890	T|Every region ⟦1⟧
+2891	T|Busan, Jeju and other areas have their own dialects too. Jeju dialect is very different!
+2892	T|What does that mean?
+2893	T|Asking about dialect
+2894	T|Is this dialect?
+2895	M|standard language
+2896	M|very (Jeolla dialect)
+2897	M|that thing (Jeolla)
+2898	M|meaning
+2899	M|way of speaking
+2900	T|What is this app?
+2901	T|<b>Watch the intro video (3:38, English)</b> ⟦1⟧
+2902	T|Poster: JeyCampus at a glance. Tap to open it full size. ⟦1⟧
+2903	T|Who it is for
+2904	T|JeyCampus is a Korean-learning app for international students in the English track at Jeonju University ⟦1⟧. Explanations are in English, with Korean beside them.
+2905	T|Meet JeyJey ⟦1⟧
+2906	T|Jate ⟦1⟧ · JeyJey ⟦2⟧ · Byeori ⟦3⟧: the characters of Jeonju University
+2907	T|JeyJey learns Korean and campus life with you. JeyJey cheers you on after a quiz, and Byeori and Jate help too. ⟦1⟧
+2908	T|Jeonju University ⟦1⟧
+2909	T|Jeonju University calls itself <b>JJ University</b>, “the place for superstars” ⟦1⟧. The symbol is a square and a star: every student can become a superstar. You will see stars all over campus: the dorms are Star Tower, Star Ville and Star Home, and JeyJey wears a star too. ⟦2⟧
+2910	T|How you learn
+2911	T|The content is divided into small <b>lessons</b> by topic. Each lesson has words, example sentences, short conversations and review questions. Listen, look at the word cards, then test yourself.
+2912	T|Use it anywhere
+2913	T|It works on both phones and computers. Save the audio on your device and you can listen without the internet.
+2914	T|Install the app ⟦1⟧
+2915	T|JeyCampus is a web app: there is no app store. Open the address once and add it to your home screen. Then it opens from its own icon, full screen, like any other app. ⟦1⟧
+2916	T|Address ⟦1⟧ <a href="https://jeycampus.pages.dev/">jeycampus.pages.dev</a>
+2917	T|Open the address in <b>Safari</b>.
+2918	T|Tap the <b>Share</b> button ⟦1⟧ (□ with an arrow ↑).
+2919	T|Tap <b>Add to Home Screen</b> ⟦1⟧, then <b>Add</b> ⟦2⟧.
+2920	T|Open the address in <b>Chrome</b>.
+2921	T|Tap the menu <b>⋮</b> at the top right.
+2922	T|Tap <b>Install app</b> ⟦1⟧ or <b>Add to Home screen</b> ⟦2⟧, then <b>Install</b> ⟦3⟧.
+2923	T|Open the address.
+2924	T|Click the install icon at the right end of the address bar, or open the menu ⋮ and choose <b>Install JeyCampus</b> ⟦1⟧.
+2925	T|After installing, tap <b>⤓ Save audio in the app</b> ⟦1⟧ at the very bottom of the page once. Then you can listen without the internet. ⟦2⟧
+2926	T|Menu overview
+2927	T|Everyday conversations: greetings, shopping, asking the way …
+2928	T|The Hangeul alphabet and pronunciation. Start here if you are new.
+2929	T|Grammar: particles, endings, honorifics and sentence patterns.
+2930	T|Vocabulary in three parts: ⟦1⟧ opposites, counters and numbers, ⟦2⟧ words with similar meanings, ⟦3⟧ word roots and how words are made.
+2931	T|Listen to campus announcements, stories, conversations and news in Korean.
+2932	T|Korean for your year at Jeonju University: arriving, settling in, classes, exams, graduation.
+2933	T|Korean for part-time jobs.
+2934	T|TOPIK
+2935	T|The Korean language test and practice questions.
+2936	T|Get to know Korea: history, food, places to visit (reading only).
+2937	T|Get to know Jeonju, the city of your university: the hanok village, food, festivals and places nearby (reading only).
+2938	T|This page: introduction and how to use the app.
+2939	T|Voices and readings
+2940	T|Korean voice
+2941	T|Korean AI voice (female). In TOPIK listening questions, the man's lines use a male voice.
+2942	T|English voice
+2943	T|The English meaning is read by an English AI voice (female). You can turn it off with English voice (K).
+2944	T|The green romanization shows how the word is actually pronounced, not how it is spelled. Examples: ⟦1⟧ dongnip, ⟦2⟧ hallasan.
+2945	T|Note
+2946	T|Romanization is not 100% the same as the Korean sound. Listen to the real voice and repeat.
+2947	T|Getting started
+2948	T|The app teaches Korean in <b>lessons</b> ⟦1⟧ by topic. Each lesson has words, example sentences, short conversations and review questions.
+2949	T|① main areas · ② sub-groups · ③ lesson title box ⟦1⟧
+2950	T|① Main areas
+2951	T|The top row of the menu: ⟦1⟧. · joins menus of one kind, | separates the kinds: Korean study and TOPIK, campus life, Korea and Jeonju.
+2952	T|② Sub-groups
+2953	T|The round buttons in the lower row (01, 02 …). Scroll sideways to see more.
+2954	T|③ Lessons
+2955	T|Tap the lesson title box at the top of the content area to see the list of lessons in that sub-group.
+2956	T|Previous · Next
+2957	T|The ⟦1⟧ · ⟦2⟧ buttons at the very bottom
+2958	T|Swipe (phone)
+2959	T|Swipe left = next lesson, swipe right = previous lesson ⟦1⟧. Start the swipe a little away from the edge of the screen. Swiping on the menu, tables, pictures and the audio bar does not change the lesson.
+2960	T|Search
+2961	T|The search box is at the top: you can type in Korean or English. Tap a result to go to that lesson.
+2962	T|Tap ③ to open the list of lessons ⟦1⟧
+2963	T|My study ⟦1⟧
+2964	T|Under the search box: 🔥 days in a row, how many lessons you have opened (%), today's lessons and quizzes, and the <b>next new lesson</b>. Opened lessons get a ✓ in the lesson list, and a thin line under each sub-group button shows how much of it you have seen.
+2965	T|Where to start
+2966	T|If you are new, read ⟦1⟧ (the Hangeul alphabet) first, then start ⟦2⟧.
+2967	T|Sentences · Words · Quiz
+2968	T|Sentences ⟦1⟧
+2969	T|Shows words, example sentences and conversations. Tap 🔊 to listen. ※ Under each sentence, the meanings of its words are shown. The green romanization is the reading.
+2970	T|Word cards. Tap a card to listen, and flip it to see the meaning and an example. Tap ☆ to mark a word; tap ★ again to remove the mark.
+2971	T|Quiz ⟦1⟧
+2972	T|Choose 1 of 4: choose the meaning, choose the Korean word, listen and choose, fill in the blank.
+2973	T|① Sentences ⟦1⟧
+2974	T|② Words ⟦1⟧
+2975	T|③ Quiz ⟦1⟧
+2976	T|Review questions
+2977	T|At the bottom of the Sentences page there are questions. Tap Show answer to check, and tap again to hide it.
+2978	T|Some areas are reading pages only: there is no audio and no play button.
+2979	T|Opening the app ⟦1⟧
+2980	T|The screen you saw last appears at once. A Loading pill at the bottom counts the seconds until the data arrives. ⟦1⟧
+2981	T|How to play audio
+2982	T|① Times · ② Speed · ③ English voice · ④ Play all · ⑤ Play lesson
+2983	T|Plays that word or sentence again and again. Tap again to stop.
+2984	T|⑤ Play lesson ⟦1⟧
+2985	T|Plays every word and sentence in this lesson from start to end, then starts again.
+2986	T|④ Play all ⟦1⟧
+2987	T|When this lesson ends, it goes on to the next lesson by itself. Good for listening while you travel.
+2988	T|Repeat this word · Conversation
+2989	T|Plays only that word with its examples, or only the conversation.
+2990	T|① Times ⟦1⟧
+2991	T|How many times each sentence is played (1–5). The same sentence repeats after a short pause.
+2992	T|② Speed ⟦1⟧
+2993	T|×0.7 (slow) to ×2.0 (fast), in steps of 0.1.
+2994	T|③ English voice ⟦1⟧
+2995	T|On: you hear the Korean, then the English meaning once. Off: you hear only the Korean.
+2996	T|Bottom bar ⟦1⟧
+2997	T|Inside a lesson, a bar stays at the bottom of the screen, so you do not have to scroll back up.
+2998	T|① Home · ② Back · ③ Times · ④ Speed · ⑤ Play lesson · ⑥ Make smaller
+2999	T|Back to the first screen.
