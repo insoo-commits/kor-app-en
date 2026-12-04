@@ -389,6 +389,11 @@ function cardItems(b){
     .concat((b.type === "표현" ? (b.f || []).concat(b.w || []) : (b.w || []).concat(b.f || [])).map(w => ({ko: w[0], pr: w[1], lo: w[2], ex: (w[3] || [])[0], hn: w[4] || ""})));
   return (ws.length ? ws : items(b)).filter(x => x.ko && x.lo);
 }
+/* card note = SpeakWorld v1.70.0 (RYU 2026-12-04): "meaning · 할(do) + 수(way)" → the meaning line, then the word parts as a dotted list under a hairline (.hcs) */
+function hnParts(t){ const ps = String(t || "").split(" · ").filter(Boolean), m = ps.shift() || "", nt = [], ch = [];
+  ps.forEach(p => / \+ /.test(p) ? p.split(" + ").forEach(x => { const r = /^(.+?)\(([^()]*)\)$/.exec(x.trim());
+    ch.push(h("div", {class: "hc"}, h("span", {class: "ko"}, r ? r[1] : x.trim()), r ? h("span", {class: "hcm"}, r[2]) : null)); }) : nt.push(p));
+  return [h("div", {class: "hn ko"}, m), nt.length ? h("div", {class: "hn2 ko"}, nt.join(" · ")) : null, ch.length ? h("div", {class: "hcs"}, ch) : null]; }
 function renderCards(b){
   const list = cardItems(b);
   if (!list.length) return [h("p", {class: "empty"}, T.noCards), pnRow(b.code)];
@@ -397,7 +402,7 @@ function renderCards(b){
     (on => h("button", {class: "star" + (on ? " on" : ""), type: "button", "aria-pressed": on ? "true" : "false", "aria-label": "Save this word", title: "Save this word",
       onclick: ev => { ev.stopPropagation(); starToggle(b.code, it, ev.currentTarget); }}, on ? "★" : "☆"))(!!(S.star || {})[nbKey(b.code, it.ko)]),   // ☆ save a word (v1.33)
     /* front: Korean word, short note; back: Lao-script reading, Lao meaning, Korean example, its Lao meaning (RYU 2026-11-16, v1.70) */
-    h("div", {class: "fr"}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, h("div", {class: "hn ko"}, it.hn || "")),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
+    h("div", {class: "fr"}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, hnParts(it.hn)),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
     h("div", {class: "bk"}, h("div", {class: "p"}, it.pr || ""), h("div", {class: "m"}, it.lo),
       it.ex ? [h("div", {class: "exk ko"}, it.ex[0]), h("div", {class: "exm"}, it.ex[2])] : null))))),   // .wcardsw: width box for the SpeakWorld card columns (core design §25)
     pnRow(b.code)];   // prev / next lesson at the bottom, as on the sentence tab (RYU 2026-11-21, v2.26; Space on the key line v2.27)
@@ -804,7 +809,12 @@ function fitWords(){ const fit = (k, m) => { k.style.fontSize = ""; let f = pars
     while (k.scrollWidth > k.clientWidth + 1 && f > m){ f -= 1; k.style.fontSize = f + "px"; } return f / f0; };
   document.querySelectorAll(".wcards").forEach(g => { const ks = [...g.querySelectorAll(".wcard .fr .k")]; ks.forEach(k => k.classList.remove("bfull"));
     const need = ks.some(k => fit(k, 0.8) < 0.82 || k.scrollWidth > k.clientWidth + 1);
-    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); backPad(); }
+    ks.forEach(k => { if (need) k.classList.add("bfull"); fit(k, 0); }); }); cardLine(); backPad(); }
+/* = SpeakWorld v1.70.0: the parts list (.hcs) starts at the same height in every card of a row (one column on phones: no alignment) */
+function cardLine(){ document.querySelectorAll(".wcards").forEach(g => { const hs = [...g.querySelectorAll(".wcard .fr>.hcs")]; if (!hs.length) return; hs.forEach(x => x.style.marginTop = "");
+    const cs = g.querySelectorAll(".wcard"); if (cs.length < 2 || cs[0].getBoundingClientRect().top !== cs[1].getBoundingClientRect().top) return;
+    const base = hs.map(x => parseFloat(getComputedStyle(x).marginTop) || 0), top = hs.map(x => { const f = x.closest(".wcard"), r = f.getBoundingClientRect(), k = f.offsetHeight ? r.height / f.offsetHeight : 1; return (x.getBoundingClientRect().top - r.top) / (k || 1); }), mx = Math.max(...top);
+    hs.forEach((x, i) => x.style.marginTop = (base[i] + mx - top[i]).toFixed(1) + "px"); }); }
 /* card back starts below the ☆/speaker buttons (= SpeakWorld v1.70.2): .bk padding-top = button bottom − .bk top + 4px, after the fit above */
 function backPad(){ document.querySelectorAll(".wcard").forEach(c => { const f = c.querySelector(".star") || c.querySelector(".spk"), b = c.querySelector(".bk"); if (!f || !b) return; b.style.paddingTop = "";
     const r = b.getBoundingClientRect(), k = b.offsetHeight ? r.height / b.offsetHeight : 1, bot = Math.max(...[...c.querySelectorAll(":scope>.star,:scope>.spk")].map(x => x.getBoundingClientRect().bottom)), d = (bot - r.top) / (k || 1);
