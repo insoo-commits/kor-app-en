@@ -1,4 +1,4 @@
-/* core design v1.53 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.54 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1001,3 +1001,16 @@ html:root body #dock .dkbar>:is(.dkgo,.dkpa):hover{outline:3px solid color-mix(i
 }
 /* §52 (found in the hover check): dark theme, the chosen Auto / A buttons had light text on the light accent (contrast 1.9) */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #app #prefs .pb.on{color:var(--sheet,#17212C)!important}}:root[data-theme="dark"] #app #prefs .pb.on{color:var(--sheet,#17212C)!important}
+/* §53 v1.54 RYU 2026-12-04 (= SpeakWorld v1.65.0 option B, "메뉴 아래 선을 양쪽 끝까지 … 디지털 세계지도"): on a computer the sticky menu bar is one band
+   from screen edge to screen edge, the 3px line runs along its whole bottom, and on wide screens the side room shows a small dotted world map with Korea's pin (left)
+   and the dashed route from the learner's country to Korea (right). Maps img/stick/ (tools/stick-map.mjs); core stickmap sets --sbw/--sbr/--side and .sbmap */
+@media (hover:hover) and (pointer:fine) and (min-width:900px){
+ html #app #stick{background:var(--tbar)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 8px 20px var(--stick-shade,rgba(0,0,0,.10))!important;overflow:hidden}
+ html #app #stick::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--accent);z-index:3;pointer-events:none}
+ html #app #stick .hs:has(>#stickG)::after{display:none}
+ html #app #stick #stickG{background:transparent!important;border-radius:0!important}
+ html #stick .stin{padding-top:0!important;padding-bottom:0!important;position:relative}
+ html #stick.sbmap .stin::before,html #stick.sbmap .stin::after{content:"";position:absolute;top:5px;bottom:7px;width:calc(var(--side,0px) - 36px);pointer-events:none}
+ html #stick.sbmap .stin::before{right:calc(100% + 18px);background:var(--sbw) right center/contain no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}
+ html #stick.sbmap .stin::after{left:calc(100% + 18px);background:var(--sbr) left center/contain no-repeat;-webkit-mask-image:linear-gradient(270deg,transparent,#000 12%);mask-image:linear-gradient(270deg,transparent,#000 12%)}
+}
