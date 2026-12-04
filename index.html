@@ -2954,7 +2954,7 @@ html.introwait,html.introwait body{background:var(--jc42)!important}
 #app #lhead.lh #bsel .bsel .bh-pick{gap:6px!important}
 #app #lhead.lh #bsel .bsel .bh-pick i{color:var(--muted)!important;font-size:11px}
 
-/* core design v1.66 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.67 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4223,6 +4223,50 @@ html body #app#app#app .pairs.pc .pv:is(.now,.playing){border:1px solid transpar
 html body #app#app#app .sec .word.wc>.line.head:not(.now):hover{outline:0!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
 }
 
+/* §65 = SpeakWorld v1.71.0. */
+/* Header C (RYU 2026-12-04 "제목 부분 C로 세 앱 적용"): one compact header in SpeakWorld, JeyCampus and PhasaKAO.
+   Every number = rendered px. Inside the header the zoom is 1 (touch, narrow mouse) or 1.1 (mouse >= 900px) in all
+   three apps, so values divide by --hz. Tablet values are the default, then phone (<=600) and PC (mouse >= 900). */
+:root{--hz:1}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){:root{--hz:1.1}}
+html body #app#app#app{--hc-pt:14px;--hc-logo:26px;--hc-name:16px;--hc-sub:13.5px;--hc-t:38px;--hc-tk:32.3px;--hc-lh:44px;--hc-sn:13px;--hc-sb:15px;--hc-sh:36px;--hc-sf:14.5px;--hc-sm:10px;--hc-h:230px;--hc-sw:560px;
+  --hc-ch:56px;--hc-cp:8px;--hc-cl:13px;--hc-cn:21px;--hc-cu:12.5px;--hc-cf:17px;--hc-nl:12px;--hc-nt:16px;--hc-na:34px}
+@media (max-width:600px){html body #app#app#app{--hc-pt:10px;--hc-logo:24px;--hc-name:15px;--hc-sub:12.5px;--hc-t:32px;--hc-tk:27.2px;--hc-lh:37px;--hc-sn:12px;--hc-sb:14px;--hc-sh:34px;--hc-sf:14px;--hc-sm:8px;--hc-h:180px;
+  --hc-ch:52px;--hc-cp:6px;--hc-cl:12px;--hc-cn:19px;--hc-cu:11.5px;--hc-cf:15px}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app{--hc-pt:14px;--hc-logo:28px;--hc-name:17px;--hc-sub:14px;--hc-t:42px;--hc-tk:35.7px;--hc-lh:49px;--hc-sn:13px;--hc-sb:15px;--hc-sh:36px;--hc-sf:14.5px;--hc-sm:10px;--hc-h:242px;--hc-sw:640px;
+  --hc-ch:58px;--hc-cp:8px;--hc-cl:13px;--hc-cn:22px;--hc-cu:12.5px;--hc-cf:18px;--hc-nl:12px;--hc-nt:17px;--hc-na:36px}}
+html body #app#app#app :is(header.top,#app>header){box-sizing:border-box!important;min-height:calc(var(--hc-h)/var(--hz))!important;height:auto!important;padding-top:calc(var(--hc-pt)/var(--hz))!important;flex-wrap:nowrap!important}
+html body #app#app#app header .eyebrow{align-items:center!important;min-height:0!important}
+html body #app#app#app header .logo img{width:calc(var(--hc-logo)/var(--hz))!important;height:calc(var(--hc-logo)/var(--hz))!important;box-shadow:0 0 0 1.5px rgba(255,255,255,.6),0 2px 6px rgba(0,0,0,.28)!important}
+html body #app#app#app header .logo .lt b{font-size:calc(var(--hc-name)/var(--hz))!important}
+html body #app#app#app header :is(#hdsub,.hdsub),html body #app#app#app header :is(#hdsub,.hdsub) *{font-size:calc(var(--hc-sub)/var(--hz))!important}
+html body #app#app#app header h1,html body #app#app#app header h1 .lo{font-size:calc(var(--hc-t)/var(--hz))!important;line-height:calc(var(--hc-lh)/var(--hz))!important}
+html body #app#app#app header h1.ko{font-size:calc(var(--hc-tk)/var(--hz))!important}
+html body #app#app#app header h1{margin:calc(2px/var(--hz)) 0 0!important;height:calc(var(--hc-lh)/var(--hz))!important;overflow:visible!important}
+html body #app#app#app header .tagline{display:none!important}
+html body #app#app#app #stats{margin-top:calc(2px/var(--hz))!important}
+html body #app#app#app #stats>span{height:calc(20px/var(--hz))!important;align-items:center!important;font-size:calc(var(--hc-sn)/var(--hz))!important;line-height:1.3!important;padding-top:0!important;padding-bottom:0!important}
+html body #app#app#app #stats b{font-size:calc(var(--hc-sb)/var(--hz))!important;line-height:1.3!important}
+html body #app#app#app header .search{margin-top:calc(var(--hc-sm)/var(--hz))!important;height:calc(var(--hc-sh)/var(--hz))!important}
+html body #app#app#app header #q{height:calc(var(--hc-sh)/var(--hz))!important;font-size:calc(var(--hc-sf)/var(--hz))!important}
+@media (min-width:601px){html body #app#app#app header .search{width:calc(var(--hc-sw)/var(--hz))!important;max-width:calc(100% - 140px)!important}}
+html body #app#app#app .mine .mn{box-sizing:border-box!important;height:calc(var(--hc-ch)/var(--hz))!important;min-height:0!important;padding-top:calc(var(--hc-cp)/var(--hz))!important;padding-bottom:calc(var(--hc-cp)/var(--hz))!important}
+html body #app#app#app .mine .mn:not(.mn-nx){display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;justify-content:center!important;gap:calc(2px/var(--hz))!important}
+html body #app#app#app .mine .mn:not(.mn-nx) .ml{font-size:calc(var(--hc-cl)/var(--hz))!important;line-height:1.25!important;margin:0!important;white-space:nowrap!important;order:0!important;position:static!important;float:none!important}
+html body #app#app#app .mine .mn:not(.mn-nx)>b{font-size:calc(var(--hc-cn)/var(--hz))!important;line-height:1.2!important;white-space:nowrap!important;position:static!important;order:0!important;float:none!important;display:flex!important;align-items:baseline!important;gap:calc(5px/var(--hz))!important;margin:0!important;max-width:100%!important;overflow:hidden!important}
+html body #app#app#app .mine .mn:not(.mn-nx)>b em{font-size:calc(var(--hc-cu)/var(--hz))!important;margin:0!important;font-weight:500!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+html body #app#app#app .mine .mn .fire{font-size:calc(var(--hc-cf)/var(--hz))!important;align-self:center!important}
+html body #app#app#app .mine .mn .mbar{display:none!important}
+html body #app#app#app .mine .mn-nx{align-items:center!important;gap:calc(12px/var(--hz))!important}
+html body #app#app#app .mine .mn-nx small{font-size:calc(var(--hc-nl)/var(--hz))!important}
+html body #app#app#app .mine .mn-nx>span{font-size:calc(var(--hc-nt)/var(--hz))!important}
+html body #app#app#app .mine .mn-nx img{height:calc((var(--hc-ch) - 10px)/var(--hz))!important;width:auto!important;margin-top:0!important;margin-bottom:0!important}
+html body #app#app#app .mine .mn-nx>i{width:calc(var(--hc-na)/var(--hz))!important;height:calc(var(--hc-na)/var(--hz))!important}
+/* page top = 4 phone / 6 tablet / 6 PC rendered (RYU C) */
+html body #app#app#app{padding-top:6px!important}
+@media (max-width:600px){html body #app#app#app{padding-top:4px!important}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app{padding-top:calc(6px/1.1)!important}}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -4318,7 +4362,7 @@ html body #app#app#app .sec .word.wc>.line.head:not(.now):hover{outline:0!import
     <span class="hflag" aria-hidden="true"><img width="100" height="100" alt=""></span>
     <div class="brand">
       <span class="eyebrow"><span class="logo lg"><img src="icon-192.png" alt="" width="30" height="30"><span class="lt"><b>JeyCampus</b></span></span> <span class="hdsub">Korean for JJ Campus Life</span></span>
-      <h1 class="ko">캠퍼스라이프 한국어</h1><p class="tagline ko">제이와 함께하는 한국어와 대학생활</p>
+      <h1 class="ko">캠퍼스라이프 한국어</h1>
     </div>
     <div class="stats" id="stats"></div>
     <label class="search" for="q">
@@ -4460,8 +4504,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.93.5",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.93.5","audio/index-"+L+".js?v=2026-12-04%20v1.93.5","app.js?v=2026-12-04%20v1.93.5"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-04 v1.94.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-04%20v1.94.0","audio/index-"+L+".js?v=2026-12-04%20v1.94.0","app.js?v=2026-12-04%20v1.94.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

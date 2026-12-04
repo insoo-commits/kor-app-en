@@ -112,9 +112,9 @@ function drawMine(){
   const td = MINE.fresh(S.td, () => ({l: 0, q: 0})), st = streak();
   box.replaceChildren(...[
     /* SpeakWorld v1.8.0 look (RYU 2026-11-30): Korean label on top, the number below with its words small and grey */
-    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("span", {class: "ml"}, "Day streak", h("span", {class: "ko kosm"}, "연속 학습")), h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st), h("em", null, st === 1 ? "day in a row" : "days in a row"))),
-    h("div", {class: "mn mn-pr"}, h("span", {class: "ml"}, "My progress", h("span", {class: "ko kosm"}, "내 진도")), h("b", null, pct + "%", h("em", null, n + " / " + L.length + " lessons")), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
-    h("div", {class: "mn mn-td"}, h("span", {class: "ml"}, "Today", h("span", {class: "ko kosm"}, "오늘 공부")), h("b", null, String(td.l), h("em", null, "lessons today" + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")))),
+    h("div", {class: "mn mn-st" + (st ? " on" : "")}, h("span", {class: "ml ko"}, "연속 학습"), h("b", null, h("span", {class: "fire", "aria-hidden": "true"}, "🔥"), String(st), h("em", null, st === 1 ? "day" : "days"))),
+    h("div", {class: "mn mn-pr"}, h("span", {class: "ml ko"}, "내 진도"), h("b", null, pct + "%", h("em", null, n + " / " + L.length)), h("div", {class: "mbar"}, h("i", {style: "width:" + bar + "%"}))),
+    h("div", {class: "mn mn-td"}, h("span", {class: "ml ko"}, "오늘 공부"), h("b", null, String(td.l), h("em", null, (td.l === 1 ? "lesson" : "lessons") + (td.q ? " · " + td.q + " quiz" + (td.q > 1 ? "zes" : "") : "")))),
     null,   // v1.37.0 RYU 2026-11-29: no Mistakes & ☆ review (a quiz ends as a quiz; ☆ is only a mark)
     nx ? h("button", {class: "mn mn-nx", type: "button", onclick: () => { go(nx[0]); scrollTo({top: 0, behavior: "smooth"}); }}, h("small", {class: "nxt"}, "NEXT"), h("span", {class: "ko"}, nx[1]), h("i", {"aria-hidden": "true"}, "→"), jeyPic("jey_side", "nxjey")) : null].filter(Boolean));   // replaceChildren would print a null as text
 }
