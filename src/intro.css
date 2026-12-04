@@ -498,3 +498,6 @@ html.introon{overflow:hidden}
 #intro.D .hgrid>.copy>.cta>.btn{white-space:normal;text-align:center;line-height:1.25}
 /* v1.87.2: a narrow PC window (under 1280px, either way round) has the language list in 1 column too, so a long name never wraps */
 @media (max-width:1279px){#intro.D .lcard .langs{grid-template-columns:minmax(0,1fr);gap:5px}#intro.D .lcard .lopt{min-height:40px;padding-block:3px}}
+/* v1.87.1 RYU 2026-12-04 (screenshot: the Downloads cards broke into narrow word-per-line columns): on a narrower PC window the
+   install box goes to two columns — the how-to text with the QR code under it on the left, the Downloads cards on the right */
+@media (max-width:1399px){#intro.D .inst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#intro.D .inst>div:last-child{grid-column:2;grid-row:1 / span 2}}
