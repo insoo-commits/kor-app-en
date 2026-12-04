@@ -1,4 +1,4 @@
-/* core design v1.62 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.63 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1221,3 +1221,25 @@ html.tab body #app#app#app #view .wcard .fr>.k{font-size:35.7px!important}
 html body #app#app#app #view .wcard .fr>.fp{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important}
 html body #app#app#app #view .wcard .fr>.hn{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.35!important}
 html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:keep-all;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
+/* §61 (RYU 2026-12-04: "수업 조작 줄의 높이와 묶음이 SpeakWorld와 조금 다름"): the lesson controls row = SpeakWorld's metrics, own colours.
+   Tabs pill 36 high (buttons 30, 3 padding, 2 gap, unselected 500); repeat + speed are two separate pills (no tinted group) 32 high with
+   SpeakWorld's solid ▾; play buttons 32 high with a 1px accent outline; keyboard 32 round; meaning-voice box 32 pill. CSS px (PC zoom 1.3 on top). */
+html{--ctl-fs:14px}html.tab{--ctl-fs:17px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html{--ctl-fs:11.54px}}
+html body #app#app#app #controls{padding:10px 14px!important;gap:8px!important}
+@media (max-width:599px){html body #app#app#app #controls{padding:10px!important;gap:8px 6px!important}}
+html body #app#app#app #controls>.seg{padding:3px!important;gap:2px!important;height:36px!important;box-sizing:border-box!important;align-items:center!important}
+html body #app#app#app #controls>.seg>button{height:30px!important;min-height:0!important;padding:0 10px!important;border:0!important;box-sizing:border-box!important}
+html.tab body #app#app#app #controls>.seg>button{padding:0 9px!important}
+html body #app#app#app #controls>.seg>button :is(.ll,.sl){font-size:var(--ctl-fs)!important;line-height:1!important}
+html body #app#app#app #controls>.seg>button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]),html body #app#app#app #controls>.seg>button:not(.on):not([aria-pressed="true"]):not([aria-selected="true"]) :is(.ll,.sl){font-weight:500!important}
+html body #app#app#app #controls .opts{background:none!important;padding:0!important;gap:6px!important;height:auto!important;box-shadow:none!important}
+@media (max-width:899px){html body #app#app#app #controls .opts{gap:4px!important}}
+html body #app#app#app #controls .opts .ctl{height:auto!important;background:none!important}
+html body #app#app#app #controls :is(#repSel,#rateSel){-webkit-appearance:none!important;appearance:none!important;height:32px!important;min-height:0!important;box-sizing:border-box!important;padding-right:24px!important;border:1px solid var(--line)!important;border-radius:999px!important;background-color:var(--sheet)!important;font-size:13px!important;font-weight:600!important;line-height:30px!important;
+ background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%)!important;background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%!important;background-size:5px 5px,5px 5px!important;background-repeat:no-repeat!important}
+html body #app#app#app #controls #rateSel{padding-left:11px!important}
+@media (max-width:599px){html body #app#app#app #controls #rateSel{padding-left:9px!important}}
+html body #app#app#app #controls #ctlrep>.tbtn{height:32px!important;min-height:0!important;padding:0 11px!important;gap:5px!important;border:1px solid var(--accent)!important;border-radius:999px!important;font-size:var(--ctl-fs)!important;font-weight:600!important;box-sizing:border-box!important}
+html body #app#app#app #controls .kbbtn{width:32px!important;height:32px!important;min-height:0!important;padding:0!important;border:1px solid var(--line)!important;border-radius:50%!important;box-sizing:border-box!important;justify-content:center!important}
+html body #app#app#app #controls #loLbl{height:32px!important;min-height:0!important;padding:0 9px!important;border:1px solid var(--line)!important;border-radius:999px!important;font-size:var(--ctl-fs)!important;font-weight:400!important;box-sizing:border-box!important;align-items:center!important}
