@@ -1,4 +1,4 @@
-/* core design v1.64 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.65 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1252,3 +1252,11 @@ html body #app#app#app #controls :is(label.ctl:hover>.bsel,.bsel:hover,#loLbl:no
 html body #app#app#app .sec .word.wc>.line.head:not(.now):hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--dz-t,var(--sheet,#fff)))!important;outline:2px solid color-mix(in srgb,var(--accent) 45%,transparent)!important;outline-offset:-2px!important}
 }
 html body #app#app#app .sec .word.wc>.line.head{border-radius:0!important;border-bottom:1px solid var(--line)!important}
+
+/* §63 (RYU 2026-12-04: "pairs를 SW의 짝 문장 비교 스타일로 테두리 주고, 마우스 업 처리"): pair boxes = SpeakWorld .pairs .line:
+   white sheet, 1px line border, 14px corners; hover = the sentence-row rule (§62): 9% accent tint + 3px inset accent edge, no outline. */
+html body #app#app#app .pairs.pc .pv:not(.now):not(.playing){background:var(--sheet,#fff)!important;border:1px solid var(--line)!important;border-radius:14px!important}
+@media (hover:hover) and (pointer:fine){
+html body #app#app#app .pairs.pc .pv:not(.now):not(.playing):hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet,#fff))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;outline:0!important;cursor:pointer}
+}
+html body #app#app#app .pairs.pc .pv:is(.now,.playing){border:1px solid transparent!important}
