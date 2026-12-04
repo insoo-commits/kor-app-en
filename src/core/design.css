@@ -1,4 +1,4 @@
-/* core design v1.67 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.68 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1310,3 +1310,11 @@ html body #app#app#app .mine .mn-nx>i{width:calc(var(--hc-na)/var(--hz))!importa
 html body #app#app#app{padding-top:6px!important}
 @media (max-width:600px){html body #app#app#app{padding-top:4px!important}}
 @media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app{padding-top:calc(6px/1.1)!important}}
+
+/* §66 = SpeakWorld v1.71.1. */
+/* Header C fix (RYU 2026-12-04 iPad): progress cards a little taller so the number line never shrinks/clips; iPad page top room 16px (top of the header was under Safari's bar blur). */
+html body #app#app#app{--hc-ch:60px}
+@media (max-width:600px){html body #app#app#app{--hc-ch:54px}}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app{--hc-ch:62px}}
+html body #app#app#app .mine .mn:not(.mn-nx)>*{flex-shrink:0!important}
+@media (pointer:coarse) and (min-width:601px){html body #app#app#app{padding-top:16px!important}}
