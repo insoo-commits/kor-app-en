@@ -327,7 +327,7 @@ function render(){
   let nImg = 0;
   box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
-  mirrorDl(); eqBtns(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(eqBtns);
+  mirrorDl(); eqBtns(); heroCut(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); });
 
   /* v1.30.4 (RYU 2026-11-27): on a phone the chip rows scroll sideways; keep the chosen language in view after the redraw (only the row moves, not the page) */
   box.querySelectorAll(".lchips,.lgrid").forEach(r => { const c = r.querySelector(".lchip.on"); if (c && r.scrollWidth > r.clientWidth){ const a = c.getBoundingClientRect(), b = r.getBoundingClientRect(); r.scrollLeft += a.left - b.left - (r.clientWidth - a.width) / 2; } });
@@ -352,7 +352,7 @@ function close(){
   if (JC.warmNext) JC.warmNext();   // v1.56.0: the next lesson's sound, held back while the intro was up
 }
 let rT = 0;
-window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); }, 150); });
+window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else heroCut(); }, 150); });
 if (window.matchMedia) { const mq = matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", () => { if (box && theme() === "auto") render(); }); }
 
 function setRep(v){ S.rep = String(v); JC.save(); const e = document.getElementById("repSel"); if (e) e.value = S.rep; }
@@ -393,6 +393,13 @@ function sampleBtn(){ document.querySelectorAll('#intro [data-act="sample"]').fo
    "scroll to centre" did not move); the guide now comes to the top and its steps light up once */
 function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return; const t = s.parentElement.querySelector(".otabs") || s;
   t.scrollIntoView({behavior: "smooth", block: "start"}); s.classList.remove("flash"); void s.offsetWidth; s.classList.add("flash"); }
+/* v1.87.0 (RYU 2026-12-04): on PC the top photo stops a little below the top of the language list; the page colour runs on below,
+   so the language card and the pass sit on the photo's edge. Offsets are layout px (the html zoom does not change them). */
+function heroCut(){ if (!box) return; const h = box.querySelector(".hero"), L = box.querySelector(".lcard .langs");
+  if (!h || !L || !box.classList.contains("D")){ if (h) h.classList.remove("cut"); return; }
+  let y = 0, e = L; while (e && e !== h){ y += e.offsetTop; e = e.offsetParent; }
+  if (e !== h){ h.classList.remove("cut"); return; }
+  h.style.setProperty("--cut", Math.round(y + 56) + "px"); h.classList.add("cut"); }
 /* RYU 2026-12-01: install / save / download / copy buttons all as wide as the widest one (labels differ by language) */
 function eqBtns(){ if (!box) return; const bs = [...box.querySelectorAll(".dl .go,.addr button")]; bs.forEach(b => b.style.width = "");
   const w = Math.max(0, ...bs.map(b => b.offsetWidth)); if (w) bs.forEach(b => b.style.width = w + "px"); }

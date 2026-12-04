@@ -468,3 +468,24 @@ html.introon{overflow:hidden}
 #intro.D .hgrid>.copy>.cta{grid-row:6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:stretch;align-self:end}
 #intro.D .hgrid>.copy>.cta>.ghost{order:-1}
 #intro.D .copy .cta .btn{padding:15px 28px;font-size:1.1em;min-height:0}
+
+/* v1.87.0 (RYU 2026-12-04 "가운데 공간이 많으니 국가 목록을 넓혀 한 줄로" + "PC 세로에서 9개면 스크롤바, world처럼" + "배경 그림을 나라목록에 걸치게 잘라 아래는 배경색", chose B):
+   PC only (#intro.D). intro.js heroCut() sets --cut on .hero = top of the language list + 56px. */
+/* language card fills the left column up to the pass (no 600px cap); one line per language (own name + Korean name + count, = SpeakWorld);
+   landscape 2 columns, portrait PC 1 column so nothing wraps; no list cap for 9 languages */
+#intro.D .hgrid>.copy>.lcard,#intro.D .hgrid>.copy>.cta{max-width:none}
+#intro.D .lcard .langs{max-height:none;gap:8px}
+#intro.D .lcard .lopt{min-height:44px;padding:5px 12px;box-sizing:border-box}
+#intro.D .lcard .lopt .nm{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px;line-height:1.3}
+#intro.D .lcard .lopt .nm small{display:inline;white-space:nowrap}
+@media (orientation:portrait) and (max-width:1399px){#intro.D .lcard .langs{grid-template-columns:minmax(0,1fr);gap:5px}#intro.D .lcard .lopt{min-height:40px;padding-block:3px}}
+/* narrower PC screens (1280–1499): a smaller gap to the pass and tighter rows, so every language still fits on one line */
+@media (orientation:landscape) and (max-width:1499px){#intro.D .hgrid{column-gap:40px}#intro.D .lcard .lopt{padding-inline:10px;gap:8px}#intro.D .lcard .lopt .nm{column-gap:6px}}
+/* landscape: the list fills the card's height better — taller one-line rows (the card height comes from the pass beside it) */
+@media (orientation:landscape){#intro.D .lcard .langs{gap:10px}#intro.D .lcard .lopt{min-height:58px}}
+/* the photo stops part-way down the language card; below it the page colour, so both cards sit on the edge instead of floating */
+#intro.D .hero.cut{background:var(--mb)}
+#intro.D .hero.cut>img.bg,#intro.D .hero.cut::after{bottom:auto;height:var(--cut)}
+#intro.D .hero.cut::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,42,84,.84) 36%,rgba(0,45,90,.35) 62%,rgba(0,45,90,.12) 100%),linear-gradient(180deg,rgba(0,25,55,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 60%,rgba(0,25,55,.6) 100%)}
+#intro.D .hero.cut .cta .btn.ghost{background:var(--tint);color:var(--blue);border:1px solid var(--ml);text-shadow:none}
+#intro.D .hero.cut .lcard,#intro.D .hero.cut .pass{box-shadow:0 14px 34px rgba(0,30,70,.16)}
