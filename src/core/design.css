@@ -1,4 +1,4 @@
-/* core design v1.69 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.70 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1322,3 +1322,14 @@ html body #app#app#app .mine .mn:not(.mn-nx)>*{flex-shrink:0!important}
 /* §67 = SpeakWorld v1.71.2. */
 /* tablet chip name = JeyCampus 16.5px (RYU 2026-12-04 menu sizes the same in all 3 apps) */
 html.tab body #app#app#app :is(#subs,.subs) .sub .name{font-size:16.5px!important}
+
+/* §68 = SpeakWorld v1.70.0 (card parts list; JS hnParts/cardLine in each app.js). */
+/* word-card parts list = SpeakWorld v1.70.0 (RYU 2026-12-04): parts of the word under one hairline, listed with dots, at the same height in every card of a row (JS cardLine) */
+html body #app#app#app #view .wcard .fr>.hcs{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:0;margin-top:8px;padding-top:6px;border-top:1px solid var(--line);width:100%;text-align:left}
+html body #app#app#app #view .wcard .fr>.hcs>.hc{display:block;position:relative;padding:0 0 0 12px;line-height:1.35;font-size:calc(var(--ts-sm) / var(--tzn));color:var(--ink);white-space:normal;text-align:left}
+html body #app#app#app #view .wcard .fr>.hcs>.hc::before{content:"";position:absolute;left:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:var(--muted);opacity:.7}
+html body #app#app#app #view .wcard .fr>.hcs>.hc>span+span{margin-left:5px}
+html body #app#app#app #view .wcard .fr>.hcs>.hc>.hcm{color:var(--muted)}
+html body #app#app#app #view .wcard .fr>.hcs>.hc{line-height:1.3}
+html body #app#app#app #view .wcard .fr>.hcs>.hc>span:first-child{font-weight:600}
+html body #app#app#app #view .wcard .fr>.hn2{font-size:calc(var(--ts-cap) / var(--tzn));line-height:1.35;color:var(--muted);margin-top:2px;font-weight:400}
