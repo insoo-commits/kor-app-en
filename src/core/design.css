@@ -1,4 +1,4 @@
-/* core design v1.65 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.66 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1260,3 +1260,9 @@ html body #app#app#app .pairs.pc .pv:not(.now):not(.playing){background:var(--sh
 html body #app#app#app .pairs.pc .pv:not(.now):not(.playing):hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet,#fff))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important;outline:0!important;cursor:pointer}
 }
 html body #app#app#app .pairs.pc .pv:is(.now,.playing){border:1px solid transparent!important}
+
+/* §64 (RYU 2026-12-04: "단어와 문장 세트에서 문장 쪽 세로 줄 폭을 단어 쪽에 적용"): headword hover = sentence rows:
+   deeper tint + 3px inset left accent edge, no outline box (replaces the §62 outline). */
+@media (hover:hover) and (pointer:fine){
+html body #app#app#app .sec .word.wc>.line.head:not(.now):hover{outline:0!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
+}
