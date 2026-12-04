@@ -657,3 +657,6 @@ html body #intro#intro .pass output{font-size:var(--im-out)!important;font-weigh
 html body #intro#intro .pass :is(.passfoot,.passfoot span){font-size:var(--im-sm)!important}
 html body #intro#intro .pass .pn small{font-size:var(--im-cap)!important;font-weight:500!important}
 html body #intro#intro.P .pass .row>.seg:not(.txt){min-width:0;gap:0!important}html body #intro#intro.P .pass .row>.seg:not(.txt)>button{padding-left:4px!important;padding-right:4px!important;min-width:0!important}   /* phone: the six repeat buttons fit at the larger size (∞ was clipped) */
+
+/* v1.95.1 (RYU 2026-12-04): iPad tip under the install steps (intro.js IPTIP) */
+#intro .iptip{margin:8px 0 0;font-size:.86em;line-height:1.5;opacity:.8}
