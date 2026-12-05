@@ -819,3 +819,12 @@ html body #intro#intro#intro .dl .go.ok{font-family:var(--ko,inherit)!important;
 html body #intro#intro#intro .foot>div,html body #intro#intro#intro .foot div div{font-size:var(--c-d)!important;line-height:1.55}
 html body #intro#intro#intro .foot b{font-size:var(--c-i)!important}
 html body #intro#intro#intro .igh p{font-size:var(--c-s)!important}   /* card small line = --c-s, like the language/settings cards */
+/* RYU 2026-12-05 "나라이름과 인원수 크기 등 영역별 글자 크기 확인" (Jey iPad landscape): the PC sizes here are divided by the PC page zoom 1.1,
+   but a touch screen wide enough for the PC layout (iPad landscape) has no zoom, so every card text came out ~9% small (Korean name 13.6).
+   Touch screens use the iPad row of the size table instead */
+@media (hover:none),(pointer:coarse){
+ #intro.D{--c-t:calc(20.5px * var(--fz,1));--c-i:calc(17px * var(--fz,1));--c-s:calc(16px * var(--fz,1));--c-d:calc(15px * var(--fz,1));--s-h:calc(25px * var(--fz,1));--s-k:calc(18.5px * var(--fz,1))}
+}
+/* RYU 2026-12-05 "아이콘 크기 차이가 큼": every card icon box the same size as the settings gear box (50×56, icon 26) */
+html body #intro#intro .igi{width:50px;height:56px;border-radius:12px}
+html body #intro#intro .igi svg{width:26px;height:26px}
