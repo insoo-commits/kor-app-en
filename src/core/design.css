@@ -1,4 +1,4 @@
-/* core design v1.75 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.76 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1389,3 +1389,13 @@ html.hband.hbw #app#app .top::before{background-image:var(--bimg)!important}
 #intro .dock.tight2 .dgo{height:auto;min-height:44px;padding-top:4px;padding-bottom:4px}
 #intro .dock.tight2 .dgo>span:last-child{white-space:normal;text-overflow:clip;font-size:13.5px;line-height:1.15}
 #intro .wrapin>.frow:has(~.dock){padding-bottom:0!important}   /* §72 = SpeakWorld v1.83.1, RYU 2026-12-05: the page ends just under the footer, clear of the capsule (no extra empty room) */
+
+/* §73 = SpeakWorld v1.71.7 + v1.84.0 (RYU 2026-12-05 "통계 하단 글씨", "왼쪽 구분과 오른쪽 내용 글자 크기", "글자표준 전체 확인"):
+   help/country text = table-label size (--ts-sm, left th and right td now the same); box headings stay --ts-body; Korean term/saying lines unchanged.
+   사용 통계: legend + bar labels/numbers = --ts-sm, bottom note / chart legend / small sub-labels = --ts-cap (were 12–13px or body size). */
+html body #app#app#app#app #view .info .ibb p,html body #app#app#app#app #view .info .ibb p *,html body #app#app#app#app #view .info .ibb li,html body #app#app#app#app #view .info>p,html body #app#app#app#app #view .info>p *,
+html body #app#app#app#app #view .info .terms .m,html body #app#app#app#app #view .info .says .m,html body #app#app#app#app #view .info table td,html body #app#app#app#app #view .info table td>.ko,html body #app#app#app#app #view .info table td div.ko,
+html body #app#app#app#app #view .info .mcard p,html body #app#app#app#app #view .info .stdl li,html body #app#app#app#app #view .info .stdl li *,html body #app#app#app#app #view .info .sthr,html body #app#app#app#app #view .info .sthl,html body #app#app#app#app #view .info .sthr b{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app#app #view .info table td div.m,html body #app#app#app#app #view .info .terms .r,html body #app#app#app#app #view .info td>.r,html body #app#app#app#app #view .info .ibb p .r,
+html body #app#app#app#app #view .info p.stnote,html body #app#app#app#app #view .info p.stnote *,html body #app#app#app#app #view .info .ibb p.stnote,html body #app#app#app#app #view .info .ibb p.stnote *,html body #app#app#app#app #view .info .stleg,html body #app#app#app#app #view .info .sthl small,html body #app#app#app#app #view .info .sttile span{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+html body #app#app#app#app #view .info .stnote{line-height:1.55}
