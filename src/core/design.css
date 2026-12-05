@@ -1,4 +1,4 @@
-/* core design v1.79 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.80 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1429,3 +1429,6 @@ html body #app#app#app#app .lh #band .brow.bh .bh-pick,html body #app#app#app#ap
    are --ts-sm, but the Korean word / saying above them stayed --ts-sen (iPad 26.5 vs 18.5, 1.43x; the 문장 tab is 26.5 vs 22.5, 1.18x).
    Korean in .terms (Words pills, 필수 어휘 lists) and .says (Useful sentences) = --ts-body, so Korean : meaning is ~1.2x again (phone 18.5:15.5, iPad 22.5:18.5, PC 20:16.5). */
 html body #app#app#app#app #view .info .terms .ko,html body #app#app#app#app #view .info .says .ko{font-size:calc(var(--ts-body) / var(--tzn))!important}
+/* §75b (RYU 2026-12-06 "TOPIK 워드가 아직도 큰 것들, 본문의 다른 글자들과 비교"): a word in a Words pill / word list = the body text size (--ts-sm, = the meaning beside it and the
+   Korean in the page text, tables and answer choices); bold alone marks it. Useful sentences stay --ts-body. */
+html body #app#app#app#app #view .info .terms .ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
