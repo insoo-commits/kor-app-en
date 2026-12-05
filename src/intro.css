@@ -828,3 +828,7 @@ html body #intro#intro#intro .igh p{font-size:var(--c-s)!important}   /* card sm
 /* RYU 2026-12-05 "아이콘 크기 차이가 큼": every card icon box the same size as the settings gear box (50×56, icon 26) */
 html body #intro#intro .igi{width:50px;height:56px;border-radius:12px}
 html body #intro#intro .igi svg{width:26px;height:26px}
+
+/* settings pills = SpeakWorld height (RYU 2026-12-05) */
+html body #intro#intro#intro .pass .seg{padding:3px!important}
+html body #intro#intro#intro .pass .seg button{padding-top:4px!important;padding-bottom:4px!important;line-height:1.65!important;min-height:0!important}
