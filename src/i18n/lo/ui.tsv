@@ -355,3 +355,31 @@ Skip	ຂ້າມ
 Got it	ເຂົ້າໃຈແລ້ວ
 Show the first-visit tips again	ເບິ່ງຄຳແນະນຳຄັ້ງທຳອິດອີກ
 days in a row	ມື້ຕິດຕໍ່ກັນ
+Translate	ແປພາສາ
+Sentences from the app first; if there is none, a machine translation.	ຊອກຫາປະໂຫຍກໃນແອັບກ່ອນ; ຖ້າບໍ່ມີ ຈະແປດ້ວຍເຄື່ອງ.
+Swap languages	ສະລັບພາສາ
+Clear	ລຶບ
+Speak	ເວົ້າ
+Type what you want to say	ພິມສິ່ງທີ່ຢາກເວົ້າ
+Translating…	ກຳລັງແປ…
+The translation shows here	ຄຳແປຈະສະແດງຢູ່ບ່ອນນີ້
+machine translation	ແປດ້ວຍເຄື່ອງ
+Back to {a}:	ແປກັບຄືນ ({a}):
+Copy	ສຳເນົາ
+Copied	ສຳເນົາແລ້ວ
+Show it big	ສະແດງໃຫ້ໃຫຍ່
+Big	ໃຫຍ່
+Similar sentences in the app	ປະໂຫຍກທີ່ຄ້າຍກັນໃນແອັບ
+with a native Korean voice	ຟັງສຽງຄົນເກົາຫຼີແທ້
+No similar sentence in the app.	ບໍ່ມີປະໂຫຍກທີ່ຄ້າຍກັນໃນແອັບ.
+Machine translation is not ready yet. Only the app's sentences show.	ການແປດ້ວຍເຄື່ອງຍັງບໍ່ພ້ອມ. ສະແດງແຕ່ປະໂຫຍກໃນແອັບເທົ່ານັ້ນ.
+You are offline, so only the app's sentences show.	ທ່ານບໍ່ໄດ້ເຊື່ອມຕໍ່ອິນເຕີເນັດ, ຈຶ່ງສະແດງແຕ່ປະໂຫຍກໃນແອັບ.
+The translation server does not answer. Please try again in a moment.	ເຊີບເວີແປພາສາບໍ່ຕອບ. ກະລຸນາລອງໃໝ່ອີກຈັກໜ່ອຍ.
+{b} · show this to a Korean	{b} · ສະແດງໃຫ້ຄົນເກົາຫຼີເບິ່ງ
+Get a reply	ຮັບຄຳຕອບ
+Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved.	ການແປດ້ວຍເຄື່ອງອາດຜິດໄດ້. ເລື່ອງສຳຄັນ (ໂຮງໝໍ, ຄວາມປອດໄພ) ໃຫ້ໃຊ້ປະໂຫຍກໃນແອັບຂ້າງເທິງ ຫຼື ຖາມຄົນເກົາຫຼີອີກຄັ້ງ. ຂໍ້ຄວາມຈະຖືກສົ່ງໄປເຊີບເວີແປພາສາ ແລະ ບໍ່ຖືກບັນທຶກໄວ້.
+Translated so far	ແປແລ້ວທັງໝົດ
+this month	ເດືອນນີ້
+day	ມື້
+days	ມື້
+lesson	ບົດຮຽນ

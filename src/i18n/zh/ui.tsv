@@ -355,3 +355,31 @@ Skip	跳过
 Got it	知道了
 Show the first-visit tips again	再看一次新手提示
 days in a row	天连续
+Translate	翻译
+Sentences from the app first; if there is none, a machine translation.	先找应用里的句子，没有的话就用机器翻译。
+Swap languages	交换语言
+Clear	清除
+Speak	说话
+Type what you want to say	输入你想说的话
+Translating…	正在翻译…
+The translation shows here	译文会显示在这里
+machine translation	机器翻译
+Back to {a}:	回译（{a}）：
+Copy	复制
+Copied	已复制
+Show it big	放大显示
+Big	放大
+Similar sentences in the app	应用里的相似句子
+with a native Korean voice	可听韩国人原声
+No similar sentence in the app.	应用里没有相似的句子。
+Machine translation is not ready yet. Only the app's sentences show.	机器翻译还没准备好，只显示应用里的句子。
+You are offline, so only the app's sentences show.	你现在没有联网，只显示应用里的句子。
+The translation server does not answer. Please try again in a moment.	翻译服务器没有响应，请稍后再试。
+{b} · show this to a Korean	{b} · 给韩国人看
+Get a reply	获取回答
+Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved.	机器翻译可能有错。重要的事情（医院、安全）请使用上面应用里的句子，或请韩国人再确认一下。输入的文字会发送到翻译服务器，不会被保存。
+Translated so far	累计翻译
+this month	本月
+day	天
+days	天
+lesson	课

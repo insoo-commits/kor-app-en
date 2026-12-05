@@ -355,3 +355,31 @@ Skip	ကျော်ရန်
 Got it	နားလည်ပါပြီ
 Show the first-visit tips again	ပထမအကြိမ် အကြံပြုချက်များကို ပြန်ကြည့်ရန်
 days in a row	ရက်ဆက်တိုက်
+Translate	ဘာသာပြန်
+Sentences from the app first; if there is none, a machine translation.	အက်ပ်ထဲက စာကြောင်းများကို အရင်ရှာပြီး မရှိရင် စက်ဖြင့် ဘာသာပြန်ပေးသည်။
+Swap languages	ဘာသာစကား လဲရန်
+Clear	ဖျက်ရန်
+Speak	ပြောရန်
+Type what you want to say	ပြောချင်တာကို ရိုက်ပါ
+Translating…	ဘာသာပြန်နေသည်…
+The translation shows here	ဘာသာပြန်ချက် ဒီမှာ ပေါ်လာမည်
+machine translation	စက်ဘာသာပြန်
+Back to {a}:	ပြန်ဘာသာပြန်ချက် ({a}):
+Copy	ကူးယူရန်
+Copied	ကူးယူပြီး
+Show it big	ကြီးကြီးပြရန်
+Big	ကြီး
+Similar sentences in the app	အက်ပ်ထဲက ဆင်တူစာကြောင်းများ
+with a native Korean voice	ကိုရီးယားလူမျိုး၏ အသံဖြင့် နားထောင်နိုင်သည်
+No similar sentence in the app.	အက်ပ်ထဲတွင် ဆင်တူစာကြောင်း မရှိပါ။
+Machine translation is not ready yet. Only the app's sentences show.	စက်ဘာသာပြန်ခြင်း မအဆင်သင့်သေးပါ။ အက်ပ်ထဲက စာကြောင်းများသာ ပြသည်။
+You are offline, so only the app's sentences show.	အင်တာနက် မချိတ်ထားသဖြင့် အက်ပ်ထဲက စာကြောင်းများသာ ပြသည်။
+The translation server does not answer. Please try again in a moment.	ဘာသာပြန်ဆာဗာ မတုံ့ပြန်ပါ။ ခဏနေမှ ထပ်စမ်းကြည့်ပါ။
+{b} · show this to a Korean	{b} · ကိုရီးယားလူကို ပြပါ
+Get a reply	အဖြေ ရယူရန်
+Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved.	စက်ဘာသာပြန်ချက် မှားနိုင်သည်။ အရေးကြီးသောကိစ္စများ (ဆေးရုံ၊ ဘေးကင်းရေး) အတွက် အထက်ပါ အက်ပ်စာကြောင်းများကို သုံးပါ သို့မဟုတ် ကိုရီးယားလူကို ထပ်မေးပါ။ စာသားကို ဘာသာပြန်ဆာဗာသို့ ပို့ပြီး သိမ်းဆည်းထားခြင်း မရှိပါ။
+Translated so far	စုစုပေါင်း ဘာသာပြန်ပြီး
+this month	ဤလ
+day	ရက်
+days	ရက်
+lesson	သင်ခန်းစာ

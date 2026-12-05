@@ -354,3 +354,31 @@ Skip	Алгасах
 Got it	Ойлголоо
 Show the first-visit tips again	Анхны зөвлөгөөг дахин харах
 days in a row	өдөр дараалан
+Translate	Орчуулга
+Sentences from the app first; if there is none, a machine translation.	Эхлээд аппын өгүүлбэрийг хайна, байхгүй бол машин орчуулга.
+Swap languages	Хэл солих
+Clear	Арилгах
+Speak	Ярих
+Type what you want to say	Хэлэх гэсэн зүйлээ бичнэ үү
+Translating…	Орчуулж байна…
+The translation shows here	Орчуулга энд гарна
+machine translation	машин орчуулга
+Back to {a}:	Буцаан орчуулга ({a}):
+Copy	Хуулах
+Copied	Хуулсан
+Show it big	Томоор харуулах
+Big	Том
+Similar sentences in the app	Аппын төстэй өгүүлбэрүүд
+with a native Korean voice	солонгос хүний дуугаар сонсож болно
+No similar sentence in the app.	Аппад төстэй өгүүлбэр алга.
+Machine translation is not ready yet. Only the app's sentences show.	Машин орчуулга хараахан бэлэн болоогүй. Зөвхөн аппын өгүүлбэрүүд харагдана.
+You are offline, so only the app's sentences show.	Та интернэтэд холбогдоогүй тул зөвхөн аппын өгүүлбэрүүд харагдана.
+The translation server does not answer. Please try again in a moment.	Орчуулгын сервер хариу өгөхгүй байна. Түр хүлээгээд дахин оролдоно уу.
+{b} · show this to a Korean	{b} · солонгос хүнд үзүүлээрэй
+Get a reply	Хариулт авах
+Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved.	Машин орчуулга буруу байж болно. Чухал зүйлд (эмнэлэг, аюулгүй байдал) дээрх аппын өгүүлбэрийг ашиглах эсвэл солонгос хүнээр дахин шалгуулаарай. Бичсэн текст орчуулгын сервер рүү илгээгдэх бөгөөд хадгалагдахгүй.
+Translated so far	Нийт орчуулсан
+this month	энэ сард
+day	өдөр
+days	өдөр
+lesson	хичээл
