@@ -1,4 +1,4 @@
-/* core design v1.81 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.82 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1353,7 +1353,7 @@ html.hband.hbw #app#app .top::before{background-image:var(--bimg)!important}
 #intro .hero.tbhost>.tband.pin{position:fixed!important;top:0!important;left:0!important;right:var(--isb,0px)!important;width:auto!important;margin:0!important;z-index:60!important}
 #intro .hero.tbhost>.tband.pin.sc{background:color-mix(in srgb,var(--deep) 90%,transparent)!important;box-shadow:0 2px 12px rgba(0,0,0,.18)}
 #intro .hero .tbsp{flex:none}
-/* §71b core design v1.81 (RYU 2026-12-06, iPad photo: "본문에 갔다가 오니 상단 고정띠가 겹친다", now and then): sometimes iPadOS reports a status-bar inset
+/* §71b core design v1.82 (RYU 2026-12-06, iPad photo: "본문에 갔다가 오니 상단 고정띠가 겹친다", now and then): sometimes iPadOS reports a status-bar inset
    (--sat, about 30px) and draws its clock bar over the page. The wrapper keeps that room (padding-top: var(--sat)), but the pinned band sat at top:0, under the
    clock bar, so its logo and menus were cut. iPad and PC bands now start below --sat (0 when there is no inset, so nothing moves then); the strip above is
    html.introon body::before in the deep colour. Phones (.P) already pad the band by the inset themselves. */

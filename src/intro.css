@@ -832,3 +832,7 @@ html body #intro#intro .igi svg{width:26px;height:26px}
 /* settings pills = SpeakWorld height (RYU 2026-12-05) */
 html body #intro#intro#intro .pass .seg{padding:3px!important}
 html body #intro#intro#intro .pass .seg button{padding-top:4px!important;padding-bottom:4px!important;line-height:1.65!important;min-height:0!important}
+/* v1.107.0 RYU 2026-12-06 "폰에서는 앞의 인사 어순 등 구분이 중복되므로 버튼 모양 삭제" (SpeakWorld v1.89.0, KAO v3.95.0): phone menu
+   tiles drop the left badge box — the title already says it. PC/iPad keep it. */
+html body #intro.P#intro.P .menus .mt .g{display:none}
+html body #intro.P#intro.P .menus .mt{padding:9px 12px}

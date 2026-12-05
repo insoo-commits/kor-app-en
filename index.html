@@ -2954,6 +2954,10 @@ html body #intro#intro .igi svg{width:26px;height:26px}
 /* settings pills = SpeakWorld height (RYU 2026-12-05) */
 html body #intro#intro#intro .pass .seg{padding:3px!important}
 html body #intro#intro#intro .pass .seg button{padding-top:4px!important;padding-bottom:4px!important;line-height:1.65!important;min-height:0!important}
+/* v1.107.0 RYU 2026-12-06 "폰에서는 앞의 인사 어순 등 구분이 중복되므로 버튼 모양 삭제" (SpeakWorld v1.89.0, KAO v3.95.0): phone menu
+   tiles drop the left badge box — the title already says it. PC/iPad keep it. */
+html body #intro.P#intro.P .menus .mt .g{display:none}
+html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
@@ -3223,7 +3227,7 @@ html.xlon #view{padding-top:8px}
   .xl-row:hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet));box-shadow:inset 3px 0 0 var(--accent)}
   .xl-sbtn:hover{color:var(--accent)}}
 
-/* core design v1.81 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.82 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4578,7 +4582,7 @@ html.hband.hbw #app#app .top::before{background-image:var(--bimg)!important}
 #intro .hero.tbhost>.tband.pin{position:fixed!important;top:0!important;left:0!important;right:var(--isb,0px)!important;width:auto!important;margin:0!important;z-index:60!important}
 #intro .hero.tbhost>.tband.pin.sc{background:color-mix(in srgb,var(--deep) 90%,transparent)!important;box-shadow:0 2px 12px rgba(0,0,0,.18)}
 #intro .hero .tbsp{flex:none}
-/* §71b core design v1.81 (RYU 2026-12-06, iPad photo: "본문에 갔다가 오니 상단 고정띠가 겹친다", now and then): sometimes iPadOS reports a status-bar inset
+/* §71b core design v1.82 (RYU 2026-12-06, iPad photo: "본문에 갔다가 오니 상단 고정띠가 겹친다", now and then): sometimes iPadOS reports a status-bar inset
    (--sat, about 30px) and draws its clock bar over the page. The wrapper keeps that room (padding-top: var(--sat)), but the pinned band sat at top:0, under the
    clock bar, so its logo and menus were cut. iPad and PC bands now start below --sat (0 when there is no inset, so nothing moves then); the strip above is
    html.introon body::before in the deep colour. Phones (.P) already pad the band by the inset themselves. */
@@ -4904,8 +4908,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-06 v1.106.5",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-06%20v1.106.5","audio/index-"+L+".js?v=2026-12-06%20v1.106.5","app.js?v=2026-12-06%20v1.106.5"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-06 v1.107.2",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-06%20v1.107.2","audio/index-"+L+".js?v=2026-12-06%20v1.107.2","app.js?v=2026-12-06%20v1.107.2"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
