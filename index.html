@@ -2926,6 +2926,12 @@ html body #intro#intro .igb .dl .go.ok{font-size:calc(var(--c-s) * 1.2)!importan
 #intro .hero .stats div{flex:0 1 auto;min-width:0}
 #intro.T .hero .stats,#intro.D .hero .stats,#intro.D .hgrid>.copy>.stats{max-width:none!important;width:auto}
 #intro .hero .stats div[hidden]{display:none!important}
+/* RYU 2026-12-05 consistency: every "| section title" (공부 방법, 메뉴, 소개 영상, 설치 방법) the same size in all four apps — phone 23 / kosub 17, iPad and PC 25 / 18.5 (× text size) */
+#intro{--s-h:calc(23px * var(--fz,1));--s-k:calc(17px * var(--fz,1))}
+#intro.T{--s-h:calc(25px * var(--fz,1));--s-k:calc(18.5px * var(--fz,1))}
+#intro.D{--s-h:calc(25px / 1.1 * var(--fz,1));--s-k:calc(18.5px / 1.1 * var(--fz,1))}
+html body #intro#intro#intro h2:not(:is(.lhd,.lcl,.langs>.sh,.passhead,.pass,.hero,.how,.board) *){font-size:var(--s-h)!important}
+html body #intro#intro#intro h2:not(:is(.lhd,.lcl,.langs>.sh,.passhead,.pass,.hero,.how,.board) *) .kosub{font-size:var(--s-k)!important}
 
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
