@@ -1,4 +1,4 @@
-/* core design v1.74 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.75 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1388,3 +1388,4 @@ html.hband.hbw #app#app .top::before{background-image:var(--bimg)!important}
 #intro .dock.tight .dhow{padding:0 13px}
 #intro .dock.tight2 .dgo{height:auto;min-height:44px;padding-top:4px;padding-bottom:4px}
 #intro .dock.tight2 .dgo>span:last-child{white-space:normal;text-overflow:clip;font-size:13.5px;line-height:1.15}
+#intro .wrapin>.frow:has(~.dock){padding-bottom:0!important}   /* §72 = SpeakWorld v1.83.1, RYU 2026-12-05: the page ends just under the footer, clear of the capsule (no extra empty room) */
