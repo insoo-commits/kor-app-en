@@ -1,4 +1,4 @@
-/* core design v1.76 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.77 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1399,3 +1399,12 @@ html body #app#app#app#app #view .info .mcard p,html body #app#app#app#app #view
 html body #app#app#app#app #view .info table td div.m,html body #app#app#app#app #view .info .terms .r,html body #app#app#app#app #view .info td>.r,html body #app#app#app#app #view .info .ibb p .r,
 html body #app#app#app#app #view .info p.stnote,html body #app#app#app#app #view .info p.stnote *,html body #app#app#app#app #view .info .ibb p.stnote,html body #app#app#app#app #view .info .ibb p.stnote *,html body #app#app#app#app #view .info .stleg,html body #app#app#app#app #view .info .sthl small,html body #app#app#app#app #view .info .sttile span{font-size:calc(var(--ts-cap) / var(--tzn))!important}
 html body #app#app#app#app #view .info .stnote{line-height:1.55}
+
+/* §74 = SpeakWorld (RYU 2026-12-05 "마우스 오버 배경색이 전체 블록과 어긋남, 위아래 안쪽 여백도 SW와 비교해 정리"): example rows touch each other and the word band
+   (no gap above the first row, no 8px gap between rows), so the hover tint fills the row from line to line; row padding = SW (first 14/14, next 8/14). */
+html body #app#app#app#app #view .word.wc>.exs{padding:0!important}
+html body #app#app#app#app #view .word .exs>.line.cl~.line.cl{margin-top:0!important;padding-top:8px!important}
+html body #app#app#app#app #view .word .exs>.line.cl{padding-bottom:14px!important}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app#app #view .word .exs>.line.cl{padding-top:12px!important;padding-bottom:12px!important}html body #app#app#app#app #view .word .exs>.line.cl~.line.cl{padding-top:8px!important}}
+/* §74 = SpeakWorld v1.84.0 (RYU 2026-12-05 "KAO는 좌측 둥글게 처리 안됨"): the 다른 묶음 pill is fully round on the left (right side stays open on the card edge) */
+html body #app#app#app#app .lh #band .brow.bh .bh-pick,html body #app#app#app#app #band .bh-pick{border-radius:999px 0 0 999px!important}
