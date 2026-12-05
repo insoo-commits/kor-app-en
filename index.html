@@ -2876,6 +2876,62 @@ html body #intro#intro .lopt .nm small .lcnt{font-size:1em!important}
 #intro .vrow>.vgal{display:grid!important;grid-template-columns:1fr!important;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;margin:0!important;height:0;min-height:100%}
 #intro .vrow>.vgal img{width:100%!important;height:100%!important;min-height:0;object-fit:cover;display:block;border-radius:14px}
 #intro.D .band.jb1 .vsec .ytv{justify-self:stretch}
+/* RYU 2026-12-05 "설치 방법 글씨들이 산만하게 흩어진 느낌, 그룹핑" (= SpeakWorld v1.87.0): the install area = cards like the language/settings cards
+   (pale top band + icon box + title + one small line), on the page background; inside, the same size table (--c-*) as the cards */
+#intro .inst.igrid,#intro.w .inst.igrid{background:none!important;padding:0!important;border:0!important;box-shadow:none!important;border-radius:0;overflow:visible;gap:14px;align-items:stretch;isolation:auto}
+#intro.P .inst.igrid{margin:10px 10px 0;display:grid;grid-template-columns:minmax(0,1fr)}
+#intro.T .inst.igrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+#intro.D .inst.igrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1.1fr);gap:18px}
+#intro .inst.igrid>section{display:flex!important}
+#intro .ig{background:var(--ms);border:1px solid var(--ml);border-radius:16px;overflow:hidden;color:var(--mi);min-width:0;flex-direction:column}
+#intro .igh{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--tint);box-shadow:inset 0 -1px 0 var(--ml)}
+#intro .igi{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;flex:none;background:var(--ms);border:1px solid var(--ml);color:var(--blue)}
+#intro .igi svg{width:22px;height:22px}
+html body #intro#intro .igh h3{margin:0;font-size:var(--c-t)!important;font-weight:600;line-height:1.3;color:var(--mi)!important;opacity:1!important}
+html body #intro#intro .igh p{margin:2px 0 0;font-size:var(--c-d)!important;font-weight:400!important;line-height:1.4;color:var(--mm)!important;opacity:1!important}
+#intro .igb{padding:14px 16px 16px;display:grid;gap:12px;align-content:start;justify-items:stretch}
+#intro .igb>.detect{justify-self:start}
+html body #intro#intro .igb .detect{font-size:var(--c-d)!important}
+html body #intro#intro#intro .igb .steps :is(li,li>span){font-size:var(--c-s)!important}
+html body #intro#intro .igb .otabs button{font-size:var(--c-s)!important}
+html body #intro#intro .igb .iptip{font-size:var(--c-d)!important}
+#intro .igq .igb{justify-items:start}
+#intro .igq .addr{width:100%;box-sizing:border-box}
+html body #intro#intro .igq .addr .au{font-size:var(--c-s)!important}
+/* downloads: the rows sit inside the one card, split by hairlines (no card per row) */
+#intro .igd .igb{padding:2px 16px 6px;gap:0}
+#intro .igd .dls{display:grid!important;gap:0!important;grid-template-columns:minmax(0,1fr)!important;margin:0!important}
+#intro .igd .dl,#intro .igd .addr{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0;padding:12px 0!important;margin:0!important}
+#intro .igd .dl+.dl,#intro .igd .dls+.addr{border-top:1px solid var(--ml)!important}
+#intro .addr .au{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body #intro#intro .igd .dl .tx b,html body #intro#intro .igd .addr .au{font-size:var(--c-i)!important}
+html body #intro#intro .igd .dl .tx small{font-size:var(--c-d)!important;font-weight:400!important}
+/* the 앱 설치 row button = the app colour like the chosen tab (RYU "노란색이 너무 튀니까"); installed = ✓ */
+html body #intro#intro .dl .go.y{background:var(--blue)!important;color:#fff!important;border:0!important}
+html body #intro#intro.m.dk .dl .go.y{color:var(--jc31)!important}
+html body #intro#intro .dl .go.ok{background:none!important;color:var(--blue)!important;border:0!important;min-width:0!important;width:auto!important;padding-inline:6px!important;font-size:1.2em}
+/* same pair everywhere (RYU "국가이름 큰글씨/작은글씨가 공부방법·메뉴와 일관성"): item title = --c-i, its small line = --c-d, regular weight
+   (RYU "학습설정의 작은 글자들도 진하지 않게 일반 처리") */
+html body #intro#intro#intro :is(.hstep b,.mt .t b){font-size:var(--c-i)!important}
+html body #intro#intro#intro :is(.hstep small,.mt .t small){font-size:var(--c-d)!important}
+html body #intro#intro#intro :is(.pass .row .lab small,.pass .ticks span,.passhead .pn small,.lcl>.lhd small,.lopt .nm small,.mt .t small,.hstep small,.dl .tx small){font-weight:400!important}
+html body #intro#intro#intro .passhead .pn small{color:var(--mm)!important}
+/* RYU 2026-12-05 "선택항목을 둥근네모에서 알약으로": settings choices (반복, 화면, 글자 크기) = pills, track and chosen one */
+html body #intro#intro#intro .pass .seg,html body #intro#intro#intro .pass .seg button{border-radius:999px!important}
+html body #intro#intro .igb .detect i{color:var(--blue)!important;background:var(--tint)}
+html body #intro#intro .igb :is(.dl .go,.addr button){font-size:var(--c-s)!important;line-height:1.2}
+html body #intro#intro .igb .dl .go.ok{font-size:calc(var(--c-s) * 1.2)!important}
+/* RYU 2026-12-05 "pc에서는 줄바꿈 하지 말고, 폰에서 줄 넘치면 나라 빼도 됨": hero number labels stay on one line (statFit hides the language count on a phone when the row overflows) */
+#intro .hero .stats span{white-space:nowrap;display:block}
+#intro .hero .stats div{flex:0 1 auto;min-width:0}
+#intro.T .hero .stats,#intro.D .hero .stats,#intro.D .hgrid>.copy>.stats{max-width:none!important;width:auto}
+#intro .hero .stats div[hidden]{display:none!important}
+/* RYU 2026-12-05 consistency: every "| section title" (공부 방법, 메뉴, 소개 영상, 설치 방법) the same size in all four apps — phone 23 / kosub 17, iPad and PC 25 / 18.5 (× text size) */
+#intro{--s-h:calc(23px * var(--fz,1));--s-k:calc(17px * var(--fz,1))}
+#intro.T{--s-h:calc(25px * var(--fz,1));--s-k:calc(18.5px * var(--fz,1))}
+#intro.D{--s-h:calc(25px / 1.1 * var(--fz,1));--s-k:calc(18.5px / 1.1 * var(--fz,1))}
+html body #intro#intro#intro h2:not(:is(.lhd,.lcl,.langs>.sh,.passhead,.pass,.hero,.how,.board) *){font-size:var(--s-h)!important}
+html body #intro#intro#intro h2:not(:is(.lhd,.lcl,.langs>.sh,.passhead,.pass,.hero,.how,.board) *) .kosub{font-size:var(--s-k)!important}
 
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
@@ -4809,8 +4865,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-05 v1.104.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-05%20v1.104.0","audio/index-"+L+".js?v=2026-12-05%20v1.104.0","app.js?v=2026-12-05%20v1.104.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-05 v1.105.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-05%20v1.105.0","audio/index-"+L+".js?v=2026-12-05%20v1.105.0","app.js?v=2026-12-05%20v1.105.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
