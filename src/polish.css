@@ -176,3 +176,12 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 @media (max-width:600px){
 html body #app#app#app#app #view .whb>.k{font-size:calc(var(--ts-hw) * .9 / var(--tzr))!important}
 html body #app#app#app#app #view .line .lm>.k,html body #app#app#app#app #view .pv .pt>.k{font-size:calc(var(--ts-sen) * .9 / var(--tzr))!important}}
+
+/* v1.98.2 (RYU 2026-12-05 "jey는 해당 국가의 언어로", "폰도 재생 버튼은 해당국가"): phone mode buttons in the explanation language like PC
+   (Sentences · Words · Quiz, 句子 …) instead of Korean 문장·단어·퀴즈 — the buttons have their own row; one line each, width by the word
+   (Burmese words are long) */
+@media (max-width:560px){
+  html body #app#app#app#app #controls>.seg .ll{display:inline!important;white-space:nowrap}
+  html body #app#app#app#app #controls>.seg .sl{display:none!important}
+  html body #app#app#app#app #controls>.seg>button{flex:1 1 auto!important;padding:0 6px!important;min-width:0}
+}

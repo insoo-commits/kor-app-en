@@ -874,7 +874,7 @@ KBD.init({busy: () => !!query, playing: () => !!P.mode, stop: stopPlay, voice: (
   lesson: d => { const i = byCode.get(S.code); go(IDX[(i + d + IDX.length) % IDX.length][0]); window.scrollTo(0, 0); },
   play: chain => playBundle(chain), pause: togglePause, hold: () => { if (P.mode === "single") return; P.hold = !P.hold; if (P.paused) togglePause(); }, skip: d => skipBy(d)});
 /* phones show short Korean option text (2회, x 1.0) so tabs, count and speed fit on one line (RYU 2026-11-22, v2.31) */
-  { const mq = matchMedia("(max-width:560px)"), lab = () => { for (const o of $("repSel").options) o.textContent = o.value === "0" ? "∞" : mq.matches ? o.value + "회" : o.value + "×";
+  { const mq = matchMedia("(max-width:560px)"), lab = () => { for (const o of $("repSel").options) o.textContent = o.value === "0" ? "∞" : o.value + "×";   /* v1.98.2 RYU 2026-12-05: phones too (the ⇄ icon + 2×, like PC; 회 was Korean only) */
       for (const o of $("rateSel").options) o.textContent = (mq.matches ? "x " : "×") + (+o.value).toFixed(1); };
     lab(); try { mq.addEventListener("change", lab); } catch (e) {} }
 $("repSel").addEventListener("change", ev => { S.rep = ev.target.value; save(); });
