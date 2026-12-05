@@ -1,4 +1,4 @@
-/* core play v1.7 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.8 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -12,6 +12,8 @@
    again before every repeat, so the line now playing follows it too).
    v1.7 (RYU 2026-12-04, as SpeakWorld v1.51.1): after the iPhone mic (or a call, Siri) stops the sound, the player starts it again;
    if it cannot, it shows the resume button so one tap brings the sound back (no more playing on in silence).
+   v1.8 (RYU 2026-12-05, iPhone: after a phone call no sound until the app was opened again): after such a break the next play
+   started by a tap uses a new audio element (core vol v1.3 AVOL.fresh()), so the dead one is never used again.
    The app gives once:  const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg, ordParts, loadArea, areaOf, drawAll, save,
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
@@ -59,7 +61,8 @@ window.makePlay = function(A){
           setTimeout(end, 8000 + t.length * 600);
         } catch (e) { tts(); }
       };
-      if (!AEL) AEL = new Audio();
+      if (AEL && window.AVOL && AVOL.fresh && AVOL.fresh()){ try { AEL.onended = AEL.onerror = null; AEL.pause(); AEL.removeAttribute("src"); AEL.load(); } catch (e) {} AEL = null; }   // v1.8
+      if (!AEL){ AEL = new Audio(); AEL.setAttribute("playsinline", ""); }
       const now = AP.now(key);
       if (now) return go(now);
       /* the lesson's pack is not in memory yet: start the player now, while this is still the tap (iPhone allows sound only then), then play when it arrives */
@@ -74,7 +77,7 @@ window.makePlay = function(A){
       if (!P.mode || P.paused || document.hidden || !AEL || !CLIP){ bad = 0; return; }
       const stuck = AEL.paused && !AEL.ended && !!AEL.src, ok = !window.AVOL || !AVOL.ok || AVOL.ok();
       if (!stuck && ok){ bad = 0; return; }
-      if (++bad === 2){ try { if (window.AVOL && AVOL.wake) AVOL.wake(); } catch (e) {} if (stuck) try { const pr = AEL.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} }
+      if (++bad === 2){ try { if (window.AVOL && AVOL.hurt) AVOL.hurt(); if (window.AVOL && AVOL.wake) AVOL.wake(); } catch (e) {} if (stuck) try { const pr = AEL.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} }
       else if (bad >= 4){ bad = 0; togglePause(); }
     }, 1000); }
   const SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
