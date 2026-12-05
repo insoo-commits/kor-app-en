@@ -734,3 +734,16 @@ html body #intro#intro .lcard.lcl>.lhd.sh h2{color:var(--mi)}
 /* chosen option = filled (RYU 2026-12-03 rule, as SpeakWorld) */
 html body #intro#intro .seg button:is(.on,[aria-pressed="true"]){background:var(--blue)!important;color:#fff!important;border-color:var(--blue)!important;box-shadow:none!important}
 html body #intro#intro.m.dk .seg button:is(.on,[aria-pressed="true"]){color:#0C141F!important}
+
+/* RYU 2026-12-05 "글자표 체계 / 앱간 차이 → 가장 적절한 것": one size table for the intro cards in all four apps (= SpeakWorld v1.85.1):
+     card title | item (language name, 반복/Speed…, value) | card small line + options | detail (Korean name·learners, small lines under items, scale numbers)
+   phone 19.5 | 16 | 15 | 14     iPad 20.5 | 17 | 16 | 15     PC 20.5 | 18.5 | 17 | 15   (× text size) */
+#intro{--c-t:calc(20.5px / 1.1 * var(--fz,1));--c-i:calc(18.5px / 1.1 * var(--fz,1));--c-s:calc(17px / 1.1 * var(--fz,1));--c-d:calc(15px / 1.1 * var(--fz,1))}
+#intro.T{--c-t:calc(20.5px * var(--fz,1));--c-i:calc(17px * var(--fz,1));--c-s:calc(16px * var(--fz,1));--c-d:calc(15px * var(--fz,1))}
+#intro.P{--c-t:calc(19.5px * var(--fz,1));--c-i:calc(16px * var(--fz,1));--c-s:calc(15px * var(--fz,1));--c-d:calc(14px * var(--fz,1))}
+html body #intro#intro :is(.passhead .pn,.lcl>.lhd h2,.lcard.lcl>.lhd.sh h2){font-size:var(--c-t)!important}
+html body #intro#intro :is(.passhead .pn small,.lcl>.lhd small,.lcard.lcl>.lhd small){font-size:var(--c-s)!important}
+html body #intro#intro :is(.pass .row .lab,.pass .rate output,.pass output,.lopt .nm){font-size:var(--c-i)!important}
+html body #intro#intro .pass .seg button{font-size:var(--c-s)!important}
+html body #intro#intro :is(.pass .row .lab small,.pass .ticks span,.lopt .nm small,.lcnt){font-size:var(--c-d)!important}
+html body #intro#intro .lopt .nm small .lcnt{font-size:1em!important}
