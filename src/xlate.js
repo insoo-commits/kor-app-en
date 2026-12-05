@@ -1,4 +1,4 @@
-/* core xlate v1.6 (RYU 2026-12-05; v1.1 server voice for 듣기, v1.2 reading of machine output, v1.3 C.log per machine call for stats, v1.4 C.say app clips first, v1.5 count a sentence after 3 s, v1.6 말하기 one recognizer, always ends). Translation page: Korean <-> the app's other language, made in SpeakWorld first and shared with PhasaKAO and JeyCampus
+/* core xlate v1.7 (RYU 2026-12-05; v1.1 server voice for 듣기, v1.2 reading of machine output, v1.3 C.log per machine call for stats, v1.4 C.say app clips first, v1.5 count a sentence after 3 s, v1.6 말하기 one recognizer, always ends, v1.7 words show while speaking). Translation page: Korean <-> the app's other language, made in SpeakWorld first and shared with PhasaKAO and JeyCampus
    (they copy this file unchanged; when ported, the master moves to kor-app src/core like the other core parts).
    Shows sentences the app already has (offline, native voice, link to the lesson) and a machine translation from the shared server
    (Cloudflare Pages Function /api/tr of SpeakWorld, Microsoft Translator; the key stays on the server). No app names, data or colours here:
@@ -131,10 +131,13 @@
   function mic(btn, inp){
     if (REC){ var r0 = REC; try{ r0.stop(); }catch(e){ micOff(btn); } RTM = setTimeout(function(){ micOff(btn); }, 1500); return; }
     var r; try{ r = new SR(); }catch(e){ return; } REC = r;
-    r.lang = src().tts || src().code; r.interimResults = false; r.continuous = false; r.maxAlternatives = 1;
-    r.onresult = function(ev){ var res = ev.results[ev.results.length - 1], s = res && res[0] ? res[0].transcript : ""; if (s){ inp.value = (inp.value ? inp.value + " " : "") + s.trim(); later(); } };
+    /* v1.7 (RYU 2026-12-05 "폰은 느리거나 안 받아주는 느낌"): words show while speaking (interim results); the translation starts on the final text */
+    var base = inp.value ? inp.value.replace(/\s+$/, "") + " " : "";
+    r.lang = src().tts || src().code; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+    r.onresult = function(ev){ var fin = "", tmp = ""; for (var i = 0; i < ev.results.length; i++){ var x = ev.results[i], t0 = x && x[0] ? x[0].transcript : ""; if (x.isFinal) fin += t0; else tmp += t0; }
+      inp.value = (base + fin + tmp).slice(0, MAX); st.text = inp.value; count(); if (fin && !tmp){ base = inp.value.replace(/\s+$/, "") + " "; later(); } };
     r.onerror = function(){ if (REC === r) micOff(btn); };
-    r.onend = function(){ if (REC === r) micOff(btn); };
+    r.onend = function(){ if (REC === r){ micOff(btn); later(); } };
     btn.classList.add("on"); RTM = setTimeout(function(){ if (REC === r) micOff(btn); }, 12000);
     try{ r.start(); }catch(e){ micOff(btn); }
   }
