@@ -507,7 +507,7 @@ html.tab #app .tq>h3{font-size:19px!important}
 #app .tqsc:empty{display:none}
 @media (max-width:600px){#app .tq .tqi>.tqd{padding:10px 12px 10px 10px}#app .tq .tqi>:not(.tqd),#app .tq .tqi>.tqo{margin-left:12px;margin-right:12px}}
 
-/* ---------- 25. 단어공부 word cards = SpeakWorld v1.10.0/v1.13.0 (RYU 2026-12-01 "단어학습 모양과 형식을 world에 맞춰"):
+/* ---------- 25. 단어카드 word cards = SpeakWorld v1.10.0/v1.13.0 (RYU 2026-12-01 "단어학습 모양과 형식을 world에 맞춰"):
    columns by the width there is (1 → 8, centred), ☆ beside the speaker at the top right (same round pale buttons),
    cards only as tall as their words, 12px corners; a long headword goes under the buttons (fitWords .bfull) ---------- */
 #app .wcardsw{container:wcards/inline-size}
@@ -540,7 +540,7 @@ html.tab #app .tq>h3{font-size:19px!important}
   #app .wcard .fr .k.bfull{margin-top:36px}
 }
 
-/* ---------- 26. 문장규칙 예문보기 (RYU 2026-12-01 OK on the mockup): the rule is the head of a word-card-shaped card (pattern big,
+/* ---------- 26. 문장규칙 문장연습 (RYU 2026-12-01 OK on the mockup): the rule is the head of a word-card-shaped card (pattern big,
    rule bold, Korean rule small), the word forms are its lines; example sentences in the same card shape without a head ---------- */
 #app .rcard .rulehd{cursor:default}
 #app .rcard .rulehd .whb{display:block}
