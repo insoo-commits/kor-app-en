@@ -1,4 +1,4 @@
-/* core vol v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core vol v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Per-app values come from window.APPCFG (src/app-config.js, loaded first): APPCFG.vol.sub = the small second label.
    No app names, labels, keys or colours are written here (the slider colour is the app's own CSS). */
@@ -26,7 +26,7 @@
     try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null;
       ctx = new C(); gain = ctx.createGain(); gain.gain.value = V; gain.connect(ctx.destination);
       /* v1.2: the iPhone mic, a call or Siri stops Web Audio ("interrupted"); start it again as soon as that ends */
-      ctx.onstatechange = function(){ if (ctx.state !== "running" && !document.hidden) setTimeout(wake, 300); }; } catch (e) { ctx = null; }
+      ctx.onstatechange = function(){ if (!ctx) return; if (ctx.state === "interrupted") hurt = true; if (ctx.state !== "running" && !document.hidden) setTimeout(wake, 300); }; } catch (e) { ctx = null; }
     return ctx;
   }
   function wake(){ session(); try { if (ctx && ctx.state !== "running") ctx.resume(); } catch (e) {} }
@@ -51,13 +51,33 @@
   /* v1.2 (RYU 2026-12-04, iPhone: after using the mic elsewhere and coming back, the app played on without sound): the mic leaves
      the phone in record mode, so on coming back the session is set again (auto, then playback) before waking the sound */
   var away = false;
-  document.addEventListener("visibilitychange", function(){ if (document.hidden){ away = true; return; }
+  /* v1.3 (RYU 2026-12-05, iPhone: a phone call came in while a lesson played; after the call no sound at all until the app was
+     closed and opened again): a call (or another app, Siri, the mic) can leave the app's audio element and Web Audio dead for good,
+     and they stay dead however often play is pressed. So after any such break (the app was hidden, Web Audio or the audio session
+     said "interrupted", or the player found its sound stopped) the next play that the learner starts with a tap gets a new audio
+     element (app side, AVOL.fresh()) and a new Web Audio context here. Only on a tap, in sight, because iPhone lets a new element
+     sound only then; playing on in the background keeps the old one. */
+  var hurt = false;
+  try { var as0 = navigator.audioSession; if (as0 && as0.addEventListener) as0.addEventListener("statechange", function(){ if (as0.state === "interrupted") hurt = true; }); } catch (e) {}
+  function renew(){
+    if (ctx){ try { ctx.onstatechange = null; ctx.close(); } catch (e) {} }
+    ctx = null; gain = null; routed = []; seen = [];
+  }
+  document.addEventListener("visibilitychange", function(){ if (document.hidden){ away = true; hurt = true; return; }
     if (away){ away = false; try { var as = navigator.audioSession; if (as){ as.type = "auto"; as.type = "playback"; } } catch (e) {} } wake(); });
   window.AVOL = {
     get: function(){ return V; },
     /* v1.2: ok() = false while the routed sound (level below 100%) is stopped by the system; wake() tries to start it again */
     ok: function(){ return !ctx || !routed.length || ctx.state === "running"; },
     wake: function(){ wake(); },
+    /* v1.3: hurt() = the player saw its sound stop; fresh() = true when the app should drop its old audio element now (a break
+       happened and this is a tap in sight); Web Audio is made again with the next routed play */
+    hurt: function(){ hurt = true; },
+    fresh: function(){
+      if (!hurt || document.hidden) return false;
+      try { var ua = navigator.userActivation; if (ua && !ua.isActive) return false; } catch (e) {}
+      hurt = false; renew(); session(); return true;
+    },
     pct: function(){ return Math.round(V * 100); },
     set: function(v){
       V = Math.max(0, Math.min(1, +v || 0));
