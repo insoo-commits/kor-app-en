@@ -265,8 +265,14 @@ function video(){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><di
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
 /* v1.77.0 RYU 2026-12-03 (= SpeakWorld v1.49.1): start buttons = the phone's pill, play dot + label */
 function cta(){ return `<button type="button" class="btn pri pill" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
-/* RYU 2026-12-03 (mockup C, as SpeakWorld v1.47.0): the phone bottom start button = floating pill with a play dot */
-function ctaP(){ return `<button type="button" class="btn pri" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
+/* v1.100.0 RYU 2026-12-05 (= SpeakWorld v1.83.0, mockup B): how-to + start in one floating capsule pinned to the screen bottom (core design §72);
+   the copies inside the page are gone, the top band keeps its start button. Installed app: start only. */
+function dock(){ const x = t(), how = standalone ? "" : `<button type="button" class="btn dhow" data-act="how" aria-label="${esc(x.how)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>${esc(x.how)}</span></button>`;
+  return `<div class="dock"><div class="dk-in">${how}<button type="button" class="btn pri dgo" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(x.start)}</span></button></div></div>`; }
+/* long labels on a phone (core design §72): icon-only how button first, then a two-line start label */
+function dockFit(){ const d = box && box.querySelector(".dock"); if (!d) return; d.classList.remove("tight", "tight2");
+  const cut = () => [...d.querySelectorAll(".btn>span:last-child")].some(s => s.offsetParent && s.scrollWidth > s.clientWidth + 1);
+  if (cut()) d.classList.add("tight"); if (cut()) d.classList.add("tight2"); }
 
 function phone(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_blossom_jey.jpg" alt="">
@@ -280,7 +286,7 @@ function phone(){ const x = t(); return `
   ${detectChip("phone")}<h2>${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.88em">${esc(x.itn)}</p>
   ${osTabs("phone")}${steps("phone")}${downloads("phone")}${addr()}</div>
  ${foot()}
- <div class="sticky">${ctaP()}</div>`; }
+ ${dock()}`; }
 function pad(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_jey_rapeseed.jpg" alt="">
   <div class="tband"><div class="top">${brand()}<div class="topr nr">${langPill()}${cta()}</div></div></div>
@@ -290,7 +296,6 @@ function pad(){ const x = t(); return `
    <div class="lcard">${step(1, "s1", "s1n")}${langList()}</div>
    ${pass(false)}
   </div>
-  <div class="ctarow" style="margin-top:-8px"><button type="button" class="btn sec" data-act="how">${esc(x.how)}</button>${cta()}</div>
   <div style="display:grid;gap:12px"><h2 style="font-size:1.25em">${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2>${menus()}</div>
   ${video()}
  </div>
@@ -298,13 +303,14 @@ function pad(){ const x = t(); return `
   <div style="display:grid;gap:14px;align-content:start">${detectChip("pad")}<h2 style="font-size:1.4em">${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.9em">${esc(x.itn)}</p>${osTabs("pad")}${steps("pad")}</div>
   <div style="display:grid;gap:12px;align-content:start"><h3 style="font-size:1em;opacity:.9">${esc(x.dlt)}</h3>${downloads("pad")}${addr()}</div>
  </div>
- <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>`; }
+ <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>
+ ${dock()}`; }
 function pc(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_aerial.jpg" alt="">
   <div class="tband"><div class="nav">${brand()}<div class="links nm">${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}</div><div class="nr">${langPill()}${cta()}</div></div></div>
   <div class="hgrid">
-   <div class="copy">${heroCopy()}<div class="lcard">${step(1, "s1", "s1n")}${langList()}</div><div class="cta">${cta()}<button type="button" class="btn ghost" data-act="how">${esc(x.how)}</button></div></div>
-   <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true, true)}</div>
+   <div class="copy">${heroCopy()}<div class="lcard">${step(1, "s1", "s1n")}${langList()}</div></div>
+   <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true)}</div>
   </div></div>
  <div class="band">
   <div style="display:grid;gap:12px;align-content:start"><div class="eyebrow">JeyCampus</div><h2>${esc(x.inside)}</h2><span class="kosub">${KO.inside}</span><p style="margin:0;color:var(--mm);font-size:.92em">${esc(x.s1n)}</p></div>
@@ -315,7 +321,8 @@ function pc(){ const x = t(); return `
   <div style="display:grid;gap:12px;align-content:start;justify-items:start"><h3 style="font-size:1em">${esc(x.qr)}</h3><div class="qrbox"><img src="img/jju/qr.png" alt="QR ${URL_APP}"></div><p style="margin:0;opacity:.85;font-size:.85em">${esc(x.qrd)}</p>${addr()}</div>
   <div style="display:grid;gap:12px;align-content:start"><h3 style="font-size:1em;opacity:.9">${esc(x.dlt)}</h3>${downloads("pc")}</div>
  </div>
- <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>`; }
+ <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>
+ ${dock()}`; }
 
 /* ---- show, redraw, close ---- */
 let box = null, curDev = null;
@@ -329,6 +336,7 @@ function render(){
   /* v1.56.0 (개선안 2-1): every picture after the first (the big photo at the top) loads only when it comes near the screen */
   let nImg = 0;
   box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
+  dockFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(dockFit);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
   mirrorDl(); eqBtns(); heroCut(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); });
 

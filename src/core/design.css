@@ -1,4 +1,4 @@
-/* core design v1.73 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.74 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1353,3 +1353,38 @@ html.hband.hbw #app#app .top::before{background-image:var(--bimg)!important}
 #intro .hero.tbhost>.tband.pin{position:fixed!important;top:0!important;left:0!important;right:var(--isb,0px)!important;width:auto!important;margin:0!important;z-index:60!important}
 #intro .hero.tbhost>.tband.pin.sc{background:color-mix(in srgb,var(--deep) 90%,transparent)!important;box-shadow:0 2px 12px rgba(0,0,0,.18)}
 #intro .hero .tbsp{flex:none}
+
+/* §72 = SpeakWorld v1.83.0 (RYU 2026-12-05, chose mockup B): the intro's how/install + start buttons in one floating glass capsule pinned to the
+   screen bottom (JS dock() in each app's intro.js); install = outline only (filled means "selected"), start = the one yellow. Room kept under the page.
+   Hero text not all one white: the one-line sub warm yellow, the lead soft white, the numbers grouped in one glass box. */
+#intro .wrapin{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+#intro .dock{position:fixed;left:0;right:var(--isb,0px);bottom:0;z-index:70;pointer-events:none;display:flex;justify-content:center;padding:0 10px calc(14px + env(safe-area-inset-bottom,0px))}
+#intro .dock .dk-in{pointer-events:auto;display:flex;align-items:center;gap:6px;max-width:100%;box-sizing:border-box;padding:6px;border-radius:999px;background:color-mix(in srgb,var(--sheet,#fff) 88%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 10px 30px rgba(0,0,0,.18),0 0 0 1px color-mix(in srgb,currentColor 10%,transparent)}
+#intro.dk .dock .dk-in{background:rgba(24,28,26,.86);box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12)}
+#intro .dock .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;height:44px;min-height:0;min-width:0;width:auto;margin:0;border-radius:999px!important;font-weight:700;font-size:15px;line-height:1.1;box-shadow:none!important;text-shadow:none}
+#intro .dock .btn>span:last-child{overflow:hidden;text-overflow:ellipsis}
+#intro .dock .dhow{background:transparent!important;color:var(--blue);border:0!important;padding:0 14px;flex:0 1 auto}
+#intro.dk .dock .dhow{color:#fff}
+#intro .dock .dhow svg{width:17px;height:17px;flex:none}
+#intro .dock .dgo{background:#F2B200!important;color:#1A1400!important;border:0!important;padding:0 20px 0 6px;flex:0 1 auto}
+#intro .dock .dgo .bp{width:32px;height:32px;border-radius:50%;background:#1A1400;color:#F2B200;display:grid;place-items:center;padding-left:2px;box-sizing:border-box;flex:none}
+#intro .dock .dgo .bp svg{width:12px;height:12px}
+#intro .dock .ko{opacity:.75;font-weight:600}
+#intro.P .dock .btn{font-size:14.5px}
+#intro.P .dock .dhow{padding:0 10px}
+#intro.P .dock .dgo{padding:0 16px 0 6px}
+#intro.D .dock .btn{height:48px;font-size:16px}
+#intro.D .dock .dgo .bp{width:36px;height:36px}
+#intro .hero .losub{color:#FFD45C!important;font-weight:700}
+#intro .hero .lead{opacity:1;color:rgba(255,255,255,.86)}
+#intro .hero .stats{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);border-radius:14px;padding:12px 16px!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-sizing:border-box;width:max-content!important;max-width:100%!important;gap:0}
+#intro .hero .stats>div{padding:0 18px!important}
+#intro .hero .stats>div:first-child{padding-left:0!important}
+#intro .hero .stats>div:last-child,#intro .hero .stats>div:has(+[hidden]){padding-right:0!important}
+#intro .hero .stats span{color:rgba(255,255,255,.68)}
+#intro .hero .stats b{color:#fff}
+/* §72 long labels (JeyCampus uz, bn …) on a phone: JS adds .tight = the how button shows its icon only; .tight2 = the start label may take two lines */
+#intro .dock.tight .dhow>span{display:none}
+#intro .dock.tight .dhow{padding:0 13px}
+#intro .dock.tight2 .dgo{height:auto;min-height:44px;padding-top:4px;padding-bottom:4px}
+#intro .dock.tight2 .dgo>span:last-child{white-space:normal;text-overflow:clip;font-size:13.5px;line-height:1.15}
