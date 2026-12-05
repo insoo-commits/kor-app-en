@@ -265,7 +265,8 @@ const YT = {en: {id: "8B8TUJqVXKk", len: "3:38", img: "img/help/intro-video.webp
             uz: {id: "5x2lFOu_iDk", len: "4:27", img: "img/help/intro-video-uz.webp", nm: "Oʻzbekcha"},
             bn: {id: "yZ4psvvcmw0", len: "4:06", img: "img/help/intro-video-bn.webp", nm: "বাংলা"}};
 const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", mn:"Танилцуулга видео үзэх", ne:"परिचय भिडियो हेर्नुहोस्", my:"မိတ်ဆက် ဗီဒီယို ကြည့်ရန်", lo:"ເບິ່ງວິດີໂອແນະນຳ", zh:"观看介绍视频", uz:"Tanishtiruv videosini koʻring", bn:"পরিচিতি ভিডিও দেখুন"};
-function video(){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${ytCard(v)}</div>`; }
+/* v1.104.0 RYU 2026-12-05 (= SpeakWorld v1.86.0): on PC the video is on the left and the campus photos stand in a column on its right */
+function video(side){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${side ? `<div class="vrow">${ytCard(v)}${side}</div>` : ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
 /* v1.77.0 RYU 2026-12-03 (= SpeakWorld v1.49.1): start buttons = the phone's pill, play dot + label */
 function cta(){ return `<button type="button" class="btn pri pill" data-act="start"><span class="bp">${ICON.play}</span><span>${esc(t().start)}</span></button>`; }
@@ -319,8 +320,8 @@ function pc(){ const x = t(); return `
    <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true)}</div>
   </div></div>
  <div class="band jb1">
-  <div class="sec ssec">${secHead(x.inside, KO.inside)}${menus()}<div class="gal"><img src="img/jb/jju_starcenter_wide.jpg" alt="스타센터"><img src="img/jb/jju_library.jpg" alt="도서관"><img src="img/jb/jju_spring.jpg" alt="봄 캠퍼스"></div></div>
-  ${video()}
+  <div class="sec ssec">${secHead(x.inside, KO.inside)}${menus()}</div>
+  ${video(`<div class="gal vgal"><img src="img/jb/jju_starcenter_wide.jpg" alt="스타센터"><img src="img/jb/jju_library.jpg" alt="도서관"><img src="img/jb/jju_spring.jpg" alt="봄 캠퍼스"></div>`)}
 
  </div>
  ${secHead(t().inst, "설치 방법", "ihd")}
