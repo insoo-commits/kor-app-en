@@ -814,3 +814,8 @@ html body #intro#intro#intro h2:not(:is(.lhd,.lcl,.langs>.sh,.passhead,.pass,.he
 html body #intro#intro#intro:not(.w) :is(h2:not(:is(.hero,.how,.board) *),.passhead .pn,.igh h3){color:var(--ttc,var(--blue))!important}
 html body #intro#intro#intro:not(.w) :is(h2:not(:is(.hero,.how,.board) *),.passhead .pn,.igh h3) :is(.kosub,small,p){color:var(--mm)!important}
 html body #intro#intro#intro:not(.w) :is(.langs>.sh h2,.lcl>.lhd h2){color:var(--ttc,var(--blue))!important}
+/* RYU 2026-12-05 ""설치됨" 폰트 확인, 하단 글씨 크기 조금 작게": ✓ 설치됨 in the body font at the small-line size; footer = card detail size, app name = item size */
+html body #intro#intro#intro .dl .go.ok{font-family:var(--ko,inherit)!important;font-size:var(--c-s)!important;font-weight:600!important;letter-spacing:0}
+html body #intro#intro#intro .foot>div,html body #intro#intro#intro .foot div div{font-size:var(--c-d)!important;line-height:1.55}
+html body #intro#intro#intro .foot b{font-size:var(--c-i)!important}
+html body #intro#intro#intro .igh p{font-size:var(--c-s)!important}   /* card small line = --c-s, like the language/settings cards */
