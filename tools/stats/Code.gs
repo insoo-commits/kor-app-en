@@ -15,6 +15,8 @@
  *   The language is the code column of "open" (app v1.31.20+). Each event goes to the language of the device's latest "open" before it
  *   (events before its first such "open": that first language). Devices that never sent a language are only in the all-languages numbers.
  *   The "Explanation language" chart and allDevices always cover every learner.
+ * 2026-12-05 (RYU "몽골어 통계가 계속 0명"): 'mn' (app v1.86.0) was missing from LANGS, so its "open" rows were ignored and ?el=mn
+ *   fell back to all languages. Rows already in the sheet count as soon as this version is deployed.
  * 2026-12-03 (RYU, same as SpeakWorld): the "Explanation language" numbers (intro list "· 6명" and the 도움말 chart) count every device that
  *   used that language at least once, by the same rule as ?el=. A device that switched languages counts in each, so the sum can exceed allDevices.
  * Sheet "제안" (v1.39, RYU 2026-11-30): the public 제안·신청하기 board on the intro page (one row per post), same as SpeakWorld.
@@ -25,7 +27,7 @@
 var EVENTS = 'events', SUMMARY = 'summary';
 var HEAD = ['received', 'device time', 'device id', 'event', 'lesson', 'value 1', 'value 2', 'device', 'OS', 'app version', 'language', 'installed'];
 var OK_EVENTS = {open: 1, lesson: 1, quiz: 1, topik: 1, play: 1, speak: 1, tr: 1};  // tr = 번역 page sentence (lesson = en>ko, value 1 = chars, value 2 = engine), v1.99.0 2026-12-05
-var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'lo'];   // explanation languages (src/app-config.js stats.langs)
+var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'mn', 'lo'];   // explanation languages (src/app-config.js stats.langs)
 var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language'];
 
 function doPost(e) {
