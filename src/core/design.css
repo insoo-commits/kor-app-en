@@ -1,4 +1,4 @@
-/* core design v1.78 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.80 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1424,3 +1424,11 @@ html body #app#app#app#app .lh #band .brow.bh .bh-pick,html body #app#app#app#ap
 #intro.P .hero .stats b{white-space:nowrap;font-size:min(23.5px,5.9vw)!important}
 #intro.P .hero .stats span{display:block;line-height:1.25;margin-top:3px;font-size:min(14.5px,3.45vw)!important}   /* narrow phones (320–360px): numbers and labels step down with the screen so four still fit */
 @media (max-width:340px){#intro.P .hero .stats{padding:12px 10px!important}#intro.P .hero .stats>div{padding:0 5px!important}#intro.P .hero .stats>div:first-child{padding-left:0!important}#intro.P .hero .stats>div:last-child,#intro.P .hero .stats>div:has(+[hidden]){padding-right:0!important}}
+
+/* §75 (RYU 2026-12-05 "TOPIK 단어 글씨 크기", "TOPIK 필수어휘", "전주생활·대한민국 useful sentences"): since §73 the meanings in help/country/TOPIK pages
+   are --ts-sm, but the Korean word / saying above them stayed --ts-sen (iPad 26.5 vs 18.5, 1.43x; the 문장 tab is 26.5 vs 22.5, 1.18x).
+   Korean in .terms (Words pills, 필수 어휘 lists) and .says (Useful sentences) = --ts-body, so Korean : meaning is ~1.2x again (phone 18.5:15.5, iPad 22.5:18.5, PC 20:16.5). */
+html body #app#app#app#app #view .info .terms .ko,html body #app#app#app#app #view .info .says .ko{font-size:calc(var(--ts-body) / var(--tzn))!important}
+/* §75b (RYU 2026-12-06 "TOPIK 워드가 아직도 큰 것들, 본문의 다른 글자들과 비교"): a word in a Words pill / word list = the body text size (--ts-sm, = the meaning beside it and the
+   Korean in the page text, tables and answer choices); bold alone marks it. Useful sentences stay --ts-body. */
+html body #app#app#app#app #view .info .terms .ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
