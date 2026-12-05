@@ -1,4 +1,4 @@
-/* core design v1.77 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.78 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1408,3 +1408,19 @@ html body #app#app#app#app #view .word .exs>.line.cl{padding-bottom:14px!importa
 @media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app#app #view .word .exs>.line.cl{padding-top:12px!important;padding-bottom:12px!important}html body #app#app#app#app #view .word .exs>.line.cl~.line.cl{padding-top:8px!important}}
 /* §74 = SpeakWorld v1.84.0 (RYU 2026-12-05 "KAO는 좌측 둥글게 처리 안됨"): the 다른 묶음 pill is fully round on the left (right side stays open on the card edge) */
 html body #app#app#app#app .lh #band .brow.bh .bh-pick,html body #app#app#app#app #band .bh-pick{border-radius:999px 0 0 999px!important}
+/* §75 = SpeakWorld v1.84.7 (RYU 2026-12-05 "상단의 글씨가 오른쪽에 넘친다, 아래쪽과 마찬가지로 여백을 맞춰"): on a phone the 4-number glass box (with 학습자)
+   was wider than the screen, and the hero copy grid's one column grew with it, so title, lead and box ran past the right edge.
+   The column now stays inside the hero padding (same side room as the cards below); on phones the box fills that width and the numbers share it */
+#intro .hero .copy{grid-template-columns:minmax(0,1fr)}
+#intro .hero .copy>*{min-width:0}
+#intro.P .hero .stats{width:100%!important}
+#intro.P .hero .stats>div{flex:1 1 auto;padding:0 10px!important}
+#intro.P .hero .stats>div:first-child{padding-left:0!important}
+#intro.P .hero .stats>div:last-child,#intro.P .hero .stats>div:has(+[hidden]){padding-right:0!important}
+#intro.P .hero .stats{padding:12px 14px!important}
+#intro.P .hero .stats>div{padding:0 7px!important}
+#intro.P .hero .stats>div:first-child{padding-left:0!important}
+#intro.P .hero .stats>div:last-child,#intro.P .hero .stats>div:has(+[hidden]){padding-right:0!important}
+#intro.P .hero .stats b{white-space:nowrap;font-size:min(23.5px,5.9vw)!important}
+#intro.P .hero .stats span{display:block;line-height:1.25;margin-top:3px;font-size:min(14.5px,3.45vw)!important}   /* narrow phones (320–360px): numbers and labels step down with the screen so four still fit */
+@media (max-width:340px){#intro.P .hero .stats{padding:12px 10px!important}#intro.P .hero .stats>div{padding:0 5px!important}#intro.P .hero .stats>div:first-child{padding-left:0!important}#intro.P .hero .stats>div:last-child,#intro.P .hero .stats>div:has(+[hidden]){padding-right:0!important}}
