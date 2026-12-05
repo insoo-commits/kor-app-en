@@ -178,7 +178,7 @@ let lmenu = false;   // the 🌐 button at the top opens a language list too (RY
 function langPill(){ const L = LANGS.find(x => x[0] === lang);
   return `<div class="lpwrap"><button type="button" class="langpill" data-act="lmenu" aria-label="Choose your language">${ICON.globe} ${esc(L[1])} <span aria-hidden="true">▾</span></button>${lmenu ? `<div class="lpmenu" role="menu">${LANGS.map(([c, n, k, ok]) => `<button type="button" role="menuitemradio" aria-checked="${c === lang}" class="${c === lang ? "on" : ""}" data-lang="${c}"${dis(ok)}><b>${c.toUpperCase()}</b><span>${esc(n)}<small>${k}${soon(ok)}</small></span></button>`).join("")}</div>` : ""}</div>`; }
 function heroCopy(){ const x = t(); return `
-  <h1>${esc(x.h1)}</h1>
+  <h1>${esc(x.h1).replace("JeyCampus", '<span class="jcy">JeyCampus</span>')}</h1>   ${"" /* v1.100.1 RYU 2026-12-05: the name in yellow (= SW/KAO sub line #FFD45C), the rest white */}
   <p class="lead">${esc(x.lead)}</p>
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
   ${boardBtn()}`; }
