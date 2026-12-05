@@ -1263,16 +1263,18 @@ JC.tour = jcTour.again;
     for (const x of ix){ const s = ko ? x.k : x.f; let m = 0; for (const g of qg) if (s.has(g)) m += w(g); if (!m) continue; const cov = m / tot; if (cov < .25) continue; r.push([cov - Math.max(0, s.size - qg.size) * .004, x]); }
     r.sort((a, b) => b[0] - a[0]);
     return r.slice(0, 5).map(([, x]) => ({t: x.t, rd: x.rd, ko: x.m, id: x.id, where: x.id + " · " + ((IDX[byCode.get(x.id)] || [])[1] || "")})); }
+  /* v1.101.1 (RYU 2026-12-05 "라오버전인데 설명이 영어"): every label in the chosen language (src/i18n/<lang>/ui.tsv, English text = key) */
+  const UX = (LX && LX.u) || {}, U = t => UX[t] || t;
   const SPK = ico("spk").outerHTML, escA = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
   XLATE.init({a: {code, name: me[1], tag: LG.toUpperCase(), tts: TTS[LG] || LG}, b: {code: "ko", name: "한국어", tag: "KO", tts: "ko-KR"},
-    find, spk: t => '<button type="button" class="spk xl-jspk" data-say="' + escA(t) + '" aria-label="Listen">' + SPK + '</button>', go: id => 'data-xgo="' + escA(id) + '"',
+    find, spk: t => '<button type="button" class="spk xl-jspk" data-say="' + escA(t) + '" aria-label="' + escA(U("Listen")) + '">' + SPK + '</button>', go: id => 'data-xgo="' + escA(id) + '"',
     api: SRV + "/api/tr", voice: SRV + "/api/tts", log: o => { try { ST.log("tr", o.from + ">" + o.to, o.n, o.via); } catch (e) {} }, open: () => open(true),
-    L: {title: "Translate", lead: "Sentences from the app first; if there is none, a machine translation.", swap: "Swap languages", clear: "Clear", mic: "Speak",
+    L: Object.fromEntries(Object.entries({title: "Translate", lead: "Sentences from the app first; if there is none, a machine translation.", swap: "Swap languages", clear: "Clear", mic: "Speak",
       ph: "Type what you want to say", wait: "Translating…", empty: "The translation shows here", mt: "machine translation", back: "Back to {a}:", listen: "Listen", copy: "Copy", copied: "Copied",
       big: "Show it big", bigS: "Big", same: "Similar sentences in the app", sameS: "with a native Korean voice", n: "{n}", none: "No similar sentence in the app.",
       nokey: "Machine translation is not ready yet. Only the app's sentences show.", off: "You are offline, so only the app's sentences show.", fail: "The translation server does not answer. Please try again in a moment.",
       show: "{b} · show this to a Korean", reply: "Get a reply", close: "Close", btn: "번역",
-      note: "Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved."}});
+      note: "Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved."}).map(([k, v]) => [k, UX[v] || v]))});
   function open(push){ try { stopPlay(); } catch (e) {} XO = true; query = ""; const q = $("q"); if (q) q.value = ""; R.classList.add("xlon"); render();
     if (push) try { history.pushState(null, "", "#tr"); } catch (e) {}
     if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }
@@ -1280,7 +1282,7 @@ JC.tour = jcTour.again;
   /* 총 번역 · 이번 달 번역 under the title (this app's stats sheet, ?tr=1, 5 min cache) */
   function trCount(v){ if (!STATS_URL) return; const CK = "jc-trc", fmt = n => Number(n || 0).toLocaleString("en-US");
     const put = d => { const p = v.querySelector(".xl-head p"); if (!p || !d || d.total == null) return; let e = v.querySelector(".xl-cnt"); if (!e){ e = document.createElement("p"); e.className = "xl-cnt"; p.after(e); }
-      e.innerHTML = "Translated so far <b>" + fmt(d.total) + "</b> · this month <b>" + fmt(d.month) + "</b> <span class=\"ko\">지금까지 " + fmt(d.total) + " · 이번 달 " + fmt(d.month) + "</span>"; };
+      e.innerHTML = U("Translated so far") + " <b>" + fmt(d.total) + "</b> · " + U("this month") + " <b>" + fmt(d.month) + "</b>"; };
     let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {} if (old) put(old);
     fetch(STATS_URL + "?tr=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (d && d.total != null){ try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} put(d); } }).catch(() => {}); }
   const _r = render; render = function(){ if (!XO) return _r(); try { bootDone(); } catch (e) {} $("band").hidden = true; $("controls").hidden = true; const v = $("view"); if (!v.querySelector(".xl")){ XLATE.mount(v); trCount(v); } };
