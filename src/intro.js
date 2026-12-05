@@ -208,6 +208,12 @@ function brand(){ return `<div class="brand"><img src="icon-192.png" alt=""><div
 /* v1.103.0 RYU 2026-12-05 (= SpeakWorld v1.85.0): the language card (iPad/PC) gets the settings card's coloured top: globe icon + title + Korean line,
    no circled number and no long note; the settings card shows a gear (JEY PASS line and bottom note gone) */
 /* v1.103.0: every page section starts with the same left "| title" (= SpeakWorld v1.85.0): menus, video, install */
+/* v1.105.0 RYU 2026-12-05 "설치 방법 글씨들이 산만하게 흩어진 느낌, 그룹핑" (= SpeakWorld v1.87.0): the install area = cards with the same pale
+   top band + icon box as the language/settings cards: home screen (device, OS tabs, steps) · open on your phone (PC: QR + address) ·
+   downloads (one card, rows split by hairlines; address last on phone/iPad). CSS end of intro.css. */
+function igrp(cls, ico, t, sub, body){ return `<section class="ig ${cls}"><div class="igh"><span class="igi">${ico}</span><div><h3>${t}</h3>${sub ? `<p>${sub}</p>` : ""}</div></div><div class="igb">${body}</div></section>`; }
+function instBox(dev){ const x = t(), pc = dev === "pc";
+  return `<div class="inst igrid">${igrp("igs", ICON.inst, esc(x.it), "홈 화면에 설치", detectChip(dev) + osTabs(dev) + steps(dev))}${pc ? igrp("igq", ICON.phone, esc(x.qr), "휴대폰으로 열기", `<div class="qrbox"><img src="img/jju/qr.png" alt="QR ${URL_APP}"></div>${addr()}`) : ""}${igrp("igd", ICON.audio, esc(x.dlt), "내려받기", downloads(dev) + (pc ? "" : addr()))}</div>`; }
 function secHead(title, ko, cls){ const h = `<div class="sh"><div><h2>${esc(title)} <span class="kosub">${ko}</span></h2></div></div>`; return cls ? `<div class="sec ${cls}">${h}</div>` : h; }
 function langHead(){ const x = t(); return `<div class="sh lhd"><span class="ph lph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><h2>${esc(x.s1)}</h2><small>${KO.s1}</small></div></div>`; }
 function step(n, k, note){ const x = t(); return `<div class="sh"><span class="n">${n}</span><div><h2>${esc(x[k])} <span class="kosub">${KO[k]}</span></h2>${note ? `<p>${esc(x[note])}</p>` : ""}</div></div>`; }
@@ -247,11 +253,11 @@ function detectChip(dev){ const x = t(); const name = {phone:{ios:"iPhone · Saf
 function downloads(dev){ const x = t(), ios = (dev === "phone" && os.phone === "ios") || (dev === "pad" && os.pad === "ipad") || (dev === "pc" && os.pc === "safari");
   const poster = {en:1, zh:1, vi:1, uz:1, bn:1, ne:1, my:1, lo:1}[lang] ? lang : "en", hasAudio = !!document.getElementById("dlAll") && !document.getElementById("dlbox").hidden;
   return `<div class="dls">
-   <div class="dl"><span class="ic"><img src="icon-192.png" alt=""></span><span class="tx"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span>${standalone ? '<span class="go y">✓</span>' : `<button type="button" class="go y" data-act="${ios ? "how" : "install"}">${esc(x.inst)}</button>`}</div>
+   <div class="dl"><span class="ic"><img src="icon-192.png" alt=""></span><span class="tx"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span>${standalone ? `<span class="go ok" aria-label="Installed">✓</span>` : `<button type="button" class="go y" data-act="${ios ? "how" : "install"}">${esc(x.inst)}</button>`}</div>
    ${hasAudio ? `<div class="dl"><span class="ic">${ICON.audio}</span><span class="tx"><b>${esc(x.dlv)}</b><small>${esc(x.dlvd.replace("{L}", x.vname))}</small><small class="dlmsg" data-dlmsg></small></span><button type="button" class="go" data-act="audio">${esc(x.save)}</button></div>` : ""}
    <div class="dl"><span class="ic">${ICON.img}</span><span class="tx"><b>${esc(x.dlp)}</b><small>${esc(x.dlpd)}</small></span><a class="go" href="img/help/poster-${poster}.webp" download="JeyCampus-poster-${poster}.webp">${esc(x.dl)}</a></div>
   </div>`; }
-function addr(){ return `<div class="addr">${URL_APP}<button type="button" data-act="copy">${esc(t().copy)}</button></div>`; }
+function addr(){ return `<div class="addr"><span class="au">${URL_APP}</span><button type="button" data-act="copy">${esc(t().copy)}</button></div>`; }
 function foot(){ return `<div class="foot"><img src="img/jju/${isDark() ? "logo_ko_d" : "logo_ko_t"}.png" alt="전주대학교 Jeonju University"><div>${esc(t().foot)}</div><div>${URL_APP} · ${esc(JC.ver)}</div></div>`; }
 /* v1.27 (RYU 2026-11-27): the JeyCampus intro video on YouTube. A picture with a play button until it is tapped, so YouTube
    loads only then; the same card sits at the top of 도움말 > 이 앱은 (data/HP.json and each language folder HP.json, class ytv). */
@@ -264,7 +270,7 @@ const YT = {en: {id: "8B8TUJqVXKk", len: "3:38", img: "img/help/intro-video.webp
             zh: {id: "kG_h5mNh7sY", len: "4:07", img: "img/help/intro-video-zh.webp", nm: "中文"},
             uz: {id: "5x2lFOu_iDk", len: "4:27", img: "img/help/intro-video-uz.webp", nm: "Oʻzbekcha"},
             bn: {id: "yZ4psvvcmw0", len: "4:06", img: "img/help/intro-video-bn.webp", nm: "বাংলা"}};
-const VID = {en:"Watch the intro video", vi:"Xem video giới thiệu", mn:"Танилцуулга видео үзэх", ne:"परिचय भिडियो हेर्नुहोस्", my:"မိတ်ဆက် ဗီဒီယို ကြည့်ရန်", lo:"ເບິ່ງວິດີໂອແນະນຳ", zh:"观看介绍视频", uz:"Tanishtiruv videosini koʻring", bn:"পরিচিতি ভিডিও দেখুন"};
+const VID = {en:"Intro video", vi:"Video giới thiệu", mn:"Танилцуулга видео", ne:"परिचय भिडियो", my:"မိတ်ဆက် ဗီဒီယို", lo:"ວິດີໂອແນະນຳ", zh:"介绍视频", uz:"Tanishtiruv videosi", bn:"পরিচিতি ভিডিও"};   /* RYU 2026-12-05: short, fits one line on the phone */
 /* v1.104.0 RYU 2026-12-05 (= SpeakWorld v1.86.0): on PC the video is on the left and the campus photos stand in a column on its right */
 function video(side){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${side ? `<div class="vrow">${ytCard(v)}${side}</div>` : ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
@@ -288,9 +294,7 @@ function phone(){ const x = t(); return `
  <div class="sec"><div class="sh"><div><h2>${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2></div></div>${menus()}</div>
  ${video()}${"" /* v1.39.3 (RYU 2026-11-30): the video sits after the menus, as on PC and iPad */}
  ${secHead(t().inst, "설치 방법", "ihd")}
- <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
-  ${detectChip("phone")}<h2>${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.88em">${esc(x.itn)}</p>
-  ${osTabs("phone")}${steps("phone")}${downloads("phone")}${addr()}</div>
+ ${instBox("phone")}
  ${foot()}
  ${dock()}`; }
 function pad(){ const x = t(); return `
@@ -306,10 +310,7 @@ function pad(){ const x = t(); return `
   ${video()}
  </div>
  ${secHead(t().inst, "설치 방법", "ihd")}
- <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
-  <div style="display:grid;gap:14px;align-content:start">${detectChip("pad")}<h2 style="font-size:1.4em">${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.9em">${esc(x.itn)}</p>${osTabs("pad")}${steps("pad")}</div>
-  <div style="display:grid;gap:12px;align-content:start"><h3 style="font-size:1em;opacity:.9">${esc(x.dlt)}</h3>${downloads("pad")}${addr()}</div>
- </div>
+ ${instBox("pad")}
  <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>
  ${dock()}`; }
 function pc(){ const x = t(); return `
@@ -325,11 +326,7 @@ function pc(){ const x = t(); return `
 
  </div>
  ${secHead(t().inst, "설치 방법", "ihd")}
- <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
-  <div style="display:grid;gap:14px;align-content:start">${detectChip("pc")}<h2 style="font-size:1.5em">${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.92em">${esc(x.itn)}</p>${osTabs("pc")}${steps("pc")}</div>
-  <div style="display:grid;gap:12px;align-content:start;justify-items:start"><h3 style="font-size:1em">${esc(x.qr)}</h3><div class="qrbox"><img src="img/jju/qr.png" alt="QR ${URL_APP}"></div><p style="margin:0;opacity:.85;font-size:.85em">${esc(x.qrd)}</p>${addr()}</div>
-  <div style="display:grid;gap:12px;align-content:start"><h3 style="font-size:1em;opacity:.9">${esc(x.dlt)}</h3>${downloads("pc")}</div>
- </div>
+ ${instBox("pc")}
  <div class="frow">${foot()}<img src="img/jey/friends.webp" alt="" class="frpic"></div>
  ${dock()}`; }
 
