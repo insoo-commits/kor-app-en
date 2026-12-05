@@ -2921,6 +2921,11 @@ html body #intro#intro#intro .pass .seg,html body #intro#intro#intro .pass .seg 
 html body #intro#intro .igb .detect i{color:var(--blue)!important;background:var(--tint)}
 html body #intro#intro .igb :is(.dl .go,.addr button){font-size:var(--c-s)!important;line-height:1.2}
 html body #intro#intro .igb .dl .go.ok{font-size:calc(var(--c-s) * 1.2)!important}
+/* RYU 2026-12-05 "pc에서는 줄바꿈 하지 말고, 폰에서 줄 넘치면 나라 빼도 됨": hero number labels stay on one line (statFit hides the language count on a phone when the row overflows) */
+#intro .hero .stats span{white-space:nowrap;display:block}
+#intro .hero .stats div{flex:0 1 auto;min-width:0}
+#intro.T .hero .stats,#intro.D .hero .stats,#intro.D .hgrid>.copy>.stats{max-width:none!important;width:auto}
+#intro .hero .stats div[hidden]{display:none!important}
 
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */

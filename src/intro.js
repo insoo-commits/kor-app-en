@@ -180,7 +180,7 @@ function langPill(){ const L = LANGS.find(x => x[0] === lang);
 function heroCopy(){ const x = t(); return `
   <h1>${esc(x.h1).replace("JeyCampus", '<span class="jcy">JeyCampus</span>')}</h1>   ${"" /* v1.100.1 RYU 2026-12-05: the name in yellow (= SW/KAO sub line #FFD45C), the rest white */}
   <p class="lead">${esc(x.lead)}</p>
-  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
+  <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div class="snl"><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
   ${boardBtn()}`; }
 /* 제안·신청하기 (v1.39, RYU 2026-11-30, from SpeakWorld v1.4.0): a public board (src/board.js → /board.js, loaded on the first tap;
    posts in the JeyCampus stats sheet, tab 제안) */
@@ -332,6 +332,10 @@ function pc(){ const x = t(); return `
 
 /* ---- show, redraw, close ---- */
 let box = null, curDev = null;
+/* RYU 2026-12-05: hero numbers never wrap their labels (Vietnamese "Ngôn ngữ / Người học" broke into two lines); on a phone, when the row
+   still does not fit, the language count goes */
+function statFit(){ const st = box && box.querySelector(".hero .stats"); if (!st) return; const n = st.querySelector(".snl"); if (!n) return;
+  n.hidden = false; if (curDev !== "phone") return; const need = [...st.children].filter(d => !d.hidden).reduce((a, d) => a + Math.max(d.scrollWidth, d.clientWidth), 0); if (need > st.clientWidth + 1) n.hidden = true; }
 function render(){
   if (!box) return;
   const d = devOf(), y = box.scrollTop;
@@ -344,7 +348,7 @@ function render(){
   box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
   dockFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(dockFit);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
-  mirrorDl(); eqBtns(); heroCut(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); });
+  mirrorDl(); eqBtns(); heroCut(); statFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); statFit(); });
 
   /* v1.30.4 (RYU 2026-11-27): on a phone the chip rows scroll sideways; keep the chosen language in view after the redraw (only the row moves, not the page) */
   box.querySelectorAll(".lchips,.lgrid").forEach(r => { const c = r.querySelector(".lchip.on"); if (c && r.scrollWidth > r.clientWidth){ const a = c.getBoundingClientRect(), b = r.getBoundingClientRect(); r.scrollLeft += a.left - b.left - (r.clientWidth - a.width) / 2; } });
