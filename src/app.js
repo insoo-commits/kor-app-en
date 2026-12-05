@@ -1092,13 +1092,13 @@ function langSheet(first){
           h("b", {class: "notr"}, c.toUpperCase()), h("span", {class: "lsn notr"}, name, " ", h("span", {class: "ko"}, ko)),
           on ? h("span", {class: "lsok", "aria-hidden": "true"}, "✓") : null, ok ? null : h("span", {class: "lssoon ko"}, "준비 중")); }),
       LX && LX.note ? h("p", {class: "lsfoot"}, LX.note) : null,
-      h("p", {class: "lsfoot"}, "You can change it any time with 🌐 at the top. ", h("span", {class: "ko"}, "언제든 위의 🌐 로 바꿀 수 있어요."))));
+      h("p", {class: "lsfoot"}, "You can change it any time on the first screen (🌐). ", h("span", {class: "ko"}, "언제든 첫 화면의 🌐 로 바꿀 수 있어요."))));
   document.body.appendChild(box); document.documentElement.classList.add("lsopen"); document.addEventListener("keydown", esc);   /* v1.30.2: page behind does not scroll; the card scrolls */
   const b = box.querySelector(".lsopt.on") || box.querySelector(".lsopt"); if (b && !first) b.focus();
 }
 if (Object.keys(LANGS).length){
   const sb = document.querySelector("label.search");
-  if (sb) sb.appendChild(h("button", {type: "button", class: "langbtn", "aria-label": "Language", title: "Language 언어", onclick: ev => { ev.preventDefault(); langSheet(); }}, h("span", {"aria-hidden": "true"}, "🌐"), " " + LG.toUpperCase()));
+  /* v1.99.0 (RYU 2026-12-05): the 🌐 at the right of the search box is now the 번역 button (core xlate, end of this file); the language is chosen on the first screen */
   /* v1.31.21 (RYU): footer 🌐 button removed (the 🌐 by the search box does the same) */
   if (!S.lang && location.hash.length > 1) setTimeout(() => langSheet(true), 400);   // v1.25: with no lesson link the intro (src/intro.js) asks for the language
 }
@@ -1240,6 +1240,59 @@ const jcTour = (() => {
     const c = (S.lastA && S.lastA.K2) || (IDX.find(r => r[3] !== "info") || [])[0]; if (c) go(c); scrollTo(0, 0); watch(); }};
 })();
 JC.tour = jcTour.again;
+/* v1.99.0 (RYU 2026-12-05 "지구본 자리에 번역 기능, 현지어 → 한국어가 우선"): 번역 page = core xlate (src/xlate.js, from SpeakWorld v1.82).
+   The learner's language first, Korean second; app sentences first (Korean voice, link to the lesson), then machine translation and voice
+   from SpeakWorld's server (https://speakworld.pages.dev/api/tr, /api/tts; one shared Google Apps Script). Opened by the 번역 button in the
+   search box; address #tr. Counted in JeyCampus's own stats sheet (event tr, tools/stats/Code.gs ?tr=1). */
+(function(){
+  if (!window.XLATE) return; let XO = false; const R = document.documentElement, SRV = "https://speakworld.pages.dev";
+  const TTS = {en: "en-US", zh: "zh-CN", vi: "vi-VN", my: "my-MM", uz: "uz-UZ", bn: "bn-BD", ne: "ne-NP", mn: "mn-MN", lo: "lo-LA"};
+  const me = LANG_LIST.find(x => x[0] === LG) || LANG_LIST[0], code = LG === "zh" ? "zh-CN" : LG;
+  const NS = /[\s.,!?¿¡。、，！？…"'“”‘’·:;()\[\]\-—–~]+/g;
+  const grams = t => { t = String(t || "").toLowerCase().replace(NS, ""); const a = new Set(); if (t.length === 1) a.add(t); for (let i = 0; i < t.length - 1; i++) a.add(t.slice(i, i + 2)); return a; };
+  let IX = null, DF = null, NC = -1;
+  function index(){ const n = [...cache.values()].reduce((t, l) => t + l.length, 0); if (IX && n === NC) return IX; NC = n; IX = []; DF = {k: new Map(), t: new Map()}; const seen = new Set();
+    for (const list of cache.values()) for (const b of list){ if (b.info) continue;
+      for (const it of items(b).concat((b.dl || []).map(d => ({ko: d[1], pr: "", lo: d[2]})))){ if (!it.ko || !it.lo || seen.has(it.ko)) continue; seen.add(it.ko);
+        const x = {id: b.code, t: it.ko, rd: it.pr || "", m: String(it.lo), k: grams(it.ko), f: grams(it.lo)}; IX.push(x);
+        for (const g of x.k) DF.k.set(g, (DF.k.get(g) || 0) + 1); for (const g of x.f) DF.t.set(g, (DF.t.get(g) || 0) + 1); } }
+    return IX; }
+  /* rare letter pairs count more (idf); a sentence must share at least 25% of the typed text's weight */
+  function find(q, c){ const ko = c === "ko", ix = index(), df = ko ? DF.k : DF.t, N = ix.length, qg = grams(q); if (!qg.size || !N) return [];
+    const w = g => Math.log(1 + N / (1 + (df.get(g) || 0))); let tot = 0; for (const g of qg) tot += w(g); const r = [];
+    for (const x of ix){ const s = ko ? x.k : x.f; let m = 0; for (const g of qg) if (s.has(g)) m += w(g); if (!m) continue; const cov = m / tot; if (cov < .25) continue; r.push([cov - Math.max(0, s.size - qg.size) * .004, x]); }
+    r.sort((a, b) => b[0] - a[0]);
+    return r.slice(0, 5).map(([, x]) => ({t: x.t, rd: x.rd, ko: x.m, id: x.id, where: x.id + " · " + ((IDX[byCode.get(x.id)] || [])[1] || "")})); }
+  const SPK = ico("spk").outerHTML, escA = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  XLATE.init({a: {code, name: me[1], tag: LG.toUpperCase(), tts: TTS[LG] || LG}, b: {code: "ko", name: "한국어", tag: "KO", tts: "ko-KR"},
+    find, spk: t => '<button type="button" class="spk xl-jspk" data-say="' + escA(t) + '" aria-label="Listen">' + SPK + '</button>', go: id => 'data-xgo="' + escA(id) + '"',
+    api: SRV + "/api/tr", voice: SRV + "/api/tts", log: o => { try { ST.log("tr", o.from + ">" + o.to, o.n, o.via); } catch (e) {} }, open: () => open(true),
+    L: {title: "Translate", lead: "Sentences from the app first; if there is none, a machine translation.", swap: "Swap languages", clear: "Clear", mic: "Speak",
+      ph: "Type what you want to say", wait: "Translating…", empty: "The translation shows here", mt: "machine translation", back: "Back to {a}:", listen: "Listen", copy: "Copy", copied: "Copied",
+      big: "Show it big", bigS: "Big", same: "Similar sentences in the app", sameS: "with a native Korean voice", n: "{n}", none: "No similar sentence in the app.",
+      nokey: "Machine translation is not ready yet. Only the app's sentences show.", off: "You are offline, so only the app's sentences show.", fail: "The translation server does not answer. Please try again in a moment.",
+      show: "{b} · show this to a Korean", reply: "Get a reply", close: "Close", btn: "번역",
+      note: "Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved."}});
+  function open(push){ try { stopPlay(); } catch (e) {} XO = true; query = ""; const q = $("q"); if (q) q.value = ""; R.classList.add("xlon"); render();
+    if (push) try { history.pushState(null, "", "#tr"); } catch (e) {}
+    if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }
+  function close(){ if (!XO) return; XO = false; R.classList.remove("xlon"); }
+  /* 총 번역 · 이번 달 번역 under the title (this app's stats sheet, ?tr=1, 5 min cache) */
+  function trCount(v){ if (!STATS_URL) return; const CK = "jc-trc", fmt = n => Number(n || 0).toLocaleString("en-US");
+    const put = d => { const p = v.querySelector(".xl-head p"); if (!p || !d || d.total == null) return; let e = v.querySelector(".xl-cnt"); if (!e){ e = document.createElement("p"); e.className = "xl-cnt"; p.after(e); }
+      e.innerHTML = "Translated so far <b>" + fmt(d.total) + "</b> · this month <b>" + fmt(d.month) + "</b> <span class=\"ko\">지금까지 " + fmt(d.total) + " · 이번 달 " + fmt(d.month) + "</span>"; };
+    let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {} if (old) put(old);
+    fetch(STATS_URL + "?tr=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (d && d.total != null){ try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} put(d); } }).catch(() => {}); }
+  const _r = render; render = function(){ if (!XO) return _r(); try { bootDone(); } catch (e) {} $("band").hidden = true; $("controls").hidden = true; const v = $("view"); if (!v.querySelector(".xl")){ XLATE.mount(v); trCount(v); } };
+  document.addEventListener("click", e => { const t = e.target.closest && e.target.closest(".xl-jspk,[data-xgo]"); if (!t) return;
+    if (t.classList.contains("xl-jspk")){ e.preventDefault(); playSingle(t); return; }
+    const c = t.getAttribute("data-xgo"); const big = document.querySelector(".xl-big"); if (big) big.remove(); close(); go(c); });
+  document.addEventListener("input", e => { if (XO && e.target && e.target.id === "q"){ close(); history.replaceState(null, "", "#" + S.code); } }, true);
+  document.addEventListener("keydown", e => { if (XO && e.key === "Escape"){ const b = document.querySelector(".xl-big"); if (b) b.remove(); } }, true);
+  addEventListener("hashchange", () => { const tr = location.hash === "#tr"; if (tr && !XO) open(false); else if (!tr && XO){ close(); render(); } });
+  XLATE.button(document.querySelector("label.search"));
+  if (location.hash === "#tr") open(false);
+})();
 })();
 /* phone swipe left / right = next / previous bundle, like the 다음 묶음 / 이전 묶음 buttons (lao-app v3.23, RYU 2026-11-23, v2.49).
    Ignored: screen edges (browser back gesture), menus, pickers, tables that scroll sideways (v2.50: plain tables on 대한민국 pages swipe), the player bar, anything that scrolls sideways,
@@ -1326,4 +1379,5 @@ JC.tour = jcTour.again;
     const bot = e => { const r = document.createRange(); r.selectNodeContents(e); const x = r.getClientRects(); return x.length ? x[x.length - 1].bottom : 0; };
     const k = s.getBoundingClientRect().height / (s.offsetHeight || 1) || 1, d = (bot(b) - bot(s)) / k;
     if (Math.abs(d) >= .5) s.style.setProperty("--hd-dy", d.toFixed(1) + "px"); };
-  let t; fix(); if (document.fonts) document.fonts.ready.then(fix); addEventListener("resize", () => { clearTimeout(t); t = setTimeout(fix, 150); }); })();
+  let t; fix(); if (document.fonts) document.fonts.ready.then(fix); addEventListener("resize", () => { clearTimeout(t); t = setTimeout(fix, 150); }); 
+})();

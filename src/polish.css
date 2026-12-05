@@ -185,3 +185,7 @@ html body #app#app#app#app #view .line .lm>.k,html body #app#app#app#app #view .
   html body #app#app#app#app #controls>.seg .sl{display:none!important}
   html body #app#app#app#app #controls>.seg>button{flex:1 1 auto!important;padding:0 6px!important;min-width:0}
 }
+/* v1.99.0 (RYU 2026-12-05): 번역 page (core xlate, src/xlate.js): no lesson head, play bar or player while it shows */
+html.xlon #lhead,html.xlon #dock,html.xlon #player{display:none!important}
+html.xlon #view{padding-top:8px}
+#view .xl .xl-cnt{margin-top:4px}

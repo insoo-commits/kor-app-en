@@ -24,7 +24,7 @@
  */
 var EVENTS = 'events', SUMMARY = 'summary';
 var HEAD = ['received', 'device time', 'device id', 'event', 'lesson', 'value 1', 'value 2', 'device', 'OS', 'app version', 'language', 'installed'];
-var OK_EVENTS = {open: 1, lesson: 1, quiz: 1, topik: 1, play: 1, speak: 1};
+var OK_EVENTS = {open: 1, lesson: 1, quiz: 1, topik: 1, play: 1, speak: 1, tr: 1};  // tr = 번역 page sentence (lesson = en>ko, value 1 = chars, value 2 = engine), v1.99.0 2026-12-05
 var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'lo'];   // explanation languages (src/app-config.js stats.langs)
 var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language'];
 
@@ -63,12 +63,29 @@ function doPost(e) {
 /** GET ?stats=1: totals only (no device ids, no single scores) for the app's public 학습 통계 page. Cached 10 minutes. */
 function doGet(e) {
   if (e && e.parameter && e.parameter.board) return json_(boardList_());
+  if (e && e.parameter && e.parameter.tr) {  // 번역 page counter (v1.99.0, 2026-12-05): cached 5 minutes
+    var c0 = CacheService.getScriptCache(), h0 = c0.get('trc'), j0 = h0 || JSON.stringify(trCount_());
+    if (!h0) c0.put('trc', j0, 300);
+    return ContentService.createTextOutput(j0).setMimeType(ContentService.MimeType.JSON);
+  }
   if (!e || !e.parameter || !e.parameter.stats) return ContentService.createTextOutput('JeyCampus stats endpoint is working.');
   var el = LANGS.indexOf(e.parameter.el) >= 0 ? e.parameter.el : '';
   var cache = CacheService.getScriptCache(), key = 'stats' + (el ? ':' + el : ''), hit = cache.get(key);
   var json = hit || JSON.stringify(stats_(el));
   if (!hit) cache.put(key, json, 600);
   return ContentService.createTextOutput(json).setMimeType(ContentService.MimeType.JSON);
+}
+
+/** translated sentences (event tr): total and this month (Korea time) */
+function trCount_() {
+  var sh = sheet_(EVENTS), n = sh.getLastRow(), mon = Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM'), t = 0, m = 0;
+  if (n < 2) return {total: 0, month: 0, mon: mon};
+  sh.getRange(2, 1, n - 1, 4).getValues().forEach(function (r) {
+    if (r[3] !== 'tr') return; t++;
+    var w = r[0] instanceof Date ? r[0] : new Date(r[0]);
+    if (!isNaN(w) && Utilities.formatDate(w, 'Asia/Seoul', 'yyyy-MM') === mon) m++;
+  });
+  return {total: t, month: m, mon: mon};
 }
 
 function stats_(only) {

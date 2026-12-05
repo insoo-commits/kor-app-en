@@ -1,0 +1,75 @@
+/* core xlate v1.0 CSS (RYU 2026-12-05): 번역 page + its buttons. Shared tokens only; sizes from the 8-step type scale (--ts-*), divided by --tzn where the page is zoomed (SpeakWorld PC 1.3).
+   Filled = selected only: no filled buttons here; hover = tint + accent edge (mouse only). */
+.xl{--z:var(--tzn,1);padding:6px 4px 10px;color:var(--ink)}
+.xl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 2px 14px}
+.xl-head h2{margin:0;font-size:calc(var(--ts-ttl,21px) / var(--z) * 1.15);font-weight:800;display:flex;align-items:center;gap:10px;color:var(--ink)}
+.xl-head h2 svg{width:1.05em;height:1.05em;color:var(--accent)}
+.xl-head p{margin:4px 0 0;color:var(--muted);font-size:calc(var(--ts-sm,15px) / var(--z))}
+.xl-pair{display:flex;align-items:center;gap:8px}
+.xl-lang{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);font-weight:700;font-size:calc(var(--ts-ui,16px) / var(--z));white-space:nowrap;color:var(--ink)}
+.xl-lang em{font-style:normal;font-size:.78em;font-weight:800;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:6px;padding:1px 6px}
+.xl-swap{width:38px;height:38px;flex:none;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--sheet);color:var(--accent);display:grid;place-items:center;cursor:pointer;padding:0}
+.xl-swap svg{width:19px;height:19px}
+.xl-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.xl-card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;min-height:230px;overflow:hidden}
+.xl-card.out{background:color-mix(in srgb,var(--accent) 5%,var(--sheet));border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.xl-lab{display:flex;align-items:center;justify-content:space-between;min-height:36px;padding:11px 16px 0;color:var(--muted);font-size:calc(var(--ts-cap,13px) / var(--z));font-weight:700;letter-spacing:.02em}
+.xl-in{flex:1;border:0;outline:0;resize:none;background:transparent;color:var(--ink);font:inherit;font-size:calc(var(--ts-sen,24px) / var(--z));line-height:1.45;padding:8px 16px;min-height:110px;width:100%;box-sizing:border-box}
+.xl-in::placeholder{color:var(--muted);opacity:.7}
+.xl-o{flex:1;padding:8px 16px 4px}
+.xl-o .t{font-size:calc(var(--ts-sen,24px) / var(--z) * 1.12);font-weight:700;line-height:1.4;color:var(--ink);overflow-wrap:anywhere}
+.xl-o .r{margin-top:6px;color:var(--accent);font-weight:700;font-size:calc(var(--ts-body,18px) / var(--z))}
+.xl-o .bk{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted);font-size:calc(var(--ts-sm,15px) / var(--z))}
+.xl-o .bk b{color:var(--ink);font-weight:600}
+.xl-ph{color:var(--muted);font-size:calc(var(--ts-body,18px) / var(--z));padding-top:4px}
+.xl-foot{display:flex;align-items:center;gap:8px;padding:10px 12px 12px;flex-wrap:wrap;min-height:58px;box-sizing:border-box}
+.xl-foot .cnt{margin-right:auto;color:var(--muted);font-size:calc(var(--ts-cap,13px) / var(--z))}
+.xl-b{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 13px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--sheet);color:var(--accent);font:inherit;font-weight:700;font-size:calc(var(--ts-ui,16px) / var(--z));cursor:pointer;white-space:nowrap;box-sizing:border-box}
+.xl-b.ic{width:36px;padding:0;justify-content:center}
+.xl-b svg{width:17px;height:17px;flex:none}
+.xl-b.gh{border-color:var(--line);color:var(--muted)}
+.xl-b.xl-mic.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.xl-b .sm{display:none}
+/* the app's own speaker button (native clip) + a word beside it, shaped like .xl-b */
+.xl-appsay{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 13px 0 3px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--sheet);color:var(--accent);font-weight:700;font-size:calc(var(--ts-ui,16px) / var(--z));box-sizing:border-box}
+.xl-appsay>button{width:28px!important;height:28px!important;min-width:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:transparent!important;color:var(--accent)!important}
+.xl-from{margin-top:18px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.xl-from .fh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:13px 16px 11px}
+.xl-from .fh b{font-size:calc(var(--ts-ttl,21px) / var(--z));font-weight:800;color:var(--ink)}
+.xl-from .fh span{color:var(--muted);font-size:calc(var(--ts-sm,15px) / var(--z))}
+.xl-row{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:start;padding:12px 16px;border-top:1px solid var(--line)}
+.xl-row>button:first-child{margin:2px 0 0!important}
+.xl-row .t1{font-size:calc(var(--ts-sen,24px) / var(--z) * .9);font-weight:600;line-height:1.35;color:var(--ink);overflow-wrap:anywhere}
+.xl-row .rd{color:var(--accent);font-weight:700;font-size:calc(var(--ts-body,18px) / var(--z));margin-top:3px}
+.xl-row .ko{color:var(--muted);font-size:calc(var(--ts-body,18px) / var(--z));margin-top:2px}
+.xl-go{align-self:center;color:var(--muted);font:inherit;font-size:calc(var(--ts-cap,13px) / var(--z));white-space:nowrap;display:inline-flex;align-items:center;gap:4px;background:none;border:1px solid transparent;border-radius:999px;padding:5px 10px;cursor:pointer}
+.xl-go i{font-style:normal;font-weight:700;color:var(--accent)}
+.xl-note{display:flex;gap:8px;align-items:flex-start;margin:14px 4px 0;color:var(--muted);font-size:calc(var(--ts-sm,15px) / var(--z));line-height:1.55}
+.xl-note svg{width:17px;height:17px;flex:none;margin-top:2px;color:var(--accent)}
+@media (max-width:760px){
+  .xl-grid{grid-template-columns:1fr;gap:10px}.xl-head{flex-direction:column;align-items:stretch}
+  .xl-pair{justify-content:space-between;gap:6px}.xl-lang{flex:1;justify-content:center;padding:6px 8px;gap:5px;min-width:0}
+  .xl-card{min-height:0}.xl .xl-in{height:76px;min-height:0;flex:none}.xl-o{padding-bottom:8px}
+  .xl-row{grid-template-columns:auto 1fr}.xl-go{grid-column:2;justify-self:start;padding-left:0}
+  .xl-b .lg{display:none}.xl-b .sm{display:inline}}
+/* 번역 button at the right end of the search box */
+.search.xl-has{position:relative}
+.search.xl-has input{padding-right:96px!important}
+.xl-hbtn{position:absolute!important;right:5px;top:50%;transform:translateY(-50%)!important;z-index:2;display:inline-flex!important;align-items:center;gap:5px;height:calc(100% - 10px);min-height:28px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 7%,var(--sheet));color:var(--accent);font:inherit;font-weight:700;font-size:calc(var(--ts-sm,15px) / var(--tzn,1));white-space:nowrap;cursor:pointer;margin:0!important}
+.xl-hbtn svg{position:static!important;transform:none!important;width:16px!important;height:16px!important;margin:0!important;color:currentColor!important;left:auto!important;top:auto!important}
+.xl-hbtn::before{content:"";position:absolute;left:-9px;top:20%;height:60%;width:1px;background:var(--line)}
+@media (max-width:760px){.search.xl-has input{padding-right:52px!important}.xl-hbtn{padding:0 9px}.xl-hbtn span{display:none}}
+.xl-sbtn{display:inline-grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer;padding:4px}
+.xl-sbtn svg{width:20px;height:20px}
+/* 크게 보여 주기: whole screen for the person you talk to */
+.xl-big{--z:1;position:fixed;inset:0;z-index:9999;background:var(--sheet,#fff);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:70px 24px 100px;gap:14px;overflow:auto}
+.xl-big .t{font-size:clamp(30px,7vw,64px);font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.xl-big .r{font-size:clamp(18px,3.4vw,28px);color:var(--accent);font-weight:700}
+.xl-big .ko{font-size:clamp(16px,2.6vw,22px);color:var(--muted)}
+.xl-big .top{position:absolute;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-weight:700;font-size:15px}
+.xl-big .bot{position:absolute;bottom:26px;left:20px;right:20px;display:flex;gap:10px;justify-content:center}
+.xl-big .xl-b,.xl-big .xl-appsay{height:46px;padding:0 18px;font-size:16px}.xl-big .xl-b.ic{width:42px;height:42px;padding:0}
+@media (hover:hover) and (pointer:fine){
+  .xl-b:hover,.xl-swap:hover,.xl-hbtn:hover,.xl-go:hover,.xl-appsay:hover{background:color-mix(in srgb,var(--accent) 13%,var(--sheet));border-color:color-mix(in srgb,var(--accent) 70%,transparent);color:var(--accent)}
+  .xl-row:hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet));box-shadow:inset 3px 0 0 var(--accent)}
+  .xl-sbtn:hover{color:var(--accent)}}
