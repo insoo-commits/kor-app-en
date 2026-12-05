@@ -661,3 +661,76 @@ html body #intro#intro.P .pass .row>.seg:not(.txt){min-width:0;gap:0!important}h
 /* v1.95.1 (RYU 2026-12-04): iPad tip under the install steps (intro.js IPTIP) */
 #intro .iptip{margin:8px 0 0;font-size:.86em;line-height:1.5;opacity:.8}
 #intro .hero h1 .jcy{color:#FFD45C}   /* v1.100.1 RYU 2026-12-05 */
+
+/* v1.103.0 RYU 2026-12-05 (= SpeakWorld v1.85.0) 학습 설정 단순화:
+   1) the options on the right (1×…∞, Auto/Light/Dark, A−…A++, ×1.0, 65%) one step below the labels and not bold (the chosen one 600),
+      so the labels on the left read as the heading; scale numbers plain;
+   2) phone + iPad: the Speed/Volume slider takes the full card width under its label (0.7 and 1.0 ran together);
+   3) language card (iPad/PC) = the settings card's coloured top with a globe; settings card = gear, no JEY PASS line, no bottom note. */
+html body #intro#intro .pass .seg button{font-size:var(--im-sm)!important;font-weight:500!important}
+html body #intro#intro .pass .seg button:is(.on,[aria-pressed="true"]){font-weight:600!important}
+html body #intro#intro .pass output{font-size:var(--im-lab)!important}
+html body #intro#intro .pass .ticks span{font-weight:400!important}
+#intro:is(.P,.T) .pass .rate{display:grid;grid-template-columns:1fr auto;grid-template-areas:"lab out" "trk trk";column-gap:10px;row-gap:6px;align-items:end}
+#intro:is(.P,.T) .pass .rate .lab{grid-area:lab;flex:none;width:auto}
+#intro:is(.P,.T) .pass .rate .lab small{display:inline;margin-left:.45em}
+#intro:is(.P,.T) .pass .rate output{grid-area:out;min-width:0;padding-top:0;width:auto}
+#intro:is(.P,.T) .pass .rate .rtrack{grid-area:trk}
+#intro .passhead .ph.pgear,#intro .lcl>.lhd .lph{place-items:center;color:#0072B1}
+#intro .passhead .ph.pgear svg,#intro .lcl>.lhd .lph svg{width:26px;height:26px}
+#intro .passhead .pn small{display:block;font-family:var(--ko);font-weight:500;opacity:.85}
+#intro .lcl>.lhd{display:flex;align-items:center;gap:12px;margin:-18px -18px 0;padding:14px 18px;background:linear-gradient(120deg,#005595,#0072B1 60%,#2D8FCB);color:#fff;border-radius:21px 21px 0 0}
+#intro.D .lcl>.lhd{margin:-16px -16px 0;padding:14px 16px;border-radius:19px 19px 0 0}
+#intro .lcl>.lhd .lph{width:46px;height:56px;border-radius:10px;background:rgba(255,255,255,.95);display:grid;flex:none}
+html body #intro#intro .lcard.lcl>.lhd.sh h2{margin:0;color:#fff;font-size:var(--im-pn)!important;font-weight:600;line-height:1.3!important}
+html body #intro#intro .lcard.lcl>.lhd.sh h2::before{display:none}
+html body #intro#intro .lcard.lcl>.lhd small{display:block;font-family:var(--ko);font-weight:500;opacity:.85;font-size:var(--im-cap)!important}
+/* iPad: both cards share the top and bottom line */
+#intro.T .duo{align-items:stretch}#intro.T .duo>.lcl{display:flex;flex-direction:column;gap:14px}#intro.T .duo>.lcl>.langs{flex:1 1 auto;align-content:start}
+/* PC: the language card and the settings card share the bottom line (the empty last grid row left the language card one gap short) */
+#intro.D .hgrid>.copy>.lcard{grid-row:5/-1}
+#intro.D .hgrid>.passwrap>.pass{grid-row:2/-1}
+
+/* v1.103.0 RYU 2026-12-05 "jey 는 많이 다른데 통일성 있게": same look as SpeakWorld v1.85.0 —
+   card tops are pale bands (no blue ticket, no star tear line), section titles all start on the left with the thin bar,
+   the menu band is one column (title, menus, photos), the video title is on the left, 설치 방법 gets a title,
+   and the install box is a pale band like SpeakWorld's (the dark photo box is gone) */
+#intro .passhead,#intro .lcl>.lhd{background:var(--tint)!important;color:var(--mi)!important}
+#intro .passhead::after{display:none}
+#intro .passhead .ph,#intro .lcl>.lhd .lph{background:var(--ms)!important;border:1px solid var(--ml);color:var(--blue)!important}
+#intro .passhead .pid{color:var(--mm);opacity:1}
+html body #intro#intro .lcard.lcl>.lhd.sh h2{color:var(--mi)}
+#intro .passhead .pn small,html body #intro#intro .lcard.lcl>.lhd small{color:var(--mm);opacity:1}
+#intro .pass>.tear{display:none}
+#intro .passhead,#intro .lcl>.lhd{box-shadow:inset 0 -1px 0 var(--ml)}
+#intro :is(.sec,.vsec)>.sh h2{display:inline-flex;align-items:center;gap:10px;margin:0}
+#intro :is(.sec,.vsec)>.sh h2::before{content:"";width:4px;height:1em;border-radius:2px;background:var(--blue);flex:none}
+#intro :is(.sec,.vsec)>.sh .n{display:none}
+#intro.T .vsec,#intro.D .vsec{text-align:left;justify-items:start}
+#intro.T .vsec .sh,#intro.D .vsec .sh{justify-content:flex-start}
+#intro .ssec{display:grid;gap:12px;padding:0}
+#intro.D .band.jb1{grid-template-columns:minmax(0,1fr);gap:var(--gsec)}
+#intro.D .band.jb1 .gal{margin-top:6px}
+#intro.D .band.jb1 .vsec{margin-top:0}
+#intro.D .band.jb1 .vsec .ytv{max-width:960px;justify-self:start}
+#intro .sec.ihd{padding:0}
+#intro.P .sec.ihd{margin:var(--gsec) 16px 0}
+#intro.T .sec.ihd{margin:var(--gsec) 30px 0}
+#intro.D .sec.ihd{margin:var(--gsec) max(64px,calc((100% - 1320px) / 2)) 0}
+#intro .sec.ihd+.inst{margin-top:12px!important}
+#intro .inst{background:var(--tint);color:var(--mi)}
+#intro .inst>img.bg,#intro .inst::before{display:none}
+#intro .inst p,#intro .inst h3{opacity:1!important;color:var(--mm)}
+#intro .inst h2,#intro .inst h3{color:var(--mi)}
+#intro .inst .detect{background:var(--ms);border-color:var(--ml);color:var(--mi)}
+#intro .inst .otabs button{border-color:var(--ml);color:var(--mm);background:var(--ms)}
+#intro .inst .otabs button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+#intro.m.dk .inst .otabs button.on{color:#0C141F}
+#intro .inst .steps li::before{border-color:var(--blue);color:var(--blue)}
+#intro .inst .dl,#intro .inst .qrbox{border:1px solid var(--ml)}
+#intro .inst .addr{background:var(--ms);border-color:var(--ml);color:var(--mi)}
+#intro .inst kbd,#intro .inst .kb{color:inherit}
+#intro .inst .addr button{background:var(--ms)!important;color:var(--blue)!important;border:1px solid var(--ml)!important}
+/* chosen option = filled (RYU 2026-12-03 rule, as SpeakWorld) */
+html body #intro#intro .seg button:is(.on,[aria-pressed="true"]){background:var(--blue)!important;color:#fff!important;border-color:var(--blue)!important;box-shadow:none!important}
+html body #intro#intro.m.dk .seg button:is(.on,[aria-pressed="true"]){color:#0C141F!important}

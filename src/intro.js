@@ -205,6 +205,11 @@ function getLearners(l){ if (LRNF[l]) return; LRNF[l] = true; try { if (typeof S
   fetch(STATS_URL + "?stats=1&el=" + l, {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals || d.el !== l) return; try { localStorage.setItem(lkey(l), JSON.stringify(d)); } catch (e) {}
     LRN[l] = +d.totals.devices || 0; if (lang === l) document.querySelectorAll("#intro [data-learners]").forEach(b => { b.textContent = LRN[l] ? fmt(LRN[l]) : ""; b.parentNode.hidden = !LRN[l]; }); }).catch(() => {}); } catch (e) {} }
 function brand(){ return `<div class="brand"><img src="icon-192.png" alt=""><div><b>JeyCampus</b><span>Korean for JJ Campus Life</span></div></div>`; }
+/* v1.103.0 RYU 2026-12-05 (= SpeakWorld v1.85.0): the language card (iPad/PC) gets the settings card's coloured top: globe icon + title + Korean line,
+   no circled number and no long note; the settings card shows a gear (JEY PASS line and bottom note gone) */
+/* v1.103.0: every page section starts with the same left "| title" (= SpeakWorld v1.85.0): menus, video, install */
+function secHead(title, ko, cls){ const h = `<div class="sh"><div><h2>${esc(title)} <span class="kosub">${ko}</span></h2></div></div>`; return cls ? `<div class="sec ${cls}">${h}</div>` : h; }
+function langHead(){ const x = t(); return `<div class="sh lhd"><span class="ph lph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><h2>${esc(x.s1)}</h2><small>${KO.s1}</small></div></div>`; }
 function step(n, k, note){ const x = t(); return `<div class="sh"><span class="n">${n}</span><div><h2>${esc(x[k])} <span class="kosub">${KO[k]}</span></h2>${note ? `<p>${esc(x[note])}</p>` : ""}</div></div>`; }
 const dis = ok => ok ? "" : " disabled";
 const soon = ok => ok ? "" : '<span class="soon">준비 중</span>';
@@ -216,7 +221,7 @@ function langChips(cls){ return `<div class="${cls}">${LANGS.map(([c, n, k, ok])
 function seg(name, opts, cur, cls){ return `<div class="seg${cls ? " " + cls : ""}" role="group">${opts.map(([v, l]) => `<button type="button" data-${name}="${v}" class="${String(v) === String(cur) ? "on" : ""}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join("")}</div>`; }
 function pass(withLangs, withCta){ const x = t();
   return `<div class="pass">
-  <div class="passhead"><span class="ph"><img src="img/jey/jey.webp" alt=""></span><div><div class="pt">JEY PASS</div><div class="pn">${esc(x.pass)}</div></div><div class="pid">JJU · ${lang.toUpperCase()}<br>${new Date().getFullYear()}</div></div>
+  <div class="passhead"><span class="ph pgear" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><div><div class="pn">${esc(x.pass)}<small>${KO.pass}</small></div></div><div class="pid">JJU · ${lang.toUpperCase()}<br>${new Date().getFullYear()}</div></div>
   <div class="tear" aria-hidden="true"></div>
   <div class="passbody">
    <div class="row"><div class="lab">${esc(x.rep)}<small>${KO.rep}</small></div>${seg("rep", [1,2,3,4,5,0].map(n => [n, n ? n + "×" : "∞"]), rep())}</div>
@@ -228,7 +233,6 @@ function pass(withLangs, withCta){ const x = t();
    <div class="row"><div class="lab">${esc(x.fz)}<small>${KO.fz}</small></div>${seg("fz", [[0.9, "A−"], [1, "A"], [1.15, "A+"], [1.3, "A++"]], fz())}</div>
   </div>
   ${withCta ? `<div class="passcta">${cta()}</div>` : ""}
-  <div class="passfoot"><span>${esc(x.s2n)}</span><span class="barcode" aria-hidden="true"></span></div>
  </div>`; }
 function menus(){ const x = t(); const tile = (m, i) => `<button type="button" class="mt${i >= LEARN ? " live" : ""}" data-area="${m[0]}"><span class="g"${m[1].length > 3 ? ' style="font-size:.58em"' : ""}>${m[1]}</span><span class="t"><b>${esc(x.mn[m[0]])}</b><small>${m[2]}</small></span></button>`;
   return `<div class="menus"><div class="mgl">${esc(x.learn)}</div>${MENUS.slice(0, LEARN).map(tile).join("")}<div class="mgl">${esc(x.live)}</div>${MENUS.slice(LEARN).map((m, i) => tile(m, i + LEARN)).join("")}</div>`; }
@@ -278,10 +282,11 @@ function phone(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_blossom_jey.jpg" alt="">
   <div class="tband"><div class="top">${brand()}${langPill()}</div></div>
   <div class="copy">${heroCopy()}</div></div>
- <div class="sec">${step(1, "s1", "s1n")}${langList()}</div>
- <div class="sec">${step(2, "s2")}${pass(false)}</div>
+ <div class="sec"><div class="lcard lcl">${langHead()}${langList()}</div></div>
+ <div class="sec">${pass(false)}</div>
  <div class="sec"><div class="sh"><div><h2>${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2></div></div>${menus()}</div>
  ${video()}${"" /* v1.39.3 (RYU 2026-11-30): the video sits after the menus, as on PC and iPad */}
+ ${secHead(t().inst, "설치 방법", "ihd")}
  <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
   ${detectChip("phone")}<h2>${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.88em">${esc(x.itn)}</p>
   ${osTabs("phone")}${steps("phone")}${downloads("phone")}${addr()}</div>
@@ -293,12 +298,13 @@ function pad(){ const x = t(); return `
   <div class="copy">${heroCopy()}</div></div>
  <div class="wrap">
   <div class="duo">
-   <div class="lcard">${step(1, "s1", "s1n")}${langList()}</div>
+   <div class="lcard lcl">${langHead()}${langList()}</div>
    ${pass(false)}
   </div>
-  <div style="display:grid;gap:12px"><h2 style="font-size:1.25em">${esc(x.inside)} <span class="kosub">${KO.inside}</span></h2>${menus()}</div>
+  <div class="sec ssec">${secHead(x.inside, KO.inside)}${menus()}</div>
   ${video()}
  </div>
+ ${secHead(t().inst, "설치 방법", "ihd")}
  <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
   <div style="display:grid;gap:14px;align-content:start">${detectChip("pad")}<h2 style="font-size:1.4em">${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.9em">${esc(x.itn)}</p>${osTabs("pad")}${steps("pad")}</div>
   <div style="display:grid;gap:12px;align-content:start"><h3 style="font-size:1em;opacity:.9">${esc(x.dlt)}</h3>${downloads("pad")}${addr()}</div>
@@ -309,13 +315,15 @@ function pc(){ const x = t(); return `
  <div class="hero"><img class="bg" src="img/jb/jju_aerial.jpg" alt="">
   <div class="tband"><div class="nav">${brand()}<div class="links nm">${["K2","TP","K4","HP"].map(a => `<a href="#" data-area="${a}">${esc(x.mn[a])}</a>`).join("")}</div><div class="nr">${langPill()}${cta()}</div></div></div>
   <div class="hgrid">
-   <div class="copy">${heroCopy()}<div class="lcard">${step(1, "s1", "s1n")}${langList()}</div></div>
+   <div class="copy">${heroCopy()}<div class="lcard lcl">${langHead()}${langList()}</div></div>
    <div class="passwrap"><img class="jeyp" src="img/jey/jey.webp" alt="">${pass(true)}</div>
   </div></div>
- <div class="band">
-  <div style="display:grid;gap:12px;align-content:start"><div class="eyebrow">JeyCampus</div><h2>${esc(x.inside)}</h2><span class="kosub">${KO.inside}</span><p style="margin:0;color:var(--mm);font-size:.92em">${esc(x.s1n)}</p></div>
-  <div>${menus()}<div class="gal"><img src="img/jb/jju_starcenter_wide.jpg" alt="스타센터"><img src="img/jb/jju_library.jpg" alt="도서관"><img src="img/jb/jju_spring.jpg" alt="봄 캠퍼스"></div>${video()}</div>
+ <div class="band jb1">
+  <div class="sec ssec">${secHead(x.inside, KO.inside)}${menus()}<div class="gal"><img src="img/jb/jju_starcenter_wide.jpg" alt="스타센터"><img src="img/jb/jju_library.jpg" alt="도서관"><img src="img/jb/jju_spring.jpg" alt="봄 캠퍼스"></div></div>
+  ${video()}
+
  </div>
+ ${secHead(t().inst, "설치 방법", "ihd")}
  <div class="inst"><img class="bg" src="img/jb/jju_stargarden_night.jpg" alt="">
   <div style="display:grid;gap:14px;align-content:start">${detectChip("pc")}<h2 style="font-size:1.5em">${esc(x.it)}</h2><p style="margin:0;opacity:.85;font-size:.92em">${esc(x.itn)}</p>${osTabs("pc")}${steps("pc")}</div>
   <div style="display:grid;gap:12px;align-content:start;justify-items:start"><h3 style="font-size:1em">${esc(x.qr)}</h3><div class="qrbox"><img src="img/jju/qr.png" alt="QR ${URL_APP}"></div><p style="margin:0;opacity:.85;font-size:.85em">${esc(x.qrd)}</p>${addr()}</div>
