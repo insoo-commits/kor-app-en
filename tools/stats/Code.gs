@@ -20,6 +20,8 @@
  *   fell back to all languages. Rows already in the sheet count as soon as this version is deployed.
  * 2026-12-03 (RYU, same as SpeakWorld): the "Explanation language" numbers (intro list "· 6명" and the 도움말 chart) count every device that
  *   used that language at least once, by the same rule as ?el=. A device that switched languages counts in each, so the sum can exceed allDevices.
+ * Survey v2 (app v1.115.0, RYU 2026-12-06): 9 questions; new columns after 'language' (helped, 성별, 연령대, 신분, 한국어 수준,
+ *   comment (Korean) = automatic translation, 공개 (한마디) checkbox, explanation language, survey version 2). Old rows stay as they are.
  * Sheet "제안" (v1.39, RYU 2026-11-30): the public 제안·신청하기 board on the intro page (one row per post), same as SpeakWorld.
  *   번호 | 올린 때 | 종류 | 제목 | 내용 | 별명 | 운영자 답변 | 숨김 | 고친 때 | 설명 언어 | 앱 버전 | 기기 id | 비밀번호(암호)
  *   RYU: write an answer in "운영자 답변" and it shows under the post; tick "숨김" and the post disappears from the app.
@@ -29,7 +31,18 @@ var EVENTS = 'events', SUMMARY = 'summary';
 var HEAD = ['received', 'device time', 'device id', 'event', 'lesson', 'value 1', 'value 2', 'device', 'OS', 'app version', 'language', 'installed'];
 var OK_EVENTS = {open: 1, lesson: 1, quiz: 1, topik: 1, play: 1, speak: 1, tr: 1};  // tr = 번역 page sentence (lesson = en>ko, value 1 = chars, value 2 = engine), v1.99.0 2026-12-05
 var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'mn', 'hi', 'lo'];   // explanation languages (src/app-config.js stats.langs)
-var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language'];
+var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language',
+  'helped (1-5)', '성별', '연령대', '신분', '한국어 수준', 'comment (Korean)', '공개 (한마디)', 'explanation language', 'survey version'];
+/* survey v2 (app v1.115.0, RYU 2026-12-06): the app sends codes, the sheet keeps Korean words. Same codes as src/app-config.js stats.survey2.
+   RYU: tick "공개 (한마디)" on a row and its comment shows, with no name, under 학습자 한마디 on the 학습 통계 page (within 10 minutes). */
+var SV2 = {
+  g: {m: '남', f: '여', x: '응답 안 함'},
+  a: {u20: '19세 이하', '20': '20–24', '25': '25–29', '30': '30–39', '40': '40+'},
+  s: {lc: '어학연수', ug: '학부', gr: '대학원', ex: '교환학생', ot: '기타'},
+  t: {'0': 'TOPIK 없음', '12': 'TOPIK 1–2', '34': 'TOPIK 3–4', '56': 'TOPIK 5–6'}
+};
+var SV2_ORDER = {g: ['m', 'f', 'x'], a: ['u20', '20', '25', '30', '40'], s: ['lc', 'ug', 'gr', 'ex', 'ot'], t: ['0', '12', '34', '56']};   // display order (number-like keys would sort first)
+var SV2_KEYS = ['g', 'a', 's', 't'], SV2_MIN = 5;   // a question or a group with fewer answers than SV2_MIN is not shown in the app
 
 function doPost(e) {
   var bd0 = null; try { bd0 = JSON.parse(e.postData.contents).board; } catch (err) {}
@@ -52,7 +65,15 @@ function doPost(e) {
     if (sv && sv.stars >= 1 && sv.stars <= 5) {
       var ss = sheet_(SURVEY);
       if (ss.getLastRow() === 0) ss.getRange(1, 1, 1, SHEAD.length).setValues([SHEAD]).setFontWeight('bold');
-      ss.appendRow([now, id, Math.round(sv.stars), clean_(sv.menu, 10), clean_(sv.rec, 10), clean_(sv.text, 300), clean_(d.v, 30), clean_(d.dev, 12), clean_(d.os, 12), clean_(d.lang, 12)]);
+      var row = [now, id, Math.round(sv.stars), clean_(sv.menu, 10), clean_(sv.rec, 10), clean_(sv.text, 300), clean_(d.v, 30), clean_(d.dev, 12), clean_(d.os, 12), clean_(d.lang, 12)];
+      if (sv.v === 2) {
+        if (ss.getLastColumn() < SHEAD.length) ss.getRange(1, 1, 1, SHEAD.length).setValues([SHEAD]).setFontWeight('bold');
+        var bg = sv.bg || {}, h = Math.round(Number(sv.h));
+        row = row.concat([h >= 1 && h <= 5 ? h : '']).concat(SV2_KEYS.map(function (k) { return SV2[k][String(bg[k])] || ''; }))
+          .concat([koText_(String(sv.text || '').slice(0, 300)), false, clean_(d.el, 8), 2]);
+      }
+      ss.appendRow(row);
+      if (sv.v === 2) ss.getRange(ss.getLastRow(), SHEAD.indexOf('공개 (한마디)') + 1).insertCheckboxes();
       CacheService.getScriptCache().removeAll(['stats'].concat(LANGS.map(function (l) { return 'stats:' + l; })));
     }
     return ContentService.createTextOutput('ok ' + rows.length);
@@ -137,16 +158,44 @@ function stats_(only) {
     survey: survey_(only, lastL), totals: t, daily: dayList, monthly: monList, top: pairs(lessons).slice(0, 15), areas: pairs(areas), devices: pairs(devs), os: pairs(oss), langs: pairs(langs), quizHist: hist, hours: hours};
 }
 
-/** survey totals for the public page: no comments, no device ids */
+/** survey totals for the public page: no device ids; comments only where RYU ticked 공개 (한마디).
+ *  v2 (app v1.115.0): helpedPct, menus, mix (who answered), by (helped by Korean level), quotes. Under SV2_MIN answers: left out / null. */
 function survey_(only, lastL) {   // with only: answers of devices whose latest explanation language is that one
-  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SURVEY), out = {n: 0, avg: null, dist: [0, 0, 0, 0, 0], recPct: null};
+  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SURVEY), out = {v2: true, n: 0, avg: null, dist: [0, 0, 0, 0, 0], recPct: null, helpedPct: null, menus: [], mix: {}, by: [], quotes: []};
   if (!sh || sh.getLastRow() < 2) return out;
-  var rows = sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues(), sum = 0, rec = 0, recN = 0;
-  rows.forEach(function (r) { var st = Number(r[2]); if (!(st >= 1 && st <= 5)) return; if (only && lastL[String(r[1])] !== only) return; out.n++; sum += st; out.dist[st - 1]++;
-    if (r[4]) { recN++; if (r[4] === 'yes') rec++; } });
+  var nc = Math.min(sh.getLastColumn(), SHEAD.length), rows = sh.getRange(2, 1, sh.getLastRow() - 1, nc).getValues(), sum = 0, rec = 0, recN = 0, hp = 0, hN = 0, menus = {};
+  var C = function (name) { return SHEAD.indexOf(name); }, back = {}, cnt = {}, by = {};
+  SV2_KEYS.forEach(function (k) { back[k] = {}; cnt[k] = {}; for (var c in SV2[k]) back[k][SV2[k][c]] = c; });
+  for (var c in SV2.t) by[c] = [0, 0];
+  rows.forEach(function (r) {
+    var st = Number(r[2]); if (!(st >= 1 && st <= 5)) return; if (only && lastL[String(r[1])] !== only) return;
+    out.n++; sum += st; out.dist[st - 1]++;
+    if (r[4]) { recN++; if (r[4] === 'yes') rec++; }
+    if (r[3]) menus[r[3]] = (menus[r[3]] || 0) + 1;
+    if (nc < SHEAD.length || Number(r[C('survey version')]) !== 2) return;
+    var h = Number(r[C('helped (1-5)')]), good = h >= 4;
+    if (h >= 1 && h <= 5) { hN++; if (good) hp++; }
+    var col = {g: '성별', a: '연령대', s: '신분', t: '한국어 수준'};
+    SV2_KEYS.forEach(function (k) { var code = back[k][String(r[C(col[k])])]; if (code != null) cnt[k][code] = (cnt[k][code] || 0) + 1; });
+    var tc = back.t[String(r[C('한국어 수준')])]; if (tc != null && h >= 1 && h <= 5) { by[tc][0]++; if (good) by[tc][1]++; }
+    if (r[C('공개 (한마디)')] === true && r[5]) out.quotes.push({t: String(r[5]).slice(0, 300), ko: String(r[C('comment (Korean)')] || ''), l: String(r[C('explanation language')] || ''), s: back.s[String(r[C('신분')])] || ''});
+  });
   if (out.n) out.avg = Math.round(10 * sum / out.n) / 10;
   if (recN) out.recPct = Math.round(100 * rec / recN);
+  if (hN >= SV2_MIN) out.helpedPct = Math.round(100 * hp / hN);
+  out.menus = Object.keys(menus).map(function (k) { return [k, menus[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
+  SV2_KEYS.forEach(function (k) { var list = SV2_ORDER[k].filter(function (c) { return cnt[k][c]; }).map(function (c) { return [c, cnt[k][c]]; });
+    var tot = list.reduce(function (t, x) { return t + x[1]; }, 0); if (tot >= SV2_MIN) out.mix[k] = list; });
+  out.by = SV2_ORDER.t.map(function (c) { return [c, by[c][0] >= SV2_MIN ? Math.round(100 * by[c][1] / by[c][0]) : null, by[c][0] >= SV2_MIN ? by[c][0] : null]; });
+  out.quotes = out.quotes.reverse().slice(0, 6);   // newest first
   return out;
+}
+/** Korean translation of a survey comment (Google Translate in Apps Script); Korean text stays as it is */
+function koText_(t) {
+  if (!t) return '';
+  var hg = (t.match(/[\uAC00-\uD7A3]/g) || []).length;
+  if (hg * 2 >= t.replace(/\s/g, '').length) return clean_(t, 300);
+  try { return clean_(LanguageApp.translate(t, '', 'ko'), 400); } catch (e) { return ''; }
 }
 
 /** Run once from the editor: makes the two sheets with headers and summary formulas. */

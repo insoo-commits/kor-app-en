@@ -22,7 +22,19 @@ window.APPCFG = {
       quizHist: "Quiz scores", hours: "Time of day (Korea)", updated: "Updated", since: "counting since", dwell: "Since 2026-11-28 a lesson counts only after 10 seconds on screen, so numbers are lower than before.", totals: "Totals only: no names and no single person's results.",
       loading: "Loading statistics…", loadFail: "The statistics could not be loaded. Please try again with the internet on.",
       thanks: "Thank you for your answer!", stars: "Stars", nStars: "stars", yes: "Yes", maybe: "Maybe", no: "No", wish: "Anything to make the app better? (optional)",
-      qMenu: "Which menu helped you most?", qRec: "Would you recommend JeyCampus to a friend?", send: "Send", later: "Later", how: "How do you like JeyCampus?", howKo: "제이캠퍼스 어때요?" }
+      qMenu: "Which menu helped you most?", qRec: "Would you recommend JeyCampus to a friend?", send: "Send", later: "Later", how: "How do you like JeyCampus?", howKo: "제이캠퍼스 어때요?",
+      /* survey v2 (core stats v1.5, RYU 2026-12-06) */
+      s2min: "About 1 minute · no name, no e-mail", secApp: "Your view of JeyCampus", secYou: "About you", optional: "Optional", secMore: "One more thing",
+      qHelp: "Did it help your life and study in Korea?", notAt: "Not at all", very: "Very much", anyLang: "Write in any language.", needStar: "Please choose the stars first.",
+      s2note: "Only totals are shown in Learning statistics. Comments are shown only if we pick them, with no name.",
+      sHelped: "Helped (4–5)", sMenu: "Most helpful menu", sWho: "Who answered", sBy: "Helped, by Korean level", sFew: "Groups with fewer than 5 answers show –.", sWords: "Learners' words" },
+    /* survey v2 (RYU 2026-12-06): 9 questions; the "about you" choices below (codes go to the sheet; Code.gs SV2 has the same codes) */
+    survey2: { by: "t", bg: [
+      {k: "g", q: "Gender", ko: "성별", o: [["m", "Male", "남"], ["f", "Female", "여"], ["x", "Prefer not to say", "응답 안 함"]]},
+      {k: "a", q: "Age", ko: "연령대", o: [["u20", "Under 20", "19세 이하"], ["20", "20–24", ""], ["25", "25–29", ""], ["30", "30–39", ""], ["40", "40+", ""]]},
+      {k: "s", q: "You are…", ko: "신분", o: [["lc", "Language course", "어학연수"], ["ug", "Undergraduate", "학부"], ["gr", "Graduate", "대학원"], ["ex", "Exchange", "교환학생"], ["ot", "Other", "기타"]]},
+      {k: "t", q: "Your Korean level", ko: "한국어 수준", o: [["0", "No TOPIK", "없음"], ["12", "TOPIK 1–2", ""], ["34", "TOPIK 3–4", ""], ["56", "TOPIK 5–6", ""]]}
+    ] }
   },
   keys: { title: "Keyboard shortcuts",          /* core keys: the ? help card */
     rows: [["Space", "Pause · Resume (idle: play lesson)", "일시정지 · 재개"], ["C", "Play all lessons", "연속 재생"], ["G", "Play lesson", "묶음 재생"],

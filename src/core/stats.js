@@ -1,4 +1,4 @@
-/* core stats v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -126,6 +126,36 @@ var STP = (() => {
       if (n <= 12 || i % 3 === 0) k.push(sv("text", {x: x + bw / 2, y: H - 7, class: "stax", "text-anchor": "middle"}, r[0])); });
     return svg(W, H, k);
   }
+  /* v1.5 (RYU 2026-12-06): survey v2 results (only with APPCFG.stats.survey2 and a v2 answer from Code.gs).
+     Code.gs leaves out a question with fewer than 5 answers and any group under 5 (null), and sends only comments RYU ticked. */
+  function sv2Cards(s, areaName, tile){
+    const C2 = STATS_C.survey2, Q = {}; for (const q of C2.bg || []) Q[q.k] = q;
+    const lab = (q, c) => { const o = (q.o || []).find(x => x[0] === c); return o ? o : [c, c, ""]; };
+    const pct = (n, t) => t ? Math.round(100 * n / t) : 0;
+    const out = [card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"},
+      tile(fmt(s.n), TX.sAnswers, "응답"), tile(s.avg == null ? "–" : s.avg + " ★", TX.sAvg, "평균 별점"),
+      tile(s.helpedPct == null ? "–" : s.helpedPct + "%", TX.sHelped, "도움 됐다 (4–5)"), tile(s.recPct == null ? "–" : s.recPct + "%", TX.sRec, "추천 의향")),
+      vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, s.dist[i] || 0]), "var(--k5)")), true)];
+    if (s.menus && s.menus.length){ const t = s.menus.reduce((a, r) => a + r[1], 0);
+      out.push(card(TX.sMenu, "가장 도움 된 메뉴", hbars(s.menus.slice(0, 8).map(r => [areaName.get(r[0]) || r[0], pct(r[1], t), AC[r[0]]]), "%"))); }
+    const mix = s.mix || {}, keys = Object.keys(Q).filter(k => mix[k] && mix[k].length);
+    if (keys.length) out.push(card(TX.sWho, "응답자 구성", el("div", {class: "stmix"}, keys.map(k => { const q = Q[k], rows = mix[k], t = rows.reduce((a, r) => a + r[1], 0);
+      const col = (c, i) => /^(x|ot)$/.test(c) ? "color-mix(in srgb,var(--muted) 40%,var(--sheet))" : PAL[i % PAL.length];
+      return el("div", {class: "stmq"}, el("div", {class: "stmql"}, q.q, " ", el("span", {class: "ko"}, q.ko)),
+        el("div", {class: "stmbar"}, rows.map((r, i) => el("i", {style: "width:" + (100 * r[1] / t).toFixed(1) + "%;background:" + col(r[0], i), title: lab(q, r[0])[1] + " " + pct(r[1], t) + "%"}))),
+        el("div", {class: "stleg stmleg"}, rows.map((r, i) => { const o = lab(q, r[0]); return el("span", null, el("span", {class: "sw", style: "background:" + col(r[0], i)}), o[1], o[2] ? el("span", {class: "ko"}, " " + o[2]) : null, " " + pct(r[1], t) + "%"); }))); }))));
+    const BY = C2.by && Q[C2.by];
+    if (BY && s.by && s.by.some(r => r[1] != null)) out.push(card(TX.sBy, "한국어 수준별 도움 됐다", el("div", null,
+      el("div", {class: "sthb"}, s.by.map(r => { const o = lab(BY, r[0]); return el("div", {class: "sthr"},
+        el("div", {class: "sthl"}, el("span", null, o[1]), o[2] ? el("small", {class: "ko"}, o[2]) : null),
+        el("div", {class: "stht"}, el("i", {style: "width:" + (r[1] == null ? 0 : r[1]) + "%;background:var(--k1)"})),
+        el("b", null, r[1] == null ? "–" : r[1] + "%")); })),
+      el("p", {class: "stnote"}, TX.sFew, " ", el("span", {class: "ko"}, "5명 미만인 집단은 –로 숨겨요.")))));
+    if (s.quotes && s.quotes.length) out.push(card(TX.sWords, "학습자 한마디", el("div", {class: "stqs"}, s.quotes.slice(0, 6).map(x => el("blockquote", {class: "stq"},
+      el("p", {class: "notr"}, "“" + x.t + "”"), x.ko && x.ko !== x.t ? el("p", {class: "ko"}, x.ko) : null,
+      el("small", {class: "notr"}, [x.l && STATS_C.langs ? String(STATS_C.langs[x.l] || x.l).split(" ")[0] : "", x.s && Q.s ? lab(Q.s, x.s)[2] || lab(Q.s, x.s)[1] : ""].filter(Boolean).join(" · "))))), true));
+    return out;
+  }
   let CW = 640;   // chart width in px = the card width, so text keeps its size on a computer
   function draw(box, d){
     CW = Math.max(300, Math.min(1100, (box.clientWidth || 640) - 30));
@@ -150,7 +180,7 @@ var STP = (() => {
       d.areas && d.areas.length ? card(TX.areas, "영역별 열람", hbars(d.areas.map(r => [areaName.get(r[0]) || r[0], r[1], AC[r[0]]]))) : null,
       d.devices && d.devices.length ? card(TX.devices, "기기", donut(d.devices)) : null,
       d.os && d.os.length ? card(TX.os, "운영체제", hbars(d.os)) : null,
-      d.survey && d.survey.n ? card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"}, tile(fmt(d.survey.n), TX.sAnswers, "응답"), tile(d.survey.avg == null ? "–" : d.survey.avg + " ★", TX.sAvg, "평균 별점"), tile(d.survey.recPct == null ? "–" : d.survey.recPct + "%", TX.sRec, "추천 의향")), vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, d.survey.dist[i] || 0]), "var(--k5)"))) : null,
+      ...(STATS_C.survey2 && d.survey && d.survey.v2 && d.survey.n ? sv2Cards(d.survey, areaName, tile) : [d.survey && d.survey.n ? card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"}, tile(fmt(d.survey.n), TX.sAnswers, "응답"), tile(d.survey.avg == null ? "–" : d.survey.avg + " ★", TX.sAvg, "평균 별점"), tile(d.survey.recPct == null ? "–" : d.survey.recPct + "%", TX.sRec, "추천 의향")), vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, d.survey.dist[i] || 0]), "var(--k5)"))) : null]),
       d.quizHist && d.quizHist.some(Boolean) ? card(TX.quizHist, "퀴즈 점수 분포", vbars(["0–19%", "20–39%", "40–59%", "60–79%", "80–100%"].map((l, i) => [l, d.quizHist[i] || 0]), "var(--good)")) : null,
       d.hours && d.hours.some(Boolean) ? card(TX.hours, "공부하는 시간", vbars(d.hours.map((v, i) => [String(i), v]), "var(--k6)"), true) : null,
       el("p", {class: "stnote"}, TX.updated + " " + (d.updated || "–") + (d.first ? " · " + TX.since + " " + d.first : "") + ". " + TX.totals + " ", el("span", {class: "ko"}, "이름 없이 모은 전체 합계입니다."), TX.dwell ? " " + TX.dwell + " " : " ", el("span", {class: "ko"}, "2026-11-28부터 묶음 열람은 10초 넘게 본 묶음만 셉니다(그 전보다 적게 나와요)."))];
@@ -193,6 +223,7 @@ var SV = (() => {
     fetch(STATS_URL, {method: "POST", mode: "no-cors", body: p, keepalive: true}).then(() => put(PK, ""), () => {});
   }
   function form(box, inPage){
+    if (STATS_C.survey2) return form2(box);
     const st = state();
     if (st.done){ box.replaceChildren(el("div", {class: "svcard svdone"}, IMG.done ? el("img", {src: IMG.done, alt: "", class: "svjey"}) : null,
       el("p", null, el("b", null, TX.thanks + " "), el("span", {class: "ko"}, "의견 고마워요!")))); return; }
@@ -222,6 +253,51 @@ var SV = (() => {
         const d = new Date(); d.setDate(d.getDate() + 3); put(DK, JSON.stringify({later: d.toISOString().slice(0, 10)})); box.replaceChildren(); }}, "×"),
       el("div", {class: "svhead"}, IMG.head ? el("img", {src: IMG.head, alt: "", class: "svjey"}) : null,
         el("p", {class: "svq"}, el("b", null, TX.how + " "), el("span", {class: "ko"}, TX.howKo))), stars, more));
+  }
+  /* v1.5 (RYU 2026-12-06): survey v2 = 9 questions in 3 parts (only with APPCFG.stats.survey2; PhasaKAO keeps the 4 questions).
+     Part 1 about the app: stars, helped 1–5, most helpful menu, recommend. Part 2 about you (optional): the choices in survey2.bg.
+     Part 3: a wish in any language (Code.gs adds a Korean translation). Own storage key, so people who answered v1 can answer once more.
+     Only on the 의견 보내기 page: the card under 내 학습 is gone (RYU: no survey popping up while studying). */
+  const DK2 = STATS_C.key + "-survey2";
+  function form2(box){
+    let st = {}; try { st = JSON.parse(get(DK2) || "{}"); } catch (e) {}
+    if (st.done){ box.replaceChildren(el("div", {class: "svcard svdone"}, IMG.done ? el("img", {src: IMG.done, alt: "", class: "svjey"}) : null,
+      el("p", null, el("b", null, TX.thanks), " ", el("span", {class: "ko"}, "의견 고마워요!")))); return; }
+    const C2 = STATS_C.survey2, a = {v: 2, stars: 0, h: 0, menu: "", rec: "", text: "", bg: {}};
+    const menus = ((window.KO_META || {}).areas || []).filter(x => x[0] !== "HP");
+    const pick = (grp, set, val) => { set(val); for (const b of grp.querySelectorAll("[data-v]")) b.classList.toggle("on", b.dataset.v === String(val)); };
+    const chips = (opts, set) => { const g = el("div", {class: "svchips"});
+      for (const o of opts) g.append(el("button", {type: "button", class: "svchip", "data-v": o[0], onclick: () => pick(g, set, o[0])}, o[1], o[2] ? el("span", {class: "ko"}, " " + o[2]) : null)); return g; };
+    let n = 0;
+    const q = (en, ko, body) => el("div", {class: "sv2q"}, el("p", {class: "svq"}, el("span", {class: "sv2n"}, String(++n)), el("span", null, en), " ", el("span", {class: "ko"}, ko)), body);
+    const sec = (en, ko, sub) => el("h4", {class: "sv2sec"}, el("span", null, en), " ", el("span", {class: "ko"}, ko), sub ? el("small", null, sub) : null);
+    const stars = el("div", {class: "svstars", role: "radiogroup", "aria-label": TX.stars});
+    for (let i = 1; i <= 5; i++) stars.append(el("button", {type: "button", class: "svstar", "aria-label": i + " " + TX.nStars, onclick: () => { a.stars = i; warn.hidden = true;
+      stars.querySelectorAll(".svstar").forEach((b, k) => b.classList.toggle("on", k < i)); }}, "★"));
+    const sc = el("div", {class: "sv2scale"}); for (let i = 1; i <= 5; i++) sc.append(el("button", {type: "button", "data-v": i, onclick: () => pick(sc, v => a.h = v, i)}, String(i)));
+    const ta = el("textarea", {class: "svtext", maxlength: "300", rows: "3", placeholder: TX.anyLang});
+    const warn = el("p", {class: "sv2warn", hidden: ""}, TX.needStar, " ", el("span", {class: "ko"}, "별점을 먼저 골라 주세요."));
+    const send = () => {
+      if (!a.stars){ warn.hidden = false; stars.scrollIntoView({block: "center", behavior: "smooth"}); return; }
+      a.text = ta.value.trim().slice(0, 300);
+      const m = ST.meta(); m.el = STATS_C.lang ? String(STATS_C.lang() || "") : ""; put(PK, JSON.stringify(Object.assign(m, {survey: a})));
+      put(DK2, JSON.stringify({done: today()})); flush(); form2(box); box.scrollIntoView({block: "start", behavior: "smooth"});
+    };
+    box.replaceChildren(el("div", {class: "svcard sv2"},
+      el("div", {class: "svhead"}, IMG.head ? el("img", {src: IMG.head, alt: "", class: "svjey"}) : null,
+        el("p", {class: "svq"}, el("b", null, TX.s2min), " ", el("span", {class: "ko"}, "1분 · 이름·이메일 없음"))),
+      sec(TX.secApp, "앱 평가"),
+      el("div", {class: "sv2grid"},
+        q(TX.how, "전체 만족도", [stars, warn]),
+        q(TX.qHelp, "생활·공부에 도움", [sc, el("div", {class: "sv2ends"}, el("span", null, el("span", null, TX.notAt), el("span", {class: "ko"}, " 전혀")), el("span", null, el("span", null, TX.very), el("span", {class: "ko"}, " 매우")))]),
+        q(TX.qMenu, "가장 도움 된 메뉴", chips(menus.map(x => [x[0], x[1]]), v => a.menu = v)),
+        q(TX.qRec, "친구에게 추천", chips([["yes", TX.yes, "네"], ["maybe", TX.maybe, "글쎄요"], ["no", TX.no, "아니요"]], v => a.rec = v))),
+      sec(TX.secYou, "나에 대해", el("span", null, el("span", null, TX.optional), el("span", {class: "ko"}, " 고르지 않아도 돼요"))),
+      el("div", {class: "sv2grid"}, (C2.bg || []).map(b => q(b.q, b.ko, chips(b.o, v => a.bg[b.k] = v)))),
+      sec(TX.secMore, "바라는 점"),
+      q(TX.wish, "바라는 점 (선택) · 어느 언어로 써도 돼요", ta),
+      el("div", {class: "sv2foot"}, el("p", {class: "sv2note"}, el("span", null, TX.s2note), " ", el("span", {class: "ko"}, "합계만 공개하고, 글은 고른 것만 이름 없이 보여요.")),
+        el("button", {type: "button", class: "btn primary", onclick: send}, TX.send, " ", el("span", {class: "ko"}, "보내기")))));
   }
   /* offer it under the 내 학습 card: seen = lessons opened, days = study days */
   function offer(box, seen, days){
