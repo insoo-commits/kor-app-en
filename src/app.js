@@ -106,7 +106,7 @@ function track(code){
 const streak = () => MINE.streak(S.days);
 function drawMine(){
   const box = $("mine"); if (!box) return;
-  SV.offer($("svbox"), Object.keys(S.seen || {}).length, (S.days || []).length);   // satisfaction survey card (v1.11)
+  /* v1.115.0 (RYU 2026-12-06): no survey card popping up under 내 학습 any more; the survey is only in 도움말 > 통계·의견 > 의견 보내기 */
   const L = IDX.filter(r => r[3] !== "info"), seen = S.seen || {}, isSeen = r => seen[r[0]], {n, pct, bar} = MINE.prog(L, isSeen);
   const nx = MINE.next(L, L.findIndex(r => r[0] === S.code), isSeen);
   const td = MINE.fresh(S.td, () => ({l: 0, q: 0})), st = streak();

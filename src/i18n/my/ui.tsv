@@ -390,3 +390,39 @@ days	ရက်
 lesson	သင်ခန်းစာ
 All languages	ဘာသာစကားအားလုံး
 Explanation language	ရှင်းလင်းချက် ဘာသာစကား
+# v1.115.0 (2026-12-06): survey v2
+About 1 minute · no name, no e-mail	၁ မိနစ်ခန့် · အမည်၊ အီးမေးလ် မလို
+Your view of JeyCampus	JeyCampus အပေါ် သင့်အမြင်
+About you	သင့်အကြောင်း
+Optional	မဖြည့်လည်းရ
+One more thing	နောက်ဆုံးတစ်ခု
+Did it help your life and study in Korea?	ကိုရီးယားမှာ နေထိုင်ရေးနဲ့ ပညာသင်ရာမှာ အထောက်အကူ ဖြစ်ခဲ့သလား?
+Not at all	လုံးဝမဖြစ်
+Very much	အရမ်းဖြစ်
+Write in any language.	ဘယ်ဘာသာနဲ့မဆို ရေးလို့ရပါတယ်။
+Please choose the stars first.	ကြယ်ကို အရင်ရွေးပေးပါ။
+Only totals are shown in Learning statistics. Comments are shown only if we pick them, with no name.	သင်ယူမှုစာရင်းဇယားမှာ စုစုပေါင်းကိန်းဂဏန်းပဲ ပြပါတယ်။ မှတ်ချက်တွေကို ကျွန်ုပ်တို့ ရွေးမှသာ အမည်မပါဘဲ ပြပါတယ်။
+Helped (4–5)	အထောက်အကူဖြစ် (၄–၅)
+Most helpful menu	အထောက်အကူအဖြစ်ဆုံး မီနူး
+Who answered	ဖြေဆိုသူများ
+Helped, by Korean level	ကိုရီးယားစကား အဆင့်အလိုက် အထောက်အကူဖြစ်မှု
+Groups with fewer than 5 answers show –.	ဖြေသူ ၅ ယောက်အောက် အုပ်စုကို – ဖြင့်ပြပါတယ်။
+Learners' words	သင်ယူသူများ၏ စကား
+Gender	ကျား/မ
+Age	အသက်အရွယ်
+You are…	သင်က…
+Your Korean level	သင့်ကိုရီးယားစကား အဆင့်
+Male	ကျား
+Female	မ
+Prefer not to say	မဖြေလိုပါ
+Under 20	အသက် ၂၀ အောက်
+Language course	ဘာသာစကားသင်တန်း
+Undergraduate	ဘွဲ့ကြို
+Graduate	ဘွဲ့လွန်
+Exchange	ဖလှယ်ကျောင်းသား
+Other	အခြား
+No TOPIK	TOPIK မရှိ
+Yes	ဟုတ်
+No	မဟုတ်
+Maybe	မသေချာ
+Anything to make the app better? (optional)	အက်ပ်ကို ပိုကောင်းအောင် အကြံပြုချက် ရှိလား? (မဖြည့်လည်းရ)

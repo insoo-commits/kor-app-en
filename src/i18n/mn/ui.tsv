@@ -389,3 +389,39 @@ days	өдөр
 lesson	хичээл
 All languages	Бүх хэл
 Explanation language	Тайлбарын хэл
+# v1.115.0 (2026-12-06): survey v2
+About 1 minute · no name, no e-mail	Ойролцоогоор 1 минут · нэр, имэйл шаардлагагүй
+Your view of JeyCampus	JeyCampus-ын талаарх таны үнэлгээ
+About you	Таны тухай
+Optional	Заавал биш
+One more thing	Нэг зүйл
+Did it help your life and study in Korea?	Энэ нь Солонгост амьдрах, сурахад тань тус болсон уу?
+Not at all	Огт үгүй
+Very much	Маш их
+Write in any language.	Ямар ч хэлээр бичиж болно.
+Please choose the stars first.	Эхлээд одоо сонгоно уу.
+Only totals are shown in Learning statistics. Comments are shown only if we pick them, with no name.	Сургалтын статистикт зөвхөн нийт тоо харагдана. Сэтгэгдлийг бид сонговол л нэргүйгээр харуулна.
+Helped (4–5)	Тус болсон (4–5)
+Most helpful menu	Хамгийн хэрэгтэй цэс
+Who answered	Хариулсан хүмүүс
+Helped, by Korean level	Солонгос хэлний түвшингээр тус болсон
+Groups with fewer than 5 answers show –.	5-аас цөөн хариулттай бүлэгт – харагдана.
+Learners' words	Суралцагчдын үг
+Gender	Хүйс
+Age	Нас
+You are…	Та…
+Your Korean level	Таны солонгос хэлний түвшин
+Male	Эрэгтэй
+Female	Эмэгтэй
+Prefer not to say	Хэлэхийг хүсэхгүй
+Under 20	20-оос доош
+Language course	Хэлний бэлтгэл
+Undergraduate	Бакалавр
+Graduate	Магистр, доктор
+Exchange	Солилцооны оюутан
+Other	Бусад
+No TOPIK	TOPIK байхгүй
+Yes	Тийм
+No	Үгүй
+Maybe	Магадгүй
+Anything to make the app better? (optional)	Аппыг сайжруулах санал байна уу? (заавал биш)

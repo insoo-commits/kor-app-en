@@ -390,3 +390,39 @@ days	ມື້
 lesson	ບົດຮຽນ
 All languages	ທຸກພາສາ
 Explanation language	ພາສາຄຳອະທິບາຍ
+# v1.115.0 (2026-12-06): survey v2
+About 1 minute · no name, no e-mail	ປະມານ 1 ນາທີ · ບໍ່ຕ້ອງໃສ່ຊື່ ແລະ ອີເມວ
+Your view of JeyCampus	ຄວາມຄິດເຫັນຂອງເຈົ້າຕໍ່ JeyCampus
+About you	ກ່ຽວກັບເຈົ້າ
+Optional	ບໍ່ບັງຄັບ
+One more thing	ອີກຢ່າງໜຶ່ງ
+Did it help your life and study in Korea?	ມັນຊ່ວຍຊີວິດ ແລະ ການຮຽນຂອງເຈົ້າຢູ່ເກົາຫຼີບໍ?
+Not at all	ບໍ່ເລີຍ
+Very much	ຫຼາຍທີ່ສຸດ
+Write in any language.	ຂຽນເປັນພາສາໃດກໍໄດ້.
+Please choose the stars first.	ກະລຸນາເລືອກດາວກ່ອນ.
+Only totals are shown in Learning statistics. Comments are shown only if we pick them, with no name.	ສະຖິຕິການຮຽນສະແດງແຕ່ຍອດລວມ. ຄຳເຫັນຈະສະແດງກໍຕໍ່ເມື່ອພວກເຮົາເລືອກ, ໂດຍບໍ່ມີຊື່.
+Helped (4–5)	ໄດ້ຮັບປະໂຫຍດ (4–5)
+Most helpful menu	ເມນູທີ່ມີປະໂຫຍດທີ່ສຸດ
+Who answered	ຜູ້ຕອບ
+Helped, by Korean level	ປະໂຫຍດຕາມລະດັບພາສາເກົາຫຼີ
+Groups with fewer than 5 answers show –.	ກຸ່ມທີ່ມີຄຳຕອບໜ້ອຍກວ່າ 5 ສະແດງເປັນ –.
+Learners' words	ຄຳເວົ້າຂອງຜູ້ຮຽນ
+Gender	ເພດ
+Age	ອາຍຸ
+You are…	ເຈົ້າແມ່ນ…
+Your Korean level	ລະດັບພາສາເກົາຫຼີຂອງເຈົ້າ
+Male	ຊາຍ
+Female	ຍິງ
+Prefer not to say	ບໍ່ຢາກຕອບ
+Under 20	ຕ່ຳກວ່າ 20
+Language course	ຮຽນພາສາ
+Undergraduate	ປະລິນຍາຕີ
+Graduate	ປະລິນຍາໂທ-ເອກ
+Exchange	ນັກສຶກສາແລກປ່ຽນ
+Other	ອື່ນໆ
+No TOPIK	ບໍ່ມີ TOPIK
+Yes	ແມ່ນ
+No	ບໍ່
+Maybe	ອາດຈະ
+Anything to make the app better? (optional)	ມີຂໍ້ສະເໜີເພື່ອໃຫ້ແອັບດີຂຶ້ນບໍ? (ບໍ່ບັງຄັບ)
