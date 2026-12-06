@@ -583,6 +583,8 @@ function renderSearch(){
 /* ---------- render and routing ---------- */
 function render(){
   const view = $("view");
+  /* v1.112.0 (RYU 2026-12-06 "검색시 불필요한 자료까지 나온다"): while searching, the whole lesson head (picture, title, tips) hides, like SpeakWorld */
+  document.documentElement.classList.toggle("qon", !!query);
   if (query){ $("band").hidden = true; $("controls").hidden = true; view.replaceChildren(...renderSearch()); return; }
   $("band").hidden = false; $("controls").hidden = false;
   const b = bundle(S.code);
@@ -1277,6 +1279,7 @@ JC.tour = jcTour.again;
       note: "Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved."}).map(([k, v]) => [k, UX[v] || v]))});
   function open(push){ try { stopPlay(); } catch (e) {} XO = true; query = ""; const q = $("q"); if (q) q.value = ""; R.classList.add("xlon"); render();
     if (push) try { history.pushState(null, "", "#tr"); } catch (e) {}
+    { const m = document.querySelector("#app .menubox") || $("sheet"); if (m){ const y = m.getBoundingClientRect().top + scrollY - 8; if (Math.abs(scrollY - y) > 40 && scrollY > y) scrollTo({top: Math.max(0, y)}); } }   // v1.112.0: from the dock 🔍 deep in a lesson, land on the menu row
     if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }
   function close(){ if (!XO) return; XO = false; R.classList.remove("xlon"); }
   /* 총 번역 · 이번 달 번역 under the title (this app's stats sheet, ?tr=1, 5 min cache) */
@@ -1292,6 +1295,13 @@ JC.tour = jcTour.again;
   document.addEventListener("input", e => { if (XO && e.target && e.target.id === "q"){ close(); history.replaceState(null, "", "#" + S.code); } }, true);
   document.addEventListener("keydown", e => { if (XO && e.key === "Escape"){ const b = document.querySelector(".xl-big"); if (b) b.remove(); } }, true);
   addEventListener("hashchange", () => { const tr = location.hash === "#tr"; if (tr && !XO) open(false); else if (!tr && XO){ close(); render(); } });
+  /* v1.112.0 (RYU 2026-12-06): 🔍 next to ⌂ in the bottom dock opens this 번역 page from anywhere (the top search box is out of sight once scrolled; the sticky band is full).
+     The dock also stays on the 번역 page; its play buttons first close the page and draw the lesson again. Same as SpeakWorld v1.91.0. */
+  (function dkSearch(n){ const hm = document.querySelector("#dock .dkhome"); if (!hm){ if (n < 40) setTimeout(() => dkSearch(n + 1), 250); return; } if (hm.parentNode.querySelector(".dksrch")) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "dksrch"; b.setAttribute("aria-label", U("Translate")); b.title = U("Translate");
+    b.innerHTML = '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>';
+    b.onclick = () => { if (XO){ try { XLATE.focus(); } catch (e) {} return; } XLATE.open(); }; hm.after(b); })(0);
+  document.addEventListener("click", e => { if (!XO) return; const t = e.target.closest && e.target.closest("#dock .dkgo,#dock .dkmp"); if (t){ close(); try { history.replaceState(null, "", "#" + S.code); } catch (er) {} render(); } }, true);
   XLATE.button(document.querySelector("label.search"));
   if (location.hash === "#tr") open(false);
 })();
