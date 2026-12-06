@@ -632,32 +632,30 @@ JB-A-01 | Jeonbuk प्रदेश
 JB-A-02 | Jeonju सहर
 JB-A-03 | Jeonbuk को प्रकृति र ऋतुहरू
 JB-A-04 | Jeonju मा किन अध्ययन गर्ने?
-JB-B-01 | Star Center
-JB-B-02 | Star Garden र अजेलिया फूलहरू
-JB-B-03 | नाटकहरूमा क्याम्पस
-JB-B-04 | जङ्गलका तीन झुपडी
-JB-B-05 | अध्ययन र आराम गर्ने ठाउँहरू
+JB-A-05 | Hanji: कोरियाली कागज
+JB-A-06 | Pansori र Daesaseup प्रतियोगिता
+JB-A-07 | Joseon राजवंशको उत्पत्ति
+JB-A-08 | Jeonju अन्तर्राष्ट्रिय चलचित्र महोत्सव
+JB-A-09 | वर्षभरिका Jeonju महोत्सवहरू
+JB-A-10 | Jeonbuk वरपरका महोत्सवहरू
+JB-B-01 | जोन्बुक राष्ट्रिय विश्वविद्यालय
+JB-B-02 | जोन्जु विश्वविद्यालय
+JB-B-03 | गुन्सान नर्सिङ कलेज
 JB-C-01 | Jeonju Hanok गाउँ
 JB-C-02 | Gyeonggijeon, Jeondong क्याथेड्रल, Pungnammun
 JB-C-03 | Omokdae, भित्तेचित्र गाउँ, Nambu बजार
 JB-C-04 | Deokjin पार्क र वनस्पति उद्यान
+JB-C-05 | Gunsan
+JB-C-06 | Namwon
+JB-C-07 | Muju
+JB-C-08 | Buan र Gochang
 JB-D-01 | Jeonju Bibimbap
 JB-D-02 | सिमीको टुसाको सुप र Moju
 JB-D-03 | Hanjeongsik, Gamaek र Makgeolli का गल्लीहरू
 JB-D-04 | सडकका खाजा र रात्रि बजार
-JB-E-01 | Hanji: कोरियाली कागज
-JB-E-02 | Pansori र Daesaseup प्रतियोगिता
-JB-E-03 | Joseon राजवंशको उत्पत्ति
-JB-F-01 | Jeonju अन्तर्राष्ट्रिय चलचित्र महोत्सव
-JB-F-02 | वर्षभरिका Jeonju महोत्सवहरू
-JB-F-03 | Jeonbuk वरपरका महोत्सवहरू
-JB-G-01 | Gunsan
-JB-G-02 | Namwon
-JB-G-03 | Muju
-JB-G-04 | Buan र Gochang
-JB-H-01 | Jeonju मा आवतजावत
-JB-H-02 | जीवनयापन खर्च र किनमेल
-JB-H-03 | Jeonju को स्थानीय बोली
+JB-E-01 | जोन्बुकमा आवतजावत
+JB-E-02 | जीवनयापन खर्च र किनमेल
+JB-E-03 | जोन्बुकको स्थानीय भाषिका
 HP-A-01 | यो एप के हो?
 HP-A-02 | मेनुको परिचय
 HP-A-03 | आवाज र पठन

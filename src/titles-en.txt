@@ -644,29 +644,27 @@ JB-A-01 | Jeonbuk State
 JB-A-02 | The City of Jeonju
 JB-A-03 | Nature and Seasons of Jeonbuk
 JB-A-04 | Why Study in Jeonju?
-JB-B-01 | The Star Center
-JB-B-02 | Star Garden and the Azaleas
-JB-B-03 | The Campus in Dramas
-JB-B-04 | Three Huts in the Forest
-JB-B-05 | Places to Study and Rest
+JB-A-05 | Hanji: Korean Paper
+JB-A-06 | Pansori and the Daesaseup Contest
+JB-A-07 | Roots of the Joseon Dynasty
+JB-A-08 | Jeonju International Film Festival
+JB-A-09 | Jeonju Festivals Through the Year
+JB-A-10 | Festivals Around Jeonbuk
+JB-B-01 | Jeonbuk National University
+JB-B-02 | Jeonju University
+JB-B-03 | Kunsan College of Nursing
 JB-C-01 | Jeonju Hanok Village
 JB-C-02 | Gyeonggijeon, Jeondong Cathedral, Pungnammun
 JB-C-03 | Omokdae, Mural Village, Nambu Market
 JB-C-04 | Deokjin Park and the Arboretum
+JB-C-05 | Gunsan
+JB-C-06 | Namwon
+JB-C-07 | Muju
+JB-C-08 | Buan and Gochang
 JB-D-01 | Jeonju Bibimbap
 JB-D-02 | Bean Sprout Soup and Moju
 JB-D-03 | Hanjeongsik, Gamaek and Makgeolli Alleys
 JB-D-04 | Street Snacks and the Night Market
-JB-E-01 | Hanji: Korean Paper
-JB-E-02 | Pansori and the Daesaseup Contest
-JB-E-03 | Roots of the Joseon Dynasty
-JB-F-01 | Jeonju International Film Festival
-JB-F-02 | Jeonju Festivals Through the Year
-JB-F-03 | Festivals Around Jeonbuk
-JB-G-01 | Gunsan
-JB-G-02 | Namwon
-JB-G-03 | Muju
-JB-G-04 | Buan and Gochang
-JB-H-01 | Getting Around Jeonju
-JB-H-02 | Living Costs and Shopping
-JB-H-03 | Jeonju Dialect
+JB-E-01 | Getting Around Jeonbuk
+JB-E-02 | Living Costs and Shopping
+JB-E-03 | Jeonbuk Dialect
