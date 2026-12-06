@@ -34,25 +34,7 @@ function page(x){
   TITLES.push(x.code + " | " + x.en);
 }
 
-/* ================= A 전북알아보기 (RYU 2026-12-06: old E 전통과 문화 → A-05..07, F 축제와 행사 → A-08..10) ================= */
-page({code: "JB-A-04", t: "전주에서 공부하면 좋은 점", en: "Why Study in Jeonju?", pic: ["jju_aerial.jpg", `${K("전주대학교", "jeonjudaehakgyo")}: the JJ University campus`],
-  lead: `Seoul is exciting, but many students say the best years of their life were in Jeonju. ${K("전주에서 공부해요!")} Here is why.`,
-  facts: [["Where", `the center of ${K("전북특별자치도", "jeonbuk teukbyeoljachido")}, in the southwest of Korea`],
-    ["Your school", `${K("전주대학교", "jeonjudaehakgyo")}, JJ University, “the place for superstars”`],
-    ["Known for", "food, the Hanok Village, hanji paper, pansori, the film festival"],
-    ["Size", "about 640,000 people: a real city, but never too crowded"],
-    ["To Seoul", "about 1 hour 40 minutes by KTX"]],
-  secs: [["Real Korea, every day", `In Jeonju, old Korea is not in a museum. You walk past tiled roofs, eat in 60-year-old soup restaurants and hear ${K("판소리", "pansori")} at a festival.`, "You learn Korean culture just by living here."],
-    ["Learn Korean faster", "In Seoul it is easy to live in English. In Jeonju people speak Korean with you every day: at the market, on the bus, at the café.", `Shop owners are patient and kind. When you try Korean, they smile and say ${K("한국말 잘하네!", "hangungmal jalhane")}`],
-    ["Easy on your wallet", "Rent, food and transport cost less than in Seoul. A full Korean meal with many side dishes costs about the same as a fast-food set in Seoul.", "You can save money and still eat the best food in Korea."],
-    ["Safe and comfortable", "Jeonju is calm and safe, day and night. Buses go everywhere in the city, and the mountains and the sea are close for weekend trips."]],
-  jj: `At JJ University you are not one student in a crowd. Professors know your name, the English track gives you classes in English, and the International Office helps you from your first day. The Hanok Village is about 20 minutes away by taxi.`,
-  say: [["저는 전주대학교 유학생이에요.", "I am an international student at Jeonju University."], ["전주가 정말 좋아요.", "I really like Jeonju."]],
-  know: [["Study and travel", "공부하면서 여행하기", `From Jeonju you can reach Seoul, Busan, the West Sea and big mountains in 1 to 3 hours. Many students travel every month.`],
-    ["Make Korean friends", "한국 친구 사귀기", `Join a club ${K("동아리", "dongari")}, a language exchange or a buddy program at school. Jeonju people are known as warm and friendly.`]],
-  when: [["Telling someone where you study", "전주에서 공부하고 있어요.", "I'm studying in Jeonju."], ["When someone asks if you like it", "네, 음식도 맛있고 사람들도 친절해요.", "Yes, the food is good and the people are kind."]],
-  terms: [["유학생", "yuhaksaeng", "international student"], ["유학", "yuhak", "studying abroad"], ["생활", "saenghwal", "life, daily living"], ["친절하다", "chinjeolhada", "kind"], ["안전하다", "anjeonhada", "safe"], ["물가", "mulga", "prices, cost of living"]]});
-
+/* ================= A 전북알아보기 (RYU 2026-12-06: A-04 전주에서 공부하면 좋은 점 removed; old E 전통과 문화 → A-04..06, F 축제와 행사 → A-07..09) ================= */
 page({code: "JB-A-01", t: "전북특별자치도", en: "Jeonbuk State", pic: ["plain.jpg", `${K("호남평야", "honampyeongya")}: the wide rice fields of Jeonbuk`],
   facts: [["Full name", `${K("전북특별자치도", "jeonbuk teukbyeoljachido")}<br>Jeonbuk State (since January 2024)`],
     ["Short name", `${K("전북", "jeonbuk")}: “north ${K("전라도", "jeollado")}”`],
@@ -293,8 +275,8 @@ page({code: "JB-D-04", t: "길거리 간식과 야시장", en: "Street Snacks an
   when: [["Asking what's popular", "뭐가 제일 잘 나가요?", "What sells the best?"], ["Taking it to go", "포장해 주세요.", "To go, please."]],
   terms: [["간식", "gansik", "snack"], ["길거리", "gilgeori", "street"], ["야시장", "yasijang", "night market"], ["선물", "seonmul", "gift"], ["줄", "jul", "line, queue"], ["포장", "pojang", "wrapping, take-out"]]});
 
-/* ----- A-05..07 (was E 전통과 문화) ----- */
-page({code: "JB-A-05", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg", `${K("한지", "hanji")}: traditional Korean paper`],
+/* ----- (A-04..06, was E 전통과 문화) ----- */
+page({code: "JB-A-04", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg", `${K("한지", "hanji")}: traditional Korean paper`],
   facts: [["What is it?", "traditional Korean paper made by hand"],
     ["Made from", `the bark of the paper mulberry tree ${K("닥나무", "dangnamu")}`],
     ["Strong", `an old saying: “paper lasts 1,000 years, silk 500” ${K("지천년 견오백", "jicheonnyeon gyeonobaek")}`],
@@ -310,7 +292,7 @@ page({code: "JB-A-05", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg"
   when: [["Booking a class", "한지 체험 예약할 수 있어요?", "Can I book a hanji class?"]],
   terms: [["종이", "jongi", "paper"], ["전통", "jeontong", "tradition"], ["만들다", "mandeulda", "to make"], ["부채", "buchae", "hand fan"], ["등", "deung", "lamp"], ["체험", "cheheom", "hands-on experience"]]});
 
-page({code: "JB-A-06", t: "판소리와 전주대사습놀이", en: "Pansori and the Daesaseup Contest", pic: ["pansori.jpg", `A ${K("판소리", "pansori")} performance`],
+page({code: "JB-A-05", t: "판소리와 전주대사습놀이", en: "Pansori and the Daesaseup Contest", pic: ["pansori.jpg", `A ${K("판소리", "pansori")} performance`],
   facts: [[K("판소리", "pansori"), "one singer and one drummer tell a long story in song"],
     ["UNESCO", "Intangible Cultural Heritage of Humanity (2003)"],
     [K("전주대사습놀이", "jeonju daesaseupnori"), "a famous contest for traditional music, from the Joseon Dynasty"],
@@ -326,7 +308,7 @@ page({code: "JB-A-06", t: "판소리와 전주대사습놀이", en: "Pansori and
   when: [["Cheering at a concert", "잘한다!", "Great job!"]],
   terms: [["소리", "sori", "sound, voice, song"], ["노래", "norae", "song"], ["북", "buk", "drum"], ["공연", "gongyeon", "performance"], ["대회", "daehoe", "contest"], ["관객", "gwangaek", "audience"]]});
 
-page({code: "JB-A-07", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dynasty", pic: ["gyeonggijeon.jpg", `${K("경기전", "gyeonggijeon")}`],
+page({code: "JB-A-06", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dynasty", pic: ["gyeonggijeon.jpg", `${K("경기전", "gyeonggijeon")}`],
   facts: [["Joseon Dynasty", "1392 to 1897 (then the Korean Empire to 1910)"],
     ["Royal family", `the ${K("전주 이씨", "jeonju issi")} Lee family from Jeonju`],
     [K("어진", "eojin"), "the royal portrait of King Taejo, kept at Gyeonggijeon"],
@@ -342,8 +324,8 @@ page({code: "JB-A-07", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dy
   when: [["Asking a guide", "이 그림은 누구예요?", "Who is in this painting?"]],
   terms: [["왕조", "wangjo", "dynasty"], ["역사", "yeoksa", "history"], ["기록", "girok", "record"], ["지키다", "jikida", "to protect"], ["박물관", "bangmulgwan", "museum"], ["유산", "yusan", "heritage"]]});
 
-/* ----- A-08..10 (was F 축제와 행사) ----- */
-page({code: "JB-A-08", t: "전주국제영화제", en: "Jeonju International Film Festival", pic: ["jiff.jpg", `${K("전주국제영화제", "jeonju gukje yeonghwaje")} (JIFF)`],
+/* ----- (A-07..09, was F 축제와 행사) ----- */
+page({code: "JB-A-07", t: "전주국제영화제", en: "Jeonju International Film Festival", pic: ["jiff.jpg", `${K("전주국제영화제", "jeonju gukje yeonghwaje")} (JIFF)`],
   facts: [["Started", "2000"],
     ["When", "every spring (around late April to May), about 10 days"],
     ["Known for", "independent, new and creative films from around the world"],
@@ -359,7 +341,7 @@ page({code: "JB-A-08", t: "전주국제영화제", en: "Jeonju International Fil
   when: [["Buying a ticket", "이 영화 아직 자리 있어요?", "Are there still seats for this movie?"]],
   terms: [["영화", "yeonghwa", "movie, film"], ["영화제", "yeonghwaje", "film festival"], ["감독", "gamdok", "director"], ["자막", "jamak", "subtitles"], ["표", "pyo", "ticket"], ["예매", "yemae", "advance booking"]]});
 
-page({code: "JB-A-09", t: "전주의 축제들", en: "Jeonju Festivals Through the Year", pic: ["festival.jpg", "Festival of Korean Intangible Cultural Heritage in Jeonju"],
+page({code: "JB-A-08", t: "전주의 축제들", en: "Jeonju Festivals Through the Year", pic: ["festival.jpg", "Festival of Korean Intangible Cultural Heritage in Jeonju"],
   facts: [["Spring", "Jeonju International Film Festival, Hanji Culture Festival"],
     ["Autumn", `Jeonju International Sori Festival, Bibimbap Festival`],
     ["Year round", "street performances and events in the Hanok Village"],
@@ -375,7 +357,7 @@ page({code: "JB-A-09", t: "전주의 축제들", en: "Jeonju Festivals Through t
   when: [["Asking about a festival", "축제는 언제까지 해요?", "Until when is the festival?"]],
   terms: [["축제", "chukje", "festival"], ["행사", "haengsa", "event"], ["무료", "muryo", "free (of charge)"], ["공연", "gongyeon", "show, performance"], ["포스터", "poseuteo", "poster"], ["참가하다", "chamgahada", "to take part"]]});
 
-page({code: "JB-A-10", t: "전북의 축제", en: "Festivals Around Jeonbuk", pic: ["gimje.jpg", `The dragon at ${K("벽골제", "byeokgolje")}, ${K("김제", "gimje")}`],
+page({code: "JB-A-09", t: "전북의 축제", en: "Festivals Around Jeonbuk", pic: ["gimje.jpg", `The dragon at ${K("벽골제", "byeokgolje")}, ${K("김제", "gimje")}`],
   facts: [[K("김제지평선축제", "gimje jipyeongseon chukje"), "Gimje Horizon Festival: rice farming culture, in autumn"],
     [K("남원 춘향제", "namwon chunhyangje"), "a spring festival for Korea's most famous love story"],
     [K("무주 반딧불축제", "muju bandeutbul chukje"), "Muju Firefly Festival, in late summer"],
