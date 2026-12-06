@@ -1,4 +1,4 @@
-/* core look v1.7 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
+/* core look v1.8 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The look of the lesson screens that both apps share rule for rule (word cards, sentence lines, dialogues, quizzes, player, info pages …),
    taken out of each app's src/app.css on 2026-11-28 (RYU: "메인 콘텐츠에서도 동일한 유형으로 보여주는 방법 등은 공통으로").
@@ -241,8 +241,10 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
   table{font-size:12.5px}
   th{font-size:12px}
   th,td{padding:7px 5px}
-  .tablewrap td,.tablewrap th{word-break:keep-all}   /* phone tables a step smaller, words not split (RYU 2026-11-18, v1.90) */
-  td:first-child{white-space:nowrap}
+  .tablewrap td,.tablewrap th{word-break:keep-all;overflow-wrap:break-word}
+  .tablewrap th{white-space:normal}   /* v1.8: long headers (보통 (친구, 아랫사람에게)) wrap on the phone instead of widening the table */   /* phone tables a step smaller, words not split (RYU 2026-11-18, v1.90) */
+  /* v1.8 (RYU 2026-12-07): the first column may wrap at spaces too. It used to stay on one line, so a long first cell
+     ("있다 to have · 있다 to be (somewhere)") pushed the last column (예) off the phone screen. keep-all still keeps words whole. */
   .pair{font-size:15px}
   .band .tlo{font-size:15px}
   .sec>h3{font-size:16px}
