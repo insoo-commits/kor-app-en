@@ -1,4 +1,4 @@
-/* core design v1.81 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.83 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1437,3 +1437,10 @@ html body #app#app#app#app #view .info .terms .ko{font-size:calc(var(--ts-sm) / 
    (Korean --ts-sm bold, meaning --ts-cap), so the line no longer matches the box heading (--ts-body). */
 html body #app#app#app#app #view .info .says .ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
 html body #app#app#app#app #view .info .says .m{font-size:calc(var(--ts-cap) / var(--tzn))!important}
+
+/* §76 (RYU 2026-12-06, as SpeakWorld v1.94): the Korean text of the playing line turns the playing colour (colour only, nothing moves;
+   pronunciation and meaning unchanged), and .kara = a soft highlighter glow behind the part being read (core play v1.9 sets --kx/--ky/--ka). v1.83: text = --a2 (blue in both apps; JeyCampus --now-bar is gold). */
+html body #app#app#app#app .now .k,html body #app#app#app#app .k.now{color:var(--a2,var(--now-bar))!important}
+html body #app#app#app#app .kara{background-image:radial-gradient(ellipse 2.75em .72em at var(--kx,0) var(--ky,0),rgba(255,212,0,calc(.8*var(--ka,0))),rgba(255,212,0,calc(.45*var(--ka,0))) 40%,transparent 100%);background-repeat:no-repeat}
+:root[data-theme="dark"] body #app#app#app#app .kara{background-image:radial-gradient(ellipse 2.75em .72em at var(--kx,0) var(--ky,0),rgba(255,200,0,calc(.5*var(--ka,0))),rgba(255,200,0,calc(.25*var(--ka,0))) 40%,transparent 100%)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body #app#app#app#app .kara{background-image:radial-gradient(ellipse 2.75em .72em at var(--kx,0) var(--ky,0),rgba(255,200,0,calc(.5*var(--ka,0))),rgba(255,200,0,calc(.25*var(--ka,0))) 40%,transparent 100%)}}

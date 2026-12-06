@@ -1,4 +1,4 @@
-/* core play v1.8 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.9 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -18,7 +18,10 @@
    snapLater, flipCard, log})  and takes the functions it uses from PL (P, playSingle, playBundle, stopPlay …).
    Kept in the app: the audio pack (AP), flipCard (the card look),
    lg = the meaning language's clip / voice code ("lo"; JeyCampus: the chosen explanation language).
-   Per-app value from window.APPCFG.play (app-config.js): title = the lock-screen title. */
+   Per-app value from window.APPCFG.play (app-config.js): title = the lock-screen title. 
+   v1.9 (RYU 2026-12-06, as SpeakWorld v1.94): while a Korean clip plays, a soft highlighter glow follows the part being read in
+   the Korean text (.k) of the playing line (.now): the clip is decoded once to find where the voice is, and the voiced time is spread
+   over the letters. Colour only (CSS background with --kx/--ky/--ka, core design §76), the letters never move. */
 window.makePlay = function(A){
   const C = (window.APPCFG && window.APPCFG.play) || {}, LG = A.lg;
   const {$, h, ico, T, S, IDX, byCode, AP, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard} = A, ST = {log: A.log};
@@ -37,6 +40,40 @@ window.makePlay = function(A){
   let AEL = null;
   const hasClip = (lang, text) => AP.has(clipKey(lang === "lo" ? LG : lang, lang === "lo" ? cleanLo(text) : cleanKo(text)));   // "lo" = the meaning language (LG)
   /* a ready-made clip when there is one, the device's voice otherwise */
+  /* v1.9 highlighter glow (see the note at the top) */
+  const KENV = {}; let KCTX = null, KGEN = 0;
+  const KSEG = (() => { try { return new Intl.Segmenter(undefined, {granularity: "grapheme"}); } catch (e) { return null; } })();
+  function kenv(key, url){ if (KENV[key]) return KENV[key];
+    KENV[key] = fetch(url).then(r => r.arrayBuffer()).then(b => new Promise((ok, no) => { if (!KCTX){ const C = window.OfflineAudioContext || window.webkitOfflineAudioContext; KCTX = new C(1, 1, 24000); } const pr = KCTX.decodeAudioData(b, ok, no); if (pr && pr.then) pr.then(ok, no); })).then(ab => {
+      const d = ab.getChannelData(0), fl = Math.round(ab.sampleRate * .01), n = Math.floor(d.length / fl), e = new Float32Array(n); let mx = 0;
+      for (let i = 0; i < n; i++){ let s2 = 0; for (let j = i * fl, J = j + fl; j < J; j++) s2 += d[j] * d[j]; e[i] = Math.sqrt(s2 / fl); if (e[i] > mx) mx = e[i]; }
+      const v = new Uint8Array(n); for (let i = 0; i < n; i++) v[i] = e[i] > mx * .1 ? 1 : 0;
+      for (let i = 0; i < n;){ if (v[i]){ i++; continue; } let j = i; while (j < n && !v[j]) j++; if (i > 0 && j < n && j - i < 9) for (let q = i; q < j; q++) v[q] = 1; i = j; }   // gaps under 90 ms count as voice
+      const cum = new Float32Array(n + 1); for (let i = 0; i < n; i++) cum[i + 1] = cum[i] + v[i]; return {cum, tot: cum[n] || 1, n};
+    }).catch(() => null);
+    return KENV[key]; }
+  function karaEl(){ const n = document.querySelector(".now"); return n ? (n.classList.contains("k") ? n : n.querySelector(".k")) : null; }
+  function karaMap(t){ if (t._km && t._kmt === t.textContent) return t._km; const g = []; let tot = 0; const w = document.createTreeWalker(t, NodeFilter.SHOW_TEXT);
+    for (let nd; (nd = w.nextNode());){ const s = nd.nodeValue, parts = KSEG ? [...KSEG.segment(s)].map(x => [x.index, x.segment]) : [...s].map((c, i) => [i, c]);
+      for (const [i, c] of parts){ const wt = /^\s+$/.test(c) ? .35 : /^[\p{P}\p{S}]+$/u.test(c) ? .15 : 1; g.push({nd, i, l: c.length, a: tot, b: tot + wt}); tot += wt; } }
+    t._km = {g, tot: tot || 1}; t._kmt = t.textContent; return t._km; }
+  function karaOff(t){ if (!t) return; t.classList.remove("kara"); t.style.removeProperty("--kx"); t.style.removeProperty("--ky"); t.style.removeProperty("--ka"); }
+  function kara(key, url, a, alive){ const gen = ++KGEN; document.querySelectorAll(".kara").forEach(karaOff);
+    let env = null, x = null, y = null, al = 0, last = null; kenv(key, url).then(r => { env = r; }); const rng = document.createRange();
+    const step = () => { if (gen !== KGEN){ if (last && last !== karaEl()) karaOff(last); return; }
+      const t = karaEl(); if (last && last !== t) karaOff(last); last = t;
+      if (!alive() || a.ended){ karaOff(t); return; }
+      if (t && a.duration){ const ct = a.currentTime; let p;
+        if (env){ const f = Math.min(env.n, Math.max(0, Math.floor(ct * 100))); p = env.cum[f] / env.tot; } else p = Math.min(1, Math.max(0, (ct - .22) / Math.max(.3, a.duration - .95)));
+        al += ((p > 0 && p < 1 && !a.paused ? 1 : 0) - al) * .18;
+        const m = karaMap(t), pos = p * m.tot, c = m.g.find(q => q.b > pos) || m.g[m.g.length - 1];
+        if (c){ try { rng.setStart(c.nd, c.i); rng.setEnd(c.nd, c.i + c.l);
+          const r = rng.getClientRects()[0] || rng.getBoundingClientRect(), tr = t.getBoundingClientRect(), sc = t.offsetWidth && tr.width ? t.offsetWidth / tr.width : 1;
+          const fr = Math.min(1, Math.max(0, (pos - c.a) / Math.max(.01, c.b - c.a))), tx = (r.left + r.width * fr - tr.left) * sc, ty = (r.top + r.height / 2 - tr.top) * sc;
+          if (x === null || Math.abs(ty - y) > 4){ x = tx; y = ty; } else x += (tx - x) * .15;
+          t.classList.add("kara"); t.style.setProperty("--kx", x.toFixed(1) + "px"); t.style.setProperty("--ky", y.toFixed(1) + "px"); t.style.setProperty("--ka", al.toFixed(3)); } catch (e) {} } }
+      requestAnimationFrame(step); };
+    requestAnimationFrame(step); }
   function speakOne(text, lao, male){   // male: TOPIK listening lines of 남자 (own clips "km", RYU 2026-11-21)
     return new Promise(res => {
       const t = lao ? cleanLo(text) : cleanKo(text);
@@ -58,6 +95,7 @@ window.makePlay = function(A){
           AEL.onended = end; AEL.onerror = () => { if (!fin) tts(); };
           AEL.src = url; AEL.playbackRate = +S.rate || 1; CLIP = true;
           const pr = AEL.play(); if (pr && pr.catch) pr.catch(() => { if (!fin) tts(); });
+          if (!lao) kara(key, url, AEL, () => !fin);
           setTimeout(end, 8000 + t.length * 600);
         } catch (e) { tts(); }
       };
@@ -106,6 +144,7 @@ window.makePlay = function(A){
   function ctrSoon(el){ requestAnimationFrame(() => { if (el.isConnected) follow(el); }); setTimeout(() => { if (el.isConnected && el.classList.contains("now")) follow(el); }, 400); }
   function mark(el){
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
+    document.querySelectorAll(".kara").forEach(k => { if (!el || !el.contains(k)) karaOff(k); });
     if (el && el.isConnected){ el.classList.add("now"); if (P.mode !== "single") follow(el); }
   }
   function showPlayer(text){
