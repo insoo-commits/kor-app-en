@@ -838,7 +838,7 @@ html body #intro.P#intro.P .menus .mt .g{display:none}
 html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 
 /* v1.118.0 RYU 2026-12-06 (= PhasaKAO): big Korean title 한국어 배우기 + one yellow sub line (.losub, yellow from core design.css) */
-#intro .hero h1.ko,#intro.m .hero h1.ko{font-family:var(--ko);letter-spacing:-.02em;line-height:1.08}
+#intro .hero h1.ko,#intro.m .hero h1.ko{font-family:var(--ko);letter-spacing:-.02em;line-height:1.08;white-space:nowrap;overflow:hidden}
 #intro.P .hero h1.ko{font-size:calc(var(--ib0) * 2.2)}
 #intro.T .hero h1.ko{font-size:calc(var(--ib0) * 3.4)}
 #intro.D .hero h1.ko{font-size:calc(var(--ib0) * 4.2)}

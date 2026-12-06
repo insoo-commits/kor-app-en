@@ -194,7 +194,7 @@ function langPill(){ const L = LANGS.find(x => x[0] === lang);
    (.losub, colour from core design.css), kept on one line by subFit(). AI translation, native check needed. */
 const SUB = {en:"Easy Korean for your campus life", zh:"轻松学韩语，助你校园生活", vi:"Tiếng Hàn dễ học cho đời sống đại học", uz:"Universitet hayoti uchun oson koreys tili", bn:"ক্যাম্পাস জীবনের জন্য সহজ কোরিয়ান", ne:"क्याम्पस जीवनका लागि सजिलो कोरियाली", mn:"Оюутанд зориулсан хялбар солонгос хэл", hi:"कैंपस जीवन के लिए आसान कोरियाई", my:"တက္ကသိုလ်ဘဝအတွက် လွယ်ကူတဲ့ ကိုရီးယားစာ", lo:"ພາສາເກົາຫຼີງ່າຍໆ ສຳລັບຊີວິດມະຫາວິທະຍາໄລ"};
 function heroCopy(){ const x = t(); return `
-  <h1 class="ko">한국어 배우기</h1>
+  <h1 class="ko">캠퍼스라이프 한국어</h1>   ${"" /* v1.118.1 RYU 2026-12-07: same as the main-screen title (body.html) */}
   <p class="losub">${esc(SUB[lang] || SUB.en)}</p>
   <p class="lead">${esc(x.lead)}</p>
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div class="snl"><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
@@ -433,8 +433,8 @@ function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return
   t.scrollIntoView({behavior: "smooth", block: "start"}); s.classList.remove("flash"); void s.offsetWidth; s.classList.add("flash"); }
 /* v1.87.0 (RYU 2026-12-04): on PC the top photo stops a little below the top of the language list; the page colour runs on below,
    so the language card and the pass sit on the photo's edge. Offsets are layout px (the html zoom does not change them). */
-/* the yellow sub line never wraps: shrink it (down to 70%) until it fits its column */
-function subFit(){ if (!box) return; box.querySelectorAll(".hero .losub").forEach(p => { p.style.fontSize = ""; const f = parseFloat(getComputedStyle(p).fontSize); let k = 1;
+/* the yellow sub line and the Korean title never wrap: shrink it (down to 70%) until it fits its column */
+function subFit(){ if (!box) return; box.querySelectorAll(".hero .losub, .hero h1.ko").forEach(p => { p.style.fontSize = ""; const f = parseFloat(getComputedStyle(p).fontSize); let k = 1;
   while (k > .7 && p.scrollWidth > p.clientWidth + 1){ k -= .04; p.style.fontSize = (f * k).toFixed(2) + "px"; } }); }
 function heroCut(){ if (!box) return; const h = box.querySelector(".hero"), L = box.querySelector(".lcard .langs");
   if (!h || !L || !box.classList.contains("D")){ if (h) h.classList.remove("cut"); return; }
