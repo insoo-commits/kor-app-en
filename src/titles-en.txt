@@ -667,3 +667,5 @@ JB-D-04 | Street Snacks and the Night Market
 JB-E-01 | Getting Around Jeonbuk
 JB-E-02 | Living Costs and Shopping
 JB-E-03 | Jeonbuk Dialect
+HP-A-04 | Poster
+HP-A-05 | How This App Works
