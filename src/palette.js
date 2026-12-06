@@ -7,15 +7,16 @@
 "use strict";
 /* hue in OKLCH degrees; k = how much of the old colourfulness to keep (gamut limits it further) */
 const HUES = {
-  zh: {h: 25, k: 1.15, name: "중국 · 붉은색"},
-  vi: {h: 52, k: 1.1, name: "베트남 · 주황"},
-  uz: {h: 195, k: 1.0, name: "우즈베키스탄 · 청록(사마르칸트 타일)"},
-  bn: {h: 155, k: 1.0, name: "방글라데시 · 초록"},
-  ne: {h: 5, k: 1.1, name: "네팔 · 진달래 붉은 분홍"},
-  mn: {h: 228, k: 1.15, name: "몽골 · 하늘색(국기의 푸른 하늘)"},
-  hi: {h: 335, k: 1.1, name: "인도 · 라니 핑크(사리 색)"},
-  my: {h: 80, k: 1.0, name: "미얀마 · 금색(파고다)"},
-  lo: {h: 290, k: 1.0, name: "라오스 · 남보라"}
+  /* v1.111 (RYU 2026-12-06): every language takes its country's flag colour (same colours as SpeakWorld) */
+  zh: {h: 27, k: 1.15, name: "중국 · 국기 빨강"},
+  vi: {h: 38, k: 1.15, name: "베트남 · 국기 빨강"},
+  uz: {h: 205, k: 1.05, name: "우즈베키스탄 · 국기 하늘색(청록)"},
+  bn: {h: 162, k: 1.0, name: "방글라데시 · 국기 초록"},
+  ne: {h: 14, k: 1.1, name: "네팔 · 국기 진홍"},
+  mn: {h: 236, k: 1.15, name: "몽골 · 국기 파랑(푸른 하늘)"},
+  hi: {h: 58, k: 1.15, name: "인도 · 국기 사프란"},
+  my: {h: 86, k: 1.0, name: "미얀마 · 국기 노랑"},
+  lo: {h: 270, k: 1.1, name: "라오스 · 국기 파랑"}
 };
 const lin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
 const gam = c => { const v = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055; return v * 255; };
