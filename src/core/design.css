@@ -1441,3 +1441,8 @@ html body #app#app#app#app #view .info .terms .ko,html body #app#app#app#app #vi
 /* §75b (RYU 2026-12-06 "TOPIK 워드가 아직도 큰 것들, 본문의 다른 글자들과 비교"): a word in a Words pill / word list = the body text size (--ts-sm, = the meaning beside it and the
    Korean in the page text, tables and answer choices); bold alone marks it. Useful sentences stay --ts-body. */
 html body #app#app#app#app #view .info .terms .ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+
+/* §75c (RYU 2026-12-06 "이렇게 말해요 한글 문장이 제목보다 큼, 아래 스타센터가 어디예요 정도로", 전주생활·대한민국): Useful sentences = the 이럴 때 이렇게 말해요 table
+   (Korean --ts-sm bold, meaning --ts-cap), so the line no longer matches the box heading (--ts-body). */
+html body #app#app#app#app #view .info .says .ko{font-size:calc(var(--ts-sm) / var(--tzn))!important}
+html body #app#app#app#app #view .info .says .m{font-size:calc(var(--ts-cap) / var(--tzn))!important}
