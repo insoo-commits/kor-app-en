@@ -1224,23 +1224,31 @@ html.tab .kbinfo>span{display:inline-flex}
 @media (max-width:600px){.stsw{display:flex}.stsw .stb{flex:1;padding:8px 10px}}
 /* v1.7 (RYU 2026-12-06): survey v2 (core stats v1.5, apps with APPCFG.stats.survey2): 3 parts, number before each question, 1–5 scale,
    2 columns on a wide screen; results = respondent mix bars + comments. Filled = chosen only (RYU design rule). */
-.sv2 .sv2sec{margin:18px 0 4px;padding-left:10px;border-left:3px solid var(--a1,var(--accent));font-size:16px;font-weight:700;color:var(--ink);line-height:1.35}
-.sv2 .sv2sec .ko{font-weight:400;color:var(--muted);font-size:13px}
-.sv2 .sv2sec small{display:inline-block;margin-left:8px;font-weight:400;font-size:12.5px;color:var(--muted)}
-.sv2 .sv2grid{display:grid;grid-template-columns:1fr;gap:0 28px}
-@container (min-width:720px){.sv2 .sv2grid{grid-template-columns:1fr 1fr}}
+.sv2{display:grid;gap:12px;margin:8px 0 4px}
+.sv2 .sv2head{display:flex;align-items:center;gap:10px}.sv2 .sv2head .svjey{height:46px;width:auto}.sv2 .sv2head .svq{margin:0;font-size:14px;color:var(--ink)}.sv2 .sv2head .ko{color:var(--muted)}
+.sv2box{border:1px solid var(--line);border-radius:14px;background:var(--sheet);overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sv2 .sv2sec{margin:0;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:9px 14px;background:color-mix(in srgb,var(--a1,var(--accent)) 7%,var(--sheet));border-bottom:1px solid var(--line);line-height:1.35}
+.sv2 .sv2t{padding-left:9px;border-left:3px solid var(--a1,var(--accent));font-size:15px;font-weight:700;color:var(--a1,var(--accent))}
+.sv2 .sv2t .ko{font-weight:400;font-size:13px;color:var(--muted)}
+.sv2 .sv2sec small{font-weight:400;font-size:12px;color:var(--muted)}
+.sv2 .sv2cnt{margin-left:auto;font-style:normal;font-size:12px;font-weight:500;color:var(--muted)}
+.sv2 .sv2body{padding:2px 14px 14px}
+.sv2 .sv2grid{display:grid;grid-template-columns:1fr;gap:0 32px}
 @media (min-width:900px){.sv2 .sv2grid{grid-template-columns:1fr 1fr}}
-.sv2 .sv2q .svq{margin:14px 0 6px}
-.sv2 .sv2n{display:inline-block;min-width:20px;color:var(--a1,var(--accent));font-weight:700}
-.sv2 .svstar{font-size:32px}
-.sv2 .sv2scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:440px}
-.sv2 .sv2scale button{border:1px solid var(--line);background:var(--sheet,#fff);color:var(--ink);border-radius:10px;padding:8px 0;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.sv2 .sv2q .svq{margin:12px 0 6px;font-size:14px;font-weight:600;color:var(--ink);line-height:1.4}
+.sv2 .sv2q .svq .ko{font-weight:400;font-size:12.5px;color:var(--muted)}
+.sv2 .sv2n{display:inline-block;min-width:18px;font-size:13px;color:var(--a1,var(--accent));font-weight:700}
+.sv2 .svstars{margin:2px 0}.sv2 .svstar{font-size:28px}
+.sv2 .svchip{font-size:13px;padding:4px 11px}
+.sv2 .sv2scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:400px}
+.sv2 .sv2scale button{border:1px solid var(--line);background:var(--sheet,#fff);color:var(--ink);border-radius:10px;padding:6px 0;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .sv2 .sv2scale button.on{background:var(--a1,var(--accent));border-color:transparent;color:#fff}
-.sv2 .sv2ends{display:flex;justify-content:space-between;max-width:440px;font-size:12px;color:var(--muted);margin-top:3px}
+.sv2 .sv2ends{display:flex;justify-content:space-between;max-width:400px;font-size:12px;color:var(--muted);margin-top:3px}
 .sv2 .svchip .ko{color:var(--muted)} .sv2 .svchip.on .ko{color:inherit;opacity:.85}
-.sv2 .sv2warn{margin:4px 0 0;font-size:13px;color:#C62828}
+.sv2 .sv2warn{margin:4px 0 0;font-size:12.5px;color:#C62828}
+.sv2 .svtext{font-size:14px}
 .sv2 .sv2foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
-.sv2 .sv2note{flex:1 1 240px;margin:0;font-size:12.5px;color:var(--muted)}
+.sv2 .sv2note{flex:1 1 240px;margin:0;font-size:12px;color:var(--muted)}
 .stmix{display:grid;gap:10px}
 .stmql{font-size:13px;color:var(--ink);margin-bottom:4px} .stmql .ko{color:var(--muted)}
 .stmbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:color-mix(in srgb,var(--muted) 15%,var(--sheet))}
@@ -1672,14 +1680,21 @@ html.tab #view .word>.line.head .p{font-size:19.2px}
 html.tab #view .word>.line.head .m{font-size:20.4px}
 @media (max-width:759px){html.tab #view .line .k{font-size:20.4px}html.tab #view .line .p{font-size:16.2px}html.tab #view .line .m{font-size:18.6px}html.tab #view .line .gl{font-size:15.6px}html.tab #view .line .gl .p{font-size:15px}html.tab #view .word>.line.head .k{font-size:24px}html.tab #view .word>.line.head .p{font-size:17.4px}html.tab #view .word>.line.head .m{font-size:18.6px}}
 html.tab .stsw .stb{font-size:18px}
-html.tab .sv2 .sv2sec{font-size:19.2px}
-html.tab .sv2 .sv2sec .ko{font-size:15.6px}
-html.tab .sv2 .sv2sec small{font-size:15px}
-html.tab .sv2 .svstar{font-size:38.4px}
-html.tab .sv2 .sv2scale button{font-size:18px}
+html.tab .sv2 .sv2head .svq{font-size:16.8px}
+html.tab .sv2 .sv2t{font-size:18px}
+html.tab .sv2 .sv2t .ko{font-size:15.6px}
+html.tab .sv2 .sv2sec small{font-size:14.4px}
+html.tab .sv2 .sv2cnt{font-size:14.4px}
+html.tab .sv2 .sv2q .svq{font-size:16.8px}
+html.tab .sv2 .sv2q .svq .ko{font-size:15px}
+html.tab .sv2 .sv2n{font-size:15.6px}
+html.tab .sv2 .svstar{font-size:33.6px}
+html.tab .sv2 .svchip{font-size:15.6px}
+html.tab .sv2 .sv2scale button{font-size:16.8px}
 html.tab .sv2 .sv2ends{font-size:14.4px}
-html.tab .sv2 .sv2warn{font-size:15.6px}
-html.tab .sv2 .sv2note{font-size:15px}
+html.tab .sv2 .sv2warn{font-size:15px}
+html.tab .sv2 .svtext{font-size:16.8px}
+html.tab .sv2 .sv2note{font-size:14.4px}
 html.tab .stmql{font-size:15.6px}
 html.tab .stq p{font-size:16.8px}
 html.tab .stq p.ko{font-size:15.6px}
@@ -4967,8 +4982,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-06 v1.115.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-06%20v1.115.0","audio/index-"+L+".js?v=2026-12-06%20v1.115.0","app.js?v=2026-12-06%20v1.115.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-06 v1.115.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-06%20v1.115.1","audio/index-"+L+".js?v=2026-12-06%20v1.115.1","app.js?v=2026-12-06%20v1.115.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
