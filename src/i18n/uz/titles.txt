@@ -643,29 +643,27 @@ JB-A-01 | Chonbuk maxsus avtonom viloyati
 JB-A-02 | Chonju shahri
 JB-A-03 | Chonbuk tabiati va toʻrt fasli
 JB-A-04 | Chonjuda oʻqishning afzalliklari
-JB-B-01 | Star Center
-JB-B-02 | Star bogʻi va azaliya gulzori
-JB-B-03 | Seriallardagi kampus
-JB-B-04 | Oʻrmondagi uchta kulba
-JB-B-05 | Oʻqish va dam olish joylari
+JB-A-05 | Hanji (koreys qogʻozi)
+JB-A-06 | Pansori va Chonju Tesasup musobaqasi
+JB-A-07 | Joson sulolasining ildizi
+JB-A-08 | Chonju xalqaro kinofestivali
+JB-A-09 | Chonju festivallari
+JB-A-10 | Chonbuk festivallari
+JB-B-01 | Chonbuk milliy universiteti
+JB-B-02 | Chonju universiteti
+JB-B-03 | Kunsan hamshiralik kolleji
 JB-C-01 | Chonju Hanok qishlogʻi
 JB-C-02 | Kyonggijon · Jondong sobori · Pungnammun
 JB-C-03 | Omokde · devoriy rasmlar qishlogʻi · Nambu bozori
 JB-C-04 | Tokjin bogʻi va botanika bogʻi
+JB-C-05 | Kunsan
+JB-C-06 | Namvon
+JB-C-07 | Muju
+JB-C-08 | Puan va Kochang
 JB-D-01 | Chonju pibimbapi
 JB-D-02 | Kongnamul kukpap va moju
 JB-D-03 | Hanjongsik · kamek · makkolli koʻchasi
 JB-D-04 | Koʻcha taomlari va tungi bozor
-JB-E-01 | Hanji (koreys qogʻozi)
-JB-E-02 | Pansori va Chonju Tesasup musobaqasi
-JB-E-03 | Joson sulolasining ildizi
-JB-F-01 | Chonju xalqaro kinofestivali
-JB-F-02 | Chonju festivallari
-JB-F-03 | Chonbuk festivallari
-JB-G-01 | Kunsan
-JB-G-02 | Namvon
-JB-G-03 | Muju
-JB-G-04 | Puan va Kochang
-JB-H-01 | Chonju transporti
-JB-H-02 | Turmush xarajatlari va xarid
-JB-H-03 | Chonju shevasi
+JB-E-01 | Chonbukda harakatlanish
+JB-E-02 | Turmush xarajatlari va xarid
+JB-E-03 | Chonbuk shevasi

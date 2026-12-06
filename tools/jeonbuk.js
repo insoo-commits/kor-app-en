@@ -24,7 +24,7 @@ function page(x){
   if (x.lead) s += `<p class="jblead">${x.lead}</p>`;
   s += box("ib-f", hd("Quick facts", "기본 정보"), fig ? `<div class="top2"><div>${fig}</div><div>${facts(x.facts)}</div></div>` : facts(x.facts));
   s += `<div class="ibs">` + x.secs.map(([h, ...ps]) => box("", hd(...[].concat(h)), ps.map(p => p.startsWith("<figure") ? p : `<p>${p}</p>`).join(""))).join("")
-     + (x.jj ? box("ib-j", hd("★ For JJ University students", "전주대 유학생에게"), `<p>${x.jj}</p>`) : "")
+     + (x.jj ? box("ib-j", hd(...(x.jjh || ["★ For JJ University students", "전주대 유학생에게"])), `<p>${x.jj}</p>`) : "")
      + (x.tip ? box("ib-k", hd("Good to know", "알아 두면 좋아요"), `<p>${x.tip}</p>`) : "") + `</div>`;
   if (x.say) s += box("ib-s", hd("Useful sentences", "이렇게 말해요"), `<div class="says">${x.say.map(([ko, en]) => `<div><div class="ko">${ko}</div><div class="m">${en}</div></div>`).join("")}</div>`);
   if (x.know) s += `<div class="ibml">Learn more<span class="ko">더 알아보기</span></div><div class="ibs ibm">${x.know.map(([en, ko, t]) => box("ib-m", hd(en, ko), `<p>${t}</p>`)).join("")}</div>`;
@@ -34,7 +34,7 @@ function page(x){
   TITLES.push(x.code + " | " + x.en);
 }
 
-/* ================= A 전주·전북 알아보기 ================= */
+/* ================= A 전북알아보기 (RYU 2026-12-06: old E 전통과 문화 → A-05..07, F 축제와 행사 → A-08..10) ================= */
 page({code: "JB-A-04", t: "전주에서 공부하면 좋은 점", en: "Why Study in Jeonju?", pic: ["jju_aerial.jpg", `${K("전주대학교", "jeonjudaehakgyo")}: the JJ University campus`],
   lead: `Seoul is exciting, but many students say the best years of their life were in Jeonju. ${K("전주에서 공부해요!")} Here is why.`,
   facts: [["Where", `the center of ${K("전북특별자치도", "jeonbuk teukbyeoljachido")}, in the southwest of Korea`],
@@ -103,97 +103,67 @@ page({code: "JB-A-03", t: "전북의 자연과 사계절", en: "Nature and Seaso
   when: [["Planning a trip", "이번 주말에 단풍 구경 갈래요?", "Shall we go see autumn leaves this weekend?"]],
   terms: [["자연", "jayeon", "nature"], ["산", "san", "mountain"], ["바다", "bada", "sea"], ["평야", "pyeongya", "plain"], ["단풍", "danpung", "autumn leaves"], ["갯벌", "gaetbeol", "tidal mud flat"]]});
 
-/* ================= B 전주대 캠퍼스 (RYU 2026-11-25) ================= */
-page({code: "JB-B-01", t: "스타센터", en: "The Star Center", pic: ["jju_starcenter.jpg", `${K("스타센터", "seuta senteo")} at night`],
-  lead: `The heart of JJ University's campus, and the place where many English-track classes meet.`,
-  facts: [["Opened", "2011"],
-    ["Size", "4 floors above ground and 2 below, about 34,600 m² inside"],
-    ["Designed by", "Hong Kong architect Aaron Tan, with a Korean design team"],
-    ["Inside", "library, lecture rooms, student service center, career center, food court, sports facilities"],
-    [K("온누리홀", "onnuri hol"), "a big hall for ceremonies, concerts and events"]],
-  secs: [["A building for everything", photo("jju_spring.jpg", "Cherry blossoms by the Star Center"), "You can take a class, study in the library, get help with student papers, eat lunch in the food court and work out, all without leaving the Star Center."],
-    ["Library 도서관", photo("jju_library.jpg", `The general reading room ${K("일반자료실", "ilban jaryosil")}`), "The library sits in the middle of campus, so it is easy to come between classes. Find a quiet seat, borrow books or meet your study group."],
-    ["Lydia Center 루디아선교센터", photo("jju_lydia.jpg", `${K("루디아선교센터", "rudia seongyosenteo")} in the Star Center library`), `Inside the library is the ${K("루디아선교센터", "rudia seongyosenteo")}, a bright room with big windows, sofas, long tables and walls of books. It is a place for sharing, fellowship and faith activities, and also a lounge where library users can rest.`, "Many students come here to read, meet friends or take a break between study sessions."],
-    ["Events 행사", `Ceremonies, special lectures and concerts happen in ${K("온누리홀", "onnuri hol")}. Watch for posters: international student events are held here too.`]],
-  jj: `On your first day, find your classroom in the Star Center and walk around once. It will be your second home on campus.`,
-  say: [["스타센터에서 수업이 있어요.", "I have a class in the Star Center."], ["푸드코트에서 점심 먹을까요?", "Shall we have lunch at the food court?"]],
+/* ================= B 대학캠퍼스 (RYU 2026-12-06: 전북대학교 · 전주대학교 · 군산간호대학교; the old five JJ University pages are merged into JB-B-02) ================= */
+const INTL = ["★ For international students", "유학생에게"];
+page({code: "JB-B-01", t: "전북대학교", en: "Jeonbuk National University", jjh: INTL, pic: ["deokjin.jpg", `${K("덕진공원", "deokjin gongwon")} next to the campus`],
+  lead: `The biggest national university in Jeonbuk, known as “the most Korean campus” for its hanok gates and pavilion.`,
+  facts: [["Korean name", `${K("전북대학교", "jeonbukdaehakgyo")}, ${K("전북대", "jeonbukdae")} for short`],
+    ["Opened", "1947"],
+    ["Type", `a national university ${K("국립대학교", "gungnip daehakgyo")}, run by the state`],
+    ["Where", `${K("덕진구", "deokjingu")}, Jeonju, next to ${K("덕진공원", "deokjin gongwon")} and ${K("건지산", "geonjisan")}`],
+    ["Size", "one of the largest universities outside Seoul, with a big university hospital"]],
+  secs: [["Hanok gates 한옥 정문", `The front gates of the campus are built in the style of a traditional Korean house ${K("한옥", "hanok")}, with tiled roofs and wooden pillars. Many visitors take their first photo here.`],
+    ["Geonji Square 건지광장", `In the middle of campus is ${K("건지광장", "geonji gwangjang")}, a wide square with a pond and a traditional pavilion ${K("문회루", "munhoeru")}. At night the pavilion is lit up and reflects on the water.`],
+    ["Walks and seasons", `Spring brings cherry blossoms and pink azaleas along the main road. A walking path links the campus with ${K("덕진공원", "deokjin gongwon")}, famous for its lotus flowers in summer, and the forest of ${K("건지산", "geonjisan")}.`],
+    ["Student street 구정문 앞", `Outside the old front gate ${K("구정문", "gujeongmun")}, small restaurants, cafés and shops stay busy until late. It is one of the liveliest student streets in Jeonju.`]],
+  jj: `Jeonbuk National University is only about 15 minutes by bus from JJ University. Visit Deokjin Park and the campus on the same day, and meet students from another school at a language exchange.`,
+  say: [["전북대 한옥 정문 앞에서 사진 찍었어요.", "I took a photo in front of the hanok gate at Jeonbuk National University."], ["덕진공원은 전북대 옆에 있어요.", "Deokjin Park is next to Jeonbuk National University."]],
+  know: [["National and private", "국립과 사립", `${K("국립", "gungnip")} universities are run by the state, ${K("사립", "sarip")} universities by a private foundation. 전북대 is national; 전주대 is private.`],
+    ["Short names", "줄임말", `Koreans shorten school names: ${K("전북대학교", "jeonbukdaehakgyo")} → ${K("전북대", "jeonbukdae")}, ${K("전주대학교", "jeonjudaehakgyo")} → ${K("전주대", "jeonjudae")}.`]],
+  when: [["Asking which school", "어느 학교에 다녀요?", "Which school do you go to?"], ["Making plans", "주말에 전북대 앞에서 만날까요?", "Shall we meet in front of Jeonbuk National University this weekend?"]],
+  terms: [["국립", "gungnip", "national (state-run)"], ["정문", "jeongmun", "front gate"], ["광장", "gwangjang", "square, plaza"], ["누각", "nugak", "pavilion"], ["연꽃", "yeonkkot", "lotus flower"], ["산책길", "sanchaekgil", "walking path"]]});
+
+page({code: "JB-B-02", t: "전주대학교", en: "Jeonju University", pic: ["jju_starcenter.jpg", `${K("스타센터", "seuta senteo")} at night`],
+  lead: `JJ University, “the place for superstars”: the home of the English track, with a campus full of flowers, dramas and quiet corners.`,
+  facts: [["Korean name", `${K("전주대학교", "jeonjudaehakgyo")}, ${K("전주대", "jeonjudae")} for short`],
+    ["Type", `a private Christian university ${K("사립대학교", "sarip daehakgyo")}`],
+    ["Heart of campus", `${K("스타센터", "seuta senteo")} (2011): library, lecture rooms, student services, food court`],
+    ["Famous for", "azaleas, Star Garden, drama filming spots, a prize-winning tiny chapel"],
+    ["English track", `classes in ${K("지역혁신관", "jiyeok hyeoksingwan")}, ${K("스타센터", "seuta senteo")} and ${K("자유관", "jayugwan")}`]],
+  secs: [["The Star Center 스타센터", photo("jju_spring.jpg", "Cherry blossoms by the Star Center"), `Take a class, study in the library, get help with student papers, eat lunch in the food court and work out, all in one building. Ceremonies, special lectures and concerts happen in ${K("온누리홀", "onnuri hol")}.`],
+    ["Library 도서관", photo("jju_library.jpg", `The general reading room ${K("일반자료실", "ilban jaryosil")}`), `The library sits in the middle of campus, so it is easy to come between classes. Inside is the ${K("루디아선교센터", "rudia seongyosenteo")}, a bright lounge with sofas and walls of books.`],
+    ["Star Garden 스타정원", photo("jju_stargarden.jpg", `${K("스타정원", "seuta jeongwon")} from the sky`), `An eco-friendly garden full of moss phlox, azaleas and rapeseed flowers, with walking paths and lights at night. On spring weekends, local families and students come to walk and take photos.`],
+    ["Azaleas and cherry blossoms 철쭉꽃밭", photo("jju_azalea.jpg", `The azalea field below ${K("대학본관", "daehak bongwan")}`), `In late April, the slope below the main building ${K("대학본관", "daehak bongwan")} turns bright red with ${K("철쭉", "cheoljjuk")}. Before that, cherry blossoms line the roads around ${K("진리관", "jinrigwan")}, ${K("자유관", "jayugwan")} and ${K("평화관", "pyeonghwagwan")}.`],
+    ["The campus in dramas 드라마 촬영지", photo("jju_main.jpg", `${K("대학본관", "daehak bongwan")} in spring`), `Korean dramas love this campus: 그해 우리는 (Our Beloved Summer), 소년심판 (Juvenile Justice) and 우리 사랑했을까 (Was It Love?) were filmed here. The main building on the hill, with its white columns, is covered in Christmas lights in winter.`],
+    ["Three huts in the forest 숲속 초막 셋", photo("jju_chomak.jpg", `${K("숲속 초막 셋", "supsok chomak set")}`), `On the path from Star Garden up to the main building stands a tiny chapel made of three joined huts. It won the Gold Prize at the Jeonbuk Architecture Culture Awards and is open to everyone for a quiet rest.`],
+    ["Places to study and rest 공부하고 쉬는 곳", photo("jju_hatch.jpg", `${K("해치라운지", "haechi raunji")} in ${K("진리관", "jinrigwan")}`), `Between classes ${K("공강", "gonggang")}, students go to the ${K("해치라운지", "haechi raunji")} lounge, the ${K("해동학술정보실", "haedong haksul jeongbosil")} study room in ${K("공학관", "gonghakgwan")}, or the square in front of the student union building ${K("학생회관", "haksaenghoegwan")}, where clubs set up booths.`]],
+  jj: `On your first day, find your classroom in the Star Center and walk around once. In your first week, choose one quiet place to study and one place to relax with friends.`,
+  tip: "Flowers come and go fast: cherry blossoms last about a week, so don't wait for the weekend!",
+  say: [["스타센터에서 수업이 있어요.", "I have a class in the Star Center."], ["철쭉이 활짝 피었어요.", "The azaleas are in full bloom."], ["공강 시간에 라운지에서 쉬어요.", "I rest in the lounge during my free period."]],
   know: [["Finding rooms", "강의실 찾기", `Room numbers show the floor first: ${K("301호", "sambaegilho")} is on the 3rd floor.`],
     ["Star everywhere", "스타", "JJ University calls itself “the place for superstars”. The Star Center, Star Tower and Star Home all carry the star."]],
-  when: [["Asking the way", "스타센터가 어디예요?", "Where is the Star Center?"], ["Meeting a friend", "스타센터 앞에서 만나요.", "Let's meet in front of the Star Center."]],
-  terms: [["건물", "geonmul", "building"], ["강의실", "gangeuisil", "lecture room"], ["도서관", "doseogwan", "library"], ["푸드코트", "pudeukoteu", "food court"], ["층", "cheung", "floor"], ["행사", "haengsa", "event"]]});
+  when: [["Asking the way", "스타센터가 어디예요?", "Where is the Star Center?"], ["Inviting a friend", "수업 끝나고 꽃 보러 갈래요?", "Want to go see the flowers after class?"], ["Asking for a seat", "여기 앉아도 돼요?", "May I sit here?"]],
+  terms: [["강의실", "gangeuisil", "lecture room"], ["도서관", "doseogwan", "library"], ["정원", "jeongwon", "garden"], ["철쭉", "cheoljjuk", "royal azalea"], ["촬영", "chwaryeong", "filming"], ["공강", "gonggang", "free period between classes"]]});
 
-page({code: "JB-B-02", t: "스타정원과 철쭉꽃밭", en: "Star Garden and the Azaleas", pic: ["jju_stargarden.jpg", `${K("스타정원", "seuta jeongwon")} from the sky`],
-  lead: `Jeonju people come to JJ University just to see the flowers. You can see them every day.`,
-  facts: [[K("스타정원", "seuta jeongwon"), "an eco-friendly garden on campus, made for the university's 55th anniversary"],
-    ["Flowers", `moss phlox ${K("꽃잔디", "kkotjandi")}, azaleas ${K("진달래", "jindallae")} and ${K("철쭉", "cheoljjuk")}, daisies, rapeseed flowers`],
-    ["Best time", "April and May"],
-    ["Night", "lights at night, so you can walk there after class"],
-    ["Open to", "students and local people: walking paths, benches and tables"]],
-  secs: [["A garden for everyone", photo("jju_jey_rapeseed.jpg", `A ${K("제이제이", "jeijei")} doll in the yellow rapeseed flowers`), "Star Garden turned empty land into a garden full of flowers and walking paths. On spring weekends, hundreds of local families and students come to walk and take photos.", photo("jju_stargarden_night.jpg", `${K("스타정원", "seuta jeongwon")} at night, with the hut chapel glowing in the trees`), "In the evening, small lights come on along the paths through the rapeseed flowers. A walk here after class is the perfect end to the day."],
-    ["Azaleas 철쭉꽃밭", photo("jju_azalea.jpg", `The azalea field below ${K("대학본관", "daehak bongwan")}`), `In late April, the whole slope below the main building ${K("대학본관", "daehak bongwan")} turns bright red with ${K("철쭉", "cheoljjuk")}, right next to the sports field. It is the most famous photo spot at JJ University.`],
-    ["Cherry blossom roads 벚꽃길", photo("jju_blossom_jey.jpg", `${K("제이트", "jeiteu")}, ${K("제이제이", "jeijei")} and ${K("별이", "byeori")} under the cherry blossoms, for JJ University's 60th anniversary`), `Before the azaleas, cherry blossoms ${K("벚꽃", "beotkkot")} line the roads around ${K("진리관", "jinrigwan")}, ${K("자유관", "jayugwan")} and ${K("평화관", "pyeonghwagwan")}.`]],
-  jj: `Between classes, take your lunch or coffee to Star Garden. Many international students say this is when they first fell in love with Korean spring.`,
-  tip: "Flowers come and go fast: cherry blossoms last about a week, so don't wait for the weekend!",
-  say: [["철쭉이 활짝 피었어요.", "The azaleas are in full bloom."], ["스타정원에서 사진 찍자!", "Let's take pictures at Star Garden!"]],
-  know: [["Flower names", "꽃 이름", `${K("개나리", "gaenari")} (yellow, March) → ${K("벚꽃", "beotkkot")} (white-pink, early April) → ${K("철쭉", "cheoljjuk")} (pink-red, late April–May).`],
-    ["Photo manners", "사진 예절", "Don't step into the flower beds for photos, and keep the garden clean."]],
-  when: [["Inviting a friend", "수업 끝나고 꽃 보러 갈래요?", "Want to go see the flowers after class?"]],
-  terms: [["정원", "jeongwon", "garden"], ["꽃", "kkot", "flower"], ["철쭉", "cheoljjuk", "royal azalea"], ["벚꽃", "beotkkot", "cherry blossom"], ["피다", "pida", "to bloom"], ["산책로", "sanchaengno", "walking path"]]});
+page({code: "JB-B-03", t: "군산간호대학교", en: "Kunsan College of Nursing", jjh: INTL,
+  lead: `A college in Gunsan that has trained nurses for more than 70 years, started by a doctor who cared for farming villages.`,
+  facts: [["Korean name", `${K("군산간호대학교", "gunsan ganhodaehakgyo")}, ${K("군산간호대", "gunsan ganhodae")} for short`],
+    ["Where", `${K("개정동", "gaejeongdong")}, ${K("군산", "gunsan")}, about 1 hour from Jeonju by bus`],
+    ["Roots", `1951: a nursing school started by Dr. ${K("이영춘", "i yeongchun")}`],
+    ["Name since", "2012"],
+    ["Study", `nursing ${K("간호학", "ganhohak")}: classes, labs and hospital practice`]],
+  secs: [["A doctor for the villages", `After 1945, Dr. ${K("이영춘", "i yeongchun")} worked in the farming villages around Gunsan, where people had no doctor. He opened a rural health institute and a clinic, and in 1951 a school to train nurses. That school grew into today's college.`],
+    ["Dr. Lee's house 이영춘 가옥", `Near the campus stands ${K("이영춘 가옥", "i yeongchun gaok")}, the old house where Dr. Lee lived. It is a protected cultural heritage building, open to visitors, and has also appeared in films and dramas.`],
+    ["Becoming a nurse", `Students learn in classrooms and practice rooms, then train in real hospitals ${K("병원 실습", "byeongwon silseup")}. At the end they take the national nursing exam ${K("간호사 국가시험", "ganhosa gukgasiheom")} to get a license.`],
+    ["Life in Gunsan", photo("gunsan.jpg", `${K("군산", "gunsan")} Modern History Museum`), `Gunsan is a port city by the West Sea. Old streets from the early 1900s, bakeries and seafood restaurants make weekends interesting.`]],
+  jj: `If you want to work in health care, learn hospital Korean early: body parts, symptoms and polite requests. Nurses talk with patients all day!`,
+  say: [["민하는 군산간호대학교에서 간호학을 공부해요.", "Minha studies nursing at Kunsan College of Nursing."], ["다음 주부터 병원 실습이 있어요.", "I have hospital practice from next week."]],
+  know: [["Nurse words", "간호 낱말", `${K("간호사", "ganhosa")} nurse, ${K("환자", "hwanja")} patient, ${K("의사 선생님", "uisa seonsaengnim")} doctor (polite), ${K("병동", "byeongdong")} hospital ward.`],
+    ["Gunsan trips", "군산 나들이", `For more about the city, see the Gunsan page in Key Places.`]],
+  when: [["Asking a patient", "어디가 불편하세요?", "Where does it hurt? (polite)"], ["Talking about your dream", "저는 간호사가 되고 싶어요.", "I want to become a nurse."]],
+  terms: [["간호사", "ganhosa", "nurse"], ["간호학", "ganhohak", "nursing (subject)"], ["환자", "hwanja", "patient"], ["실습", "silseup", "practice, training"], ["자격증", "jagyeokjeung", "license, certificate"], ["국가시험", "gukgasiheom", "national exam"]]});
 
-page({code: "JB-B-03", t: "드라마 속 캠퍼스", en: "The Campus in Dramas", pic: ["jju_main.jpg", `${K("대학본관", "daehak bongwan")} in spring`],
-  lead: `Have you seen JJ University on Netflix without knowing it? Korean dramas love this campus.`,
-  facts: [["그해 우리는 (Our Beloved Summer)", "campus scenes and the tree-lined road from the back gate"],
-    ["소년심판 (Juvenile Justice)", "the university's main office building was used as the court"],
-    ["우리 사랑했을까 (Was It Love?)", "cherry blossom roads by 진리관, 자유관 and 평화관"],
-    ["선산 (The Bequeathed)", "scenes at the art building and student union building"]],
-  secs: [["Why film here?", "The campus has everything: modern buildings like the Star Center, classic buildings on a hill, long tree-lined roads and seasons full of flowers."],
-    ["The main building 대학본관", "It stands on the highest point of campus, with white columns that look grand in photos. It was the old central library; today the president's office and the main university offices are here.", "In spring it is surrounded by azaleas, and many students take graduation photos in front of it.", photo("jju_christmas.jpg", `Christmas lights on ${K("대학본관", "daehak bongwan")}`), "In winter the building is covered in Christmas lights, and local families come at night to take pictures."],
-    ["Back-gate road 후문 가로수길", "The road of tall trees near the back gate became famous from a romantic drama. It is beautiful in every season, especially in autumn."]],
-  jj: `Watch one of these dramas with your Korean friends, then find the same spots on campus. It is great listening practice, and a fun walk!`,
-  say: [["이 드라마를 우리 학교에서 찍었대요.", "They say this drama was filmed at our school."], ["여기가 드라마에 나온 곳이에요.", "This is the place from the drama."]],
-  know: [["Drama Korean", "드라마로 공부하기", "Watch with Korean subtitles. Pause, repeat a line out loud and write down 3 new words each episode."],
-    ["Filming on campus", "촬영", `If you see ${K("촬영 중", "chwaryeong jung")} (filming in progress), stay quiet and don't take photos of the actors without permission.`]],
-  when: [["Recommending a drama", "이 드라마 꼭 보세요!", "You have to watch this drama!"]],
-  terms: [["드라마", "deurama", "TV drama"], ["촬영", "chwaryeong", "filming"], ["장면", "jangmyeon", "scene"], ["배우", "baeu", "actor"], ["가로수길", "garosugil", "tree-lined road"], ["본관", "bongwan", "main building"]]});
-
-page({code: "JB-B-04", t: "숲속 초막 셋", en: "Three Huts in the Forest", pic: ["jju_chomak.jpg", `${K("숲속 초막 셋", "supsok chomak set")}`],
-  lead: `A tiny chapel that won an architecture prize, hidden on the forest path between Star Garden and the main building.`,
-  facts: [["Name", `${K("숲속 초막 셋", "supsok chomak set")} “three huts in the forest”, also called ${K("초막교회", "chomakgyohoe")}`],
-    ["What is it?", "a very small chapel (about 20 m²) made of three joined huts"],
-    ["Where", `on the path from ${K("스타정원", "seuta jeongwon")} up to ${K("대학본관", "daehak bongwan")}`],
-    ["Built", "2020, designed by Professor Kim Jun-young of JJ University's architecture department"],
-    ["Prize", "Gold Prize, Jeonbuk Architecture Culture Awards"],
-    ["Open to", "students and local people, at any time"]],
-  secs: [["Three huts, three doors", photo("jju_chomak2.jpg", "The huts in spring, among rapeseed flowers in Star Garden"), `The idea comes from a Bible story (Matthew 17:4) about three shelters. The three pointed roofs stand for Jesus, Moses and Elijah.`, "Each of the three doors is both an entrance and a path: you can walk right through the chapel on your way across campus."],
-    ["Materials 재료", `Outside, the walls are rust-colored steel ${K("코르텐 강판", "koreuten gangpan")}, which grows darker and richer with time. Inside, the concrete walls show the pattern of wood grain.`],
-    ["A quiet place", "JJ University is a Christian university, but the chapel is open to everyone. Sit for a few minutes, rest from busy classes and listen to the forest."]],
-  jj: `On a spring walk through Star Garden, follow the path up to the three huts. It is one of the calmest places on campus, and a favorite photo spot for architecture lovers.`,
-  say: [["작은 교회가 정말 예뻐요.", "The little church is really pretty."], ["여기서 잠깐 쉬어 가요.", "Let's rest here for a moment."]],
-  know: [["Architecture tour", "건축 산책", `Star Center (2011) and the three huts (2020) are two very different landmarks on one campus. Compare the big modern building and the tiny chapel!`],
-    ["Manners", "예절", "People may be praying inside. Speak quietly and don't block the doors with photos."]],
-  when: [["Asking the way", "초막교회가 어디에 있어요?", "Where is the hut chapel?"]],
-  terms: [["교회", "gyohoe", "church"], ["예배당", "yebaedang", "chapel"], ["초막", "chomak", "hut, shelter"], ["건축", "geonchuk", "architecture"], ["숲", "sup", "forest"], ["조용하다", "joyonghada", "quiet"]]});
-
-page({code: "JB-B-05", t: "공부하고 쉬는 곳", en: "Places to Study and Rest", pic: ["jju_hatch.jpg", `${K("해치라운지", "haechi raunji")} in ${K("진리관", "jinrigwan")}`],
-  lead: `Between classes, where do you go? JJ University has comfortable corners all over campus.`,
-  facts: [[K("해치라운지", "haechi raunji"), `a student lounge in ${K("진리관", "jinrigwan")} with sofas, round tables and bookshelves`],
-    [K("도서관", "doseogwan"), `the library in the ${K("스타센터", "seuta senteo")}: reading rooms and quiet seats`],
-    [K("해동학술정보실", "haedong haksul jeongbosil"), `a study room in the engineering building ${K("공학관", "gonghakgwan")}`],
-    [K("루디아선교센터", "rudia seongyosenteo"), "a bright lounge with books, inside the library"],
-    [K("스타정원", "seuta jeongwon"), "benches and tables outdoors, in the garden"]],
-  secs: [["Hatch Lounge 해치라운지", photo("jju_hatch2.jpg", "Friends together in the Hatch Lounge"), "Soft armchairs, round tables, long desks and a wall of books. Students come here to do homework on a tablet, read, or wait for the next class with friends."],
-    ["Haedong study room 해동학술정보실", photo("jju_haedong.jpg", `${K("해동학술정보실", "haedong haksul jeongbosil")} in ${K("공학관", "gonghakgwan")}`), `In the engineering building ${K("공학관", "gonghakgwan")}, this study room has long wooden tables, glass-walled rooms for groups and a warm wooden ceiling. A calm place to focus before exams.`],
-    ["Student union building 학생회관", photo("jju_studenthall.jpg", `${K("제이제이", "jeijei")} at a campus event in front of ${K("학생회관", "haksaenghoegwan")}`), `The square in front of the student union building ${K("학생회관", "haksaenghoegwan")} is where clubs set up booths and campus events happen. Sometimes ${K("제이제이", "jeijei")} comes out to meet students!`],
-    ["Free period 공강", `A gap between two classes is called ${K("공강", "gonggang")}. Use it to review your Korean, eat a snack or take a short rest in a lounge.`],
-    ["Group work 조별 과제", `For team projects ${K("조별 과제", "jobyeol gwaje")}, the big tables in lounges and in the library are perfect for meeting your group.`]],
-  jj: `Find your favorite spot in your first week: one quiet place to study and one place to relax with friends.`,
-  say: [["공강 시간에 라운지에서 쉬어요.", "I rest in the lounge during my free period."], ["여기 자리 있어요?", "Is this seat taken?"]],
-  know: [["Lounge manners", "라운지 예절", "Talk quietly, take your trash with you, and don't keep seats with your bag for a long time."],
-    ["Charging", "충전", `Look for power outlets ${K("콘센트", "konsenteu")} near the tables to charge your laptop or phone.`]],
-  when: [["Meeting your group", "해치라운지에서 만나요.", "Let's meet at the Hatch Lounge."], ["Asking for a seat", "여기 앉아도 돼요?", "May I sit here?"]],
-  terms: [["라운지", "raunji", "lounge"], ["공강", "gonggang", "free period between classes"], ["쉬다", "swida", "to rest"], ["자리", "jari", "seat"], ["조별 과제", "jobyeol gwaje", "group project"], ["콘센트", "konsenteu", "power outlet"]]});
-
-/* ================= C 전주 둘러보기 ================= */
+/* ================= C 주요명소 (RYU 2026-12-06: old G 전북 여행지 → C-05..08) ================= */
 page({code: "JB-C-01", t: "전주 한옥마을", en: "Jeonju Hanok Village", pic: ["jeonju.jpg", `${K("전주 한옥마을", "jeonju hanongmaeul")}`],
   facts: [["What is it?", "a village of more than 700 traditional Korean houses, right in the city center"],
     ["Where", `${K("풍남동", "pungnamdong")} and ${K("교동", "gyodong")}, next to the old south gate`],
@@ -259,7 +229,7 @@ page({code: "JB-C-04", t: "덕진공원과 수목원", en: "Deokjin Park and the
   when: [["Inviting a friend", "주말에 덕진공원 가자!", "Let's go to Deokjin Park on the weekend!"]],
   terms: [["공원", "gongwon", "park"], ["연꽃", "yeonkkot", "lotus flower"], ["호수", "hosu", "lake"], ["산책", "sanchaek", "walk, stroll"], ["나무", "namu", "tree"], ["피다", "pida", "to bloom"]]});
 
-/* ================= D 맛의 도시 전주 ================= */
+/* ================= D 맛의 고장 ================= */
 page({code: "JB-D-01", t: "전주비빔밥", en: "Jeonju Bibimbap", pic: ["bibimbap.jpg", `${K("전주비빔밥", "jeonjubibimbap")}`],
   facts: [["What is it?", "rice mixed with many vegetables, meat, egg and red pepper paste"],
     ["Why Jeonju?", "Jeonju bibimbap is the most famous in Korea"],
@@ -323,8 +293,8 @@ page({code: "JB-D-04", t: "길거리 간식과 야시장", en: "Street Snacks an
   when: [["Asking what's popular", "뭐가 제일 잘 나가요?", "What sells the best?"], ["Taking it to go", "포장해 주세요.", "To go, please."]],
   terms: [["간식", "gansik", "snack"], ["길거리", "gilgeori", "street"], ["야시장", "yasijang", "night market"], ["선물", "seonmul", "gift"], ["줄", "jul", "line, queue"], ["포장", "pojang", "wrapping, take-out"]]});
 
-/* ================= E 전통과 문화 ================= */
-page({code: "JB-E-01", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg", `${K("한지", "hanji")}: traditional Korean paper`],
+/* ----- A-05..07 (was E 전통과 문화) ----- */
+page({code: "JB-A-05", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg", `${K("한지", "hanji")}: traditional Korean paper`],
   facts: [["What is it?", "traditional Korean paper made by hand"],
     ["Made from", `the bark of the paper mulberry tree ${K("닥나무", "dangnamu")}`],
     ["Strong", `an old saying: “paper lasts 1,000 years, silk 500” ${K("지천년 견오백", "jicheonnyeon gyeonobaek")}`],
@@ -340,7 +310,7 @@ page({code: "JB-E-01", t: "한지", en: "Hanji: Korean Paper", pic: ["hanji.jpg"
   when: [["Booking a class", "한지 체험 예약할 수 있어요?", "Can I book a hanji class?"]],
   terms: [["종이", "jongi", "paper"], ["전통", "jeontong", "tradition"], ["만들다", "mandeulda", "to make"], ["부채", "buchae", "hand fan"], ["등", "deung", "lamp"], ["체험", "cheheom", "hands-on experience"]]});
 
-page({code: "JB-E-02", t: "판소리와 전주대사습놀이", en: "Pansori and the Daesaseup Contest", pic: ["pansori.jpg", `A ${K("판소리", "pansori")} performance`],
+page({code: "JB-A-06", t: "판소리와 전주대사습놀이", en: "Pansori and the Daesaseup Contest", pic: ["pansori.jpg", `A ${K("판소리", "pansori")} performance`],
   facts: [[K("판소리", "pansori"), "one singer and one drummer tell a long story in song"],
     ["UNESCO", "Intangible Cultural Heritage of Humanity (2003)"],
     [K("전주대사습놀이", "jeonju daesaseupnori"), "a famous contest for traditional music, from the Joseon Dynasty"],
@@ -356,7 +326,7 @@ page({code: "JB-E-02", t: "판소리와 전주대사습놀이", en: "Pansori and
   when: [["Cheering at a concert", "잘한다!", "Great job!"]],
   terms: [["소리", "sori", "sound, voice, song"], ["노래", "norae", "song"], ["북", "buk", "drum"], ["공연", "gongyeon", "performance"], ["대회", "daehoe", "contest"], ["관객", "gwangaek", "audience"]]});
 
-page({code: "JB-E-03", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dynasty", pic: ["gyeonggijeon.jpg", `${K("경기전", "gyeonggijeon")}`],
+page({code: "JB-A-07", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dynasty", pic: ["gyeonggijeon.jpg", `${K("경기전", "gyeonggijeon")}`],
   facts: [["Joseon Dynasty", "1392 to 1897 (then the Korean Empire to 1910)"],
     ["Royal family", `the ${K("전주 이씨", "jeonju issi")} Lee family from Jeonju`],
     [K("어진", "eojin"), "the royal portrait of King Taejo, kept at Gyeonggijeon"],
@@ -372,8 +342,8 @@ page({code: "JB-E-03", t: "조선 왕조의 뿌리", en: "Roots of the Joseon Dy
   when: [["Asking a guide", "이 그림은 누구예요?", "Who is in this painting?"]],
   terms: [["왕조", "wangjo", "dynasty"], ["역사", "yeoksa", "history"], ["기록", "girok", "record"], ["지키다", "jikida", "to protect"], ["박물관", "bangmulgwan", "museum"], ["유산", "yusan", "heritage"]]});
 
-/* ================= F 축제와 행사 ================= */
-page({code: "JB-F-01", t: "전주국제영화제", en: "Jeonju International Film Festival", pic: ["jiff.jpg", `${K("전주국제영화제", "jeonju gukje yeonghwaje")} (JIFF)`],
+/* ----- A-08..10 (was F 축제와 행사) ----- */
+page({code: "JB-A-08", t: "전주국제영화제", en: "Jeonju International Film Festival", pic: ["jiff.jpg", `${K("전주국제영화제", "jeonju gukje yeonghwaje")} (JIFF)`],
   facts: [["Started", "2000"],
     ["When", "every spring (around late April to May), about 10 days"],
     ["Known for", "independent, new and creative films from around the world"],
@@ -389,7 +359,7 @@ page({code: "JB-F-01", t: "전주국제영화제", en: "Jeonju International Fil
   when: [["Buying a ticket", "이 영화 아직 자리 있어요?", "Are there still seats for this movie?"]],
   terms: [["영화", "yeonghwa", "movie, film"], ["영화제", "yeonghwaje", "film festival"], ["감독", "gamdok", "director"], ["자막", "jamak", "subtitles"], ["표", "pyo", "ticket"], ["예매", "yemae", "advance booking"]]});
 
-page({code: "JB-F-02", t: "전주의 축제들", en: "Jeonju Festivals Through the Year", pic: ["festival.jpg", "Festival of Korean Intangible Cultural Heritage in Jeonju"],
+page({code: "JB-A-09", t: "전주의 축제들", en: "Jeonju Festivals Through the Year", pic: ["festival.jpg", "Festival of Korean Intangible Cultural Heritage in Jeonju"],
   facts: [["Spring", "Jeonju International Film Festival, Hanji Culture Festival"],
     ["Autumn", `Jeonju International Sori Festival, Bibimbap Festival`],
     ["Year round", "street performances and events in the Hanok Village"],
@@ -405,7 +375,7 @@ page({code: "JB-F-02", t: "전주의 축제들", en: "Jeonju Festivals Through t
   when: [["Asking about a festival", "축제는 언제까지 해요?", "Until when is the festival?"]],
   terms: [["축제", "chukje", "festival"], ["행사", "haengsa", "event"], ["무료", "muryo", "free (of charge)"], ["공연", "gongyeon", "show, performance"], ["포스터", "poseuteo", "poster"], ["참가하다", "chamgahada", "to take part"]]});
 
-page({code: "JB-F-03", t: "전북의 축제", en: "Festivals Around Jeonbuk", pic: ["gimje.jpg", `The dragon at ${K("벽골제", "byeokgolje")}, ${K("김제", "gimje")}`],
+page({code: "JB-A-10", t: "전북의 축제", en: "Festivals Around Jeonbuk", pic: ["gimje.jpg", `The dragon at ${K("벽골제", "byeokgolje")}, ${K("김제", "gimje")}`],
   facts: [[K("김제지평선축제", "gimje jipyeongseon chukje"), "Gimje Horizon Festival: rice farming culture, in autumn"],
     [K("남원 춘향제", "namwon chunhyangje"), "a spring festival for Korea's most famous love story"],
     [K("무주 반딧불축제", "muju bandeutbul chukje"), "Muju Firefly Festival, in late summer"],
@@ -420,8 +390,8 @@ page({code: "JB-F-03", t: "전북의 축제", en: "Festivals Around Jeonbuk", pi
   when: [["Asking for directions", "축제장에 어떻게 가요?", "How do I get to the festival grounds?"]],
   terms: [["지평선", "jipyeongseon", "horizon"], ["농사", "nongsa", "farming"], ["반딧불이", "bandeutburi", "firefly"], ["시골", "sigol", "countryside"], ["사랑", "sarang", "love"], ["전통 놀이", "jeontong nori", "traditional games"]]});
 
-/* ================= G 전북 여행지 ================= */
-page({code: "JB-G-01", t: "군산", en: "Gunsan", pic: ["gunsan.jpg", `${K("군산", "gunsan")} Modern History Museum`],
+/* ----- C-05..08 (was G 전북 여행지) ----- */
+page({code: "JB-C-05", t: "군산", en: "Gunsan", pic: ["gunsan.jpg", `${K("군산", "gunsan")} Modern History Museum`],
   facts: [["Where", "a port city on the West Sea, about 1 hour from Jeonju"],
     ["Known for", "modern history streets, old bakeries, islands"],
     [K("근대문화유산 거리", "geundae munhwa yusan geori"), "streets with buildings from about 100 years ago"],
@@ -436,7 +406,7 @@ page({code: "JB-G-01", t: "군산", en: "Gunsan", pic: ["gunsan.jpg", `${K("군�
   when: [["At the bus terminal", "군산 가는 표 한 장 주세요.", "One ticket to Gunsan, please."]],
   terms: [["항구", "hanggu", "port"], ["섬", "seom", "island"], ["다리", "dari", "bridge"], ["당일치기", "dangilchigi", "day trip"], ["근대", "geundae", "modern (era)"], ["빵", "ppang", "bread"]]});
 
-page({code: "JB-G-02", t: "남원", en: "Namwon", pic: ["gwanghallu.jpg", `${K("광한루", "gwanghallu")} at night`],
+page({code: "JB-C-06", t: "남원", en: "Namwon", pic: ["gwanghallu.jpg", `${K("광한루", "gwanghallu")} at night`],
   facts: [["Where", "southeast of Jeonju, about 1 hour by bus"],
     ["Known for", `the love story ${K("춘향전", "chunhyangjeon")}`],
     [K("광한루원", "gwanghallu-won"), "a beautiful garden with a pavilion, ponds and a stone bridge"],
@@ -451,7 +421,7 @@ page({code: "JB-G-02", t: "남원", en: "Namwon", pic: ["gwanghallu.jpg", `${K("
   when: [["Asking for a recommendation", "남원에서 뭐 먹어야 돼요?", "What should I eat in Namwon?"]],
   terms: [["이야기", "iyagi", "story"], ["정원", "jeongwon", "garden"], ["다리", "dari", "bridge"], ["연인", "yeonin", "lovers, couple"], ["전설", "jeonseol", "legend"], ["등산", "deungsan", "hiking"]]});
 
-page({code: "JB-G-03", t: "무주", en: "Muju", pic: ["deogyusan.jpg", `${K("덕유산", "deogyusan")} in winter`],
+page({code: "JB-C-07", t: "무주", en: "Muju", pic: ["deogyusan.jpg", `${K("덕유산", "deogyusan")} in winter`],
   facts: [["Where", "in the mountains, east of Jeonju, about 1 hour 30 minutes"],
     [K("덕유산", "deogyusan"), "a high mountain; the top, Hyangjeokbong, is 1,614 m"],
     ["Ski resort", "one of Korea's big ski resorts, with a gondola"],
@@ -467,7 +437,7 @@ page({code: "JB-G-03", t: "무주", en: "Muju", pic: ["deogyusan.jpg", `${K("덕
   when: [["Renting skis", "스키 장비 빌리고 싶어요.", "I'd like to rent ski equipment."]],
   terms: [["스키", "seuki", "ski, skiing"], ["눈", "nun", "snow"], ["정상", "jeongsang", "top, peak"], ["태권도", "taegwondo", "taekwondo"], ["춥다", "chupda", "cold"], ["장비", "jangbi", "equipment"]]});
 
-page({code: "JB-G-04", t: "부안과 고창", en: "Buan and Gochang", pic: ["chaeseokgang.jpg", `${K("채석강", "chaeseokgang")} in Buan`],
+page({code: "JB-C-08", t: "부안과 고창", en: "Buan and Gochang", pic: ["chaeseokgang.jpg", `${K("채석강", "chaeseokgang")} in Buan`],
   facts: [[K("변산반도", "byeonsanbando"), "a national park where the mountains meet the sea"],
     [K("채석강", "chaeseokgang"), "cliffs that look like thousands of stacked books"],
     [K("내소사", "naesosa"), "an old temple at the end of a fir tree path"],
@@ -483,15 +453,16 @@ page({code: "JB-G-04", t: "부안과 고창", en: "Buan and Gochang", pic: ["cha
   when: [["At a temple", "조용히 해 주세요.", "Please be quiet."], ["Asking about the tide", "썰물이 몇 시예요?", "What time is low tide?"]],
   terms: [["바위", "bawi", "rock"], ["절", "jeol", "Buddhist temple"], ["숲", "sup", "forest"], ["무덤", "mudeom", "tomb"], ["노을", "noeul", "sunset glow"], ["국립공원", "gungnipgongwon", "national park"]]});
 
-/* ================= H 전주에서 살기 ================= */
-page({code: "JB-H-01", t: "전주의 교통", en: "Getting Around Jeonju", pic: ["station.jpg", `${K("전주역", "jeonjuyeok")}: Jeonju Station`],
+/* ================= E 전북에서 살기 (RYU 2026-12-06: was H 전주에서 살기; 전주의 교통 → 전북의 교통, 전주 사투리 → 전북의 사투리) ================= */
+page({code: "JB-E-01", t: "전북의 교통", en: "Getting Around Jeonbuk", pic: ["station.jpg", `${K("전주역", "jeonjuyeok")}: Jeonju Station`],
   facts: [["City buses", `${K("시내버스", "sinaebeoseu")}: they go all over Jeonju, including JJ University`],
     ["Card", `pay with a transportation card ${K("교통카드", "gyotongkadeu")} and get free or cheap transfers`],
     ["KTX", `${K("전주역", "jeonjuyeok")} to Seoul (Yongsan) about 1 hour 40 minutes`],
     ["Express bus", "to Seoul about 2 hours 40 minutes"],
+    ["Intercity bus", `${K("시외버스", "sioebeoseu")}: from Jeonju to every city and county in Jeonbuk`],
     ["Airport", "direct buses to Incheon Airport, about 3 to 4 hours"]],
   secs: [["Around the city", "City buses are the easiest way to get around. Check arrival times on a map app. Taxis are cheap compared with many countries."],
-    ["Out of the city", `Trains leave from ${K("전주역", "jeonjuyeok")}; nearby ${K("익산역", "iksanyeok")} has even more KTX trains. Buses leave from the express and intercity bus terminals.`],
+    ["Out of the city", `Trains leave from ${K("전주역", "jeonjuyeok")}; nearby ${K("익산역", "iksanyeok")} has even more KTX trains. Buses leave from the express and intercity bus terminals.`, `Intercity buses ${K("시외버스", "sioebeoseu")} link Jeonju with ${K("군산", "gunsan")}, ${K("익산", "iksan")}, ${K("남원", "namwon")}, ${K("무주", "muju")} and other towns in Jeonbuk.`],
     ["Going home", "For flights, take the airport bus from Jeonju to Incheon. It is comfortable and you can sleep on the way."]],
   jj: `See the lesson 전주 시내 나가기 (University Life) to practice talking to a taxi driver. From campus, downtown and the Hanok Village are close by bus or taxi.`,
   tip: "Use Korean map apps like Naver Map or Kakao Map. Google Maps does not give full directions in Korea.",
@@ -501,7 +472,7 @@ page({code: "JB-H-01", t: "전주의 교통", en: "Getting Around Jeonju", pic: 
   when: [["Buying a train ticket", "서울 가는 KTX 한 장 주세요.", "One KTX ticket to Seoul, please."], ["In a taxi", "전주대학교로 가 주세요.", "To Jeonju University, please."]],
   terms: [["버스", "beoseu", "bus"], ["기차", "gicha", "train"], ["역", "yeok", "station"], ["터미널", "teomineol", "bus terminal"], ["환승", "hwanseung", "transfer"], ["예매", "yemae", "advance booking"]]});
 
-page({code: "JB-H-02", t: "생활비와 장보기", en: "Living Costs and Shopping", pic: ["market.jpg", "A traditional market"],
+page({code: "JB-E-02", t: "생활비와 장보기", en: "Living Costs and Shopping", pic: ["market.jpg", "A traditional market"],
   facts: [["Cost of living", "lower than Seoul, especially rent and food"],
     ["Eat out", "a full Korean meal is often about 8,000 to 12,000 won"],
     ["Markets", `traditional markets ${K("전통시장", "jeontongsijang")} like Nambu Market and Moraenae Market`],
@@ -517,7 +488,7 @@ page({code: "JB-H-02", t: "생활비와 장보기", en: "Living Costs and Shoppi
   when: [["At the checkout", "카드로 계산할게요.", "I'll pay by card."], ["Asking for a receipt", "영수증 주세요.", "A receipt, please."]],
   terms: [["생활비", "saenghwalbi", "living costs"], ["장보기", "jangbogi", "grocery shopping"], ["싸다", "ssada", "cheap"], ["비싸다", "bissada", "expensive"], ["편의점", "pyeonuijeom", "convenience store"], ["영수증", "yeongsujeung", "receipt"]]});
 
-page({code: "JB-H-03", t: "전주 사투리", en: "Jeonju Dialect",
+page({code: "JB-E-03", t: "전북의 사투리", en: "Jeonbuk Dialect",
   facts: [["Dialect", `${K("사투리", "saturi")}: the local way of speaking`],
     ["Jeolla dialect", `${K("전라도 사투리", "jeollado saturi")}: warm, friendly and full of feeling`],
     ["Who uses it", "older people, market sellers, and young people with friends"],
@@ -525,7 +496,7 @@ page({code: "JB-H-03", t: "전주 사투리", en: "Jeonju Dialect",
   secs: [["Words you will hear", `${K("겁나", "geomna")} = very (매우): 겁나 맛있어! “Super tasty!”`, `${K("거시기", "geosigi")} = “that thing, you know”: used when you can't think of the word.`, `${K("징하다", "jinghada")} = too much, amazing or tiresome.`],
     ["Endings you will hear", `${K("-잉", "-ing")}: a soft ending: 그래잉 “OK~”.`, `${K("-당께", "-dangkke")} = -다니까 “I told you”: 맛있당께!`, `${K("-허다", "-heoda")} = -하다: 좋아허다.`],
     ["Feelings", `${K("아따", "atta")} and ${K("오메", "ome")} are surprise words like “wow” or “oh my”. You will hear them at the market!`]],
-  jj: `Try saying 겁나 맛있어요! at a Jeonju restaurant. The owner will laugh and probably give you extra side dishes.`,
+  jj: `Try saying 겁나 맛있어요! at a restaurant in Jeonbuk. The owner will laugh and probably give you extra side dishes.`,
   say: [["겁나 맛있어요!", "It's super delicious! (dialect)"], ["아따, 많이 주셨네요!", "Wow, you gave me so much!"]],
   know: [["Standard Korean", "표준어", `${K("표준어", "pyojuneo")} (standard Korean) is based on Seoul speech. TOPIK and classes use it.`],
     ["Every region", "지역마다", "Busan, Jeju and other areas have their own dialects too. Jeju dialect is very different!"]],
