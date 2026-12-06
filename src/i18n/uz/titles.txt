@@ -666,3 +666,5 @@ JB-D-04 | Koʻcha taomlari va tungi bozor
 JB-E-01 | Chonbukda harakatlanish
 JB-E-02 | Turmush xarajatlari va xarid
 JB-E-03 | Chonbuk shevasi
+HP-A-04 | Poster
+HP-A-05 | Ilova tuzilishi va ishlash tartibi

@@ -666,3 +666,5 @@ LS-I-07 | Next Level - aespa
 LS-I-08 | Super Shy - NewJeans
 LS-I-09 | Cupid - FIFTY FIFTY
 LS-I-10 | FANCY - TWICE
+HP-A-04 | Áp phích
+HP-A-05 | Cấu trúc và cách hoạt động
