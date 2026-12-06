@@ -1215,6 +1215,21 @@ html.tab .kbinfo>span{display:inline-flex}
 /* v1.5 RYU 2026-11-30 (확인 문제 통일, same as SpeakWorld v1.2.5): the quoted word in a question, bold in the app colour */
 .qa .qq b.qk{font-weight:700;color:var(--accent)}
 
+/* stats scope switch mockup (v1.4): chosen = filled, other = outline */
+.stsw{display:flex;gap:8px;margin:4px 0 14px;--lc:var(--k1)}.stsw .stb{font:inherit;cursor:pointer;color:var(--ink);background:var(--card,#fff);border:1.5px solid var(--line);transition:background .15s,border-color .15s}
+.stsw .stb .ko{opacity:.75;font-weight:500}.stsw .stb.on .ko{opacity:.9}
+.stsw-A{display:inline-flex;padding:4px;border:1.5px solid var(--line);border-radius:999px;gap:2px}
+.stsw-A .stb{border:0;border-radius:999px;padding:8px 18px;font-size:15px;font-weight:600;background:transparent;min-height:40px}
+.stsw-A .stb:hover:not(.on){background:color-mix(in srgb,var(--lc) 10%,transparent)}.stsw-A .stb.on{background:var(--lc);color:#fff}
+.stsw-B{display:grid;grid-template-columns:1fr 1fr;max-width:560px}
+.stsw-B .stb{text-align:left;border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.stsw-B .stb-t{font-size:14px;font-weight:600}.stsw-B .stb b{font-size:24px;line-height:1.1}.stsw-B .stb small{font-size:12px;opacity:.7}
+.stsw-B .stb:hover:not(.on){border-color:var(--lc)}.stsw-B .stb.on{background:var(--lc);border-color:var(--lc);color:#fff}
+.stsw-C{gap:4px;border-bottom:2px solid var(--lc)}
+.stsw-C .stb{border-bottom:0;border-radius:10px 10px 0 0;padding:9px 18px;font-size:15px;font-weight:600;margin-bottom:-2px}
+.stsw-C .stb:hover:not(.on){background:color-mix(in srgb,var(--lc) 10%,transparent)}.stsw-C .stb.on{background:var(--lc);border-color:var(--lc);color:#fff}
+@media (max-width:600px){.stsw-A{display:flex}.stsw-A .stb{flex:1;padding:8px 10px}.stsw-B{max-width:none}.stsw-C .stb{flex:1;padding:9px 8px}}
+
 /* JeyCampus's own lesson-screen CSS. Rules shared with PhasaKAO are in src/core/look.css (copied from kor-app, comes right before this file). */
 /* Layout: same key-tag system as the Lao app. Each area owns a color; sub-groups are key tags; one calm sheet below. */
 :root{
@@ -1635,6 +1650,11 @@ html.tab #view .word>.line.head .k{font-size:28.8px}
 html.tab #view .word>.line.head .p{font-size:19.2px}
 html.tab #view .word>.line.head .m{font-size:20.4px}
 @media (max-width:759px){html.tab #view .line .k{font-size:20.4px}html.tab #view .line .p{font-size:16.2px}html.tab #view .line .m{font-size:18.6px}html.tab #view .line .gl{font-size:15.6px}html.tab #view .line .gl .p{font-size:15px}html.tab #view .word>.line.head .k{font-size:24px}html.tab #view .word>.line.head .p{font-size:17.4px}html.tab #view .word>.line.head .m{font-size:18.6px}}
+html.tab .stsw-A .stb{font-size:18px}
+html.tab .stsw-B .stb-t{font-size:16.8px}
+html.tab .stsw-B .stb b{font-size:28.8px}
+html.tab .stsw-B .stb small{font-size:14.4px}
+html.tab .stsw-C .stb{font-size:18px}
 html.tab .info figure.shot figcaption{font-size:15.6px}
 html.tab .mn{font-size:14.4px}
 html.tab .mn small{font-size:13.2px}

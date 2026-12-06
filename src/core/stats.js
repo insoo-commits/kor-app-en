@@ -72,8 +72,11 @@ var ST = (() => {
    Only totals that the sheet's Apps Script adds up (doGet ?stats=1): no device ids, no single person's scores.
    Charts are drawn here as SVG (works offline, follows the light / dark colors). The last numbers are kept on the device. */
 var STP = (() => {
-  const EL = () => { try { return STATS_C.lang ? String(STATS_C.lang() || "") : ""; } catch (e) { return ""; } };
-  const ckey = () => STATS_C.key + "-statspage" + (EL() ? "-" + EL() : ""), TX = STATS_T, NS = "http://www.w3.org/2000/svg";
+  /* v1.4 (RYU 2026-12-06): with lang(), a switch at the top picks "this language" or "all languages" (saved on the device) */
+  let MODE = "one"; try { MODE = localStorage.getItem(STATS_C.key + "-statsmode") === "all" ? "all" : "one"; } catch (e) {}
+  const EL0 = () => { try { return STATS_C.lang ? String(STATS_C.lang() || "") : ""; } catch (e) { return ""; } };
+  const EL = () => MODE === "all" ? "" : EL0();
+  const ckey = () => STATS_C.key + "-statspage" + (EL() ? "-" + EL() : (EL0() ? "-all" : "")), TX = STATS_T, NS = "http://www.w3.org/2000/svg";
   const AC = STATS_C.AC || {};
   const PAL = ["var(--k1)", "var(--k2)", "var(--k3)", "var(--k4)", "var(--k6)", "var(--k7)", "var(--k5)", "var(--k8)"];
   const fmt = n => n == null || n === "" ? "–" : Number(n).toLocaleString("en-US");
@@ -140,13 +143,13 @@ var STP = (() => {
         tile(fmt(t.quizzes), TX.tQuiz, "퀴즈 완료"), tile(t.quizAvg == null ? "–" : t.quizAvg + "%", TX.tQuizAvg, "퀴즈 평균"),
         tile(fmt(t.topik), TX.tTopik, "TOPIK 연습"), tile(fmt(t.plays), TX.tPlays, "음성 재생"),
         t.speaks ? tile(fmt(t.speaks), TX.tSpeak, "말하기 연습", t.speakAvg == null ? null : TX.avg + " " + t.speakAvg + "%") : null),
+      STATS_C.langs && !LN && d.langs && d.langs.length ? card(TX.langs, "설명 언어", hbars(d.langs.map(r => [STATS_C.langs[r[0]] || r[0], r[1]])), true) : null,
       d.daily && d.daily.length ? card(TX.daily, "날마다", timeChart(d.daily, TX.cLearners, TX.cLessons), true) : null,
       d.monthly && d.monthly.length > 1 ? card(TX.monthly, "달마다", timeChart(d.monthly, TX.cLearners, TX.cLessons), true) : null,
       d.top && d.top.length ? card(TX.top, "많이 본 묶음", hbars(d.top.slice(0, 10).map(r => { const ti = titles.get(r[0]); return [ti ? ti[0] : r[0], r[1], AC[r[0].split("-")[0]], (ti && ti[1] ? ti[1] + " · " : "") + r[0]]; })), true) : null,
       d.areas && d.areas.length ? card(TX.areas, "영역별 열람", hbars(d.areas.map(r => [areaName.get(r[0]) || r[0], r[1], AC[r[0]]]))) : null,
       d.devices && d.devices.length ? card(TX.devices, "기기", donut(d.devices)) : null,
       d.os && d.os.length ? card(TX.os, "운영체제", hbars(d.os)) : null,
-      STATS_C.langs && !LN && d.langs && d.langs.length ? card(TX.langs, "설명 언어", hbars(d.langs.map(r => [STATS_C.langs[r[0]] || r[0], r[1]]))) : null,
       d.survey && d.survey.n ? card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"}, tile(fmt(d.survey.n), TX.sAnswers, "응답"), tile(d.survey.avg == null ? "–" : d.survey.avg + " ★", TX.sAvg, "평균 별점"), tile(d.survey.recPct == null ? "–" : d.survey.recPct + "%", TX.sRec, "추천 의향")), vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, d.survey.dist[i] || 0]), "var(--k5)"))) : null,
       d.quizHist && d.quizHist.some(Boolean) ? card(TX.quizHist, "퀴즈 점수 분포", vbars(["0–19%", "20–39%", "40–59%", "60–79%", "80–100%"].map((l, i) => [l, d.quizHist[i] || 0]), "var(--good)")) : null,
       d.hours && d.hours.some(Boolean) ? card(TX.hours, "공부하는 시간", vbars(d.hours.map((v, i) => [String(i), v]), "var(--k6)"), true) : null,
@@ -154,9 +157,19 @@ var STP = (() => {
     box.replaceChildren(el("div", {class: "stwrap"}, kids));
   }
   function page(box){ requestAnimationFrame(() => page2(box)); }   // after the page is on screen, so the cards have their width
+  function sw(box){ const l0 = EL0(); if (!l0) return; let w = box.previousElementSibling; if (!w || w.id !== "stsw"){ w = el("div", {id: "stsw", role: "group", "aria-label": "Statistics scope"}); box.parentNode.insertBefore(w, box);
+      w.addEventListener("click", e => { const b = e.target.closest("[data-stm]"); if (!b || b.dataset.stm === MODE) return; MODE = b.dataset.stm; try { localStorage.setItem(STATS_C.key + "-statsmode", MODE); } catch (_) {} page2(box); }); }
+    const V = window.__STV || "A", LN = String(STATS_C.langs && STATS_C.langs[l0] || l0), nm = LN.split(" ").slice(0, -1).join(" ") || LN, ko = LN.split(" ").pop();
+    const cnt = m => { const D = window.__STATS_DEMO; let d = D ? D[m] : null; if (!D) try { d = JSON.parse(localStorage.getItem(STATS_C.key + "-statspage-" + (m === "all" ? "all" : l0)) || "null"); } catch (e) {} return d && d.totals && d.totals.devices != null ? fmt(d.totals.devices) : "–"; };
+    const b = (m, kids) => el("button", {type: "button", "data-stm": m, class: "stb" + (MODE === m ? " on" : ""), "aria-pressed": String(MODE === m)}, kids);
+    w.className = "stsw stsw-" + V;
+    w.replaceChildren(...(V === "B"
+      ? [b("one", [el("span", {class: "stb-t"}, nm, " ", el("span", {class: "ko"}, ko)), el("b", null, cnt("one")), el("small", null, "learners · 명")]), b("all", [el("span", {class: "stb-t"}, "🌐 All languages ", el("span", {class: "ko"}, "모든 언어")), el("b", null, cnt("all")), el("small", null, "learners · 명")])]
+      : [b("one", [nm, " ", el("span", {class: "ko"}, ko)]), b("all", ["🌐 All ", el("span", {class: "ko"}, "모든 언어")])])); }
   function page2(box){
     const CK = ckey(), lg = EL(); let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {}
-    if (window.__STATS_DEMO){ draw(box, window.__STATS_DEMO); return; }   // screenshots and tests only
+    sw(box);
+    if (window.__STATS_DEMO){ draw(box, window.__STATS_DEMO[MODE] || window.__STATS_DEMO); return; }   // screenshots and tests only
     if (old) draw(box, old); else box.replaceChildren(el("p", {class: "empty"}, TX.loading));
     if (!STATS_URL) return;
     fetch(STATS_URL + "?stats=1" + (lg ? "&el=" + lg : ""), {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) throw 0; try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} if (box.isConnected) draw(box, d); })
