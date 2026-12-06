@@ -270,7 +270,7 @@ var SV = (() => {
       for (const o of opts) g.append(el("button", {type: "button", class: "svchip", "data-v": o[0], onclick: () => pick(g, set, o[0])}, o[1], o[2] ? el("span", {class: "ko"}, " " + o[2]) : null)); return g; };
     let n = 0;
     const q = (en, ko, body) => el("div", {class: "sv2q"}, el("p", {class: "svq"}, el("span", {class: "sv2n"}, String(++n)), el("span", null, en), " ", el("span", {class: "ko"}, ko)), body);
-    const sec = (en, ko, sub) => el("h4", {class: "sv2sec"}, el("span", null, en), " ", el("span", {class: "ko"}, ko), sub ? el("small", null, sub) : null);
+    const sec = (en, ko, nums, sub) => el("h4", {class: "sv2sec"}, el("span", {class: "sv2t"}, el("span", null, en), " ", el("span", {class: "ko"}, ko)), sub ? el("small", null, sub) : null, el("em", {class: "sv2cnt"}, nums));
     const stars = el("div", {class: "svstars", role: "radiogroup", "aria-label": TX.stars});
     for (let i = 1; i <= 5; i++) stars.append(el("button", {type: "button", class: "svstar", "aria-label": i + " " + TX.nStars, onclick: () => { a.stars = i; warn.hidden = true;
       stars.querySelectorAll(".svstar").forEach((b, k) => b.classList.toggle("on", k < i)); }}, "★"));
@@ -283,21 +283,21 @@ var SV = (() => {
       const m = ST.meta(); m.el = STATS_C.lang ? String(STATS_C.lang() || "") : ""; put(PK, JSON.stringify(Object.assign(m, {survey: a})));
       put(DK2, JSON.stringify({done: today()})); flush(); form2(box); box.scrollIntoView({block: "start", behavior: "smooth"});
     };
-    box.replaceChildren(el("div", {class: "svcard sv2"},
-      el("div", {class: "svhead"}, IMG.head ? el("img", {src: IMG.head, alt: "", class: "svjey"}) : null,
+    const part = (head, ...k) => el("section", {class: "sv2box"}, head, el("div", {class: "sv2body"}, k));
+    box.replaceChildren(el("div", {class: "sv2"},
+      el("div", {class: "svhead sv2head"}, IMG.head ? el("img", {src: IMG.head, alt: "", class: "svjey"}) : null,
         el("p", {class: "svq"}, el("b", null, TX.s2min), " ", el("span", {class: "ko"}, "1분 · 이름·이메일 없음"))),
-      sec(TX.secApp, "앱 평가"),
-      el("div", {class: "sv2grid"},
+      part(sec(TX.secApp, "앱 평가", "1–4"), el("div", {class: "sv2grid"},
         q(TX.how, "전체 만족도", [stars, warn]),
         q(TX.qHelp, "생활·공부에 도움", [sc, el("div", {class: "sv2ends"}, el("span", null, el("span", null, TX.notAt), el("span", {class: "ko"}, " 전혀")), el("span", null, el("span", null, TX.very), el("span", {class: "ko"}, " 매우")))]),
         q(TX.qMenu, "가장 도움 된 메뉴", chips(menus.map(x => [x[0], x[1]]), v => a.menu = v)),
-        q(TX.qRec, "친구에게 추천", chips([["yes", TX.yes, "네"], ["maybe", TX.maybe, "글쎄요"], ["no", TX.no, "아니요"]], v => a.rec = v))),
-      sec(TX.secYou, "나에 대해", el("span", null, el("span", null, TX.optional), el("span", {class: "ko"}, " 고르지 않아도 돼요"))),
-      el("div", {class: "sv2grid"}, (C2.bg || []).map(b => q(b.q, b.ko, chips(b.o, v => a.bg[b.k] = v)))),
-      sec(TX.secMore, "바라는 점"),
-      q(TX.wish, "바라는 점 (선택) · 어느 언어로 써도 돼요", ta),
-      el("div", {class: "sv2foot"}, el("p", {class: "sv2note"}, el("span", null, TX.s2note), " ", el("span", {class: "ko"}, "합계만 공개하고, 글은 고른 것만 이름 없이 보여요.")),
-        el("button", {type: "button", class: "btn primary", onclick: send}, TX.send, " ", el("span", {class: "ko"}, "보내기")))));
+        q(TX.qRec, "친구에게 추천", chips([["yes", TX.yes, "네"], ["maybe", TX.maybe, "글쎄요"], ["no", TX.no, "아니요"]], v => a.rec = v)))),
+      part(sec(TX.secYou, "나에 대해", "5–8", el("span", null, el("span", null, TX.optional), el("span", {class: "ko"}, " 고르지 않아도 돼요"))),
+        el("div", {class: "sv2grid"}, (C2.bg || []).map(b => q(b.q, b.ko, chips(b.o, v => a.bg[b.k] = v))))),
+      part(sec(TX.secMore, "바라는 점", "9"),
+        q(TX.wish, "바라는 점 (선택) · 어느 언어로 써도 돼요", ta),
+        el("div", {class: "sv2foot"}, el("p", {class: "sv2note"}, el("span", null, TX.s2note), " ", el("span", {class: "ko"}, "합계만 공개하고, 글은 고른 것만 이름 없이 보여요.")),
+          el("button", {type: "button", class: "btn primary", onclick: send}, TX.send, " ", el("span", {class: "ko"}, "보내기"))))));
   }
   /* offer it under the 내 학습 card: seen = lessons opened, days = study days */
   function offer(box, seen, days){
