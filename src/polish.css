@@ -186,6 +186,12 @@ html body #app#app#app#app #view .line .lm>.k,html body #app#app#app#app #view .
   html body #app#app#app#app #controls>.seg>button{flex:1 1 auto!important;padding:0 6px!important;min-width:0}
 }
 /* v1.99.0 (RYU 2026-12-05): 번역 page (core xlate, src/xlate.js): no lesson head, play bar or player while it shows */
-html.xlon #lhead,html.xlon #dock,html.xlon #player{display:none!important}
+html.xlon #lhead,html.xlon #player{display:none!important}
 html.xlon #view{padding-top:8px}
 #view .xl .xl-cnt{margin-top:4px}
+
+/* v1.112.0 (RYU 2026-12-06): dock 🔍 (번역) = same round button as ⌂; search results without the lesson head */
+html body #dock .dkbar>.dksrch{width:40px!important;min-width:40px!important;padding:0!important;justify-content:center!important;border-radius:50%!important}
+@media (max-width:600px){html body #dock .dkbar>.dksrch{width:36px!important;min-width:36px!important;height:36px!important}}
+@media (max-width:380px){html body #dock .dkbar>.dksrch{width:34px!important;min-width:34px!important}}
+html.qon #lhead{display:none!important}
