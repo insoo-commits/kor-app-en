@@ -99,6 +99,19 @@ mn:{hello:"Жонжү их сургуульд тавтай морил",h1:"Та�
   ipad:["Энэ хуудсыг Safari-д нээнэ үү.","Баруун дээд талын Share товч {share}-ийг дарна уу.","“Add to Home Screen”-ийг сонгоод “Add” дарна уу."],
   chrome:["Chrome эсвэл Edge-д хаягийн мөрийн баруун захын суулгах дүрс {inst}-ийг дарна уу.","“Install” дарна уу. JeyCampus өөрийн цонхонд нээгдэж, ширээний товчлол үүснэ."],
   safari:["Mac-ийн Safari-д File цэсийг нээнэ үү.","“Add to Dock”-ийг сонгоод “Add” дарна уу."]}},
+hi:{hello:"जोंजू विश्वविद्यालय में आपका स्वागत है",h1:"आपकी कोरियाई यहीं से, JeyCampus पर शुरू होती है।",lead:"Jey के साथ बातचीत, हांगुल, व्याकरण, शब्दावली, सुनने का अभ्यास और TOPIK सीखें, साथ ही विश्वविद्यालय जीवन, पार्ट-टाइम काम और जोंजू के लिए ज़रूरी सब कुछ।",
+  st:["शब्द","वाक्य","छात्र","भाषाएँ"],s1:"अपनी भाषा चुनें",s1n:"कोरियाई कोरियाई में ही रहती है। अर्थ, सुझाव और मदद आपकी भाषा में दिखते हैं।",
+  s2:"सुनने का तरीका सेट करें",s2n:"इन्हें पाठ के अंदर कभी भी बदल सकते हैं।",pass:"मेरी पढ़ाई की सेटिंग",rep:"हर वाक्य दोहराएँ",spd:"गति",vol:"आवाज़",voice:"अर्थ हिन्दी में सुनें",voiceN:"पहले कोरियाई, फिर आपकी भाषा, फिर कोरियाई।",
+  theme:"थीम",th:["स्वचालित","हल्का","गहरा"],fz:"अक्षरों का आकार",sample:"नमस्ते। मैं Jey हूँ।",listen:"नमूना सुनें",start:"कोरियाई सीखना शुरू करें",how:"इस्तेमाल कैसे करें",inside:"अंदर क्या है",learn:"कोरियाई सीखें",live:"कोरिया में जीवन",
+  mn:{K2:"बुनियादी बातचीत",K1:"हांगुल",K6:"व्याकरण",K7:"शब्दावली",LS:"सुनने का अभ्यास",TP:"TOPIK",K4:"विश्वविद्यालय जीवन",K5:"पार्ट-टाइम काम",KR:"कोरिया के बारे में",JB:"जोंजू",HP:"मदद"},
+  it:"JeyCampus को होम स्क्रीन पर रखें",itn:"यह ऐप की तरह चलता है: पूरी स्क्रीन पर खुलता है, और ऑडियो सेव करने के बाद इंटरनेट के बिना भी चलता है। ऐप स्टोर की ज़रूरत नहीं।",det:"लगता है आप यह इस्तेमाल कर रहे हैं",other:"दूसरे डिवाइस",
+  dlt:"डाउनलोड",dla:"ऐप इंस्टॉल करें",dlad:"दूसरे ऐप की तरह पूरी स्क्रीन पर खुलता है।",inst:"इंस्टॉल",seehow:"तरीका देखें",dlv:"सारा ऑडियो सेव करें",dlvd:"कोरियाई आवाज़ + {L} आवाज़, इंटरनेट के बिना इस्तेमाल के लिए। Wi‑Fi का उपयोग करें।",save:"सेव",dlp:"शेयर करने का पोस्टर",dlpd:"दोस्तों को JeyCampus के बारे में बताएँ।",dl:"डाउनलोड",
+  qr:"फ़ोन पर खोलें",qrd:"फ़ोन के कैमरे से स्कैन करें।",copy:"कॉपी",copied:"पता कॉपी हो गया",foot:"जोंजू विश्वविद्यालय के सभी छात्रों के लिए मुफ़्त।",vname:"हिन्दी",
+  steps:{ios:["यह पेज Safari में खोलें।","नीचे Share बटन {share} दबाएँ।","नीचे स्क्रॉल करके “Add to Home Screen” चुनें।","“Add” दबाएँ। अब Jey आपकी होम स्क्रीन पर है।"],
+   android:["नीचे “इंस्टॉल” दबाएँ।","नहीं दिख रहा? Chrome का {dots} मेन्यू खोलकर “Install app” चुनें।","“Install” दबाएँ, फिर होम स्क्रीन से JeyCampus खोलें।"],
+   ipad:["यह पेज Safari में खोलें।","ऊपर दाईं ओर Share बटन {share} दबाएँ।","“Add to Home Screen” चुनकर “Add” दबाएँ।"],
+   chrome:["Chrome या Edge में, पता बार के दाएँ सिरे पर इंस्टॉल आइकन {inst} पर क्लिक करें।","“Install” पर क्लिक करें। JeyCampus अपनी विंडो में खुलेगा और डेस्कटॉप पर शॉर्टकट बनेगा।"],
+   safari:["Mac के Safari में File मेन्यू खोलें।","“Add to Dock” चुनकर “Add” दबाएँ।"]}},
 my:{hello:"ဂျွန်ဂျူ တက္ကသိုလ်မှ ကြိုဆိုပါတယ်",h1:"သင့်ကိုရီးယားစာ JeyCampus မှာ စတင်ပါပြီ။",lead:"Jey နဲ့အတူ စကားပြော၊ ဟန်ဂူးလ်၊ သဒ္ဒါ၊ ဝေါဟာရ၊ နားထောင်ခြင်းနဲ့ TOPIK ကို လေ့လာပါ။ တက္ကသိုလ်ဘဝ၊ အချိန်ပိုင်းအလုပ်နဲ့ ဂျွန်ဂျူအတွက် လိုအပ်တာတွေလည်း ပါပါတယ်။",
  st:["စကားလုံး","ဝါကျ","သင်ယူသူ","ဘာသာစကား"],s1:"ဘာသာစကား ရွေးပါ",s1n:"ကိုရီးယားစာက ကိုရီးယားလိုပဲ ရှိနေမယ်။ အဓိပ္ပာယ်၊ အကြံပြုချက်နဲ့ အကူအညီတွေကို သင့်ဘာသာစကားနဲ့ ပြပါမယ်။",
  s2:"နားထောင်ပုံ သတ်မှတ်ပါ",s2n:"သင်ခန်းစာထဲမှာ အချိန်မရွေး ပြောင်းနိုင်ပါတယ်။",pass:"ကျွန်ုပ်ရဲ့ လေ့လာမှု ဆက်တင်",rep:"စာကြောင်းတိုင်း ထပ်ခါ",spd:"အမြန်နှုန်း",vol:"အသံ",voice:"အဓိပ္ပာယ်ကို မြန်မာလို နားထောင်ရန်",voiceN:"ကိုရီးယားလို အရင်၊ ပြီးရင် သင့်ဘာသာစကား၊ ပြီးတော့ ကိုရီးယားလို ထပ်။",
@@ -184,8 +197,8 @@ function heroCopy(){ const x = t(); return `
   ${boardBtn()}`; }
 /* 제안·신청하기 (v1.39, RYU 2026-11-30, from SpeakWorld v1.4.0): a public board (src/board.js → /board.js, loaded on the first tap;
    posts in the JeyCampus stats sheet, tab 제안) */
-const BRD = {en:"Suggestions & requests", zh:"建议与申请", vi:"Góp ý & đề xuất", uz:"Taklif va soʻrovlar", bn:"পরামর্শ ও অনুরোধ", mn:"Санал ба хүсэлт", ne:"सुझाव र अनुरोध", my:"အကြံပြုချက်နှင့် တောင်းဆိုချက်", lo:"ຂໍ້ສະເໜີ ແລະ ຄຳຮ້ອງຂໍ"};
-const BRD_NET = {en:"Connect to the internet to open it.", zh:"连上网络后才能打开。", vi:"Hãy kết nối Internet để mở.", uz:"Ochish uchun internetga ulaning.", bn:"খুলতে ইন্টারনেটে যুক্ত হোন।", mn:"Нээхийн тулд интернэтэд холбогдоно уу.", ne:"खोल्न इन्टरनेट जोड्नुहोस्।", my:"ဖွင့်ရန် အင်တာနက် ချိတ်ပါ။", lo:"ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອເປີດ."};
+const BRD = {en:"Suggestions & requests", zh:"建议与申请", vi:"Góp ý & đề xuất", uz:"Taklif va soʻrovlar", bn:"পরামর্শ ও অনুরোধ", mn:"Санал ба хүсэлт", ne:"सुझाव र अनुरोध", hi:"सुझाव और अनुरोध", my:"အကြံပြုချက်နှင့် တောင်းဆိုချက်", lo:"ຂໍ້ສະເໜີ ແລະ ຄຳຮ້ອງຂໍ"};
+const BRD_NET = {en:"Connect to the internet to open it.", zh:"连上网络后才能打开。", vi:"Hãy kết nối Internet để mở.", uz:"Ochish uchun internetga ulaning.", bn:"খুলতে ইন্টারনেটে যুক্ত হোন।", mn:"Нээхийн тулд интернэтэд холбогдоно уу.", ne:"खोल्न इन्टरनेट जोड्नुहोस्।", hi:"खोलने के लिए इंटरनेट से जुड़ें।", my:"ဖွင့်ရန် အင်တာနက် ချိတ်ပါ။", lo:"ເຊື່ອມຕໍ່ອິນເຕີເນັດເພື່ອເປີດ."};
 const BOARD_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>';
 function boardBtn(){ return `<button type="button" class="sbtn" data-act="board"><span class="vp">${BOARD_ICON}</span><span>${esc(BRD[lang] || BRD.en)}<small lang="ko">제안·신청하기</small></span></button>`; }
 let boardLoading = false;
@@ -247,7 +260,7 @@ function osTabs(dev){ const o = dev === "phone" ? [["ios","iPhone"],["android","
 function steps(dev){ const x = t(), k = os[dev] === "atab" ? "android" : os[dev]; return `<ol class="steps">${x.steps[k].map(s => `<li><span>${kb(s)}</span></li>`).join("")}</ol>` + (k === "ipad" || isIPad ? `<p class="iptip">${esc(IPTIP[lang] || IPTIP.en)}</p>` : ""); }
 /* v1.95.1 (RYU 2026-12-04, as SpeakWorld v1.71.5): on iPad the top edge of the page looks blurred (iPadOS 26 draws it; a web app cannot
    turn it off). The iPad setting Reduce Transparency removes it completely (RYU checked), so the iPad steps end with this tip (also on a real iPad in the PC layout). */
-const IPTIP = {"en": "On iPad, if the top of the screen looks blurred: Settings → Accessibility → Display & Text Size → Reduce Transparency (turn on).", "zh": "如果 iPad 屏幕上方看起来模糊：设置 → 辅助功能 → 显示与文字大小 → 打开“降低透明度”。", "uz": "iPad’da ekranning yuqori qismi xira koʻrinsa: Settings → Accessibility → Display & Text Size → Reduce Transparency ni yoqing.", "bn": "iPad-এ স্ক্রিনের উপরের অংশ ঝাপসা দেখালে: Settings → Accessibility → Display & Text Size → Reduce Transparency চালু করুন।", "vi": "Nếu phần trên màn hình iPad bị mờ: Cài đặt → Trợ năng → Màn hình & Cỡ chữ → bật “Giảm độ trong suốt”.", "ne": "iPad मा स्क्रिनको माथिल्लो भाग धमिलो देखिए: Settings → Accessibility → Display & Text Size → Reduce Transparency अन गर्नुहोस्।", "mn": "iPad дээр дэлгэцийн дээд хэсэг бүдэг харагдвал: Settings → Accessibility → Display & Text Size → Reduce Transparency-г асаана уу.", "my": "iPad မှာ မျက်နှာပြင် အပေါ်ပိုင်း ဝါးနေရင်: Settings → Accessibility → Display & Text Size → Reduce Transparency ကို ဖွင့်ပါ။", "lo": "ຖ້າດ້ານເທິງຂອງໜ້າຈໍ iPad ເບິ່ງມົວ: Settings → Accessibility → Display & Text Size → Reduce Transparency (ເປີດ)."};
+const IPTIP = {"en": "On iPad, if the top of the screen looks blurred: Settings → Accessibility → Display & Text Size → Reduce Transparency (turn on).", "zh": "如果 iPad 屏幕上方看起来模糊：设置 → 辅助功能 → 显示与文字大小 → 打开“降低透明度”。", "uz": "iPad’da ekranning yuqori qismi xira koʻrinsa: Settings → Accessibility → Display & Text Size → Reduce Transparency ni yoqing.", "bn": "iPad-এ স্ক্রিনের উপরের অংশ ঝাপসা দেখালে: Settings → Accessibility → Display & Text Size → Reduce Transparency চালু করুন।", "vi": "Nếu phần trên màn hình iPad bị mờ: Cài đặt → Trợ năng → Màn hình & Cỡ chữ → bật “Giảm độ trong suốt”.", "ne": "iPad मा स्क्रिनको माथिल्लो भाग धमिलो देखिए: Settings → Accessibility → Display & Text Size → Reduce Transparency अन गर्नुहोस्।", "hi": "iPad पर स्क्रीन का ऊपरी हिस्सा धुंधला दिखे तो: Settings → Accessibility → Display & Text Size → Reduce Transparency चालू करें।", "mn": "iPad дээр дэлгэцийн дээд хэсэг бүдэг харагдвал: Settings → Accessibility → Display & Text Size → Reduce Transparency-г асаана уу.", "my": "iPad မှာ မျက်နှာပြင် အပေါ်ပိုင်း ဝါးနေရင်: Settings → Accessibility → Display & Text Size → Reduce Transparency ကို ဖွင့်ပါ။", "lo": "ຖ້າດ້ານເທິງຂອງໜ້າຈໍ iPad ເບິ່ງມົວ: Settings → Accessibility → Display & Text Size → Reduce Transparency (ເປີດ)."};
 function detectChip(dev){ const x = t(); const name = {phone:{ios:"iPhone · Safari",android:"Android · Chrome"},pad:{ipad:"iPad · Safari",atab:"Android tablet"},pc:{chrome:"PC · Chrome/Edge",safari:"Mac · Safari"}}[dev][os[dev]];
   return `<span class="detect"><i>${dev === "pc" ? ICON.pc : ICON.phone}</i>${esc(x.det)}: <b>${name}</b></span>`; }
 function downloads(dev){ const x = t(), ios = (dev === "phone" && os.phone === "ios") || (dev === "pad" && os.pad === "ipad") || (dev === "pc" && os.pc === "safari");
@@ -270,7 +283,7 @@ const YT = {en: {id: "8B8TUJqVXKk", len: "3:38", img: "img/help/intro-video.webp
             zh: {id: "kG_h5mNh7sY", len: "4:07", img: "img/help/intro-video-zh.webp", nm: "中文"},
             uz: {id: "5x2lFOu_iDk", len: "4:27", img: "img/help/intro-video-uz.webp", nm: "Oʻzbekcha"},
             bn: {id: "yZ4psvvcmw0", len: "4:06", img: "img/help/intro-video-bn.webp", nm: "বাংলা"}};
-const VID = {en:"Intro video", vi:"Video giới thiệu", mn:"Танилцуулга видео", ne:"परिचय भिडियो", my:"မိတ်ဆက် ဗီဒီယို", lo:"ວິດີໂອແນະນຳ", zh:"介绍视频", uz:"Tanishtiruv videosi", bn:"পরিচিতি ভিডিও"};   /* RYU 2026-12-05: short, fits one line on the phone */
+const VID = {en:"Intro video", vi:"Video giới thiệu", mn:"Танилцуулга видео", ne:"परिचय भिडियो", hi:"परिचय वीडियो", my:"မိတ်ဆက် ဗီဒီယို", lo:"ວິດີໂອແນະນຳ", zh:"介绍视频", uz:"Tanishtiruv videosi", bn:"পরিচিতি ভিডিও"};   /* RYU 2026-12-05: short, fits one line on the phone */
 /* v1.104.0 RYU 2026-12-05 (= SpeakWorld v1.86.0): on PC the video is on the left and the campus photos stand in a column on its right */
 function video(side){ const v = YT[lang] || YT.en; return `<div class="sec vsec"><div class="sh"><div><h2>${esc(VID[lang] || VID.en)} <span class="kosub">소개 영상 · ${v.len}</span></h2></div></div>${side ? `<div class="vrow">${ytCard(v)}${side}</div>` : ytCard(v)}</div>`; }
 function ytCard(v){ return `<button type="button" class="ytv" data-yt="${v.id}" aria-label="Play video"><img src="${v.img}" alt="JeyCampus intro video" width="960" height="540" loading="lazy"><span class="ytplay" aria-hidden="true"></span><span class="ytlen">${v.len} · ${esc(v.nm)}</span></button>`; }
@@ -383,7 +396,7 @@ function setRate(v){ S.rate = String(v); JC.save(); const e = document.getElemen
    Korean and the meaning (RYU 2026-11-27: the phone's voices ran at different speeds). The meaning voice is the app's language;
    when the intro shows another language (not loaded until Start), the device's voice reads it. */
 const SAMPLE_KO = "웃으면서 인사해요.";
-const SAMPLE_M = {en: "I say hello with a smile.", vi: "Tôi mỉm cười chào.", mn: "Би инээмсэглэн мэндэлдэг.", ne: "म मुस्कुराउँदै अभिवादन गर्छु।", my: "ပြုံးပြီး နှုတ်ဆက်ပါတယ်။", lo: "ທັກທາຍດ້ວຍຮອຍຍິ້ມ.", zh: "我笑着打招呼。", uz: "Men jilmayib salom beraman.", bn: "আমি হাসিমুখে সালাম দিই।"};
+const SAMPLE_M = {en: "I say hello with a smile.", vi: "Tôi mỉm cười chào.", mn: "Би инээмсэглэн мэндэлдэг.", ne: "म मुस्कुराउँदै अभिवादन गर्छु।", hi: "मैं मुस्कुराकर नमस्ते करता हूँ।", my: "ပြုံးပြီး နှုတ်ဆက်ပါတယ်။", lo: "ທັກທາຍດ້ວຍຮອຍຍິ້ມ.", zh: "我笑着打招呼。", uz: "Men jilmayib salom beraman.", bn: "আমি হাসিমুখে সালাম দিই।"};
 const sampleM = () => SAMPLE_M[lang] || t().sample;
 let playing = false, RUN = 0;   // v1.30.6: each play has its own number, so a stopped play can never wake up and talk over a new one
 function stopSample(){ RUN++; if (playing){ playing = false; try { JC.quiet(); } catch (e) {} try { speechSynthesis.cancel(); } catch (e) {} try { if (SEL){ SEL.onended = SEL.onerror = null; SEL.pause(); } } catch (e) {} sampleBtn(); } }
@@ -394,7 +407,7 @@ let SEL = null;
 function playClip(l){ return new Promise(res => { try { if (!SEL) SEL = new Audio(); let done = false; const end = () => { if (!done){ done = true; res(); } };
   SEL.onended = end; SEL.onerror = () => { if (!done){ done = true; speak(sampleM(), VLS[l]).then(res); } };
   SEL.src = "audio/sample/" + l + ".mp3"; SEL.playbackRate = +rate() || 1; const pr = SEL.play(); if (pr && pr.catch) pr.catch(SEL.onerror); setTimeout(end, 9000); } catch (e) { res(); } }); }
-const VLS = {en:"en-US", vi:"vi-VN", mn:"mn-MN", ne:"ne-NP", my:"my-MM", lo:"lo-LA", zh:"zh-CN", uz:"uz-UZ", bn:"bn-BD"};
+const VLS = {en:"en-US", vi:"vi-VN", mn:"mn-MN", hi:"hi-IN", ne:"ne-NP", my:"my-MM", lo:"lo-LA", zh:"zh-CN", uz:"uz-UZ", bn:"bn-BD"};
 async function sample(){
   if (playing){ stopSample(); return; }
   const me = ++RUN, on = () => playing && RUN === me;

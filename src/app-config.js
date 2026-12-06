@@ -13,7 +13,7 @@ window.APPCFG = {
     lang: function(){ try { return String(JSON.parse(localStorage.getItem("kolearn-en-v1") || "{}").lang || "en"); } catch (e) { return "en"; } },
     openCode: function(){ try { return String(JSON.parse(localStorage.getItem("kolearn-en-v1") || "{}").lang || ""); } catch (e) { return ""; } },
     AC: {K1: "var(--k1)", K2: "var(--k2)", K4: "var(--k4)", K5: "var(--k5)", K6: "var(--k6)", K7: "var(--k7)", K8: "var(--k8)", K9: "var(--k9)", LS: "var(--k7)", TP: "var(--k3)", KR: "var(--k5)", JB: "var(--k4)", HP: "var(--muted)"},
-    langs: {en: "English 영어", zh: "中文 중국어", vi: "Tiếng Việt 베트남어", my: "မြန်မာ 미얀마어", uz: "Oʻzbekcha 우즈베크어", bn: "বাংলা 벵골어", ne: "नेपाली 네팔어", mn: "Монгол 몽골어", lo: "ລາວ 라오스어"},
+    langs: {en: "English 영어", zh: "中文 중국어", vi: "Tiếng Việt 베트남어", my: "မြန်မာ 미얀마어", uz: "Oʻzbekcha 우즈베크어", bn: "বাংলা 벵골어", ne: "नेपाली 네팔어", mn: "Монгол 몽골어", hi: "हिन्दी 힌디어", lo: "ລາວ 라오스어"},
     img: { done: "img/jey/jey.webp", head: "img/jey/jey_side.webp" },
     t: { scale: "right scale, max", learners: "learners", tDevices: "Learners", tDevicesSub: "devices", tBack: "Came back", tBackSub: "2+ days",
       tLessons: "Lessons opened", tPer: "Lessons per learner", tQuiz: "Quizzes finished", tQuizAvg: "Quiz average", tTopik: "TOPIK sets", tPlays: "Audio plays",
