@@ -4,8 +4,8 @@
 // Run: node hero-map.mjs <out folder> [A|B]   (A = Asia 3 places, B = Europe, South Asia, America)
 import fs from "fs"; import {feature} from "topojson-client"; import {geoContains} from "d3-geo";
 const topo=JSON.parse(fs.readFileSync("node_modules/world-atlas/land-110m.json")); const land=feature(topo,topo.objects.land);
-const P={kr:[126.98,37.57], lo:[102.6,17.97], zh:[116.4,39.9], vi:[105.85,21.03], my:[96.16,16.8], uz:[69.24,41.3], bn:[90.41,23.81], ne:[85.32,27.72]};
-const NM={lo:"라오스",zh:"중국",vi:"베트남",my:"미얀마",uz:"우즈베키스탄",bn:"방글라데시",ne:"네팔"};
+const P={kr:[126.98,37.57], lo:[102.6,17.97], zh:[116.4,39.9], vi:[105.85,21.03], my:[96.16,16.8], uz:[69.24,41.3], bn:[90.41,23.81], ne:[85.32,27.72], mn:[106.92,47.92], hi:[77.21,28.61]};
+const NM={lo:"라오스",zh:"중국",vi:"베트남",my:"미얀마",uz:"우즈베키스탄",bn:"방글라데시",ne:"네팔",hi:"인도"};
 // en: unnamed origins. B = where the English-track students come from (Greece, Pakistan, Uzbekistan, Nepal, Bangladesh, Myanmar, Singapore, USA)
 const EN={A:[[69.24,41.3],[90.41,23.81],[103.82,1.35]], B:[[23.73,37.98],[90.41,23.81],[-100+360,40]]};
 const ENF={A:[[69.24,41.3],[90.41,23.81],[103.82,1.35]], B:[[23.73,37.98],[90.41,23.81]]};   // the frame fits these (B: the American route comes in from the right edge)

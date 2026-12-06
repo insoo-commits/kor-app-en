@@ -5,7 +5,7 @@
 // #010101 dots, #020202 route + start dot (accent), #030303 pin ring (sheet), #040404 name (muted), #050505 name halo (bar colour).
 import fs from "fs"; import {feature} from "topojson-client"; import {geoContains} from "d3-geo";
 const T=JSON.parse(fs.readFileSync("node_modules/world-atlas/land-110m.json"));const land=feature(T,T.objects.land);
-const P={kr:[126.98,37.57],lo:[102.6,17.97],zh:[116.4,39.9],vi:[105.85,21.03],my:[96.16,16.8],uz:[69.24,41.3],bn:[90.41,23.81],ne:[85.32,27.72],th:[100.5,13.75],km:[104.92,11.55],mn:[106.92,47.92],id:[106.85,-6.21]};
+const P={kr:[126.98,37.57],lo:[102.6,17.97],zh:[116.4,39.9],vi:[105.85,21.03],my:[96.16,16.8],uz:[69.24,41.3],bn:[90.41,23.81],ne:[85.32,27.72],th:[100.5,13.75],km:[104.92,11.55],mn:[106.92,47.92],hi:[77.21,28.61],id:[106.85,-6.21]};
 const [OUT,...codes]=process.argv.slice(2);
 const has=(lon,lat)=>{const l=lon>180?lon-360:lon<-180?lon+360:lon;return lat>-57&&lat<80&&geoContains(land,[l,lat])};
 const dots=(rows,W,f)=>{let d="";for(let r=0;r<rows;r++)for(let q=0;q<W;q++){const [lon,lat]=f(q+.5,r+.5);if(has(lon,lat))d+=`<circle cx="${q+.5}" cy="${r+.5}" r=".36"/>`}return d};

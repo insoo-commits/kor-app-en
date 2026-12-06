@@ -45,6 +45,10 @@ soy = (f'<path d="M25 9 Q29 14 25 19 Q21 14 25 9Z M20 14 Q22 17 21 20 Q18 18 20 
        f'<rect x="19" y="66" width="12" height="3" fill="{G}"/><polygon points="19,77 31,77 25,71" fill="{G}"/>'
        f'<rect x="12" y="39" width="3.5" height="38" fill="{G}"/><rect x="34.5" y="39" width="3.5" height="38" fill="{G}"/>')
 F["mn"] = '<rect width="150" height="100" fill="#DA2032"/><rect x="50" width="50" height="100" fill="#015197"/>' + soy
+# India (v1.108.0): saffron-white-green with the navy Ashoka Chakra (24 spokes)
+chakra = '<circle cx="75" cy="50" r="13" fill="none" stroke="#000080" stroke-width="2.2"/><circle cx="75" cy="50" r="2.4" fill="#000080"/>' + "".join(
+    f'<line x1="75" y1="50" x2="{75+13*math.cos(math.radians(i*15)):.2f}" y2="{50+13*math.sin(math.radians(i*15)):.2f}" stroke="#000080" stroke-width=".8"/>' for i in range(24))
+F["hi"] = '<rect width="150" height="100" fill="#fff"/><rect width="150" height="33.4" fill="#FF9933"/><rect y="66.6" width="150" height="33.4" fill="#138808"/>' + chakra
 # English: several countries -> a blue flag with a white globe
 F["en"] = '<rect width="150" height="100" fill="#1D4F91"/><g fill="none" stroke="#fff" stroke-width="3.2"><circle cx="75" cy="50" r="30"/><ellipse cx="75" cy="50" rx="13" ry="30"/><path d="M45 50H105M49 35H101M49 65H101M75 20V80"/></g>'
 # Nepal: pennant (non-rectangular), drawn inside the 150x100 box from the pole side
@@ -71,7 +75,7 @@ def cross(code):
              '<circle cx="47" cy="18" r="3" fill="#E3B341"/><circle cx="53" cy="18" r="3" fill="#E3B341"/>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs>' + cl1 + cl2 + '</defs>'
             + poles + k + o + '</svg>')
-for c in ["zh", "vi", "my", "uz", "lo", "bn", "en", "ne", "mn"]:
+for c in ["zh", "vi", "my", "uz", "lo", "bn", "en", "ne", "mn", "hi"]:
     open(os.path.join(OUT, f"x-{c}.svg"), "w").write(cross(c))
 os.makedirs("/tmp/claude-0/s", exist_ok=True)
 for c, v in F.items():

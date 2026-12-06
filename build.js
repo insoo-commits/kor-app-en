@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-06 v1.107.1";
+const VER = "2026-12-06 v1.108.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -124,8 +124,8 @@ for (const lg in mlessons){ const L = writePacks(path.join(root, "audio"), mless
    of fonts (Myanmar, Bengali, Chinese… only to draw the language names). Now: Space Grotesk + IBM Plex Sans KR + Noto Sans always,
    the full script font only for the saved explanation language, and for the other languages' names a tiny font made of just those
    letters (Google Fonts text=). Choosing another language restarts the app, so its font comes with the restart. */
-const SCRIPT_FONTS = {zh: "Noto+Sans+SC", my: "Noto+Sans+Myanmar", bn: "Noto+Sans+Bengali", ne: "Noto+Sans+Devanagari", lo: "Noto+Sans+Lao"};
-const LANG_NAMES = {zh: "中文", my: "မြန်မာ", bn: "বাংলা", ne: "नेपाली", lo: "ພາສາລາວ"};   // as LANG_LIST in src/app.js
+const SCRIPT_FONTS = {zh: "Noto+Sans+SC", my: "Noto+Sans+Myanmar", bn: "Noto+Sans+Bengali", ne: "Noto+Sans+Devanagari", hi: "Noto+Sans+Devanagari", lo: "Noto+Sans+Lao"};
+const LANG_NAMES = {zh: "中文", my: "မြန်မာ", bn: "বাংলা", ne: "नेपाली", hi: "हिन्दी", lo: "ພາສາລາວ"};   // as LANG_LIST in src/app.js
 const GF = "https://fonts.googleapis.com/css2?";
 const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
   + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans:wght@400;600&display=swap">'
