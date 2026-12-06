@@ -4,7 +4,7 @@
 const META = window.KO_META, AREAS = META.areas, SUBS = META.subs, IDX = META.idx;
 const byCode = new Map(IDX.map((r, i) => [r[0], i]));
 const $ = id => document.getElementById(id);
-const AL = META.alias || {}, SAL = META.subAlias || {}, SAR = META.subArea || {}, subOf = c => SAL[c.slice(0, 4)] || c.slice(0, 4),
+const AL = META.alias || {}, SAL = META.subAlias || {}, SAR = META.subArea || {}, LSUB = META.lessonSub || {}, subOf = c => LSUB[c] || SAL[c.slice(0, 4)] || c.slice(0, 4),
   areaOf = c => SAR[subOf(c)] || AL[c.slice(0, 2)] || c.slice(0, 2);   // K8 · K9 live in menu K7 어휘 (v1.8); merged subs and 조사·말끝·높임말 in 문법 (v1.10)
 const T = {
   sec: {m: "How to form it", l: "Letters", x: "Table", w: "Words", f: "Useful expressions", c: "Word forms", e: "Example sentences", tp: "Tips", pr: "Pairs", dl: "Dialogue", sm: "Summary", rel: "Related lessons", qz: "Review questions"},
