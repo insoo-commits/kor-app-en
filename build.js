@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-07 v1.118.1";
+const VER = "2026-12-07 v1.119.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -63,7 +63,11 @@ for (const lg of fs.existsSync(idir) ? fs.readdirSync(idir).filter(d => fs.statS
   console.log("language " + lg + ": " + L.S.size + " texts, " + L.T.size + " titles, " + L.U.size + " labels");
 }
 const SUBPIC = fs.existsSync(path.join(__dirname, "data", "subpics.json")) ? fs.readFileSync(path.join(__dirname, "data", "subpics.json"), "utf8") : "{}";   // one picture per sub-group (tools/pics/subpics.py, RYU 2026-11-24)
-const meta = "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs: LANGS, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
+// keep every shown sub-group's lessons together, in first-appearance order, so ‹ › and the lesson numbers follow the menu (2026-12-06 재배치; codes unchanged)
+{ const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), G = new Map();
+  for (const r of idx){ const k = so(r[0]); if (!G.has(k)) G.set(k, []); G.get(k).push(r); }
+  idx.splice(0, idx.length, ...[].concat(...G.values())); }
+const meta = "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs: LANGS, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
 // iPad / large touch screens (html.tab, set by the same check as the Lao app): text bigger, layout width unchanged.
 // Every px font-size in app.css gets an html.tab copy scaled by TAB_K, inside the same @media block (RYU 2026-11-14, v0.96).
 const TAB_K = 1.2;

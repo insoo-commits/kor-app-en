@@ -4,7 +4,8 @@ module.exports = {
  "alias": {"K8": "K7", "K9": "K7"},   // 짝말비교 K7 · 비슷한말 K8 · 단어가족 K9 are one menu 어휘 (RYU 2026-11-25, v1.8); codes kept
  "seps": ["K4", "KR", "HP"],   // 2026-12-01 RYU: 전주생활 moved after 아르바이트, before 대한민국; a | before these menus (RYU 2026-11-25; v1.19.25 TOPIK moved after 듣기연습)
  "hidden": [],
- "subAlias": {"K7-B": "K7-A", "K7-C": "K7-A", "K7-E": "K7-D", "K7-I": "K7-H", "K8-D": "K8-C", "K8-G": "K8-F", "K8-H": "K8-F", "K9-B": "K9-A", "K9-D": "K9-C", "K9-E": "K9-C", "K9-G": "K9-F", "K9-H": "K9-F", "K8-Z": "K9-F", "K9-Z": "K9-F", "K8-B": "K8-A", "K7-G": "K7-F"},   // lessons of these subs show under the first sub of their group (v1.10)
+ "subAlias": {"K7-B": "K7-A", "K7-C": "K7-A", "K7-E": "K7-D", "K8-D": "K8-C", "K8-H": "K8-G", "K9-B": "K9-A", "K9-D": "K9-C", "K9-E": "K9-C", "K9-G": "K9-F", "K9-H": "K9-F", "K8-Z": "K9-Z", "K8-B": "K8-A", "K7-G": "K7-F", "K5-B": "K5-A", "K5-C": "K5-A", "K5-E": "K5-D", "K5-G": "K5-F", "K5-I": "K5-H", "K5-K": "K5-J", "K4-M": "K4-N", "K4-G": "K4-F"},   // lessons of these subs show under the first sub of their group (v1.10; 2026-12-06 RYU 재배치: K8-F/G, K7-H/I split, 총정리 own sub, K5 11→5, K4 14→12)
+ "lessonSub": {"LS-C-03": "LS-B", "LS-E-09": "LS-A", "K6-K-07": "K6-I"},   // single lessons shown in another sub; codes (progress keys) kept (2026-12-06)
  "subArea": {"K8-A": "K6", "K7-F": "K6"},   // vocabulary subs that are really grammar
  "parts": {"K7": "짝말", "K8": "비슷한 말", "K9": "단어 가족"},
  "subs": {
@@ -193,8 +194,8 @@ module.exports = {
    "Speech Levels"
   ],
   "K7-H": [
-   "부르는 말·되는 말",
-   "Calling and Passive Words"
+   "부르는 말",
+   "Calling Words"
   ],
   "K7-I": [
    "되는 말·하는 말",
@@ -221,12 +222,12 @@ module.exports = {
    "Feelings"
   ],
   "K8-F": [
-   "정도·때·이음말·묻는 말",
-   "Degree, Time, Linkers, Questions"
+   "정도·때",
+   "Degree & Time"
   ],
   "K8-G": [
-   "이음말",
-   "Connectors"
+   "이음말·묻는 말",
+   "Linkers & Question Words"
   ],
   "K8-H": [
    "묻는 말",
@@ -273,8 +274,8 @@ module.exports = {
    "Loanwords"
   ],
   "K9-Z": [
-   "단어가족 총정리",
-   "Word Family Review"
+   "단어공부 총정리",
+   "Vocabulary Review"
   ],
   "TP-A": [
    "시험 안내·전략",
@@ -437,8 +438,8 @@ module.exports = {
    "Lectures"
   ],
   "K4-F": [
-   "과제와 발표",
-   "Assignments and Presentations"
+   "과제·시험·성적",
+   "Assignments, Exams & Grades"
   ],
   "K4-G": [
    "시험과 성적",
@@ -473,8 +474,8 @@ module.exports = {
    "Settling In"
   ],
   "K5-A": [
-   "아르바이트 규칙",
-   "Part-time work rules"
+   "일 시작하기",
+   "Getting Started"
   ],
   "K5-B": [
    "일 구하기·면접",
@@ -485,32 +486,32 @@ module.exports = {
    "Contracts & pay"
   ],
   "K5-D": [
-   "편의점",
-   "Convenience store"
+   "편의점·카페",
+   "Convenience store & cafe"
   ],
   "K5-E": [
    "카페",
    "Cafe"
   ],
   "K5-F": [
-   "식당 홀·주방",
-   "Restaurant hall & kitchen"
+   "식당·배달",
+   "Restaurant & delivery"
   ],
   "K5-G": [
    "배달·물류",
    "Delivery & warehouse"
   ],
   "K5-H": [
-   "영어 강사·과외",
-   "English teaching & tutoring"
+   "가르치기·행사",
+   "Teaching & events"
   ],
   "K5-I": [
    "행사·통역·안내",
    "Events, interpreting & guiding"
   ],
   "K5-J": [
-   "손님 응대·전화",
-   "Customers & phone"
+   "손님 응대·문제 해결",
+   "Customers & problems"
   ],
   "K5-K": [
    "문제 해결",
