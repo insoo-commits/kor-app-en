@@ -1,4 +1,4 @@
-/* core stats v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -159,21 +159,18 @@ var STP = (() => {
   function page(box){ requestAnimationFrame(() => page2(box)); }   // after the page is on screen, so the cards have their width
   function sw(box){ const l0 = EL0(); if (!l0) return; let w = box.previousElementSibling; if (!w || w.id !== "stsw"){ w = el("div", {id: "stsw", role: "group", "aria-label": "Statistics scope"}); box.parentNode.insertBefore(w, box);
       w.addEventListener("click", e => { const b = e.target.closest("[data-stm]"); if (!b || b.dataset.stm === MODE) return; MODE = b.dataset.stm; try { localStorage.setItem(STATS_C.key + "-statsmode", MODE); } catch (_) {} page2(box); }); }
-    const V = window.__STV || "A", LN = String(STATS_C.langs && STATS_C.langs[l0] || l0), nm = LN.split(" ").slice(0, -1).join(" ") || LN, ko = LN.split(" ").pop();
-    const cnt = m => { const D = window.__STATS_DEMO; let d = D ? D[m] : null; if (!D) try { d = JSON.parse(localStorage.getItem(STATS_C.key + "-statspage-" + (m === "all" ? "all" : l0)) || "null"); } catch (e) {} return d && d.totals && d.totals.devices != null ? fmt(d.totals.devices) : "–"; };
+    const LN = String(STATS_C.langs && STATS_C.langs[l0] || l0), nm = LN.split(" ").slice(0, -1).join(" ") || LN, ko = LN.split(" ").pop();
     const b = (m, kids) => el("button", {type: "button", "data-stm": m, class: "stb" + (MODE === m ? " on" : ""), "aria-pressed": String(MODE === m)}, kids);
-    w.className = "stsw stsw-" + V;
-    w.replaceChildren(...(V === "B"
-      ? [b("one", [el("span", {class: "stb-t"}, nm, " ", el("span", {class: "ko"}, ko)), el("b", null, cnt("one")), el("small", null, "learners · 명")]), b("all", [el("span", {class: "stb-t"}, "🌐 All languages ", el("span", {class: "ko"}, "모든 언어")), el("b", null, cnt("all")), el("small", null, "learners · 명")])]
-      : [b("one", [nm, " ", el("span", {class: "ko"}, ko)]), b("all", ["🌐 All ", el("span", {class: "ko"}, "모든 언어")])])); }
+    w.className = "stsw";
+    w.replaceChildren(b("one", [nm, " ", el("span", {class: "ko"}, ko)]), b("all", ["🌐 ", TX.allBtn || "All languages", " ", el("span", {class: "ko"}, "모든 언어")])); }
   function page2(box){
     const CK = ckey(), lg = EL(); let old = null; try { old = JSON.parse(localStorage.getItem(CK) || "null"); } catch (e) {}
     sw(box);
     if (window.__STATS_DEMO){ draw(box, window.__STATS_DEMO[MODE] || window.__STATS_DEMO); return; }   // screenshots and tests only
     if (old) draw(box, old); else box.replaceChildren(el("p", {class: "empty"}, TX.loading));
     if (!STATS_URL) return;
-    fetch(STATS_URL + "?stats=1" + (lg ? "&el=" + lg : ""), {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) throw 0; try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} if (box.isConnected) draw(box, d); })
-      .catch(() => { if (!old && box.isConnected) box.replaceChildren(el("p", {class: "empty"}, TX.loadFail)); });
+    fetch(STATS_URL + "?stats=1" + (lg ? "&el=" + lg : ""), {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) throw 0; try { localStorage.setItem(CK, JSON.stringify(d)); } catch (e) {} if (box.isConnected && EL() === lg) draw(box, d); })
+      .catch(() => { if (!old && box.isConnected && EL() === lg) box.replaceChildren(el("p", {class: "empty"}, TX.loadFail)); });
   }
   return {page};
 })();
