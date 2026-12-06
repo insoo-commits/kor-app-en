@@ -3,7 +3,7 @@ const FILES=["./","index.html","app.js","audio/index.js","audio/index-en.js","au
 /* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones */
 const LG=new URL(location).searchParams.get("lang");if(["bn","hi","lo","mn","my","ne","uz","vi","zh"].includes(LG))FILES.push(["K2","K1","K6","K7","LS","TP","K4","K5","JB","KR","HP"].map(a=>"data/"+LG+"/"+a+".json"));
 /* v1.37.4 (RYU 2026-11-30): the intro sample's meaning clips (audio/sample/<lang>.mp3, 8 files, ~40 KB) are kept at install, so the sample works offline in every language */
-const SAMPLES=["bn","en","lo","my","ne","uz","vi","zh"];
+const SAMPLES=["bn","en","hi","lo","mn","my","ne","uz","vi","zh"];
 /* v1.38.3 (RYU 2026-11-30, as SpeakWorld v1.3.8): Cloudflare answers index.html with a redirect to ./, so the copy saved at install was a
    "redirected" response, and a browser refuses to open a page from one ("연결할 수 없습니다" when the app was opened offline or on a very slow
    network right after it was installed). Saved and served copies are now plain ones. */
