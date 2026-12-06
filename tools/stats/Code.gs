@@ -34,7 +34,7 @@ var LANGS = ['en', 'zh', 'vi', 'my', 'uz', 'bn', 'ne', 'mn', 'hi', 'lo'];   // e
 var SURVEY = 'survey', SHEAD = ['received', 'device id', 'stars', 'most helpful menu', 'recommend', 'comment', 'app version', 'device', 'OS', 'language',
   'helped (1-5)', '성별', '연령대', '신분', '한국어 수준', 'comment (Korean)', '공개 (한마디)', 'explanation language', 'survey version'];
 /* survey v2 (app v1.115.0, RYU 2026-12-06): the app sends codes, the sheet keeps Korean words. Same codes as src/app-config.js stats.survey2.
-   RYU: tick "공개 (한마디)" on a row and its comment shows, with no name, under 학습자 한마디 on the 학습 통계 page (within 10 minutes). */
+   RYU: tick "공개 (한마디)" on a row and its comment shows, with no name, under 학습자 한마디 on the 학습 통계 page (within 1 minute). */
 var SV2 = {
   g: {m: '남', f: '여', x: '응답 안 함'},
   a: {u20: '19세 이하', '20': '20–24', '25': '25–29', '30': '30–39', '40': '40+'},
@@ -84,7 +84,7 @@ function doPost(e) {
   }
 }
 
-/** GET ?stats=1: totals only (no device ids, no single scores) for the app's public 학습 통계 page. Cached 10 minutes. */
+/** GET ?stats=1: totals only (no device ids, no single scores) for the app's public 학습 통계 page. Cached 1 minute (RYU 2026-12-06: was 10 minutes). */
 function doGet(e) {
   if (e && e.parameter && e.parameter.board) return json_(boardList_());
   if (e && e.parameter && e.parameter.tr) {  // 번역 page counter (v1.99.0, 2026-12-05): cached 5 minutes
@@ -96,7 +96,7 @@ function doGet(e) {
   var el = LANGS.indexOf(e.parameter.el) >= 0 ? e.parameter.el : '';
   var cache = CacheService.getScriptCache(), key = 'stats' + (el ? ':' + el : ''), hit = cache.get(key);
   var json = hit || JSON.stringify(stats_(el));
-  if (!hit) cache.put(key, json, 600);
+  if (!hit) cache.put(key, json, 60);
   return ContentService.createTextOutput(json).setMimeType(ContentService.MimeType.JSON);
 }
 
