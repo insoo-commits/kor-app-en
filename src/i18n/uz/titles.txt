@@ -642,13 +642,12 @@ K4-J-04 | Universitet stipendiyalari
 JB-A-01 | Chonbuk maxsus avtonom viloyati
 JB-A-02 | Chonju shahri
 JB-A-03 | Chonbuk tabiati va toʻrt fasli
-JB-A-04 | Chonjuda oʻqishning afzalliklari
-JB-A-05 | Hanji (koreys qogʻozi)
-JB-A-06 | Pansori va Chonju Tesasup musobaqasi
-JB-A-07 | Joson sulolasining ildizi
-JB-A-08 | Chonju xalqaro kinofestivali
-JB-A-09 | Chonju festivallari
-JB-A-10 | Chonbuk festivallari
+JB-A-04 | Hanji (koreys qogʻozi)
+JB-A-05 | Pansori va Chonju Tesasup musobaqasi
+JB-A-06 | Joson sulolasining ildizi
+JB-A-07 | Chonju xalqaro kinofestivali
+JB-A-08 | Chonju festivallari
+JB-A-09 | Chonbuk festivallari
 JB-B-01 | Chonbuk milliy universiteti
 JB-B-02 | Chonju universiteti
 JB-B-03 | Kunsan hamshiralik kolleji

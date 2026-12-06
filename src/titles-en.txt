@@ -643,13 +643,12 @@ K4-J-04 | On-campus Scholarships
 JB-A-01 | Jeonbuk State
 JB-A-02 | The City of Jeonju
 JB-A-03 | Nature and Seasons of Jeonbuk
-JB-A-04 | Why Study in Jeonju?
-JB-A-05 | Hanji: Korean Paper
-JB-A-06 | Pansori and the Daesaseup Contest
-JB-A-07 | Roots of the Joseon Dynasty
-JB-A-08 | Jeonju International Film Festival
-JB-A-09 | Jeonju Festivals Through the Year
-JB-A-10 | Festivals Around Jeonbuk
+JB-A-04 | Hanji: Korean Paper
+JB-A-05 | Pansori and the Daesaseup Contest
+JB-A-06 | Roots of the Joseon Dynasty
+JB-A-07 | Jeonju International Film Festival
+JB-A-08 | Jeonju Festivals Through the Year
+JB-A-09 | Festivals Around Jeonbuk
 JB-B-01 | Jeonbuk National University
 JB-B-02 | Jeonju University
 JB-B-03 | Kunsan College of Nursing

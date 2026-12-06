@@ -242,13 +242,12 @@ KR-I-05 | Đảo Jeju
 JB-A-01 | Tỉnh Jeonbuk
 JB-A-02 | Thành phố Jeonju
 JB-A-03 | Thiên nhiên và các mùa ở Jeonbuk
-JB-A-04 | Vì sao nên học ở Jeonju?
-JB-A-05 | Hanji: giấy Hàn Quốc
-JB-A-06 | Pansori và cuộc thi Daesaseup
-JB-A-07 | Cội nguồn của triều Joseon
-JB-A-08 | Liên hoan phim Quốc tế Jeonju
-JB-A-09 | Các lễ hội Jeonju quanh năm
-JB-A-10 | Các lễ hội quanh Jeonbuk
+JB-A-04 | Hanji: giấy Hàn Quốc
+JB-A-05 | Pansori và cuộc thi Daesaseup
+JB-A-06 | Cội nguồn của triều Joseon
+JB-A-07 | Liên hoan phim Quốc tế Jeonju
+JB-A-08 | Các lễ hội Jeonju quanh năm
+JB-A-09 | Các lễ hội quanh Jeonbuk
 JB-B-01 | Đại học Quốc gia Jeonbuk
 JB-B-02 | Đại học Jeonju
 JB-B-03 | Trường Đại học Điều dưỡng Kunsan
