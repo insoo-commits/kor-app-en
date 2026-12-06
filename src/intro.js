@@ -190,8 +190,12 @@ function devOf(){ const w = window.innerWidth; return w < 700 ? "phone" : w < 11
 let lmenu = false;   // the 🌐 button at the top opens a language list too (RYU 2026-11-27)
 function langPill(){ const L = LANGS.find(x => x[0] === lang);
   return `<div class="lpwrap"><button type="button" class="langpill" data-act="lmenu" aria-label="Choose your language">${ICON.globe} ${esc(L[1])} <span aria-hidden="true">▾</span></button>${lmenu ? `<div class="lpmenu" role="menu">${LANGS.map(([c, n, k, ok]) => `<button type="button" role="menuitemradio" aria-checked="${c === lang}" class="${c === lang ? "on" : ""}" data-lang="${c}"${dis(ok)}><b>${c.toUpperCase()}</b><span>${esc(n)}<small>${k}${soon(ok)}</small></span></button>`).join("")}</div>` : ""}</div>`; }
+/* v1.118.0 RYU 2026-12-06 "KAO 와 같이": big title 한국어 배우기 (= PhasaKAO) + one yellow sub line in the explanation language
+   (.losub, colour from core design.css), kept on one line by subFit(). AI translation, native check needed. */
+const SUB = {en:"Easy Korean for your campus life", zh:"轻松学韩语，助你校园生活", vi:"Tiếng Hàn dễ học cho đời sống đại học", uz:"Universitet hayoti uchun oson koreys tili", bn:"ক্যাম্পাস জীবনের জন্য সহজ কোরিয়ান", ne:"क्याम्पस जीवनका लागि सजिलो कोरियाली", mn:"Оюутанд зориулсан хялбар солонгос хэл", hi:"कैंपस जीवन के लिए आसान कोरियाई", my:"တက္ကသိုလ်ဘဝအတွက် လွယ်ကူတဲ့ ကိုရီးယားစာ", lo:"ພາສາເກົາຫຼີງ່າຍໆ ສຳລັບຊີວິດມະຫາວິທະຍາໄລ"};
 function heroCopy(){ const x = t(); return `
-  <h1>${esc(x.h1).replace("JeyCampus", '<span class="jcy">JeyCampus</span>')}</h1>   ${"" /* v1.100.1 RYU 2026-12-05: the name in yellow (= SW/KAO sub line #FFD45C), the rest white */}
+  <h1 class="ko">한국어 배우기</h1>
+  <p class="losub">${esc(SUB[lang] || SUB.en)}</p>
   <p class="lead">${esc(x.lead)}</p>
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div class="snl"><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
   ${boardBtn()}`; }
@@ -361,7 +365,7 @@ function render(){
   box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
   dockFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(dockFit);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
-  mirrorDl(); eqBtns(); heroCut(); statFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); statFit(); });
+  mirrorDl(); eqBtns(); heroCut(); statFit(); subFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); statFit(); subFit(); });
 
   /* v1.30.4 (RYU 2026-11-27): on a phone the chip rows scroll sideways; keep the chosen language in view after the redraw (only the row moves, not the page) */
   box.querySelectorAll(".lchips,.lgrid").forEach(r => { const c = r.querySelector(".lchip.on"); if (c && r.scrollWidth > r.clientWidth){ const a = c.getBoundingClientRect(), b = r.getBoundingClientRect(); r.scrollLeft += a.left - b.left - (r.clientWidth - a.width) / 2; } });
@@ -386,7 +390,7 @@ function close(){
   if (JC.warmNext) JC.warmNext();   // v1.56.0: the next lesson's sound, held back while the intro was up
 }
 let rT = 0;
-window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else heroCut(); }, 150); });
+window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else { heroCut(); subFit(); } }, 150); });
 if (window.matchMedia) { const mq = matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", () => { if (box && theme() === "auto") render(); }); }
 
 function setRep(v){ S.rep = String(v); JC.save(); const e = document.getElementById("repSel"); if (e) e.value = S.rep; }
@@ -429,6 +433,9 @@ function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return
   t.scrollIntoView({behavior: "smooth", block: "start"}); s.classList.remove("flash"); void s.offsetWidth; s.classList.add("flash"); }
 /* v1.87.0 (RYU 2026-12-04): on PC the top photo stops a little below the top of the language list; the page colour runs on below,
    so the language card and the pass sit on the photo's edge. Offsets are layout px (the html zoom does not change them). */
+/* the yellow sub line never wraps: shrink it (down to 70%) until it fits its column */
+function subFit(){ if (!box) return; box.querySelectorAll(".hero .losub").forEach(p => { p.style.fontSize = ""; const f = parseFloat(getComputedStyle(p).fontSize); let k = 1;
+  while (k > .7 && p.scrollWidth > p.clientWidth + 1){ k -= .04; p.style.fontSize = (f * k).toFixed(2) + "px"; } }); }
 function heroCut(){ if (!box) return; const h = box.querySelector(".hero"), L = box.querySelector(".lcard .langs");
   if (!h || !L || !box.classList.contains("D")){ if (h) h.classList.remove("cut"); return; }
   let y = 0, e = L; while (e && e !== h){ y += e.offsetTop; e = e.offsetParent; }
