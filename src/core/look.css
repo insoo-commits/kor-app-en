@@ -1,4 +1,4 @@
-/* core look v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
+/* core look v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (not PhasaLAO: its screens are built differently).
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    The look of the lesson screens that both apps share rule for rule (word cards, sentence lines, dialogues, quizzes, player, info pages …),
    taken out of each app's src/app.css on 2026-11-28 (RYU: "메인 콘텐츠에서도 동일한 유형으로 보여주는 방법 등은 공통으로").
@@ -1153,3 +1153,11 @@ html.tab .kbinfo>span{display:inline-flex}
 
 /* v1.5 RYU 2026-11-30 (확인 문제 통일, same as SpeakWorld v1.2.5): the quoted word in a question, bold in the app colour */
 .qa .qq b.qk{font-weight:700;color:var(--accent)}
+
+/* look v1.6 = stats v1.4 (RYU A안 2026-12-06): "this language / all languages" pill at the top of the 학습 통계 page; chosen = filled, other = plain */
+.stsw{display:inline-flex;gap:2px;margin:4px 0 14px;padding:4px;border:1.5px solid var(--line);border-radius:999px;--lc:var(--k1)}
+.stsw .stb{font:inherit;font-size:15px;font-weight:600;cursor:pointer;color:var(--ink);background:transparent;border:0;border-radius:999px;padding:8px 18px;min-height:40px;transition:background .15s}
+.stsw .stb .ko{opacity:.75;font-weight:500}.stsw .stb.on .ko{opacity:.9}
+.stsw .stb:hover:not(.on){background:color-mix(in srgb,var(--lc) 10%,transparent)}.stsw .stb.on{background:var(--lc);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stsw .stb.on{color:var(--sheet,#17212C)}}:root[data-theme="dark"] .stsw .stb.on{color:var(--sheet,#17212C)}
+@media (max-width:600px){.stsw{display:flex}.stsw .stb{flex:1;padding:8px 10px}}
