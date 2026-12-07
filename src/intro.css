@@ -845,3 +845,12 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro .hero .losub{margin:0;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:clip;font-size:var(--s-body)}
 #intro.T .hero .losub,#intro.D .hero .losub{font-size:var(--s-ttl)}
 #intro .hero .losub{text-shadow:0 1px 2px rgba(0,16,40,.55),0 2px 14px rgba(0,16,40,.45)}
+
+/* v1.119.2 RYU 2026-12-07 (= SpeakWorld v1.99.2): install step numbers a little smaller (26 → 22px), centred on the first text line;
+   the iPad tip starts with an ⓘ icon */
+#intro .steps li{grid-template-columns:22px 1fr}
+#intro .steps li::before{width:22px;height:22px;font-size:calc(var(--c-s) * .75);margin-top:calc((1.55 * var(--c-s) - 22px) / 2);border-width:1.4px}
+#intro .iptip{display:flex;gap:6px;align-items:flex-start}
+#intro .iptip>i{flex:none;display:grid;width:1.15em;height:1.5em;place-items:center}
+#intro .iptip>i svg{width:1.15em;height:1.15em}
+#intro .iptip>span{word-break:keep-all;overflow-wrap:anywhere}
