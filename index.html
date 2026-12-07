@@ -3318,7 +3318,7 @@ html.qon #lhead{display:none!important}
   .xl-row:hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet));box-shadow:inset 3px 0 0 var(--accent)}
   .xl-sbtn:hover{color:var(--accent)}}
 
-/* core design v1.84 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.85 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4273,17 +4273,21 @@ html body #dock .dkbar>.dkrep,html body #dock .dkbar>.dkrate{padding:0 6px!impor
 html body #dock .dkbar>.dkhome,html body #dock .dkbar>.dkback,html body #dock .dkbar>.dkst{width:34px!important;min-width:34px!important}
 }
 
-/* 아래 고정 막대 바탕 = 인트로 노랑을 연하게 (JeyCampus v1.85.0 / PhasaKAO v3.75.0, RYU 2026-12-04 시안 C; same as SpeakWorld v1.59.0): 흰 본문과 구분되지만 튀지 않게. 재생 버튼은 앱 색 그대로 */
-html body #dock .dkbar{background:#FFF6D6!important;border-color:#F2D57A!important;box-shadow:0 8px 26px rgba(150,110,0,.22)!important}
-html body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#fff!important;border-color:#F0DFA6!important}
-html body #dock .dkbar>.dkmin{background:transparent!important;border-color:transparent!important}
-html body #dock .dkbar>.dksep{background:#EAD48C!important}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body #dock .dkbar{background:#3A3116!important;border-color:#6E5C22!important;box-shadow:0 8px 26px rgba(0,0,0,.45)!important}
-:root:not([data-theme="light"]) body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#2A2412!important;border-color:#5C4D1E!important}
-:root:not([data-theme="light"]) body #dock .dkbar>.dksep{background:#6E5C22!important}}
-:root[data-theme="dark"] body #dock .dkbar{background:#3A3116!important;border-color:#6E5C22!important;box-shadow:0 8px 26px rgba(0,0,0,.45)!important}
-:root[data-theme="dark"] body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#2A2412!important;border-color:#5C4D1E!important}
-:root[data-theme="dark"] body #dock .dkbar>.dksep{background:#6E5C22!important}
+/* 아래 고정 막대 바탕 = 앱 색을 연하게 (RYU 2026-12-07 시안 A, same as SpeakWorld v1.102.0; replaces the 2026-12-04 pale yellow): 일시정지 단추 색과 어울리고 흰 본문과 구분. 단추는 흰 바탕 + 앱 색 아이콘, 재생/일시정지는 앱 색으로 채움(= 재생 중) */
+html body #dock .dkbar{background:color-mix(in srgb,var(--accent) 9%,#fff)!important;border-color:color-mix(in srgb,var(--accent) 24%,#fff)!important;box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 16%,transparent),0 1px 3px rgba(0,0,0,.06)!important}
+html body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:#fff!important;border-color:color-mix(in srgb,var(--accent) 20%,#fff)!important;color:var(--accent)!important}
+html body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin) span:not(.ico){color:var(--ink)!important}
+html body #dock .dkbar>.dkmin{background:transparent!important;border-color:transparent!important;color:var(--accent)!important}
+html body #dock .dkbar>.dksep{background:color-mix(in srgb,var(--accent) 28%,#fff)!important}
+html body #dock .dkbar>.dkt{color:color-mix(in srgb,var(--accent) 55%,var(--muted))!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body #dock .dkbar{background:color-mix(in srgb,var(--accent) 16%,#1A1B1D)!important;border-color:color-mix(in srgb,var(--accent) 34%,#1A1B1D)!important;box-shadow:0 8px 26px rgba(0,0,0,.5)!important}
+:root:not([data-theme="light"]) body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:color-mix(in srgb,var(--accent) 7%,#1A1B1D)!important;border-color:color-mix(in srgb,var(--accent) 28%,#1A1B1D)!important}
+:root:not([data-theme="light"]) body #dock .dkbar>.dksep{background:color-mix(in srgb,var(--accent) 34%,#1A1B1D)!important}
+:root:not([data-theme="light"]) body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin) span:not(.ico){color:var(--ink)!important}}
+:root[data-theme="dark"] body #dock .dkbar{background:color-mix(in srgb,var(--accent) 16%,#1A1B1D)!important;border-color:color-mix(in srgb,var(--accent) 34%,#1A1B1D)!important;box-shadow:0 8px 26px rgba(0,0,0,.5)!important}
+:root[data-theme="dark"] body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin){background:color-mix(in srgb,var(--accent) 7%,#1A1B1D)!important;border-color:color-mix(in srgb,var(--accent) 28%,#1A1B1D)!important}
+:root[data-theme="dark"] body #dock .dkbar>.dksep{background:color-mix(in srgb,var(--accent) 34%,#1A1B1D)!important}
+:root[data-theme="dark"] body #dock .dkbar>button:not(.dkgo):not(.dkpa):not(.dkmin) span:not(.ico){color:var(--ink)!important}
 
 /* core design v1.51 (RYU 2026-12-04, = SpeakWorld v1.61.0) §52: every mouse-clickable item shows that the mouse is on it — mouse only
    (hover:hover + pointer:fine), phones untouched. Filled = "selected" only (RYU 2026-12-03), so hover is a light accent tint and an
@@ -5009,8 +5013,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-07 v1.119.3",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-07%20v1.119.3","audio/index-"+L+".js?v=2026-12-07%20v1.119.3","app.js?v=2026-12-07%20v1.119.3"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-07 v1.120.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-07%20v1.120.0","audio/index-"+L+".js?v=2026-12-07%20v1.120.0","app.js?v=2026-12-07%20v1.120.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
