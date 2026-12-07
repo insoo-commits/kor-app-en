@@ -3109,11 +3109,11 @@ function langPill(){ const L = LANGS.find(x => x[0] === lang);
 const SUB = {en:"Easy Korean for your campus life", zh:"轻松学韩语，助你校园生活", vi:"Tiếng Hàn dễ học cho đời sống đại học", uz:"Universitet hayoti uchun oson koreys tili", bn:"ক্যাম্পাস জীবনের জন্য সহজ কোরিয়ান", ne:"क्याम्पस जीवनका लागि सजिलो कोरियाली", mn:"Оюутанд зориулсан хялбар солонгос хэл", hi:"कैंपस जीवन के लिए आसान कोरियाई", my:"တက္ကသိုလ်ဘဝအတွက် လွယ်ကူတဲ့ ကိုရီးယားစာ", lo:"ພາສາເກົາຫຼີງ່າຍໆ ສຳລັບຊີວິດມະຫາວິທະຍາໄລ"};
 /* v1.123.0 (RYU 2026-12-07, = SpeakWorld v1.105.x G3 + 사진·국기): a country photo in a rounded square with the round flag of the
    explanation language at its bottom-right, beside the title. Phone: at the right end; iPad/PC: at the left of the title.
-   Photos img/country/<lang>.jpg (SpeakWorld's photos; zh 만리장성, my 쉐다곤, uz 레기스탄, hi 타지마할 new). Phone title that does not
-   fit beside it becomes "한국어 배우기" (RYU). */
+   Photos img/country/<lang>.jpg (SpeakWorld's photos; zh 만리장성, my 쉐다곤, uz 레기스탄, hi 타지마할 new). Title = "한국어 배우기" everywhere
+   (RYU 2026-12-07 "모두 한국어 배우기로 통일", also main screen body.html and wait.js). */
 function hIcon(){ return `<span class="hico" aria-hidden="true"><img src="img/country/${lang}.jpg" alt="" onerror="this.parentNode.remove()"><i class="hflg"><img src="img/flag/${lang}.svg" alt="" onerror="this.parentNode.remove()"></i></span>`; }
 function heroCopy(){ const x = t(); return `
-  <div class="hid"><div class="hidt"><h1 class="ko">캠퍼스라이프 한국어</h1>   ${"" /* v1.118.1 RYU 2026-12-07: same as the main-screen title (body.html) */}
+  <div class="hid"><div class="hidt"><h1 class="ko">한국어 배우기</h1>   ${"" /* v1.123.0 RYU: 한국어 배우기, same as the main-screen title (body.html) */}
   <p class="losub">${esc(SUB[lang] || SUB.en)}</p></div>${hIcon()}</div>
   <p class="lead">${esc(x.lead)}</p>
   <div class="stats"><div><b>${fmt(JC.nWords)}</b><span>${esc(x.st[0])}</span></div><div><b>${fmt(JC.nSents)}</b><span>${esc(x.st[1])}</span></div><div class="snl"><b>${NL}</b><span>${esc(x.st[3])}</span></div><div${learners() ? "" : " hidden"}><b data-learners>${learners()}</b><span>${esc(x.st[2])}</span></div></div>
@@ -3356,8 +3356,7 @@ function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return
 /* v1.87.0 (RYU 2026-12-04): on PC the top photo stops a little below the top of the language list; the page colour runs on below,
    so the language card and the pass sit on the photo's edge. Offsets are layout px (the html zoom does not change them). */
 /* the yellow sub line and the Korean title never wrap: shrink it (down to 70%) until it fits its column */
-function subFit(){ if (!box) return; const h1 = box.querySelector(".hero h1.ko");
-  if (h1){ h1.textContent = "캠퍼스라이프 한국어"; h1.style.fontSize = ""; if (box.classList.contains("P") && h1.scrollWidth > h1.clientWidth + 1) h1.textContent = "한국어 배우기"; }
+function subFit(){ if (!box) return;
   box.querySelectorAll(".hero .losub, .hero h1.ko").forEach(p => { p.style.fontSize = ""; const f = parseFloat(getComputedStyle(p).fontSize); let k = 1;
   while (k > .7 && p.scrollWidth > p.clientWidth + 1){ k -= .04; p.style.fontSize = (f * k).toFixed(2) + "px"; } }); }
 function heroCut(){ if (!box) return; const h = box.querySelector(".hero"), L = box.querySelector(".lcard .langs");
