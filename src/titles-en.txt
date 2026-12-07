@@ -173,40 +173,40 @@ K4-N-02 | Health Insurance
 K4-N-03 | Reporting a New Address
 K4-N-04 | Lost Items and Emergencies
 K4-N-05 | Apps for Daily Life
-K5-A-01 | Part-time work permission
-K5-A-02 | Allowed working hours
-K5-A-03 | Applying for permission
-K5-B-01 | Job ads
-K5-B-02 | Calling about a job
-K5-B-03 | Part-time job interview
-K5-C-01 | The work contract
-K5-C-02 | Hourly wage and weekly holiday pay
-K5-C-03 | Payday and bank account
-K5-D-01 | Convenience store work
-K5-D-02 | At the convenience store register
-K5-D-03 | Helping customers find items
-K5-E-01 | Cafe menu words
-K5-E-02 | Taking orders at a cafe
-K5-E-03 | Closing the cafe
-K5-F-01 | Welcoming restaurant guests
-K5-F-02 | Taking orders and serving
-K5-F-03 | Kitchen helper work
-K5-G-01 | Jobs students must be careful with
-K5-G-02 | Warehouse sorting
-K5-G-03 | Packing delivery orders in the shop
-K5-H-01 | Tutoring and permission
-K5-H-02 | Language exchange
-K5-H-03 | Phrases for helping others learn
-K5-I-01 | Campus jobs
-K5-I-02 | Working at events
-K5-I-03 | Interpreting and guiding phrases
-K5-J-01 | Polite customer service
-K5-J-02 | Handling complaints
-K5-J-03 | Answering the shop phone
-K5-K-01 | Changing your schedule
-K5-K-02 | Getting hurt at work
-K5-K-03 | Unpaid wages
-K5-K-04 | Quitting a job
+K5-A-01 | Part-time Work Permission
+K5-A-02 | Allowed Working Hours
+K5-A-03 | Applying for Permission
+K5-B-01 | Job Ads
+K5-B-02 | Calling About a Job
+K5-B-03 | Part-time Job Interview
+K5-C-01 | The Work Contract
+K5-C-02 | Hourly Wage and Weekly Holiday Pay
+K5-C-03 | Payday and Bank Account
+K5-D-01 | Convenience Store Work
+K5-D-02 | At the Convenience Store Register
+K5-D-03 | Helping Customers Find Items
+K5-E-01 | Cafe Menu Words
+K5-E-02 | Taking Orders at a Cafe
+K5-E-03 | Closing the Cafe
+K5-F-01 | Welcoming Restaurant Guests
+K5-F-02 | Taking Orders and Serving
+K5-F-03 | Kitchen Helper Work
+K5-G-01 | Jobs Students Must Be Careful With
+K5-G-02 | Warehouse Sorting
+K5-G-03 | Packing Delivery Orders in the Shop
+K5-H-01 | Tutoring and Permission
+K5-H-02 | Language Exchange
+K5-H-03 | Phrases for Helping Others Learn
+K5-I-01 | Campus Jobs
+K5-I-02 | Working at Events
+K5-I-03 | Interpreting and Guiding Phrases
+K5-J-01 | Polite Customer Service
+K5-J-02 | Handling Complaints
+K5-J-03 | Answering the Shop Phone
+K5-K-01 | Changing Your Schedule
+K5-K-02 | Getting Hurt at Work
+K5-K-03 | Unpaid Wages
+K5-K-04 | Quitting a Job
 K6-A-01 | It is... (polite ending)
 K6-A-02 | It is... (formal)
 K6-A-03 | It is not...
