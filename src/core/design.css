@@ -1,4 +1,4 @@
-/* core design v1.85 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.86 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1448,3 +1448,12 @@ html body #app#app#app#app .now .k,html body #app#app#app#app .k.now{color:var(-
 html body #app#app#app#app .kara{background-image:radial-gradient(ellipse max(calc(var(--kw,1.4em) + .9em),1.7em) .72em at var(--kx,0) var(--ky,0),rgba(255,212,0,calc(.8*var(--ka,0))),rgba(255,212,0,calc(.45*var(--ka,0))) 40%,transparent 100%);background-repeat:no-repeat}
 :root[data-theme="dark"] body #app#app#app#app .kara{background-image:radial-gradient(ellipse max(calc(var(--kw,1.4em) + .9em),1.7em) .72em at var(--kx,0) var(--ky,0),rgba(255,200,0,calc(.5*var(--ka,0))),rgba(255,200,0,calc(.25*var(--ka,0))) 40%,transparent 100%)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body #app#app#app#app .kara{background-image:radial-gradient(ellipse max(calc(var(--kw,1.4em) + .9em),1.7em) .72em at var(--kx,0) var(--ky,0),rgba(255,200,0,calc(.5*var(--ka,0))),rgba(255,200,0,calc(.25*var(--ka,0))) 40%,transparent 100%)}}
+
+/* §77 core design v1.86 (RYU 2026-12-07 시안 B, same as SpeakWorld v1.103.0): a playing block is marked by its WHOLE background only —
+   no inner rounded box with a border line. Example sentence lines and the word head take the playing colour (--now) edge to edge;
+   dialogue rows and pair boxes were already background only. Text colour and the reading glow (§76) stay. */
+html body #app#app#app#app .word.wc .line.cl:not(.head):is(.now,.playing){background:var(--now)!important;box-shadow:none!important}
+html body #app#app#app#app .word.wc .line.cl:not(.head):is(.now,.playing)::before{background:transparent!important;border-color:transparent!important}
+html body #app#app#app#app .word.wc .line.cl:is(.now,.playing)>.gl.chips,html body #app#app#app#app .word.wc .line.cl:is(.now,.playing)::after{border-color:transparent!important}
+html body #app#app#app#app .sec .word.wc>.line.head:is(.now,.playing){background:var(--now)!important;box-shadow:none!important}
+html body #app#app#app#app .sec .word.wc>.line.head:is(.now,.playing)::before{display:none!important}
