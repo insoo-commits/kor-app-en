@@ -34,7 +34,7 @@ function launch(){
   var dk=false;try{dk=matchMedia("(prefers-color-scheme: dark)").matches}catch(e){}
   var d=document.createElement("div");d.className="jw jl"+(dk?" dk":"");d.id="jlaunch";d.style.setProperty("--wc","#005595");d.style.zIndex="2147483646";try{var z=parseFloat(getComputedStyle(document.documentElement).zoom)||1;if(z!==1)d.style.zoom=String(1/z)}catch(e){}   /* v1.61.0: iPad Pro (html zoom 1.1) = same size as the picture */
   d.innerHTML='<div class="jw-mark" aria-hidden="true">한</div><div class="jw-c"><div class="jw-hi"><span class="jw-bub">안녕하세요!</span><img src="img/jey/jey.webp" alt="" width="80" height="112"></div>'+
-    '<div class="jw-nm"><b>JeyCampus</b></div><div class="jw-msg">Korean for JJ Campus Life · 캠퍼스라이프 한국어</div></div>';
+    '<div class="jw-nm"><b>JeyCampus</b></div><div class="jw-msg">Korean for JJ Campus Life · 한국어 배우기</div></div>';
   document.body.appendChild(d);
   /* v1.61.3 (RYU 2026-12-02): it stays until the app (intro or lessons) is really there, at least 1.2 s, so a slow start shows nothing
      else in between; still waiting after 2.5 s → a small loading line (same in SpeakWorld v1.27.3, PhasaKAO v3.49.0) */
