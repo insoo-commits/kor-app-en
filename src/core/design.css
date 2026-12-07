@@ -1,4 +1,4 @@
-/* core design v1.88 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.89 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1531,3 +1531,27 @@ html body #app#app#app#app#app .sec>.qa{cursor:pointer}
 #intro.P .tband .brand b{font-size:18px;line-height:19px}
 #intro.P .tband .brand span{font-size:11.5px;line-height:13px;margin-top:2px}
 #intro.P .tband .langpill,#intro.P .tband .freepill{height:34px;padding:0 13px;font-size:14px}
+
+/* §81 v1.89 (RYU 2026-12-07, = SpeakWorld v1.106.0 "인트로 상단띠 + 검색, 띠 아래 디지털 지구 살짝"): phone main top = the intro top band
+   (core pband.js) + the search box, one block that scrolls with the page; no title, counts, flag badge, route map or mascot on phones;
+   a faint digital earth (img/hero/earth.svg: grid + dotted map, no route/labels) under the band. iPad/PC unchanged. */
+#app .top .pband{display:none}
+@media (max-width:600px){
+html body #app#app#app#app#app header.top{display:block!important;margin-top:-4px!important;margin-left:-6px!important;margin-right:-6px!important;border-radius:0 0 18px 18px!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0 16px 46px!important;overflow:hidden!important;isolation:isolate;background-size:100% 100%!important;background-position:0 0!important;background-repeat:no-repeat!important}
+html body #app#app#app#app#app header.top::after{display:none!important}
+html body #app#app#app#app#app header.top::before{content:""!important;display:block!important;position:absolute!important;inset:0!important;width:auto!important;height:auto!important;background:url(img/hero/earth.svg) 53% 100%/auto 95% no-repeat!important;opacity:.8!important;filter:none!important;z-index:-1!important;transform:none!important;border-radius:0!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 58px,#000 90px)!important;mask-image:linear-gradient(to bottom,transparent 0,transparent 58px,#000 90px)!important}
+html body #app#app#app#app#app header.top>svg,html body #app#app#app#app#app header.top :is(.brand,.stats,.elehd,.eleb,.hflag,.hart,.scene){display:none!important}
+html body #app#app#app#app#app header.top .pband{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -16px 20px;padding:calc(9px + env(safe-area-inset-top,0px)) 16px 9px;border-bottom:1px solid rgba(255,255,255,.14);color:#fff;position:relative;z-index:1}
+#app .top .pband .pbr{display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#app .top .pband .pbr img{width:38px;height:38px;border-radius:9px;box-shadow:0 0 0 1.5px rgba(255,255,255,.85),0 2px 6px rgba(0,0,0,.25);flex:0 0 auto}
+#app .top .pband .pbr span{display:grid;min-width:0}
+#app .top .pband .pbr b{font-size:18px;line-height:19px;font-weight:800;color:#fff;white-space:nowrap}
+#app .top .pband .pbr small{font-size:11.5px;line-height:13px;margin-top:2px;color:#fff;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#app .top .pband .ppill{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;font:inherit;font-size:14px;font-weight:700;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.45);border-radius:var(--r-p,999px);white-space:nowrap;flex:0 0 auto}
+#app .top .pband button.ppill{cursor:pointer}
+#app .top .pband button.ppill:active{background:rgba(255,255,255,.18)}
+#app .top .pband .ppill svg{width:16px;height:16px}
+#app .top .pband .ppill i{width:8px;height:8px;border-radius:50%;background:var(--gold,#F2B200);display:block}
+html body #app#app#app#app#app header.top .search{margin:0!important;display:flex!important;width:auto!important}
+}
+@media (max-width:360px){#app .top .pband .ppill{padding:0 10px;gap:5px;font-size:13px}#app .top .pband .pbr b{font-size:16.5px}#app .top .pband .pbr img{width:34px;height:34px}}

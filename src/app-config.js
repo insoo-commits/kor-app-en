@@ -44,6 +44,11 @@ window.APPCFG = {
   menu: { follow: true },       /* core menu: the row scrolls to show the pressed button */
   prefs: { theme: "Theme 화면", themes: ["Auto", "☀ Light", "☾ Dark"], fz: "Text size 글자 크기" },   /* core prefs: labels (other languages come from ui.tsv) */
   ptr: { bg: "rgba(40,44,52,.88)", go: "rgba(26,115,232,.95)" },   /* core ptr: pull-to-refresh button colour, and once far enough */
+  pband: { name: "JeyCampus", sub: "Korean for JJ Campus Life",   /* core pband: phone main top = intro band (RYU 2026-12-07); pill = language → intro language list */
+           right: function(){ var J = window.JC || {}, L = (J.LANG_LIST || []).filter(function(x){ return x[0] === J.LG; })[0];
+             return '<button type="button" class="ppill" aria-label="Choose your language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>' + (L ? L[1].replace(/[<&]/g, "") : "Language") + ' <span aria-hidden="true">▾</span></button>'; },
+           home: function(){ if (window.JC && JC.intro) JC.intro(); },
+           pill: function(){ try { sessionStorage.setItem("jc-tolangs", "1"); } catch (e) {} if (window.JC && JC.intro) JC.intro(); } },
   stick: { title: function(){ var B = document.getElementById("bselBtn"), q = function(c){ return (B.querySelector(c) || {}).textContent || ""; };
             return B.querySelector(".ddk") ? (q(".ddn") + " " + q(".ddk") + (q(".ddo") ? " (" + q(".ddo") + ")" : "")).trim() : B.textContent.trim(); },
            watch: ["bselBtn"] },   /* core stick: the bar's lesson line = the lesson picker's text */
