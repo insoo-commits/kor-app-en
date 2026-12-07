@@ -854,3 +854,23 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro .iptip>i{flex:none;display:grid;width:1.15em;height:1.5em;place-items:center}
 #intro .iptip>i svg{width:1.15em;height:1.15em}
 #intro .iptip>span{word-break:keep-all;overflow-wrap:anywhere}
+
+/* v1.123.0 (RYU 2026-12-07, = SpeakWorld v1.105.0/1): country photo icon + round flag beside the title (intro.js hIcon).
+   Phone: at the right end (G3); iPad (portrait + landscape) and PC: at the left of the title and the yellow line (G1). */
+#intro .hero .hid{display:flex;align-items:flex-start;gap:14px;min-width:0}
+#intro .hero .hidt{flex:1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:inherit}
+#intro .hero .hidt h1{white-space:nowrap;margin:0}
+#intro .hero .hidt .losub{margin:0}
+#intro .hero .hico{position:relative;flex:none;width:var(--hico,84px);height:var(--hico,84px);border-radius:calc(var(--hico,84px) * .22);margin-top:4px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+#intro .hero .hico>img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+#intro .hero .hico::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.24);pointer-events:none}
+#intro .hero .hflg{position:absolute;right:calc(var(--hico,84px) * -.07);bottom:calc(var(--hico,84px) * -.07);width:calc(var(--hico,84px) * .36);height:calc(var(--hico,84px) * .36);border-radius:50%;border:2px solid #fff;background:#fff;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.4);z-index:1}
+#intro .hero .hflg img{width:100%;height:100%;display:block;object-fit:cover}
+#intro.P .hero .hid{gap:12px}
+#intro.P .hero .hidt{gap:4px}
+#intro.T .hero{--hico:110px}
+#intro.D .hero{--hico:128px}
+#intro.T .hero .hidt{gap:10px}#intro.D .hero .hidt{gap:12px}
+#intro.T .hero .hid,#intro.D .hero .hid{align-items:center}
+#intro.T .hero .hico,#intro.D .hero .hico{order:-1;margin-top:0}
+#intro.T .hero .hid{gap:26px}#intro.D .hero .hid{gap:32px}
