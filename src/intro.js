@@ -443,8 +443,10 @@ function showHow(){ const s = box && box.querySelector(".steps"); if (!s) return
    so the language card and the pass sit on the photo's edge. Offsets are layout px (the html zoom does not change them). */
 /* the yellow sub line and the Korean title never wrap: shrink it (down to 70%) until it fits its column */
 function subFit(){ if (!box) return;
-  box.querySelectorAll(".hero .losub, .hero h1.ko").forEach(p => { p.style.fontSize = ""; const f = parseFloat(getComputedStyle(p).fontSize); let k = 1;
-  while (k > .7 && p.scrollWidth > p.clientWidth + 1){ k -= .04; p.style.fontSize = (f * k).toFixed(2) + "px"; } }); }
+  box.querySelectorAll(".hero .losub, .hero h1.ko").forEach(p => { p.style.fontSize = ""; const cs = getComputedStyle(p), f = parseFloat(cs.fontSize); let k = 1;
+    const two = p.classList.contains("losub") && cs.whiteSpace !== "nowrap";   // v1.123.0: yellow line beside the icon may wrap to 2 lines
+    const over = () => two ? p.getBoundingClientRect().height > parseFloat(getComputedStyle(p).lineHeight) * 2 + 2 : p.scrollWidth > p.clientWidth + 1;
+    while (k > .7 && over()){ k -= .04; p.style.fontSize = (f * k).toFixed(2) + "px"; } }); }
 function heroCut(){ if (!box) return; const h = box.querySelector(".hero"), L = box.querySelector(".lcard .langs");
   if (!h || !L || !box.classList.contains("D")){ if (h) h.classList.remove("cut"); return; }
   let y = 0, e = L; while (e && e !== h){ y += e.offsetTop; e = e.offsetParent; }

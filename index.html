@@ -3063,6 +3063,11 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro.T .hero .hid,#intro.D .hero .hid{align-items:center}
 #intro.T .hero .hico,#intro.D .hero .hico{order:-1;margin-top:0}
 #intro.T .hero .hid{gap:26px}#intro.D .hero .hid{gap:32px}
+/* v1.123.0 (RYU 2026-12-07 "노란 글씨가 길면 줄이거나 다음 줄로, 아이콘 높이와 두 줄이 맞게"): the yellow line beside the icon may
+   take 2 lines (balanced); subFit() shrinks it only past 2 lines. Title + yellow line are centred on the icon on every device. */
+#intro .hero .hidt .losub{white-space:normal;text-wrap:balance;line-height:1.3;overflow:visible}
+#intro .hero .hid{align-items:center}
+#intro .hero .hico{margin-top:0}
 
 /* v1.35 draft (RYU 2026-11-29 "디자인 수정할 포인트"): JeyCampus-only finishing touches on the lesson screen.
    Loaded last by build.js; the shared src/core/look.css is untouched, so PhasaKAO does not change. */
