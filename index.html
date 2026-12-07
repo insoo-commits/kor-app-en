@@ -3318,7 +3318,7 @@ html.qon #lhead{display:none!important}
   .xl-row:hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet));box-shadow:inset 3px 0 0 var(--accent)}
   .xl-sbtn:hover{color:var(--accent)}}
 
-/* core design v1.86 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.87 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4778,6 +4778,71 @@ html body #app#app#app#app .word.wc .line.cl:is(.now,.playing)>.gl.chips,html bo
 html body #app#app#app#app .sec .word.wc>.line.head:is(.now,.playing){background:var(--now)!important;box-shadow:none!important}
 html body #app#app#app#app .sec .word.wc>.line.head:is(.now,.playing)::before{display:none!important}
 
+/* §78 core design v1.87 (RYU 2026-12-07 시안 A, same as SpeakWorld v1.104.0/1): lesson sections without box-in-box.
+   짝 문장 = ONE card, a row per pair split in halves; on PC (≥900) the middle line sits where the dialogue card's notes line is
+   (notes column = 48% of the row's content + its 18px right padding), inset top and bottom, with a ↔ circle on it; the right half
+   has room before its speaker. Narrower screens: halves 50/50 (KAO/Jey/HotelEng pairs are short words).
+   확인 문제 = ONE card, rows split by hairlines; the whole row shows/hides its answer (app.js). 관련 묶음 = ONE card (.rellist,
+   app.js), a row per lesson (PC two columns), the code as plain accent text (no pill in a pill), › at the end.
+   Hover on every half / row = the dialogue rows' tint + 3px accent edge. */
+html body #app#app#app#app#app .pairs.pc{gap:0!important;row-gap:0!important}
+html body #app#app#app#app#app .pairs.pc>.pair{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:0!important;margin:0!important;padding:0!important;border:solid var(--line)!important;border-width:0 1px!important;border-radius:0!important;background:var(--sheet)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child{border-top-width:1px!important;border-radius:var(--r-c,16px) var(--r-c,16px) 0 0!important}
+html body #app#app#app#app#app .pairs.pc>.pair+.pair{border-top:1px solid var(--line)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:last-child{border-bottom-width:1px!important;border-radius:0 0 var(--r-c,16px) var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child:last-child{border-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv{border:0!important;border-radius:0!important;box-shadow:none!important;padding:14px 18px!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:not(.now):not(.playing){background-color:transparent!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child>.pv:first-child{border-top-left-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child>.pv:last-child{border-top-right-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:last-child>.pv:first-child{border-bottom-left-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:last-child>.pv:last-child{border-bottom-right-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:first-child{grid-column:1;grid-row:1}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:last-child{grid-column:2;grid-row:1;padding-left:30px!important;background-image:linear-gradient(var(--line),var(--line))!important;background-repeat:no-repeat!important;background-size:1px calc(100% - 24px)!important;background-position:0 50%!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)!important;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--sheet);border:1px solid var(--line);color:var(--accent);font-size:13px!important;font-style:normal;opacity:1!important;z-index:2;line-height:1;margin:0!important}
+@media (max-width:600px){
+html body #app#app#app#app#app .pairs.pc>.pair{grid-template-columns:minmax(0,1fr)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:first-child{border-bottom:1px dashed var(--line)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:last-child{grid-column:1;grid-row:3;padding-left:18px!important;background-image:none!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child>.pv:first-child{border-top-right-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair:first-child>.pv:last-child{border-top-right-radius:0!important}
+html body #app#app#app#app#app .pairs.pc>.pair:last-child>.pv:first-child{border-bottom-left-radius:0!important}
+html body #app#app#app#app#app .pairs.pc>.pair:last-child>.pv:last-child{border-bottom-left-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.vs{position:relative;left:auto;top:auto;transform:none!important;grid-column:1;grid-row:2;height:0;width:auto;border:0;background:none;display:flex;justify-content:center;align-items:center;font-size:0!important;overflow:visible}
+html body #app#app#app#app#app .pairs.pc>.pair>.vs::after{content:"↕";font-size:13px;color:var(--accent);width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:var(--sheet);border:1px solid var(--line);flex:none}
+}
+@media (min-width:900px){
+html body #app#app#app#app#app .pairs.pc>.pair{grid-template-columns:minmax(0,1fr) calc((100% - 38px) * .48 + 18px)!important}
+html body #app#app#app#app#app .pairs.pc>.pair>.vs{left:calc(100% - (100% - 38px) * .48 - 18px)}
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:last-child{padding-left:34px!important}
+}
+html body #app#app#app#app#app .sec>.qa{margin:0!important;border:solid var(--line)!important;border-width:0 1px!important;border-radius:0!important;background:var(--sheet)!important}
+html body #app#app#app#app#app .sec>.qa+.qa{border-top:1px solid var(--line)!important}
+html body #app#app#app#app#app .sec>:not(.qa)+.qa{border-top-width:1px!important;border-radius:var(--r-c,16px) var(--r-c,16px) 0 0!important}
+html body #app#app#app#app#app .sec>.qa:last-child{border-bottom-width:1px!important;border-radius:0 0 var(--r-c,16px) var(--r-c,16px)!important}
+html body #app#app#app#app#app .sec>:not(.qa)+.qa:last-child{border-radius:var(--r-c,16px)!important}
+html body #app#app#app#app#app .sec:has(>.qa){gap:0!important;row-gap:0!important}
+html body #app#app#app#app#app .sec:has(>.qa)>:not(.qa){margin-bottom:10px}
+html body #app#app#app#app#app .relbox .rellist{flex:0 0 100%;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--r-c,16px);overflow:hidden;background:var(--sheet)}
+html body #app#app#app#app#app .relbox .rellist>.relrow{display:block!important;width:100%!important;margin:0!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;padding:11px 16px!important;text-align:left}
+html body #app#app#app#app#app .relbox .rellist>.relrow:nth-child(-n+2){border-top:0!important}
+html body #app#app#app#app#app .relbox .rellist>.relrow:nth-child(odd){border-right:1px solid var(--line)!important}
+html body #app#app#app#app#app .relbox .rellist>.relrow:nth-child(odd):last-child{border-right:0!important}
+html body #app#app#app#app#app .relbox .rellist>.relrow>*{margin-right:8px}
+html body #app#app#app#app#app .relbox .rellist>.relrow::after{content:"›";float:right;color:var(--muted);font-weight:700}
+html body #app#app#app#app#app .relbox .rellist>.relrow .rc{background:none!important;padding:0!important;color:var(--accent);font-weight:700;white-space:nowrap}
+@media (max-width:899px){
+html body #app#app#app#app#app .relbox .rellist{grid-template-columns:1fr}
+html body #app#app#app#app#app .relbox .rellist>.relrow:nth-child(2){border-top:1px solid var(--line)!important}
+html body #app#app#app#app#app .relbox .rellist>.relrow{border-right:0!important}
+}
+@media (hover:hover) and (pointer:fine){
+html body #app#app#app#app#app .pairs.pc>.pair>.pv:not(.now):not(.playing):hover,
+html body #app#app#app#app#app .sec>.qa:hover,
+html body #app#app#app#app#app .relbox .rellist>.relrow:hover{background-color:color-mix(in srgb,var(--accent) 9%,var(--sheet))!important;box-shadow:inset 3px 0 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
+html body #app#app#app#app#app .sec>.qa{cursor:pointer}
+}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -5022,8 +5087,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-07 v1.121.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-07%20v1.121.0","audio/index-"+L+".js?v=2026-12-07%20v1.121.0","app.js?v=2026-12-07%20v1.121.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-07 v1.122.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-07%20v1.122.0","audio/index-"+L+".js?v=2026-12-07%20v1.122.0","app.js?v=2026-12-07%20v1.122.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
