@@ -1,4 +1,4 @@
-/* core design v1.94 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.95 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1702,3 +1702,8 @@ html body #app#app#app#app .band #bsel .bsel .bh-pick{align-self:flex-start!impo
 /* §84b: PC/iPad bottom bar roomier (RYU 2026-12-08, = SpeakWorld v1.108.1) */
 @media (min-width:601px){html body #dock#dock .dkbar{gap:12px!important;padding:7px 14px!important}html body #dock#dock .dkbar>button:not(.dkmin){height:52px!important}html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkst){width:52px!important;min-width:52px!important}html body #dock#dock .dkbar>.dkmin{margin-left:4px!important}html body #dock#dock .dkpair{gap:10px;margin-left:6px}html body #dock#dock .dkpair button{height:52px;min-width:88px;border-radius:18px}html body #dock#dock .dkpair .lb{font-size:12px}html body #dock#dock .dkbar>.dkpa{min-width:150px!important}}
 @media (min-width:601px){html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkst) .ico,html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkst) .ico svg,html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkst)>svg{width:22px!important;height:22px!important}html body #dock#dock .dkpair .ico,html body #dock#dock .dkpair .ico svg{width:22px!important;height:22px!important}html body #dock#dock .dkpair .dkch .ico,html body #dock#dock .dkpair .dkch .ico svg{width:29px!important}html body #dock#dock .dkpair .lb{font-size:13.5px!important;max-width:none}html body #dock#dock .dkbar>.dkmin svg{width:20px;height:20px}}
+
+/* §85 (v1.95, RYU 2026-12-08 = SpeakWorld v1.108.2): PC/iPad ⌨ button = pill with its key [H] (H opens the key list; ? and / open 🔍 찾기) */
+@media (min-width:601px){html body #app#app#app #controls#controls .kbbtn{width:auto!important;min-width:0!important;padding:0 11px 0 12px!important;border-radius:999px!important;gap:7px!important;justify-content:center!important;align-items:center!important}
+html body #app#app#app #controls#controls .kbbtn .kc{display:inline-flex!important;margin:0!important}}
+@media (max-width:600px){html body #app .kbbtn .kc{display:none!important}}

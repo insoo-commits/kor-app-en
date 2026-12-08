@@ -1,4 +1,4 @@
-/* core phone v1.3 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
+/* core phone v1.4 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
    CSS: core design §82. iPad/PC: nothing changes (every new button is hidden above 600px, every move is undone there).
    - Dock: ⌂ · 🔍 · ⚙ · ▶ "lesson" · ▶▶ "all" · ⌄ (no back, no times/speed chips). ⚙ = window.LSETS.open() (the app's intro.js: its
      learning-setup card in a sheet). ▶ / ▶▶ press the lesson's own Play lesson (.wrepB) / Play all buttons, which the phone no longer shows.
@@ -77,8 +77,8 @@
         const b = btn("dksrch dksq", L.sq, '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>',
           () => { pg = true; sync(); const y = host.getBoundingClientRect().top + scrollY - 70; scrollTo({top: Math.max(0, y)}); try { q.focus({preventScroll: true}); } catch (e) { q.focus(); } });
         hm.after(b); })(0); }
-    /* "/" opens 🔍 (the top search box is gone at every width) */
-    document.addEventListener("keydown", e => { if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    /* "/" and "?" (same key, v1.4) open 🔍 (the top search box is gone at every width) */
+    document.addEventListener("keydown", e => { if ((e.key !== "/" && e.key !== "?") || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
       const b = document.querySelector("#dock .dksrch"); if (!b || R.classList.contains("sqon")) return; e.preventDefault(); b.click(); setTimeout(() => { try { q.focus(); } catch (x) {} }, 120); });
     sync(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else setTimeout(start, 0);

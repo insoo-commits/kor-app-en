@@ -1,9 +1,9 @@
-/* core keys v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
+/* core keys v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
    player works differently). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    PC keyboard (same keys in all apps, RYU 2026-11-26/27):
    Space pause / resume (idle: 묶음 재생) · C 연속 재생 · G 묶음 재생 (again = stop) · Esc stop · ← → previous / next line
    , . (< >) previous / next lesson · K meaning voice on / off · 1-5 횟수 · - = 속도
-   S W Q 예문 · 단어 · 퀴즈 (E until v1.2, RYU 2026-11-30) · ? list of keys. Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
+   S W Q 예문 · 단어 · 퀴즈 (E until v1.2, RYU 2026-11-30) · H list of keys (v1.4 RYU 2026-12-08: ? sits on the / key, so ? and / open 🔍 찾기 in core phone.js). Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
    Needs in the page: #controls, #ctlrep, #m-learn, #m-cards, #m-quiz, #repSel, #rateSel.
    The app gives what only it knows, once:  KBD.init({busy, playing, stop, voice, lesson(d), play(chain), pause, hold, skip(d)}).
    Help-card words from window.APPCFG.keys (app-config.js): title, rows = [[key, words, Korean], …]. */
@@ -26,7 +26,7 @@
     var hp = $("kbhelp"); if (hp){ hp.remove(); e.preventDefault(); return; }
     var c = e.code, k = (e.key || "").toLowerCase();
     var is = function(code){ return c === code || [].slice.call(arguments, 1).indexOf(k) >= 0; };
-    if (e.key === "?" || (c === "Slash" && e.shiftKey)){ e.preventDefault(); help(); return; }
+    if (is("KeyH", "h", "ㅗ")){ e.preventDefault(); help(); return; }
     if (A.busy()) return;
     if (e.key === "Escape"){ if (A.playing()){ e.preventDefault(); A.stop(); } return; }
     if (is("KeyK", "k", "ㅏ")){ e.preventDefault(); A.voice(); return; }
