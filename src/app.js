@@ -1282,6 +1282,8 @@ JC.tour = jcTour.again;
     { const m = document.querySelector("#app .menubox") || $("sheet"); if (m){ const y = m.getBoundingClientRect().top + scrollY - 8; if (Math.abs(scrollY - y) > 40 && scrollY > y) scrollTo({top: Math.max(0, y)}); } }   // v1.112.0: from the dock 🔍 deep in a lesson, land on the menu row
     if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }
   function close(){ if (!XO) return; XO = false; R.classList.remove("xlon"); }
+  /* v1.126.0 (RYU 2026-12-08, = SpeakWorld v1.107.10): ✕ beside Search · Translate, or 🔍 again (core phone v1.2), goes back to the lesson */
+  window.APP_LEAVE = () => { close(); try { history.replaceState(null, "", "#" + S.code); } catch (e) {} query = ""; const q = $("q"); if (q) q.value = ""; render(); };
   /* 총 번역 · 이번 달 번역 under the title (this app's stats sheet, ?tr=1, 5 min cache) */
   function trCount(v){ if (!STATS_URL) return; const CK = "jc-trc", fmt = n => Number(n || 0).toLocaleString("en-US");
     const put = d => { const p = v.querySelector(".xl-head p"); if (!p || !d || d.total == null) return; let e = v.querySelector(".xl-cnt"); if (!e){ e = document.createElement("p"); e.className = "xl-cnt"; p.after(e); }
