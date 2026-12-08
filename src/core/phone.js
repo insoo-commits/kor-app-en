@@ -1,4 +1,4 @@
-/* core phone v1.2 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
+/* core phone v1.3 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
    CSS: core design §82. iPad/PC: nothing changes (every new button is hidden above 600px, every move is undone there).
    - Dock: ⌂ · 🔍 · ⚙ · ▶ "lesson" · ▶▶ "all" · ⌄ (no back, no times/speed chips). ⚙ = window.LSETS.open() (the app's intro.js: its
      learning-setup card in a sheet). ▶ / ▶▶ press the lesson's own Play lesson (.wrepB) / Play all buttons, which the phone no longer shows.
@@ -43,7 +43,9 @@
   /* the lesson list dims the page */
   (function ls(n){ const l = document.getElementById("bselList"); if (!l){ if (n < 60) setTimeout(() => ls(n + 1), 200); return; }
     const up = () => R.classList.toggle("lsopen2", !l.hidden); new MutationObserver(up).observe(l, {attributes: true, attributeFilter: ["hidden"]}); up(); })(0);
-  /* 찾기 · 번역 */
+  /* 찾기 · 번역 — v1.3: at every width (RYU 2026-12-08, = SpeakWorld v1.108.0) */
+  const SQ = {matches: true};
+  
   const start = () => {
     const lab = document.querySelector("#app header label.search"), sheet = document.getElementById("sheet"), q = document.getElementById("q"); if (!lab || !sheet || !q) return;
     const hd = lab.parentNode, nx = lab.nextSibling, host = document.createElement("div"); host.id = "sqhost";
@@ -51,30 +53,33 @@
     host.querySelector(".sqh span").textContent = L.sq; host.querySelector(".sqp").textContent = L.sqp; host.querySelector(".sqdiv span").textContent = L.sqdiv;
     host.querySelector(".sqx").setAttribute("aria-label", L.close || "Close"); sheet.prepend(host); const box = host.querySelector(".sqbox");
     let comp = false, ct = 0, pg = false;
-    const place = () => { if (PH.matches){ if (lab.parentNode !== box) box.appendChild(lab); } else if (lab.parentNode !== hd) hd.insertBefore(lab, nx && nx.parentNode === hd ? nx : null); };
-    const sync = () => { place(); if (pg && (!PH.matches || q.value.trim())) pg = false; if (R.classList.contains("sqpage") !== pg) R.classList.toggle("sqpage", pg);
-      const on = PH.matches && (pg || R.classList.contains("xlon") || !!q.value.trim() || comp || document.activeElement === q); if (R.classList.contains("sqon") !== on) R.classList.toggle("sqon", on); };
+    const place = () => { if (SQ.matches){ if (lab.parentNode !== box) box.appendChild(lab); } else if (lab.parentNode !== hd) hd.insertBefore(lab, nx && nx.parentNode === hd ? nx : null); };
+    const sync = () => { place(); if (pg && (!SQ.matches || q.value.trim())) pg = false; if (R.classList.contains("sqpage") !== pg) R.classList.toggle("sqpage", pg);
+      const on = SQ.matches && (pg || R.classList.contains("xlon") || !!q.value.trim() || comp || document.activeElement === q); if (R.classList.contains("sqon") !== on) R.classList.toggle("sqon", on); };
     new MutationObserver(sync).observe(R, {attributes: true, attributeFilter: ["class"]});
     { const v = document.getElementById("view"); if (v) new MutationObserver(sync).observe(v, {childList: true}); }
     q.addEventListener("compositionstart", () => { comp = true; }); q.addEventListener("compositionend", () => { comp = false; sync(); });
     q.addEventListener("focus", sync); q.addEventListener("blur", () => setTimeout(sync, 0));
-    q.addEventListener("input", e => { sync(); if (!PH.matches || !window.XLATE) return; clearTimeout(ct); if (e.isComposing || comp || q.value.trim()) return;
+    q.addEventListener("input", e => { sync(); if (!SQ.matches || !window.XLATE) return; clearTimeout(ct); if (e.isComposing || comp || q.value.trim()) return;
       ct = setTimeout(() => { if (!comp && !q.value.trim()) XLATE.open(); }, 400); });
     document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#sqhost .xl-hbtn"); if (!b) return; const t = q.value.trim(); if (!t) return;
       setTimeout(() => { const i = document.querySelector("#view .xl .xl-in"); if (i){ i.value = t; i.dispatchEvent(new Event("input", {bubbles: true})); } }, 60); }, true);
-    try { PH.addEventListener("change", sync); } catch (e) {}
+    
     const leave = () => { pg = false; clearTimeout(ct);
       if (window.APP_LEAVE) APP_LEAVE(); else if (q.value){ q.value = ""; q.dispatchEvent(new Event("input", {bubbles: true})); }
       clearTimeout(ct); try { q.blur(); } catch (e) {} sync();
       requestAnimationFrame(() => { const h = document.getElementById("lhead") || sheet; const y = h.getBoundingClientRect().top + scrollY - 70; scrollTo({top: Math.max(0, y)}); }); };
     host.querySelector(".sqx").addEventListener("click", e => { e.preventDefault(); leave(); });
-    document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#dock .dksrch"); if (!b || !PH.matches || !R.classList.contains("sqon")) return; e.preventDefault(); e.stopPropagation(); leave(); }, true);
+    document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#dock .dksrch"); if (!b || !SQ.matches || !R.classList.contains("sqon")) return; e.preventDefault(); e.stopPropagation(); leave(); }, true);
     if (!window.XLATE){
       q.addEventListener("blur", () => setTimeout(() => { if (pg && !q.value.trim() && document.activeElement !== q){ pg = false; sync(); } }, 250));
       (function ds(n){ const hm = document.querySelector("#dock .dkhome"); if (!hm){ if (n < 60) setTimeout(() => ds(n + 1), 200); return; } if (hm.parentNode.querySelector(".dksrch")) return;
         const b = btn("dksrch dksq", L.sq, '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>',
           () => { pg = true; sync(); const y = host.getBoundingClientRect().top + scrollY - 70; scrollTo({top: Math.max(0, y)}); try { q.focus({preventScroll: true}); } catch (e) { q.focus(); } });
         hm.after(b); })(0); }
+    /* "/" opens 🔍 (the top search box is gone at every width) */
+    document.addEventListener("keydown", e => { if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return; const t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      const b = document.querySelector("#dock .dksrch"); if (!b || R.classList.contains("sqon")) return; e.preventDefault(); b.click(); setTimeout(() => { try { q.focus(); } catch (x) {} }, 120); });
     sync(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else setTimeout(start, 0);
 })();
