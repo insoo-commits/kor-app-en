@@ -327,7 +327,7 @@ function pad(){ const x = t(); return `
   <div class="tband"><div class="top">${brand()}<div class="topr nr">${langPill()}${cta()}</div></div></div>
   <div class="copy">${heroCopy()}</div></div>
  <div class="wrap">
-  <div class="duo">
+  <div class="duo"><img class="jeyp" src="img/jey/jey.webp" alt="">
    <div class="lcard lcl">${langHead()}${langList()}</div>
    ${pass(false)}
   </div>
@@ -374,7 +374,7 @@ function render(){
   box.innerHTML = ('<div class="wrapin">' + (d === "phone" ? phone() : d === "pad" ? pad() : pc()) + "</div>").replace(/<img(?![^>]*\sloading=)/g, m => nImg++ ? '<img loading="lazy" decoding="async"' : m);
   dockFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(dockFit);
   box.scrollTop = d === curDev ? y : 0; curDev = d;
-  mirrorDl(); eqBtns(); heroCut(); statFit(); subFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); statFit(); subFit(); });
+  mirrorDl(); eqBtns(); heroCut(); statFit(); subFit(); if (window.elePlace) requestAnimationFrame(() => window.elePlace());   /* v1.131.0: JeyJey back where it was dragged to (app.js) */ if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { eqBtns(); heroCut(); statFit(); subFit(); });
 
   /* v1.30.4 (RYU 2026-11-27): on a phone the chip rows scroll sideways; keep the chosen language in view after the redraw (only the row moves, not the page) */
   box.querySelectorAll(".lchips,.lgrid").forEach(r => { const c = r.querySelector(".lchip.on"); if (c && r.scrollWidth > r.clientWidth){ const a = c.getBoundingClientRect(), b = r.getBoundingClientRect(); r.scrollLeft += a.left - b.left - (r.clientWidth - a.width) / 2; } });
@@ -400,7 +400,7 @@ function close(){
   if (JC.warmNext) JC.warmNext();   // v1.56.0: the next lesson's sound, held back while the intro was up
 }
 let rT = 0;
-window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else { heroCut(); subFit(); } }, 150); });
+window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else { heroCut(); subFit(); if (window.elePlace) window.elePlace(); } }, 150); });
 if (window.matchMedia) { const mq = matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", () => { if (box && theme() === "auto") render(); }); }
 
 function setRep(v){ S.rep = String(v); JC.save(); const e = document.getElementById("repSel"); if (e){ e.value = S.rep; if (sbox) e.dispatchEvent(new Event("change", {bubbles: true})); } }

@@ -879,3 +879,8 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro .hero .hidt .losub{white-space:normal;text-wrap:balance;line-height:1.3;overflow:visible}
 #intro .hero .hid{align-items:center}
 #intro .hero .hico{margin-top:0}
+
+/* v1.131.0 RYU 2026-12-08 (= SpeakWorld v1.114–1.116): JeyJey on every PC width (was hidden under 1360px) and on the pad, standing on the settings card
+   with its feet showing, a little smaller than the country icon (PC 128 → 90 wide/126 tall, pad 110 → 76/106) */
+#intro.D .hgrid>.passwrap>.jeyp{display:block;width:90px;bottom:-22px;z-index:2}
+#intro.T .duo>.jeyp{position:absolute;right:26px;bottom:calc(100% - 4px);width:76px;z-index:3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.28))}
