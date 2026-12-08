@@ -1,4 +1,4 @@
-/* core design v1.90 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.91 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1562,7 +1562,7 @@ html body #app#app#app#app#app header.top .search{margin:0!important;display:fle
    head without the picture, number in a 30px circle, intro and tips at the menu size (14px), 💡 tips pill on the right wall (same 54px as the
    list button and the ⇄ word button), a line above the open tips; the lesson list dims the page; word boxes line up with the head box;
    the page-bottom theme / text size / HOME buttons are gone (⚙ and ⌂ do the same); 찾기 · 번역 page with the search box on top. iPad/PC unchanged. */
-@media (min-width:601px){#dock .dkset,#dock .dkpair,#sqhost{display:none!important}}
+@media (min-width:601px){#dock .dkset,#dock .dkpair,#dock .dksq,#sqhost{display:none!important}}
 @media (max-width:600px){
 html body #app #lhead #controls#controls>.opts,html body #app #lhead #controls#controls #ctlrep#ctlrep,html body #app #lhead #controls#controls #kbinfo#kbinfo{display:none!important}
 html body #dock .dkbar>:is(.dkback,.dksep,.dkrep,.dkrate,.dkgo,.dksp,.dkt){display:none!important}
@@ -1613,7 +1613,10 @@ html.sqon #sqhost{display:block}
 #sqhost .sqh{display:flex;align-items:center;gap:8px;margin:0;font-size:calc(var(--ts-ttl,21px) * 1.1);font-weight:800;color:var(--ink)}
 #sqhost .sqh svg{width:24px;height:24px;color:var(--accent);flex:none}
 #sqhost .sqp{margin:4px 0 12px;color:var(--muted);font-size:var(--ts-sm,15px)}
-html.sqon:not(.xlon) #sqhost :is(.sqh,.sqp){display:none}
+html.sqon:not(.xlon):not(.sqpage) #sqhost :is(.sqh,.sqp){display:none}
+html.sqon:not(.xlon):not(.sqpage) body #app #lhead{display:none!important}
+html body #sqhost label.search input{text-align:left!important}
+html body #prefs,html body .introline{display:none!important}
 html body #sqhost label.search{display:flex!important;align-items:center;gap:8px;position:relative;margin:0!important;width:auto!important;height:50px;box-sizing:border-box;padding:0 6px 0 14px;border:1.5px solid var(--accent)!important;border-radius:999px;background:var(--sheet,#fff)!important;color:var(--muted);box-shadow:0 2px 10px color-mix(in srgb,var(--accent) 12%,transparent)!important}
 html body #sqhost label.search>svg{position:static!important;width:20px;height:20px;flex:none;transform:none!important}
 html body #sqhost label.search input{flex:1;min-width:0;height:100%!important;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;padding:0!important;margin:0!important;font:inherit;font-size:16px!important;color:var(--ink)}

@@ -3343,7 +3343,7 @@ html.qon #lhead{display:none!important}
   .xl-row:hover{background:color-mix(in srgb,var(--accent) 9%,var(--sheet));box-shadow:inset 3px 0 0 var(--accent)}
   .xl-sbtn:hover{color:var(--accent)}}
 
-/* core design v1.90 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.91 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -4907,7 +4907,7 @@ html body #app#app#app#app#app header.top .search{margin:0!important;display:fle
    head without the picture, number in a 30px circle, intro and tips at the menu size (14px), 💡 tips pill on the right wall (same 54px as the
    list button and the ⇄ word button), a line above the open tips; the lesson list dims the page; word boxes line up with the head box;
    the page-bottom theme / text size / HOME buttons are gone (⚙ and ⌂ do the same); 찾기 · 번역 page with the search box on top. iPad/PC unchanged. */
-@media (min-width:601px){#dock .dkset,#dock .dkpair,#sqhost{display:none!important}}
+@media (min-width:601px){#dock .dkset,#dock .dkpair,#dock .dksq,#sqhost{display:none!important}}
 @media (max-width:600px){
 html body #app #lhead #controls#controls>.opts,html body #app #lhead #controls#controls #ctlrep#ctlrep,html body #app #lhead #controls#controls #kbinfo#kbinfo{display:none!important}
 html body #dock .dkbar>:is(.dkback,.dksep,.dkrep,.dkrate,.dkgo,.dksp,.dkt){display:none!important}
@@ -4958,7 +4958,10 @@ html.sqon #sqhost{display:block}
 #sqhost .sqh{display:flex;align-items:center;gap:8px;margin:0;font-size:calc(var(--ts-ttl,21px) * 1.1);font-weight:800;color:var(--ink)}
 #sqhost .sqh svg{width:24px;height:24px;color:var(--accent);flex:none}
 #sqhost .sqp{margin:4px 0 12px;color:var(--muted);font-size:var(--ts-sm,15px)}
-html.sqon:not(.xlon) #sqhost :is(.sqh,.sqp){display:none}
+html.sqon:not(.xlon):not(.sqpage) #sqhost :is(.sqh,.sqp){display:none}
+html.sqon:not(.xlon):not(.sqpage) body #app #lhead{display:none!important}
+html body #sqhost label.search input{text-align:left!important}
+html body #prefs,html body .introline{display:none!important}
 html body #sqhost label.search{display:flex!important;align-items:center;gap:8px;position:relative;margin:0!important;width:auto!important;height:50px;box-sizing:border-box;padding:0 6px 0 14px;border:1.5px solid var(--accent)!important;border-radius:999px;background:var(--sheet,#fff)!important;color:var(--muted);box-shadow:0 2px 10px color-mix(in srgb,var(--accent) 12%,transparent)!important}
 html body #sqhost label.search>svg{position:static!important;width:20px;height:20px;flex:none;transform:none!important}
 html body #sqhost label.search input{flex:1;min-width:0;height:100%!important;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;padding:0!important;margin:0!important;font:inherit;font-size:16px!important;color:var(--ink)}
@@ -5248,8 +5251,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-08 v1.125.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-08%20v1.125.0","audio/index-"+L+".js?v=2026-12-08%20v1.125.0","app.js?v=2026-12-08%20v1.125.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-08 v1.125.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-08%20v1.125.1","audio/index-"+L+".js?v=2026-12-08%20v1.125.1","app.js?v=2026-12-08%20v1.125.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
