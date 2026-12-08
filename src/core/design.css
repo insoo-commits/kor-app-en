@@ -1,4 +1,4 @@
-/* core design v1.95 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.96 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1707,3 +1707,5 @@ html body #app#app#app#app .band #bsel .bsel .bh-pick{align-self:flex-start!impo
 @media (min-width:601px){html body #app#app#app #controls#controls .kbbtn{width:auto!important;min-width:0!important;padding:0 11px 0 12px!important;border-radius:999px!important;gap:7px!important;justify-content:center!important;align-items:center!important}
 html body #app#app#app #controls#controls .kbbtn .kc{display:inline-flex!important;margin:0!important}}
 @media (max-width:600px){html body #app .kbbtn .kc{display:none!important}}
+/* §83 v1.96 (RYU 2026-12-08): the O key opens the ⚙ sheet on PC/iPad too → centred there; the phone keeps it at the bottom over the dock */
+@media (min-width:601px){#lsets .lsp{top:50%;bottom:auto!important;transform:translate(-50%,-50%);max-width:400px;max-height:calc(100% - 48px)}}
