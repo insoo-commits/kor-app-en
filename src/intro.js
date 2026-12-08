@@ -356,12 +356,13 @@ function pc(){ const x = t(); return `
  ${dock()}`; }
 
 /* ---- show, redraw, close ---- */
-let box = null, curDev = null;
+let box = null, curDev = null, sbox = null, scss = false;   // sbox: v1.125.0 lesson settings sheet (see setsOpen)
 /* RYU 2026-12-05: hero numbers never wrap their labels (Vietnamese "Ngôn ngữ / Người học" broke into two lines); on a phone, when the row
    still does not fit, the language count goes */
 function statFit(){ const st = box && box.querySelector(".hero .stats"); if (!st) return; const n = st.querySelector(".snl"); if (!n) return;
   n.hidden = false; if (curDev !== "phone") return; const need = [...st.children].filter(d => !d.hidden).reduce((a, d) => a + Math.max(d.scrollWidth, d.clientWidth), 0); if (need > st.clientWidth + 1) n.hidden = true; }
 function render(){
+  setsDraw();   // v1.125.0: the lesson's settings sheet (phone) shows the same card
   if (!box) return;
   const d = devOf(), y = box.scrollTop;
   box.className = "m notr " + (d === "phone" ? "P" : d === "pad" ? "T" : "D") + (isDark() ? " dk" : "");   // notr: the app's label swapper leaves the intro alone (it has its own texts; it turned "English" into the app language)
@@ -381,6 +382,7 @@ function render(){
 /* v1.29.2 (RYU 2026-11-27): a video playing on the main screen (도움말) stops when the intro opens: the player turns back into its card */
 function stopVideos(){ document.querySelectorAll("div.ytv.on").forEach(w => { if (w._card) w.replaceWith(w._card); else w.remove(); }); }
 function open(){
+  if (sbox) setsClose();
   if (box) return;
   stopVideos();
   box = document.createElement("div"); box.id = "intro"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "JeyCampus");
@@ -401,8 +403,8 @@ let rT = 0;
 window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(() => { if (box && devOf() !== curDev) render(); else { heroCut(); subFit(); } }, 150); });
 if (window.matchMedia) { const mq = matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", () => { if (box && theme() === "auto") render(); }); }
 
-function setRep(v){ S.rep = String(v); JC.save(); const e = document.getElementById("repSel"); if (e) e.value = S.rep; }
-function setRate(v){ S.rate = String(v); JC.save(); const e = document.getElementById("rateSel"); if (e) e.value = S.rate; }
+function setRep(v){ S.rep = String(v); JC.save(); const e = document.getElementById("repSel"); if (e){ e.value = S.rep; if (sbox) e.dispatchEvent(new Event("change", {bubbles: true})); } }
+function setRate(v){ S.rate = String(v); JC.save(); const e = document.getElementById("rateSel"); if (e){ e.value = S.rate; if (sbox) e.dispatchEvent(new Event("change", {bubbles: true})); } }
 
 /* sample: a real lesson sentence (K2-A-01) played with the app's own recorded voices, so speed 1.0 is the normal speed for both
    Korean and the meaning (RYU 2026-11-27: the phone's voices ran at different speeds). The meaning voice is the app's language;
@@ -465,7 +467,9 @@ function toLangs(){ const l = box && box.querySelector(".langs"); if (!l) return
 function goArea(a){ const b = document.querySelector('[data-g="' + a + '"]'); close(); if (b && lang === JC.LG) b.click(); }
 
 document.addEventListener("click", ev => {
-  if (!box || !box.contains(ev.target)) return;
+  const inS = !!sbox && sbox.contains(ev.target);
+  if (inS && ev.target.closest("[data-sets-close]")){ setsClose(); return; }
+  if (!inS && (!box || !box.contains(ev.target))) return;
   const b = ev.target.closest("button,a");
   if (lmenu && (!b || !b.closest(".lpwrap"))){ lmenu = false; render(); if (!b) return; }
   if (!b || b.disabled) return;
@@ -494,8 +498,36 @@ document.addEventListener("click", ev => {
   else if (a === "how") showHow();
 });
 /* volume (RYU 2026-11-27): the slider row and its handler are the shared part core/vol.js (window.AVOL.row) */
-document.addEventListener("input", ev => { if (box && ev.target.matches("#intro [data-rate]")){ const v = (+ev.target.value).toFixed(1).replace(/\.0$/, ""); setRate(v); const o = ev.target.parentNode.querySelector("output"); if (o) o.textContent = "×" + (+v).toFixed(1); } });
-document.addEventListener("change", ev => { if (box && ev.target.matches("#intro [data-rate]")) render(); });
+document.addEventListener("input", ev => { if ((box || sbox) && ev.target.matches("#intro [data-rate],#lsets [data-rate]")){ const v = (+ev.target.value).toFixed(1).replace(/\.0$/, ""); setRate(v); const o = ev.target.closest(".rate").querySelector("output"); if (o) o.textContent = "×" + (+v).toFixed(1); } });
+document.addEventListener("change", ev => { if ((box || sbox) && ev.target.matches("#intro [data-rate],#lsets [data-rate]")) render(); });
+/* v1.125.0 (RYU 2026-12-08, = SpeakWorld v1.107.0): on phones the lesson's times · speed · voice row is gone; the bottom dock's ⚙ (core phone.js)
+   opens this same learning-setup card (pass()) in a narrower sheet over the lesson, Close goes back. The card's look is intro.css, copied once
+   for #lsets (the #intro rules that style the card's parts; root #intro rules give only their colour variables). No sample row. CSS: core design §82. */
+const CLOSE = {en: "Close", zh: "关闭", vi: "Đóng", my: "ပိတ်ရန်", uz: "Yopish", bn: "বন্ধ করুন", ne: "बन्द गर्नुहोस्", mn: "Хаах", hi: "बंद करें", lo: "ປິດ"};
+function setsCss(){ if (scss) return; scss = true;
+  const TOK = /\.(pass[\w-]*|row|seg|sw|rate|lab|rtrack|ticks|vol|scarf|ph|pgear|vc|full|txt|on)\b|\boutput\b|input\[type="?range/;
+  const ROOT = /^(html[^\s]*\s+)?#intro(\.[\w-]+|:not\([^)]*\))*$/;
+  const split = t => { const o = []; let d = 0, c = ""; for (const ch of t){ if (ch === "(") d++; else if (ch === ")") d--; if (ch === "," && !d){ o.push(c.trim()); c = ""; } else c += ch; } if (c.trim()) o.push(c.trim()); return o; };
+  const walk = rules => { let out = ""; for (const r of rules){
+    if (r.media && r.cssRules){ const inner = walk(r.cssRules); if (inner) out += "@media " + r.conditionText + "{" + inner + "}"; continue; }
+    if (!r.selectorText || r.selectorText.indexOf("#intro") < 0) continue;
+    const parts = split(r.selectorText).filter(p => p.indexOf("#intro") >= 0);
+    const root = parts.filter(p => ROOT.test(p)), kids = parts.filter(p => !ROOT.test(p) && TOK.test(p));
+    if (kids.length) out += kids.map(p => p.replace(/#intro/g, "#lsets")).join(",") + "{" + r.style.cssText + "}";
+    if (root.length){ let v = ""; for (let i = 0; i < r.style.length; i++){ const n = r.style[i]; if (n.startsWith("--")) v += n + ":" + r.style.getPropertyValue(n) + ";"; } if (v) out += root.map(p => p.replace(/#intro/g, "#lsets")).join(",") + "{" + v + "}"; } }
+    return out; };
+  let css = ""; for (const sh of document.styleSheets){ try { css += walk(sh.cssRules); } catch (e) {} }
+  const st = document.createElement("style"); st.id = "lsets-css"; st.textContent = css; document.head.appendChild(st); }
+function setsDraw(){ if (!sbox) return; const p = sbox.querySelector(".lsp"), y = p.scrollTop;
+  sbox.className = "m P notr" + (isDark() ? " dk" : ""); sbox.setAttribute("data-l", lang); sbox.lang = lang; sbox.style.setProperty("--fz", fz());
+  if (FONTS[lang]){ sbox.style.setProperty("--tf", FONTS[lang]); sbox.style.setProperty("--tf2", FONTS[lang]); }
+  p.innerHTML = pass(false) + '<div class="lsfoot"><button type="button" class="lsok" data-sets-close>' + esc(CLOSE[lang] || CLOSE.en) + '</button></div>'; p.scrollTop = y; }
+function setsOpen(){ setsCss(); if (!sbox){ sbox = document.createElement("div"); sbox.id = "lsets";
+    sbox.innerHTML = '<div class="lsbg" data-sets-close></div><div class="lsp" role="dialog" aria-modal="true" aria-label="' + esc(t().pass) + '"></div>'; document.body.appendChild(sbox); }
+  setsDraw(); document.documentElement.classList.add("lsetson"); }
+function setsClose(){ stopSample(); if (sbox){ sbox.remove(); sbox = null; } document.documentElement.classList.remove("lsetson"); }
+document.addEventListener("keydown", ev => { if (sbox && ev.key === "Escape"){ ev.stopImmediatePropagation(); setsClose(); } }, true);
+window.LSETS = {open: setsOpen, close: setsClose};
 document.addEventListener("keydown", ev => { if (box && ev.key === "Escape"){ if (lmenu){ lmenu = false; render(); } else close(); } }, true);
 
 /* the video card (intro and 도움말): the picture turns into the YouTube player in place */

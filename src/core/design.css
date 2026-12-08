@@ -1,4 +1,4 @@
-/* core design v1.89 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.90 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1555,3 +1555,106 @@ html body #app#app#app#app#app header.top .pband{display:flex;align-items:center
 html body #app#app#app#app#app header.top .search{margin:0!important;display:flex!important;width:auto!important}
 }
 @media (max-width:360px){#app .top .pband .ppill{padding:0 10px;gap:5px;font-size:13px}#app .top .pband .pbr b{font-size:16.5px}#app .top .pband .pbr img{width:34px;height:34px}}
+
+/* §82 v1.90 (RYU 2026-12-08, = SpeakWorld v1.107.0–v1.107.9 "이제는 폰앱 같다 … 그대로 이식"): the phone lesson screen (≤600px), with core phone.js v1.0.
+   Lesson card keeps only Sentences · Words · Quiz (times/speed, the voice switch and the two play buttons move to the dock and the ⚙ sheet);
+   dock ⌂ · 🔍 · ⚙ · ▶ · ▶▶ · ⌄, a little lower; ⚙ = the intro's learning-setup card in a sheet (#lsets, the app's intro.js);
+   head without the picture, number in a 30px circle, intro and tips at the menu size (14px), 💡 tips pill on the right wall (same 54px as the
+   list button and the ⇄ word button), a line above the open tips; the lesson list dims the page; word boxes line up with the head box;
+   the page-bottom theme / text size / HOME buttons are gone (⚙ and ⌂ do the same); 찾기 · 번역 page with the search box on top. iPad/PC unchanged. */
+@media (min-width:601px){#dock .dkset,#dock .dkpair,#sqhost{display:none!important}}
+@media (max-width:600px){
+html body #app #lhead #controls#controls>.opts,html body #app #lhead #controls#controls #ctlrep#ctlrep,html body #app #lhead #controls#controls #kbinfo#kbinfo{display:none!important}
+html body #dock .dkbar>:is(.dkback,.dksep,.dkrep,.dkrate,.dkgo,.dksp,.dkt){display:none!important}
+html body #dock .dkbar{gap:5px!important;padding:5px 6px!important;bottom:max(6px,calc(env(safe-area-inset-bottom,0px) - 12px))!important}
+html body #dock .dkbar>button:not(.dkmin){height:46px!important}
+html body #dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkst){width:46px!important;min-width:46px!important;padding:0!important;justify-content:center!important;border-radius:999px!important;margin:0!important}
+html body #dock .dkbar>.dkset .ico,html body #dock .dkbar>.dkset .ico svg{width:19px;height:19px}
+html body #dock .dkbar>.dkpa{min-width:104px!important;flex:none!important}
+#dock .dkpair{display:inline-flex;gap:5px;margin-left:3px}
+#dock.play .dkpair,#dock.noplay .dkpair{display:none!important}
+html body #dock .dkpair button{height:46px;min-width:60px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px 9px 3px;border-radius:16px;font:inherit;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#dock .dkpair .ico,#dock .dkpair .ico svg{width:19px;height:19px;display:block}
+#dock .dkpair .dkch .ico,#dock .dkpair .dkch .ico svg{width:25px}
+#dock .dkpair .lb{font-size:11px;font-weight:700;letter-spacing:-.2px;max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body #dock .dkpair .dkgo1{background:var(--accent);border:1px solid var(--accent);color:#fff}
+html body #dock .dkpair .dkch{--dkpb:#fff;background:#fff;border:1px solid color-mix(in srgb,var(--accent) 45%,#fff);color:var(--accent)}
+:root[data-theme="dark"] body #dock .dkpair .dkgo1{color:var(--sheet)}
+:root[data-theme="dark"] body #dock .dkpair .dkch{--dkpb:color-mix(in srgb,var(--accent) 7%,#1A1B1D);background:color-mix(in srgb,var(--accent) 7%,#1A1B1D);border-color:color-mix(in srgb,var(--accent) 40%,#1A1B1D)}
+/* lesson head */
+html body #app#app #lhead.lh .bandpic{display:none!important}
+html body #app#app#app#app .band #bsel .bsel .ddn{width:30px!important;height:30px!important;min-width:30px;padding:0!important;border-radius:50%!important;display:inline-grid!important;place-items:center;font-size:13px!important;line-height:1!important;box-sizing:border-box}
+html body #app#app#app#app .band #bsel .bsel .ddn .ddn-ab{display:none!important}
+html body #app#app#app #lhead.lh p.intro{font-size:14px!important;line-height:1.65!important}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl{float:right!important;display:inline-flex!important;margin:1px -12px 4px 10px!important;padding:0!important;border:0!important;background:none!important;width:auto!important;min-height:0!important;box-shadow:none!important}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl>:not(i){display:none!important}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl>i{display:inline-flex!important;align-items:center;justify-content:center;gap:5px;width:54px;height:30px;box-sizing:border-box;margin:0!important;padding:0 0 0 2px;border-radius:999px 0 0 999px;background:color-mix(in srgb,var(--accent) 8%,var(--sheet));border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);border-right:0;color:var(--accent);font-size:0!important;font-style:normal;transform:none!important}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl>i::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 22h4'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 22h4'/%3E%3C/svg%3E") center/contain no-repeat}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl>i::after{content:"▾";font-size:15.5px;line-height:1;display:inline-block;transition:transform .2s}
+html body #app#app#app #lhead.lh .band.tipopen p.intro>.tiptog.tipfl>i::after,html body #app#app#app #lhead.lh .tipopen p.intro>.tiptog.tipfl>i::after{transform:rotate(180deg)}
+html body #app#app#app #lhead.lh .lht:not(:has(.tipbox:not([hidden]))){border:0!important;padding:0!important;margin:0!important}
+html body #app#app#app #lhead.lh .tipopen .lht .tipbox{border-top:1px solid var(--line)!important;border-radius:0!important;margin-top:4px!important;padding-top:2px!important}
+html body #app#app#app #lhead.lh .lht .tipbox p.bl,html body #app#app#app #lhead.lh .lht .tipbox p.bl *{font-size:14px!important}
+html body #app#app#app#app .band #bsel .bsel .bh-pick{margin-top:0!important;height:30px!important;width:54px!important;min-width:54px!important;padding:0 0 0 2px!important;justify-content:center!important;gap:5px!important;box-sizing:border-box!important}
+html body #app#app#app#app .band #bsel .bsel .bh-pick .bp-l{display:none!important}
+html body #app#app#app#app .band #bsel .bsel .bh-tt.one{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline;gap:8px;white-space:nowrap}
+html body #app#app#app#app .band #bsel .bsel .bh-tt.one>*{margin:0!important;padding:0!important}
+html body #app#app#app#app #view .word .line.head>button.wrep{width:54px!important;min-width:54px!important;max-width:54px!important;box-sizing:border-box!important}
+html body #app#app#app #lhead.lh p.intro>.tiptog.tipfl{font-size:0!important}
+html body #app#app#app#app .band #bsel .bsel .bh-pick{align-self:flex-start!important;margin-top:3px!important}
+/* the lesson list dims the page (core phone.js: html.lsopen2) */
+html.lsopen2 body #app #bsel #bselList{box-shadow:0 0 0 100vmax rgba(0,0,0,.42),0 18px 50px rgba(0,0,0,.35)!important;border:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent)!important}
+:root[data-theme="dark"].lsopen2 body #app #bsel #bselList{box-shadow:0 0 0 100vmax rgba(0,0,0,.66),0 20px 60px rgba(0,0,0,.7)!important;background:color-mix(in srgb,var(--accent) 9%,#24262b)!important;border-color:color-mix(in srgb,var(--accent) 55%,#24262b)!important}
+/* the page bottom: theme / text size / HOME gone */
+html body .footbar #prefs,html body .footbar .langline:has(img[src*="icon-192"]){display:none!important}
+/* 찾기 · 번역 */
+#sqhost{display:none;padding:18px 16px 4px}
+html.sqon #sqhost{display:block}
+#sqhost .sqh{display:flex;align-items:center;gap:8px;margin:0;font-size:calc(var(--ts-ttl,21px) * 1.1);font-weight:800;color:var(--ink)}
+#sqhost .sqh svg{width:24px;height:24px;color:var(--accent);flex:none}
+#sqhost .sqp{margin:4px 0 12px;color:var(--muted);font-size:var(--ts-sm,15px)}
+html.sqon:not(.xlon) #sqhost :is(.sqh,.sqp){display:none}
+html body #sqhost label.search{display:flex!important;align-items:center;gap:8px;position:relative;margin:0!important;width:auto!important;height:50px;box-sizing:border-box;padding:0 6px 0 14px;border:1.5px solid var(--accent)!important;border-radius:999px;background:var(--sheet,#fff)!important;color:var(--muted);box-shadow:0 2px 10px color-mix(in srgb,var(--accent) 12%,transparent)!important}
+html body #sqhost label.search>svg{position:static!important;width:20px;height:20px;flex:none;transform:none!important}
+html body #sqhost label.search input{flex:1;min-width:0;height:100%!important;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;padding:0!important;margin:0!important;font:inherit;font-size:16px!important;color:var(--ink)}
+html body #sqhost label.search input::placeholder{font-size:13.5px;color:var(--muted)}
+html body #sqhost label.search .xl-hbtn{position:relative!important;top:auto!important;right:auto!important;transform:none!important;height:38px;flex:none;margin-left:8px!important}
+html body #sqhost label.search input:focus,html body #sqhost label.search input:focus-visible{outline:none!important;box-shadow:none!important;border:0!important}
+html body #sqhost label.search:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)!important}
+html.xlon #sqhost label.search .xl-hbtn{display:none!important}
+#sqhost .sqdiv{display:none;align-items:center;gap:10px;margin:18px 0 0;color:var(--muted);font-size:13px}
+#sqhost .sqdiv::before,#sqhost .sqdiv::after{content:"";flex:1;height:1px;background:var(--line)}
+html.xlon #sqhost .sqdiv{display:flex}
+html.xlon #view .xl .xl-head h2,html.xlon #view .xl .xl-head>div>p:not(.xl-cnt){display:none!important}
+html.xlon #view .xl{padding-top:8px}
+html body .xl .xl-in{font-size:18px!important;line-height:1.4;height:62px!important;padding:4px 14px!important}
+html body .xl .xl-o .t{font-size:19px!important}
+html body .xl .xl-o .r{font-size:15px!important;margin-top:3px}
+html body .xl .xl-o .bk{font-size:13.5px!important;margin-top:8px;padding-top:7px}
+html body .xl .xl-ph{font-size:15px!important}
+html body .xl .xl-lab{min-height:30px;padding-top:8px}
+html body .xl .xl-foot{min-height:0;padding:6px 10px 8px}
+html body .xl .xl-b{height:32px}
+html body .xl .xl-grid{gap:10px}
+html body .xl .xl-note{font-size:12.5px;margin-top:10px}
+/* ⚙ learning setup sheet (the app's intro.js; card look copied from intro.css as #lsets) */
+#lsets{position:fixed;inset:0;z-index:80}
+#lsets .lsbg{position:absolute;inset:0;background:rgba(10,20,40,.4)}
+#lsets .lsp{position:absolute;left:50%;transform:translateX(-50%);bottom:max(6px,calc(env(safe-area-inset-bottom,0px) - 12px));width:calc(100vw - 32px);max-width:380px;max-height:calc(100% - 70px - env(safe-area-inset-top,0px));overflow:auto;overscroll-behavior:contain;border-radius:22px;box-shadow:0 18px 50px rgba(10,20,40,.35);background:var(--sheet,#fff)}
+#lsets .pass{margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important}
+#lsets .sample{display:none!important}
+html body #lsets .passhead>div{flex:1;min-width:0}
+html body #lsets .passhead .pn{max-width:none!important;flex:none!important;font-size:17px!important;line-height:1.3!important;border:0!important;background:none!important;padding:0!important;margin:0!important;width:auto!important;min-width:0!important;height:auto!important;min-height:0!important;display:block!important;box-shadow:none!important;border-radius:0!important;color:inherit!important;text-align:left!important}
+html body #lsets .passhead .pn small{display:block}
+#lsets .lsfoot{position:sticky;bottom:0;padding:10px 16px 14px;background:var(--sheet,#fff);border-top:1px solid var(--line)}
+#lsets .lsok{display:block;width:100%;height:46px;border-radius:999px;border:1.5px solid var(--accent);background:var(--sheet,#fff);color:var(--accent);font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+#lsets.dk .lsbg{background:rgba(0,0,0,.66)}
+#lsets.dk .lsp{background:color-mix(in srgb,var(--accent) 9%,#24262b);border:1.5px solid color-mix(in srgb,var(--accent) 55%,#24262b);box-shadow:0 0 0 1px rgba(255,255,255,.06),0 20px 60px rgba(0,0,0,.7)}
+#lsets.dk .pass,#lsets.dk .passbody,#lsets.dk .lsfoot{background:transparent!important}
+#lsets.dk .lsok{background:transparent}
+#lsets.dk .sw:not(.on){background:rgba(255,255,255,.22)!important}
+}
+@media (max-width:600px) and (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) body #dock .dkpair .dkgo1{color:var(--sheet)}
+:root:not([data-theme="light"]) body #dock .dkpair .dkch{--dkpb:color-mix(in srgb,var(--accent) 7%,#1A1B1D);background:color-mix(in srgb,var(--accent) 7%,#1A1B1D);border-color:color-mix(in srgb,var(--accent) 40%,#1A1B1D)}
+:root:not([data-theme="light"]).lsopen2 body #app #bsel #bselList{box-shadow:0 0 0 100vmax rgba(0,0,0,.66),0 20px 60px rgba(0,0,0,.7)!important;background:color-mix(in srgb,var(--accent) 9%,#24262b)!important;border-color:color-mix(in srgb,var(--accent) 55%,#24262b)!important}}
