@@ -1374,7 +1374,7 @@ JC.tour = jcTour.again;
  /* each mascot gets a twin <img> with the closed eyes, laid exactly over it and kept painted at opacity .001, so showing it is instant (swapping src waited for the decode and the eyes often never closed on screen) */
  const twin=e=>{let t=L.get(e);if(t&&t.parentNode!==e.parentNode){t.remove();t=null}
   if(!t){t=document.createElement("img");t.className="eleb";t.alt="";t.setAttribute("aria-hidden","true");t.src=e.getAttribute("src").replace(/\.webp$/,"-b.webp");e.after(t);L.set(e,t)}
-  const cs=getComputedStyle(e);Object.assign(t.style,{left:e.offsetLeft+"px",top:e.offsetTop+"px",width:cs.width,height:cs.height,filter:cs.filter,zIndex:cs.zIndex==="auto"?"":cs.zIndex});const a=e.getBoundingClientRect(),b=t.getBoundingClientRect();if(b.width){t.style.left=e.offsetLeft+a.x-b.x+"px";t.style.top=e.offsetTop+a.y-b.y+"px"}return t};
+  const cs=getComputedStyle(e);Object.assign(t.style,{left:e.offsetLeft+"px",top:e.offsetTop+"px",width:cs.width,height:cs.height,filter:"none",/* v1.131.0: no second shadow at a blink */zIndex:cs.zIndex==="auto"?"":cs.zIndex});t.style.translate=e.style.translate||"";const a=e.getBoundingClientRect(),b=t.getBoundingClientRect();if(b.width){t.style.left=e.offsetLeft+a.x-b.x+"px";t.style.top=e.offsetTop+a.y-b.y+"px"}return t};
  const vis=()=>[...document.querySelectorAll(Q)].filter(e=>RE.test(e.getAttribute("src")||"")&&e.complete&&e.offsetParent);
  const shut=(els,ms)=>{const ts=els.map(twin).filter(t=>t.complete&&t.naturalWidth);ts.forEach(t=>t.classList.add("on"));setTimeout(()=>ts.forEach(t=>t.classList.remove("on")),ms)};
  const mv=(e,c)=>{if(!e)return;e.classList.remove("eletilt","jeynod","jeyhop");void e.offsetWidth;e.classList.add(c)};
@@ -1384,7 +1384,44 @@ JC.tour = jcTour.again;
   /* v1.49.1 RYU: JeyJey's eyes are small, so the blink alone hardly shows; every blink also comes with a little nod, every 4th with a head tilt and every 8th with two small hops */
   if(!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";/* v1.49.4 RYU: the hop came too seldom (every 8th blink, ~40 s) — now every 3rd blink (~12 s) */els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
   shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
- setTimeout(tick,600)})();
+ setTimeout(tick,600);
+ /* v1.131.0 RYU 2026-12-08 (= SpeakWorld v1.114.0–v1.116.0): on the intro, JeyJey
+    - blinks and hops (깡총) twice under the mouse; a click or a finger tap → hop + "안녕하세요!" in a cute child's voice (img/jey/hi-ko.mp3:
+      Edge TTS ko-KR-SunHiNeural pitched up ×1.26 with ffmpeg) with a speech bubble; the hop plays even with "reduce motion" on (user-triggered, RYU's PC has it on)
+    - can be dragged sideways along the settings card under it (mouse on PC, finger on the pad), with the CSS translate property (the hop animates transform);
+      the place is remembered on this device (share of the range, per layout), window.elePlace() puts it back after each intro render */
+ const IQ=/img\/jey\/(jey|jey_side)\.webp$/;
+ const hop=ev=>{if(ev.type==="pointerover"&&ev.pointerType!=="mouse")return;const e=ev.target;if(!(e instanceof HTMLImageElement)||!e.closest("#intro")||!IQ.test(e.getAttribute("src")||"")||e.classList.contains("elejump"))return;
+  const t=RE.test(e.getAttribute("src"))?twin(e):null;
+  if(t&&t.complete&&t.naturalWidth){t.classList.add("on");setTimeout(()=>t.classList.remove("on"),150);setTimeout(()=>{t.classList.add("on");setTimeout(()=>t.classList.remove("on"),120)},330)}
+  [e,t].forEach(x=>{if(!x)return;x.classList.remove("eletilt","jeynod","jeyhop","elejump");void x.offsetWidth;x.classList.add("elejump")});
+  setTimeout(()=>[e,t].forEach(x=>x&&x.classList.remove("elejump")),1020)};
+ document.addEventListener("pointerover",hop);
+ let dragged=0;const PK="kolearn-en-jeypos",pget=()=>{try{return JSON.parse(localStorage.getItem(PK))||{}}catch(_){return {}}};
+ const area=e=>{const par=e.parentElement,R=x=>x&&x.getBoundingClientRect();e.style.translate="";const a=R(e),z=a.width/e.offsetWidth||1;
+  const card=par.matches(".duo")?par.lastElementChild:par.querySelector(".pass");if(!card)return null;const c=R(card);
+  return {a,z,lo:c.left,hi:c.right,k:e.closest("#intro.T")?"T":"D"}};
+ const setX=(e,px)=>{e.style.translate=px?px+"px 0":"";const t=L.get(e);if(t)t.style.translate=e.style.translate};
+ window.elePlace=()=>{const e=document.querySelector("#intro img.jeyp");if(!e||!e.offsetParent)return;const A=area(e);if(!A)return;const f=pget()[A.k];if(f==null)return;
+  const span=A.hi-A.lo-A.a.width;if(span>0)setX(e,(A.lo+f*span-A.a.left)/A.z)};
+ document.addEventListener("pointerdown",ev=>{if(ev.pointerType==="mouse"&&ev.button!==0)return;const e=ev.target;if(!(e instanceof HTMLImageElement)||!e.classList.contains("jeyp")||!e.closest("#intro"))return;
+  const cur=e.style.translate,A=area(e);e.style.translate=cur;if(!A)return;const tx0=parseFloat((cur||"0").split(" ")[0])||0,base=A.a.left,span=A.hi-A.lo-A.a.width;
+  ev.preventDefault();const x0=ev.clientX;let moved=false,last=tx0;
+  try{e.setPointerCapture(ev.pointerId)}catch(_){}
+  const mv=m=>{const dx=m.clientX-x0;if(!moved&&Math.abs(dx)<6)return;moved=true;const left=Math.min(A.hi-A.a.width,Math.max(A.lo,base+tx0*A.z+dx));last=(left-base)/A.z;setX(e,last)};
+  const up=()=>{e.removeEventListener("pointermove",mv);e.removeEventListener("pointerup",up);e.removeEventListener("pointercancel",up);
+   if(moved){dragged=Date.now();if(span>0){const r=pget();r[A.k]=Math.round(1000*(base+last*A.z-A.lo)/span)/1000;try{localStorage.setItem(PK,JSON.stringify(r))}catch(_){}}}};
+  e.addEventListener("pointermove",mv);e.addEventListener("pointerup",up);e.addEventListener("pointercancel",up)});
+ let hiA=null;
+ document.addEventListener("click",ev=>{const e=ev.target;if(!(e instanceof HTMLImageElement)||!e.closest("#intro")||!IQ.test(e.getAttribute("src")||""))return;
+  if(Date.now()-dragged<400)return;
+  e.classList.remove("elejump");hop({type:"click",target:e});
+  try{if(hiA)hiA.pause();hiA=new Audio("img/jey/hi-ko.mp3");hiA.setAttribute("playsinline","");const p=hiA.play();if(p&&p.catch)p.catch(()=>{})}catch(_){}
+  let par=e.parentElement;while(par&&par.id!=="intro"){const ps=getComputedStyle(par);if(ps.display!=="contents"&&ps.position!=="static")break;par=par.parentElement}
+  if(!par)return;document.querySelectorAll("#intro .elehi").forEach(b=>b.remove());
+  const b=document.createElement("div");b.className="elehi";b.setAttribute("aria-hidden","true");b.innerHTML='<b lang="ko">안녕하세요!</b><small>annyeonghaseyo</small>';par.appendChild(b);
+  const a=e.getBoundingClientRect(),q=par.getBoundingClientRect(),z=q.width/par.offsetWidth||1;b.style.left=((a.left-q.left+a.width/2)/z-par.clientLeft+par.scrollLeft)+"px";b.style.top=((a.top-q.top)/z-par.clientTop+par.scrollTop)+"px";
+  setTimeout(()=>{b.classList.add("out");setTimeout(()=>b.remove(),300)},1900)})})();
 /* header subtitle bottom = app name bottom (= SpeakWorld v1.70.3): the last line box of each text is measured with a Range, and the
    difference (in unzoomed px) goes to --hd-dy on .hdsub (core design §57); again after the fonts load and on resize */
 (() => { const fix = () => { const b = document.querySelector("header .eyebrow .lt b"), s = document.querySelector("header .eyebrow .hdsub"); if (!b || !s) return;
