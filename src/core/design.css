@@ -1,4 +1,4 @@
-/* core design v1.92 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.93 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1666,3 +1666,17 @@ html body #lsets .passhead .pn small{display:block}
 :root:not([data-theme="light"]) body #dock .dkpair .dkgo1{color:var(--sheet)}
 :root:not([data-theme="light"]) body #dock .dkpair .dkch{--dkpb:color-mix(in srgb,var(--accent) 7%,#1A1B1D);background:color-mix(in srgb,var(--accent) 7%,#1A1B1D);border-color:color-mix(in srgb,var(--accent) 40%,#1A1B1D)}
 :root:not([data-theme="light"]).lsopen2 body #app #bsel #bselList{box-shadow:0 0 0 100vmax rgba(0,0,0,.66),0 20px 60px rgba(0,0,0,.7)!important;background:color-mix(in srgb,var(--accent) 9%,#24262b)!important;border-color:color-mix(in srgb,var(--accent) 55%,#24262b)!important}}
+/* §83 v1.93 (RYU 2026-12-08, = SpeakWorld v1.107.12): filled = selected only.
+   Phone dock ▶ lesson button is plain like ▶▶ all (the pause button while playing stays filled).
+   Dark theme: the chosen 문장·단어·퀴즈 button = pastel accent + dark text, like the chosen menu tab / lesson chip (was a deep blue + white). */
+html body #dock .dkpair .dkgo1{--dkpb:#fff;background:#fff;border:1px solid color-mix(in srgb,var(--accent) 45%,#fff);color:var(--accent)}
+:root[data-theme="dark"] body #dock .dkpair .dkgo1{--dkpb:color-mix(in srgb,var(--accent) 7%,#1A1B1D);background:color-mix(in srgb,var(--accent) 7%,#1A1B1D);border-color:color-mix(in srgb,var(--accent) 40%,#1A1B1D);color:var(--accent)}
+:root[data-theme="dark"] body #app#app#app .controls .seg button[aria-pressed="true"]{background:var(--accent)!important;color:var(--sheet)!important}
+:root[data-theme="dark"] body #app#app#app .controls .seg button[aria-pressed="true"] *{color:var(--sheet)!important}
+:root[data-theme="dark"] body #app#app#app .controls .seg button[aria-pressed="true"] .kc{background:var(--sheet)!important;color:var(--accent)!important;border-color:var(--sheet)!important}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) body #dock .dkpair .dkgo1{--dkpb:color-mix(in srgb,var(--accent) 7%,#1A1B1D);background:color-mix(in srgb,var(--accent) 7%,#1A1B1D);border-color:color-mix(in srgb,var(--accent) 40%,#1A1B1D);color:var(--accent)}
+:root:not([data-theme="light"]) body #app#app#app .controls .seg button[aria-pressed="true"]{background:var(--accent)!important;color:var(--sheet)!important}
+:root:not([data-theme="light"]) body #app#app#app .controls .seg button[aria-pressed="true"] *{color:var(--sheet)!important}
+:root:not([data-theme="light"]) body #app#app#app .controls .seg button[aria-pressed="true"] .kc{background:var(--sheet)!important;color:var(--accent)!important;border-color:var(--sheet)!important}
+}
