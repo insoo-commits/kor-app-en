@@ -1027,9 +1027,8 @@ $("view").addEventListener("click", ev => {
   if (ev.target.closest("button, a, input, select, label")) return;
   const sel = window.getSelection && String(window.getSelection()); if (sel) return;
   const el = ev.target.closest(".line[data-say]"); if (!el) return;
-  /* the word's own head line: same as its word-repeat button (word, then its sentences) (RYU 2026-11-16) */
-  const word = el.dataset.head === "1" && el.closest(".word");
-  if (word){ playWord(word); return; }
+  /* the word's own head line plays like a sentence: the chosen count, then stop (∞ = until tapped again); its 단어 반복 button
+     still repeats the word and its sentences (RYU 2026-12-08, core play v1.11; was: a head tap = 단어 반복, 2026-11-16) */
   playSingle(el);
 });
 let qTimer = 0;

@@ -1,4 +1,4 @@
-/* core play v1.10 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.11 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -23,7 +23,11 @@
    the Korean text (.k) of the playing line (.now): the clip is decoded once to find where the voice is, and the voiced time is spread
    over the letters. Colour only (CSS background with --kx/--ky/--ka, core design §76), the letters never move. 
    v1.10 (RYU 2026-12-06, as SpeakWorld v1.96.0): the glow moves word by word (words = spaces; punctuation joins the word before):
-   it sits on the middle of the word being read and slides to the next one in about 0.15 s (ease); --kw = half the word width. */
+   it sits on the middle of the word being read and slides to the next one in about 0.15 s (ease); --kw = half the word width.
+   v1.11 (RYU 2026-12-08, as SpeakWorld v1.111.0): a line tapped during a list play (묶음 · 연속 · 단어 반복 · 대화 · 묶음 반복) is
+   repeated the chosen count there (∞ = until tapped again) and the list goes on from the next line; ← → move that repeat to the
+   line before / after; tapping the held line again lets the list go on at once. The word's own head line plays like a sentence
+   (the app no longer turns a head tap into 단어 반복). */
 window.makePlay = function(A){
   const C = (window.APPCFG && window.APPCFG.play) || {}, LG = A.lg;
   const {$, h, ico, T, S, IDX, byCode, AP, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard} = A, ST = {log: A.log};
@@ -187,11 +191,17 @@ window.makePlay = function(A){
       const all = [...document.querySelectorAll("#view .line[data-say], #view .wcard[data-say]")], i = all.indexOf(cur), nx = all[i + d];
       if (i < 0 || !nx) return; if (nx.classList.contains("wcard")) playCard(nx); else playSingle(nx); return; }
     P.hold = false; P.skip = d; if (P.paused) togglePause(); quiet(); }
+  /* v1.11: where a list play goes after a stop: P.jumpEl (a tapped line) or P.skip lines on; a held line (P.tap) follows the arrows */
+  function moveI(q, i){ const d = P.skip, at = x => x && (x.el || x); P.skip = 0;
+    if (P.jumpEl){ const j = q.findIndex(x => at(x) === P.jumpEl); P.jumpEl = null; if (j >= 0) return j - 1; }
+    const ni = Math.max(-1, i + d - 1); if (P.tap){ P.tap = at(q[ni + 1]) || null; markTap(); } return ni; }
+  function markTap(){ document.querySelectorAll("#view .tapheld").forEach(e => e.classList.remove("tapheld")); if (P.tap) P.tap.classList.add("tapheld"); }
   async function hold(tok){ while (P.paused && tok === P.tok) await gap(150); return tok === P.tok; }
   /* says one piece; if paused in the middle, says it again after resuming */
   async function say(tok, text, lao, male){
     for (;;){
       if (!(await hold(tok))) return false;
+      if (P.skip) return false;   // v1.11: a tap / ← → during a pause between lines moves at once
       await speakOne(text, lao, male);
       if (tok !== P.tok || P.skip) return false;
       if (!P.paused) return true;
@@ -205,13 +215,15 @@ window.makePlay = function(A){
     /* Korean as many times as the count box says, with Lao once right after the first Korean (RYU 2026-11-19, v2.14) */
     const withLo = !noLo && S.sayLo !== false && it.lo && (loVoice || hasClip("lo", it.lo));   // K turns the Lao voice off (v2.25)
     P.held = false;
-    for (let k = 0; k < repN(false) || P.hold; k++){   // v1.6: S.rep read again each time
-      const n = repN(false); if (P.hold) P.held = true;
-      showPlayer(label + " · " + (P.hold ? "∞ " + (k + 1) : (k + 1) + "/" + n) + " · " + it.ko);   // Enter: this item over and over (∞) until Enter again (RYU 2026-11-20, v2.23)
+    const rn = () => repN(P.tap === it.el);   // v1.11: a tapped line counts like a single play (∞ = until tapped again)
+    for (let k = 0; k < rn() || P.hold; k++){   // v1.6: S.rep read again each time
+      const n = rn(); if (P.hold) P.held = true;
+      showPlayer(label + " · " + (P.hold ? "∞ " + (k + 1) : cnt(k + 1, n)) + " · " + it.ko);   // Enter: this item over and over (∞) until Enter again (RYU 2026-11-20, v2.23)
       face(); if (!(await say(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 150 : 125);   // the same line again: short pause (v2.25; halved v1.2)
       if (k === 0 && withLo){ face(); if (!(await say(tok, it.lo, true))) return false; await gap(150); }
     }
     if (it.card) flipCard(it.card, false);
+    if (P.tap === it.el){ P.tap = null; markTap(); }   // v1.11: the tapped line's count is done, the list goes on
     await gap(125);
     return tok === P.tok;
   }
@@ -219,6 +231,10 @@ window.makePlay = function(A){
   const queue = () => { const lis = document.querySelector("#view .dlg.lis");   // 듣기연습: the bundle button plays the text itself (v2.45)
     return [...document.querySelectorAll(lis ? "#view .dlg.lis [data-say]" : "#view [data-say]")].filter(el => lis || !el.closest(".dlg")).map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1", male: el.dataset.m === "1"})); };
   async function playSingle(el){
+    /* v1.11: during a list play a tapped line of that list is held there (the list stays alive) */
+    if (P.mode && P.mode !== "single" && P.q && P.q.some(x => (x.el || x) === el)){
+      if (P.tap === el){ P.tap = null; P.skip = 1; } else { P.tap = el; P.jumpEl = el; P.skip = 1; }
+      markTap(); if (P.paused) togglePause(); quiet(); if (el.classList.contains("line")) ctrSoon(el); return; }
     if (P.mode === "single" && el.classList.contains("now")) return stopPlay();
     stopPlay();
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
@@ -243,11 +259,12 @@ window.makePlay = function(A){
     for (;;){
       const q = cards ? [...document.querySelectorAll("#view .wcard")].map(c => ({el: c, card: c, ko: c.dataset.say, lo: c.dataset.lo || ""})) : queue();
       if (!q.length && !chain) return stopPlay();
+      P.q = q;
       for (let i = 0; i < q.length; i++){
         const label = chain ? "🔁 " + (i + 1) + "/" + q.length : "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round;
         if (!(await sayItem(tok, q[i], label))){
           /* lock-screen next / previous: jump within the lesson (v1.80) */
-          if (tok === P.tok && P.skip){ const d = P.skip; P.skip = 0; i = Math.max(-1, i + d - 1); if (cards) document.querySelectorAll(".wcard.back").forEach(c => c.classList.remove("back")); continue; }
+          if (tok === P.tok && P.skip){ i = moveI(q, i); if (cards) document.querySelectorAll(".wcard.back").forEach(c => c.classList.remove("back")); continue; }
           return;
         }
       }
@@ -270,9 +287,9 @@ window.makePlay = function(A){
     const tok = ++P.tok; P.mode = "word"; markMode(); P.box = box; P.paused = false; P.round = 1;
     box.classList.add("playing");
     for (;;){
-      const q = [...box.querySelectorAll("[data-say]")].map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1"}));
+      const q = [...box.querySelectorAll("[data-say]")].map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1"})); P.q = q;
       for (let i = 0; i < q.length; i++) if (!(await sayItem(tok, q[i], "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round, P.round > 1))){
-        if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; }
+        if (tok === P.tok && P.skip){ i = moveI(q, i); continue; }
         box.classList.remove("playing"); return; }
       P.round++; await gap(200);
       if (tok !== P.tok){ box.classList.remove("playing"); return; }
@@ -285,11 +302,11 @@ window.makePlay = function(A){
     stopPlay();
     const tok = ++P.tok; P.mode = "dialog"; markMode(); P.paused = false; P.round = 1;
     for (;;){
-      const q = [...box.querySelectorAll("[data-say]")];
+      const q = [...box.querySelectorAll("[data-say]")]; P.q = q;
       if (!q.length) return stopPlay();
       for (let i = 0; i < q.length; i++){
         if (!(await sayItem(tok, {el: q[i], ko: q[i].dataset.say, lo: b_lis(q[i]), male: q[i].dataset.m === "1"}, "🔊 " + (i + 1) + "/" + q.length + " · ↻" + P.round))){
-          if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; } return; }
+          if (tok === P.tok && P.skip){ i = moveI(q, i); continue; } return; }
         await gap(175);
       }
       P.round++; await gap(450);
@@ -305,17 +322,17 @@ window.makePlay = function(A){
     const tok = ++P.tok; P.mode = "sents"; markMode(); P.box = box; P.paused = false; P.round = 1;
     box.classList.add("playing");
     for (;;){
-      const q = [...box.querySelectorAll("[data-say]")].map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1"}));
+      const q = [...box.querySelectorAll("[data-say]")].map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1"})); P.q = q;
       if (!q.length) return stopPlay();
       for (let i = 0; i < q.length; i++)
         if (!(await sayItem(tok, q[i], "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round))){
-          if (tok === P.tok && P.skip){ i = Math.max(-1, i + P.skip - 1); P.skip = 0; continue; } return; }
+          if (tok === P.tok && P.skip){ i = moveI(q, i); continue; } return; }
       P.round++; await gap(300);
       if (tok !== P.tok) return;
     }
   }
   function stopPlay(){
-    P.tok++; P.skip = 0; P.hold = false; P.mode = ""; markMode(); P.paused = false; if (P.box){ P.box.classList.remove("playing"); P.box = null; }
+    P.tok++; P.skip = 0; P.hold = false; P.tap = P.jumpEl = P.q = null; P.mode = ""; markTap(); markMode(); P.paused = false; if (P.box){ P.box.classList.remove("playing"); P.box = null; }
     quiet();
     mark(null); showPlayer(""); document.querySelectorAll(".wcard.back").forEach(c => c.classList.remove("back"));
     snapLater();   // the clean screen after a play (v2.99)
