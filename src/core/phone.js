@@ -1,11 +1,12 @@
-/* core phone v1.0 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
+/* core phone v1.1 (from kor-app; copy, do not edit here) — RYU 2026-12-08 (= SpeakWorld v1.107.0–v1.107.9): the phone lesson screen (≤600px) as a phone app.
    CSS: core design §82. iPad/PC: nothing changes (every new button is hidden above 600px, every move is undone there).
    - Dock: ⌂ · 🔍 · ⚙ · ▶ "lesson" · ▶▶ "all" · ⌄ (no back, no times/speed chips). ⚙ = window.LSETS.open() (the app's intro.js: its
      learning-setup card in a sheet). ▶ / ▶▶ press the lesson's own Play lesson (.wrepB) / Play all buttons, which the phone no longer shows.
    - Lesson head: the 💡 tips button moves into the top right of the lesson intro (the tips open under it); the title shows Korean + the other
      language on one line when they fit.
    - 찾기 · 번역 (apps with window.XLATE): the main top's search box moves to the top of the page card, shown while the 번역 page is open or a
-     search is typed; emptying the box goes back to 번역 (not while a Hangul syllable is still being put together).
+     search is typed; emptying the box goes back to 번역 (not while a Hangul syllable is still being put together). Apps without 번역 (PhasaKAO):
+     the dock gets a 🔍 that opens the same box at the top of the page card (title + line), focused; it goes away when left empty.
    - The lesson list (#bselList) dims the page around it while it is open.
    Labels: APPCFG.phone.labels {set, lesson, all, sq, sqp, sqdiv}; JeyCampus's label swapper (ui.tsv) translates the English ones. */
 (function(){
@@ -47,9 +48,10 @@
     host.innerHTML = '<h2 class="sqh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span></span></h2><p class="sqp"></p><div class="sqbox"></div><div class="sqdiv"><span></span></div>';
     host.querySelector(".sqh span").textContent = L.sq; host.querySelector(".sqp").textContent = L.sqp; host.querySelector(".sqdiv span").textContent = L.sqdiv;
     sheet.prepend(host); const box = host.querySelector(".sqbox");
-    let comp = false, ct = 0;
+    let comp = false, ct = 0, pg = false;
     const place = () => { if (PH.matches){ if (lab.parentNode !== box) box.appendChild(lab); } else if (lab.parentNode !== hd) hd.insertBefore(lab, nx && nx.parentNode === hd ? nx : null); };
-    const sync = () => { place(); R.classList.toggle("sqon", PH.matches && (R.classList.contains("xlon") || !!q.value.trim() || comp || document.activeElement === q)); };
+    const sync = () => { place(); if (pg && (!PH.matches || q.value.trim())) pg = false; if (R.classList.contains("sqpage") !== pg) R.classList.toggle("sqpage", pg);
+      const on = PH.matches && (pg || R.classList.contains("xlon") || !!q.value.trim() || comp || document.activeElement === q); if (R.classList.contains("sqon") !== on) R.classList.toggle("sqon", on); };
     new MutationObserver(sync).observe(R, {attributes: true, attributeFilter: ["class"]});
     { const v = document.getElementById("view"); if (v) new MutationObserver(sync).observe(v, {childList: true}); }
     q.addEventListener("compositionstart", () => { comp = true; }); q.addEventListener("compositionend", () => { comp = false; sync(); });
@@ -59,6 +61,12 @@
     document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#sqhost .xl-hbtn"); if (!b) return; const t = q.value.trim(); if (!t) return;
       setTimeout(() => { const i = document.querySelector("#view .xl .xl-in"); if (i){ i.value = t; i.dispatchEvent(new Event("input", {bubbles: true})); } }, 60); }, true);
     try { PH.addEventListener("change", sync); } catch (e) {}
+    if (!window.XLATE){
+      q.addEventListener("blur", () => setTimeout(() => { if (pg && !q.value.trim() && document.activeElement !== q){ pg = false; sync(); } }, 250));
+      (function ds(n){ const hm = document.querySelector("#dock .dkhome"); if (!hm){ if (n < 60) setTimeout(() => ds(n + 1), 200); return; } if (hm.parentNode.querySelector(".dksrch")) return;
+        const b = btn("dksrch dksq", L.sq, '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>',
+          () => { pg = true; sync(); const y = host.getBoundingClientRect().top + scrollY - 70; scrollTo({top: Math.max(0, y)}); try { q.focus({preventScroll: true}); } catch (e) { q.focus(); } });
+        hm.after(b); })(0); }
     sync(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else setTimeout(start, 0);
 })();
