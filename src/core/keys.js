@@ -1,9 +1,9 @@
-/* core keys v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
+/* core keys v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own: its
    player works differently). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    PC keyboard (same keys in all apps, RYU 2026-11-26/27):
    Space pause / resume (idle: 묶음 재생) · C 연속 재생 · G 묶음 재생 (again = stop) · Esc stop · ← → previous / next line
    , . (< >) previous / next lesson · K meaning voice on / off · 1-5 횟수 · - = 속도
-   S W Q 예문 · 단어 · 퀴즈 (E until v1.2, RYU 2026-11-30) · H list of keys (v1.4 RYU 2026-12-08: ? sits on the / key, so ? and / open 🔍 찾기 in core phone.js). Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
+   S W Q 예문 · 단어 · 퀴즈 (E until v1.2, RYU 2026-11-30) · O 학습 설정 sheet (v1.5 RYU 2026-12-08: window.LSETS from the app's intro.js; O again / Esc closes, other keys wait while it is open) · H list of keys (v1.4 RYU 2026-12-08: ? sits on the / key, so ? and / open 🔍 찾기 in core phone.js). Keys go by e.code too, so they work with the Korean or Lao keyboard on; ↑ ↓ still scroll.
    Needs in the page: #controls, #ctlrep, #m-learn, #m-cards, #m-quiz, #repSel, #rateSel.
    The app gives what only it knows, once:  KBD.init({busy, playing, stop, voice, lesson(d), play(chain), pause, hold, skip(d)}).
    Help-card words from window.APPCFG.keys (app-config.js): title, rows = [[key, words, Korean], …]. */
@@ -18,6 +18,14 @@
     document.body.appendChild(box);
   }
   function setSel(id, i){ var r = $(id); if (!r || i < 0 || i >= r.options.length || i === r.selectedIndex) return; r.selectedIndex = i; r.dispatchEvent(new Event("change", {bubbles: true})); }
+  /* v1.5: while the ⚙ sheet (#lsets) is open: O or Esc closes it; Tab, and Enter / Space on its own controls, still work; other keys wait */
+  document.addEventListener("keydown", function(e){
+    if (!$("lsets")) return;
+    var o = !e.ctrlKey && !e.metaKey && !e.altKey && (e.code === "KeyO" || /^[oOㅐ]$/.test(e.key || ""));
+    if (e.key === "Escape" || o){ e.preventDefault(); e.stopImmediatePropagation(); if (window.LSETS) LSETS.close(); return; }
+    if (e.key === "Tab" || ((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("#lsets"))) return;
+    e.stopImmediatePropagation();
+  }, true);
   document.addEventListener("keydown", function(e){
     if (!A) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -28,6 +36,7 @@
     var is = function(code){ return c === code || [].slice.call(arguments, 1).indexOf(k) >= 0; };
     if (is("KeyH", "h", "ㅗ")){ e.preventDefault(); help(); return; }
     if (A.busy()) return;
+    if (is("KeyO", "o", "ㅐ")){ if (window.LSETS){ e.preventDefault(); LSETS.open(); } return; }
     if (e.key === "Escape"){ if (A.playing()){ e.preventDefault(); A.stop(); } return; }
     if (is("KeyK", "k", "ㅏ")){ e.preventDefault(); A.voice(); return; }
     if (is("Comma", ",", "<") || is("Period", ".", ">")){ e.preventDefault(); A.lesson(is("Period", ".", ">") ? 1 : -1); return; }
