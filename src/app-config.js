@@ -36,11 +36,11 @@ window.APPCFG = {
       {k: "t", q: "Your Korean level", ko: "한국어 수준", o: [["0", "No TOPIK", "없음"], ["12", "TOPIK 1–2", ""], ["34", "TOPIK 3–4", ""], ["56", "TOPIK 5–6", ""]]}
     ] }
   },
-  keys: { title: "Keyboard shortcuts",          /* core keys: the ? help card */
+  keys: { title: "Keyboard shortcuts",          /* core keys: the H help card */
     rows: [["Space", "Pause · Resume (idle: play lesson)", "일시정지 · 재개"], ["C", "Play all lessons", "연속 재생"], ["G", "Play lesson", "묶음 재생"],
           ["Esc", "Stop", "정지"], ["← →", "Previous · next line", "이전 · 다음 문장"], ["< >  (, .)", "Previous · next lesson", "이전 · 다음 묶음"],
           ["K", "English voice on · off", "영어 음성 켜기 · 끄기"], ["1 ~ 5, 0", "Times (0 = ∞)", "반복 횟수 (0 = ∞)"], ["-  =", "Slower · faster", "배속"],
-          ["S W Q", "Sentences · Words · Quiz", "예문 · 단어 · 퀴즈"], ["?", "Show · hide this list", "단축키 목록"]] },
+          ["S W Q", "Sentences · Words · Quiz", "예문 · 단어 · 퀴즈"], ["/  ?", "Search · Translate", "찾기 · 번역"], ["H", "Show · hide this list", "단축키 목록"]] },
   menu: { follow: true },       /* core menu: the row scrolls to show the pressed button */
   prefs: { theme: "Theme 화면", themes: ["Auto", "☀ Light", "☾ Dark"], fz: "Text size 글자 크기" },   /* core prefs: labels (other languages come from ui.tsv) */
   ptr: { bg: "rgba(40,44,52,.88)", go: "rgba(26,115,232,.95)" },   /* core ptr: pull-to-refresh button colour, and once far enough */
