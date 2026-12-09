@@ -1,4 +1,4 @@
-/* core play v1.12 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.13 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -200,6 +200,10 @@ window.makePlay = function(A){
   function markTap(){ document.querySelectorAll("#view .tapheld").forEach(e => e.classList.remove("tapheld")); if (P.tap) P.tap.classList.add("tapheld"); }
   async function hold(tok){ while (P.paused && tok === P.tok) await gap(150); return tok === P.tok; }
   /* says one piece; if paused in the middle, says it again after resuming */
+  /* v1.13 RYU 2026-12-09 (voice commands: after a long sentence repeated many times "제이야" needed several calls): when the app sets
+     window.APP_XGAP(ms of the line just said), that many ms are added between repeats of the same line (JeyCampus: only while voice commands are on) */
+  const xg = () => { try { return window.APP_XGAP ? Math.max(0, +window.APP_XGAP(P.lastDur || 0) || 0) : 0; } catch (e) { return 0; } };
+  async function sayT(tok, text, lao, male){ const t0 = Date.now(), r = await say(tok, text, lao, male); P.lastDur = Date.now() - t0; return r; }
   async function say(tok, text, lao, male){
     for (;;){
       if (!(await hold(tok))) return false;
@@ -221,7 +225,7 @@ window.makePlay = function(A){
     for (let k = 0; k < rn() || P.hold; k++){   // v1.6: S.rep read again each time
       const n = rn(); if (P.hold) P.held = true;
       showPlayer(label + " · " + (P.hold ? "∞ " + (k + 1) : cnt(k + 1, n)) + " · " + it.ko);   // Enter: this item over and over (∞) until Enter again (RYU 2026-11-20, v2.23)
-      face(); if (!(await say(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 150 : 125);   // the same line again: short pause (v2.25; halved v1.2)
+      face(); if (!(await sayT(tok, it.ko, false, it.male))) return false; await gap(k === 0 && withLo ? 150 : 125 + xg());   // the same line again: short pause (v2.25; halved v1.2)
       if (k === 0 && withLo){ face(); if (!(await say(tok, it.lo, true))) return false; await gap(150); }
     }
     if (it.card) flipCard(it.card, false);
@@ -246,9 +250,9 @@ window.makePlay = function(A){
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
     for (let k = 1, n = repN(true); tok === P.tok && k <= (n = repN(true)); k++){   // v1.6: S.rep read again each time
       showPlayer("🔊 " + cnt(k, n) + " · " + ko);
-      if (!(await say(tok, ko, false, male))) return;
+      if (!(await sayT(tok, ko, false, male))) return;
       if (withLo && k === 1){ await gap(150); if (!(await say(tok, lo, true))) return; }
-      if (k < repN(true)) await gap(250);
+      if (k < repN(true)) await gap(250 + xg());
     }
     if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
