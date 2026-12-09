@@ -97,7 +97,7 @@ const st = document.createElement("style"); st.textContent =
  '#vcpill.wait{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}#vcpill.wait .vci{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}' +
  '#vchelp{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--vcb,70px) + 58px);z-index:32;width:min(360px,calc(100vw - 32px));max-height:calc(100vh - var(--vcb,70px) - 80px);overflow:auto;box-sizing:border-box;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(10,30,60,.22);padding:12px 16px 10px;font-size:14px}' +
  '#vchelp .h{display:flex;align-items:center;gap:7px;margin-bottom:6px;font-weight:700;font-size:15.5px}#vchelp .h svg{width:17px;height:17px;color:' + RED + '}' +
- '#vchelp .r{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--line);color:var(--muted)}#vchelp .r b{min-width:84px;flex:none;color:var(--accent)}#vchelp p{margin:7px 0 0;font-size:12.5px;color:var(--muted)}' +
+ '#vchelp .r{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--line);color:var(--muted)}#vchelp .r b{min-width:84px;flex:none;color:var(--accent)}#vchelp p{margin:7px 0 0;font-size:12.5px;color:var(--muted)}#vchelp p.hd{font-style:italic}' +
  '#vcdim{position:fixed;inset:0;z-index:29;background:rgba(10,20,40,.32);opacity:0;pointer-events:none;transition:opacity .25s}html.vcwait #vcdim{opacity:1}html[data-theme=dark] #vcdim{background:rgba(0,0,0,.5)}@media (prefers-color-scheme:dark){html:not([data-theme=light]) #vcdim{background:rgba(0,0,0,.5)}}' +
  '#vcmas{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--vcb,70px) + 52px);z-index:33;width:76px;pointer-events:none;animation:vcin .25s ease-out both}@keyframes vcin{from{opacity:0;translate:0 24px}}' +
  '#vcmas.out{animation:vcout .3s ease-in both}@keyframes vcout{to{opacity:0;translate:0 24px}}' +
@@ -123,7 +123,7 @@ setInterval(() => { if (!H.classList.contains("vcon")) return; const d = documen
 /* the last way of listening (one line / 묶음 / 연속), for 시작 */
 const mdOf = () => P.mode === "single" ? "one" : P.mode === "chain" ? "chain" : "bundle";
 let lastMd = "one"; setInterval(() => { if (P.mode) lastMd = mdOf(); }, 400);
-let on = false, rec = null, live = false, ends = [], waitT = 0, wasPlay = false, mas = null, okT = 0, sess = 0;
+let noPhr = false, recT = 0, resT = 0, on = false, rec = null, live = false, ends = [], waitT = 0, wasPlay = false, mas = null, okT = 0, sess = 0;
 const dim = document.createElement("div"); dim.id = "vcdim"; document.body.appendChild(dim);
 const pill = document.createElement("div"); pill.id = "vcpill"; pill.setAttribute("role", "status"); document.body.appendChild(pill);
 const IDLE = '<b lang="ko">“제이야”</b><small lang="ko">→ 다음 · 이전 · 다시 · 멈춰</small>';
@@ -133,14 +133,27 @@ const flash = t => { clearTimeout(okT); pset("ok", "✓", '<b lang="ko">“' + t
 pill.addEventListener("click", e => { if (e.target.closest(".vcoff")){ setOn(false); return; } const hp = document.getElementById("vchelp"); if (hp){ hp.remove(); return; }
  const W = ["제이야", "다음", "이전", "다시", "멈춰", "시작", "계속", "다음 묶음", "이전 묶음"];
  const d = document.createElement("div"); d.id = "vchelp"; d.innerHTML = '<div class="h">' + MIC + esc(X.helpT) + ' <span class="vctag">' + esc(X.trial) + '</span></div>' +
-  W.map((w, i) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(X.h[i]) + '</span></div>').join("") + '<p>' + esc(X.helpP) + '</p>';
+  W.map((w, i) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(X.h[i]) + '</span></div>').join("") + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
  d.addEventListener("click", () => d.remove()); document.body.appendChild(d); });
 /* commands (Korean; a few English-sounding words as the Korean recogniser writes them) */
 const CMD = [["nb", /^(다음묶음|다음과|다음단원|다음레슨|다음수업)$/], ["pb", /^(이전묶음|앞묶음|전묶음|이전과|이전단원|이전레슨)$/], ["next", /^(다음|다음거|다음문장|넘겨|넘어가|넥스트|next)$/], ["prev", /^(이전|이전거|이전문장|앞에|앞으로|뒤로|전|백|back)$/],
  ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/]];
 const LAB = {nb: "다음 묶음", pb: "이전 묶음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작"};
 /* RYU: "제이야". The recogniser may write it 제이야 / 제이 야 / J야 / 재이야 / 제이아 */
-const WAKE = /(제이|재이|쟤이|J|j|jay|Jay)\s?(야|아|이야)|제이(?=\s*(다음|이전|다시|멈춰|그만|정지|계속|시작|재생))/;
+/* v1.132.2 RYU 2026-12-09 (= SpeakWorld v1.117.5, "특히 제이는 반응을 안 해"): the name is found more loosely. The recogniser often writes a short
+   name a little wrong (재이야, 제이 아, 제야, J야 …), so the words are also compared sound by sound (자모): two syllables in a row within one sound
+   of 제·이, followed by a calling ending (아/야), a command or nothing; every alternative is checked; Chrome 140+ is told to expect the name
+   (SpeechRecognitionPhrase, dropped on "phrases-not-supported"); a fresh listening session every ~25 s at a quiet moment (long Chrome sessions
+   drift while they write down the lesson's own sound); the command list shows what was heard lately. */
+const WAKE = /(제이|재이|쟤이|J|j|jay|Jay)\s?(야|아|이야)|제야|재야|\bjay\b|제이(?=\s*(다음|이전|다시|멈춰|그만|정지|계속|시작|재생))/i, WJ = [[12, 5, 0], [11, 20, 0]], VOC = /^[아야]/;
+const jm = c => { const k = c.charCodeAt(0) - 0xAC00; return k < 0 || k > 11171 ? null : [Math.floor(k / 588), Math.floor(k % 588 / 28), k % 28]; };
+function wk(t){ const w = t.match(WAKE); if (w) return t.indexOf(w[0]) + w[0].length;
+ const H = []; for (let i = 0; i < t.length; i++){ const j = jm(t[i]); if (j) H.push([j, i]); }
+ for (let i = 0; i + 1 < H.length; i++){ if (H[i + 1][1] - H[i][1] > 2) continue; let d = 0; for (let q = 0; q < 2; q++) for (let r = 0; r < 3; r++) if (H[i + q][0][r] !== WJ[q][r]) d++;
+  if (d > 1) continue; const nx = H[i + 2] && H[i + 2][1] === H[i + 1][1] + 1 ? t[H[i + 2][1]] : "", voc = VOC.test(nx), e = H[i + 1][1] + 1 + (voc ? 1 : 0), tail = t.slice(e).trim();
+  const ws = tail.split(/\s+/), cmd = !tail || !!find(ws.slice(0, 2).join(""), false) || !!find(ws[0], false); if (voc || cmd) return e; }
+ return -1; }
+const HEARD = [];
 const norm = s => s.toLowerCase().replace(/[\s.,!?~·'"]/g, "").replace(/(요|해줘|해주세요|해요|주세요)$/, "");
 const find = (s, loose) => { const n = norm(s); for (const [k, re] of CMD) if (re.test(n)) return k;
  if (loose) for (const [k, re] of CMD){ const w = re.source.slice(2, -2).split("|"); if (w.some(x => x.length > 1 && n.includes(x))) return k; } return null; };
@@ -187,22 +200,26 @@ function wake(cmd){ clearTimeout(waitT); waitT = 0;
  pill.className = "wait" + (live ? " live" : ""); pill.innerHTML = '<span class="vci">' + MIC + '</span><span class="vct"><b>' + esc(X.wait) + '</b><small lang="ko">다음 · 이전 · 다시 · 멈춰 · 시작</small></span><button type="button" class="vcoff">' + esc(X.off) + '</button>';
  waitT = setTimeout(() => { waitT = 0; masOff(); idle(); if (wasPlay && P.mode && P.paused) PL.togglePause(); }, 8000); }
 function heard(t){ if (!t) return;
- const w = t.match(WAKE); if (w){ wake(find(t.slice(t.indexOf(w[0]) + w[0].length), true)); return; }
+ const we = wk(t); if (we >= 0){ wake(find(t.slice(we), true)); return; }
  if (waitT){ const k = find(t, true); if (!k) return; clearTimeout(waitT); waitT = 0; if (wasPlay && P.mode && P.paused && resumes(k)) PL.togglePause(); run(k); setTimeout(masOff, 700); return; }
  const k = find(t, false); if (k) run(k); }
 /* the recogniser: acts on the words while they are still being said (iPhone gives the final result 1–2 s late);
    a command counts only after "제이야" (the lesson's own Korean voice can not set one off) */
 function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
- try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 2; } catch (e) { rec = null; return; }
- rec.onstart = () => { live = true; pill.classList.add("live"); };
- const hs = {}; rec.onresult = e => { if (my !== sess) return; for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], t = r[0].transcript.trim(), hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
-   const w = t.match(WAKE);
-   if (w){ const rest = t.slice(t.indexOf(w[0]) + w[0].length), k = find(rest, true); if (!hh.w){ hh.w = 1; if (k){ hh.end = 1; wake(k); } else wake(null); } else if (k && waitT){ hh.end = 1; heard(rest); } if (r.isFinal) hh.end = 1; continue; }
+ try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 5; } catch (e) { rec = null; return; }
+ if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "다음 묶음", "이전 묶음"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
+ rec.onstart = () => { live = true; recT = resT = Date.now(); pill.classList.add("live"); };
+ const hs = {}; rec.onresult = e => { if (my !== sess) return; resT = Date.now(); for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
+   let t = r[0].transcript.trim(); for (let a = 1; a < r.length; a++){ const x = (r[a].transcript || "").trim(); if (wk(t) < 0 && wk(x) >= 0) t = x; }
+   if (r.isFinal && t){ HEARD.unshift(t); HEARD.length = Math.min(HEARD.length, 5); }
+   const we = wk(t);
+   if (we >= 0){ const rest = t.slice(we), k = find(rest, true); if (!hh.w){ hh.w = 1; if (k){ hh.end = 1; wake(k); } else wake(null); } else if (k && waitT){ hh.end = 1; heard(rest); } if (r.isFinal) hh.end = 1; continue; }
    if (waitT){ const k = find(t, true); if (k){ hh.end = 1; heard(t); } else if (r.isFinal) hh.end = 1; continue; }
    if (r.isFinal) hh.end = 1; } };
- rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed"){ setOn(false); put(OK, null); alert0(X.nomic); } };
+ rec.onerror = e => { if (e.error === "phrases-not-supported"){ noPhr = true; return; } if (e.error === "not-allowed" || e.error === "service-not-allowed"){ setOn(false); put(OK, null); alert0(X.nomic); } };
  rec.onend = () => { live = false; pill.classList.remove("live"); rec = null; if (!on) return; const n = Date.now(); ends = ends.filter(x => n - x < 10000); ends.push(n); setTimeout(start, ends.length > 6 ? 3000 : 80); };
  try { rec.start(); } catch (e) { rec = null; } }
+setInterval(() => { if (!rec || !live || waitT || mas) return; const n = Date.now(); if (n - recT > 25000 && n - resT > 1200){ try { rec.stop(); } catch (e) {} } }, 1000);
 function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
 document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
 function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
