@@ -19,61 +19,61 @@ const PL = window.JC_PL; if (!PL) return;
 const P = PL.P, LG = (window.JC && window.JC.LG) || "en";
 const VT = {
  en: {nm:"Voice commands", trial:"Trial", nosup:"Not available in this browser (use Chrome · Edge · Samsung Internet)", off:"Off", wait:"Speak now", helpT:"Say it like this",
-  h:["Call first. Jey stops, answers and waits","Next sentence","Previous sentence","This sentence once more","Stop (그만 · 정지)","Play from what is on the screen now","Go on from where it stopped","Next lesson","Previous lesson"],
+  h:["Call first. Jey stops, answers and waits","Next sentence","Previous sentence","This sentence once more","Stop (그만 · 정지)","Play from what is on the screen now","Go on from where it stopped","From the first sentence of this lesson","Next lesson","Previous lesson"],
   helpP:"You can say it in one go, like “제!이!야! 다음”. 🎧 Earphones help it hear you.",
   askT:"Turn on voice commands?", askL:"While a lesson plays, call “제!이!야!” and Jey stops and answers. Then say “다음”, “이전”, “다시” or “멈춰” to move on without your hands. The commands are Korean words, so it is speaking practice too.",
   li:["The mic listens <b>only while this app is open</b>. Turning it off stops it at once.","To turn speech into text it is sent to <b>the browser maker (Chrome = Google)</b>. The app saves no recordings.","It may take the app’s own voice for a command. <b>Earphones</b> make it accurate.","On iPhone / iPad (Safari) it may not work well yet."],
   nx:"Next, the browser asks to allow the microphone.", later:"Later", on:"Turn on", ok:"OK", nomic:"The microphone can’t be used here, so voice commands are off."},
  zh: {nm:"语音指令", trial:"试用版", nosup:"此浏览器不支持（请用 Chrome · Edge · 三星浏览器）", off:"关闭", wait:"请说", helpT:"这样说",
-  h:["先叫它。Jey 会停下、回答并等待","下一句","上一句","这一句再来一次","停止（그만 · 정지）","从现在屏幕上看到的地方播放","从停下的地方继续","下一课","上一课"],
+  h:["先叫它。Jey 会停下、回答并等待","下一句","上一句","这一句再来一次","停止（그만 · 정지）","从现在屏幕上看到的地方播放","从停下的地方继续","从本课第一句开始","下一课","上一课"],
   helpP:"也可以一口气说，例如“제!이!야! 다음”。🎧 戴耳机更容易听清。",
   askT:"要打开语音指令吗？", askL:"课程播放时叫一声“제!이!야!”，Jey 会停下并回答。接着说“다음”“이전”“다시”或“멈춰”，不用手也能操作。指令都是韩语，也是口语练习。",
   li:["麦克风<b>只在本应用打开时</b>收听。关闭后立即停止。","为了把语音变成文字，声音会发送给<b>浏览器公司（Chrome 为 Google）</b>。本应用不保存录音。","应用自己的声音可能被误听为指令。使用<b>耳机</b>更准确。","在 iPhone / iPad（Safari）上可能还不太好用。"],
   nx:"接下来浏览器会询问是否允许使用麦克风。", later:"以后再说", on:"打开", ok:"确定", nomic:"这里无法使用麦克风，语音指令已关闭。"},
  vi: {nm:"Lệnh bằng giọng nói", trial:"Bản thử", nosup:"Trình duyệt này không hỗ trợ (hãy dùng Chrome · Edge · Samsung Internet)", off:"Tắt", wait:"Hãy nói", helpT:"Hãy nói như sau",
-  h:["Gọi trước. Jey dừng lại, trả lời và chờ","Câu tiếp theo","Câu trước","Câu này thêm một lần","Dừng (그만 · 정지)","Phát từ phần đang thấy trên màn hình","Tiếp tục từ chỗ đã dừng","Bài tiếp theo","Bài trước"],
+  h:["Gọi trước. Jey dừng lại, trả lời và chờ","Câu tiếp theo","Câu trước","Câu này thêm một lần","Dừng (그만 · 정지)","Phát từ phần đang thấy trên màn hình","Tiếp tục từ chỗ đã dừng","Từ câu đầu tiên của bài này","Bài tiếp theo","Bài trước"],
   helpP:"Có thể nói liền một lần, ví dụ “제!이!야! 다음”. 🎧 Dùng tai nghe sẽ nghe rõ hơn.",
   askT:"Bật lệnh bằng giọng nói?", askL:"Khi bài học đang phát, hãy gọi “제!이!야!”, Jey sẽ dừng và trả lời. Sau đó nói “다음”, “이전”, “다시” hoặc “멈춰” để điều khiển mà không cần tay. Lệnh là từ tiếng Hàn nên cũng là luyện nói.",
   li:["Micrô <b>chỉ nghe khi ứng dụng đang mở</b>. Tắt là dừng ngay.","Để chuyển lời nói thành chữ, âm thanh được gửi đến <b>hãng trình duyệt (Chrome là Google)</b>. Ứng dụng không lưu bản ghi.","Có thể nhầm giọng của chính ứng dụng là lệnh. Dùng <b>tai nghe</b> sẽ chính xác hơn.","Trên iPhone / iPad (Safari) có thể chưa hoạt động tốt."],
   nx:"Tiếp theo, trình duyệt sẽ hỏi cho phép dùng micrô.", later:"Để sau", on:"Bật", ok:"OK", nomic:"Không dùng được micrô ở đây nên lệnh giọng nói đã tắt."},
  uz: {nm:"Ovozli buyruqlar", trial:"Sinov", nosup:"Bu brauzerda ishlamaydi (Chrome · Edge · Samsung Internet dan foydalaning)", off:"Oʻchirish", wait:"Gapiring", helpT:"Shunday deng",
-  h:["Avval chaqiring. Jey toʻxtaydi, javob beradi va kutadi","Keyingi gap","Oldingi gap","Shu gapni yana bir marta","Toʻxtatish (그만 · 정지)","Hozir ekranda koʻringan joydan ijro","Toʻxtagan joydan davom ettirish","Keyingi dars","Oldingi dars"],
+  h:["Avval chaqiring. Jey toʻxtaydi, javob beradi va kutadi","Keyingi gap","Oldingi gap","Shu gapni yana bir marta","Toʻxtatish (그만 · 정지)","Hozir ekranda koʻringan joydan ijro","Toʻxtagan joydan davom ettirish","Shu darsning birinchi gapidan","Keyingi dars","Oldingi dars"],
   helpP:"Bir nafasda ham aytish mumkin: “제!이!야! 다음”. 🎧 Quloqchin bilan yaxshiroq eshitadi.",
   askT:"Ovozli buyruqlar yoqilsinmi?", askL:"Dars ijro etilayotganda “제!이!야!” deb chaqiring — Jey toʻxtab javob beradi. Keyin “다음”, “이전”, “다시” yoki “멈춰” desangiz, qoʻl tegizmasdan boshqarasiz. Buyruqlar koreyscha soʻzlar, demak bu gapirish mashqi ham.",
   li:["Mikrofon <b>faqat ilova ochiq paytda</b> eshitadi. Oʻchirsangiz darhol toʻxtaydi.","Nutqni matnga aylantirish uchun ovoz <b>brauzer kompaniyasiga (Chrome — Google)</b> yuboriladi. Ilova yozuvni saqlamaydi.","Ilovaning oʻz ovozini buyruq deb oʻylashi mumkin. <b>Quloqchin</b> bilan aniqroq.","iPhone / iPad (Safari) da hali yaxshi ishlamasligi mumkin."],
   nx:"Keyin brauzer mikrofonga ruxsat soʻraydi.", later:"Keyinroq", on:"Yoqish", ok:"OK", nomic:"Bu yerda mikrofondan foydalanib boʻlmaydi, ovozli buyruqlar oʻchirildi."},
  bn: {nm:"ভয়েস কমান্ড", trial:"পরীক্ষামূলক", nosup:"এই ব্রাউজারে চলে না (Chrome · Edge · Samsung Internet ব্যবহার করুন)", off:"বন্ধ", wait:"এখন বলুন", helpT:"এভাবে বলুন",
-  h:["আগে ডাকুন। Jey থেমে উত্তর দিয়ে অপেক্ষা করবে","পরের বাক্য","আগের বাক্য","এই বাক্য আরেকবার","থামান (그만 · 정지)","এখন স্ক্রিনে যা দেখা যাচ্ছে সেখান থেকে বাজান","যেখানে থেমেছিল সেখান থেকে চালান","পরের পাঠ","আগের পাঠ"],
+  h:["আগে ডাকুন। Jey থেমে উত্তর দিয়ে অপেক্ষা করবে","পরের বাক্য","আগের বাক্য","এই বাক্য আরেকবার","থামান (그만 · 정지)","এখন স্ক্রিনে যা দেখা যাচ্ছে সেখান থেকে বাজান","যেখানে থেমেছিল সেখান থেকে চালান","এই পাঠের প্রথম বাক্য থেকে","পরের পাঠ","আগের পাঠ"],
   helpP:"একবারে বলতেও পারেন, যেমন “제!이!야! 다음”। 🎧 ইয়ারফোন থাকলে ভালো শোনে।",
   askT:"ভয়েস কমান্ড চালু করবেন?", askL:"পাঠ বাজার সময় “제!이!야!” বলে ডাকুন, Jey থেমে উত্তর দেবে। তারপর “다음”, “이전”, “다시” বা “멈춰” বললে হাত ছাড়াই চালাতে পারবেন। কমান্ডগুলো কোরিয়ান শব্দ, তাই এটা কথা বলার অনুশীলনও।",
   li:["মাইক <b>শুধু অ্যাপ খোলা থাকলে</b> শোনে। বন্ধ করলে সঙ্গে সঙ্গে থামে।","কথাকে লেখায় বদলাতে শব্দ <b>ব্রাউজার কোম্পানির (Chrome হলে Google)</b> কাছে পাঠানো হয়। অ্যাপ কোনো রেকর্ডিং রাখে না।","অ্যাপের নিজের শব্দকে কমান্ড ভাবতে পারে। <b>ইয়ারফোন</b> দিলে ঠিকঠাক হয়।","iPhone / iPad (Safari)-এ এখনো ভালো না চলতে পারে।"],
   nx:"এরপর ব্রাউজার মাইক ব্যবহারের অনুমতি চাইবে।", later:"পরে", on:"চালু করুন", ok:"ঠিক আছে", nomic:"এখানে মাইক ব্যবহার করা যাচ্ছে না, তাই ভয়েস কমান্ড বন্ধ।"},
  mn: {nm:"Дуут тушаал", trial:"Туршилт", nosup:"Энэ хөтөч дэмжихгүй (Chrome · Edge · Samsung Internet ашиглана уу)", off:"Унтраах", wait:"Хэлээрэй", helpT:"Ингэж хэлээрэй",
-  h:["Эхлээд дууд. Jey зогсоод хариулж хүлээнэ","Дараагийн өгүүлбэр","Өмнөх өгүүлбэр","Энэ өгүүлбэрийг дахин нэг удаа","Зогсоох (그만 · 정지)","Одоо дэлгэц дээр харагдаж буй хэсгээс тоглуулах","Зогссон газраас үргэлжлүүлэх","Дараагийн хичээл","Өмнөх хичээл"],
+  h:["Эхлээд дууд. Jey зогсоод хариулж хүлээнэ","Дараагийн өгүүлбэр","Өмнөх өгүүлбэр","Энэ өгүүлбэрийг дахин нэг удаа","Зогсоох (그만 · 정지)","Одоо дэлгэц дээр харагдаж буй хэсгээс тоглуулах","Зогссон газраас үргэлжлүүлэх","Энэ хичээлийн эхний өгүүлбэрээс","Дараагийн хичээл","Өмнөх хичээл"],
   helpP:"“제!이!야! 다음” гэх мэтээр нэг дор хэлж болно. 🎧 Чихэвчтэй бол илүү сайн сонсоно.",
   askT:"Дуут тушаалыг асаах уу?", askL:"Хичээл тоглож байхад “제!이!야!” гэж дуудвал Jey зогсоод хариулна. Дараа нь “다음”, “이전”, “다시”, “멈춰” гэвэл гар хүрэхгүйгээр удирдана. Тушаалууд солонгос үг тул ярианы дасгал ч болно.",
   li:["Микрофон <b>зөвхөн апп нээлттэй үед</b> сонсоно. Унтраавал шууд зогсоно.","Яриаг бичвэр болгохын тулд дуу <b>хөтчийн компанид (Chrome бол Google)</b> илгээгдэнэ. Апп бичлэг хадгалахгүй.","Аппын өөрийн дууг тушаал гэж андуурч болно. <b>Чихэвч</b> хэрэглэвэл илүү зөв.","iPhone / iPad (Safari) дээр одоогоор сайн ажиллахгүй байж магадгүй."],
   nx:"Дараа нь хөтөч микрофон зөвшөөрөхийг асууна.", later:"Дараа", on:"Асаах", ok:"OK", nomic:"Энд микрофон ашиглах боломжгүй тул дуут тушаал унтарлаа."},
  ne: {nm:"आवाज आदेश", trial:"परीक्षण", nosup:"यो ब्राउजरमा चल्दैन (Chrome · Edge · Samsung Internet प्रयोग गर्नुहोस्)", off:"बन्द", wait:"अब बोल्नुहोस्", helpT:"यसरी भन्नुहोस्",
-  h:["पहिले बोलाउनुहोस्। Jey रोकिन्छ, जवाफ दिन्छ र पर्खन्छ","अर्को वाक्य","अघिल्लो वाक्य","यही वाक्य फेरि एक पटक","रोक्नुहोस् (그만 · 정지)","अहिले स्क्रिनमा देखिएको ठाउँबाट बजाउनुहोस्","रोकिएको ठाउँबाट जारी राख्नुहोस्","अर्को पाठ","अघिल्लो पाठ"],
+  h:["पहिले बोलाउनुहोस्। Jey रोकिन्छ, जवाफ दिन्छ र पर्खन्छ","अर्को वाक्य","अघिल्लो वाक्य","यही वाक्य फेरि एक पटक","रोक्नुहोस् (그만 · 정지)","अहिले स्क्रिनमा देखिएको ठाउँबाट बजाउनुहोस्","रोकिएको ठाउँबाट जारी राख्नुहोस्","यो पाठको पहिलो वाक्यबाट","अर्को पाठ","अघिल्लो पाठ"],
   helpP:"“제!이!야! 다음” जस्तै एकैचोटि पनि भन्न सकिन्छ। 🎧 इयरफोनले राम्रो सुन्छ।",
   askT:"आवाज आदेश खोल्ने?", askL:"पाठ बजिरहेको बेला “제!이!야!” भनेर बोलाउनुहोस्, Jey रोकिएर जवाफ दिन्छ। त्यसपछि “다음”, “이전”, “다시” वा “멈춰” भन्दा हात नचलाई अघि बढ्न सकिन्छ। आदेशहरू कोरियाली शब्द हुन्, त्यसैले बोल्ने अभ्यास पनि हुन्छ।",
   li:["माइकले <b>यो एप खुला हुँदा मात्र</b> सुन्छ। बन्द गर्नासाथ रोकिन्छ।","बोलीलाई अक्षरमा बदल्न आवाज <b>ब्राउजर कम्पनी (Chrome भए Google)</b> मा पठाइन्छ। एपले रेकर्डिङ राख्दैन।","एपकै आवाजलाई आदेश ठान्न सक्छ। <b>इयरफोन</b> लगाउँदा सही हुन्छ।","iPhone / iPad (Safari) मा अझै राम्रोसँग नचल्न सक्छ।"],
   nx:"त्यसपछि ब्राउजरले माइक अनुमति माग्छ।", later:"पछि", on:"खोल्नुहोस्", ok:"ठिक छ", nomic:"यहाँ माइक प्रयोग गर्न मिलेन, त्यसैले आवाज आदेश बन्द भयो।"},
  hi: {nm:"आवाज़ कमांड", trial:"ट्रायल", nosup:"इस ब्राउज़र में नहीं चलता (Chrome · Edge · Samsung Internet इस्तेमाल करें)", off:"बंद", wait:"अब बोलिए", helpT:"ऐसे बोलिए",
-  h:["पहले बुलाइए। Jey रुककर जवाब देगा और इंतज़ार करेगा","अगला वाक्य","पिछला वाक्य","यही वाक्य एक बार और","रोकें (그만 · 정지)","अभी स्क्रीन पर दिख रही जगह से चलाएँ","जहाँ रुका था वहीं से चलाएँ","अगला पाठ","पिछला पाठ"],
+  h:["पहले बुलाइए। Jey रुककर जवाब देगा और इंतज़ार करेगा","अगला वाक्य","पिछला वाक्य","यही वाक्य एक बार और","रोकें (그만 · 정지)","अभी स्क्रीन पर दिख रही जगह से चलाएँ","जहाँ रुका था वहीं से चलाएँ","इस पाठ के पहले वाक्य से","अगला पाठ","पिछला पाठ"],
   helpP:"“제!이!야! 다음” की तरह एक साथ भी बोल सकते हैं। 🎧 ईयरफ़ोन से बेहतर सुनता है।",
   askT:"आवाज़ कमांड चालू करें?", askL:"पाठ चलते समय “제!이!야!” कहकर बुलाइए, Jey रुककर जवाब देगा। फिर “다음”, “이전”, “다시” या “멈춰” कहें तो हाथ लगाए बिना आगे बढ़ सकते हैं। कमांड कोरियाई शब्द हैं, इसलिए यह बोलने का अभ्यास भी है।",
   li:["माइक <b>सिर्फ़ ऐप खुला रहने तक</b> सुनता है। बंद करते ही रुक जाता है।","बोली को लिखावट में बदलने के लिए आवाज़ <b>ब्राउज़र कंपनी (Chrome में Google)</b> को भेजी जाती है। ऐप कोई रिकॉर्डिंग नहीं रखता।","ऐप की अपनी आवाज़ को कमांड समझ सकता है। <b>ईयरफ़ोन</b> से सही चलता है।","iPhone / iPad (Safari) पर अभी ठीक से न चले ऐसा हो सकता है।"],
   nx:"इसके बाद ब्राउज़र माइक की अनुमति माँगेगा।", later:"बाद में", on:"चालू करें", ok:"ठीक है", nomic:"यहाँ माइक इस्तेमाल नहीं हो सकता, इसलिए आवाज़ कमांड बंद है।"},
  my: {nm:"အသံဖြင့် ညွှန်ကြားချက်", trial:"စမ်းသပ်", nosup:"ဤဘရောက်ဇာတွင် မရပါ (Chrome · Edge · Samsung Internet သုံးပါ)", off:"ပိတ်", wait:"ပြောပါ", helpT:"ဤသို့ ပြောပါ",
-  h:["အရင်ခေါ်ပါ။ Jey ရပ်ပြီး ဖြေကာ စောင့်မည်","နောက်စာကြောင်း","ရှေ့စာကြောင်း","ဒီစာကြောင်း နောက်တစ်ခါ","ရပ်ရန် (그만 · 정지)","ယခု မျက်နှာပြင်ပေါ်ရှိ နေရာမှ ဖွင့်ရန်","ရပ်ခဲ့သည့်နေရာမှ ဆက်ရန်","နောက်သင်ခန်းစာ","ရှေ့သင်ခန်းစာ"],
+  h:["အရင်ခေါ်ပါ။ Jey ရပ်ပြီး ဖြေကာ စောင့်မည်","နောက်စာကြောင်း","ရှေ့စာကြောင်း","ဒီစာကြောင်း နောက်တစ်ခါ","ရပ်ရန် (그만 · 정지)","ယခု မျက်နှာပြင်ပေါ်ရှိ နေရာမှ ဖွင့်ရန်","ရပ်ခဲ့သည့်နေရာမှ ဆက်ရန်","ဤသင်ခန်းစာ၏ ပထမဆုံးစာကြောင်းမှ","နောက်သင်ခန်းစာ","ရှေ့သင်ခန်းစာ"],
   helpP:"“제!이!야! 다음” ကဲ့သို့ တစ်ခါတည်း ပြောလည်း ရသည်။ 🎧 နားကြပ်သုံးလျှင် ပိုကြားသည်။",
   askT:"အသံဖြင့် ညွှန်ကြားချက် ဖွင့်မလား?", askL:"သင်ခန်းစာ ဖွင့်နေစဉ် “제!이!야!” ဟု ခေါ်လျှင် Jey ရပ်ပြီး ဖြေမည်။ ထို့နောက် “다음”, “이전”, “다시” သို့မဟုတ် “멈춰” ဟုပြောလျှင် လက်မသုံးဘဲ ထိန်းနိုင်သည်။ ညွှန်ကြားချက်များမှာ ကိုရီးယားစကားလုံးဖြစ်၍ စကားပြောလေ့ကျင့်မှုလည်း ဖြစ်သည်။",
   li:["မိုက်သည် <b>ဤအက်ပ် ဖွင့်ထားစဉ်သာ</b> နားထောင်သည်။ ပိတ်လျှင် ချက်ချင်းရပ်သည်။","စကားကို စာအဖြစ်ပြောင်းရန် အသံကို <b>ဘရောက်ဇာ ကုမ္ပဏီ (Chrome ဆိုလျှင် Google)</b> သို့ ပို့သည်။ အက်ပ်က အသံသွင်းချက် မသိမ်းပါ။","အက်ပ်၏ ကိုယ်ပိုင်အသံကို ညွှန်ကြားချက်ဟု ထင်နိုင်သည်။ <b>နားကြပ်</b>သုံးလျှင် ပိုမှန်သည်။","iPhone / iPad (Safari) တွင် မကောင်းသေးနိုင်ပါ။"],
   nx:"ထို့နောက် ဘရောက်ဇာက မိုက်ခွင့်ပြုရန် မေးမည်။", later:"နောက်မှ", on:"ဖွင့်မည်", ok:"OK", nomic:"ဤနေရာတွင် မိုက်မသုံးနိုင်၍ အသံညွှန်ကြားချက် ပိတ်ထားသည်။"},
  lo: {nm:"ຄຳສັ່ງດ້ວຍສຽງ", trial:"ທົດລອງ", nosup:"ບຣາວເຊີນີ້ໃຊ້ບໍ່ໄດ້ (ໃຊ້ Chrome · Edge · Samsung Internet)", off:"ປິດ", wait:"ເວົ້າໄດ້ເລີຍ", helpT:"ເວົ້າແບບນີ້",
-  h:["ເອີ້ນກ່ອນ. Jey ຈະຢຸດ, ຕອບ ແລ້ວລໍຖ້າ","ປະໂຫຍກຕໍ່ໄປ","ປະໂຫຍກກ່ອນ","ປະໂຫຍກນີ້ອີກເທື່ອໜຶ່ງ","ຢຸດ (그만 · 정지)","ຫຼິ້ນຈາກບ່ອນທີ່ເຫັນໃນໜ້າຈໍຕອນນີ້","ຫຼິ້ນຕໍ່ຈາກບ່ອນທີ່ຢຸດ","ບົດຕໍ່ໄປ","ບົດກ່ອນ"],
+  h:["ເອີ້ນກ່ອນ. Jey ຈະຢຸດ, ຕອບ ແລ້ວລໍຖ້າ","ປະໂຫຍກຕໍ່ໄປ","ປະໂຫຍກກ່ອນ","ປະໂຫຍກນີ້ອີກເທື່ອໜຶ່ງ","ຢຸດ (그만 · 정지)","ຫຼິ້ນຈາກບ່ອນທີ່ເຫັນໃນໜ້າຈໍຕອນນີ້","ຫຼິ້ນຕໍ່ຈາກບ່ອນທີ່ຢຸດ","ຈາກປະໂຫຍກທຳອິດຂອງບົດນີ້","ບົດຕໍ່ໄປ","ບົດກ່ອນ"],
   helpP:"ເວົ້າເທື່ອດຽວກໍໄດ້ ເຊັ່ນ “제!이!야! 다음”. 🎧 ໃສ່ຫູຟັງຈະໄດ້ຍິນຊັດກວ່າ.",
   askT:"ເປີດຄຳສັ່ງດ້ວຍສຽງບໍ?", askL:"ຕອນບົດຮຽນກຳລັງຫຼິ້ນ ໃຫ້ເອີ້ນ “제!이!야!” ແລ້ວ Jey ຈະຢຸດ ແລະຕອບ. ຈາກນັ້ນເວົ້າ “다음”, “이전”, “다시” ຫຼື “멈춰” ກໍຄວບຄຸມໄດ້ໂດຍບໍ່ໃຊ້ມື. ຄຳສັ່ງເປັນຄຳເກົາຫຼີ ຈຶ່ງເປັນການຝຶກເວົ້ານຳ.",
   li:["ໄມຟັງ <b>ສະເພາະຕອນເປີດແອັບນີ້</b>. ປິດແລ້ວຢຸດທັນທີ.","ເພື່ອປ່ຽນສຽງເປັນຕົວໜັງສື ສຽງຈະຖືກສົ່ງໄປ <b>ບໍລິສັດບຣາວເຊີ (Chrome ແມ່ນ Google)</b>. ແອັບບໍ່ເກັບການບັນທຶກ.","ອາດຟັງສຽງຂອງແອັບເອງເປັນຄຳສັ່ງ. ໃຊ້ <b>ຫູຟັງ</b> ຈະຖືກຕ້ອງກວ່າ.","ໃນ iPhone / iPad (Safari) ອາດຍັງໃຊ້ບໍ່ດີ."],
@@ -132,14 +132,16 @@ const pset = (cls, ico, html) => { pill.className = (live ? "live " : "") + cls;
 const idle = () => { if (waitT) return; pset("", MIC, IDLE); };
 const flash = t => { clearTimeout(okT); pset("ok", "✓", '<b lang="ko">“' + t + '”</b>'); okT = setTimeout(idle, 1600); };
 pill.addEventListener("click", e => { if (e.target.closest(".vcoff")){ setOn(false); return; } const hp = document.getElementById("vchelp"); if (hp){ hp.remove(); return; }
- const W = ["제!이!야!", "다음", "이전", "다시", "멈춰", "시작", "계속", "다음 묶음", "이전 묶음"];
+ const W = ["제!이!야!", "다음", "이전", "다시", "멈춰", "시작", "계속", "처음", "건너", "돌아"];
  const d = document.createElement("div"); d.id = "vchelp"; d.innerHTML = '<div class="h">' + MIC + esc(X.helpT) + ' <span class="vctag">' + esc(X.trial) + '</span></div>' +
   W.map((w, i) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(X.h[i]) + '</span></div>').join("") + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
  d.addEventListener("click", () => d.remove()); document.body.appendChild(d); });
 /* commands (Korean; a few English-sounding words as the Korean recogniser writes them) */
-const CMD = [["nb", /^(다음묶음|다음과|다음단원|다음레슨|다음수업)$/], ["pb", /^(이전묶음|앞묶음|전묶음|이전과|이전단원|이전레슨)$/], ["next", /^(다음|다음거|다음문장|넘겨|넘어가|넥스트|next)$/], ["prev", /^(이전|이전거|이전문장|앞에|앞으로|뒤로|전|백|back)$/],
+/* v1.132.4 RYU 2026-12-09 (= SpeakWorld v1.117.8): 다음 묶음 / 이전 묶음 → 건너 / 돌아 ("다음 묶음" ran 다음 at once: words act while still being said);
+   처음 = the first sentence of this lesson, the way of listening kept (like 시작) */
+const CMD = [["nb", /^(건너|건너가|건너뛰어|건너뛰기|건너요)$/], ["pb", /^(돌아|돌아가|돌아가기|돌아와)$/], ["first", /^(처음|처음부터|맨처음|첨)$/], ["next", /^(다음|다음거|다음문장|넘겨|넘어가|넥스트|next)$/], ["prev", /^(이전|이전거|이전문장|앞에|앞으로|뒤로|전|백|back)$/],
  ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/]];
-const LAB = {nb: "다음 묶음", pb: "이전 묶음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작"};
+const LAB = {nb: "건너", pb: "돌아", first: "처음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작"};
 /* RYU: "제이야". The recogniser may write it 제이야 / 제이 야 / J야 / 재이야 / 제이아 */
 /* v1.132.2 RYU 2026-12-09 (= SpeakWorld v1.117.5, "특히 제이는 반응을 안 해"): the name is found more loosely. The recogniser often writes a short
    name a little wrong (재이야, 제이 아, 제야, J야 …), so the words are also compared sound by sound (자모): two syllables in a row within one sound
@@ -178,9 +180,9 @@ function run(k){ if (H.classList.contains("lsetson")) return;
  /* 계속: the paused line only while it is still on screen; after the page moved = 시작 (what is on screen now) */
  else if (k === "go"){ if (P.mode && inView(document.querySelector("#view .now"))){ if (P.paused) PL.togglePause(); } else { run("start"); return; } }
  /* 시작: from the line now at the top of the screen, the way the user was listening */
- else if (k === "start"){ const md = P.mode ? mdOf() : lastMd; if (P.mode) PL.stopPlay(); const its = items();
+ else if (k === "start" || k === "first"){ const md = P.mode ? mdOf() : lastMd; if (P.mode) PL.stopPlay(); const its = items();
   if (!its.length){ if (document.querySelector("#ctlrep:not([hidden])")) PL.playBundle(false); }
-  else { const el = topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
+  else { const el = k === "first" ? its[0] : topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
  else if (k === "nb" || k === "pb"){ const was = !!P.mode; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
   if (was) setTimeout(() => { if (!P.mode) PL.playBundle(false); }, 700); }
  flash(LAB[k]); }
@@ -191,7 +193,7 @@ const ANS = [["네!", "ne"], ["예!", "ye"], ["안녕하세요!", "annyeong"], [
 function say(a){ try { if (ansA) ansA.pause(); ansA = new Audio("img/jey/ans/" + a[1] + ".mp3"); ansA.setAttribute("playsinline", ""); let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
 function tts(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
-const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "go";
+const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "first" && k !== "go";
 function wake(cmd){ clearTimeout(waitT); waitT = 0;
  if (!mas) wasPlay = !!P.mode && !P.paused; if (P.mode && !P.paused) PL.togglePause();
  if (!mas){ mas = document.createElement("div"); mas.id = "vcmas"; mas.innerHTML = '<div class="bb" lang="ko"></div><img src="' + IMG + '" alt="">'; document.body.appendChild(mas); }
@@ -208,7 +210,7 @@ function heard(t){ if (!t) return;
    a command counts only after "제이야" (the lesson's own Korean voice can not set one off) */
 function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
  try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 5; } catch (e) { rec = null; return; }
- if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "다음 묶음", "이전 묶음"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
+ if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
  rec.onstart = () => { live = true; recT = resT = Date.now(); pill.classList.add("live"); };
  const hs = {}; rec.onresult = e => { if (my !== sess) return; resT = Date.now(); for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
    let t = r[0].transcript.trim(); for (let a = 1; a < r.length; a++){ const x = (r[a].transcript || "").trim(); if (wk(t) < 0 && wk(x) >= 0) t = x; }
