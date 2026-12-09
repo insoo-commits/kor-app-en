@@ -1,4 +1,4 @@
-/* core vol v1.3 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core vol v1.4 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Per-app values come from window.APPCFG (src/app-config.js, loaded first): APPCFG.vol.sub = the small second label.
    No app names, labels, keys or colours are written here (the slider colour is the app's own CSS). */
@@ -19,7 +19,11 @@
   var ctx = null, gain = null, routed = [], seen = [];
   /* v1.1 (RYU 2026-11-30, same as SpeakWorld v1.11.3): on iPhone, Web Audio follows the ring/silent switch, so the clips routed through
      the volume control (level below 100%) went silent while the switch was on. "playback" = sound like a music app. Playback itself is unchanged. */
-  function session(){ try { if (navigator.audioSession && navigator.audioSession.type !== "playback") navigator.audioSession.type = "playback"; } catch (e) {} }
+  /* v1.4 RYU 2026-12-09 (iPad, voice commands on: no reaction while a sentence played at full volume; after some repeats the volume halved and only
+     then it heard): "playback" set here on each play/tap took the mic away from the recogniser until iOS switched back. While the app's voice
+     commands are on (window.VC_REC) the session is "play-and-record" from the start (sound a little quieter on iPhone/iPad, but steady). */
+  function stype(){ return window.VC_REC ? "play-and-record" : "playback"; }
+  function session(){ try { var t = stype(); if (navigator.audioSession && navigator.audioSession.type !== t) navigator.audioSession.type = t; } catch (e) {} }
   session();
   function ensureCtx(){
     if (ctx) return ctx;
@@ -64,7 +68,7 @@
     ctx = null; gain = null; routed = []; seen = [];
   }
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ away = true; hurt = true; return; }
-    if (away){ away = false; try { var as = navigator.audioSession; if (as){ as.type = "auto"; as.type = "playback"; } } catch (e) {} } wake(); });
+    if (away){ away = false; try { var as = navigator.audioSession; if (as){ as.type = "auto"; as.type = stype(); } } catch (e) {} } wake(); });
   window.AVOL = {
     get: function(){ return V; },
     /* v1.2: ok() = false while the routed sound (level below 100%) is stopped by the system; wake() tries to start it again */

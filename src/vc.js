@@ -249,7 +249,10 @@ window.APP_XGAP = ms => on && ms > 2500 ? Math.min(1200, 400 + (ms - 2500) * .3)
 function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
 document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
 function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
-function setOn(v){ on = !!v && !!SR; if (on) prime(); sput(KEY, on ? "1" : null); H.classList.toggle("vcon", on); clearTimeout(waitT); waitT = 0; masOff(); const hp = document.getElementById("vchelp"); if (hp) hp.remove();
+/* v1.133.2 RYU 2026-12-09 (iPad: no reaction while a sentence played at full volume, heard only after the volume halved): the sound session is
+   "play-and-record" while voice is on (core vol v1.4 keeps it so), "playback" when off */
+function asess(){ window.VC_REC = on; try { const a = navigator.audioSession; if (a) a.type = on ? "play-and-record" : "playback"; } catch (e) {} }
+function setOn(v){ on = !!v && !!SR; asess(); if (on) prime(); sput(KEY, on ? "1" : null); H.classList.toggle("vcon", on); clearTimeout(waitT); waitT = 0; masOff(); const hp = document.getElementById("vchelp"); if (hp) hp.remove();
  if (on){ idle(); start(); } else stop();
  document.querySelectorAll("#lsets [data-vc],#intro [data-vc]").forEach(b => { b.classList.toggle("on", on); b.setAttribute("aria-checked", on); }); }
 function ask(){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx" role="dialog" aria-modal="true"><div class="ic">' + MIC + '</div><h3>' + esc(X.askT) + ' <span class="vctag">' + esc(X.trial) + '</span></h3>' +
@@ -263,5 +266,5 @@ new MutationObserver(() => { document.querySelectorAll("#lsets .passbody,#intro 
  const vr = b.querySelector("[data-voice]"), r = vr && vr.closest(".row"); if (r) r.insertAdjacentHTML("afterend", ROW()); else b.insertAdjacentHTML("beforeend", ROW()); }); }).observe(document.body, {childList: true, subtree: true});
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#lsets [data-vc],#intro [data-vc]"); if (!b) return; e.preventDefault(); e.stopPropagation(); if (!SR) return; if (on) setOn(false); else if (get(OK)) setOn(true); else ask(); }, true);
 window.JC_VC = {on: () => on, set: setOn, heard};
-if (sget(KEY) && get(OK) && SR){ on = true; H.classList.add("vcon"); idle(); start(); document.addEventListener("pointerdown", () => { if (on && !rec) start(); }, {once: true}); } else idle();
+if (sget(KEY) && get(OK) && SR){ on = true; asess(); H.classList.add("vcon"); idle(); start(); document.addEventListener("pointerdown", () => { if (on && !rec) start(); }, {once: true}); } else idle();
 })();
