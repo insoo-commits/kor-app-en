@@ -1,4 +1,4 @@
-/* core play v1.11 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.12 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -27,7 +27,9 @@
    v1.11 (RYU 2026-12-08, as SpeakWorld v1.111.0): a line tapped during a list play (묶음 · 연속 · 단어 반복 · 대화 · 묶음 반복) is
    repeated the chosen count there (∞ = until tapped again) and the list goes on from the next line; ← → move that repeat to the
    line before / after; tapping the held line again lets the list go on at once. The word's own head line plays like a sentence
-   (the app no longer turns a head tap into 단어 반복). */
+   (the app no longer turns a head tap into 단어 반복).
+   v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
+   line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before. */
 window.makePlay = function(A){
   const C = (window.APPCFG && window.APPCFG.play) || {}, LG = A.lg;
   const {$, h, ico, T, S, IDX, byCode, AP, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard} = A, ST = {log: A.log};
@@ -250,7 +252,7 @@ window.makePlay = function(A){
     }
     if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
-  async function playBundle(chain){ ST.log("play", S.code, chain ? "all" : "lesson");   // usage statistics (src/stats.js, v2.68)
+  async function playBundle(chain, from){ ST.log("play", S.code, chain ? "all" : "lesson");   // usage statistics (src/stats.js, v2.68)
     if (P.mode === (chain ? "chain" : "bundle")) return stopPlay();   // same button again stops it (RYU 2026-11-19, v2.15)
     stopPlay();
     const tok = ++P.tok; P.mode = chain ? "chain" : "bundle"; markMode(); P.paused = false; P.round = 1;
@@ -260,7 +262,8 @@ window.makePlay = function(A){
       const q = cards ? [...document.querySelectorAll("#view .wcard")].map(c => ({el: c, card: c, ko: c.dataset.say, lo: c.dataset.lo || ""})) : queue();
       if (!q.length && !chain) return stopPlay();
       P.q = q;
-      for (let i = 0; i < q.length; i++){
+      let i0 = 0; if (from){ i0 = Math.max(0, q.findIndex(x => x.el === from)); from = null; }   // v1.12
+      for (let i = i0; i < q.length; i++){
         const label = chain ? "🔁 " + (i + 1) + "/" + q.length : "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round;
         if (!(await sayItem(tok, q[i], label))){
           /* lock-screen next / previous: jump within the lesson (v1.80) */
