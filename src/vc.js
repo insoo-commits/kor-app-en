@@ -170,6 +170,7 @@ function topItem(its){ const sk = document.getElementById("stick"), T = sk && !s
  let j = its.findIndex(el => { const r = R(el); return r && r.top >= T - 8 && r.top < innerHeight * .75; });   // the first one that starts on screen
  if (j < 0) j = its.findIndex(el => { const r = R(el); return r && r.bottom > T + 24 && r.top < innerHeight * .75; });   // else one cut at the top
  return its[Math.max(0, j)]; }
+let fMd = null;
 function run(k){ if (H.classList.contains("lsetson")) return;
  if (k === "next" || k === "prev"){ if (P.mode){ if (P.paused) PL.togglePause(); PL.skipBy(k === "next" ? 1 : -1); } else { run("start"); return; } }
  else if (k === "again"){ if (!P.mode){ run("start"); return; }
@@ -180,11 +181,11 @@ function run(k){ if (H.classList.contains("lsetson")) return;
  /* 계속: the paused line only while it is still on screen; after the page moved = 시작 (what is on screen now) */
  else if (k === "go"){ if (P.mode && inView(document.querySelector("#view .now"))){ if (P.paused) PL.togglePause(); } else { run("start"); return; } }
  /* 시작: from the line now at the top of the screen, the way the user was listening */
- else if (k === "start" || k === "first"){ const md = P.mode ? mdOf() : k === "first" ? "one" : lastMd; /* v1.132.5 RYU: 처음 keeps 묶음/연속 only while one is playing */ if (P.mode) PL.stopPlay(); const its = items();
+ else if (k === "start" || k === "first"){ const md = fMd || (P.mode ? mdOf() : k === "first" ? "one" : lastMd); fMd = null; /* v1.132.5 RYU: 처음 keeps 묶음/연속 only while one is playing */ if (P.mode) PL.stopPlay(); const its = items();
   if (!its.length){ if (document.querySelector("#ctlrep:not([hidden])")) PL.playBundle(false); }
   else { const el = k === "first" ? its[0] : topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
- else if (k === "nb" || k === "pb"){ const was = !!P.mode; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
-  if (was) setTimeout(() => { if (!P.mode) PL.playBundle(false); }, 700); }
+ else if (k === "nb" || k === "pb"){ /* v1.132.6 RYU: 건너/돌아 keep the way of listening (one line → first line of that 묶음 alone) */ const was = !!P.mode, md = was ? mdOf() : null; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
+  if (was) setTimeout(() => { if (P.mode) return; fMd = md; run("first"); }, 700); }
  flash(LAB[k]); }
 /* 제이야 */
 /* v1.132.1 RYU 2026-12-09 "말랑이와 제이는 좀 귀여운 목소리로": the answers are short recordings in the same cute child's voice as the intro greeting
