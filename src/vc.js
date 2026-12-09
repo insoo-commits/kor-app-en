@@ -180,7 +180,7 @@ function run(k){ if (H.classList.contains("lsetson")) return;
  /* 계속: the paused line only while it is still on screen; after the page moved = 시작 (what is on screen now) */
  else if (k === "go"){ if (P.mode && inView(document.querySelector("#view .now"))){ if (P.paused) PL.togglePause(); } else { run("start"); return; } }
  /* 시작: from the line now at the top of the screen, the way the user was listening */
- else if (k === "start" || k === "first"){ const md = P.mode ? mdOf() : lastMd; if (P.mode) PL.stopPlay(); const its = items();
+ else if (k === "start" || k === "first"){ const md = P.mode ? mdOf() : k === "first" ? "one" : lastMd; /* v1.132.5 RYU: 처음 keeps 묶음/연속 only while one is playing */ if (P.mode) PL.stopPlay(); const its = items();
   if (!its.length){ if (document.querySelector("#ctlrep:not([hidden])")) PL.playBundle(false); }
   else { const el = k === "first" ? its[0] : topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
  else if (k === "nb" || k === "pb"){ const was = !!P.mode; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
@@ -211,7 +211,7 @@ function heard(t){ if (!t) return;
 function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
  try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 5; } catch (e) { rec = null; return; }
  if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
- rec.onstart = () => { live = true; recT = resT = Date.now(); pill.classList.add("live"); };
+ rec.onstart = () => { live = true; stopAsk = 0; recT = resT = Date.now(); pill.classList.add("live"); };
  const hs = {}; rec.onresult = e => { if (my !== sess) return; resT = Date.now(); for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
    let t = r[0].transcript.trim(); for (let a = 1; a < r.length; a++){ const x = (r[a].transcript || "").trim(); if (wk(t) < 0 && wk(x) >= 0) t = x; }
    if (r.isFinal && t){ HEARD.unshift(t); HEARD.length = Math.min(HEARD.length, 5); }
@@ -220,9 +220,20 @@ function start(){ if (!on || !SR || rec || document.hidden) return; sess++; cons
    if (waitT){ const k = find(t, true); if (k){ hh.end = 1; heard(t); } else if (r.isFinal) hh.end = 1; continue; }
    if (r.isFinal) hh.end = 1; } };
  rec.onerror = e => { if (e.error === "phrases-not-supported"){ noPhr = true; return; } if (e.error === "not-allowed" || e.error === "service-not-allowed"){ setOn(false); put(OK, null); alert0(X.nomic); } };
- rec.onend = () => { live = false; pill.classList.remove("live"); rec = null; if (!on) return; const n = Date.now(); ends = ends.filter(x => n - x < 10000); ends.push(n); setTimeout(start, ends.length > 6 ? 3000 : 80); };
- try { rec.start(); } catch (e) { rec = null; } }
-setInterval(() => { if (!rec || !live || waitT || mas) return; const n = Date.now(); if (n - recT > 25000 && n - resT > 1200){ try { rec.stop(); } catch (e) {} } }, 1000);
+ const me = rec; rec.onend = () => { if (rec !== me) return; live = false; pill.classList.remove("live"); rec = null; if (!on) return; const n = Date.now(); ends = ends.filter(x => n - x < 10000); ends.push(n); setTimeout(start, ends.length > 6 ? 3000 : 80); };
+ recS = Date.now(); try { rec.start(); } catch (e) { rec = null; } }
+/* v1.132.5 RYU 2026-12-09 (SpeakWorld 5-07-05: after a long run of repeats it stopped hearing until voice was turned off and on): with lesson audio
+   playing there was never a quiet moment, so the session was never renewed, and a session that hung (no start, no end after stop) stayed dead.
+   Watchdog: renew at a quiet moment after 25 s or anyway after 40 s; restart hard if a session does not start in 6 s or end 3 s after stop;
+   start one if none is running. Not on iPhone/iPad (each restart shows the mic banner there; iOS ends sessions itself). */
+const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); let recS = 0, stopAsk = 0;
+const renew = hard => { const r = rec; if (!r) return; if (hard){ sess++; try { r.onend = null; r.abort(); } catch (e) {} rec = null; live = false; pill.classList.remove("live"); stopAsk = 0; setTimeout(start, 120); return; } stopAsk = Date.now(); try { r.stop(); } catch (e) { renew(true); } };
+setInterval(() => { if (!on || document.hidden) return; const n = Date.now();
+ if (!rec){ if (!ends.length || n - ends[ends.length - 1] > 3500) start(); return; }
+ if (!live){ if (n - recS > 6000) renew(true); return; }
+ if (stopAsk){ if (n - stopAsk > 3000) renew(true); return; }
+ if (IOS || waitT || mas) return;
+ if ((n - recT > 25000 && n - resT > 1200) || n - recT > 40000) renew(false); }, 1000);
 function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
 document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
 function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
