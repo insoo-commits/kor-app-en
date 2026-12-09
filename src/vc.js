@@ -225,7 +225,7 @@ function start(){ if (!on || !SR || rec || document.hidden) return; sess++; cons
  recS = Date.now(); try { rec.start(); } catch (e) { rec = null; } }
 /* v1.132.5 RYU 2026-12-09 (SpeakWorld 5-07-05: after a long run of repeats it stopped hearing until voice was turned off and on): with lesson audio
    playing there was never a quiet moment, so the session was never renewed, and a session that hung (no start, no end after stop) stayed dead.
-   Watchdog: renew at a quiet moment after 25 s or anyway after 40 s; restart hard if a session does not start in 6 s or end 3 s after stop;
+   Watchdog: renew at a quiet moment (see v1.132.7 below); restart hard if a session does not start in 6 s or end 3 s after stop;
    start one if none is running. Not on iPhone/iPad (each restart shows the mic banner there; iOS ends sessions itself). */
 const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); let recS = 0, stopAsk = 0;
 const renew = hard => { const r = rec; if (!r) return; if (hard){ sess++; try { r.onend = null; r.abort(); } catch (e) {} rec = null; live = false; pill.classList.remove("live"); stopAsk = 0; setTimeout(start, 120); return; } stopAsk = Date.now(); try { r.stop(); } catch (e) { renew(true); } };
@@ -234,7 +234,11 @@ setInterval(() => { if (!on || document.hidden) return; const n = Date.now();
  if (!live){ if (n - recS > 6000) renew(true); return; }
  if (stopAsk){ if (n - stopAsk > 3000) renew(true); return; }
  if (IOS || waitT || mas) return;
- if ((n - recT > 25000 && n - resT > 1200) || n - recT > 40000) renew(false); }, 1000);
+ if ((n - recT > 12000 && n - resT > 900) || n - recT > 25000) renew(false); }, 1000);
+/* v1.132.7 RYU 2026-12-09 ("긴문장을 여러번 반복한 후에는 몇차례 불러야 듣는 경우", "40초 … 더 줄여보는 것", "긴문장은 반복시 약간 더 시간을"):
+   renew at a quiet moment after 12 s (was 25) or anyway after 25 s (was 40); while voice is on, a line longer than 2.5 s gets
+   0.4–1.2 s more between its repeats (core play v1.13 APP_XGAP) — room to call 제이야 and a quiet moment for the renew */
+window.APP_XGAP = ms => on && ms > 2500 ? Math.min(1200, 400 + (ms - 2500) * .3) : 0;
 function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
 document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
 function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
