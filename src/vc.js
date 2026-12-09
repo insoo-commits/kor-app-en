@@ -191,7 +191,14 @@ function run(k){ if (H.classList.contains("lsetson")) return;
 /* v1.132.1 RYU 2026-12-09 "말랑이와 제이는 좀 귀여운 목소리로": the answers are short recordings in the same cute child's voice as the intro greeting
    (img/jey/ans/*.mp3 = the app's own Korean clips, silence cut, pitched up ×1.26 with ffmpeg, like hi-ko.mp3); the device voice only if one fails */
 const ANS = [["네!", "ne"], ["예!", "ye"], ["안녕하세요!", "annyeong"], ["말씀하세요!", "malsseum"], ["네, 말씀하세요!", "ne-malsseum"]]; let ansLast = "", ansA = null;
-function say(a){ try { if (ansA) ansA.pause(); ansA = new Audio("img/jey/ans/" + a[1] + ".mp3"); ansA.setAttribute("playsinline", ""); let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
+/* v1.132.8 RYU 2026-12-09 ("폰과 패드에서 한번도 재생하지 않은 상태에서 처음, 계속 등을 하면 … 소리가 안나"): phones and iPads let a sound element
+   play only after a tap started it once; a spoken command is not a tap. While voice is on, any tap (also the one that turns voice on) starts the
+   lesson player (core play v1.14 prime) and the answer player once with a silent clip; answers reuse one element. */
+function ansEl(){ if (!ansA){ ansA = new Audio(); ansA.setAttribute("playsinline", ""); } return ansA; }
+function prime(){ if (!on) return; try { PL.prime && PL.prime(); } catch (e) {} const a = ansEl(); if (!a._u){ a._u = 1; try { a.src = "img/jey/ans/ne.mp3"; a.volume = 0; const p = a.play(); if (p && p.then) p.then(() => { a.pause(); a.volume = 1; }, () => { a._u = 0; a.volume = 1; }); } catch (e) { a._u = 0; a.volume = 1; } }
+ try { if (window.speechSynthesis && !prime.ss){ prime.ss = 1; const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } } catch (e) {} }
+["touchend", "click", "keydown"].forEach(n => document.addEventListener(n, () => prime(), true));
+function say(a){ try { ansEl(); ansA.pause(); ansA.volume = 1; ansA.src = "img/jey/ans/" + a[1] + ".mp3"; let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
 function tts(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
 const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "first" && k !== "go";
@@ -242,7 +249,7 @@ window.APP_XGAP = ms => on && ms > 2500 ? Math.min(1200, 400 + (ms - 2500) * .3)
 function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
 document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
 function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
-function setOn(v){ on = !!v && !!SR; sput(KEY, on ? "1" : null); H.classList.toggle("vcon", on); clearTimeout(waitT); waitT = 0; masOff(); const hp = document.getElementById("vchelp"); if (hp) hp.remove();
+function setOn(v){ on = !!v && !!SR; if (on) prime(); sput(KEY, on ? "1" : null); H.classList.toggle("vcon", on); clearTimeout(waitT); waitT = 0; masOff(); const hp = document.getElementById("vchelp"); if (hp) hp.remove();
  if (on){ idle(); start(); } else stop();
  document.querySelectorAll("#lsets [data-vc],#intro [data-vc]").forEach(b => { b.classList.toggle("on", on); b.setAttribute("aria-checked", on); }); }
 function ask(){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx" role="dialog" aria-modal="true"><div class="ic">' + MIC + '</div><h3>' + esc(X.askT) + ' <span class="vctag">' + esc(X.trial) + '</span></h3>' +

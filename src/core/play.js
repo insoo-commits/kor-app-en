@@ -1,4 +1,4 @@
-/* core play v1.13 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.14 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -367,6 +367,12 @@ window.makePlay = function(A){
     }
     if (tok === P.tok) stopPlay();   // v1.2: the chosen count is done
   }
-  return {P, synth, aud: () => AEL, voices: () => ({ko: koVoice, lo: loVoice}), markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem,
+  /* v1.14 RYU 2026-12-09 (JeyCampus voice commands on phone/iPad: "한번도 재생하지 않은 상태에서 처음, 계속 등을 하면 … 소리가 안나"): a sound element
+     plays there only after a tap started it once, and a spoken command is not a tap. The app calls prime() on a tap: the player element is
+     made and started once with a silent clip (nothing happens while something plays or once it is done) */
+  const SIL = "data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//OEwAAAAAAAAAAAAEluZm8AAAAPAAAABwAAA2AAVVVVVVVVVVVVVVVVVVVxcXFxcXFxcXFxcXFxcY6Ojo6Ojo6Ojo6Ojo6Oqqqqqqqqqqqqqqqqqqqqx8fHx8fHx8fHx8fHx8fj4+Pj4+Pj4+Pj4+Pj4///////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQEIAAAAAAAAANgmVBi7QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//NExAAAAANIAAAAAExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExFMAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKYAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKwAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKwAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV";
+  function prime(){ if (P.mode) return; if (!AEL){ AEL = new Audio(); AEL.setAttribute("playsinline", ""); } if (AEL._u) return; AEL._u = 1;
+    try { AEL.onended = AEL.onerror = null; AEL.src = SIL; const p = AEL.play(); if (p && p.catch) p.catch(() => { AEL._u = 0; }); } catch (e) { AEL._u = 0; } }
+  return {P, synth, prime, aud: () => AEL, voices: () => ({ko: koVoice, lo: loVoice}), markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem,
     playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause};
 };
