@@ -171,8 +171,11 @@ function run(k){ if (H.classList.contains("lsetson")) return;
   if (was) setTimeout(() => { if (!P.mode) PL.playBundle(false); }, 700); }
  flash(LAB[k]); }
 /* 제이야 */
-const ANS = ["네!", "부르셨어요?", "안녕하세요!", "네, 말씀하세요!", "네에~"]; let ansLast = "";
-function say(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
+/* v1.132.1 RYU 2026-12-09 "말랑이와 제이는 좀 귀여운 목소리로": the answers are short recordings in the same cute child's voice as the intro greeting
+   (img/jey/ans/*.mp3 = the app's own Korean clips, silence cut, pitched up ×1.26 with ffmpeg, like hi-ko.mp3); the device voice only if one fails */
+const ANS = [["네!", "ne"], ["예!", "ye"], ["안녕하세요!", "annyeong"], ["말씀하세요!", "malsseum"], ["네, 말씀하세요!", "ne-malsseum"]]; let ansLast = "", ansA = null;
+function say(a){ try { if (ansA) ansA.pause(); ansA = new Audio("img/jey/ans/" + a[1] + ".mp3"); ansA.setAttribute("playsinline", ""); let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
+function tts(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
 const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "go";
 function wake(cmd){ clearTimeout(waitT); waitT = 0;
@@ -180,7 +183,7 @@ function wake(cmd){ clearTimeout(waitT); waitT = 0;
  if (!mas){ mas = document.createElement("div"); mas.id = "vcmas"; mas.innerHTML = '<div class="bb" lang="ko"></div><img src="' + IMG + '" alt="">'; document.body.appendChild(mas); }
  const im = mas.querySelector("img"); im.classList.remove("hop"); void im.offsetWidth; im.classList.add("hop"); im.addEventListener("animationend", () => im.classList.remove("hop"), {once: true});
  if (cmd){ mas.querySelector(".bb").textContent = "네!"; setTimeout(() => { if (P.mode && P.paused && wasPlay && resumes(cmd)) PL.togglePause(); run(cmd); setTimeout(masOff, 900); }, 250); return; }
- H.classList.add("vcwait"); const c = ANS.filter(x => x !== ansLast), a = c[Math.floor(Math.random() * c.length)]; ansLast = a; mas.querySelector(".bb").textContent = a; say(a);
+ H.classList.add("vcwait"); const c = ANS.filter(x => x[0] !== ansLast), a = c[Math.floor(Math.random() * c.length)]; ansLast = a[0]; mas.querySelector(".bb").textContent = a[0]; say(a);
  pill.className = "wait" + (live ? " live" : ""); pill.innerHTML = '<span class="vci">' + MIC + '</span><span class="vct"><b>' + esc(X.wait) + '</b><small lang="ko">다음 · 이전 · 다시 · 멈춰 · 시작</small></span><button type="button" class="vcoff">' + esc(X.off) + '</button>';
  waitT = setTimeout(() => { waitT = 0; masOff(); idle(); if (wasPlay && P.mode && P.paused) PL.togglePause(); }, 8000); }
 function heard(t){ if (!t) return;
