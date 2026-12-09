@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-08 v1.131.0";
+const VER = "2026-12-09 v1.132.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -89,7 +89,7 @@ const coreCss = fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".
 const appCss = read("core/look.css") + "\n" + read("app.css");   // lesson-screen look: shared core look.css (PhasaKAO + JeyCampus), then this app's own app.css (2026-11-28)
 const css0 = coreCss + "\n" + appCss + tabCss(appCss) + "\n" + read("tab.css") + "\n" + read("skin.css") + "\n" + read("layout.css") + "\n" + read("intro.css") + "\n" + read("polish.css") + "\n" + read("xlate.css") + "\n" + read("core/design.css");   // core design v1.0 last: SpeakWorld's 2026-11-30 screen design (RYU)
 const PAL = require("./src/palette.js"), css = PAL.recolor(css0).css + "\n" + PAL.langCss(["en", ...Object.keys(LANGS)]);   // v1.34: colours per explanation language (src/palette.js)
-const body = read("body.html"), clip = read("clip.js"), js = read("app-config.js") + "\n" + fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".js")).sort().map(f => read("core/" + f)).join("\n") + "\n" + clip + "\n" + read("audiopack.js") + "\n" + read("xlate.js") + "\n" + read("app.js") + "\n" + read("intro.js");   // xlate.js = core xlate from SpeakWorld (v1.99.0, 번역 page)
+const body = read("body.html"), clip = read("clip.js"), js = read("app-config.js") + "\n" + fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".js")).sort().map(f => read("core/" + f)).join("\n") + "\n" + clip + "\n" + read("audiopack.js") + "\n" + read("xlate.js") + "\n" + read("app.js") + "\n" + read("intro.js") + "\n" + read("vc.js");   // xlate.js = core xlate from SpeakWorld (v1.99.0, 번역 page)
 
 // audio: audio/list.json = every clip the app can use; audio/index.js = the clips that exist as mp3 in audio/
 const {cleanKo, cleanLo, clipKey} = new Function(clip + "; return {cleanKo, cleanLo, clipKey};")();

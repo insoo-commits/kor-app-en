@@ -1,0 +1,221 @@
+/* v1.132.0 RYU 2026-12-09 ("이 기능을 그대로 Jey에도 넣자", "제이는 제이야 라고 부르면 됨"): 음성 명령 시험판, ported from SpeakWorld
+   v1.117.0–v1.117.3 (world app.js, window.SW_VC). Off by default; turned on in ⚙ 나의 학습 설정 (the intro card and the #lsets sheet,
+   row after 뜻 음성). The first time a notice (mic only while the app is open, speech goes to the browser maker, earphones help, iPhone may
+   not work), then the browser's own mic question. On/off lasts this visit only (sessionStorage jc-vc): closing the app turns it off;
+   the notice-seen mark (localStorage jc-vc-ok) stays.
+   Web Speech API in Korean (ko-KR): the commands are Korean words, the same as SpeakWorld (for JeyCampus learners also a speaking
+   practice); the notice, list and pill are in the explanation language (VT below), the Korean words stay Korean.
+   "제이야" (the mascot's name) first, always: playback pauses, the page dims, 제이 hops up above the dock and answers (네! / 부르셨어요? …,
+   device Korean voice, raised pitch), then waits ~8 s for a command; no command → playback goes on. "제이야 다음" in one breath works too.
+   Commands: 다음 · 이전 · 다시 · 멈춰 · 계속 · 시작 · 다음 묶음 · 이전 묶음.
+   시작 = from the first line that starts on screen, the way the user was listening (one line by the 횟수 setting / 묶음 / 연속).
+   계속 = the paused line, only if it is still on screen; otherwise = 시작. Nothing playing + 다음 / 이전 / 다시 / 계속 = 시작.
+   While on: the dock gets a red edge and a pill above it (tap = command list, Off); the playing line's 🔊 is a small 제이.
+   Earphone / lock-screen ⏭ ⏮ = next / previous sentence: already so in core play (msSync → skipBy). Needs window.JC_PL (src/app.js). */
+(function(){
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition, H = document.documentElement, KEY = "jc-vc", OK = "jc-vc-ok", RED = "#D9363E";
+const PL = window.JC_PL; if (!PL) return;
+const P = PL.P, LG = (window.JC && window.JC.LG) || "en";
+const VT = {
+ en: {nm:"Voice commands", trial:"Trial", nosup:"Not available in this browser (use Chrome · Edge · Samsung Internet)", off:"Off", wait:"Speak now", helpT:"Say it like this",
+  h:["Call first. Jey stops, answers and waits","Next sentence","Previous sentence","This sentence once more","Stop (그만 · 정지)","Play from what is on the screen now","Go on from where it stopped","Next lesson","Previous lesson"],
+  helpP:"You can say it in one go, like “제이야 다음”. 🎧 Earphones help it hear you.",
+  askT:"Turn on voice commands?", askL:"While a lesson plays, call “제이야” and Jey stops and answers. Then say “다음”, “이전”, “다시” or “멈춰” to move on without your hands. The commands are Korean words, so it is speaking practice too.",
+  li:["The mic listens <b>only while this app is open</b>. Turning it off stops it at once.","To turn speech into text it is sent to <b>the browser maker (Chrome = Google)</b>. The app saves no recordings.","It may take the app’s own voice for a command. <b>Earphones</b> make it accurate.","On iPhone / iPad (Safari) it may not work well yet."],
+  nx:"Next, the browser asks to allow the microphone.", later:"Later", on:"Turn on", ok:"OK", nomic:"The microphone can’t be used here, so voice commands are off."},
+ zh: {nm:"语音指令", trial:"试用版", nosup:"此浏览器不支持（请用 Chrome · Edge · 三星浏览器）", off:"关闭", wait:"请说", helpT:"这样说",
+  h:["先叫它。Jey 会停下、回答并等待","下一句","上一句","这一句再来一次","停止（그만 · 정지）","从现在屏幕上看到的地方播放","从停下的地方继续","下一课","上一课"],
+  helpP:"也可以一口气说，例如“제이야 다음”。🎧 戴耳机更容易听清。",
+  askT:"要打开语音指令吗？", askL:"课程播放时叫一声“제이야”，Jey 会停下并回答。接着说“다음”“이전”“다시”或“멈춰”，不用手也能操作。指令都是韩语，也是口语练习。",
+  li:["麦克风<b>只在本应用打开时</b>收听。关闭后立即停止。","为了把语音变成文字，声音会发送给<b>浏览器公司（Chrome 为 Google）</b>。本应用不保存录音。","应用自己的声音可能被误听为指令。使用<b>耳机</b>更准确。","在 iPhone / iPad（Safari）上可能还不太好用。"],
+  nx:"接下来浏览器会询问是否允许使用麦克风。", later:"以后再说", on:"打开", ok:"确定", nomic:"这里无法使用麦克风，语音指令已关闭。"},
+ vi: {nm:"Lệnh bằng giọng nói", trial:"Bản thử", nosup:"Trình duyệt này không hỗ trợ (hãy dùng Chrome · Edge · Samsung Internet)", off:"Tắt", wait:"Hãy nói", helpT:"Hãy nói như sau",
+  h:["Gọi trước. Jey dừng lại, trả lời và chờ","Câu tiếp theo","Câu trước","Câu này thêm một lần","Dừng (그만 · 정지)","Phát từ phần đang thấy trên màn hình","Tiếp tục từ chỗ đã dừng","Bài tiếp theo","Bài trước"],
+  helpP:"Có thể nói liền một lần, ví dụ “제이야 다음”. 🎧 Dùng tai nghe sẽ nghe rõ hơn.",
+  askT:"Bật lệnh bằng giọng nói?", askL:"Khi bài học đang phát, hãy gọi “제이야”, Jey sẽ dừng và trả lời. Sau đó nói “다음”, “이전”, “다시” hoặc “멈춰” để điều khiển mà không cần tay. Lệnh là từ tiếng Hàn nên cũng là luyện nói.",
+  li:["Micrô <b>chỉ nghe khi ứng dụng đang mở</b>. Tắt là dừng ngay.","Để chuyển lời nói thành chữ, âm thanh được gửi đến <b>hãng trình duyệt (Chrome là Google)</b>. Ứng dụng không lưu bản ghi.","Có thể nhầm giọng của chính ứng dụng là lệnh. Dùng <b>tai nghe</b> sẽ chính xác hơn.","Trên iPhone / iPad (Safari) có thể chưa hoạt động tốt."],
+  nx:"Tiếp theo, trình duyệt sẽ hỏi cho phép dùng micrô.", later:"Để sau", on:"Bật", ok:"OK", nomic:"Không dùng được micrô ở đây nên lệnh giọng nói đã tắt."},
+ uz: {nm:"Ovozli buyruqlar", trial:"Sinov", nosup:"Bu brauzerda ishlamaydi (Chrome · Edge · Samsung Internet dan foydalaning)", off:"Oʻchirish", wait:"Gapiring", helpT:"Shunday deng",
+  h:["Avval chaqiring. Jey toʻxtaydi, javob beradi va kutadi","Keyingi gap","Oldingi gap","Shu gapni yana bir marta","Toʻxtatish (그만 · 정지)","Hozir ekranda koʻringan joydan ijro","Toʻxtagan joydan davom ettirish","Keyingi dars","Oldingi dars"],
+  helpP:"Bir nafasda ham aytish mumkin: “제이야 다음”. 🎧 Quloqchin bilan yaxshiroq eshitadi.",
+  askT:"Ovozli buyruqlar yoqilsinmi?", askL:"Dars ijro etilayotganda “제이야” deb chaqiring — Jey toʻxtab javob beradi. Keyin “다음”, “이전”, “다시” yoki “멈춰” desangiz, qoʻl tegizmasdan boshqarasiz. Buyruqlar koreyscha soʻzlar, demak bu gapirish mashqi ham.",
+  li:["Mikrofon <b>faqat ilova ochiq paytda</b> eshitadi. Oʻchirsangiz darhol toʻxtaydi.","Nutqni matnga aylantirish uchun ovoz <b>brauzer kompaniyasiga (Chrome — Google)</b> yuboriladi. Ilova yozuvni saqlamaydi.","Ilovaning oʻz ovozini buyruq deb oʻylashi mumkin. <b>Quloqchin</b> bilan aniqroq.","iPhone / iPad (Safari) da hali yaxshi ishlamasligi mumkin."],
+  nx:"Keyin brauzer mikrofonga ruxsat soʻraydi.", later:"Keyinroq", on:"Yoqish", ok:"OK", nomic:"Bu yerda mikrofondan foydalanib boʻlmaydi, ovozli buyruqlar oʻchirildi."},
+ bn: {nm:"ভয়েস কমান্ড", trial:"পরীক্ষামূলক", nosup:"এই ব্রাউজারে চলে না (Chrome · Edge · Samsung Internet ব্যবহার করুন)", off:"বন্ধ", wait:"এখন বলুন", helpT:"এভাবে বলুন",
+  h:["আগে ডাকুন। Jey থেমে উত্তর দিয়ে অপেক্ষা করবে","পরের বাক্য","আগের বাক্য","এই বাক্য আরেকবার","থামান (그만 · 정지)","এখন স্ক্রিনে যা দেখা যাচ্ছে সেখান থেকে বাজান","যেখানে থেমেছিল সেখান থেকে চালান","পরের পাঠ","আগের পাঠ"],
+  helpP:"একবারে বলতেও পারেন, যেমন “제이야 다음”। 🎧 ইয়ারফোন থাকলে ভালো শোনে।",
+  askT:"ভয়েস কমান্ড চালু করবেন?", askL:"পাঠ বাজার সময় “제이야” বলে ডাকুন, Jey থেমে উত্তর দেবে। তারপর “다음”, “이전”, “다시” বা “멈춰” বললে হাত ছাড়াই চালাতে পারবেন। কমান্ডগুলো কোরিয়ান শব্দ, তাই এটা কথা বলার অনুশীলনও।",
+  li:["মাইক <b>শুধু অ্যাপ খোলা থাকলে</b> শোনে। বন্ধ করলে সঙ্গে সঙ্গে থামে।","কথাকে লেখায় বদলাতে শব্দ <b>ব্রাউজার কোম্পানির (Chrome হলে Google)</b> কাছে পাঠানো হয়। অ্যাপ কোনো রেকর্ডিং রাখে না।","অ্যাপের নিজের শব্দকে কমান্ড ভাবতে পারে। <b>ইয়ারফোন</b> দিলে ঠিকঠাক হয়।","iPhone / iPad (Safari)-এ এখনো ভালো না চলতে পারে।"],
+  nx:"এরপর ব্রাউজার মাইক ব্যবহারের অনুমতি চাইবে।", later:"পরে", on:"চালু করুন", ok:"ঠিক আছে", nomic:"এখানে মাইক ব্যবহার করা যাচ্ছে না, তাই ভয়েস কমান্ড বন্ধ।"},
+ mn: {nm:"Дуут тушаал", trial:"Туршилт", nosup:"Энэ хөтөч дэмжихгүй (Chrome · Edge · Samsung Internet ашиглана уу)", off:"Унтраах", wait:"Хэлээрэй", helpT:"Ингэж хэлээрэй",
+  h:["Эхлээд дууд. Jey зогсоод хариулж хүлээнэ","Дараагийн өгүүлбэр","Өмнөх өгүүлбэр","Энэ өгүүлбэрийг дахин нэг удаа","Зогсоох (그만 · 정지)","Одоо дэлгэц дээр харагдаж буй хэсгээс тоглуулах","Зогссон газраас үргэлжлүүлэх","Дараагийн хичээл","Өмнөх хичээл"],
+  helpP:"“제이야 다음” гэх мэтээр нэг дор хэлж болно. 🎧 Чихэвчтэй бол илүү сайн сонсоно.",
+  askT:"Дуут тушаалыг асаах уу?", askL:"Хичээл тоглож байхад “제이야” гэж дуудвал Jey зогсоод хариулна. Дараа нь “다음”, “이전”, “다시”, “멈춰” гэвэл гар хүрэхгүйгээр удирдана. Тушаалууд солонгос үг тул ярианы дасгал ч болно.",
+  li:["Микрофон <b>зөвхөн апп нээлттэй үед</b> сонсоно. Унтраавал шууд зогсоно.","Яриаг бичвэр болгохын тулд дуу <b>хөтчийн компанид (Chrome бол Google)</b> илгээгдэнэ. Апп бичлэг хадгалахгүй.","Аппын өөрийн дууг тушаал гэж андуурч болно. <b>Чихэвч</b> хэрэглэвэл илүү зөв.","iPhone / iPad (Safari) дээр одоогоор сайн ажиллахгүй байж магадгүй."],
+  nx:"Дараа нь хөтөч микрофон зөвшөөрөхийг асууна.", later:"Дараа", on:"Асаах", ok:"OK", nomic:"Энд микрофон ашиглах боломжгүй тул дуут тушаал унтарлаа."},
+ ne: {nm:"आवाज आदेश", trial:"परीक्षण", nosup:"यो ब्राउजरमा चल्दैन (Chrome · Edge · Samsung Internet प्रयोग गर्नुहोस्)", off:"बन्द", wait:"अब बोल्नुहोस्", helpT:"यसरी भन्नुहोस्",
+  h:["पहिले बोलाउनुहोस्। Jey रोकिन्छ, जवाफ दिन्छ र पर्खन्छ","अर्को वाक्य","अघिल्लो वाक्य","यही वाक्य फेरि एक पटक","रोक्नुहोस् (그만 · 정지)","अहिले स्क्रिनमा देखिएको ठाउँबाट बजाउनुहोस्","रोकिएको ठाउँबाट जारी राख्नुहोस्","अर्को पाठ","अघिल्लो पाठ"],
+  helpP:"“제이야 다음” जस्तै एकैचोटि पनि भन्न सकिन्छ। 🎧 इयरफोनले राम्रो सुन्छ।",
+  askT:"आवाज आदेश खोल्ने?", askL:"पाठ बजिरहेको बेला “제이야” भनेर बोलाउनुहोस्, Jey रोकिएर जवाफ दिन्छ। त्यसपछि “다음”, “이전”, “다시” वा “멈춰” भन्दा हात नचलाई अघि बढ्न सकिन्छ। आदेशहरू कोरियाली शब्द हुन्, त्यसैले बोल्ने अभ्यास पनि हुन्छ।",
+  li:["माइकले <b>यो एप खुला हुँदा मात्र</b> सुन्छ। बन्द गर्नासाथ रोकिन्छ।","बोलीलाई अक्षरमा बदल्न आवाज <b>ब्राउजर कम्पनी (Chrome भए Google)</b> मा पठाइन्छ। एपले रेकर्डिङ राख्दैन।","एपकै आवाजलाई आदेश ठान्न सक्छ। <b>इयरफोन</b> लगाउँदा सही हुन्छ।","iPhone / iPad (Safari) मा अझै राम्रोसँग नचल्न सक्छ।"],
+  nx:"त्यसपछि ब्राउजरले माइक अनुमति माग्छ।", later:"पछि", on:"खोल्नुहोस्", ok:"ठिक छ", nomic:"यहाँ माइक प्रयोग गर्न मिलेन, त्यसैले आवाज आदेश बन्द भयो।"},
+ hi: {nm:"आवाज़ कमांड", trial:"ट्रायल", nosup:"इस ब्राउज़र में नहीं चलता (Chrome · Edge · Samsung Internet इस्तेमाल करें)", off:"बंद", wait:"अब बोलिए", helpT:"ऐसे बोलिए",
+  h:["पहले बुलाइए। Jey रुककर जवाब देगा और इंतज़ार करेगा","अगला वाक्य","पिछला वाक्य","यही वाक्य एक बार और","रोकें (그만 · 정지)","अभी स्क्रीन पर दिख रही जगह से चलाएँ","जहाँ रुका था वहीं से चलाएँ","अगला पाठ","पिछला पाठ"],
+  helpP:"“제이야 다음” की तरह एक साथ भी बोल सकते हैं। 🎧 ईयरफ़ोन से बेहतर सुनता है।",
+  askT:"आवाज़ कमांड चालू करें?", askL:"पाठ चलते समय “제이야” कहकर बुलाइए, Jey रुककर जवाब देगा। फिर “다음”, “이전”, “다시” या “멈춰” कहें तो हाथ लगाए बिना आगे बढ़ सकते हैं। कमांड कोरियाई शब्द हैं, इसलिए यह बोलने का अभ्यास भी है।",
+  li:["माइक <b>सिर्फ़ ऐप खुला रहने तक</b> सुनता है। बंद करते ही रुक जाता है।","बोली को लिखावट में बदलने के लिए आवाज़ <b>ब्राउज़र कंपनी (Chrome में Google)</b> को भेजी जाती है। ऐप कोई रिकॉर्डिंग नहीं रखता।","ऐप की अपनी आवाज़ को कमांड समझ सकता है। <b>ईयरफ़ोन</b> से सही चलता है।","iPhone / iPad (Safari) पर अभी ठीक से न चले ऐसा हो सकता है।"],
+  nx:"इसके बाद ब्राउज़र माइक की अनुमति माँगेगा।", later:"बाद में", on:"चालू करें", ok:"ठीक है", nomic:"यहाँ माइक इस्तेमाल नहीं हो सकता, इसलिए आवाज़ कमांड बंद है।"},
+ my: {nm:"အသံဖြင့် ညွှန်ကြားချက်", trial:"စမ်းသပ်", nosup:"ဤဘရောက်ဇာတွင် မရပါ (Chrome · Edge · Samsung Internet သုံးပါ)", off:"ပိတ်", wait:"ပြောပါ", helpT:"ဤသို့ ပြောပါ",
+  h:["အရင်ခေါ်ပါ။ Jey ရပ်ပြီး ဖြေကာ စောင့်မည်","နောက်စာကြောင်း","ရှေ့စာကြောင်း","ဒီစာကြောင်း နောက်တစ်ခါ","ရပ်ရန် (그만 · 정지)","ယခု မျက်နှာပြင်ပေါ်ရှိ နေရာမှ ဖွင့်ရန်","ရပ်ခဲ့သည့်နေရာမှ ဆက်ရန်","နောက်သင်ခန်းစာ","ရှေ့သင်ခန်းစာ"],
+  helpP:"“제이야 다음” ကဲ့သို့ တစ်ခါတည်း ပြောလည်း ရသည်။ 🎧 နားကြပ်သုံးလျှင် ပိုကြားသည်။",
+  askT:"အသံဖြင့် ညွှန်ကြားချက် ဖွင့်မလား?", askL:"သင်ခန်းစာ ဖွင့်နေစဉ် “제이야” ဟု ခေါ်လျှင် Jey ရပ်ပြီး ဖြေမည်။ ထို့နောက် “다음”, “이전”, “다시” သို့မဟုတ် “멈춰” ဟုပြောလျှင် လက်မသုံးဘဲ ထိန်းနိုင်သည်။ ညွှန်ကြားချက်များမှာ ကိုရီးယားစကားလုံးဖြစ်၍ စကားပြောလေ့ကျင့်မှုလည်း ဖြစ်သည်။",
+  li:["မိုက်သည် <b>ဤအက်ပ် ဖွင့်ထားစဉ်သာ</b> နားထောင်သည်။ ပိတ်လျှင် ချက်ချင်းရပ်သည်။","စကားကို စာအဖြစ်ပြောင်းရန် အသံကို <b>ဘရောက်ဇာ ကုမ္ပဏီ (Chrome ဆိုလျှင် Google)</b> သို့ ပို့သည်။ အက်ပ်က အသံသွင်းချက် မသိမ်းပါ။","အက်ပ်၏ ကိုယ်ပိုင်အသံကို ညွှန်ကြားချက်ဟု ထင်နိုင်သည်။ <b>နားကြပ်</b>သုံးလျှင် ပိုမှန်သည်။","iPhone / iPad (Safari) တွင် မကောင်းသေးနိုင်ပါ။"],
+  nx:"ထို့နောက် ဘရောက်ဇာက မိုက်ခွင့်ပြုရန် မေးမည်။", later:"နောက်မှ", on:"ဖွင့်မည်", ok:"OK", nomic:"ဤနေရာတွင် မိုက်မသုံးနိုင်၍ အသံညွှန်ကြားချက် ပိတ်ထားသည်။"},
+ lo: {nm:"ຄຳສັ່ງດ້ວຍສຽງ", trial:"ທົດລອງ", nosup:"ບຣາວເຊີນີ້ໃຊ້ບໍ່ໄດ້ (ໃຊ້ Chrome · Edge · Samsung Internet)", off:"ປິດ", wait:"ເວົ້າໄດ້ເລີຍ", helpT:"ເວົ້າແບບນີ້",
+  h:["ເອີ້ນກ່ອນ. Jey ຈະຢຸດ, ຕອບ ແລ້ວລໍຖ້າ","ປະໂຫຍກຕໍ່ໄປ","ປະໂຫຍກກ່ອນ","ປະໂຫຍກນີ້ອີກເທື່ອໜຶ່ງ","ຢຸດ (그만 · 정지)","ຫຼິ້ນຈາກບ່ອນທີ່ເຫັນໃນໜ້າຈໍຕອນນີ້","ຫຼິ້ນຕໍ່ຈາກບ່ອນທີ່ຢຸດ","ບົດຕໍ່ໄປ","ບົດກ່ອນ"],
+  helpP:"ເວົ້າເທື່ອດຽວກໍໄດ້ ເຊັ່ນ “제이야 다음”. 🎧 ໃສ່ຫູຟັງຈະໄດ້ຍິນຊັດກວ່າ.",
+  askT:"ເປີດຄຳສັ່ງດ້ວຍສຽງບໍ?", askL:"ຕອນບົດຮຽນກຳລັງຫຼິ້ນ ໃຫ້ເອີ້ນ “제이야” ແລ້ວ Jey ຈະຢຸດ ແລະຕອບ. ຈາກນັ້ນເວົ້າ “다음”, “이전”, “다시” ຫຼື “멈춰” ກໍຄວບຄຸມໄດ້ໂດຍບໍ່ໃຊ້ມື. ຄຳສັ່ງເປັນຄຳເກົາຫຼີ ຈຶ່ງເປັນການຝຶກເວົ້ານຳ.",
+  li:["ໄມຟັງ <b>ສະເພາະຕອນເປີດແອັບນີ້</b>. ປິດແລ້ວຢຸດທັນທີ.","ເພື່ອປ່ຽນສຽງເປັນຕົວໜັງສື ສຽງຈະຖືກສົ່ງໄປ <b>ບໍລິສັດບຣາວເຊີ (Chrome ແມ່ນ Google)</b>. ແອັບບໍ່ເກັບການບັນທຶກ.","ອາດຟັງສຽງຂອງແອັບເອງເປັນຄຳສັ່ງ. ໃຊ້ <b>ຫູຟັງ</b> ຈະຖືກຕ້ອງກວ່າ.","ໃນ iPhone / iPad (Safari) ອາດຍັງໃຊ້ບໍ່ດີ."],
+  nx:"ຕໍ່ໄປ ບຣາວເຊີຈະຖາມອະນຸຍາດໄມ.", later:"ໄວ້ກ່ອນ", on:"ເປີດ", ok:"ຕົກລົງ", nomic:"ໃຊ້ໄມບ່ອນນີ້ບໍ່ໄດ້ ຈຶ່ງປິດຄຳສັ່ງດ້ວຍສຽງ."}
+};
+const X = VT[LG] || VT.en;
+const MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/></svg>';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
+const sget = k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, sput = (k, v) => { try { v == null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch (e) {} };
+const IMG = "img/jey/jey.webp";
+const st = document.createElement("style"); st.textContent =
+ '.vctag{display:inline-block;vertical-align:2px;margin-left:5px;font-size:11.5px;font-weight:700;line-height:1;padding:3px 7px;border-radius:99px;border:1px solid color-mix(in srgb,#E07A00 55%,transparent);color:#C76A00;background:transparent}' +
+ 'html.vcon #dock .dkbar{box-shadow:0 -6px 22px rgba(10,30,60,.10),0 0 0 2px color-mix(in srgb,' + RED + ' 45%,transparent)}' +
+ '#vcpill{display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--vcb,70px) + 10px);z-index:31;align-items:center;gap:8px;padding:5px 6px 5px 5px;border-radius:999px;background:var(--sheet);color:var(--ink);border:1.5px solid color-mix(in srgb,' + RED + ' 45%,var(--line));box-shadow:0 8px 24px rgba(10,30,60,.18);white-space:nowrap;font-size:13px;max-width:calc(100vw - 24px);box-sizing:border-box;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
+ 'html.vcon.dkon:not(.introon):not(.introwait):not(.lsetson) #vcpill{display:flex}' +
+ '#vcpill .vci{width:28px;height:28px;border-radius:50%;flex:none;display:inline-flex;align-items:center;justify-content:center;background:color-mix(in srgb,' + RED + ' 13%,transparent);color:' + RED + ';font-weight:800;font-size:15px}#vcpill .vci svg{width:15px;height:15px}' +
+ '#vcpill.live .vci{animation:vcpulse 1.6s ease-in-out infinite}@keyframes vcpulse{50%{box-shadow:0 0 0 5px color-mix(in srgb,' + RED + ' 16%,transparent)}}' +
+ '#vcpill .vct{overflow:hidden;text-overflow:ellipsis;min-width:0}#vcpill .vct b{font-weight:700}#vcpill .vct small{color:var(--muted);font-size:12.5px;margin-left:5px}' +
+ '#vcpill .vcoff{flex:none;height:28px;padding:0 11px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}' +
+ '#vcpill.ok{border-color:color-mix(in srgb,#1F9D55 55%,var(--line))}#vcpill.ok .vci{background:color-mix(in srgb,#1F9D55 15%,transparent);color:#1F9D55;animation:none}#vcpill.ok .vct b{color:#1F9D55}' +
+ '#vcpill.wait{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}#vcpill.wait .vci{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}' +
+ '#vchelp{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--vcb,70px) + 58px);z-index:32;width:min(360px,calc(100vw - 32px));max-height:calc(100vh - var(--vcb,70px) - 80px);overflow:auto;box-sizing:border-box;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(10,30,60,.22);padding:12px 16px 10px;font-size:14px}' +
+ '#vchelp .h{display:flex;align-items:center;gap:7px;margin-bottom:6px;font-weight:700;font-size:15.5px}#vchelp .h svg{width:17px;height:17px;color:' + RED + '}' +
+ '#vchelp .r{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--line);color:var(--muted)}#vchelp .r b{min-width:84px;flex:none;color:var(--accent)}#vchelp p{margin:7px 0 0;font-size:12.5px;color:var(--muted)}' +
+ '#vcdim{position:fixed;inset:0;z-index:29;background:rgba(10,20,40,.32);opacity:0;pointer-events:none;transition:opacity .25s}html.vcwait #vcdim{opacity:1}html[data-theme=dark] #vcdim{background:rgba(0,0,0,.5)}@media (prefers-color-scheme:dark){html:not([data-theme=light]) #vcdim{background:rgba(0,0,0,.5)}}' +
+ '#vcmas{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--vcb,70px) + 52px);z-index:33;width:76px;pointer-events:none;animation:vcin .25s ease-out both}@keyframes vcin{from{opacity:0;translate:0 24px}}' +
+ '#vcmas.out{animation:vcout .3s ease-in both}@keyframes vcout{to{opacity:0;translate:0 24px}}' +
+ '#vcmas img{width:76px;height:auto;display:block;filter:drop-shadow(0 6px 10px rgba(10,30,60,.25));transform-origin:50% 100%}#vcmas img.hop{animation:vcjump .75s ease-out}' +
+ '@keyframes vcjump{0%{transform:none}20%{transform:translateY(4%) scale(1.06,.92)}45%{transform:translateY(-30%) scale(.95,1.06)}70%{transform:translateY(0) scale(1.05,.95)}85%{transform:translateY(-6%)}100%{transform:none}}' +
+ 'html.vcwait #vcmas img:not(.hop){animation:vcglow 1.6s ease-in-out infinite}@keyframes vcglow{50%{filter:drop-shadow(0 0 14px rgba(255,214,90,.9)) drop-shadow(0 6px 10px rgba(10,30,60,.25))}}' +
+ '#vcmas .bb{position:absolute;right:70px;bottom:78px;background:var(--sheet);color:var(--ink);border:1.5px solid var(--accent);border-radius:16px 16px 4px 16px;padding:7px 12px;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 6px 18px rgba(10,30,60,.16)}' +
+ '.vcask{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center}.vcask .bg{position:absolute;inset:0;background:rgba(10,20,40,.45)}' +
+ '.vcask .bx{position:relative;width:min(400px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;box-sizing:border-box;background:var(--sheet);color:var(--ink);border-radius:22px;padding:20px 20px 16px;box-shadow:0 20px 60px rgba(0,0,0,.3)}' +
+ '.vcask .ic{width:48px;height:48px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,' + RED + ' 12%,transparent);color:' + RED + ';margin-bottom:10px}.vcask .ic svg{width:26px;height:26px}' +
+ '.vcask h3{margin:0 0 6px;font-size:19px}.vcask .ld{margin:0 0 8px;font-size:14.5px;line-height:1.5}.vcask ul{margin:0;padding:0 0 0 18px;font-size:13.5px;line-height:1.5;color:var(--muted)}.vcask li{margin:3px 0}.vcask li b{color:var(--ink)}' +
+ '.vcask .nx{font-size:12.5px;color:var(--muted);margin:10px 0;text-align:center}.vcask .bt{display:flex;gap:10px}.vcask .bt button{flex:1;height:46px;border-radius:14px;font:inherit;font-size:16px;font-weight:700;background:transparent;cursor:pointer}' +
+ '.vcask .no{border:1px solid var(--line);color:var(--muted)}.vcask .yes{border:2px solid var(--accent);color:var(--accent)}' +
+ '#lsets .row.vcrow .lab small.vcno,#intro .row.vcrow .lab small.vcno{color:' + RED + '}' +
+ /* the playing line's 🔊 = small 제이, hopping onto each new line it follows (only while 음성 명령 is on) */
+ 'html.vcon #view .now>.spk{position:relative;overflow:visible!important;background:transparent!important;border-color:transparent!important;box-shadow:none!important}' +
+ 'html.vcon #view .now>.spk>*{opacity:0}' +
+ 'html.vcon #view .now>.spk::after{content:"";position:absolute;left:-14%;right:-14%;top:-48%;bottom:-6%;background:url(' + IMG + ') center bottom/contain no-repeat;transform-origin:50% 100%;animation:vchop .7s ease-out both;filter:drop-shadow(0 3px 4px rgba(10,30,60,.22));pointer-events:none}' +
+ '@keyframes vchop{0%{transform:translateY(-70%) scale(.85,1.1);opacity:.2}45%{transform:translateY(0) scale(1.12,.86);opacity:1}65%{transform:translateY(-14%) scale(.96,1.05)}85%{transform:translateY(0) scale(1.04,.96)}100%{transform:none}}';
+document.head.appendChild(st);
+/* the pill, list and 제이 stand on the dock's real top edge */
+setInterval(() => { if (!H.classList.contains("vcon")) return; const d = document.querySelector("#dock .dkbar"); if (!d || !d.offsetParent) return; const k = parseFloat(getComputedStyle(H).zoom) || 1, v = Math.max(0, Math.round(innerHeight - d.getBoundingClientRect().top / k)) + "px"; if (H.style.getPropertyValue("--vcb") !== v) H.style.setProperty("--vcb", v); }, 300);
+/* the last way of listening (one line / 묶음 / 연속), for 시작 */
+const mdOf = () => P.mode === "single" ? "one" : P.mode === "chain" ? "chain" : "bundle";
+let lastMd = "one"; setInterval(() => { if (P.mode) lastMd = mdOf(); }, 400);
+let on = false, rec = null, live = false, ends = [], waitT = 0, wasPlay = false, mas = null, okT = 0, sess = 0;
+const dim = document.createElement("div"); dim.id = "vcdim"; document.body.appendChild(dim);
+const pill = document.createElement("div"); pill.id = "vcpill"; pill.setAttribute("role", "status"); document.body.appendChild(pill);
+const IDLE = '<b lang="ko">“제이야”</b><small lang="ko">→ 다음 · 이전 · 다시 · 멈춰</small>';
+const pset = (cls, ico, html) => { pill.className = (live ? "live " : "") + cls; pill.innerHTML = '<span class="vci">' + ico + '</span><span class="vct">' + html + '</span><button type="button" class="vcoff">' + esc(X.off) + '</button>'; };
+const idle = () => { if (waitT) return; pset("", MIC, IDLE); };
+const flash = t => { clearTimeout(okT); pset("ok", "✓", '<b lang="ko">“' + t + '”</b>'); okT = setTimeout(idle, 1600); };
+pill.addEventListener("click", e => { if (e.target.closest(".vcoff")){ setOn(false); return; } const hp = document.getElementById("vchelp"); if (hp){ hp.remove(); return; }
+ const W = ["제이야", "다음", "이전", "다시", "멈춰", "시작", "계속", "다음 묶음", "이전 묶음"];
+ const d = document.createElement("div"); d.id = "vchelp"; d.innerHTML = '<div class="h">' + MIC + esc(X.helpT) + ' <span class="vctag">' + esc(X.trial) + '</span></div>' +
+  W.map((w, i) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(X.h[i]) + '</span></div>').join("") + '<p>' + esc(X.helpP) + '</p>';
+ d.addEventListener("click", () => d.remove()); document.body.appendChild(d); });
+/* commands (Korean; a few English-sounding words as the Korean recogniser writes them) */
+const CMD = [["nb", /^(다음묶음|다음과|다음단원|다음레슨|다음수업)$/], ["pb", /^(이전묶음|앞묶음|전묶음|이전과|이전단원|이전레슨)$/], ["next", /^(다음|다음거|다음문장|넘겨|넘어가|넥스트|next)$/], ["prev", /^(이전|이전거|이전문장|앞에|앞으로|뒤로|전|백|back)$/],
+ ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/]];
+const LAB = {nb: "다음 묶음", pb: "이전 묶음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작"};
+/* RYU: "제이야". The recogniser may write it 제이야 / 제이 야 / J야 / 재이야 / 제이아 */
+const WAKE = /(제이|재이|쟤이|J|j|jay|Jay)\s?(야|아|이야)|제이(?=\s*(다음|이전|다시|멈춰|그만|정지|계속|시작|재생))/;
+const norm = s => s.toLowerCase().replace(/[\s.,!?~·'"]/g, "").replace(/(요|해줘|해주세요|해요|주세요)$/, "");
+const find = (s, loose) => { const n = norm(s); for (const [k, re] of CMD) if (re.test(n)) return k;
+ if (loose) for (const [k, re] of CMD){ const w = re.source.slice(2, -2).split("|"); if (w.some(x => x.length > 1 && n.includes(x))) return k; } return null; };
+const inView = el => { if (!el || !el.isConnected || !el.offsetParent) return false; const r = el.getBoundingClientRect(); return r.bottom > 40 && r.top < innerHeight - 60; };
+const S = () => (window.JC && window.JC.S) || {};
+/* the lines (or cards) 묶음 재생 would play, in order (= core play queue()) */
+function items(){ if (S().mode === "cards") return [...document.querySelectorAll("#view .wcard")];
+ const lis = document.querySelector("#view .dlg.lis"); return [...document.querySelectorAll(lis ? "#view .dlg.lis [data-say]" : "#view [data-say]")].filter(el => lis || !el.closest(".dlg")); }
+function topItem(its){ const sk = document.getElementById("stick"), T = sk && !sk.hidden ? Math.max(0, sk.getBoundingClientRect().bottom) : 0;
+ const R = el => el.offsetParent ? el.getBoundingClientRect() : null;
+ let j = its.findIndex(el => { const r = R(el); return r && r.top >= T - 8 && r.top < innerHeight * .75; });   // the first one that starts on screen
+ if (j < 0) j = its.findIndex(el => { const r = R(el); return r && r.bottom > T + 24 && r.top < innerHeight * .75; });   // else one cut at the top
+ return its[Math.max(0, j)]; }
+function run(k){ if (H.classList.contains("lsetson")) return;
+ if (k === "next" || k === "prev"){ if (P.mode){ if (P.paused) PL.togglePause(); PL.skipBy(k === "next" ? 1 : -1); } else { run("start"); return; } }
+ else if (k === "again"){ if (!P.mode){ run("start"); return; }
+  const cur = document.querySelector("#view .now");
+  if (P.mode === "single"){ if (cur){ PL.stopPlay(); if (cur.classList.contains("wcard")) PL.playCard(cur); else PL.playSingle(cur); } }
+  else if (cur){ P.jumpEl = cur; P.skip = 1; if (P.paused) PL.togglePause(); PL.quiet(); } }   // the list plays this line again from its start
+ else if (k === "stop"){ if (P.mode && !P.paused) PL.togglePause(); }
+ /* 계속: the paused line only while it is still on screen; after the page moved = 시작 (what is on screen now) */
+ else if (k === "go"){ if (P.mode && inView(document.querySelector("#view .now"))){ if (P.paused) PL.togglePause(); } else { run("start"); return; } }
+ /* 시작: from the line now at the top of the screen, the way the user was listening */
+ else if (k === "start"){ const md = P.mode ? mdOf() : lastMd; if (P.mode) PL.stopPlay(); const its = items();
+  if (!its.length){ if (document.querySelector("#ctlrep:not([hidden])")) PL.playBundle(false); }
+  else { const el = topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
+ else if (k === "nb" || k === "pb"){ const was = !!P.mode; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
+  if (was) setTimeout(() => { if (!P.mode) PL.playBundle(false); }, 700); }
+ flash(LAB[k]); }
+/* 제이야 */
+const ANS = ["네!", "부르셨어요?", "안녕하세요!", "네, 말씀하세요!", "네에~"]; let ansLast = "";
+function say(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
+function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
+const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "go";
+function wake(cmd){ clearTimeout(waitT); waitT = 0;
+ if (!mas) wasPlay = !!P.mode && !P.paused; if (P.mode && !P.paused) PL.togglePause();
+ if (!mas){ mas = document.createElement("div"); mas.id = "vcmas"; mas.innerHTML = '<div class="bb" lang="ko"></div><img src="' + IMG + '" alt="">'; document.body.appendChild(mas); }
+ const im = mas.querySelector("img"); im.classList.remove("hop"); void im.offsetWidth; im.classList.add("hop"); im.addEventListener("animationend", () => im.classList.remove("hop"), {once: true});
+ if (cmd){ mas.querySelector(".bb").textContent = "네!"; setTimeout(() => { if (P.mode && P.paused && wasPlay && resumes(cmd)) PL.togglePause(); run(cmd); setTimeout(masOff, 900); }, 250); return; }
+ H.classList.add("vcwait"); const c = ANS.filter(x => x !== ansLast), a = c[Math.floor(Math.random() * c.length)]; ansLast = a; mas.querySelector(".bb").textContent = a; say(a);
+ pill.className = "wait" + (live ? " live" : ""); pill.innerHTML = '<span class="vci">' + MIC + '</span><span class="vct"><b>' + esc(X.wait) + '</b><small lang="ko">다음 · 이전 · 다시 · 멈춰 · 시작</small></span><button type="button" class="vcoff">' + esc(X.off) + '</button>';
+ waitT = setTimeout(() => { waitT = 0; masOff(); idle(); if (wasPlay && P.mode && P.paused) PL.togglePause(); }, 8000); }
+function heard(t){ if (!t) return;
+ const w = t.match(WAKE); if (w){ wake(find(t.slice(t.indexOf(w[0]) + w[0].length), true)); return; }
+ if (waitT){ const k = find(t, true); if (!k) return; clearTimeout(waitT); waitT = 0; if (wasPlay && P.mode && P.paused && resumes(k)) PL.togglePause(); run(k); setTimeout(masOff, 700); return; }
+ const k = find(t, false); if (k) run(k); }
+/* the recogniser: acts on the words while they are still being said (iPhone gives the final result 1–2 s late);
+   a command counts only after "제이야" (the lesson's own Korean voice can not set one off) */
+function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
+ try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 2; } catch (e) { rec = null; return; }
+ rec.onstart = () => { live = true; pill.classList.add("live"); };
+ const hs = {}; rec.onresult = e => { if (my !== sess) return; for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], t = r[0].transcript.trim(), hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
+   const w = t.match(WAKE);
+   if (w){ const rest = t.slice(t.indexOf(w[0]) + w[0].length), k = find(rest, true); if (!hh.w){ hh.w = 1; if (k){ hh.end = 1; wake(k); } else wake(null); } else if (k && waitT){ hh.end = 1; heard(rest); } if (r.isFinal) hh.end = 1; continue; }
+   if (waitT){ const k = find(t, true); if (k){ hh.end = 1; heard(t); } else if (r.isFinal) hh.end = 1; continue; }
+   if (r.isFinal) hh.end = 1; } };
+ rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed"){ setOn(false); put(OK, null); alert0(X.nomic); } };
+ rec.onend = () => { live = false; pill.classList.remove("live"); rec = null; if (!on) return; const n = Date.now(); ends = ends.filter(x => n - x < 10000); ends.push(n); setTimeout(start, ends.length > 6 ? 3000 : 80); };
+ try { rec.start(); } catch (e) { rec = null; } }
+function stop(){ sess++; if (rec){ try { rec.abort(); } catch (e) {} rec = null; } live = false; }
+document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
+function alert0(t){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx"><div class="ic">' + MIC + '</div><p class="ld">' + esc(t) + '</p><div class="bt"><button type="button" class="yes">' + esc(X.ok) + '</button></div></div>'; d.addEventListener("click", e => { if (e.target.closest(".yes,.bg")) d.remove(); }); document.body.appendChild(d); }
+function setOn(v){ on = !!v && !!SR; sput(KEY, on ? "1" : null); H.classList.toggle("vcon", on); clearTimeout(waitT); waitT = 0; masOff(); const hp = document.getElementById("vchelp"); if (hp) hp.remove();
+ if (on){ idle(); start(); } else stop();
+ document.querySelectorAll("#lsets [data-vc],#intro [data-vc]").forEach(b => { b.classList.toggle("on", on); b.setAttribute("aria-checked", on); }); }
+function ask(){ const d = document.createElement("div"); d.className = "vcask"; d.innerHTML = '<div class="bg"></div><div class="bx" role="dialog" aria-modal="true"><div class="ic">' + MIC + '</div><h3>' + esc(X.askT) + ' <span class="vctag">' + esc(X.trial) + '</span></h3>' +
+  '<p class="ld">' + esc(X.askL) + '</p><ul>' + X.li.map(l => '<li>' + l + '</li>').join("") + '</ul>' +
+  '<p class="nx">' + esc(X.nx) + '</p><div class="bt"><button type="button" class="no">' + esc(X.later) + '</button><button type="button" class="yes">' + esc(X.on) + '</button></div></div>';
+ d.addEventListener("click", e => { if (e.target.closest(".no,.bg")){ d.remove(); return; } if (e.target.closest(".yes")){ d.remove(); put(OK, "1"); setOn(true); } });
+ d.addEventListener("keydown", e => e.stopPropagation(), true); document.body.appendChild(d); const y = d.querySelector(".yes"); if (y) y.focus(); }
+/* the row on the learning-setup card (intro and the ⚙ sheet redraw the card on each change, so it is put back each time), after 뜻 음성 */
+const ROW = () => '<div class="row vcrow"><div class="lab">' + esc(X.nm) + '<span class="vctag">' + esc(X.trial) + '</span>' + (SR ? '<small lang="ko">음성 명령 · “제이야” → 다음 · 이전 · 다시 · 멈춰</small>' : '<small class="vcno">' + esc(X.nosup) + '</small>') + '</div><button type="button" class="sw' + (on ? " on" : "") + '" data-vc role="switch" aria-checked="' + on + '" aria-label="' + esc(X.nm) + '"' + (SR ? "" : " disabled") + '></button></div>';
+new MutationObserver(() => { document.querySelectorAll("#lsets .passbody,#intro .pass .passbody").forEach(b => { if (b.querySelector(".vcrow")) return;
+ const vr = b.querySelector("[data-voice]"), r = vr && vr.closest(".row"); if (r) r.insertAdjacentHTML("afterend", ROW()); else b.insertAdjacentHTML("beforeend", ROW()); }); }).observe(document.body, {childList: true, subtree: true});
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#lsets [data-vc],#intro [data-vc]"); if (!b) return; e.preventDefault(); e.stopPropagation(); if (!SR) return; if (on) setOn(false); else if (get(OK)) setOn(true); else ask(); }, true);
+window.JC_VC = {on: () => on, set: setOn, heard};
+if (sget(KEY) && get(OK) && SR){ on = true; H.classList.add("vcon"); idle(); start(); document.addEventListener("pointerdown", () => { if (on && !rec) start(); }, {once: true}); } else idle();
+})();

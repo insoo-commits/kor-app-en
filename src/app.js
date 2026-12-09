@@ -87,6 +87,7 @@ let loLbl = document.getElementById("loLbl");   // taken at start: on a phone th
 const AP = makeAudioPack({db: "koen-audio"});   // clips come in one pack per lesson (v0.5)
 /* playback = core play (src/core/play.js, 2026-11-28); this app keeps the audio pack (AP) and flipCard */
 const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a)});
+window.JC_PL = PL;   // v1.132.0: for the voice commands (src/vc.js)
 const {P, markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem, playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause} = PL;
 /* pair box: data-say only for the moment playSingle reads it, so the pairs never join 묶음 재생 */
 const pairPlay = ev => { const el = ev.currentTarget; el.dataset.say = el.dataset.ps; playSingle(el); delete el.dataset.say; };
