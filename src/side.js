@@ -343,3 +343,15 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
     if (Math.abs(d) > .5) n.style.setProperty("margin-top", (parseFloat(getComputedStyle(n).marginTop) + d).toFixed(1) + "px", "important"); }); }
   function sched(){ if (!q) q = requestAnimationFrame(() => setTimeout(run, 60)); }
   const v = document.getElementById("view"); if (v) new MutationObserver(sched).observe(v, {childList: true, subtree: true}); addEventListener("resize", sched); if (document.fonts && document.fonts.ready) document.fonts.ready.then(sched); sched(); })();
+/* v1.137.5 RYU 2026-12-10 (= SpeakWorld v1.139.3): the sticky band's end | lines sit the same distance from the first and last tab TEXT as the
+   inner | lines (tab buttons are equal width, so 4-letter 기초회화 vs 3-letter 도움말 looked uneven). When the row is wider than the band (› arrow; Jey PC today) only the left line moves, and only while the row is at its start. */
+(() => { let q = 0;
+  const txt = b => { for (const n of b.childNodes){ if (n.nodeType === 3 && n.textContent.trim()){ const r = document.createRange(); r.selectNodeContents(n); const R = r.getBoundingClientRect(); if (R.width) return R; } }
+    const s = b.querySelector("span,b"); return (s || b).getBoundingClientRect(); };
+  function run(){ q = 0; const hs = document.querySelector("#stick .hs"), G = document.getElementById("stickG"), g = [...document.querySelectorAll("#stickG .group")].filter(x => x.offsetWidth);
+    if (!hs || !G || g.length < 2) return; const off = () => { hs.style.removeProperty("--hsl"); hs.style.removeProperty("--hsr"); };
+    const ov = G.scrollWidth > G.clientWidth + 1; if (ov && G.scrollLeft > 1) return off();
+    const R = hs.getBoundingClientRect(); if (!R.width || !hs.offsetWidth) return; const z = R.width / hs.offsetWidth, a = txt(g[0]), b = txt(g[g.length - 1]), d = g[1].getBoundingClientRect().left - a.right;
+    if (!(d > 0)) return off(); hs.style.setProperty("--hsl", ((a.left - d - R.left) / z).toFixed(1) + "px"); if (ov) hs.style.removeProperty("--hsr"); else hs.style.setProperty("--hsr", ((R.right - b.right - d) / z).toFixed(1) + "px"); }
+  function sched(){ if (!q) q = requestAnimationFrame(() => { run(); setTimeout(run, 400); }); }
+  addEventListener("scroll", sched, {passive: true, capture: true}); addEventListener("resize", sched); if (document.fonts && document.fonts.ready) document.fonts.ready.then(sched); })();
