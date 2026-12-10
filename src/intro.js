@@ -563,6 +563,8 @@ if (st === "open" || (location.hash.length <= 1 && st !== "closed")) open();
 try { if (sessionStorage.getItem("jc-tolangs")){ sessionStorage.removeItem("jc-tolangs"); if (box) setTimeout(toLangs, 450); } } catch (e) {}
 /* v1.57.0 (RYU 2026-12-02): from the lessons back to the intro = a fresh page load (as the first visit), so nothing of the lesson screen
    (the blurred top on iPad, scroll, sticky bar) carries over into the intro. The page opens on the intro (jc-intro "open", see above). */
+/* v1.135.0 RYU 2026-12-10: voice 크게 / 작게 = one text-size step (A− A A+ A++) */
+window.JC.fzStep = d => { const L = [0.9, 1, 1.15, 1.3]; let i = L.indexOf(fz()); if (i < 0) i = 1; const j = Math.max(0, Math.min(L.length - 1, i + d)); if (j !== i){ S.fz = L[j]; JC.save(); JC.applyPrefs(); if (sbox) setsDraw(); if (box) render(); } return ["A−", "A", "A+", "A++"][j]; };
 window.JC.introClose = () => { if (box) close(); };   // v1.134.0: voice commands 문장 · 단어 · 퀴즈 · 찾기 from the intro
 window.JC.intro = () => { if (box) return; try { sessionStorage.setItem("jc-intro", "open"); } catch (e) { open(); return; }
   try { window.scrollTo(0, 0); } catch (e) {} location.reload(); };   // v1.63.3: at the top first, as PhasaKAO v3.48: iOS brings a reloaded page back to its scroll place, under the intro
