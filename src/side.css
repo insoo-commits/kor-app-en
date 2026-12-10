@@ -1,6 +1,6 @@
 /* v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.120–v1.139): PC side panels (src/side.js "sidep"), family look (SW v1.135.0), 기기 연결 sheet (#sysh). Jey only. */
 html.hasside body #app#app#app#app#app#app{max-width:var(--sidepw)!important}
-html.tabz{zoom:.92}
+html.tabz{zoom:.85}   /* v1.137.2 RYU 2026-12-10 ("태블릿 가로화면도 SW처럼 글자 크기 한단계 줄여줘"): .92 → .85 */
 .sidep{position:fixed;top:92px;z-index:30;color:var(--ink);font-variant-numeric:tabular-nums;--sb:color-mix(in srgb,var(--accent) 9%,#fff);--sl:color-mix(in srgb,var(--accent) 24%,#fff);--sa:var(--accent)}
 .sidep[hidden]{display:none}.sidep *{box-sizing:border-box}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sidep{--sb:color-mix(in srgb,var(--accent) 16%,#1A1B1D);--sl:color-mix(in srgb,var(--accent) 34%,#1A1B1D);--sa:color-mix(in srgb,var(--accent) 55%,#fff)}}
