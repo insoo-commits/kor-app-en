@@ -199,3 +199,6 @@
 § #view .info .ibml::before{width:3px!important}
 /* v1.137.0 RYU 2026-12-10 ("왼쪽 선도 빼줘"): mouse-over on the word card head (and the other card rows) = tint only, no 3px inner line beside the card's bar */
 @media (hover:hover) and (pointer:fine){§ .sec .word.wc>.line.head:not(.now):hover{box-shadow:none!important}§ #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover,§ .pairs.pc .pv:not(.now):not(.playing):hover{box-shadow:none!important}}
+/* v1.137.3 내 진도: "10.5% 56 / 532" stays on one line (SW: nowrap + ellipsis) */
+§ .mine .mn:not(.mn-nx)>b{flex-wrap:nowrap!important;white-space:nowrap!important;min-width:0;max-width:100%;overflow:hidden}
+§ .mine .mn:not(.mn-nx)>b>em{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important;flex:0 1 auto}
