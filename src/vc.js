@@ -80,6 +80,19 @@ const VT = {
   nx:"ຕໍ່ໄປ ບຣາວເຊີຈະຖາມອະນຸຍາດໄມ.", later:"ໄວ້ກ່ອນ", on:"ເປີດ", ok:"ຕົກລົງ", nomic:"ໃຊ້ໄມບ່ອນນີ້ບໍ່ໄດ້ ຈຶ່ງປິດຄຳສັ່ງດ້ວຍສຽງ."}
 };
 const X = VT[LG] || VT.en;
+/* v1.134.0 RYU 2026-12-10 (= SpeakWorld v1.127.0): 중지 (full stop) + screens 문장 · 단어 · 퀴즈 · 홈 · 설정 · 찾기. Their list lines: [중지, 홈, 설정, 찾기]
+   and the two group names; 문장 · 단어 · 퀴즈 take the mode buttons' own words */
+const VT2 = {en: [["Stop playing completely", "Home screen", "Study settings (say again = close)", "Search · Translate"], ["Playback", "Screens"]],
+ zh: [["完全停止播放", "首页", "学习设置（再说一次 = 关闭）", "查找 · 翻译"], ["播放", "画面"]],
+ vi: [["Dừng hẳn việc phát", "Màn hình đầu", "Cài đặt học (nói lại = đóng)", "Tìm · Dịch"], ["Phát", "Màn hình"]],
+ uz: [["Ijroni butunlay toʻxtatish", "Bosh ekran", "Oʻqish sozlamalari (yana = yopish)", "Qidirish · Tarjima"], ["Ijro", "Ekranlar"]],
+ bn: [["বাজানো পুরোপুরি বন্ধ", "শুরুর পাতা", "শেখার সেটিংস (আবার বললে বন্ধ)", "খোঁজা · অনুবাদ"], ["বাজানো", "পাতা"]],
+ mn: [["Тоглуулахыг бүрэн зогсоох", "Нүүр хуудас", "Суралцах тохиргоо (дахин = хаах)", "Хайх · Орчуулах"], ["Тоглуулах", "Дэлгэц"]],
+ ne: [["बजाउन पूरै बन्द", "सुरुको पृष्ठ", "सिकाइ सेटिङ (फेरि भने बन्द)", "खोज · अनुवाद"], ["बजाउने", "पृष्ठ"]],
+ hi: [["चलाना पूरी तरह बंद", "शुरुआती पेज", "सीखने की सेटिंग (फिर कहें = बंद)", "खोज · अनुवाद"], ["चलाना", "पेज"]],
+ my: [["ဖွင့်ခြင်းကို လုံးဝရပ်", "ပင်မစာမျက်နှာ", "လေ့လာမှု ဆက်တင် (ထပ်ပြော = ပိတ်)", "ရှာ · ဘာသာပြန်"], ["ဖွင့်ခြင်း", "စာမျက်နှာ"]],
+ lo: [["ຢຸດການຫຼິ້ນທັງໝົດ", "ໜ້າທຳອິດ", "ຕັ້ງຄ່າການຮຽນ (ເວົ້າອີກ = ປິດ)", "ຊອກ · ແປ"], ["ຫຼິ້ນ", "ໜ້າຈໍ"]]};
+const X2 = VT2[LG] || VT2.en;
 const MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/></svg>';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
 const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
@@ -98,6 +111,8 @@ const st = document.createElement("style"); st.textContent =
  '#vcpill.wait{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}#vcpill.wait .vci{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}' +
  '#vchelp{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--vcb,70px) + 58px);z-index:32;width:min(360px,calc(100vw - 32px));max-height:calc(100vh - var(--vcb,70px) - 80px);overflow:auto;box-sizing:border-box;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(10,30,60,.22);padding:12px 16px 10px;font-size:14px}' +
  '#vchelp .h{display:flex;align-items:center;gap:7px;margin-bottom:6px;font-weight:700;font-size:15.5px}#vchelp .h svg{width:17px;height:17px;color:' + RED + '}' +
+ '#vchelp{max-height:calc(100vh - var(--vcb,70px) - 74px);overflow:auto;overscroll-behavior:contain}#vchelp .g{margin:10px 0 2px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em}' +
+ '@media (min-width:700px){#vchelp{width:min(640px,calc(100vw - 32px))}#vchelp .cols{display:grid;grid-template-columns:1.15fr 1fr;gap:0 22px}}' +
  '#vchelp .r{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--line);color:var(--muted)}#vchelp .r b{min-width:84px;flex:none;color:var(--accent)}#vchelp p{margin:7px 0 0;font-size:12.5px;color:var(--muted)}#vchelp p.hd{font-style:italic}' +
  '#vcdim{position:fixed;inset:0;z-index:29;background:rgba(10,20,40,.32);opacity:0;pointer-events:none;transition:opacity .25s}html.vcwait #vcdim{opacity:1}html[data-theme=dark] #vcdim{background:rgba(0,0,0,.5)}@media (prefers-color-scheme:dark){html:not([data-theme=light]) #vcdim{background:rgba(0,0,0,.5)}}' +
  '#vcmas{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--vcb,70px) + 52px);z-index:33;width:76px;pointer-events:none;animation:vcin .25s ease-out both}@keyframes vcin{from{opacity:0;translate:0 24px}}' +
@@ -132,23 +147,28 @@ const pset = (cls, ico, html) => { pill.className = (live ? "live " : "") + cls;
 const idle = () => { if (waitT) return; pset("", MIC, IDLE); };
 const flash = t => { clearTimeout(okT); pset("ok", "✓", '<b lang="ko">“' + t + '”</b>'); okT = setTimeout(idle, 1600); };
 pill.addEventListener("click", e => { if (e.target.closest(".vcoff")){ setOn(false); return; } const hp = document.getElementById("vchelp"); if (hp){ hp.remove(); return; }
- const W = ["제!이!야!", "다음", "이전", "다시", "멈춰", "시작", "계속", "처음", "건너", "돌아"];
+ const W = ["제!이!야!", "다음", "이전", "다시", "멈춰", "시작", "계속", "처음", "건너", "돌아"], row = (w, t) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(t) + '</span></div>';
+ const ml = (m, f) => { const b = document.querySelector('.seg button[data-mode="' + m + '"] .ll'); return (b && b.textContent.trim()) || f; };
  const d = document.createElement("div"); d.id = "vchelp"; d.innerHTML = '<div class="h">' + MIC + esc(X.helpT) + ' <span class="vctag">' + esc(X.trial) + '</span></div>' +
-  W.map((w, i) => '<div class="r"><b lang="ko">“' + w + '”</b><span>' + esc(X.h[i]) + '</span></div>').join("") + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
+  row(W[0], X.h[0]) + '<div class="cols"><div><div class="g">' + esc(X2[1][0]) + '</div>' + [1, 2, 3, 4, 6].map(i => row(W[i], X.h[i])).join("") + row("중지", X2[0][0]) + [5, 7, 8, 9].map(i => row(W[i], X.h[i])).join("") + '</div>' +
+  '<div><div class="g">' + esc(X2[1][1]) + '</div>' + row("문장", ml("learn", "Sentences")) + row("단어", ml("cards", "Words")) + row("퀴즈", ml("quiz", "Quiz")) + row("홈", X2[0][1]) + row("설정", X2[0][2]) + row("찾기", X2[0][3]) + '</div></div>' + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
  d.addEventListener("click", () => d.remove()); document.body.appendChild(d); });
 /* commands (Korean; a few English-sounding words as the Korean recogniser writes them) */
 /* v1.132.4 RYU 2026-12-09 (= SpeakWorld v1.117.8): 다음 묶음 / 이전 묶음 → 건너 / 돌아 ("다음 묶음" ran 다음 at once: words act while still being said);
    처음 = the first sentence of this lesson, the way of listening kept (like 시작) */
 const CMD = [["nb", /^(건너|건너가|건너뛰어|건너뛰기|건너요)$/], ["pb", /^(돌아|돌아가|돌아가기|돌아와)$/], ["first", /^(처음|처음부터|맨처음|첨)$/], ["next", /^(다음|다음거|다음문장|넘겨|넘어가|넥스트|next)$/], ["prev", /^(이전|이전거|이전문장|앞에|앞으로|뒤로|전|백|back)$/],
- ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/]];
-const LAB = {nb: "건너", pb: "돌아", first: "처음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작"};
+ ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/],
+ /* v1.134.0 RYU 2026-12-10: 중지 = full stop (멈춰 only pauses) + screens */
+ ["halt", /^(중지|중지해|완전정지|끝|끝내|끝내기|종료)$/], ["m_learn", /^(문장|문장연습|문장으로|문장연습으로|문장화면)$/], ["m_cards", /^(단어|단어카드|단어로|단어카드로|단어화면|카드)$/], ["m_quiz", /^(퀴즈|확인퀴즈|퀴즈로|퀴즈화면|문제)$/],
+ ["home", /^(홈|홈으로|홈화면|인트로|처음화면|첫화면)$/], ["sets", /^(설정|학습설정|설정화면|세팅|옵션)$/], ["srch", /^(찾기|번역|검색|찾기화면|번역화면|찾아|찾아줘)$/]];
+const LAB = {nb: "건너", pb: "돌아", first: "처음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작", halt: "중지", m_learn: "문장", m_cards: "단어", m_quiz: "퀴즈", home: "홈", sets: "설정", srch: "찾기"};
 /* RYU: "제이야". The recogniser may write it 제이야 / 제이 야 / J야 / 재이야 / 제이아 */
 /* v1.132.2 RYU 2026-12-09 (= SpeakWorld v1.117.5, "특히 제이는 반응을 안 해"): the name is found more loosely. The recogniser often writes a short
    name a little wrong (재이야, 제이 아, 제야, J야 …), so the words are also compared sound by sound (자모): two syllables in a row within one sound
    of 제·이, followed by a calling ending (아/야), a command or nothing; every alternative is checked; Chrome 140+ is told to expect the name
    (SpeechRecognitionPhrase, dropped on "phrases-not-supported"); a fresh listening session every ~25 s at a quiet moment (long Chrome sessions
    drift while they write down the lesson's own sound); the command list shows what was heard lately. */
-const WAKE = /(제이|재이|쟤이|J|j|jay|Jay)\s?(야|아|이야)|제야|재야|\bjay\b|제이(?=\s*(다음|이전|다시|멈춰|그만|정지|계속|시작|재생))/i, WJ = [[12, 5, 0], [11, 20, 0]], VOC = /^[아야]/;
+const WAKE = /(제이|재이|쟤이|J|j|jay|Jay)\s?(야|아|이야)|제야|재야|\bjay\b|제이(?=\s*(다음|이전|다시|멈춰|그만|정지|계속|시작|재생|중지|문장|단어|퀴즈|홈|설정|찾기))/i, WJ = [[12, 5, 0], [11, 20, 0]], VOC = /^[아야]/;
 const jm = c => { const k = c.charCodeAt(0) - 0xAC00; return k < 0 || k > 11171 ? null : [Math.floor(k / 588), Math.floor(k % 588 / 28), k % 28]; };
 function wk(t){ const w = t.match(WAKE); if (w) return t.indexOf(w[0]) + w[0].length;
  const H = []; for (let i = 0; i < t.length; i++){ const j = jm(t[i]); if (j) H.push([j, i]); }
@@ -171,7 +191,16 @@ function topItem(its){ const sk = document.getElementById("stick"), T = sk && !s
  if (j < 0) j = its.findIndex(el => { const r = R(el); return r && r.bottom > T + 24 && r.top < innerHeight * .75; });   // else one cut at the top
  return its[Math.max(0, j)]; }
 let fMd = null;
-function run(k){ if (H.classList.contains("lsetson")) return;
+function run(k){
+ /* v1.134.0: screen commands first leave whatever covers the page (settings sheet, intro, Search · Translate) */
+ if (k === "sets"){ if (H.classList.contains("lsetson")){ window.LSETS && LSETS.close(); } else { if (P.mode && !P.paused) PL.togglePause(); window.LSETS && LSETS.open(); } flash(LAB[k]); return; }
+ if (k === "halt" || k === "home" || k === "srch" || /^m_/.test(k)){ if (H.classList.contains("lsetson") && window.LSETS) LSETS.close(); try { if (P.mode) PL.stopPlay(); } catch (e) {}
+  const intro = H.classList.contains("introon"), leave = () => { if (intro && window.JC && JC.introClose) JC.introClose(); };
+  if (k === "home"){ if (!intro){ const h = document.querySelector("#dock .dkhome"); if (h) h.click(); else if (window.JC && JC.intro) JC.intro(); } }
+  else if (k === "srch"){ leave(); setTimeout(() => { if (!H.classList.contains("xlon") && window.XLATE) XLATE.open(); }, intro ? 900 : 0); }
+  else if (k !== "halt"){ const m = k.slice(2); leave(); setTimeout(() => { if (H.classList.contains("xlon") && window.APP_LEAVE) APP_LEAVE(); const b = document.querySelector('.seg button[data-mode="' + m + '"]'); if (b && S().mode !== m) b.click(); }, intro ? 400 : 0); }
+  flash(LAB[k]); return; }
+ if (H.classList.contains("lsetson")) return;
  if (k === "next" || k === "prev"){ if (P.mode){ if (P.paused) PL.togglePause(); PL.skipBy(k === "next" ? 1 : -1); } else { run("start"); return; } }
  else if (k === "again"){ if (!P.mode){ run("start"); return; }
   const cur = document.querySelector("#view .now");
@@ -201,7 +230,7 @@ function prime(){ if (!on) return; try { PL.prime && PL.prime(); } catch (e) {} 
 function say(a){ try { ansEl(); ansA.pause(); ansA.volume = 1; ansA.src = "img/jey/ans/" + a[1] + ".mp3"; let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
 function tts(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
-const resumes = k => k !== "stop" && k !== "next" && k !== "prev" && k !== "again" && k !== "start" && k !== "first" && k !== "go";
+const resumes = k => k === "nb" || k === "pb";   // v1.134.0: every other command decides playback itself
 function wake(cmd){ clearTimeout(waitT); waitT = 0;
  if (!mas) wasPlay = !!P.mode && !P.paused; if (P.mode && !P.paused) PL.togglePause();
  if (!mas){ mas = document.createElement("div"); mas.id = "vcmas"; mas.innerHTML = '<div class="bb" lang="ko"></div><img src="' + IMG + '" alt="">'; document.body.appendChild(mas); }
@@ -218,7 +247,7 @@ function heard(t){ if (!t) return;
    a command counts only after "제이야" (the lesson's own Korean voice can not set one off) */
 function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
  try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 5; } catch (e) { rec = null; return; }
- if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
+ if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아", "중지", "문장", "단어", "퀴즈", "홈", "설정", "찾기"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
  rec.onstart = () => { live = true; stopAsk = 0; recT = resT = Date.now(); pill.classList.add("live"); };
  const hs = {}; rec.onresult = e => { if (my !== sess) return; resT = Date.now(); for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
    let t = r[0].transcript.trim(); for (let a = 1; a < r.length; a++){ const x = (r[a].transcript || "").trim(); if (wk(t) < 0 && wk(x) >= 0) t = x; }
