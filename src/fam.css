@@ -205,3 +205,6 @@
 /* v1.137.3 RYU 2026-12-10 ("패드 세로화면과 폰에서도 글씨 크기를 한단계 작게"): portrait tablet + phone lesson text one step (×.9) smaller */
 @media (orientation:portrait){html.tab #view .line .lm>:is(.k,.p,.m),html.tab #view .whb>.k,html.tab #view .whb .ehs>:is(.p,.m),html.tab #view .wcard .fr>:is(.k,.fp),html.tab #view .wcard .bk>:is(.p,.m),html.tab #view .gl.chips,html.tab #lhead p.intro,html.tab #view .qz-ask,html.tab #view .qz-opts button{zoom:.9}}
 @media (max-width:600px){html:not(.tab) #view .line .lm>:is(.k,.p,.m),html:not(.tab) #view .whb>.k,html:not(.tab) #view .whb .ehs>:is(.p,.m),html:not(.tab) #view .wcard .fr>:is(.k,.fp),html:not(.tab) #view .wcard .bk>:is(.p,.m),html:not(.tab) #view .gl.chips,html:not(.tab) #view .qz-ask,html:not(.tab) #view .qz-opts button{zoom:.9}}
+/* v1.137.5 (RYU 2026-12-10, = SW v1.139.3): sticky band end | lines same distance from first/last tab text (set by side.js) */
+html body #app#app#app#app#app#app#app#app #stick .hs[style*="--hsl"]::before{left:var(--hsl,0px)!important;right:auto!important}
+html body #app#app#app#app#app#app#app#app #stick .hs[style*="--hsl"]::after{right:var(--hsr,0px)!important;left:auto!important}
