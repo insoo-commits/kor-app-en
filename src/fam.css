@@ -222,3 +222,6 @@ html body #app#app#app#app#app#app#app#app #view .line .gl.chips .ni{display:-we
 html body #app#app#app#app#app#app#app#app #view .line .gl.chips .ni>*{display:inline!important;white-space:normal!important}
 html body #app#app#app#app#app#app#app#app #view .line .gl.chips .ni>*:not(:last-child){margin-right:.3em!important}
 /* v1.138.1 RYU 2026-12-10 ("단어설명 … 줄바꿈해서 2줄까지 채우고 그래도 남으면 …"): the 2-line word-note rule above now applies on every device, not only tablets */
+/* v1.138.2 RYU 2026-12-10 ("상단 로고 제목 통계 등과 우측 국기를 메뉴 좌우에 정렬"): PC/tablet main top — logo, title, counts, stat cards and the flag
+   badge line up with the menu box's outer left/right edges (= SpeakWorld). Phone keeps its own layout. */
+@media (min-width:601px){§ header.top{padding-left:0!important;padding-right:0!important}§ .mine{padding-left:0!important;padding-right:0!important}§ header.top .hflag{right:0!important}}
