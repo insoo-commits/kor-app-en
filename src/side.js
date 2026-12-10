@@ -59,7 +59,7 @@ function rkCard(){ const md = RM, x = rkList(md);
   let body;
   if (!x) body = `<div class="s">${esc(tx(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
   else { const ln = Math.max(x.n, CN && CN.n || 0);
-    const of = md === "a" ? tx("of {n} JeyCampus learners", {n: NF(ln)}) : tx(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
+    const of = md === "a" ? tx("of {n} learners in all languages", {n: NF(ln)}) : tx(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
     const head = x.me ? `<div class="rkh"><span class="big"><em>#</em>${x.me}</span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tx("Not ranked yet · study 1 minute to join"))}</span></div>`;
     const li = []; x.rows.forEach((r, i) => { const nx = x.rows[i + 1];
       li.push(`<li class="${r.me ? "me " : ""}r${r.no}"><span class="no">${r.no}</span><span class="nm${r.me ? "" : " ko"}">${esc(r.nm)}</span><span class="tm">${esc(fmt(r.t))}</span></li>`);
