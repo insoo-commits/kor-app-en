@@ -93,6 +93,18 @@ const VT2 = {en: [["Stop playing completely", "Home screen", "Study settings (sa
  my: [["ဖွင့်ခြင်းကို လုံးဝရပ်", "ပင်မစာမျက်နှာ", "လေ့လာမှု ဆက်တင် (ထပ်ပြော = ပိတ်)", "ရှာ · ဘာသာပြန်"], ["ဖွင့်ခြင်း", "စာမျက်နှာ"]],
  lo: [["ຢຸດການຫຼິ້ນທັງໝົດ", "ໜ້າທຳອິດ", "ຕັ້ງຄ່າການຮຽນ (ເວົ້າອີກ = ປິດ)", "ຊອກ · ແປ"], ["ຫຼິ້ນ", "ໜ້າຈໍ"]]};
 const X2 = VT2[LG] || VT2.en;
+/* v1.135.0 RYU 2026-12-10 ("모두 넣어줘"): group 설정 — 빠르게·느리게, 한 번…다섯 번, 뜻, 크게·작게 */
+const VT3 = {en: ["Settings", ["Speed one step", "Repeat count (“무한” = ∞)", "Meaning of this sentence once", "Text size one step"]],
+ zh: ["设置", ["语速调一档", "重复次数（“무한” = ∞）", "这一句的意思说一次", "字体大小调一档"]],
+ vi: ["Cài đặt", ["Tốc độ một nấc", "Số lần lặp (“무한” = ∞)", "Nghĩa của câu này một lần", "Cỡ chữ một nấc"]],
+ uz: ["Sozlamalar", ["Tezlik bir pogʻona", "Takrorlar soni (“무한” = ∞)", "Shu gapning maʼnosi bir marta", "Matn oʻlchami bir pogʻona"]],
+ bn: ["সেটিংস", ["গতি এক ধাপ", "কতবার বাজবে (“무한” = ∞)", "এই বাক্যের অর্থ একবার", "লেখার আকার এক ধাপ"]],
+ mn: ["Тохиргоо", ["Хурд нэг шат", "Давтах тоо (“무한” = ∞)", "Энэ өгүүлбэрийн утга нэг удаа", "Үсгийн хэмжээ нэг шат"]],
+ ne: ["सेटिङ", ["गति एक तह", "दोहोर्याउने पटक (“무한” = ∞)", "यो वाक्यको अर्थ एक पटक", "अक्षरको आकार एक तह"]],
+ hi: ["सेटिंग", ["गति एक कदम", "दोहराने की गिनती (“무한” = ∞)", "इस वाक्य का अर्थ एक बार", "अक्षरों का आकार एक कदम"]],
+ my: ["ဆက်တင်", ["အမြန်နှုန်း တစ်ဆင့်", "ထပ်ခါ အရေအတွက် (“무한” = ∞)", "ဒီစာကြောင်း၏ အဓိပ္ပာယ် တစ်ခါ", "စာလုံးအရွယ် တစ်ဆင့်"]],
+ lo: ["ຕັ້ງຄ່າ", ["ຄວາມໄວ ໜຶ່ງຂັ້ນ", "ຈຳນວນເທື່ອຊ້ຳ (“무한” = ∞)", "ຄວາມໝາຍຂອງປະໂຫຍກນີ້ ໜຶ່ງເທື່ອ", "ຂະໜາດຕົວໜັງສື ໜຶ່ງຂັ້ນ"]]};
+const X3 = VT3[LG] || VT3.en;
 const MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/></svg>';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
 const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
@@ -151,7 +163,7 @@ pill.addEventListener("click", e => { if (e.target.closest(".vcoff")){ setOn(fal
  const ml = (m, f) => { const b = document.querySelector('.seg button[data-mode="' + m + '"] .ll'); return (b && b.textContent.trim()) || f; };
  const d = document.createElement("div"); d.id = "vchelp"; d.innerHTML = '<div class="h">' + MIC + esc(X.helpT) + ' <span class="vctag">' + esc(X.trial) + '</span></div>' +
   row(W[0], X.h[0]) + '<div class="cols"><div><div class="g">' + esc(X2[1][0]) + '</div>' + [1, 2, 3, 4, 6].map(i => row(W[i], X.h[i])).join("") + row("중지", X2[0][0]) + [5, 7, 8, 9].map(i => row(W[i], X.h[i])).join("") + '</div>' +
-  '<div><div class="g">' + esc(X2[1][1]) + '</div>' + row("문장", ml("learn", "Sentences")) + row("단어", ml("cards", "Words")) + row("퀴즈", ml("quiz", "Quiz")) + row("홈", X2[0][1]) + row("설정", X2[0][2]) + row("찾기", X2[0][3]) + '</div></div>' + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
+  '<div><div class="g">' + esc(X2[1][1]) + '</div>' + row("문장", ml("learn", "Sentences")) + row("단어", ml("cards", "Words")) + row("퀴즈", ml("quiz", "Quiz")) + row("홈", X2[0][1]) + row("설정", X2[0][2]) + row("찾기", X2[0][3]) + '<div class="g">' + esc(X3[0]) + '</div>' + row("빠르게 · 느리게", X3[1][0]) + row("한 번 … 다섯 번", X3[1][1]) + row("뜻", X3[1][2]) + row("크게 · 작게", X3[1][3]) + '</div></div>' + '<p>' + esc(X.helpP) + '</p>' + (HEARD.length ? '<p class="hd">🎙 ' + HEARD.map(x => '“' + esc(x) + '”').join(" · ") + '</p>' : '');
  d.addEventListener("click", () => d.remove()); document.body.appendChild(d); });
 /* commands (Korean; a few English-sounding words as the Korean recogniser writes them) */
 /* v1.132.4 RYU 2026-12-09 (= SpeakWorld v1.117.8): 다음 묶음 / 이전 묶음 → 건너 / 돌아 ("다음 묶음" ran 다음 at once: words act while still being said);
@@ -160,8 +172,11 @@ const CMD = [["nb", /^(건너|건너가|건너뛰어|건너뛰기|건너요)$/],
  ["again", /^(다시|다시해|한번더|또|다시듣기|반복|어게인|again)$/], ["stop", /^(멈춰|멈춤|그만|정지|스톱|stop|잠깐|잠깐만)$/], ["start", /^(시작|시작해|여기부터|여기서부터|스타트|start)$/], ["go", /^(계속|재생|플레이|play|계속해)$/],
  /* v1.134.0 RYU 2026-12-10: 중지 = full stop (멈춰 only pauses) + screens */
  ["halt", /^(중지|중지해|완전정지|끝|끝내|끝내기|종료)$/], ["m_learn", /^(문장|문장연습|문장으로|문장연습으로|문장화면)$/], ["m_cards", /^(단어|단어카드|단어로|단어카드로|단어화면|카드)$/], ["m_quiz", /^(퀴즈|확인퀴즈|퀴즈로|퀴즈화면|문제)$/],
- ["home", /^(홈|홈으로|홈화면|인트로|처음화면|첫화면)$/], ["sets", /^(설정|학습설정|설정화면|세팅|옵션)$/], ["srch", /^(찾기|번역|검색|찾기화면|번역화면|찾아|찾아줘)$/]];
-const LAB = {nb: "건너", pb: "돌아", first: "처음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작", halt: "중지", m_learn: "문장", m_cards: "단어", m_quiz: "퀴즈", home: "홈", sets: "설정", srch: "찾기"};
+ ["home", /^(홈|홈으로|홈화면|인트로|처음화면|첫화면)$/], ["sets", /^(설정|학습설정|설정화면|세팅|옵션)$/], ["srch", /^(찾기|번역|검색|찾기화면|번역화면|찾아|찾아줘)$/],
+ /* v1.135.0 RYU 2026-12-10 ("모두 넣어줘", = SpeakWorld v1.128.0): 빠르게/느리게 (speed one step), 한 번…다섯 번/무한 (count), 뜻 (the line's meaning once), 크게/작게 (text size) */
+ ["fast", /^(빠르게|빨리|더빨리|더빠르게|빠르게해)$/], ["slow", /^(느리게|천천히|더천천히|더느리게|느리게해)$/], ["mean", /^(뜻|뜻은|뜻이뭐야|무슨뜻|무슨뜻이야|뜻알려)$/], ["big", /^(크게|더크게|글자크게|글씨크게)$/], ["small", /^(작게|더작게|글자작게|글씨작게)$/],
+ ["r1", /^(한번|1번|일번|한번만|1회|일회)$/], ["r2", /^(두번|2번|2회|이회)$/], ["r3", /^(세번|3번|삼번|3회|삼회)$/], ["r4", /^(네번|4번|사번|4회|사회)$/], ["r5", /^(다섯번|5번|오번|5회|오회)$/], ["r0", /^(무한|무한반복|무한대|끝없이|계속반복)$/]];
+const LAB = {nb: "건너", pb: "돌아", first: "처음", next: "다음", prev: "이전", again: "다시", stop: "멈춰", go: "계속", start: "시작", halt: "중지", m_learn: "문장", m_cards: "단어", m_quiz: "퀴즈", home: "홈", sets: "설정", srch: "찾기", fast: "빠르게", slow: "느리게", mean: "뜻", big: "크게", small: "작게", r1: "한 번", r2: "두 번", r3: "세 번", r4: "네 번", r5: "다섯 번", r0: "무한"};
 /* RYU: "제이야". The recogniser may write it 제이야 / 제이 야 / J야 / 재이야 / 제이아 */
 /* v1.132.2 RYU 2026-12-09 (= SpeakWorld v1.117.5, "특히 제이는 반응을 안 해"): the name is found more loosely. The recogniser often writes a short
    name a little wrong (재이야, 제이 아, 제야, J야 …), so the words are also compared sound by sound (자모): two syllables in a row within one sound
@@ -200,7 +215,16 @@ function run(k){
   else if (k === "srch"){ leave(); setTimeout(() => { if (!H.classList.contains("xlon") && window.XLATE) XLATE.open(); }, intro ? 900 : 0); }
   else if (k !== "halt"){ const m = k.slice(2); leave(); setTimeout(() => { if (H.classList.contains("xlon") && window.APP_LEAVE) APP_LEAVE(); const b = document.querySelector('.seg button[data-mode="' + m + '"]'); if (b && S().mode !== m) b.click(); }, intro ? 400 : 0); }
   flash(LAB[k]); return; }
+ /* v1.135.0: settings by voice (playback goes on); the flash shows the new value */
+ const sel = (id, f) => { const r = document.getElementById(id); if (!r) return ""; const i = f(r); if (i >= 0 && i < r.options.length && i !== r.selectedIndex){ r.selectedIndex = i; r.dispatchEvent(new Event("change", {bubbles: true})); } return r.options[r.selectedIndex].textContent.replace(/\s/g, ""); };
+ if (k === "fast" || k === "slow"){ const v = sel("rateSel", r => r.selectedIndex + (k === "fast" ? 1 : -1)); flash(LAB[k] + " " + v); return; }
+ if (/^r[0-5]$/.test(k)){ sel("repSel", r => [...r.options].findIndex(o => o.value === k.slice(1))); flash(LAB[k] + " 반복"); return; }
+ if (k === "big" || k === "small"){ const v = window.JC && JC.fzStep ? JC.fzStep(k === "big" ? 1 : -1) : ""; flash(LAB[k] + (v ? " " + v : "")); return; }
  if (H.classList.contains("lsetson")) return;
+ /* 뜻: the meaning (explanation language) of the line playing now, else of the line on top of the screen, said once; the lesson stops */
+ if (k === "mean"){ let el = document.querySelector("#view .now"); if (!el){ const its = items(); el = its.length ? topItem(its) : null; }
+  const lo = el && (el.dataset.lo || ((el.querySelector("[data-lo]") || {}).dataset || {}).lo);
+  if (lo){ if (P.mode) PL.stopPlay(); PL.mark(el); PL.speakOne(lo, true).then(() => { if (!P.mode) PL.mark(null); }); } flash(LAB[k]); return; }
  if (k === "next" || k === "prev"){ if (P.mode){ if (P.paused) PL.togglePause(); PL.skipBy(k === "next" ? 1 : -1); } else { run("start"); return; } }
  else if (k === "again"){ if (!P.mode){ run("start"); return; }
   const cur = document.querySelector("#view .now");
@@ -230,7 +254,7 @@ function prime(){ if (!on) return; try { PL.prime && PL.prime(); } catch (e) {} 
 function say(a){ try { ansEl(); ansA.pause(); ansA.volume = 1; ansA.src = "img/jey/ans/" + a[1] + ".mp3"; let fell = false; const fb = () => { if (!fell){ fell = true; tts(a[0]); } }; ansA.onerror = fb; const p = ansA.play(); if (p && p.catch) p.catch(fb); } catch (e) { tts(a[0]); } }
 function tts(t){ try { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices().find(x => /^ko([-_]|$)/i.test(x.lang)); u.lang = "ko-KR"; if (v) u.voice = v; u.pitch = 1.7; u.rate = 1.08; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 function masOff(){ H.classList.remove("vcwait"); if (!mas) return; const m = mas; mas = null; m.classList.add("out"); setTimeout(() => m.remove(), 300); }
-const resumes = k => k === "nb" || k === "pb";   // v1.134.0: every other command decides playback itself
+const resumes = k => k === "nb" || k === "pb" || k === "fast" || k === "slow" || k === "big" || k === "small" || /^r[0-5]$/.test(k);   // v1.134.0: every other command decides playback itself
 function wake(cmd){ clearTimeout(waitT); waitT = 0;
  if (!mas) wasPlay = !!P.mode && !P.paused; if (P.mode && !P.paused) PL.togglePause();
  if (!mas){ mas = document.createElement("div"); mas.id = "vcmas"; mas.innerHTML = '<div class="bb" lang="ko"></div><img src="' + IMG + '" alt="">'; document.body.appendChild(mas); }
@@ -247,7 +271,7 @@ function heard(t){ if (!t) return;
    a command counts only after "제이야" (the lesson's own Korean voice can not set one off) */
 function start(){ if (!on || !SR || rec || document.hidden) return; sess++; const my = sess;
  try { rec = new SR(); rec.lang = "ko-KR"; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 5; } catch (e) { rec = null; return; }
- if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아", "중지", "문장", "단어", "퀴즈", "홈", "설정", "찾기"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
+ if (!noPhr && window.SpeechRecognitionPhrase){ try { rec.phrases = [new SpeechRecognitionPhrase("제이야", 5), new SpeechRecognitionPhrase("제이", 4)].concat(["다음", "이전", "다시", "멈춰", "계속", "시작", "처음", "건너", "돌아", "중지", "문장", "단어", "퀴즈", "홈", "설정", "찾기", "빠르게", "느리게", "뜻", "크게", "작게", "한 번", "세 번", "무한"].map(x => new SpeechRecognitionPhrase(x, 2))); } catch (e) {} }
  rec.onstart = () => { live = true; stopAsk = 0; recT = resT = Date.now(); pill.classList.add("live"); };
  const hs = {}; rec.onresult = e => { if (my !== sess) return; resT = Date.now(); for (let i = e.resultIndex; i < e.results.length; i++){ const r = e.results[i], hh = hs[i] || (hs[i] = {}); if (hh.end) continue;
    let t = r[0].transcript.trim(); for (let a = 1; a < r.length; a++){ const x = (r[a].transcript || "").trim(); if (wk(t) < 0 && wk(x) >= 0) t = x; }
