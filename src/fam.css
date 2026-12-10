@@ -199,3 +199,9 @@
 § #view .info .ibml::before{width:3px!important}
 /* v1.137.0 RYU 2026-12-10 ("왼쪽 선도 빼줘"): mouse-over on the word card head (and the other card rows) = tint only, no 3px inner line beside the card's bar */
 @media (hover:hover) and (pointer:fine){§ .sec .word.wc>.line.head:not(.now):hover{box-shadow:none!important}§ #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover,§ .pairs.pc .pv:not(.now):not(.playing):hover{box-shadow:none!important}}
+/* v1.137.3 내 진도: "10.5% 56 / 532" stays on one line (SW: nowrap + ellipsis) */
+§ .mine .mn:not(.mn-nx)>b{flex-wrap:nowrap!important;white-space:nowrap!important;min-width:0;max-width:100%;overflow:hidden}
+§ .mine .mn:not(.mn-nx)>b>em{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important;flex:0 1 auto}
+/* v1.137.3 RYU 2026-12-10 ("패드 세로화면과 폰에서도 글씨 크기를 한단계 작게"): portrait tablet + phone lesson text one step (×.9) smaller */
+@media (orientation:portrait){html.tab #view .line .lm>:is(.k,.p,.m),html.tab #view .whb>.k,html.tab #view .whb .ehs>:is(.p,.m),html.tab #view .wcard .fr>:is(.k,.fp),html.tab #view .wcard .bk>:is(.p,.m),html.tab #view .gl.chips,html.tab #lhead p.intro,html.tab #view .qz-ask,html.tab #view .qz-opts button{zoom:.9}}
+@media (max-width:600px){html:not(.tab) #view .line .lm>:is(.k,.p,.m),html:not(.tab) #view .whb>.k,html:not(.tab) #view .whb .ehs>:is(.p,.m),html:not(.tab) #view .wcard .fr>:is(.k,.fp),html:not(.tab) #view .wcard .bk>:is(.p,.m),html:not(.tab) #view .gl.chips,html:not(.tab) #view .qz-ask,html:not(.tab) #view .qz-opts button{zoom:.9}}
