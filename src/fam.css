@@ -53,7 +53,8 @@
 § .dlg.dc>.line.cl+.line.cl{background-image:linear-gradient(90deg,var(--lw-div),transparent)!important;background-size:calc(100% - 94px) 1px!important;background-position:72px 0!important;background-repeat:no-repeat!important}
 
 /* ---------- 정리 (summary tip) ---------- */
-§ .sec>.tip{border:0!important;border-radius:var(--r-c)!important;background:color-mix(in srgb,var(--lc) 5%,var(--sheet))!important;box-shadow:none!important}
+/* v1.137.0 RYU 2026-12-10 ("Summary 도 좌측 가족띠 & 음영"): the summary / tip box = family card (left bar + shadow), pale wash kept */
+§ .sec>.tip{border:1.5px solid var(--lw-bd)!important;border-left:var(--lw-bar)!important;border-radius:var(--r-c)!important;background:linear-gradient(155deg,var(--sheet) 35%,color-mix(in srgb,var(--lc) 6%,var(--sheet)))!important;box-shadow:var(--lw-sh)!important}
 
 /* ---------- 확인 문제: stacked rows = one card, outline numbers, compact rows (SW v1.139) ---------- */
 § .sec>.qa{border:1.5px solid var(--lw-bd)!important;border-left:var(--lw-bar)!important;border-top:0!important;border-bottom:0!important;border-radius:0!important;box-shadow:none!important;background:var(--sheet)!important;padding-top:7px!important;padding-bottom:7px!important;min-height:0!important}
@@ -190,3 +191,11 @@
 
 /* ---------- sideways tablet: headword / Korean sentence ×.82, romanization + meaning ×.9 (SW v1.134.4) ---------- */
 @media (orientation:landscape){html.tab #view .line .lm>.k,html.tab #view .whb>.k,html.tab #view .wcard .fr>.k{zoom:.82}html.tab #view .line .lm>:is(.p,.m),html.tab #view .whb .ehs>:is(.p,.m),html.tab #view .wcard .fr>.fp,html.tab #view .wcard .bk>:is(.p,.m){zoom:.9}}
+/* v1.137.0 (= SpeakWorld v1.139.1): sideways tablet WITH the side panels (narrower body) — Korean headword / sentence ×.74, readings and meanings ×.81, lesson intro, quiz question and its answers ×.9 */
+@media (orientation:landscape){html.tab.hasside #view .line .lm>.k,html.tab.hasside #view .whb>.k,html.tab.hasside #view .wcard .fr>.k{zoom:.74}html.tab.hasside #view .line .lm>:is(.p,.m),html.tab.hasside #view .whb .ehs>:is(.p,.m),html.tab.hasside #view .wcard .fr>.fp,html.tab.hasside #view .wcard .bk>:is(.p,.m){zoom:.81}html.tab.hasside #lhead p.intro,html.tab.hasside #view .qz-ask,html.tab.hasside #view .qz-opts button{zoom:.9}}
+/* v1.137.0 RYU 2026-12-10 ("도움말 굵은 선은 선굵기 맞춰줘"): every left accent bar on the help / statistics / TOPIK pages = the family 3px */
+§ .sttile::before{width:3px!important}
+§ #view :is(.info h3,.tq>h3,.tqx,.tq .tqi,.qwrong .qz-sh){border-left-width:3px!important}
+§ #view .info .ibml::before{width:3px!important}
+/* v1.137.0 RYU 2026-12-10 ("왼쪽 선도 빼줘"): mouse-over on the word card head (and the other card rows) = tint only, no 3px inner line beside the card's bar */
+@media (hover:hover) and (pointer:fine){§ .sec .word.wc>.line.head:not(.now):hover{box-shadow:none!important}§ #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover,§ .pairs.pc .pv:not(.now):not(.playing):hover{box-shadow:none!important}}
