@@ -24,6 +24,11 @@ const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600
   return h ? (m ? tx("{h} h {m} min", {h, m}) : tx("{h} h", {h})) : tx("{m} min", {m: Math.max(m, s > 0 ? 1 : 0)}); };
 const p2 = n => String(n).padStart(2, "0");
 
+/* v1.137.4 RYU 2026-12-10 ("한국어 앱이니까 국가 관계없이 한국어로"): the side panels speak Korean in every explanation language */
+const KO = {"{h} h {m} min": "{h}시간 {m}분", "{h} h": "{h}시간", "{m} min": "{m}분", "Me": "나", "Today": "오늘", "7 days": "최근 7일", "All": "전체", "Loading the ranking…": "순위를 불러오는 중이에요.", "The ranking shows when you are online.": "인터넷에 연결되면 순위가 보여요.", "of {n} learners in all languages": "모든 언어 학습자 {n}명 중", "of {n} who studied in the last 7 days": "최근 7일 동안 공부한 {n}명 중", "of {n} who studied today": "오늘 공부한 {n}명 중", "Not ranked yet · study 1 minute to join": "아직 순위에 없어요 · 1분 이상 공부하면 들어가요", "{t} more to reach #{n}": "{t} 더 하면 {n}위", "{t} ahead of #{n}": "{n}위와 {t} 차이", "Others show as Korean animal nicknames, never names.": "이름 대신 동물 별명만 보여요.", "A new count starts at midnight.": "매일 0시에 새로 세요.", "Same days as the 7-day chart on the right.": "오른쪽 최근 7일과 같은 기간이에요.", "My ranking": "나의 순위", "{t} left to pass #{n} today": "오늘 {n}위까지 {t} 남았어요", "You are {b}#1{/b} today": "오늘 {b}1위{/b}예요", "h": "시간", "min": "분", "Today's study": "오늘 공부", "My study time": "나의 공부 시간", "goal 1,000 h": "1천 시간까지", "{p} of 1,000 hours": "1천 시간의 {p}", "about {n} days to {m} h": "{m}시간까지 약 {n}일", "Days studied": "공부한 날", "days": "일", "In a row": "연속", "Lessons": "묶음", "{n} learners studied today": "오늘 {n}명이 함께 공부했어요", "counted from {d}": "{d}부터 센 기록", "(earlier {n} min from usage records)": "(예전 {n}분은 사용 기록으로 계산)", "Time now": "지금 시각", "Today: {n} lessons": "오늘 {n}묶음", "{n} quizzes": "퀴즈 {n}번", "Last 7 days": "최근 7일", "total {t}": "합계 {t}", "studying": "공부 중", "resting": "쉬는 중"};
+const tk = (s, o) => { let v = KO[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
+const fk = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
+  return h ? (m ? tk("{h} h {m} min", {h, m}) : tk("{h} h", {h})) : tk("{m} min", {m: Math.max(m, s > 0 ? 1 : 0)}); };
 /* ===== study time, ranking and the side panels ===== */
 const TK = "time", VK = "visit", IDLE = 60e3, PLAYMAX = 30 * 60e3, AWAY = 30 * 60e3;
 let T = store.get(TK, null); if (!T || typeof T.t !== "number") T = {t: 0, d: {}, s: day(), since: Date.now()};
@@ -53,24 +58,24 @@ function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.
   fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) return; const dl = d.daily || [], last = dl[dl.length - 1];
     CN = {at: Date.now(), n: +d.totals.devices || 0, td: last ? [String(last[0]), +last[1] || 0] : null}; store.set(CNT, CN); key = ""; draw(); }).catch(() => {}); }
 function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === "w") && RK.dk !== day()) return null;
-  const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tx("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
+  const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tk("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
 function rkCard(){ const md = RM, x = rkList(md);
-  const seg = `<span class="rkseg">${Object.keys(RKMS).map(m => `<button type="button" data-rkm="${m}" class="${m === md ? "on" : ""}" aria-pressed="${m === md}">${esc(tx(RKMS[m]))}</button>`).join("")}</span>`;
+  const seg = `<span class="rkseg">${Object.keys(RKMS).map(m => `<button type="button" data-rkm="${m}" class="${m === md ? "on" : ""}" aria-pressed="${m === md}">${esc(tk(RKMS[m]))}</button>`).join("")}</span>`;
   let body;
-  if (!x) body = `<div class="s">${esc(tx(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
+  if (!x) body = `<div class="s">${esc(tk(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
   else { const ln = Math.max(x.n, CN && CN.n || 0);
-    const of = md === "a" ? tx("of {n} learners in all languages", {n: NF(ln)}) : tx(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
-    const head = x.me ? `<div class="rkh"><span class="big"><em>#</em>${x.me}</span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tx("Not ranked yet · study 1 minute to join"))}</span></div>`;
+    const of = md === "a" ? tk("of {n} learners in all languages", {n: NF(ln)}) : tk(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
+    const head = x.me ? `<div class="rkh"><span class="big"><em>#</em>${x.me}</span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tk("Not ranked yet · study 1 minute to join"))}</span></div>`;
     const li = []; x.rows.forEach((r, i) => { const nx = x.rows[i + 1];
-      li.push(`<li class="${r.me ? "me " : ""}r${r.no}"><span class="no">${r.no}</span><span class="nm${r.me ? "" : " ko"}">${esc(r.nm)}</span><span class="tm">${esc(fmt(r.t))}</span></li>`);
-      if (nx && nx.me) li.push(`<li class="gap">${tx("{t} more to reach #{n}", {t: "<b>" + esc(fmt(r.t - nx.t + 60)) + "</b>", n: r.no})}</li>`);
-      else if (r.me && nx) li.push(`<li class="gap">${tx("{t} ahead of #{n}", {t: "<b>" + esc(fmt(r.t - nx.t)) + "</b>", n: nx.no})}</li>`); });
-    body = head + (li.length ? `<ul class="rk">${li.join("")}</ul>` : "") + `<div class="note">${esc(tx("Others show as Korean animal nicknames, never names."))}${md === "d" ? " " + esc(tx("A new count starts at midnight.")) : md === "w" ? " " + esc(tx("Same days as the 7-day chart on the right.")) : ""}</div>`; }
-  return `<div class="sc rkc"><div class="hd">${esc(tx("My ranking"))}${seg}</div>${body}</div>`; }
+      li.push(`<li class="${r.me ? "me " : ""}r${r.no}"><span class="no">${r.no}</span><span class="nm${r.me ? "" : " ko"}">${esc(r.nm)}</span><span class="tm">${esc(fk(r.t))}</span></li>`);
+      if (nx && nx.me) li.push(`<li class="gap">${tk("{t} more to reach #{n}", {t: "<b>" + esc(fk(r.t - nx.t + 60)) + "</b>", n: r.no})}</li>`);
+      else if (r.me && nx) li.push(`<li class="gap">${tk("{t} ahead of #{n}", {t: "<b>" + esc(fk(r.t - nx.t)) + "</b>", n: nx.no})}</li>`); });
+    body = head + (li.length ? `<ul class="rk">${li.join("")}</ul>` : "") + `<div class="note">${esc(tk("Others show as Korean animal nicknames, never names."))}${md === "d" ? " " + esc(tk("A new count starts at midnight.")) : md === "w" ? " " + esc(tk("Same days as the 7-day chart on the right.")) : ""}</div>`; }
+  return `<div class="sc rkc"><div class="hd">${esc(tk("My ranking"))}${seg}</div>${body}</div>`; }
 /* right panel: time left to pass the learner just above today (or the lead over 2nd when 1st) */
 function rkNext(){ const x = rkList("d"); if (!x || !x.me) return ""; const i = x.rows.findIndex(r => r.me); if (i < 0) return ""; const me = mySec().d, up = x.rows[i - 1], dn = x.rows[i + 1];
-  if (up){ const left = Math.max(0, up.t - me + 60); return left > 0 ? `<div class="nxt">${tx("{t} left to pass #{n} today", {t: `<b>${Math.floor(left / 3600)}:${p2(Math.floor(left / 60) % 60)}:${p2(Math.floor(left % 60))}</b>`, n: up.no})}</div><div class="pbar"><i style="width:${Math.min(100, me / (up.t + 60) * 100).toFixed(1)}%"></i></div>` : ""; }
-  return `<div class="nxt">${tx("You are {b}#1{/b} today", {b: "<b>", "/b": "</b>"})}${dn ? " · " + tx("{t} ahead of #{n}", {t: esc(fmt(me - dn.t)), n: 2}) : ""}</div>`; }
+  if (up){ const left = Math.max(0, up.t - me + 60); return left > 0 ? `<div class="nxt">${tk("{t} left to pass #{n} today", {t: `<b>${Math.floor(left / 3600)}:${p2(Math.floor(left / 60) % 60)}:${p2(Math.floor(left % 60))}</b>`, n: up.no})}</div><div class="pbar"><i style="width:${Math.min(100, me / (up.t + 60) * 100).toFixed(1)}%"></i></div>` : ""; }
+  return `<div class="nxt">${tk("You are {b}#1{/b} today", {b: "<b>", "/b": "</b>"})}${dn ? " · " + tk("{t} ahead of #{n}", {t: esc(fk(me - dn.t)), n: 2}) : ""}</div>`; }
 let VS = store.get(VK, null); if (!VS || typeof VS.n !== "number") VS = {n: 0, at: 0};
 let lastIn = Date.now(), dirty = 0, on = false;
 const visit = () => { const n = Date.now(); if (n - (VS.at || 0) > AWAY) VS.n++; VS.at = n; store.set(VK, VS); }; visit();
@@ -79,30 +84,30 @@ const save = () => { if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).
 ["pointerdown", "keydown", "wheel", "scroll", "touchstart"].forEach(t => addEventListener(t, () => { lastIn = Date.now(); }, {passive: true, capture: true}));
 document.addEventListener("visibilitychange", () => { if (document.hidden) save(); else { visit(); lastIn = Date.now(); } }); addEventListener("pagehide", save);
 const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
-const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tx("h"))}</em> ${m}<em>${esc(tx("min"))}</em>` : `${m}<em>${esc(tx("min"))}</em>`; };
+const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tk("h"))}</em> ${m}<em>${esc(tk("min"))}</em>` : `${m}<em>${esc(tk("min"))}</em>`; };
 const MS = [1, 10, 100, 1000];
 const mq = matchMedia("(hover:hover) and (pointer:fine) and (min-width:900px)");
 const mqT = matchMedia("(hover:none) and (pointer:coarse) and (orientation:landscape) and (min-width:1100px)");
 let L = null, R = null, key = "";
 function build(){ if (L) return; L = document.createElement("aside"); R = document.createElement("aside"); L.className = "sidep sidel notr"; R.className = "sidep sider notr";
-  L.setAttribute("aria-label", tx("My ranking")); R.setAttribute("aria-label", tx("Today's study")); document.body.append(L, R);
+  L.setAttribute("aria-label", tk("My ranking")); R.setAttribute("aria-label", tk("Today's study")); document.body.append(L, R);
   L.addEventListener("click", e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); }); }
 function left(){ const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
   const lp = Math.min(100, Math.max(0, Math.log10(Math.max(hrs, 1)) / 3 * 100)), nx = MS.find(m => m > hrs) || 1000;
   const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
   const tile = (k, v, u) => `<div><div class="k">${esc(k)}</div><div class="n sm">${v}<em>${esc(u)}</em></div></div>`, st = MINE.streak(S.days);
-  return rkCard() + `<div class="sc"><div class="hd">${esc(tx("My study time"))}<small>${esc(tx("goal 1,000 h"))}</small></div><div class="n">${hm(TT)}</div><div class="lad" style="--lp:${lp.toFixed(1)}%">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}"><i></i>${m === 1000 ? "1k" : m}</span>`).join("")}</div>` +
-    `<div class="s">${tx("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}${eta ? " · " + esc(tx("about {n} days to {m} h", {n: NF(eta), m: NF(nx)})) : ""}</div></div>` +
-    `<div class="sc g2 g3">${tile(tx("Days studied"), NF((S.days || []).length), tx("days"))}${tile(tx("In a row"), st, tx("days"))}${tile(tx("Lessons"), NF(pr.n), "/ " + NF(pr.all))}` +
+  return rkCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="n">${hm(TT)}</div><div class="lad" style="--lp:${lp.toFixed(1)}%">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}"><i></i>${m === 1000 ? "1천" : m}</span>`).join("")}</div>` +
+    `<div class="s">${tk("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}${eta ? " · " + esc(tk("about {n} days to {m} h", {n: NF(eta), m: NF(nx)})) : ""}</div></div>` +
+    `<div class="sc g2 g3">${tile(tk("Days studied"), NF((S.days || []).length), tk("days"))}${tile(tk("In a row"), st, tk("days"))}${tile(tk("Lessons"), NF(pr.n), "/ " + NF(pr.all))}` +
     `<div class="w"><div class="bar"><i style="width:${pr.bar}%"></i></div></div>` +
-    `<div class="s w">${tdn ? esc(tx("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tx("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString(LOC, {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tx("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
-const wd = x => { try { return x.toLocaleDateString(LOC, {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
+    `<div class="s w">${tdn ? esc(tk("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tk("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString("ko-KR", {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tk("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
+const wd = x => { try { return x.toLocaleDateString("ko-KR", {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
 function right(){ const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
-  return `<div class="sc"><div class="hd">${esc(tx("Time now"))}</div><div class="clk" data-sclk></div><div class="s" data-sdate></div></div>` +
-    `<div class="sc"><div class="hd">${esc(tx("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tx("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tx("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
-    `<div class="sc"><div class="hd">${esc(tx("Last 7 days"))}<small>${esc(wsum >= 60 ? tx("total {t}", {t: fmt(wsum)}) : tx("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
+  return `<div class="sc"><div class="hd">${esc(tk("Time now"))}</div><div class="clk" data-sclk></div><div class="s" data-sdate></div></div>` +
+    `<div class="sc"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tk("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tk("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
+    `<div class="sc"><div class="hd">${esc(tk("Last 7 days"))}<small>${esc(wsum >= 60 ? tk("total {t}", {t: fk(wsum)}) : tk("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
 const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
 /* sideways tablet (= SpeakWorld v1.123.2): the whole page drawn at 92% (html.tabz) so the narrower body keeps more room and its text is a little smaller */
 let PZ = 1; const tz = v => { if (H.classList.contains("tabz") !== v) H.classList.toggle("tabz", v); }, off = () => { cls(false); tz(false); if (L){ L.hidden = R.hidden = true; } };
@@ -128,9 +133,9 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
     if (a !== on){ on = a; if (R) R.classList.toggle("on", a); } }
   if (!R || R.hidden) return; const q = x => R.querySelector(x);
   const c = q("[data-sclk]"); if (c){ const v = p2(h) + p2(m) + p2(s); if (c.dataset.v !== v){ c.dataset.v = v; c.setAttribute("aria-label", `${p2(h)}:${p2(m)}:${p2(s)}`); c.innerHTML = `<span class="lcd" aria-hidden="true"><span class="hm">${SEG(v[0])}${SEG(v[1])}<svg class="sgc" viewBox="0 0 6 32"><circle cx="3" cy="10" r="1.8" class="on"/><circle cx="3" cy="22" r="1.8" class="on"/></svg>${SEG(v[2])}${SEG(v[3])}</span><span class="ss">${SEG(v[4])}${SEG(v[5])}</span></span>`; } }
-  const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = d.toLocaleDateString(LOC, {month: "long", day: "numeric", weekday: "long"}); } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
+  const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = d.toLocaleDateString("ko-KR", {month: "long", day: "numeric", weekday: "long"}); } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
-  const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tx("studying")) : esc(tx("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
+  const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tk("studying")) : esc(tk("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
   const nx = q("[data-snxt]"); if (nx && on){ const x = rkNext(); if (nx.innerHTML !== x) nx.innerHTML = x; }
   if (Date.now() - rkAt > (RK ? 5 * 60e3 : 30e3) && Date.now() - rk0 > 8e3){ rank(); count(); } }
 /* on the page top the panels start under the title band, then move up with the page and stay at the sticky-bar place */
