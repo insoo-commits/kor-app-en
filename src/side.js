@@ -1,0 +1,340 @@
+/* ---------- v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.120–v1.139): PC side panels, ranking, 기기 연결 (connect devices), with the explanation
+   language's words (SIDE_TX in src/side-tx.js; English is the key). JeyCampus only (src/side.js, after vc.js in the bundle).
+   Left = 나의 순위 (today · 7 days · all) + my study time toward 1,000 h + days · in a row · lessons; right = LCD clock + today's study + last 7 days.
+   Study time counts a second only when the page is on screen (no intro over it) AND a click / key / scroll / touch came in the last 60 s,
+   or a sentence is playing (not paused) with the last touch under 30 min ago. Kept in kolearn-en-time {t, d: {day: s}, s, since, r}.
+   Everyone in JeyCampus learns Korean, so there is ONE ranking board (Code.gs tl = "ko"). The panels sit in the empty sides of a wide
+   mouse PC (or a touch tablet held sideways ≥1100 px); the body gets narrower then (html.hasside). */
+(() => {
+const H = document.documentElement, LK = "kolearn-en-", TL = "ko";
+const TXL = (window.SIDE_TX || {})[LG] || {};
+const tx = (s, o) => { let v = TXL[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const LOC = {en: "en-US", zh: "zh-CN", vi: "vi-VN", my: "my-MM", uz: "uz-Latn-UZ", bn: "bn-BD", ne: "ne-NP", mn: "mn-MN", hi: "hi-IN", lo: "lo-LA"}[LG] || "en-US";
+const NF = n => Number(n || 0).toLocaleString("en-US");
+const store = {get: (k, d) => { try { const v = localStorage.getItem(LK + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set: (k, v) => { try { if (v == null) localStorage.removeItem(LK + k); else localStorage.setItem(LK + k, JSON.stringify(v)); } catch (e) {} }};
+const day = () => MINE.day(new Date());
+const local = () => /^(localhost|127\.)/.test(location.hostname);
+const playing = () => !!P.mode && !P.paused;
+const lessons = () => IDX.filter(r => r[3] !== "info");
+const today = () => MINE.fresh(S.td, () => ({l: 0, q: 0, s: {}}));
+/* "1 h 5 min", "12 min" in the explanation language */
+const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
+  return h ? (m ? tx("{h} h {m} min", {h, m}) : tx("{h} h", {h})) : tx("{m} min", {m: Math.max(m, s > 0 ? 1 : 0)}); };
+const p2 = n => String(n).padStart(2, "0");
+
+/* ===== study time, ranking and the side panels ===== */
+const TK = "time", VK = "visit", IDLE = 60e3, PLAYMAX = 30 * 60e3, AWAY = 30 * 60e3;
+let T = store.get(TK, null); if (!T || typeof T.t !== "number") T = {t: 0, d: {}, s: day(), since: Date.now()};
+if (!T.since) T.since = Date.now();
+/* the time before this device timed itself, once from the stats sheet (Code.gs ?mytime: this device's own events, sittings under 10 min apart + 2 min) */
+function past(){ if (T.pd || !STATS_URL || !navigator.onLine || local()) return; const id = ST.meta().id; if (!id) return;
+  fetch(STATS_URL + "?mytime=1&id=" + encodeURIComponent(id) + "&before=" + T.since, {cache: "no-store"}).then(r => r.json()).then(o => { if (!o || !o.ok || T.pd) return;
+    const sec = Math.max(0, Math.round(+o.sec || 0)); T.past = sec; T.t += sec; T.pd = 1;
+    Object.keys(o.d || {}).forEach(k => { if (/^\d{4}-\d\d-\d\d$/.test(k)){ T.d[k] = (T.d[k] || 0) + (+o.d[k] || 0); if (k < T.s) T.s = k; } });
+    dirty++; save(); key = ""; draw(); }).catch(() => {}); }
+setTimeout(past, 6000);
+/* 나의 순위 (Code.gs rank_): today / last 7 days / all; linked devices = one learner (the record code); others are Korean animal nicknames */
+const RKK = "rank", RMK = "rkm", RKMS = {d: "Today", w: "7 days", a: "All"};
+let RK = store.get(RKK, null), RM = store.get(RMK, "w"), rkAt = 0, rkBusy = 0; const rk0 = Date.now(); if (!RKMS[RM]) RM = "w";
+const last7 = () => { const o = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); o.push(MINE.day(x)); } return o; };
+let O = {t: 0, n: 0, d: {}};   // other linked devices' own time / days / visits (sync below)
+const allDays = () => { const DD = Object.assign({}, T.d); for (const k in O.d) DD[k] = (DD[k] || 0) + O.d[k]; return DD; };
+const mySec = () => { const td = day(), DD = allDays(), dd = {}; let w = 0; last7().forEach(k => { if (DD[k]){ dd[k] = Math.round(DD[k]); w += DD[k]; } }); return {d: DD[td] || 0, w, a: T.t + O.t, dd}; };
+function rank(){ if (rkBusy || !STATS_URL || !navigator.onLine || local() || !L || L.hidden) return;
+  const id = ST.meta().id, g = syncState(), k = okCode(g.code) ? g.code : id; if (!k) return; const m = mySec(); rkBusy = 1; rkAt = Date.now();
+  fetch(STATS_URL + "?rank=1&tl=" + TL + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + "&dk=" + day() + "&ds=" + Math.round(m.d) + "&dd=" + encodeURIComponent(JSON.stringify(m.dd)) + "&t=" + Math.round(m.a), {cache: "no-store"})
+    .then(r => r.json()).then(o => { rkBusy = 0; if (!o || !o.ok) return; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); }).catch(() => { rkBusy = 0; }); }
+/* all JeyCampus learners (the 학습 통계 "All languages" number), asked at most every 6 h */
+const CNT = "sidecnt"; let CN = store.get(CNT, null);
+function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.now() - CN.at < 6 * 3600e3)) return;
+  CN = Object.assign(CN || {n: 0, td: null}, {at: Date.now()});
+  fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (!d || !d.totals) return; const dl = d.daily || [], last = dl[dl.length - 1];
+    CN = {at: Date.now(), n: +d.totals.devices || 0, td: last ? [String(last[0]), +last[1] || 0] : null}; store.set(CNT, CN); key = ""; draw(); }).catch(() => {}); }
+function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === "w") && RK.dk !== day()) return null;
+  const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tx("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
+function rkCard(){ const md = RM, x = rkList(md);
+  const seg = `<span class="rkseg">${Object.keys(RKMS).map(m => `<button type="button" data-rkm="${m}" class="${m === md ? "on" : ""}" aria-pressed="${m === md}">${esc(tx(RKMS[m]))}</button>`).join("")}</span>`;
+  let body;
+  if (!x) body = `<div class="s">${esc(tx(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
+  else { const ln = Math.max(x.n, CN && CN.n || 0);
+    const of = md === "a" ? tx("of {n} JeyCampus learners", {n: NF(ln)}) : tx(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
+    const head = x.me ? `<div class="rkh"><span class="big"><em>#</em>${x.me}</span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tx("Not ranked yet · study 1 minute to join"))}</span></div>`;
+    const li = []; x.rows.forEach((r, i) => { const nx = x.rows[i + 1];
+      li.push(`<li class="${r.me ? "me " : ""}r${r.no}"><span class="no">${r.no}</span><span class="nm${r.me ? "" : " ko"}">${esc(r.nm)}</span><span class="tm">${esc(fmt(r.t))}</span></li>`);
+      if (nx && nx.me) li.push(`<li class="gap">${tx("{t} more to reach #{n}", {t: "<b>" + esc(fmt(r.t - nx.t + 60)) + "</b>", n: r.no})}</li>`);
+      else if (r.me && nx) li.push(`<li class="gap">${tx("{t} ahead of #{n}", {t: "<b>" + esc(fmt(r.t - nx.t)) + "</b>", n: nx.no})}</li>`); });
+    body = head + (li.length ? `<ul class="rk">${li.join("")}</ul>` : "") + `<div class="note">${esc(tx("Others show as Korean animal nicknames, never names."))}${md === "d" ? " " + esc(tx("A new count starts at midnight.")) : md === "w" ? " " + esc(tx("Same days as the 7-day chart on the right.")) : ""}</div>`; }
+  return `<div class="sc rkc"><div class="hd">${esc(tx("My ranking"))}${seg}</div>${body}</div>`; }
+/* right panel: time left to pass the learner just above today (or the lead over 2nd when 1st) */
+function rkNext(){ const x = rkList("d"); if (!x || !x.me) return ""; const i = x.rows.findIndex(r => r.me); if (i < 0) return ""; const me = mySec().d, up = x.rows[i - 1], dn = x.rows[i + 1];
+  if (up){ const left = Math.max(0, up.t - me + 60); return left > 0 ? `<div class="nxt">${tx("{t} left to pass #{n} today", {t: `<b>${Math.floor(left / 3600)}:${p2(Math.floor(left / 60) % 60)}:${p2(Math.floor(left % 60))}</b>`, n: up.no})}</div><div class="pbar"><i style="width:${Math.min(100, me / (up.t + 60) * 100).toFixed(1)}%"></i></div>` : ""; }
+  return `<div class="nxt">${tx("You are {b}#1{/b} today", {b: "<b>", "/b": "</b>"})}${dn ? " · " + tx("{t} ahead of #{n}", {t: esc(fmt(me - dn.t)), n: 2}) : ""}</div>`; }
+let VS = store.get(VK, null); if (!VS || typeof VS.n !== "number") VS = {n: 0, at: 0};
+let lastIn = Date.now(), dirty = 0, on = false;
+const visit = () => { const n = Date.now(); if (n - (VS.at || 0) > AWAY) VS.n++; VS.at = n; store.set(VK, VS); }; visit();
+const save = () => { if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).sort(); while (ks.length > 60) delete T.d[ks.shift()];
+  if (T.r){ const lo = Math.floor(Date.now() / 60e3) - 60 * 1440; T.r = T.r.filter(x => x[1] >= lo).slice(-3000); } store.set(TK, T); store.set(VK, VS); };
+["pointerdown", "keydown", "wheel", "scroll", "touchstart"].forEach(t => addEventListener(t, () => { lastIn = Date.now(); }, {passive: true, capture: true}));
+document.addEventListener("visibilitychange", () => { if (document.hidden) save(); else { visit(); lastIn = Date.now(); } }); addEventListener("pagehide", save);
+const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
+const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tx("h"))}</em> ${m}<em>${esc(tx("min"))}</em>` : `${m}<em>${esc(tx("min"))}</em>`; };
+const MS = [1, 10, 100, 1000];
+const mq = matchMedia("(hover:hover) and (pointer:fine) and (min-width:900px)");
+const mqT = matchMedia("(hover:none) and (pointer:coarse) and (orientation:landscape) and (min-width:1100px)");
+let L = null, R = null, key = "";
+function build(){ if (L) return; L = document.createElement("aside"); R = document.createElement("aside"); L.className = "sidep sidel notr"; R.className = "sidep sider notr";
+  L.setAttribute("aria-label", tx("My ranking")); R.setAttribute("aria-label", tx("Today's study")); document.body.append(L, R);
+  L.addEventListener("click", e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); }); }
+function left(){ const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
+  const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
+  const lp = Math.min(100, Math.max(0, Math.log10(Math.max(hrs, 1)) / 3 * 100)), nx = MS.find(m => m > hrs) || 1000;
+  const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
+  const tile = (k, v, u) => `<div><div class="k">${esc(k)}</div><div class="n sm">${v}<em>${esc(u)}</em></div></div>`, st = MINE.streak(S.days);
+  return rkCard() + `<div class="sc"><div class="hd">${esc(tx("My study time"))}<small>${esc(tx("goal 1,000 h"))}</small></div><div class="n">${hm(TT)}</div><div class="lad" style="--lp:${lp.toFixed(1)}%">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}"><i></i>${m === 1000 ? "1k" : m}</span>`).join("")}</div>` +
+    `<div class="s">${tx("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}${eta ? " · " + esc(tx("about {n} days to {m} h", {n: NF(eta), m: NF(nx)})) : ""}</div></div>` +
+    `<div class="sc g2 g3">${tile(tx("Days studied"), NF((S.days || []).length), tx("days"))}${tile(tx("In a row"), st, tx("days"))}${tile(tx("Lessons"), NF(pr.n), "/ " + NF(pr.all))}` +
+    `<div class="w"><div class="bar"><i style="width:${pr.bar}%"></i></div></div>` +
+    `<div class="s w">${tdn ? esc(tx("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tx("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString(LOC, {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tx("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
+const wd = x => { try { return x.toLocaleDateString(LOC, {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
+function right(){ const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
+  const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
+  return `<div class="sc"><div class="hd">${esc(tx("Time now"))}</div><div class="clk" data-sclk></div><div class="s" data-sdate></div></div>` +
+    `<div class="sc"><div class="hd">${esc(tx("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tx("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tx("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
+    `<div class="sc"><div class="hd">${esc(tx("Last 7 days"))}<small>${esc(wsum >= 60 ? tx("total {t}", {t: fmt(wsum)}) : tx("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
+const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
+/* sideways tablet (= SpeakWorld v1.123.2): the whole page drawn at 92% (html.tabz) so the narrower body keeps more room and its text is a little smaller */
+let PZ = 1; const tz = v => { if (H.classList.contains("tabz") !== v) H.classList.toggle("tabz", v); }, off = () => { cls(false); tz(false); if (L){ L.hidden = R.hidden = true; } };
+/* widths in screen px, the same as SpeakWorld's (body at most 1,144 px; no panels when the body would be under 910 px, tablets 590) */
+function place(){ const tab = !mq.matches && mqT.matches; if ((!mq.matches && !tab) || H.classList.contains("introon")){ off(); return; }
+  tz(tab); const z = parseFloat(getComputedStyle(H).zoom) || 1, vw = (window.visualViewport && visualViewport.width) || innerWidth, side = tab ? Math.max(190, vw * .145) : Math.max(226, vw * .16), appW = Math.min(tab ? 810 : 1144, vw - 2 * side);
+  if (appW < (tab ? 590 : 910)){ off(); return; }
+  build(); H.style.setProperty("--sidepw", (appW / z) + "px"); cls(true);
+  PZ = tab ? .9 : 1; const pz = PZ, sd = (vw - appW) / 2, w = Math.min(290, sd - (tab ? 22 : 36));
+  [L, R].forEach(e => { const was = e.hidden; e.hidden = false; if (was) key = ""; e.style.zoom = pz / z; e.style.width = (w / pz) + "px"; e.classList.toggle("nar", w / pz < 240); e.classList.toggle("tb", tab); });
+  L.style.left = Math.max(8, sd - w - (tab ? 11 : 18)) / pz + "px"; R.style.left = (vw - sd + (tab ? 11 : 18)) / pz + "px"; pos(); }
+function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day()].join(); if (k === key) return; key = k;
+  L.innerHTML = left(); R.innerHTML = right(); fit(); tick(1); }
+/* at most 2/3 of the screen height: the small notes give way first */
+function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".g2>.s.w", ".rkc .note"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
+/* the clock = 7-segment LCD digits (unlit segments faint), as SpeakWorld v1.135.0 */
+const SEGS = {0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg"}, SEGP = {a: "M3 1h12l-2 3H5z", b: "M16 2v13l-2.5-2V5z", c: "M16 17v13l-2.5-2v-8z", d: "M3 31h12l-2-3H5z", e: "M2 17v13l2.5-2v-8z", f: "M2 2v13l2.5-2V5z", g: "M3.5 16l2-1.8h7l2 1.8-2 1.8h-7z"};
+const SEG = n => `<svg class="sg" viewBox="0 0 18 32">${Object.keys(SEGP).map(k => `<path d="${SEGP[k]}"${SEGS[n].includes(k) ? ' class="on"' : ""}/>`).join("")}</svg>`;
+function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
+  if (!only){ const a = active(); if (a){ const k = day(); T.d[k] = (T.d[k] || 0) + 1; T.t++; dirty++;
+      /* active minutes as ranges T.r [[from, to]] (minute numbers), so linked devices open at the same time count once */
+      const mi = Math.floor(Date.now() / 60e3), rr = T.r || (T.r = []), l = rr[rr.length - 1]; if (l && mi - l[1] <= 1 && mi >= l[0]) l[1] = mi; else rr.push([mi, mi]); if (dirty >= 15) save(); }
+    if (a !== on){ on = a; if (R) R.classList.toggle("on", a); } }
+  if (!R || R.hidden) return; const q = x => R.querySelector(x);
+  const c = q("[data-sclk]"); if (c){ const v = p2(h) + p2(m) + p2(s); if (c.dataset.v !== v){ c.dataset.v = v; c.setAttribute("aria-label", `${p2(h)}:${p2(m)}:${p2(s)}`); c.innerHTML = `<span class="lcd" aria-hidden="true"><span class="hm">${SEG(v[0])}${SEG(v[1])}<svg class="sgc" viewBox="0 0 6 32"><circle cx="3" cy="10" r="1.8" class="on"/><circle cx="3" cy="22" r="1.8" class="on"/></svg>${SEG(v[2])}${SEG(v[3])}</span><span class="ss">${SEG(v[4])}${SEG(v[5])}</span></span>`; } }
+  const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = d.toLocaleDateString(LOC, {month: "long", day: "numeric", weekday: "long"}); } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
+  const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
+  const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tx("studying")) : esc(tx("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
+  const nx = q("[data-snxt]"); if (nx && on){ const x = rkNext(); if (nx.innerHTML !== x) nx.innerHTML = x; }
+  if (Date.now() - rkAt > (RK ? 5 * 60e3 : 30e3) && Date.now() - rk0 > 8e3){ rank(); count(); } }
+/* on the page top the panels start under the title band, then move up with the page and stay at the sticky-bar place */
+let pq = 0; const pos = () => { pq = 0; if (!L || L.hidden) return; const hd = document.querySelector("#app header.top"), hb = hd && hd.offsetParent ? hd.getBoundingClientRect().bottom : 0, t = Math.round(Math.max(PZ < 1 ? 84 : 92, hb + 16) / PZ) + "px"; if (L.style.top !== t){ L.style.top = R.style.top = t; } };
+addEventListener("scroll", () => { if (!pq){ pq = 1; requestAnimationFrame(pos); } }, {passive: true});
+place(); pos(); addEventListener("resize", () => { place(); key = ""; draw(); pos(); }); mq.addEventListener && mq.addEventListener("change", place); mqT.addEventListener && mqT.addEventListener("change", () => { place(); key = ""; draw(); pos(); });
+new MutationObserver(place).observe(H, {attributes: true, attributeFilter: ["class"]});
+let s5 = 0; setInterval(() => { tick(); if (s5++ % 5 === 0) draw(); }, 1000); draw();
+const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []})};
+
+/* ===== 기기 연결 (connect devices): one learner's PC, tablet and phone share one record (SpeakWorld v1.122.0–v1.124.0, 시안 B: QR + code).
+   A device makes a record code (e.g. sagwa-gorae-482: two Korean words in Latin letters, so every keyboard can type it) under
+   ⚙ My learning setup › Connect devices; the other device scans its QR (the app opens with ?sync=<code> and asks "Connect this device?") or types it.
+   Each device keeps ONE row in the stats sheet's "sync" tab (Code.gs syncGet_ / syncPut_): lessons opened (+ first day), study days, ☆ words
+   (with add / remove times), its own study time, days and visits, the lesson it is on and the shared settings. On open (after ~7 s), every 3 min
+   while on screen, and when hidden: send this device's row and take the others'. Opened lessons / days / ☆ are joined into this device
+   (mistakes stay per device); study time and visits stay per device and are added up for the side panels; a minute two devices share counts once.
+   kolearn-en-sync {code, id (this device), devs, at, ok}. No names or e-mails. ===== */
+const GK = "sync", SK = "systar", OK = "syo", EVERY = 3 * 60e3;
+const WA = "sagwa bada haneul gureum namu noeul baram hosu deulkkot yeonpil usan gicha pungseon moja sigye deungdae gangmul dalbit byeolbit supgil pado nunkkot danpung bori gamja ttalgi subak gyul bam solbang".split(" "),
+  WB = "gorae tokki sasum yeou chamsae sudal penguin panda geobuk ori nabi hama girin saja gom daram dolgorae bueong kokkiri goyangi gangaji haemseuteo aengmu durumi bandi gaeguri munoe haema neoguri ossori".split(" ");
+const okCode = c => /^[a-z]{2,9}-[a-z]{2,9}-\d{3}$/.test(c || "");
+function syncState(){ return store.get(GK, null) || {}; }
+if (!STATS_URL){ window.JC_SYNC = null; return; }
+const gget = syncState, gput = g => store.set(GK, g);
+let G = gget(); if (!G.id){ G.id = (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2)).replace(/-/g, "").slice(0, 16); gput(G); }
+const M = ST.meta(), rnd = n => Math.floor(Math.random() * n);
+const mkCode = () => WA[rnd(WA.length)] + "-" + WB[rnd(WB.length)] + "-" + (100 + rnd(900));
+/* typed codes: "sagwa gorae 482", "SagwaGorae482", "sagwa-gorae-482" → "sagwa-gorae-482" */
+function norm(s){ s = String(s || "").toLowerCase(); const d = (s.match(/\d{3}/) || [])[0], w = s.match(/[a-z]+/g) || []; if (!d) return "";
+  if (w.length === 2) return w[0] + "-" + w[1] + "-" + d;
+  if (w.length === 1){ const x = w[0]; for (let i = 2; i < x.length - 1; i++) if (WA.includes(x.slice(0, i)) && WB.includes(x.slice(i))) return x.slice(0, i) + "-" + x.slice(i) + "-" + d; }
+  return ""; }
+/* ☆ words with times: SS[k] = +t (starred at t) / −t (removed at t); the newer time wins between devices. The word itself rides along in sd. */
+let SS = store.get(SK, {});
+function stamp(){ const n = Date.now(), ST0 = S.star || {}; let ch = 0; for (const k in ST0) if (!(SS[k] > 0)){ SS[k] = n; ch = 1; } for (const k in SS) if (SS[k] > 0 && !ST0[k]){ SS[k] = -n; ch = 1; }
+  const ks = Object.keys(SS).filter(k => SS[k] < 0); if (ks.length > 1500){ ks.sort((a, b) => SS[b] - SS[a]).slice(1500).forEach(k => delete SS[k]); ch = 1; } if (ch) store.set(SK, SS); }
+/* the lesson being studied and the shared settings (times · speed · explanation voice; theme, text size and volume stay per device); newest wins */
+const setNow = () => ({rep: String(S.rep), rate: String(S.rate), lo: S.sayLo !== false}), sj = o => JSON.stringify([o.rep, o.rate, o.lo]);
+let SET = store.get("syset", null); if (!SET || !SET.at) SET = Object.assign(setNow(), {at: 0}); let setK = sj(setNow());
+let PS = store.get("sypos", null); if (!PS || !PS.b) PS = {b: S.code, at: 0}; let lastB = S.code, fresh = 1;
+setInterval(() => { const k = sj(setNow()); if (k !== setK){ setK = k; SET = Object.assign(setNow(), {at: Date.now()}); store.set("syset", SET); }
+  if (S.code !== lastB){ lastB = S.code; PS = {b: lastB, at: Date.now()}; store.set("sypos", PS); } }, 1500);
+function applySet(x){ const sel = (id, v) => { const e = document.getElementById(id); if (e && String(e.value) !== String(v)){ e.value = String(v); e.dispatchEvent(new Event("change", {bubbles: true})); } };
+  if (/^[0-5]$/.test(x.rep)) sel("repSel", x.rep); if (+x.rate >= .7 && +x.rate <= 2) sel("rateSel", x.rate); if (typeof x.lo === "boolean" && x.lo !== (S.sayLo !== false)) setSayLo(x.lo);
+  SET = Object.assign(setNow(), {at: x.at}); setK = sj(setNow()); store.set("syset", SET); }
+function follow(recs, devs){ let best = null; (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const p = x.d.pos, st = x.d.set;
+    if (st && +st.at > SET.at) applySet(st); if (p && byCode.has(p.b) && +p.at > PS.at && (!best || +p.at > +best.p.at)) best = {p, id: x.id}; });
+  const go1 = fresh; fresh = 0; if (!best || !go1 || best.p.b === S.code || playing()) return;
+  PS = {b: best.p.b, at: +best.p.at}; lastB = best.p.b; store.set("sypos", PS); if (P.mode) stopPlay(); go(best.p.b);
+  const d = (devs || []).find(v => v.id === best.id); tip(tx("Opened the lesson you were studying on {d}", {d: d ? dname(d.dev, d.os) : tx("another device")})); }
+document.addEventListener("visibilitychange", () => { if (!document.hidden) fresh = 1; });
+function mine(){ stamp(); const r = SIDEP.rec(), sd = {}; for (const k in S.star || {}) sd[k] = S.star[k];
+  return {v: 1, seen: S.seen || {}, days: S.days || [], star: SS, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: (r.r || []).slice(-1200), pos: PS, set: SET}; }
+/* join other devices' rows into this one; O = their own time / days / visits */
+function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
+  (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
+    for (const k in d.seen || {}){ const v = String(d.seen[k]); if (!byCode.has(k) || !/^\d{4}-\d\d-\d\d$/.test(v)) continue; if (!S.seen[k] || v < S.seen[k]){ S.seen[k] = v; ch = 1; } }
+    (d.days || []).forEach(v => { if (/^\d{4}-\d\d-\d\d$/.test(v) && !dd.has(v)){ dd.add(v); ch = 1; } });
+    for (const k in d.star || {}){ const v = +d.star[k]; if (v && Math.abs(v) > Math.abs(SS[k] || 0)){
+        if (v > 0){ const w = (d.sd || {})[k]; if (!Array.isArray(w)) continue; S.star[k] = w; } else delete S.star[k]; SS[k] = v; sc = 1; } }
+    O2.t += Math.max(0, +d.t || 0); O2.n += Math.max(0, +d.n || 0); for (const k in d.td || {}) if (/^\d{4}-\d\d-\d\d$/.test(k)) O2.d[k] = (O2.d[k] || 0) + Math.max(0, +d.td[k] || 0); });
+  /* a minute that 2+ devices were studying in counts once; overlap per day is kept in kolearn-en-syov (it stays off after the ranges age out) */
+  { const OV = Object.assign(store.get("syov", {}), overlap(recs, O2.d)); store.set("syov", OV); let tot = 0; for (const k in OV){ tot += OV[k]; if (O2.d[k]) O2.d[k] = Math.max(0, O2.d[k] - OV[k]); } O2.t = Math.max(0, O2.t - tot); }
+  if (ch) S.days = [...dd].sort().slice(-400); if (sc) store.set(SK, SS); if (ch || sc){ save0(); try { drawMine(); drawAll(); } catch (e) {} }
+  store.set(OK, O2); SIDEP.others(O2); return O2; }
+const save0 = () => { try { localStorage.setItem("kolearn-en-v1", JSON.stringify(S)); } catch (e) {} };
+/* seconds per day that 2+ devices were studying in the same minute (counted once): {day: seconds}, at most the others' time that day */
+function overlap(recs, od){ const per = {}, self = SIDEP.rec().r, out = {}, add = (rs, i) => (Array.isArray(rs) ? rs : []).slice(-3000).forEach(x => { const a = Math.floor(+x[0]), b = Math.min(Math.floor(+x[1]), a + 1440); if (!(a > 0) || !(b >= a)) return;
+    for (let m = a; m <= b; m++){ const k = MINE.day(new Date(m * 60e3)), o = per[k] || (per[k] = new Map()); o.set(m, (o.get(m) || 0) | (1 << i)); } });
+  add(self, 0); (recs || []).filter(x => x && x.id !== G.id && x.d).slice(0, 20).forEach((x, i) => add(x.d.r, i + 1));
+  for (const k in per){ let ov = 0; per[k].forEach(v => { let c = 0; while (v){ c += v & 1; v >>>= 1; } if (c > 1) ov += (c - 1) * 60; }); out[k] = Math.min(ov, od[k] || 0); } return out; }
+const body = d => JSON.stringify({sync: d});
+function push(beacon){ if (!okCode(G.code) || !navigator.onLine) return; const b = body({code: G.code, id: G.id, tl: TL, dev: M.dev, os: M.os, d: mine()});
+  if (beacon && navigator.sendBeacon){ navigator.sendBeacon(STATS_URL, new Blob([b], {type: "text/plain"})); return; }
+  return fetch(STATS_URL, {method: "POST", mode: "no-cors", body: b, keepalive: b.length < 60000}).then(() => 1, () => 0); }
+const get = c => fetch(STATS_URL + "?sync=1&code=" + encodeURIComponent(c) + "&tl=" + TL, {cache: "no-store"}).then(r => r.json()).then(o => { if (!o || !o.ok) throw 0; return o; });
+/* one at a time; a call while one runs waits for it and then runs again */
+let cur = null;
+function sync(){ if (cur) return cur.then(() => sync()); if (!okCode(G.code) || !navigator.onLine) return Promise.resolve();
+  return cur = get(G.code).then(o => { /* this device was taken off the list on another device (Remove) → stop syncing here (its record stays) */
+      if (G.ok && !(o.devs || []).some(d => d.id === G.id)){ G = Object.assign(gget(), {code: "", devs: [], at: 0, ok: 0}); gput(G); store.set(OK, null); store.set("syov", {}); SIDEP.others(null); if (box) sheet(); return; }
+      join(o.recs); try { follow(o.recs, o.devs); } catch (e) {} const dv = (o.devs || []).filter(d => d.id !== G.id).concat([{id: G.id, dev: M.dev, os: M.os, at: Date.now()}]); G = Object.assign(gget(), {devs: dv, at: Date.now()}); gput(G); return push(); })
+    .then(r => { if (r && !G.ok){ G = Object.assign(gget(), {ok: 1}); gput(G); } }).catch(() => {}).then(() => { cur = null; redraw(); }); }
+if (okCode(G.code)){ const o = store.get(OK, null); if (o) SIDEP.others(o); setTimeout(sync, 7000); }
+setInterval(() => { if (!document.hidden) sync(); }, EVERY);
+document.addEventListener("visibilitychange", () => { if (document.hidden) push(true); else if (okCode(G.code) && Date.now() - (G.at || 0) > 60e3) sync(); });
+addEventListener("online", () => sync());
+/* ---- the sheet ---- */
+const QRJ = "lib/qrcode.js?v=2.0.4"; let qrP = null;
+const loadQR = () => qrP || (qrP = new Promise((ok, no) => { if (window.qrcode) return ok(); const s = document.createElement("script"); s.src = QRJ; s.onload = ok; s.onerror = () => { qrP = null; no(); }; document.head.appendChild(s); }));
+const link = c => location.origin + location.pathname + "?sync=" + encodeURIComponent(c);
+function qrSvg(t){ const q = qrcode(0, "M"); q.addData(t); q.make(); const n = q.getModuleCount(); let p = ""; for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) p += `M${c} ${r}h1v1h-1z`;
+  return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges" aria-label="QR"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${p}" fill="#111"/></svg>`; }
+const IC = {computer: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>', phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>', tablet: '<rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M11 18.5h2"/>'};
+const svg = (p, s = 20) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const LINK = '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>';
+const dname = (dev, os) => os === "iOS" ? (dev === "tablet" ? "iPad" : "iPhone") : dev === "phone" ? tx(os === "Android" ? "Android phone" : "phone") : dev === "tablet" ? tx(os === "Android" ? "Android tablet" : "tablet") : (os === "Mac" ? "Mac" : os === "Windows" ? tx("Windows PC") : tx("computer"));
+const ago = t => { if (!t) return ""; const s = (Date.now() - t) / 1000; if (s < 90) return tx("now"); if (s < 3600) return tx("{n} min ago", {n: Math.round(s / 60)}); const a = new Date(t), n = new Date();
+  if (a.toDateString() === n.toDateString()) return tx("{n} h ago", {n: Math.round(s / 3600)}); const y = new Date(n); y.setDate(n.getDate() - 1); if (a.toDateString() === y.toDateString()) return tx("yesterday {t}", {t: p2(a.getHours()) + ":" + p2(a.getMinutes())});
+  try { return a.toLocaleDateString(LOC, {month: "short", day: "numeric"}); } catch (e) { return a.toDateString(); } };
+function sums(extra){ /* lessons, time, days after joining (extra = rows not joined yet, for the "Connect this device?" preview) */
+  const seen = new Set(Object.keys(S.seen || {})), dd = new Set(S.days || []); let t = SIDEP.rec().t + (extra ? 0 : ((store.get(OK, {}) || {}).t || 0));
+  (extra || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; Object.keys(x.d.seen || {}).forEach(k => { if (byCode.has(k)) seen.add(k); }); (x.d.days || []).forEach(v => dd.add(v)); t += Math.max(0, +x.d.t || 0); });
+  if (extra){ const od = {}; extra.forEach(x => { if (x && x.id !== G.id && x.d) for (const k in x.d.td || {}) od[k] = (od[k] || 0) + Math.max(0, +x.d.td[k] || 0); }); const ov = overlap(extra, od); for (const k in ov) t -= ov[k]; }
+  const LL = new Set(lessons().map(r => r[0])); return {b: [...seen].filter(k => LL.has(k)).length, t, d: dd.size}; }
+const sumH = s => `<div class="sy-sum"><div><b>${NF(s.b)}</b><span>${esc(tx("lessons studied"))}</span></div><div><b>${esc(fmt(s.t))}</b><span>${esc(tx("study time"))}</span></div><div><b>${NF(s.d)}</b><span>${esc(tx("days studied"))}</span></div></div>`;
+/* an iPhone camera opens the QR link in Safari, and a home-screen app on iPhone / iPad keeps its own storage apart from Safari → say so there */
+const IOSWEB = M.os === "iOS" && !M.pwa;
+let box = null, view = "";
+/* while the sheet shows the QR / code (no other device yet), look every 5 s; once the other device has joined, take its record */
+let wT = 0; const wait = () => { clearInterval(wT); wT = setInterval(() => { if (!box || !okCode(G.code) || (G.devs || []).some(d => d.id !== G.id) || document.hidden){ if (!box) clearInterval(wT); return; }
+  get(G.code).then(o => { if ((o.devs || []).some(d => d.id !== G.id)){ clearInterval(wT); sync(); } }, () => {}); }, 5000); };
+function close(){ clearInterval(wT); if (box){ box.remove(); box = null; } H.classList.remove("syon"); }
+function open(v, arg){ if (window.LSETS) LSETS.close();
+  if (!box){ box = document.createElement("div"); box.id = "sysh"; box.className = "notr"; box.innerHTML = '<div class="sybg" data-syx></div><div class="syp" role="dialog" aria-modal="true"></div>'; document.body.appendChild(box);
+    box.querySelector(".syp").setAttribute("aria-label", tx("Connect devices"));
+    box.addEventListener("click", click); box.addEventListener("keydown", e => { e.stopPropagation(); if (e.key === "Escape") close(); if (e.key === "Enter" && e.target.matches(".sy-in input")) enter(); }); box.addEventListener("keyup", e => e.stopPropagation()); }
+  H.classList.add("syon"); view = v; sheet(arg); if (v !== "ask") wait(); }
+const head = (t, s) => `<div class="syh"><span class="syi">${svg(LINK, 26)}</span><div><b>${esc(t)}</b>${s ? `<small>${esc(s)}</small>` : ""}<small class="ko">기기 연결</small></div></div>`;
+const codeH = (c, cp) => `<div class="sy-code"><b>${esc(c)}</b>${cp ? `<button type="button" class="sy-btn" data-sycp>${esc(tx("Copy"))}</button>` : ""}</div>`;
+const inBox = () => `<div class="sy-in"><input type="text" inputmode="text" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="${esc(tx("e.g. {c}", {c: "sagwa-gorae-482"}))}" aria-label="${esc(tx("Record code"))}"><button type="button" class="sy-btn" data-syin>${esc(tx("Connect"))}</button></div><p class="sy-err" hidden></p>`;
+const NOTE = () => `<p class="sy-note">${esc(tx("No name or e-mail is collected. Only devices that know the code can see this record, so do not share it."))}</p>`;
+const foot = () => `<div class="syf"><button type="button" class="sy-x" data-syx>${esc(tx("Close"))}</button></div>`;
+const isDk = () => H.dataset.theme === "dark" || (H.dataset.theme !== "light" && matchMedia("(prefers-color-scheme:dark)").matches);
+function sheet(arg){ if (!box) return; const p = box.querySelector(".syp"); box.classList.toggle("dk", isDk());
+  const devs = (G.devs || []).slice().sort((a, b) => (b.id === G.id) - (a.id === G.id) || b.at - a.at), con = okCode(G.code) && devs.filter(d => d.id !== G.id).length > 0;
+  if (view === "ask"){ const c = arg.code, o = arg.o; p.innerHTML = head(tx("Connect this device?"), tx("The record code joins your devices")) + codeH(c, false) +
+      `<p class="sy-note sy-n0">${esc(o ? tx("It joins the record of {n} other device(s). This device keeps its own record too.", {n: Math.max(1, (o.devs || []).filter(d => d.id !== G.id).length)}) : tx("Connecting joins the records of both devices."))}</p>` +
+      (o ? `<div class="sy-h">${esc(tx("Your record after joining"))}</div>` + sumH(sums(o.recs)) : "") +
+      (G.code && G.code !== c && con ? `<p class="sy-note">${esc(tx("It leaves the code {c} it is connected to now.", {c: G.code}))}</p>` : "") +
+      (IOSWEB ? `<p class="sy-note sy-ios">${esc(tx("If you study in the app on your home screen: on iPhone and iPad the installed app and Safari keep separate records. Open the installed app and enter this code under ⚙ My learning setup › Connect devices."))}</p>` : "") +
+      `<button type="button" class="sy-main" data-syok="${esc(c)}">${esc(tx("Connect"))}</button><div class="sy-c"><button type="button" class="sy-link" data-syx>${esc(tx("Later"))}</button></div>`; return; }
+  if (!okCode(G.code)){ G.code = mkCode(); G.devs = []; G.ok = 0; gput(G); push(); }
+  const v0 = view, qr = window.qrcode ? qrSvg(link(G.code)) : '<i class="sy-qw"></i>'; if (!window.qrcode) loadQR().then(() => { if (box && view === v0) sheet(); }, () => {});
+  const qrH = `<div class="sy-qr"><div class="sy-qi">${qr}</div><div><div class="big">${esc(tx("Scan with the other device's camera"))}</div><div class="sm">${esc(tx("The app opens and asks “Connect this device?”. Do it once; after that the devices keep in step by themselves."))}</div></div></div>`;
+  const sub = tx("One record for PC, tablet and phone");
+  if (con && view !== "add"){ p.innerHTML = head(tx("Connect devices"), sub) +
+      `<div class="sy-h">${esc(tx("Connected devices: {n}", {n: devs.length}))}${G.at ? ` <span class="sy-ok">· ${esc(tx("synced {t}", {t: ago(G.at)}))}</span>` : ""}</div><ul class="sy-dev">` +
+      devs.map(d => `<li><div class="ic">${svg(IC[d.dev] || IC.computer)}</div><span>${esc(d.id === G.id ? tx(M.dev === "computer" ? "this computer" : M.dev === "tablet" ? "this tablet" : "this phone") : dname(d.dev, d.os))}<small>${esc(d.id === G.id ? dname(M.dev, M.os) + " · " + tx("now") : ago(d.at))}</small></span>${d.id === G.id ? `<em>${esc(tx("This device"))}</em>` : `<button type="button" class="sy-rm" data-syrm="${esc(d.id)}">${esc(tx("Remove"))}</button>`}</li>`).join("") + "</ul>" +
+      `<div class="sy-h">${esc(tx("Combined record"))}</div>` + sumH(sums()) +
+      `<div class="sy-h">${esc(tx("Record code"))}</div>` + codeH(G.code, true) +
+      `<div class="sy-row2"><button type="button" class="sy-btn" data-syadd>${esc(tx("Connect another device"))}</button><button type="button" class="sy-link" data-syoff>${esc(tx("Disconnect this device"))}</button></div>` + foot(); return; }
+  /* on iPhone / iPad the camera opens the QR link in Safari, and a home-screen app keeps its own record → the installed app shows the code box FIRST */
+  if (M.os === "iOS" && M.pwa && view !== "add"){ p.innerHTML = head(tx("Connect devices"), sub) +
+      `<div class="sy-h">${esc(tx("Enter the other device's code"))}</div>` + inBox() +
+      `<p class="sy-note sy-ios">${esc(tx("In the home-screen app, a QR photo opens Safari, not this app. Enter here the code shown on your PC under ⚙ My learning setup › Connect devices."))}</p>` +
+      `<div class="sy-or">${esc(tx("To connect this device first"))}</div>` + qrH + codeH(G.code, true) + NOTE() + foot(); return; }
+  p.innerHTML = head(tx("Connect devices"), sub) + qrH + `<div class="sy-h">${esc(tx("Or enter this code"))}</div>` + codeH(G.code, true) +
+    `<p class="sy-note sy-n0">${esc(tx("On the other device, open the app and enter it under ⚙ My learning setup › Connect devices."))}</p>` +
+    (view === "add" ? "" : `<div class="sy-or">${esc(tx("If you have a code from another device"))}</div>` + inBox()) + NOTE() + foot(); }
+function err(t){ const e = box && box.querySelector(".sy-err"); if (e){ e.hidden = !t; e.textContent = t || ""; } }
+function enter(){ const i = box.querySelector(".sy-in input"), c = norm(i && i.value); if (!c){ err(tx("Check the code. e.g. {c}", {c: "sagwa-gorae-482"})); return; } if (c === G.code){ err(tx("This is this device's code. Enter it on the other device.")); return; } ask(c); }
+function ask(c){ const b = box && box.querySelector("[data-syin]"); if (b){ b.disabled = true; b.textContent = tx("Checking…"); }
+  get(c).then(o => { if (!(o.devs || []).some(d => d.id !== G.id)){ if (box && view !== "ask"){ err(tx("No device uses this code. Please check it.")); if (b){ b.disabled = false; b.textContent = tx("Connect"); } return; } open("ask", {code: c, o: null}); return; } open("ask", {code: c, o}); },
+    () => { if (b){ b.disabled = false; b.textContent = tx("Connect"); } if (box && view !== "ask") err(tx("Please try again when you are online.")); else open("ask", {code: c, o: null}); }); }
+function connect(c){ const old = G.code; if (old && old !== c) fetch(STATS_URL, {method: "POST", mode: "no-cors", body: body({code: old, id: G.id, del: 1})}).catch(() => {});
+  G = Object.assign(gget(), {code: c, devs: [], at: 0, ok: 0}); gput(G); view = ""; if (box) box.querySelector(".syp").innerHTML = head(tx("Connecting…"), tx("Please wait a moment"));
+  sync().then(() => { if (!box) open(""); else sheet(); }); }
+function offDev(){ if (!okCode(G.code)) return; fetch(STATS_URL, {method: "POST", mode: "no-cors", body: body({code: G.code, id: G.id, del: 1})}).catch(() => {});
+  G = Object.assign(gget(), {code: "", devs: [], at: 0, ok: 0}); gput(G); store.set(OK, null); store.set("syov", {}); SIDEP.others(null); close(); tip(tx("This device is disconnected. The joined record stays on this device.")); }
+function click(e){ const t = e.target.closest("button,[data-syx]"); if (!t) return;
+  if (t.hasAttribute("data-syx")){ close(); return; }
+  if (t.hasAttribute("data-sycp")){ const c = G.code; (navigator.clipboard ? navigator.clipboard.writeText(c) : Promise.reject()).then(() => { t.textContent = tx("Copied"); }, () => { const r = document.createRange(), b = box.querySelector(".sy-code b"); r.selectNodeContents(b); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }); return; }
+  if (t.hasAttribute("data-syin")){ enter(); return; }
+  if (t.hasAttribute("data-syok")){ connect(t.dataset.syok); return; }
+  if (t.hasAttribute("data-syadd")){ view = "add"; sheet(); return; }
+  /* take another device off the code (e.g. the Safari copy on an iPhone): press twice */
+  if (t.hasAttribute("data-syrm")){ if (!t.dataset.sure){ t.dataset.sure = 1; t.textContent = tx("Tap again to remove"); return; } const id = t.dataset.syrm;
+    fetch(STATS_URL, {method: "POST", mode: "no-cors", body: body({code: G.code, id, del: 1})}).catch(() => {}).then(() => setTimeout(sync, 1500));
+    G = Object.assign(gget(), {devs: (G.devs || []).filter(d => d.id !== id)}); gput(G); sheet(); redraw(); return; }
+  if (t.hasAttribute("data-syoff")){ if (t.dataset.sure){ offDev(); return; } t.dataset.sure = 1; t.textContent = tx("Tap again to disconnect"); } }
+function tip(t){ const d = document.createElement("div"); d.className = "sytip notr"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.classList.add("out"), 2600); setTimeout(() => d.remove(), 3000); }
+function redraw(){ document.querySelectorAll("[data-syst]").forEach(b => { const x = stTxt(); if (b.innerHTML !== x) b.innerHTML = x; }); if (box && view === "") sheet(); }
+const stTxt = () => { const n = okCode(G.code) ? (G.devs || []).length : 0; return n >= 2 ? `<span class="ok">${esc(tx("Connected · {n}", {n}))}</span> <i>›</i>` : `${esc(tx("Not connected"))} <i>›</i>`; };
+/* the ⚙ sheet and the intro's settings card get the row "Connect devices" before the sample row; both redraw their card, so it is put back each time */
+const ROW = () => `<div class="row syrow"><div class="lab">${esc(tx("Connect devices"))}<small>기기 연결</small></div><button type="button" class="sy-st" data-syst>${stTxt()}</button></div>`;
+new MutationObserver(() => { document.querySelectorAll("#lsets .passbody,#intro .pass .passbody").forEach(b => { if (b.querySelector(".syrow")) return; const sm = b.querySelector(":scope>.sample"); if (sm) sm.insertAdjacentHTML("beforebegin", ROW()); else b.insertAdjacentHTML("beforeend", ROW()); }); }).observe(document.body, {childList: true, subtree: true});
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-syst]"); if (!b) return; e.preventDefault(); e.stopPropagation(); open(""); }, true);
+/* opened from a QR / link: ?sync=<code> (waits until the intro / wait screen is gone) */
+{ const m = /[?&]sync=([^&#]*)/.exec(location.search); if (m){ let c = ""; try { c = norm(decodeURIComponent(m[1])); } catch (e) {}
+  try { history.replaceState(null, "", location.pathname + location.search.replace(/[?&]sync=[^&#]*/, "").replace(/^&/, "?") + location.hash); } catch (e) {}
+  if (okCode(c)){ const go2 = () => { if (c === G.code){ open(""); return; } open("ask", {code: c, o: null}); get(c).then(o => { if (box && view === "ask") sheet({code: c, o}); }, () => {}); };
+    const w = () => H.classList.contains("introwait") || H.classList.contains("introon") || document.getElementById("boot"); const t0 = Date.now(), iv = setInterval(() => { if (!w() || Date.now() - t0 > 8000){ clearInterval(iv); go2(); } }, 200); } } }
+window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
+})();
+
+/* v1.137.0 (= SpeakWorld v1.135.1): with the PC side panels the page menu box is narrower than the sticky bar's inner box, so the sticky tab
+   row takes the page tab row's left and right edges */
+(() => { const H = document.documentElement; let raf = 0;
+  const fit = () => { raf = 0; const si = document.querySelector("#stick .stin"), g = document.querySelector("#stickG"), mb = document.querySelector("#app .menubox #groups"); if (!si || !g || !mb) return;
+    if (!H.classList.contains("hasside")){ if (si.style.paddingLeft){ si.style.removeProperty("padding-left"); si.style.removeProperty("padding-right"); } return; }
+    for (let i = 0; i < 3; i++){ const a = mb.getBoundingClientRect(), b = g.getBoundingClientRect(); if (!a.width || !b.width) return; const dl = a.left - b.left, dr = b.right - a.right; if (Math.abs(dl) < .6 && Math.abs(dr) < .6) return;
+      const cs = getComputedStyle(si), pl = parseFloat(cs.paddingLeft), pr = parseFloat(cs.paddingRight), z = (si.getBoundingClientRect().width / (parseFloat(cs.width) || 1)) || 1;
+      si.style.setProperty("padding-left", Math.max(0, pl + dl / z) + "px", "important"); si.style.setProperty("padding-right", Math.max(0, pr + dr / z) + "px", "important"); } };
+  const go = () => { if (!raf) raf = requestAnimationFrame(fit); };
+  addEventListener("scroll", go, {passive: true}); addEventListener("resize", () => { const si = document.querySelector("#stick .stin"); if (si){ si.style.removeProperty("padding-left"); si.style.removeProperty("padding-right"); } go(); });
+  new MutationObserver(go).observe(H, {attributes: true, attributeFilter: ["class"]}); })();
+/* v1.137.0 (= SpeakWorld v1.135.2): when the tab row or the sub row changes size (side panels, zoom, fonts), the chosen one is brought into view again */
+(() => { if (!window.ResizeObserver) return; let t = 0; const again = () => { clearTimeout(t); t = setTimeout(() => { try { showIn(document.querySelector('#groups [aria-pressed="true"]')); showIn(document.querySelector('#subs [aria-selected="true"]')); } catch (e) {} }, 60); };
+  const ro = new ResizeObserver(again); ["groups", "subs"].forEach(s => { const e = document.getElementById(s); if (e) ro.observe(e); }); if (document.fonts && document.fonts.ready) document.fonts.ready.then(again); })();
+/* v1.137.0 (= SpeakWorld v1.139.0): on PC the notes panel of an example / dialogue line starts level with the Korean sentence */
+(() => { let q = 0; function run(){ q = 0; const on = innerWidth >= 900; document.querySelectorAll("#view :is(.word.wc,.dlg.dc) .line.cl>.gl.chips").forEach(n => { n.style.removeProperty("margin-top"); if (!on) return;
+    const t = n.parentElement.querySelector(".lm>.k"); if (!t) return; const nr = n.getBoundingClientRect(), z = (nr.height / (n.offsetHeight || 1)) || 1, d = (t.getBoundingClientRect().top - nr.top) / z;
+    if (Math.abs(d) > .5) n.style.setProperty("margin-top", (parseFloat(getComputedStyle(n).marginTop) + d).toFixed(1) + "px", "important"); }); }
+  function sched(){ if (!q) q = requestAnimationFrame(() => setTimeout(run, 60)); }
+  const v = document.getElementById("view"); if (v) new MutationObserver(sched).observe(v, {childList: true, subtree: true}); addEventListener("resize", sched); if (document.fonts && document.fonts.ready) document.fonts.ready.then(sched); sched(); })();
