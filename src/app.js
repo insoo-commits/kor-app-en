@@ -171,7 +171,9 @@ function drawSubs(){
   showIn($("subs").querySelector('[aria-selected="true"]'));
 }
 /* lesson order number in app order: ["7-01-", "02"] for [7-01-02] */
-const ordTag = code => { const [o, l] = ordParts(code); return ["[", h("span", {class: "ord-ab"}, o), l + "]"]; };   // phones show only [01] (RYU 2026-11-19, v2.04)
+const ordTag = code => { const [o, l] = ordParts(code); return ["[", h("span", {class: "ord-ab"}, o), l + "]"]; };
+/* v1.136.0 (SpeakWorld v1.132.0, RYU 2026-12-10): 이전/다음 number = pill with a gradient border, 관련 묶음 number = outline pill; no [ ] */
+const ordPill = code => { const [o, l] = ordParts(code); return h("span", {class: "nbc"}, h("span", {class: "ord-ab"}, o), l); };   // phones show only [01] (RYU 2026-11-19, v2.04)
 function ordParts(code){
   const a = areaOf(code), sb = subOf(code), subsA = [...new Set(IDX.filter(r => areaOf(r[0]) === a).map(r => subOf(r[0])))];
   const rows = IDX.filter(r => subOf(r[0]) === sb), pad = n => String(n).padStart(2, "0");
@@ -299,8 +301,8 @@ const hNorm = x => String(x || "").toLowerCase().replace(/[\s·,;/()~.…!?]+/g,
 function pnRow(code){
   const i = byCode.get(code), next = IDX[i + 1], prev = i > 0 ? IDX[i - 1] : null;
   return h("div", {class: "pnrow"},
-    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ...ordTag(prev[0]), " " + prev[1])) : h("span"),
-    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음")), h("small", {class: "ko"}, ...ordTag(next[0]), " " + next[1])) : h("span"));
+    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ordPill(prev[0]), h("span", {class: "nbt"}, prev[1]))) : h("span"),
+    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음")), h("small", {class: "ko"}, ordPill(next[0]), h("span", {class: "nbt"}, next[1]))) : h("span"));
 }
 /* 듣기연습: the text is blurred until the learner has listened and taps 본문 보기 (RYU 2026-11-24) */
 const veilLbl = on => on ? ["Show text ", h("span", {class: "ko"}, "본문 보기")] : ["Hide text ", h("span", {class: "ko"}, "본문 가리기")];
@@ -339,7 +341,7 @@ function renderLearn(b){
     (() => { const rel = (META.rel && META.rel[b.code] || []).filter(k => byCode.has(k)); if (!rel.length) return null;
       return h("div", {class: "relbox"}, h("div", {class: "relhd"}, T.sec.rel, h("span", {class: "ko kosm"}, "관련 묶음")),
         h("div", {class: "rellist"}, rel.map(k => { const r = IDX[byCode.get(k)];
-          return h("button", {class: "relrow", type: "button", onclick: () => go(k)}, h("span", {class: "rc ko"}, ...ordTag(k)), h("span", {class: "ko"}, r[1]), r[4] ? h("span", {class: "ddo"}, r[4]) : null); }))); })(),   // rows in one card (rellist, RYU 2026-12-07)
+          return h("button", {class: "relrow", type: "button", onclick: () => go(k)}, h("span", {class: "rc ko"}, ...ordPill(k).childNodes), h("span", {class: "ko"}, r[1]), r[4] ? h("span", {class: "ddo"}, r[4]) : null); }))); })(),   // rows in one card (rellist, RYU 2026-12-07)
     pnRow(b.code)
   ];
 }
@@ -364,7 +366,7 @@ const hintNodes = t => String(t).split(" · ").flatMap((p, i) => { const seg = /
         return [j ? h("span", {class: "pl"}, "+") : null, m ? h("span", {class: "hp"}, h("b", {}, m[1]), " " + m[2]) : h("span", {class: "hp"}, h("b", {}, x.trim()))]; }).filter(Boolean)
     : [p]; return i ? [h("span", {class: "hd"}, " · "), ...seg] : seg; });
 function wordBox(w){ const ex = w[3] || [], hn = hintLeft(w[4], w[2]);
-  const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1"}, spk(),
+  const head = h("div", {class: "line head wh", "data-say": w[0], "data-lo": w[2], "data-head": "1", "data-w": String(w[0]).replace(/\(.*?\)|[①-⑩]/g, "").trim()}, spk(),
     h("div", {class: "whb"}, h("div", {class: "k ko"}, w[0]), h("div", {class: "ehs"}, w[1] ? h("span", {class: "p"}, w[1]) : null, h("span", {class: "m"}, w[2]), hn ? h("span", {class: "hint ko"}, ...hintNodes(hn)) : null)));
   head.append(h("button", {class: "wrep", type: "button", title: T.repWord, "aria-label": T.repWord, onclick: ev => { ev.stopPropagation(); playWord(ev.currentTarget.closest(".word")); }}, ico("rep"), h("span", {class: "wl"}, T.repWord)));   // label in .wl: phones show the icon only (core design §55 e, = SpeakWorld v1.69.0 12-A)
   const cards = ex.map((e, n) => { const c = cline(e[0], e[1], e[2], "ex", [h("span", null, T.example), " " + (n + 1)], e[3]), k = c.querySelector(".lm .k");

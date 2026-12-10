@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-10 v1.135.0";
+const VER = "2026-12-10 v1.136.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -87,7 +87,7 @@ function tabCss(src){
 }
 const coreCss = fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".css") && f !== "look.css" && f !== "design.css").sort().map(f => read("core/" + f)).join("\n");   // shared CSS parts first, so the app's own CSS can still adjust them (core edge v1.0, 2026-11-28)
 const appCss = read("core/look.css") + "\n" + read("app.css");   // lesson-screen look: shared core look.css (PhasaKAO + JeyCampus), then this app's own app.css (2026-11-28)
-const css0 = coreCss + "\n" + appCss + tabCss(appCss) + "\n" + read("tab.css") + "\n" + read("skin.css") + "\n" + read("layout.css") + "\n" + read("intro.css") + "\n" + read("polish.css") + "\n" + read("xlate.css") + "\n" + read("core/design.css");   // core design v1.0 last: SpeakWorld's 2026-11-30 screen design (RYU)
+const css0 = coreCss + "\n" + appCss + tabCss(appCss) + "\n" + read("tab.css") + "\n" + read("skin.css") + "\n" + read("layout.css") + "\n" + read("intro.css") + "\n" + read("polish.css") + "\n" + read("xlate.css") + "\n" + read("core/design.css") + "\n" + read("fam.css").replace(/§/g, "html body #app#app#app#app#app#app#app#app");   // v1.136.0: SpeakWorld card family, Jey only (src/fam.css, last)   // core design v1.0 last: SpeakWorld's 2026-11-30 screen design (RYU)
 const PAL = require("./src/palette.js"), css = PAL.recolor(css0).css + "\n" + PAL.langCss(["en", ...Object.keys(LANGS)]);   // v1.34: colours per explanation language (src/palette.js)
 const body = read("body.html"), clip = read("clip.js"), js = read("app-config.js") + "\n" + fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".js")).sort().map(f => read("core/" + f)).join("\n") + "\n" + clip + "\n" + read("audiopack.js") + "\n" + read("xlate.js") + "\n" + read("app.js") + "\n" + read("intro.js") + "\n" + read("vc.js");   // xlate.js = core xlate from SpeakWorld (v1.99.0, 번역 page)
 
