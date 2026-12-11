@@ -439,3 +439,11 @@ html[data-theme="dark"] body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z
 /* v1.143.0 = SW v1.151.1 (RYU): word-note tape — left bumps 1.5x deeper, right edge torn too with 2x as many bumps */
 html{--tape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 24' preserveAspectRatio='none'%3E%3Cpath d='M9 0H4.15L0.85 2.3L5.05 4.2L1.75 6.4L5.65 8.5L0.55 10.7L4.15 12.8L1.45 15.1L5.35 17.3L1.15 19.5L4.75 21.7L4.15 24H9Z'/%3E%3C/svg%3E");--tapeR:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 24' preserveAspectRatio='none'%3E%3Cpath d='M0 0H4.85L8.15 2.3L3.95 4.2L7.25 6.4L3.35 8.5L8.45 10.7L4.85 12.8L7.55 15.1L3.65 17.3L7.85 19.5L4.25 21.7L4.85 24H0Z'/%3E%3C/svg%3E")}
 html body #app#app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{-webkit-mask:var(--tape) 0 0/9px 26px repeat-y,var(--tapeR) 100% 0/9px 13px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 17px) 100% no-repeat;mask:var(--tape) 0 0/9px 26px repeat-y,var(--tapeR) 100% 0/9px 13px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 17px) 100% no-repeat!important}
+/* = SW v1.151.2 (RYU chose C): clock digits centred, English weekday under the seconds, date at the right end of the "— 지금 시각" title */
+html body .sidep.sidep.sidep.sidep .lcd{justify-content:center}
+html body .sidep.sidep.sidep.sidep .lcd .sw{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+html body .sidep.sidep.sidep.sidep .lcd .dw{all:unset;display:block;font:800 13px/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.06em;opacity:.85;transform:skewX(-7deg)}
+html body .sidep.sidep.sidep.sidep.tb .lcd .dw{font-size:9.5px}
+html body .sidep.sidep.sidep.sidep.nar .lcd .dw{font-size:11px}
+html body .sidep.sidep.sidep.sidep .hd .sdt{margin-left:auto;font-weight:700;color:var(--muted);font-size:.92em;letter-spacing:0}
+html body .sidep.sidep.sidep.sidep .lcd{align-items:center}
