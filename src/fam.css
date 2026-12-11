@@ -497,3 +497,84 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body #app#app .relbox .relrow:hover :is(.ko,*){text-decoration:none!important}
 /* v1.147.1 RYU 2026-12-11 (SW v1.155.4: "좌우 선이 | 선과 겹쳐서 부자연스럽게 보인다"): a hovered main tab draws its own edge, so the | dividers on both its sides are hidden (page + sticky band) */
 @media (hover:hover) and (pointer:fine){html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) :is(.menubox #groups,#stick #stickG) .group:not([aria-pressed="true"]):hover::before,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) :is(.menubox #groups,#stick #stickG) .group:not([aria-pressed="true"]):hover+.group:not([aria-pressed="true"])::before{opacity:0!important}}
+/* ---------- v1.148.0 RYU 2026-12-11 (= SpeakWorld v1.156.0, chose A 시상대): 학습 통계 grouped cards (lit head, no left line) + 학습 시간 순위 card; src/side.js end ---------- */
+html body #app#app#app#app#app#app#app#app #view .stg{display:flex!important;flex-direction:column!important;gap:16px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgrp{border:.77px solid color-mix(in srgb,var(--lc) 22%,var(--line))!important;border-radius:16px!important;background:var(--sheet)!important;overflow:hidden!important;box-shadow:var(--litB),0 1px 2px rgba(16,24,40,.06),0 6px 14px -8px color-mix(in srgb,var(--lc) 40%,transparent)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgh{display:flex!important;align-items:baseline!important;flex-wrap:wrap!important;gap:2px 12px!important;padding:14px 18px 12px!important;border-bottom:.77px solid color-mix(in srgb,var(--lc) 14%,transparent)!important;background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 18%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)))!important;box-shadow:var(--litT)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgh b{font-size:21px!important;font-weight:800!important;color:var(--lc)!important;letter-spacing:-.01em!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgh span{font-size:var(--ts-cap,13px)!important;font-weight:600!important;color:var(--muted)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 22px!important;padding:14px 18px 16px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb>.sttiles,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.stsub.wide,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.strkhd,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.stpod,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.strkme,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.strkl,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.strkmeb,html body #app#app#app#app#app#app#app#app #view .stg .stgb>.stnote{grid-column:1/-1!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stsub{min-width:0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stsub>h4{margin:2px 0 8px!important;font-size:var(--ts-sm,15px)!important;font-weight:700!important;color:var(--ink)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile{background:color-mix(in srgb,var(--lc) 5%,var(--sheet))!important;border:.77px solid color-mix(in srgb,var(--lc) 16%,var(--line))!important;box-shadow:none!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile::before{display:none!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stmy .sttile b{color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkhd{display:flex!important;justify-content:flex-end!important;margin-bottom:-6px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkseg{display:inline-flex!important;gap:2px!important;padding:3px!important;border:1px solid var(--line)!important;border-radius:999px!important;background:var(--sheet)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkseg button{font:inherit!important;font-size:13.5px!important;font-weight:600!important;cursor:pointer!important;color:var(--ink)!important;background:transparent!important;border:0!important;border-radius:999px!important;padding:6px 14px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkseg button:hover:not(.on){background:color-mix(in srgb,var(--lc) 14%,transparent)!important;color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkseg button.on{background:linear-gradient(180deg,color-mix(in srgb,var(--lc) 82%,#fff),var(--lc))!important;color:#fff!important;box-shadow:var(--litf,none)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stmd{display:inline-grid!important;place-items:center!important;width:30px!important;height:30px!important;border-radius:50%!important;font:800 15px/1 var(--display,inherit)!important;font-style:normal!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 6px rgba(0,0,0,.18),0 2px 4px rgba(0,0,0,.15)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stmd.m1{background:linear-gradient(180deg,#F6D265,#D9A21E)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stmd.m2{background:linear-gradient(180deg,#D9DEE5,#9AA5B3)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stmd.m3{background:linear-gradient(180deg,#E4A774,#B06A35)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod{display:grid!important;grid-template-columns:1fr 1.15fr 1fr!important;align-items:end!important;gap:10px!important;max-width:560px!important;width:100%!important;margin:4px auto 0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd{display:flex!important;flex-direction:column!important;align-items:center!important;gap:4px!important;min-width:0!important;text-align:center!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd .nm{font-weight:700!important;font-size:var(--ts-sm,15px)!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd .t{font-size:var(--ts-cap,13px)!important;color:var(--muted)!important;font-weight:600!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd .st{display:block!important;width:100%!important;margin-top:4px!important;border-radius:10px 10px 0 0!important;background:linear-gradient(180deg,color-mix(in srgb,var(--lc) 22%,var(--sheet)),color-mix(in srgb,var(--lc) 8%,var(--sheet)))!important;box-shadow:var(--litT)!important;border:.77px solid color-mix(in srgb,var(--lc) 20%,transparent)!important;border-bottom:0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .p1 .st{height:70px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .p2 .st{height:48px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .p3 .st{height:32px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .p1 .stmd{width:38px!important;height:38px!important;font-size:18px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd.me .nm{color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod+.strkme{margin-top:-14px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme{display:flex!important;align-items:baseline!important;flex-wrap:wrap!important;gap:4px 14px!important;padding:12px 16px!important;border-radius:12px!important;background:color-mix(in srgb,var(--lc) 9%,var(--sheet))!important;border:.77px solid color-mix(in srgb,var(--lc) 26%,transparent)!important;box-shadow:var(--litT)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme .no{font-weight:700!important;color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme .no b{font:800 30px/1 var(--display,inherit)!important;margin-right:2px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme .of{color:var(--muted)!important;font-weight:600!important;font-size:var(--ts-cap,13px)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme .tm{font-weight:700!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgap{margin-left:auto!important;font-size:var(--ts-cap,13px)!important;color:var(--muted)!important;font-weight:600!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgap b{color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl{list-style:none!important;margin:6px 0 0!important;padding:0!important;display:flex!important;flex-direction:column!important;gap:4px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li{display:grid!important;grid-template-columns:40px minmax(90px,170px) 1fr auto!important;align-items:center!important;gap:12px!important;padding:7px 12px!important;border-radius:10px!important;border:.77px solid transparent!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .n{text-align:center!important;font-weight:800!important;color:var(--muted)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .nm{font-weight:700!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .bar{height:10px!important;border-radius:6px!important;background:color-mix(in srgb,var(--lc) 8%,var(--line))!important;overflow:hidden!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .bar i{display:block!important;height:100%!important;border-radius:6px!important;background:color-mix(in srgb,var(--lc) 45%,var(--sheet))!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .t{font-weight:700!important;font-size:var(--ts-cap,13px)!important;min-width:72px!important;text-align:right!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li.me{background:color-mix(in srgb,var(--lc) 9%,var(--sheet))!important;border-color:color-mix(in srgb,var(--lc) 26%,transparent)!important;box-shadow:var(--litT)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li.me .nm,html body #app#app#app#app#app#app#app#app #view .stg .strkl li.me .n{color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li.me .bar i{background:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li.dots{display:block!important;text-align:center!important;color:var(--muted)!important;padding:0!important;line-height:1!important;font-weight:800!important;border:0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkmeb{margin:2px 0 0!important;text-align:right!important;color:var(--muted)!important;font-weight:600!important;font-size:var(--ts-cap,13px)!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkmeb>b{color:var(--lc)!important;font-size:1.25em!important}
+
+html body #app#app#app#app#app#app#app#app #view .stg .stsub{padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stsub>h3{border-left:0!important;padding-left:0!important;margin:2px 0 8px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stsub>h3::before,html body #app#app#app#app#app#app#app#app #view .stg .stsub>h3::after{display:none!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stsub .sttag{display:none!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb>.stsub:not(.wide){grid-column:auto!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb>.stsub.wide{grid-column:1/-1!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgh span{font-weight:500!important}
+@media (max-width:600px){
+html body #app#app#app#app#app#app#app#app #view .stg .stgb{grid-template-columns:1fr!important;padding:12px 14px 14px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgh{padding:12px 14px 10px!important;flex-direction:column!important;gap:1px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkhd{justify-content:flex-start!important;margin-bottom:0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile{padding:8px 10px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile b{font-size:18px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile span{font-size:12.5px!important;line-height:1.3!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgb .sttile small{font-size:11px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li{grid-template-columns:30px minmax(0,1fr) 60px 80px!important;gap:8px!important;padding:7px 8px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkl li .t{min-width:0!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod{gap:6px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stpod .pd .nm{font-size:13.5px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .strkme .no b{font-size:26px!important}
+html body #app#app#app#app#app#app#app#app #view .stg .stgap{margin-left:0!important;flex-basis:100%!important}
+}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app #view .stg .stgh b,html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app #view .stg .stgap b,html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app #view .stg .strkme .no,html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app #view .stg .stmy .sttile b,html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app #view .stg .stpod .pd.me .nm{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app #view .stg .stgh b,html[data-theme="dark"] body #app#app#app#app#app#app#app#app #view .stg .stgap b,html[data-theme="dark"] body #app#app#app#app#app#app#app#app #view .stg .strkme .no,html[data-theme="dark"] body #app#app#app#app#app#app#app#app #view .stg .stmy .sttile b,html[data-theme="dark"] body #app#app#app#app#app#app#app#app #view .stg .stpod .pd.me .nm{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}
+html body #app#app#app#app#app#app#app#app #view .stg{--lc:var(--accent)}
+html body #app#app#app#app#app#app#app#app #view .stg .stgrp:not([data-g=dev]) .stgb>.stsub{grid-column:1/-1!important}

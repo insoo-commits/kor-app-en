@@ -47,10 +47,10 @@ const last7 = () => { const o = []; for (let i = 6; i >= 0; i--){ const x = new 
 let O = {t: 0, n: 0, d: {}};   // other linked devices' own time / days / visits (sync below)
 const allDays = () => { const DD = Object.assign({}, T.d); for (const k in O.d) DD[k] = (DD[k] || 0) + O.d[k]; return DD; };
 const mySec = () => { const td = day(), DD = allDays(), dd = {}; let w = 0; last7().forEach(k => { if (DD[k]){ dd[k] = Math.round(DD[k]); w += DD[k]; } }); return {d: DD[td] || 0, w, a: T.t + O.t, dd}; };
-function rank(){ if (rkBusy || !STATS_URL || !navigator.onLine || local() || !L || L.hidden) return;
+function rank(f){ if (rkBusy || !STATS_URL || !navigator.onLine || local() || (!f && (!L || L.hidden))) return;
   const id = ST.meta().id, g = syncState(), k = okCode(g.code) ? g.code : id; if (!k) return; const m = mySec(); rkBusy = 1; rkAt = Date.now();
   fetch(STATS_URL + "?rank=1&tl=" + TL + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + "&dk=" + day() + "&ds=" + Math.round(m.d) + "&dd=" + encodeURIComponent(JSON.stringify(m.dd)) + "&t=" + Math.round(m.a), {cache: "no-store"})
-    .then(r => r.json()).then(o => { rkBusy = 0; if (!o || !o.ok) return; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); }).catch(() => { rkBusy = 0; }); }
+    .then(r => r.json()).then(o => { rkBusy = 0; if (!o || !o.ok) return; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); document.dispatchEvent(new Event("jcrank")); }).catch(() => { rkBusy = 0; }); }
 /* all JeyCampus learners (the 학습 통계 "All languages" number), asked at most every 6 h */
 const CNT = "sidecnt"; let CN = store.get(CNT, null);
 function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.now() - CN.at < 6 * 3600e3)) return;
@@ -321,6 +321,56 @@ document.addEventListener("click", e => { const b = e.target.closest && e.target
   if (okCode(c)){ const go2 = () => { if (c === G.code){ open(""); return; } open("ask", {code: c, o: null}); get(c).then(o => { if (box && view === "ask") sheet({code: c, o}); }, () => {}); };
     const w = () => H.classList.contains("introwait") || H.classList.contains("introon") || document.getElementById("boot"); const t0 = Date.now(), iv = setInterval(() => { if (!w() || Date.now() - t0 > 8000){ clearInterval(iv); go2(); } }, 200); } } }
 window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
+/* ---------- v1.148.0 (RYU 2026-12-11, = SpeakWorld v1.156.0–v1.156.2, chose A 시상대): 학습 통계 grouped into titled cards (lit head, no left line;
+   explanation-language title + Korean small, like the page's cards) and a 학습 시간 순위 card on top: podium 1·2·3 + my rank + my numbers.
+   The core stats page (src/core/stats.js) is shared with PhasaKAO, so the regrouping happens here, after core draws (#statsPage gets a fresh .stwrap).
+   The ranking card speaks Korean like the side panels (RYU 2026-12-10). The page asks for the ranking itself (rank(1)), so phones get it too. */
+(() => {
+  const GR = [["who", "Learners", "학습자", ["학습자", "다시 온 학습자"], ["설명 언어", "날마다", "달마다", "공부하는 시간"]],
+    ["what", "What people study", "무엇을 공부하나", ["묶음 열람", "1인당 묶음", "음성 재생", "말하기 연습"], ["많이 본 묶음", "영역별 열람"]],
+    ["quiz", "Quizzes & TOPIK", "퀴즈·TOPIK", ["퀴즈 완료", "퀴즈 평균", "TOPIK 연습"], ["퀴즈 점수 분포"]],
+    ["dev", "Devices", "기기", [], ["기기", "운영체제"]],
+    ["sv", "Satisfaction survey", "만족도 설문", [], ["만족도 설문", "가장 도움 된 메뉴", "응답자 구성", "한국어 수준별 도움 됐다", "학습자 한마디"]]];
+  const RKN = {d: "오늘", w: "최근 7일", a: "전체"};
+  const ko = e => { const k = e && e.querySelector(":scope > h3 > .ko, :scope > .ko"); return k ? k.textContent.trim() : ""; };
+  const head = (en, k) => `<div class="stgh"><b>${esc(tx(en))}</b>${tx(en) === k ? "" : `<span>${esc(k)}</span>`}</div>`;
+  const mk = (id, en, k) => { const g = document.createElement("section"); g.className = "stgrp"; g.dataset.g = id; g.innerHTML = head(en, k) + `<div class="stgb"></div>`; return g; };
+  const hm = s => fk(s);
+  function rankBody(){ const R = RK, md = RM, md0 = md;
+    let o = R && R[md]; if (o && (md === "d" || md === "w") && R.dk !== day()) o = null;
+    const seg = `<div class="strkhd"><span class="strkseg" role="group" aria-label="순위 기간">${Object.keys(RKN).map(m => `<button type="button" data-strk="${m}" class="${m === md0 ? "on" : ""}" aria-pressed="${m === md0}">${RKN[m]}</button>`).join("")}</span></div>`;
+    let b;
+    if (!o) b = `<p class="stnote">${esc(tk(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</p>`;
+    else { const me = mySec()[md], fix = r => r[3] ? [r[0], "나", Math.max(me, r[2]), 1] : r, near = (o.rows || []).map(fix), top = (o.top || near.filter(r => r[0] <= 3)).map(fix), mine = near.find(r => r[3]), by = n => top.find(r => r[0] === n);
+      const med = n => `<i class="stmd m${n}">${n}</i>`, ln = md === "a" ? Math.max(o.n, CN && CN.n || 0) : o.n;
+      const of = md === "a" ? tk("of {n} learners in all languages", {n: NF(ln)}) : tk(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(o.n)});
+      const up = mine && o.me > 1 ? near.find(r => r[0] === o.me - 1) : null;
+      b = (top.length ? `<div class="stpod">${[2, 1, 3].map(n => { const r = by(n); return r ? `<div class="pd p${n}${r[3] ? " me" : ""}">${med(n)}<span class="nm">${esc(r[1])}</span><span class="t">${esc(hm(r[2]))}</span><span class="st"></span></div>` : `<div class="pd p${n} empty"><span class="st"></span></div>`; }).join("")}</div>` : "") +
+        (mine ? `<div class="strkme"><span class="no"><b>${o.me}</b>위</span><span class="of">${esc(of)}</span><span class="tm">${esc(hm(mine[2]))}</span>${up ? `<span class="stgap">${tk("{t} more to reach #{n}", {t: "<b>" + esc(hm(up[2] - mine[2] + 60)) + "</b>", n: up[0]})}</span>` : ""}</div>`
+          : `<p class="stnote">${esc(tk("Not ranked yet · study 1 minute to join"))}</p>`); }
+    const my = mySec(), t = my.a;
+    return seg + b + `<div class="sttiles stmy">${[[t >= 36000 ? Math.floor(t / 3600) + "시간" : hm(t), "내 공부 시간"], [NF((S.days || []).length), "공부한 날"], [NF(VS.n + (O.n || 0)), "접속 횟수"]].map(x => `<div class="sttile"><b>${esc(x[0])}</b><span>${x[1]}</span></div>`).join("")}</div>`; }
+  function regroup(box){ const w = box.querySelector(":scope > .stwrap"); if (!w || w.classList.contains("stg")) return; w.classList.add("stg");
+    const kids = [...w.children], tiles = kids.find(e => e.classList.contains("sttiles")), cards = kids.filter(e => e.classList.contains("stcard")), notes = kids.filter(e => e.tagName === "P");
+    const rg = mk("rank", "Study time ranking", "학습 시간 순위"); rg.querySelector(".stgb").innerHTML = rankBody();
+    const out = [rg], used = new Set();
+    GR.forEach(([id, en, k, tl, cl]) => { const g = mk(id, en, k), gb = g.querySelector(".stgb");
+      const ts = tiles ? [...tiles.children].filter(t => tl.includes(ko(t))) : [];
+      if (ts.length){ const tw = document.createElement("div"); tw.className = "sttiles"; ts.forEach(t => { tw.append(t); used.add(t); }); gb.append(tw); }
+      cards.filter(c => cl.includes(ko(c))).forEach(c => { c.classList.add("stsub"); gb.append(c); used.add(c); });
+      if (gb.children.length) out.push(g); });
+    const rest = cards.filter(c => !used.has(c)), restT = tiles ? [...tiles.children] : [];
+    if (rest.length || restT.length){ const g = mk("etc", "More", "기타"), gb = g.querySelector(".stgb"); if (restT.length){ const tw = document.createElement("div"); tw.className = "sttiles"; tw.append(...restT); gb.append(tw); } rest.forEach(c => { c.classList.add("stsub"); gb.append(c); }); out.push(g); }
+    if (tiles) tiles.remove(); w.replaceChildren(...notes.filter(p => p.classList.contains("stlang")), ...out, ...notes.filter(p => !p.classList.contains("stlang"))); }
+  const redo = () => { const w = document.querySelector("#statsPage .stwrap.stg .stgrp[data-g=rank] .stgb"); if (w) w.innerHTML = rankBody(); };
+  document.addEventListener("jcrank", redo);
+  document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#statsPage [data-strk]"); if (!b || b.dataset.strk === RM) return; RM = b.dataset.strk; store.set(RMK, RM); key = ""; draw(); redo(); });
+  let seen = null;
+  const look = () => { const box = document.getElementById("statsPage"); if (!box){ seen = null; return; } regroup(box);
+    if (box !== seen){ seen = box; try { new MutationObserver(() => regroup(box)).observe(box, {childList: true}); } catch (e) {} if (window.__RANK_DEMO){ RK = window.__RANK_DEMO; redo(); } else if (Date.now() - rkAt > 60e3) rank(1); } };
+  const v = document.getElementById("view"); if (v) try { new MutationObserver(look).observe(v, {childList: true, subtree: true}); } catch (e) {}
+  look();
+})();
 })();
 
 /* v1.137.0 (= SpeakWorld v1.135.1): with the PC side panels the page menu box is narrower than the sticky bar's inner box, so the sticky tab
@@ -394,3 +444,4 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
   try { new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(mark, 60); }).observe(v, {childList: true, subtree: true}); } catch (e) {}
   mark();
 })();
+

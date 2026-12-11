@@ -224,7 +224,9 @@ function rank_(p) {
     var me = -1; for (var i = 0; i < L.length; i++) if (L[i].k === k) { me = i; break; }
     var from = me < 0 ? 0 : Math.max(0, Math.min(me - 1, L.length - 3)), out = [];
     for (var x = from; x < Math.min(L.length, from + 3); x++) out.push([x + 1, L[x].k === k ? '' : rkNick_(L[x].k, tl), L[x].v, L[x].k === k ? 1 : 0]);
-    return {n: L.length, me: me + 1, rows: out};
+    /* v1.148.0 (RYU 2026-12-11): the 학습 통계 page shows the top 3 too (nicknames only) */
+    var top = []; for (var y = 0; y < Math.min(3, L.length); y++) top.push([y + 1, L[y].k === k ? '' : rkNick_(L[y].k, tl), L[y].v, L[y].k === k ? 1 : 0]);
+    return {n: L.length, me: me + 1, rows: out, top: top};
   };
   return {ok: true, d: list(function (r) { return rkDays_(r[4])[dk] || 0; }), w: list(function (r) { var m = rkDays_(r[4]), s = 0; win.forEach(function (d) { s += m[d] || 0; }); return s; }),
     a: list(function (r) { return Number(r[6]) || 0; })};

@@ -105,3 +105,10 @@ Tap again to disconnect | 再点一次即可断开 | Chạm lần nữa để ng
 Connected · {n} | 已连接 · {n} 台 | Đã kết nối · {n} | ချိတ်ပြီး · {n} | Ulangan · {n} | সংযুক্ত · {n} | जोडिएको · {n} | Холбогдсон · {n} | जुड़ा · {n} | ເຊື່ອມແລ້ວ · {n}
 Not connected | 未连接 | Chưa kết nối | မချိတ်ရသေး | Ulanmagan | সংযুক্ত নয় | जोडिएको छैन | Холбогдоогүй | जुड़ा नहीं | ຍັງບໍ່ເຊື່ອມ
 PC · tablet · phone | 电脑 · 平板 · 手机 | Máy tính · máy tính bảng · điện thoại | PC · တက်ဘလက် · ဖုန်း | Kompyuter · planshet · telefon | পিসি · ট্যাবলেট · ফোন | PC · ट्याब्लेट · फोन | PC · таблет · утас | PC · टैबलेट · फ़ोन | PC · ແທັບເລັດ · ໂທລະສັບ
+Study time ranking | 学习时间排名 | Xếp hạng thời gian học | လေ့လာချိန် အဆင့် | Oʻqish vaqti reytingi | পড়ার সময়ের র‍্যাঙ্ক | अध्ययन समयको स्थान | Хичээлийн цагийн жагсаалт | अध्ययन समय रैंकिंग | ອັນດັບເວລາຮຽນ
+Learners | 学习者 | Người học | သင်ယူသူများ | Oʻquvchilar | শিক্ষার্থী | सिकारुहरू | Суралцагчид | शिक्षार्थी | ຜູ້ຮຽນ
+What people study | 大家学什么 | Mọi người học gì | ဘာလေ့လာကြသလဲ | Nimani oʻrganishadi | কী পড়ছেন | के पढ्छन् | Юу сурч байна | लोग क्या पढ़ते हैं | ຮຽນຫຍັງກັນ
+Quizzes & TOPIK | 测验和TOPIK | Bài kiểm tra & TOPIK | ပဟေဠိ နှင့် TOPIK | Testlar va TOPIK | কুইজ ও TOPIK | क्विज र TOPIK | Шалгалт ба TOPIK | क्विज़ और TOPIK | ແບບທົດສອບ ແລະ TOPIK
+Satisfaction survey | 满意度调查 | Khảo sát mức hài lòng | စိတ်ကျေနပ်မှု စစ်တမ်း | Qoniqish soʻrovi | সন্তুষ্টি জরিপ | सन्तुष्टि सर्वेक्षण | Сэтгэл ханамжийн судалгаа | संतुष्टि सर्वेक्षण | ແບບສຳຫຼວດຄວາມພໍໃຈ
+More | 其他 | Khác | အခြား | Boshqa | অন্যান্য | अन्य | Бусад | अन्य | ອື່ນໆ
+Devices | 设备 | Thiết bị | စက်ပစ္စည်း | Qurilmalar | ডিভাইস | उपकरण | Төхөөрөмж | डिवाइस | ອຸປະກອນ
