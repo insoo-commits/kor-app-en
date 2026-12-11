@@ -901,3 +901,8 @@ html body #intro#intro#intro#intro .stats{box-shadow:inset 0 1px 0 rgba(255,255,
 html body #intro#intro#intro#intro .mt{box-shadow:var(--lit),0 1px 2px rgba(16,24,40,.06),0 8px 18px -12px color-mix(in srgb,var(--lc,var(--accent)) 40%,transparent)!important}
 /* JeyCampus v1.146.1 (RYU 2026-12-11 "인트로 영상과 사진도 그림자"): the intro video and the campus photos get the soft card shadow */
 html body #intro#intro#intro#intro :is(.ytv,.gal img){box-shadow:0 1px 2px rgba(16,24,40,.08),0 10px 22px -10px color-mix(in srgb,var(--lc,var(--accent)) 50%,rgba(0,0,0,.35))!important}
+/* JeyCampus v1.146.7 (RYU 2026-12-11 "설치되었다는 체크 수정"): installed = a soft green pill "✓ Installed" (in the explanation language) the same size as the other row buttons, not a bare thin ✓ */
+html body #intro#intro#intro#intro .dl .go.ok{display:inline-flex!important;align-items:center;justify-content:center;gap:5px;background:color-mix(in srgb,#1F9D55 12%,var(--sheet,#fff))!important;color:#17834A!important;border:1px solid color-mix(in srgb,#1F9D55 30%,transparent)!important;box-shadow:none!important;padding:7px 12px!important;border-radius:999px!important;font-size:var(--c-s,.82em)!important;font-weight:700!important}
+html body #intro#intro#intro#intro .dl .go.ok svg{width:14px;height:14px;flex:none}
+html[data-theme="dark"] body #intro#intro#intro#intro .dl .go.ok{background:color-mix(in srgb,#2FBF6B 18%,transparent)!important;color:#7FE0A6!important}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #intro#intro#intro#intro .dl .go.ok{background:color-mix(in srgb,#2FBF6B 18%,transparent)!important;color:#7FE0A6!important}}
