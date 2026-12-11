@@ -197,7 +197,20 @@ const CSS = `html.jcbon #intro{pointer-events:none}#jcboard{position:fixed;inset
 #jcboard .xqb{display:flex;gap:8px;margin-top:12px}#jcboard .xqb button{flex:1;height:44px;border-radius:12px;border:1px solid var(--ln);background:var(--card);color:var(--tx);font:inherit;font-weight:700;cursor:pointer;margin:0}
 #jcboard .xqb .xpri{height:44px;border:0;background:var(--ac);color:#fff}#jcboard.dk .xqb .xpri{color:#0B1520}#jcboard .xqb .xred{background:#C0392B;border:0;color:#fff}
 #jcboard .xwait{cursor:progress}#jcboard .xwait .xqb button{opacity:.6}
-#jcboard .xbtoast{position:absolute;left:50%;bottom:86px;transform:translateX(-50%);background:rgba(20,28,38,.92);color:#fff;padding:10px 16px;border-radius:99px;font-size:.9em;white-space:nowrap;z-index:4;max-width:92%;overflow:hidden;text-overflow:ellipsis}`;
+#jcboard .xbtoast{position:absolute;left:50%;bottom:86px;transform:translateX(-50%);background:rgba(20,28,38,.92);color:#fff;padding:10px 16px;border-radius:99px;font-size:.9em;white-space:nowrap;z-index:4;max-width:92%;overflow:hidden;text-overflow:ellipsis}
+/* v1.147.2 RYU 2026-12-11 ("이것도 빛처리", "Jey 도"; same as SpeakWorld v1.155.3): the board gets the body light — head = lit card head
+   (pale, dark text, like the word-card head), post cards + confirm box lit from above (--lit) with the soft card shade, chosen filter chip and
+   the main button = chosen colour (--selg) + --litf with white text */
+#jcboard .xbh{background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.15) 40%,rgba(255,255,255,0) 70%),linear-gradient(180deg,transparent 35%,color-mix(in srgb,var(--ac) 9%,transparent)),var(--card);color:var(--tx);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 color-mix(in srgb,var(--ac) 16%,transparent)}
+#jcboard.dk .xbh{background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.03) 40%,rgba(255,255,255,0) 70%),linear-gradient(180deg,transparent 35%,rgba(0,0,0,.18)),var(--card);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.35)}
+#jcboard .xbh h2{color:var(--tx)}#jcboard .xbh p{color:var(--mm);opacity:1}
+#jcboard .xbi{background:var(--acs);color:var(--ac);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}#jcboard.dk .xbi{box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+#jcboard .xbc,#jcboard .xbqb{box-shadow:var(--lit,inset 0 1px 0 #fff),0 1px 2px rgba(16,24,40,.06),0 10px 22px -12px color-mix(in srgb,var(--ac) 40%,transparent)}
+#jcboard.dk .xbc,#jcboard.dk .xbqb{box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 26px 26px -24px rgba(255,255,255,.07),inset 0 -22px 24px -22px rgba(0,0,0,.35),0 10px 22px -12px rgba(0,0,0,.6)}
+#jcboard .xchips button.on,#jcboard .xpri,#jcboard .xqb .xpri{background:var(--selg,var(--ac));border-color:transparent;color:#fff;box-shadow:var(--litf,inset 0 1px 0 rgba(255,255,255,.45))}
+#jcboard.dk .xchips button.on,#jcboard.dk .xpri,#jcboard.dk .xqb .xpri{color:#F2F4F8}
+#jcboard .xbf>.xpri{box-shadow:var(--litf,inset 0 1px 0 rgba(255,255,255,.45)),0 8px 20px -10px color-mix(in srgb,var(--ac) 70%,transparent)}
+#jcboard .xans{box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}#jcboard.dk .xans{box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}`;
 { const st = document.createElement("style"); st.textContent = CSS; document.head.appendChild(st); }
 
 let el = null, posts = null, filt = "all", view = "list", edit = null, busy = false, loadErr = "";
