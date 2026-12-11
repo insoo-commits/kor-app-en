@@ -217,3 +217,9 @@ html[data-theme="dark"] #guide :is(.gbr+.gbr,.stl li+li)::before{background:line
 /* NEXT on the path = two lines: NEXT, then "my path 3/38" small (= SW v1.157.14, RYU "두줄로 내리는 것 검토") */
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx{display:inline-flex!important;flex-direction:column;align-items:center;line-height:1.05!important;border-radius:12px!important;padding:4px 9px 3px!important}
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{display:block;font-size:.82em;letter-spacing:0;font-weight:600;opacity:.85;margin-top:2px;white-space:nowrap}
+/* v1.149.2 (RYU 2026-12-11 "본문을 전체적으로 한단계만 줄이자"): the whole 학습안내 page one step smaller (text, boxes and gaps together, so the balance stays) */
+#guide{zoom:.92}
+@media (max-width:760px){/* phone: the lesson number sits at the right of the title (it overlapped the title when shown) */
+ #guide .gbgo{grid-template-columns:minmax(0,1fr) auto auto;gap:2px 8px}
+ #guide .gbr .tx{grid-column:1;grid-row:1}#guide .gbr .no{grid-column:2;grid-row:1;font-size:12px;font-weight:600;color:var(--muted)}#guide .gbr .st{grid-column:3;grid-row:1}
+}
