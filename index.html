@@ -5492,6 +5492,13 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #vchelp{box-shadow:var(--lit),0 14px 40px rgba(var(--jr96),.22)!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #vcpill{box-shadow:var(--litd),0 8px 24px rgba(var(--jr96),.18)!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) .stsw>.stb.on,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) .stsw>.stb[aria-pressed="true"]{box-shadow:var(--litf)!important}
+/* = SW v1.150.7: 확인 문제 rows form one card → first row lit on top (--litT), last row deeper at the bottom (--litB); Jey .pairs/.dlg/.rellist are the cards themselves (title outside), so they keep the full --lit */
+html body{--litT:inset 0 1px 0 #fff,inset 0 30px 30px -26px rgba(255,255,255,.85);--litB:inset 0 -26px 28px -24px color-mix(in srgb,var(--lc,var(--accent)) 13%,transparent)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body{--litT:inset 0 1px 0 rgba(255,255,255,.16),inset 0 26px 26px -24px rgba(255,255,255,.07);--litB:inset 0 -22px 24px -22px rgba(0,0,0,.35)}}
+html[data-theme="dark"] body{--litT:inset 0 1px 0 rgba(255,255,255,.16),inset 0 26px 26px -24px rgba(255,255,255,.07);--litB:inset 0 -22px 24px -22px rgba(0,0,0,.35)}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>.qa:not(.qa+.qa):has(+.qa){box-shadow:var(--litT)!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>.qa+.qa:not(:has(+.qa)){box-shadow:var(--litB),var(--lw-sh)!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>.qa:not(.qa+.qa):not(:has(+.qa)){box-shadow:var(--litT),var(--litB),var(--lw-sh)!important}
 
 /* v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.120–v1.139): PC side panels (src/side.js "sidep"), family look (SW v1.135.0), 기기 연결 sheet (#sysh). Jey only. */
 html.hasside body #app#app#app#app#app#app{max-width:var(--sidepw)!important}
