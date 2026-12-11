@@ -443,3 +443,23 @@ Search · Translate	ရှာရန် · ဘာသာပြန်
 Find words and sentences you learned. Translate anything else below.	သင်ခဲ့သော စကားလုံးနှင့် ဝါကျများကို ရှာပါ။ အခြားစကားကို အောက်တွင် ဘာသာပြန်ပါ။
 Not in the app? Translate it	အက်ပ်ထဲမှာ မရှိဘူးလား? ဘာသာပြန်ပါ
 Settings (⚙) · open · close	ဆက်တင် (⚙) · ဖွင့် · ပိတ်
+# 종합정리 (v1.146.0, 2026-12-11; machine translation, needs a native check)
+Easy	လွယ်
+Medium	အလယ်အလတ်
+Hard	ခက်
+Word	စကားလုံး
+Related words	ဆက်စပ်စကားလုံး
+Key sentence	အဓိကဝါကျ
+Known	သိပြီး
+Word · meaning	စကားလုံး · အဓိပ္ပာယ်
+Hide known words	သိပြီးသော စကားလုံးများ ဖျောက်ရန်
+Opposite	ဆန့်ကျင်ဘက်
+Similar	အဓိပ္ပာယ်တူ
+Goes with	တွဲသုံး
+Easy to confuse	ရောထွေးလွယ်
+Most important first	အရေးကြီးသည်ကို ရှေ့ဆုံး
+a word you now know (same star as on the word cards)	သိသွားပြီးသော စကားလုံး (စကားလုံးကတ်ပေါ်က ကြယ်နှင့် အတူတူ)
+You know all the words of this level (★).	ဤအဆင့်ရှိ စကားလုံးအားလုံးကို သိပြီးပါပြီ (★)။
+I know this word (★)	ဒီစကားလုံးကို သိပြီ (★)
+Group review	အုပ်စု ပြန်လည်လေ့ကျင့်ခန်း
+Review the {n} words from the {n} lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet.	ဤအုပ်စုမှ စကားလုံး {n} လုံး (သင်ခန်းစာ {n} ခု) ကို အဆင့်အလိုက် ပြန်လေ့လာပါ။ သိပြီးသော စကားလုံးကို ★ ပြပြီး ဖျောက်ထားကာ မသိသေးသော စကားလုံးများကိုသာ ကြည့်ပါ။

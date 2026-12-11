@@ -899,5 +899,5 @@ html body #intro#intro#intro#intro .btn.pri,html body #intro#intro#intro#intro .
 html body #intro#intro#intro#intro .stats{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 26px 26px -22px rgba(255,255,255,.14),inset 0 -18px 20px -18px rgba(0,0,0,.25)!important}
 /* JeyCampus v1.145.1 (RYU 2026-12-11 "인트로에 빛 적용 안된 곳"): the What's inside menu tiles get the same light from above as the other intro cards */
 html body #intro#intro#intro#intro .mt{box-shadow:var(--lit),0 1px 2px rgba(16,24,40,.06),0 8px 18px -12px color-mix(in srgb,var(--lc,var(--accent)) 40%,transparent)!important}
-/* JeyCampus v1.146.0 (RYU 2026-12-11 "인트로 영상과 사진도 그림자"): the intro video and the campus photos get the soft card shadow */
+/* JeyCampus v1.146.1 (RYU 2026-12-11 "인트로 영상과 사진도 그림자"): the intro video and the campus photos get the soft card shadow */
 html body #intro#intro#intro#intro :is(.ytv,.gal img){box-shadow:0 1px 2px rgba(16,24,40,.08),0 10px 22px -10px color-mix(in srgb,var(--lc,var(--accent)) 50%,rgba(0,0,0,.35))!important}

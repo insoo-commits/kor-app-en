@@ -442,3 +442,23 @@ Search · Translate	Хайх · Орчуулах
 Find words and sentences you learned. Translate anything else below.	Сурсан үг, өгүүлбэрээ хайгаарай. Бусдыг доор орчуулаарай.
 Not in the app? Translate it	Аппд байхгүй юу? Орчуулах
 Settings (⚙) · open · close	Тохиргоо (⚙) · нээх · хаах
+# 종합정리 (v1.146.0, 2026-12-11; machine translation, needs a native check)
+Easy	Амархан
+Medium	Дунд
+Hard	Хэцүү
+Word	Үг
+Related words	Холбоотой үг
+Key sentence	Гол өгүүлбэр
+Known	Мэддэг
+Word · meaning	Үг · утга
+Hide known words	Мэддэг үгсийг нуух
+Opposite	Эсрэг утгатай
+Similar	Ойролцоо утгатай
+Goes with	Хамт хэрэглэгдэх
+Easy to confuse	Андуурахад амар
+Most important first	Чухал нь эхэндээ
+a word you now know (same star as on the word cards)	одоо мэддэг болсон үг (үгийн картын одтой адил)
+You know all the words of this level (★).	Энэ түвшний бүх үгийг та мэднэ (★).
+I know this word (★)	Энэ үгийг мэддэг болсон (★)
+Group review	Бүлгийн давталт
+Review the {n} words from the {n} lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet.	Энэ бүлгийн {n} үгийг ({n} хичээл) түвшнээр нь давтана уу. Мэддэг болсон үгэндээ ★ тавиад нууж, мэдэхгүй үгсээ л харна уу.

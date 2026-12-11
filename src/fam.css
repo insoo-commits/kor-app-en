@@ -466,7 +466,7 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view :is(.sec>h3:has(+.pairs),.sec>h3:has(+.dlg),.sec>h3:has(+.qa),.relbox>.relhd,.sec>h3:has(+.tip),.sec>h3:has(+.tablewrap),.sec>h3:has(.wrep):has(+.word.wc)) .mgw{opacity:.1}}
 html[data-theme="dark"] body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view :is(.sec>h3:has(+.pairs),.sec>h3:has(+.dlg),.sec>h3:has(+.qa),.relbox>.relhd,.sec>h3:has(+.tip),.sec>h3:has(+.tablewrap),.sec>h3:has(.wrep):has(+.word.wc)) .mgw{opacity:.1}
 
-/* v1.146.0 (RYU 2026-12-11 "| 제목은 이제 다 필요없다 … 그룹으로 묶어서 제목화, 이미 제목이 있으면 | 제목 삭제"; "낱말카드와 테두리·글자색이 다르고 짝말은 둥글게가 남아 있다"; "선굵기 모두 확인"):
+/* v1.146.1 (RYU 2026-12-11 "| 제목은 이제 다 필요없다 … 그룹으로 묶어서 제목화, 이미 제목이 있으면 | 제목 삭제"; "낱말카드와 테두리·글자색이 다르고 짝말은 둥글게가 남아 있다"; "선굵기 모두 확인"):
    1 no │ bar before any section title; 2 a title over word cards that have their own head (Useful expressions / Words …) is removed, unless it holds a Repeat button
    (then it becomes the card head); Summary, Table, "Example sentences" join their card as its head like 짝말 / 확인 문제 / 관련 묶음 (selector lists above);
    3 joined heads look like the word-card head: Korean title in ink (not accent), one border width; 짝말 rows lose their own rounded border;
@@ -482,7 +482,7 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>h3+.tablewrap{border:var(--bw) solid var(--lw-bd)!important;border-top:0!important;border-radius:0 0 var(--r-c) var(--r-c)!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>h3+.tablewrap table{border-radius:0!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .sec>h3+.tip{border-top:0!important;border-top-left-radius:0!important;border-top-right-radius:0!important;margin-top:0!important}
-/* v1.146.0 (RYU "짝말 부분은 디자인 자체가 문제"): phone (≤600px, pair stacked) — the ↕ sits in the speaker column between the two speakers
+/* v1.146.1 (RYU "짝말 부분은 디자인 자체가 문제"): phone (≤600px, pair stacked) — the ↕ sits in the speaker column between the two speakers
    (not floating in the middle of the card), joined to them by a faint line, so each pair reads as one unit */
 @media (max-width:600px){
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .pairs.pc>.pair>.vs{justify-content:flex-start!important;padding-left:var(--vsx,21px)!important;position:relative}
