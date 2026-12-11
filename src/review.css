@@ -172,3 +172,20 @@ html body #app#app .rvw .ri :is(.l,.k){line-height:22px}
 /* v1.146.4 (RYU "관련낱말 길면 2줄까지, 그래도 길면 …"): a related word wraps to 2 lines at most, then … */
 html body #app#app .rvw .ri{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;white-space:normal;overflow:hidden;text-overflow:ellipsis}
 html body #app#app .rvw .ri{padding-left:13px;text-indent:-13px}
+/* v1.146.8 (RYU 2026-12-11 "SW와 Jey의 종합정리에서 폰과 패드 모두를 한단계 키워줘. PC는 괜찮음"): phone and pad (html.tab) one step (~12%) bigger
+   than the v1.146.2–v1.146.4 sizes above; same one-line pitch in every column (pad 24.5px, word 27px). PC unchanged. */
+@media (min-width:601px){html.tab body #app#app .rvw .rr .w.ko{font-size:19.5px;line-height:27px}html.tab body #app#app .rvw .rr .sl.ko{font-size:15.5px}
+html.tab body #app#app .rvw .rr .wd,html.tab body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html.tab body #app#app .rvw .ri,html.tab body #app#app .rvw .ri>s,html.tab body #app#app .rvw .ri :is(.l,.k){line-height:24.5px}
+html.tab body #app#app .rvw .rr :is(.rd,.srd){font-size:14.5px}html.tab body #app#app .rvw .rr :is(.mm,.sk){font-size:15.5px}
+html.tab body #app#app .rvw .ri,html.tab body #app#app .rvw .ri .l{font-size:13.5px}html.tab body #app#app .rvw .ri .k{font-size:13px}html.tab body #app#app .rvw .ri>s{font-size:14.5px}
+html.tab body #app#app .rvw .rr.rh{font-size:15px}html.tab body #app#app .rvw .rr .no{font-size:14.5px}html.tab body #app#app .rvw .rvleg{font-size:14px}html.tab body #app#app .rvw .rvstar{font-size:21px}
+html.tab body #app#app .rvsum .st b{font-size:26.5px}html.tab body #app#app .rvsum .st :is(.lb,.kn){font-size:14.5px}html.tab body #app#app #controls .rvctl{font-size:15.5px}
+html.tab body #app#app .rvw .rvsp{width:37px!important;height:37px!important}html.tab body #app#app .rvw .rvsp svg{width:19px;height:19px}}
+@media (max-width:600px){html body #app#app .rvw .rr .w.ko{font-size:17px}html body #app#app .rvw .rr .sl.ko{font-size:14.5px}
+html body #app#app .rvw .rr .rd{font-size:13.5px}html body #app#app .rvw .rr .mm{font-size:16.5px}html body #app#app .rvw .rr .srd{font-size:14px}html body #app#app .rvw .rr .sk{font-size:14.5px}
+html body #app#app .rvw .rr :is(.sl,.srd,.sk),html body #app#app .rvw .ri,html body #app#app .rvw .ri>s,html body #app#app .rvw .ri :is(.l,.k){line-height:24px}
+html body #app#app .rvw .ri,html body #app#app .rvw .ri .l{font-size:13px}html body #app#app .rvw .ri .k{font-size:12.5px}html body #app#app .rvw .ri>s{font-size:14px}
+html body #app#app .rvw .rr .no{font-size:14px}html body #app#app .rvw .rvleg{font-size:13.5px}html body #app#app .rvw .rvstar{font-size:19px}
+html body #app#app .rvsum .st b{font-size:22px}html body #app#app .rvsum .st :is(.lb,.kn){font-size:13px}html body #app#app .rvw .rr.rh .dual .dk{font-size:14.5px}
+html body #app#app .rvw .rr.open .s .rvsp{width:27px!important;height:27px!important}html body #app#app .rvw .rr.open .s .rvsp svg{width:13.5px;height:13.5px}
+html body #app#app .rvw .rr.open .rl{column-gap:12px}}
