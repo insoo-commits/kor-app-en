@@ -884,3 +884,16 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
    with its feet showing, a little smaller than the country icon (PC 128 → 90 wide/126 tall, pad 110 → 76/106) */
 #intro.D .hgrid>.passwrap>.jeyp{display:block;width:90px;bottom:-22px;z-index:2}
 #intro.T .duo>.jeyp{position:absolute;right:26px;bottom:calc(100% - 4px);width:76px;z-index:3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.28))}
+
+/* JeyCampus v1.144.0 = SW v1.151.5 (RYU): intro gets the body light — cards lit from above (--lit), card heads like the word-card head, chosen items --litf,
+   start capsule --litd, yellow start buttons --litf, hero glass stats; small buttons flat. Dark chosen install tab = chosen colour + white text. */
+html body #intro#intro#intro#intro :is(.lcard,.pass,.ig){box-shadow:var(--lit),0 1px 2px rgba(16,24,40,.06),0 10px 22px -12px color-mix(in srgb,var(--lc,var(--accent)) 40%,transparent)!important}
+html body #intro#intro#intro#intro :is(.lcard>.sh,.passhead,.igh){background-image:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.15) 40%,rgba(255,255,255,0) 70%),linear-gradient(180deg,transparent 35%,color-mix(in srgb,var(--lc,var(--accent)) 9%,transparent))!important;box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 color-mix(in srgb,var(--lc,var(--accent)) 16%,transparent)!important}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #intro#intro#intro#intro :is(.lcard>.sh,.passhead,.igh){background-image:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.03) 40%,rgba(255,255,255,0) 70%),linear-gradient(180deg,transparent 35%,rgba(0,0,0,.18))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.35)!important}
+html:not([data-theme="light"]) body #intro#intro#intro#intro .otabs button.on{background:var(--selg,var(--blue))!important;border-color:transparent!important;color:#fff!important}}
+html[data-theme="dark"] body #intro#intro#intro#intro :is(.lcard>.sh,.passhead,.igh){background-image:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.03) 40%,rgba(255,255,255,0) 70%),linear-gradient(180deg,transparent 35%,rgba(0,0,0,.18))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.35)!important}
+html[data-theme="dark"] body #intro#intro#intro#intro .otabs button.on{background:var(--selg,var(--blue))!important;border-color:transparent!important;color:#fff!important}
+html body #intro#intro#intro#intro :is(.lopt.on,.seg button.on,.otabs button.on,.sw.on){box-shadow:var(--litf)!important}
+html body #intro#intro#intro#intro .dock .dk-in{box-shadow:var(--litd),0 10px 30px rgba(0,0,0,.18)!important}
+html body #intro#intro#intro#intro .btn.pri,html body #intro#intro#intro#intro .dgo{box-shadow:var(--litf)!important}
+html body #intro#intro#intro#intro .stats{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 26px 26px -22px rgba(255,255,255,.14),inset 0 -18px 20px -18px rgba(0,0,0,.25)!important}

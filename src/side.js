@@ -379,3 +379,18 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
   try { new MutationObserver(go).observe(document.body, {childList: true, subtree: true}); } catch (e) {}
   go();
 })();
+
+/* v1.144.0 = SW v1.151.5: faint big Korean watermark in the section card heads (짝말 / 대화 / 확인 문제 / 관련 묶음) */
+(function(){
+  let tm = 0;
+  function mark(){
+    document.querySelectorAll("#view .sec>h3, #view .relbox>.relhd").forEach(h => {
+      const nx = h.nextElementSibling; if (!h.classList.contains("relhd") && !(nx && nx.matches(".pairs,.dlg,.qa"))) return;
+      if (h.querySelector(".mgw")) return; const k = h.querySelector(".kosm"); if (!k) return;
+      const w = document.createElement("span"); w.className = "mgw"; w.setAttribute("aria-hidden", "true"); w.textContent = k.textContent; h.appendChild(w);
+    });
+  }
+  const v = document.getElementById("view"); if (!v) return;
+  try { new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(mark, 60); }).observe(v, {childList: true, subtree: true}); } catch (e) {}
+  mark();
+})();
