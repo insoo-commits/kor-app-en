@@ -160,3 +160,15 @@ html.rvon body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):no
 html body #app#app #controls .rvseg button{align-items:center;line-height:1}
 html body #app#app #controls .rvseg :is(.rk,.re){line-height:1}
 html body #app#app #view>.rvw{margin-top:0}
+/* v1.146.4 (RYU 2026-12-11 "줄간격 너무 다름"): one line pitch in every column of the list (word / related words / key sentence): 22px lines, word itself 24px */
+html body #app#app .rvw .rr .wd{line-height:22px}
+html body #app#app .rvw .rr .w.ko{line-height:24px;display:inline-block}
+html body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk){line-height:22px}
+html body #app#app .rvw .rr .mm{margin-top:0}
+html body #app#app .rvw .rl{gap:0}
+html body #app#app .rvw .ri{line-height:22px;font-size:12px}
+html body #app#app .rvw .ri>s{font-size:13px;line-height:22px}
+html body #app#app .rvw .ri :is(.l,.k){line-height:22px}
+/* v1.146.4 (RYU "관련낱말 길면 2줄까지, 그래도 길면 …"): a related word wraps to 2 lines at most, then … */
+html body #app#app .rvw .ri{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;white-space:normal;overflow:hidden;text-overflow:ellipsis}
+html body #app#app .rvw .ri{padding-left:13px;text-indent:-13px}
