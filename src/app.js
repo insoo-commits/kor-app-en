@@ -663,7 +663,7 @@ const tqScript = au => h("div", {class: "tqs ko"}, au.map(l => h("div", null, WH
    (the · and | of the menu), each with its colour, lesson count and a tap to open it; other pages: one box per h3 section,
    and the table or pictures before the first h3 in a box of their own */
 const HPI = {K2: "💬", K1: "ㄱ", K6: "🧩", K7: "📖", LS: "🎧", TP: "📝", K4: "🎓", K5: "💼", KR: "🇰🇷", JB: "🏯", HP: "❓"};
-const HPG = ["한국어 공부 · TOPIK", "대학 생활 · 아르바이트", "대한민국 · 전주", "도움말"];
+const HPG = ["한국어 공부 · TOPIK", "대학생활 · 아르바이트 · 전북생활", "대한민국", "도움말"];   // v1.150.0: group names follow the menu (전북생활 joined campus life)
 function hpBoxes(art, code){
   const tb = art.querySelector("table.facts");
   if (code === "HP-A-02" && tb){
@@ -671,6 +671,10 @@ function hpBoxes(art, code){
     const wrap = h("div", {class: "mgrps"}); let grp = null, gi = 0;
     for (const [a, ko, en] of AREAS){
       if (!grp || (META.seps || []).includes(a)){ grp = h("div", {class: "mcards mg" + (gi % 4)}); wrap.append(h("div", {class: "ibml mg" + (gi % 4)}, HPG[gi++] || ""), grp); }
+      if (gi === 1 && !grp.childNodes.length && D.has("학습안내")){   // v1.150.0 (RYU "도움말 갱신"): 학습안내 (study guide) is the first main tab, not an area
+        const p0 = h("p"); p0.innerHTML = D.get("학습안내");
+        grp.append(h("button", {class: "mcard", type: "button", onclick: () => { location.hash = "guide"; setTimeout(() => scrollTo(0, 0), 80); }},
+          h("span", {class: "mi"}, "🧭"), h("span", {class: "mt"}, h("b", {class: "ko"}, "학습안내"), h("small", null, "Study guide")), p0)); }
       const n = IDX.filter(r => areaOf(r[0]) === a).length, first = IDX.find(r => areaOf(r[0]) === a);
       const p = h("p"); p.innerHTML = D.get(ko) || "";
       const c = h(a === "HP" ? "div" : "button", {class: "mcard", type: a === "HP" ? null : "button", onclick: a === "HP" || !first ? null : () => { go(first[0]); setTimeout(() => scrollTo(0, 0), 80); }},
