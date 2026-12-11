@@ -195,6 +195,7 @@ html.gdon.gdnew #mine{display:none!important}
  #guide .gsent{padding:12px 14px}#guide .gsent .sp{font-size:16.5px;line-height:2.15}
  #guide .gpop .gch{font-size:13px;padding:5px 10px}
  #guide .gcl{padding-left:32px}
+}
 
 /* the same dark rules when dark is chosen in the app (data-theme) */
 html[data-theme="dark"] #guide :is(.gbr+.gbr,.stl li+li)::before{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 35%,#334),transparent)}
@@ -210,9 +211,9 @@ html[data-theme="dark"] #guide :is(.gbr+.gbr,.stl li+li)::before{background:line
  html[data-theme="dark"] #guide .gstart{box-shadow:0 6px 18px rgba(0,0,0,.35)}
  html[data-theme="dark"] .sidep .gsd :is(.gtop .no,.glink){color:color-mix(in srgb,var(--lc) 50%,#fff)}
 
-/* Jey: a lesson row = Korean title + its translated title small on the same line (one line, cut with …) */
-#guide .gbr .tx{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#guide .gbr .tx b{white-space:nowrap}#guide .gbr .tx small{display:inline;font-size:13.5px;margin:0}
+/* Jey: a lesson row = Korean title, then its translated title small on the next line (RYU 2026-12-11 "설명 외국어는 더 작은 글씨로, 우측 번호 정도", "줄바꿈되면 가운데 점 필요없이", "왼쪽 정렬", "중간격은 줄임") */
+#guide .gbr .tx{align-items:flex-start;text-align:left}#guide .gbr .tx b{line-height:1.25;word-break:keep-all}
+#guide .gbr .tx small{font-size:12.5px;line-height:1.25;margin-top:0;text-align:left}
 /* NEXT on the path = two lines: NEXT, then "my path 3/38" small (= SW v1.157.14, RYU "두줄로 내리는 것 검토") */
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx{display:inline-flex!important;flex-direction:column;align-items:center;line-height:1.05!important;border-radius:12px!important;padding:4px 9px 3px!important}
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{display:block;font-size:.82em;letter-spacing:0;font-weight:600;opacity:.85;margin-top:2px;white-space:nowrap}
