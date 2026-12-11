@@ -153,3 +153,10 @@ html body #app#app .rvw .ri .l{font-size:12px}
 html body #app#app .rvw .rvleg{row-gap:4px;line-height:1.35}
 html body #app#app .rvw .ri .k{font-size:11.5px}
 @media (max-width:600px){html body #app#app .rvw .ri .k{font-size:11px}}
+/* v1.146.3 (RYU 2026-12-11): header 아는 낱말 + Known on one line (lower header row) */
+html body #app#app .rvw .rr.rh>.sr .dual{flex-wrap:nowrap;white-space:nowrap}
+/* v1.146.3 (RYU 2026-12-11): 종합정리 — no ⌨ keyboard button in the controls row ("불필요"); level switch labels centred on one line like the Sentences/Words/Quiz tabs; table card closer to the lesson head */
+html.rvon body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11) .kbbtn{display:none!important}
+html body #app#app #controls .rvseg button{align-items:center;line-height:1}
+html body #app#app #controls .rvseg :is(.rk,.re){line-height:1}
+html body #app#app #view>.rvw{margin-top:0}
