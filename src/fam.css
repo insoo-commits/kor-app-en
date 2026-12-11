@@ -232,10 +232,10 @@ html.lsopen2 body #app#app#app#app#app#app#app#app #lhead{position:relative!impo
 § #bselList .ddi{zoom:.86}
 
 /* ===== v1.139.0 (RYU 2026-12-11): SpeakWorld v1.140.2–v1.148.4 design round ported to JeyCampus ===== */
-/* playing line (SW v1.140.3/4, v1.141.2): whole block shaded (--now), Korean in the accent colour, the word being studied in ink with a soft accent glow;
+/* playing line (SW v1.140.3/4, v1.141.2): whole block shaded (--now), Korean in the accent colour, the word being studied in ink (v1.140.0: glow removed, RYU — blurred the letters);
    the studied word stays readable in dark mode */
 html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:is(.playing,.now) .lm>.k{color:var(--lc)!important}
-html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:is(.playing,.now) .lm>.k .hw{color:var(--ink)!important;background:none!important;text-shadow:0 0 14px color-mix(in srgb,var(--lc) 80%,transparent),0 0 2px color-mix(in srgb,var(--lc) 60%,transparent)}
+html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:is(.playing,.now) .lm>.k .hw{color:var(--ink)!important;background:none!important;text-shadow:none!important}
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app .line .lm>.k .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}}
 html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app .line .lm>.k .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}
 /* touch screens (SW v1.147.0 #7): a finger scroll leaves no hover tint; only the playing block is shaded */
@@ -304,3 +304,15 @@ html[data-theme="dark"]{--selc:color-mix(in srgb,var(--accent) 52%,#0c2440);--se
 html body #stick#stick#stick#stick#stick#stick.stick::after{background:var(--selc)!important}
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app #subs .sub[aria-selected="true"] .code{background:color-mix(in srgb,var(--accent) 35%,#0a0e15)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}}
 html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app #subs .sub[aria-selected="true"] .code{background:color-mix(in srgb,var(--accent) 35%,#0a0e15)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+
+/* v1.140.0 = SW v1.149.0 (RYU chose C, dark text): key Korean lines ~92% off-white with a touch of the accent, body ~80%, muted lower;
+   text on chosen/filled items off-white, not pure #fff. Playing-letter glow removed in light and dark (above + .playing * no text-shadow). */
+@media (prefers-color-scheme:dark){
+html:not([data-theme="light"]) body,html:not([data-theme="light"]) body #app,html:not([data-theme="light"]) body .sidep{--ink:color-mix(in srgb,var(--accent) 10%,#C4CAD7)!important;--muted:color-mix(in srgb,var(--accent) 14%,#8892A6)!important}
+html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app#app :is(#view .whb>.k,#view .line.cl:not(.playing):not(.now) .lm>.k,#view .pair .pt>.k,#view .qq>.ko){color:color-mix(in srgb,var(--lc) 5%,#E6E9F0)!important}
+html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app#app :is([aria-pressed="true"],[aria-pressed="true"] *,[aria-selected="true"],[aria-selected="true"] *,.on,.on *,#bselBtn>.ddn,#bselBtn>.ddn *,.ddi[aria-selected="true"] .ddn){color:color-mix(in srgb,var(--lc) 8%,#E8EBF2)!important}
+}
+html[data-theme="dark"] body,html[data-theme="dark"] body #app,html[data-theme="dark"] body .sidep{--ink:color-mix(in srgb,var(--accent) 10%,#C4CAD7)!important;--muted:color-mix(in srgb,var(--accent) 14%,#8892A6)!important}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app#app :is(#view .whb>.k,#view .line.cl:not(.playing):not(.now) .lm>.k,#view .pair .pt>.k,#view .qq>.ko){color:color-mix(in srgb,var(--lc) 5%,#E6E9F0)!important}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app#app :is([aria-pressed="true"],[aria-pressed="true"] *,[aria-selected="true"],[aria-selected="true"] *,.on,.on *,#bselBtn>.ddn,#bselBtn>.ddn *,.ddi[aria-selected="true"] .ddn){color:color-mix(in srgb,var(--lc) 8%,#E8EBF2)!important}
+html body #app#app#app#app#app#app#app#app#app#app#app .playing *,html body #app#app#app#app#app#app#app#app#app#app#app .now *{text-shadow:none!important}
