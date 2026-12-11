@@ -575,21 +575,40 @@ function renderSearch(){
   for (const r of IDX) if (r[1].toLowerCase().includes(q) || (r[4] && r[4].toLowerCase().includes(q))) hits.push({code: r[0], ko: r[1], lo: r[4] || "", pr: ""});
   for (const a of AREAS) for (const b of cache.get(a[0]) || []){
     if (!byCode.has(b.code)) continue;   // hidden sub-groups (meta.js hiddenSubs) stay out of search
-    for (const it of items(b)) if (it.ko.toLowerCase().includes(q) || it.lo.toLowerCase().includes(q) || (it.pr || "").toLowerCase().includes(q)) hits.push({code: b.code, ko: it.ko, lo: it.lo, pr: it.pr});
+    for (const it of items(b)) if (it.ko.toLowerCase().includes(q) || it.lo.toLowerCase().includes(q) || (it.pr || "").toLowerCase().includes(q)) hits.push({code: b.code, ko: it.ko, lo: it.lo, pr: it.pr, id: it.id});
     if (hits.length > 80) break;
   }
   const pending = AREAS.some(a => !cache.has(a[0]));
   if (!hits.length) return [h("p", {class: "empty"}, pending ? T.searching : T.noHit)];
-  return [h("div", null, hits.slice(0, 80).map(x => h("button", {class: "hit", type: "button", onclick: () => { $("q").value = ""; query = ""; go(x.code); }},
-    h("span", {class: "k ko"}, x.ko), h("span", {class: "where"}, (IDX[byCode.get(x.code)] || [])[1] || ""), h("span", null, x.lo || (SUBS[subOf(x.code)] || ["", ""])[1]))))];
+  /* v1.147.0 RYU 2026-12-11 (= SpeakWorld v1.155.x, chose B + 기타): one lit card per lesson with 3+ hits (head = number pill + title + count + Go to lesson ›),
+     lessons with only 1–2 hits in one 기타 card (rows carry their own number pill + title), 10 rows then "{n} more". Korean big, explanation language small. */
+  const U = t => (LX && LX.u && LX.u[t]) || t, F = (t, o) => U(t).replace(/\{(\w+)\}/g, (m, k) => o[k]), E = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const by = new Map(); hits.slice(0, 80).forEach(x => { if (!by.has(x.code)) by.set(x.code, {code: x.code, w: [], s: []}); by.get(x.code)[/~[wf]\d/.test(x.id || "") || !x.id ? "w" : "s"].push(x); });
+  const n = g => g.w.length + g.s.length, gs = [...by.values()], big = gs.filter(g => n(g) > 2).sort((a, b) => n(b) - n(a)), etc = gs.filter(g => n(g) <= 2);
+  const ttl = c => { const r = IDX[byCode.get(c)] || []; return [r[1] || "", r[4] || ""]; }, no = c => ordParts(c).join("");
+  const pill = c => '<span class="srp"><span class="srn">' + no(c) + '</span><span class="srt ko">' + E(ttl(c)[0]) + '</span></span>';
+  const row = (x, sent, p) => '<button type="button" class="srr' + (sent ? " sent" : "") + '" data-jgo="' + E(x.code) + '"><span class="srw"><span class="l ko">' + E(x.ko) + '</span><span class="sm">' + (x.pr ? '<span class="rd">' + E(x.pr) + '</span> · ' : "") + '<span class="sxm">' + E(x.lo) + '</span></span></span>' + (p ? pill(x.code) : "") + '</button>';
+  const words = hits.filter(x => /~[wf]\d/.test(x.id || "")).length, SM = 5;
+  let o = '<p class="srsum"><b class="ko">“' + E(query) + '”</b> · ' + U("Words") + " " + words + " · " + U("Sentences") + " " + (hits.length - words) + (hits.length >= 80 ? "+" : "") + '<span> · ' + E(U("Tap a row to open its lesson")) + '</span></p>';
+  for (const g of big){ const [k, t] = ttl(g.code);
+    o += '<div class="sxc srcard srg"><button type="button" class="sxh srgh" data-jgo="' + E(g.code) + '">' + pill(g.code) + (t ? '<span class="srsub">' + E(t) + '</span>' : "") + '<span class="srcnt">' + n(g) + '</span><span class="srgo">' + E(U("Go to lesson")) + ' ›</span></button><div class="srl">' +
+      g.w.map(x => row(x)).join("") + g.s.slice(0, SM).map(x => row(x, 1)).join("") + (g.s.length > SM ? '<button type="button" class="srmore" data-jgo="' + E(g.code) + '">' + E(F("{n} more in this lesson", {n: g.s.length - SM})) + ' ›</button>' : "") + '</div></div>'; }
+  if (etc.length){ const rs = etc.sort((a, b) => no(a.code).localeCompare(no(b.code), undefined, {numeric: true})).flatMap(g => [...g.w.map(x => row(x, 0, 1)), ...g.s.map(x => row(x, 1, 1))]);
+    o += '<div class="sxc srcard sretc"><div class="sxh"><span class="mgl ko">기타</span><span class="mgk">' + E(U("Others")) + '</span><span class="srcnt">' + rs.length + '</span><span class="mgw ko" aria-hidden="true">기타</span></div><div class="srl">' + rs.slice(0, 10).join("") +
+      (rs.length > 10 ? '<div class="srx" hidden>' + rs.slice(10).join("") + '</div><button type="button" class="srmore srall">' + E(F("{n} more", {n: rs.length - 10})) + ' ▾</button>' : "") + '</div></div>'; }
+  const d = h("section", {class: "srw0"}); d.innerHTML = o; return [d];
 }
+
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("#view .srw0 .srall,#view .srw0 [data-jgo]"); if (!t) return;
+  if (t.classList.contains("srall")){ const x = t.previousElementSibling; if (x) x.hidden = false; t.remove(); return; }
+  $("q").value = ""; query = ""; go(t.getAttribute("data-jgo")); });
 
 /* ---------- render and routing ---------- */
 function render(){
   const view = $("view");
   /* v1.112.0 (RYU 2026-12-06 "검색시 불필요한 자료까지 나온다"): while searching, the whole lesson head (picture, title, tips) hides, like SpeakWorld */
   document.documentElement.classList.toggle("qon", !!query);
-  if (query){ $("band").hidden = true; $("controls").hidden = true; view.replaceChildren(...renderSearch()); return; }
+  if (query){ try { rvOff(); } catch (e) {} $("band").hidden = true; $("controls").hidden = true; view.replaceChildren(...renderSearch()); return; }
   $("band").hidden = false; $("controls").hidden = false;
   const b = bundle(S.code); rvOff(); if (isRv(b)) rvIntro(b);   // 종합정리 (src/review.js)
   if (!b && document.documentElement.classList.contains("snap")) return;   // the last screen (restored by index.html) stays until the lesson data arrives (v1.33)
@@ -1281,10 +1300,10 @@ JC.tour = jcTour.again;
       nokey: "Machine translation is not ready yet. Only the app's sentences show.", off: "You are offline, so only the app's sentences show.", fail: "The translation server does not answer. Please try again in a moment.",
       show: "{b} · show this to a Korean", reply: "Get a reply", close: "Close", btn: "번역",
       note: "Machine translation can be wrong. For important things (hospital, safety) use the app's sentences above or check with a Korean. The text goes to the translation server and is not saved."}).map(([k, v]) => [k, UX[v] || v]))});
-  function open(push){ try { stopPlay(); } catch (e) {} XO = true; query = ""; const q = $("q"); if (q) q.value = ""; R.classList.add("xlon"); render();
+  function open(push){ try { stopPlay(); } catch (e) {} const kq = document.activeElement === $("q"); XO = true; query = ""; const q = $("q"); if (q) q.value = ""; R.classList.add("xlon"); render();
     if (push) try { history.pushState(null, "", "#tr"); } catch (e) {}
-    { const m = document.querySelector("#app .menubox") || $("sheet"); if (m){ const y = m.getBoundingClientRect().top + scrollY - 8; if (Math.abs(scrollY - y) > 40 && scrollY > y) scrollTo({top: Math.max(0, y)}); } }   // v1.112.0: from the dock 🔍 deep in a lesson, land on the menu row
-    if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }
+    { const m = document.querySelector("#app .menubox") || $("sheet"); if (m && !kq){ const y = m.getBoundingClientRect().top + scrollY - 8; if (Math.abs(scrollY - y) > 40 && scrollY > y) scrollTo({top: Math.max(0, y)}); } }   // v1.112.0: from the dock 🔍 deep in a lesson, land on the menu row
+    if (kq){ const q = $("q"); if (q && document.activeElement !== q) q.focus(); } else if (matchMedia("(hover:hover) and (pointer:fine)").matches) setTimeout(() => XLATE.focus(), 60); }   // v1.147.0: emptying the search box keeps the cursor there (= SW v1.154.3)
   function close(){ if (!XO) return; XO = false; R.classList.remove("xlon"); }
   /* v1.126.0 (RYU 2026-12-08, = SpeakWorld v1.107.10): ✕ beside Search · Translate, or 🔍 again (core phone v1.2), goes back to the lesson */
   window.APP_LEAVE = () => { close(); try { history.replaceState(null, "", "#" + S.code); } catch (e) {} query = ""; const q = $("q"); if (q) q.value = ""; render(); };
@@ -1299,6 +1318,20 @@ JC.tour = jcTour.again;
     if (t.classList.contains("xl-jspk")){ e.preventDefault(); playSingle(t); return; }
     const c = t.getAttribute("data-xgo"); const big = document.querySelector(".xl-big"); if (big) big.remove(); close(); go(c); });
   document.addEventListener("input", e => { if (XO && e.target && e.target.id === "q"){ close(); history.replaceState(null, "", "#" + S.code); } }, true);
+  /* v1.147.0 RYU 2026-12-11 (= SpeakWorld v1.154.0, chose A, no left line): Search card (#sqhost box) + Translate card (#view .xl) with lit section heads,
+     Korean title big + explanation language small + faint Korean watermark; language pair in the Translate head, count in its lead. Re-wrapped after the core re-renders (swap). */
+  (function(){ const hd = (ko, sm) => '<div class="sxh"><span class="mgl ko">' + ko + '</span><span class="mgk">' + escA(sm) + '</span><span class="mgw ko" aria-hidden="true">' + ko + '</span></div>';
+    const wS = () => { const hst = document.getElementById("sqhost"); if (!hst || hst.querySelector(".sxc")) return; const box = hst.querySelector(".sqbox"); if (!box) return;
+      const c = document.createElement("div"); c.className = "sxc sxs"; c.innerHTML = hd("찾기", U("Search")) + '<div class="sxb"><p class="sxp">' + escA(U("Find words and sentences you learned, in Korean or your language.")) + '</p></div>';
+      box.parentNode.insertBefore(c, box); c.querySelector(".sxb").appendChild(box); };
+    const wT = () => { const x = document.querySelector("#view .xl"); if (!x) return; let c = x.querySelector(".sxt");
+      if (!c){ const pr = x.querySelector(".xl-head .xl-pair"); if (!pr) return; c = document.createElement("div"); c.className = "sxc sxt";
+        c.innerHTML = hd("번역", U("Translate")) + '<div class="sxb"><p class="sxp">' + escA(U("Anything not in the app becomes a machine translation.")) + '<span class="sxn"></span></p></div>';
+        c.querySelector(".sxh").appendChild(pr); const bd = c.querySelector(".sxb"); [...x.children].forEach(e => { if (!e.classList.contains("xl-head")) bd.appendChild(e); }); x.appendChild(c); }
+      const nn = x.querySelector(".xl-head .xl-cnt"); if (nn){ c.querySelector(".sxn").innerHTML = " " + nn.innerHTML; nn.remove(); } };
+    const go2 = () => { wS(); wT(); };
+    try { new MutationObserver(go2).observe($("view"), {childList: true, subtree: true}); } catch (e) {}
+    try { new MutationObserver(go2).observe($("sheet") || document.body, {childList: true}); } catch (e) {} go2(); setTimeout(go2, 800); })();
   document.addEventListener("keydown", e => { if (XO && e.key === "Escape"){ const b = document.querySelector(".xl-big"); if (b) b.remove(); } }, true);
   addEventListener("hashchange", () => { const tr = location.hash === "#tr"; if (tr && !XO) open(false); else if (!tr && XO){ close(); render(); } });
   /* v1.112.0 (RYU 2026-12-06): 🔍 next to ⌂ in the bottom dock opens this 번역 page from anywhere (the top search box is out of sight once scrolled; the sticky band is full).
