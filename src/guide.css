@@ -223,3 +223,5 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
  #guide .gbgo{grid-template-columns:minmax(0,1fr) auto auto;gap:2px 8px}
  #guide .gbr .tx{grid-column:1;grid-row:1}#guide .gbr .no{grid-column:2;grid-row:1;font-size:12px;font-weight:600;color:var(--muted)}#guide .gbr .st{grid-column:3;grid-row:1}
 }
+/* v1.149.3 (RYU 2026-12-11 "하단 확인 수정"): the page bottom room = a lesson page (it had 30px more under the last cards), = SW v1.157.15 */
+#guide{padding-bottom:0}
