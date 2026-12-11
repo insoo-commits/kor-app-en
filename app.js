@@ -3344,6 +3344,23 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
   (function w(n){ const l = document.getElementById("bselList"); if (!l){ if (n < 60) setTimeout(() => w(n + 1), 200); return; }
     new MutationObserver(() => requestAnimationFrame(fit)).observe(l, {attributes: true, attributeFilter: ["hidden"]}); addEventListener("resize", fit); })(0); })();
 
+/* = SW v1.151.4 (RYU 2026-12-11): the page ends 14 px under the privacy note, just above the dock, on every device
+   (PC scrolled ~120 px past it with the fixed 130 px padding). padding-bottom = cur + (dock room + 14 − space under the note) / zoom ratio. */
+(function(){
+  let tm = 0;
+  function fit(){
+    const d = document.querySelector("#dock .dkbar"), n = [...document.querySelectorAll(".foot.jcpriv")].filter(e => e.offsetParent).pop();
+    if (!d || !n) return; const dr = d.getBoundingClientRect(); if (!dr.height || dr.top < innerHeight / 2) return;
+    const b = document.body, br = b.getBoundingClientRect(), nr = n.getBoundingClientRect(), ratio = (nr.height / n.offsetHeight) || 1;
+    const cur = parseFloat(getComputedStyle(b).paddingBottom) || 0, v = Math.max(0, cur + ((innerHeight - dr.top + 14) - (br.bottom - nr.bottom)) / ratio);
+    if (Math.abs(v - cur) > 1) b.style.setProperty("padding-bottom", v.toFixed(1) + "px", "important");
+  }
+  const go = () => { clearTimeout(tm); tm = setTimeout(fit, 120); };
+  addEventListener("resize", go); if (window.visualViewport) visualViewport.addEventListener("resize", go);
+  try { new MutationObserver(go).observe(document.body, {childList: true, subtree: true}); } catch (e) {}
+  go();
+})();
+
 })();
 /* phone swipe left / right = next / previous bundle, like the 다음 묶음 / 이전 묶음 buttons (lao-app v3.23, RYU 2026-11-23, v2.49).
    Ignored: screen edges (browser back gesture), menus, pickers, tables that scroll sideways (v2.50: plain tables on 대한민국 pages swipe), the player bar, anything that scrolls sideways,
