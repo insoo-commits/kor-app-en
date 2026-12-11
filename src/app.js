@@ -177,7 +177,7 @@ const ordPill = code => { const [o, l] = ordParts(code); return h("span", {class
 function ordParts(code){
   const a = areaOf(code), sb = subOf(code), subsA = [...new Set(IDX.filter(r => areaOf(r[0]) === a).map(r => subOf(r[0])))];
   const rows = IDX.filter(r => subOf(r[0]) === sb), pad = n => String(n).padStart(2, "0");
-  return [(AREAS.findIndex(x => x[0] === a) + 1) + "-" + pad(subsA.indexOf(sb) + 1) + "-", pad(rows.findIndex(r => r[0] === code) + 1)];
+  return [(AREAS.findIndex(x => x[0] === a) + 1) + "-" + pad(subsA.indexOf(sb) + 1) + "-", /-99$/.test(code) ? "99" : pad(rows.findIndex(r => r[0] === code) + 1)];   // 종합정리 = 99 in every group (RYU 2026-12-11)
 }
 function drawControls(){
   const s = subOf(S.code), rows = IDX.filter(r => subOf(r[0]) === s);
@@ -402,7 +402,7 @@ function renderCards(b){
   if (!list.length) return [h("p", {class: "empty"}, T.noCards), pnRow(b.code)];
   return [h("div", {class: "wcardsw"}, h("div", {class: "wcards"}, list.map(it => h("div", {class: "wcard", role: "button", tabindex: "0", "data-say": it.say || it.ko, "data-lo": it.lo, onclick: ev => playCard(ev.currentTarget)},
     h("span", {class: "spk", "aria-hidden": "true"}, ico("spk")),
-    (on => h("button", {class: "star" + (on ? " on" : ""), type: "button", "aria-pressed": on ? "true" : "false", "aria-label": "Save this word", title: "Save this word",
+    (on => h("button", {class: "star" + (on ? " on" : ""), type: "button", "aria-pressed": on ? "true" : "false", "aria-label": "I know this word (★)", title: "I know this word (★)",   /* v1.146.0 (RYU 2026-12-11, = SpeakWorld v1.152.0): ★ = a word I now know (same ★ as 종합정리) */
       onclick: ev => { ev.stopPropagation(); starToggle(b.code, it, ev.currentTarget); }}, on ? "★" : "☆"))(!!(S.star || {})[nbKey(b.code, it.ko)]),   // ☆ save a word (v1.33)
     /* front: Korean word, short note; back: Lao-script reading, Lao meaning, Korean example, its Lao meaning (RYU 2026-11-16, v1.70) */
     h("div", {class: "fr"}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, hnParts(it.hn)),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
@@ -574,6 +574,7 @@ function renderSearch(){
   const q = query.toLowerCase(), hits = [];
   for (const r of IDX) if (r[1].toLowerCase().includes(q) || (r[4] && r[4].toLowerCase().includes(q))) hits.push({code: r[0], ko: r[1], lo: r[4] || "", pr: ""});
   for (const a of AREAS) for (const b of cache.get(a[0]) || []){
+    if (!byCode.has(b.code)) continue;   // hidden sub-groups (meta.js hiddenSubs) stay out of search
     for (const it of items(b)) if (it.ko.toLowerCase().includes(q) || it.lo.toLowerCase().includes(q) || (it.pr || "").toLowerCase().includes(q)) hits.push({code: b.code, ko: it.ko, lo: it.lo, pr: it.pr});
     if (hits.length > 80) break;
   }
@@ -590,11 +591,12 @@ function render(){
   document.documentElement.classList.toggle("qon", !!query);
   if (query){ $("band").hidden = true; $("controls").hidden = true; view.replaceChildren(...renderSearch()); return; }
   $("band").hidden = false; $("controls").hidden = false;
-  const b = bundle(S.code);
+  const b = bundle(S.code); rvOff(); if (isRv(b)) rvIntro(b);   // 종합정리 (src/review.js)
   if (!b && document.documentElement.classList.contains("snap")) return;   // the last screen (restored by index.html) stays until the lesson data arrives (v1.33)
   drawBand(b);
   if (!b){ view.replaceChildren(h("p", {class: "empty"}, T.loading)); return; }
   bootDone(); snapLater();
+  if (isRv(b)){ rvRender(b); return; }
   /* 대한민국 pages: the page itself and the prev / next buttons; no play controls (RYU 2026-11-20, v2.19) */
   if (b.info){ $("controls").hidden = true; $("ctlrep").hidden = true;
     const art = h("article", {class: "info"}); art.innerHTML = b.info;

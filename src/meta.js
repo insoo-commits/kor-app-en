@@ -4,6 +4,7 @@ module.exports = {
  "alias": {"K8": "K7", "K9": "K7"},   // 짝말비교 K7 · 비슷한말 K8 · 단어가족 K9 are one menu 어휘 (RYU 2026-11-25, v1.8); codes kept
  "seps": ["K4", "KR", "HP"],   // 2026-12-01 RYU: 전주생활 moved after 아르바이트, before 대한민국; a | before these menus (RYU 2026-11-25; v1.19.25 TOPIK moved after 듣기연습)
  "hidden": [],
+ "hiddenSubs": ["JB-B"],   // RYU 2026-12-11 "Jey에서 9-02를 일단 빼 놓자, 완전 삭제하지는 말고": 대학캠퍼스 hidden from menu and lists, data and progress kept
  "subAlias": {"K7-B": "K7-A", "K7-C": "K7-A", "K7-E": "K7-D", "K8-D": "K8-C", "K8-H": "K8-G", "K9-B": "K9-A", "K9-D": "K9-C", "K9-E": "K9-C", "K9-G": "K9-F", "K9-H": "K9-F", "K8-Z": "K9-Z", "K8-B": "K8-A", "K7-G": "K7-F", "K5-B": "K5-A", "K5-C": "K5-A", "K5-E": "K5-D", "K5-G": "K5-F", "K5-I": "K5-H", "K5-K": "K5-J", "K4-M": "K4-N", "K4-G": "K4-F"},   // lessons of these subs show under the first sub of their group (v1.10; 2026-12-06 RYU 재배치: K8-F/G, K7-H/I split, 총정리 own sub, K5 11→5, K4 14→12)
  "lessonSub": {"LS-C-03": "LS-B", "LS-E-09": "LS-A", "K6-K-07": "K6-I"},   // single lessons shown in another sub; codes (progress keys) kept (2026-12-06)
  "subArea": {"K8-A": "K6", "K7-F": "K6"},   // vocabulary subs that are really grammar

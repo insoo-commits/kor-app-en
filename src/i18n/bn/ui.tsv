@@ -443,3 +443,23 @@ Search · Translate	খুঁজুন · অনুবাদ
 Find words and sentences you learned. Translate anything else below.	শেখা শব্দ ও বাক্য খুঁজুন। অন্য কিছু নিচে অনুবাদ করুন।
 Not in the app? Translate it	অ্যাপে নেই? অনুবাদ করুন
 Settings (⚙) · open · close	সেটিংস (⚙) · খুলুন · বন্ধ করুন
+# 종합정리 (v1.146.0, 2026-12-11; machine translation, needs a native check)
+Easy	সহজ
+Medium	মাঝারি
+Hard	কঠিন
+Word	শব্দ
+Related words	সম্পর্কিত শব্দ
+Key sentence	মূল বাক্য
+Known	জানা
+Word · meaning	শব্দ · অর্থ
+Hide known words	জানা শব্দ লুকাও
+Opposite	বিপরীত শব্দ
+Similar	সমার্থক
+Goes with	একসাথে ব্যবহৃত
+Easy to confuse	গুলিয়ে যায়
+Most important first	গুরুত্বপূর্ণগুলো আগে
+a word you now know (same star as on the word cards)	যে শব্দ এখন জানেন (শব্দকার্ডের তারার মতোই)
+You know all the words of this level (★).	এই স্তরের সব শব্দ আপনি জানেন (★)।
+I know this word (★)	আমি এই শব্দটি জানি (★)
+Group review	দলের পুনরালোচনা
+Review the {n} words from the {n} lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet.	এই দলের {n}টি শব্দ ({n}টি পাঠ) স্তর অনুযায়ী আবার দেখুন। যে শব্দ এখন জানেন তাতে ★ দিন, তারপর সেগুলো লুকিয়ে শুধু অজানা শব্দ দেখুন।

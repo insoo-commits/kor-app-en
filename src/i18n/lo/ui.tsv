@@ -443,3 +443,23 @@ Search · Translate	ຊອກຫາ · ແປ
 Find words and sentences you learned. Translate anything else below.	ຊອກຫາຄຳ ແລະ ປະໂຫຍກທີ່ຮຽນແລ້ວ. ຄຳອື່ນແປຢູ່ລຸ່ມນີ້.
 Not in the app? Translate it	ບໍ່ມີໃນແອັບບໍ? ແປເລີຍ
 Settings (⚙) · open · close	ຕັ້ງຄ່າ (⚙) · ເປີດ · ປິດ
+# 종합정리 (v1.146.0, 2026-12-11; machine translation, needs a native check)
+Easy	ງ່າຍ
+Medium	ປານກາງ
+Hard	ຍາກ
+Word	ຄຳ
+Related words	ຄຳທີ່ກ່ຽວຂ້ອງ
+Key sentence	ປະໂຫຍກຫຼັກ
+Known	ຮູ້ແລ້ວ
+Word · meaning	ຄຳ · ຄວາມໝາຍ
+Hide known words	ເຊື່ອງຄຳທີ່ຮູ້ແລ້ວ
+Opposite	ຄຳກົງກັນຂ້າມ
+Similar	ຄຳຄ້າຍກັນ
+Goes with	ໃຊ້ຮ່ວມກັນ
+Easy to confuse	ສັບສົນງ່າຍ
+Most important first	ສຳຄັນກ່ອນ
+a word you now know (same star as on the word cards)	ຄຳທີ່ຮູ້ແລ້ວ (ຄືກັບດາວໃນບັດຄຳສັບ)
+You know all the words of this level (★).	ທ່ານຮູ້ຄຳທັງໝົດໃນລະດັບນີ້ແລ້ວ (★).
+I know this word (★)	ຂ້ອຍຮູ້ຄຳນີ້ແລ້ວ (★)
+Group review	ທົບທວນທັງກຸ່ມ
+Review the {n} words from the {n} lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet.	ທົບທວນ {n} ຄຳ ({n} ບົດ) ຂອງກຸ່ມນີ້ຕາມລະດັບ. ໝາຍ ★ ໃສ່ຄຳທີ່ຮູ້ແລ້ວ, ແລ້ວເຊື່ອງໄວ້ເພື່ອເບິ່ງແຕ່ຄຳທີ່ຍັງບໍ່ຮູ້.
