@@ -2,7 +2,7 @@
    One card look everywhere: 1.5px pale accent border, ONE corner radius (16px), the same short soft shadow, a 3px accent bar on the left
    (left AND right on the menu box; none on word cards, the help head and side-by-side cards), "— label" eyebrow titles, faint gradients.
    § = "html body #app#app#app#app#app#app#app#app" (build.js), so these win over the core design rules (at most 5 ids there). */
-§{--lc:var(--accent);--r-c:16px;--lw-bd:color-mix(in srgb,var(--lc) 22%,transparent);--lw-bar:3px solid var(--lc);--lw-sh:0 1px 2px rgba(16,24,40,.06),0 6px 14px -8px color-mix(in srgb,var(--lc) 40%,transparent);--lw-div:color-mix(in srgb,var(--lc) 16%,var(--line));--lw-spk:0 0 0 1px color-mix(in srgb,var(--lc) 16%,transparent),0 6px 14px -6px color-mix(in srgb,var(--lc) 55%,transparent)}
+§{--lc:var(--accent);--r-c:16px;--lw-bd:color-mix(in srgb,var(--lc) 22%,transparent);--lw-bar:2px solid var(--lc);--lw-sh:0 1px 2px rgba(16,24,40,.06),0 6px 14px -8px color-mix(in srgb,var(--lc) 40%,transparent);--lw-div:color-mix(in srgb,var(--lc) 16%,var(--line));--lw-spk:0 0 0 1px color-mix(in srgb,var(--lc) 16%,transparent),0 6px 14px -6px color-mix(in srgb,var(--lc) 55%,transparent)}
 
 /* ---------- 문장연습: word card (SW v1.129 A + v1.131–v1.132.2) ---------- */
 § .sec .word.wc{border:1.5px solid var(--lw-bd)!important;border-left:var(--lw-bar)!important;border-radius:var(--r-c)!important;box-shadow:var(--lw-sh)!important;background:var(--sheet)!important;overflow:hidden!important}
@@ -112,7 +112,7 @@
 § #lhead.lh #controls{border-top:0!important;background:color-mix(in srgb,var(--lc) 3%,var(--sheet))!important;position:relative}
 § #lhead.lh #controls::before{content:"";position:absolute;left:22px;right:22px;top:0;height:1.5px;background:linear-gradient(90deg,var(--lw-div),transparent);pointer-events:none}
 /* country / help page header (no picture): bar 3px like the lessons */
-§ #lhead:not(.lh) #bselBtn{box-shadow:inset 3px 0 0 var(--lc)!important}
+§ #lhead:not(.lh) #bselBtn{box-shadow:inset 2px 0 0 var(--lc)!important}
 
 /* ---------- main top (SW v1.134 시안 F): stat cards (no bars, light gradient), NEXT gradient, menu box bars left AND right, tab gradients, joined sub strip ---------- */
 § .mine .mn{border:1.5px solid var(--lw-bd)!important;border-radius:var(--r-c)!important;box-shadow:var(--lw-sh)!important}
@@ -178,7 +178,7 @@
 /* ---------- 대한민국 · 도움말 · TOPIK info boxes (SW v1.138): family cards (no left bars), gradient underline titles, facts = one card with fading row lines ---------- */
 § .info .ib{border:1.5px solid var(--lw-bd)!important;border-radius:var(--r-c)!important;box-shadow:var(--lw-sh)!important;background:linear-gradient(180deg,color-mix(in srgb,var(--lc) 7%,var(--sheet)),var(--sheet) 70%)!important}
 § .info .ib>h3{border-bottom:0!important;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 30%,transparent),transparent) left bottom/100% 1.5px no-repeat!important}
-§ .info .ib>h3::before{width:3px!important}
+§ .info .ib>h3::before{width:2px!important}
 § .info .hpb .hn{background:var(--sheet)!important;color:var(--lc)!important;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--lc) 45%,transparent)!important;border:0!important}
 § .info :is(figure.ph img,figure.poster img,figure>svg.flag){border-radius:var(--r-c)!important;border:1.5px solid var(--lw-bd)!important;box-shadow:var(--lw-sh)!important}
 § .info table.facts{background:var(--sheet)!important;border:1.5px solid var(--lw-bd)!important;border-radius:var(--r-c)!important;box-shadow:var(--lw-sh)!important;border-collapse:separate!important;border-spacing:0!important;overflow:hidden;padding:4px 0!important}
@@ -194,9 +194,9 @@
 /* v1.137.0 (= SpeakWorld v1.139.1): sideways tablet WITH the side panels (narrower body) — Korean headword / sentence ×.74, readings and meanings ×.81, lesson intro, quiz question and its answers ×.9 */
 @media (orientation:landscape){html.tab.hasside #view .line .lm>.k,html.tab.hasside #view .whb>.k,html.tab.hasside #view .wcard .fr>.k{zoom:.74}html.tab.hasside #view .line .lm>:is(.p,.m),html.tab.hasside #view .whb .ehs>:is(.p,.m),html.tab.hasside #view .wcard .fr>.fp,html.tab.hasside #view .wcard .bk>:is(.p,.m){zoom:.81}html.tab.hasside #lhead p.intro,html.tab.hasside #view .qz-ask,html.tab.hasside #view .qz-opts button{zoom:.9}}
 /* v1.137.0 RYU 2026-12-10 ("도움말 굵은 선은 선굵기 맞춰줘"): every left accent bar on the help / statistics / TOPIK pages = the family 3px */
-§ .sttile::before{width:3px!important}
-§ #view :is(.info h3,.tq>h3,.tqx,.tq .tqi,.qwrong .qz-sh){border-left-width:3px!important}
-§ #view .info .ibml::before{width:3px!important}
+§ .sttile::before{width:2px!important}
+§ #view :is(.info h3,.tq>h3,.tqx,.tq .tqi,.qwrong .qz-sh){border-left-width:2px!important}
+§ #view .info .ibml::before{width:2px!important}
 /* v1.137.0 RYU 2026-12-10 ("왼쪽 선도 빼줘"): mouse-over on the word card head (and the other card rows) = tint only, no 3px inner line beside the card's bar */
 @media (hover:hover) and (pointer:fine){§ .sec .word.wc>.line.head:not(.now):hover{box-shadow:none!important}§ #view :is(.dlg.dc .line.cl,.word .exs .line.cl,.dlg.lis .line):not(.playing):not(.now):hover,§ .pairs.pc .pv:not(.now):not(.playing):hover{box-shadow:none!important}}
 /* v1.137.3 내 진도: "10.5% 56 / 532" stays on one line (SW: nowrap + ellipsis) */
@@ -206,8 +206,6 @@
 @media (orientation:portrait){html.tab #view .line .lm>:is(.k,.p,.m),html.tab #view .whb>.k,html.tab #view .whb .ehs>:is(.p,.m),html.tab #view .wcard .fr>:is(.k,.fp),html.tab #view .wcard .bk>:is(.p,.m),html.tab #view .gl.chips,html.tab #lhead p.intro,html.tab #view .qz-ask,html.tab #view .qz-opts button{zoom:.9}}
 @media (max-width:600px){html:not(.tab) #view .line .lm>:is(.k,.p,.m),html:not(.tab) #view .whb>.k,html:not(.tab) #view .whb .ehs>:is(.p,.m),html:not(.tab) #view .wcard .fr>:is(.k,.fp),html:not(.tab) #view .wcard .bk>:is(.p,.m),html:not(.tab) #view .gl.chips,html:not(.tab) #view .qz-ask,html:not(.tab) #view .qz-opts button{zoom:.9}}
 /* v1.137.5 (RYU 2026-12-10, = SW v1.139.3): sticky band end | lines same distance from first/last tab text (set by side.js) */
-html body #app#app#app#app#app#app#app#app #stick .hs[style*="--hsl"]::before{left:var(--hsl,0px)!important;right:auto!important}
-html body #app#app#app#app#app#app#app#app #stick .hs[style*="--hsl"]::after{right:var(--hsr,0px)!important;left:auto!important}
 
 /* v1.138.0 RYU 2026-12-10 ("한글 단어·문장 PC 한 단계, 태블릿 두 단계 … 가장 잘 어울리는 크기로, 한글이 크게 보이는 것 고려"):
    one balanced size set per device (rendered px). Hangul looks ~10–15% bigger than Latin at the same px, so the Korean line stays a little
@@ -225,3 +223,84 @@ html body #app#app#app#app#app#app#app#app #view .line .gl.chips .ni>*:not(:last
 /* v1.138.2 RYU 2026-12-10 ("상단 로고 제목 통계 등과 우측 국기를 메뉴 좌우에 정렬"): PC/tablet main top — logo, title, counts, stat cards and the flag
    badge line up with the menu box's outer left/right edges (= SpeakWorld). Phone keeps its own layout. */
 @media (min-width:601px){§ header.top{padding-left:0!important;padding-right:0!important}§ .mine{padding-left:0!important;padding-right:0!important}§ header.top .hflag{right:0!important}}
+/* ===== v1.139.0 (RYU 2026-12-11): 묶음 목록 (lesson list) — was cut off by the lesson-head card (overflow hidden) on PC and sideways tablets, so it
+   did not open fully and the wheel scrolled the page instead. While it is open (html.lsopen2) the head and sheet let it out, it sits above the next
+   section, its height fits the screen above the dock (side.js), the wheel stays inside it, and its text is one step smaller. */
+html.lsopen2 body #app#app#app#app#app#app#app#app #lhead,html.lsopen2 body #app#app#app#app#app#app#app#app .sheet{overflow:visible!important}
+html.lsopen2 body #app#app#app#app#app#app#app#app #lhead{position:relative!important;z-index:40!important}
+§ #bselList{overscroll-behavior:contain;z-index:60!important}
+§ #bselList .ddi{zoom:.86}
+
+/* ===== v1.139.0 (RYU 2026-12-11): SpeakWorld v1.140.2–v1.148.4 design round ported to JeyCampus ===== */
+/* playing line (SW v1.140.3/4, v1.141.2): whole block shaded (--now), Korean in the accent colour, the word being studied in ink with a soft accent glow;
+   the studied word stays readable in dark mode */
+html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:is(.playing,.now) .lm>.k{color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:is(.playing,.now) .lm>.k .hw{color:var(--ink)!important;background:none!important;text-shadow:0 0 14px color-mix(in srgb,var(--lc) 80%,transparent),0 0 2px color-mix(in srgb,var(--lc) 60%,transparent)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app .line .lm>.k .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app .line .lm>.k .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}
+/* touch screens (SW v1.147.0 #7): a finger scroll leaves no hover tint; only the playing block is shaded */
+@media (hover:none){
+html body #app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg,.pairs) .line.cl:not(.playing):not(.now):hover,html body #app#app#app#app#app#app#app#app#app#app .word.wc>.line.head:not(.playing):not(.now):hover,html body #app#app#app#app#app#app#app#app#app#app .pairs .pv:not(.playing):not(.now):hover{background-color:transparent!important;box-shadow:none!important;outline:0!important}
+html body #app#app#app#app#app#app#app#app#app#app .line.cl,html body #app#app#app#app#app#app#app#app#app#app .line.head,html body #app#app#app#app#app#app#app#app#app#app .pv{-webkit-tap-highlight-color:transparent}
+}
+/* menu (SW v1.140.2, v1.145.0, v1.147.0, v1.147.1, v1.148.2/3): thin side borders, no box round the sub-menu strip, menu line 2px, chosen tab/sub text white
+   in dark mode with the tab feet in the tab colour, no | at the ends of the sticky band, and on touch screens no hairline between the chosen tab and the line */
+html body #app#app#app#app#app#app#app#app#app#app .menubox{border-left:1px solid color-mix(in srgb,var(--lc) 22%,transparent)!important;border-right:1px solid color-mix(in srgb,var(--lc) 22%,transparent)!important}
+html body #app#app#app#app#app#app#app#app#app#app .menubox .tabpanel>.hs:has(>#subs),html body #app#app#app#app#app#app#app#app#app#app .menubox #subs{background:none!important;border:0!important;box-shadow:none!important}
+html body #app#app#app#app#app#app#app#app#app#app .menubox.tabbed .tabpanel{box-shadow:inset 0 2px 0 var(--selc)!important}
+html body #stick#stick#stick#stick.stick::after{height:2px!important}
+html body #stick#stick#stick#stick .stin{padding-bottom:2px!important}
+html body #app#app#app#app#app#app#app#app#app#app #stick .hs::before,html body #app#app#app#app#app#app#app#app#app#app #stick .hs::after{display:none!important}
+html body #app#app#app#app#app#app#app#app#app#app :is(#groups,#stickG) .group[aria-pressed="true"],html body #app#app#app#app#app#app#app#app#app#app #subs .sub[aria-selected="true"]{color:#fff!important}
+html body #app#app#app#app#app#app#app#app#app#app :is(#groups,#stickG) .group[aria-pressed="true"]::before{background:radial-gradient(circle at 0 0,transparent 11.5px,var(--selc) 12px)!important}
+html body #app#app#app#app#app#app#app#app#app#app :is(#groups,#stickG) .group[aria-pressed="true"]::after{background:radial-gradient(circle at 100% 0,transparent 11.5px,var(--selc) 12px)!important;border-radius:0!important}
+@media (hover:none){
+html body #app#app#app#app#app#app#app#app#app#app .menubox .group[aria-pressed="true"],html body #stick#stick#stick#stick#stick .group[aria-pressed="true"],html body #app#app#app#app#app#app#app#app#app#app .menubox .group[aria-pressed="true"]::before,html body #app#app#app#app#app#app#app#app#app#app .menubox .group[aria-pressed="true"]::after,html body #stick#stick#stick#stick#stick .group[aria-pressed="true"]::before,html body #stick#stick#stick#stick#stick .group[aria-pressed="true"]::after{box-shadow:0 2px 0 var(--selc)!important}
+html body #app#app#app#app#app#app#app#app#app#app .menubox .tabpanel{margin-top:-1px!important;position:relative}
+html body #stick#stick#stick#stick#stick.stick::after{height:3px!important}
+}
+/* one chosen colour (SW v1.146.1, v1.147.0 #4/#6, v1.148.0): every chosen menu / button = the chosen main tab (gradient, white text) — sub menu, study mode,
+   settings buttons, ranking period, switches, the lesson number pill and the chosen number in the lesson list */
+html{--selg:linear-gradient(180deg,color-mix(in srgb,var(--accent) 90%,#fff),var(--accent) 60%);--selc:var(--accent)}
+html body #app#app#app#app#app#app#app#app#app#app .menubox .group[aria-pressed="true"],html body #stick#stick#stick#stick .group[aria-pressed="true"],html body #app#app#app#app#app#app#app#app#app#app .sub[aria-selected="true"],html body #app#app#app#app#app#app#app#app#app#app .seg button[aria-pressed="true"],html body .pseg.pseg.pseg button:is([aria-pressed="true"],.on),html body #lsets#lsets#lsets :is(.seg,.pseg) button:is([aria-pressed="true"],.on),html body .sidep.sidep .rkseg.rkseg button.on{background:var(--selg)!important;color:#fff!important;box-shadow:none!important;border-color:transparent!important}
+html body #app#app#app#app#app#app#app#app#app#app .seg button[aria-pressed="true"] :is(.sl,.ll,kbd){color:#fff!important}
+html body .sw.sw.sw.on{background:var(--selc)!important}
+html body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn>.ddn{background:var(--selg)!important;color:#fff!important;border-color:transparent!important;box-shadow:none!important}
+html body #app#app#app#app#app#app#app#app#app#app #bselList [aria-selected="true"] .ddn{background:var(--selg)!important;color:#fff!important;border-color:transparent!important}
+html body #app#app#app#app#app#app#app#app#app#app #bselList [role="option"][aria-selected="true"]{box-shadow:inset 2px 0 0 var(--lc)!important}
+/* word-note box (SW v1.147.0 #2, v1.148.0/1): square, no line, a left→right wash, and a torn paper-tape left edge */
+html{--tape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 24' preserveAspectRatio='none'%3E%3Cpath d='M9 0H3.2L1 2.3L3.8 4.2L1.6 6.4L4.2 8.5L0.8 10.7L3.2 12.8L1.4 15.1L4 17.3L1.2 19.5L3.6 21.7L3.2 24H9Z'/%3E%3C/svg%3E")}
+html body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{border-radius:0!important;border:0!important;box-shadow:none!important;-webkit-mask:var(--tape) 0 0/9px 26px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 8.5px) 100% no-repeat;mask:var(--tape) 0 0/9px 26px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 8.5px) 100% no-repeat;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)) 70%,var(--sheet))!important}
+html body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips::before{display:none!important}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 16%,var(--sheet)),color-mix(in srgb,var(--lc) 5%,var(--sheet)) 70%,var(--sheet))!important}}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 16%,var(--sheet)),color-mix(in srgb,var(--lc) 5%,var(--sheet)) 70%,var(--sheet))!important}
+html body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips>.ni{line-height:1.32!important}
+/* family bars 2px also on the quiz card and country "more" heads (SW v1.148.0) */
+html body #app#app#app#app#app#app#app#app#app#app .qz-card,html body #app#app#app#app#app#app#app#app#app#app h3.more{border-left-width:2px!important}
+/* lesson head (SW v1.148.1/4): lesson title in the language colour; on tablets the number pill sits on the title's first line */
+html body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn .ddk{color:var(--lc)!important}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn .ddk{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn .ddk{color:color-mix(in srgb,var(--lc) 45%,#fff)!important}
+html.tab body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn{align-items:flex-start!important}
+html.tab body #app#app#app#app#app#app#app#app#app#app #lhead.lh #bselBtn>.ddn{margin-top:5px!important}
+/* previous / next lesson (SW v1.148.0/1): no "Previous / Next" label (lower tiles), one line with …, next = name then number */
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn>b,html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn .nba{display:none!important}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn{min-height:0!important}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn>small{display:flex!important;flex-wrap:nowrap!important;align-items:center;white-space:nowrap!important;min-width:0;max-width:100%;color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn .nbt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn .nbc{flex:none}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn.nx>small{justify-content:flex-end}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn.nx .nbt{order:1}
+html body #app#app#app#app#app#app#app#app#app#app .pnrow .pn.nx .nbc{order:2;margin:0 0 0 6px!important}
+/* PC: the page scrolls a little further so the dock never covers the last line (SW v1.148.4) */
+@media (hover:hover) and (pointer:fine) and (min-width:900px){html body{padding-bottom:130px!important}}
+/* dark mode: lesson picture a little dimmer (SW v1.146.0) */
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .bandpic{filter:brightness(.78) saturate(.9)}}
+html[data-theme="dark"] .bandpic{filter:brightness(.78) saturate(.9)}
+html body #app#app#app#app#app#app#app#app#app#app .seg button[aria-pressed="true"] kbd{background:transparent!important;border-color:rgba(255,255,255,.75)!important;box-shadow:none!important}
+/* dark mode: the Jey accent is a light blue there, so white text needs a deeper chosen colour; tab, its feet, the menu line and every chosen button share it */
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--selc:color-mix(in srgb,var(--accent) 52%,#0c2440);--selg:linear-gradient(180deg,color-mix(in srgb,var(--accent) 62%,#0c2440),color-mix(in srgb,var(--accent) 48%,#0c2440) 60%)}}
+html[data-theme="dark"]{--selc:color-mix(in srgb,var(--accent) 52%,#0c2440);--selg:linear-gradient(180deg,color-mix(in srgb,var(--accent) 62%,#0c2440),color-mix(in srgb,var(--accent) 48%,#0c2440) 60%)}
+html body #stick#stick#stick#stick#stick#stick.stick::after{background:var(--selc)!important}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app#app#app#app#app#app#app#app #subs .sub[aria-selected="true"] .code{background:color-mix(in srgb,var(--accent) 35%,#0a0e15)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}}
+html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app #subs .sub[aria-selected="true"] .code{background:color-mix(in srgb,var(--accent) 35%,#0a0e15)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}

@@ -355,3 +355,10 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
     if (!(d > 0)) return off(); hs.style.setProperty("--hsl", ((a.left - d - R.left) / z).toFixed(1) + "px"); if (ov) hs.style.removeProperty("--hsr"); else hs.style.setProperty("--hsr", ((R.right - b.right - d) / z).toFixed(1) + "px"); }
   function sched(){ if (!q) q = requestAnimationFrame(() => { run(); setTimeout(run, 400); }); }
   addEventListener("scroll", sched, {passive: true, capture: true}); addEventListener("resize", sched); if (document.fonts && document.fonts.ready) document.fonts.ready.then(sched); })();
+/* v1.139.0 (RYU 2026-12-11): 묶음 목록 height = room left on screen below the button, above the dock (min 220 px) */
+(() => { const fit = () => { const l = document.getElementById("bselList"); if (!l || l.hidden) return; l.style.maxHeight = "";
+    const r = l.getBoundingClientRect(), z = r.height && l.offsetHeight ? r.height / l.offsetHeight : 1, dk = document.querySelector(".dock,#dock"), dt = dk && dk.getBoundingClientRect().top > innerHeight / 2 ? dk.getBoundingClientRect().top : innerHeight;
+    const room = Math.max(220, dt - r.top - 12) / z; if (l.scrollHeight > room) l.style.setProperty("max-height", room.toFixed(0) + "px", "important");
+    const on = l.querySelector('[aria-selected="true"]'); if (on) l.scrollTop = on.offsetTop - l.clientHeight / 2 + on.offsetHeight / 2; };
+  (function w(n){ const l = document.getElementById("bselList"); if (!l){ if (n < 60) setTimeout(() => w(n + 1), 200); return; }
+    new MutationObserver(() => requestAnimationFrame(fit)).observe(l, {attributes: true, attributeFilter: ["hidden"]}); addEventListener("resize", fit); })(0); })();
