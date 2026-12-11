@@ -443,3 +443,23 @@ Search · Translate	搜索 · 翻译
 Find words and sentences you learned. Translate anything else below.	查找学过的单词和句子，其他的话在下面翻译。
 Not in the app? Translate it	应用里没有？翻译一下
 Settings (⚙) · open · close	设置 (⚙) · 打开 · 关闭
+# 종합정리 (v1.146.0, 2026-12-11; machine translation, needs a native check)
+Easy	简单
+Medium	中等
+Hard	难
+Word	单词
+Related words	相关词
+Key sentence	关键句
+Known	已会
+Word · meaning	单词 · 意思
+Hide known words	隐藏已会的词
+Opposite	反义词
+Similar	近义词
+Goes with	搭配词
+Easy to confuse	易混词
+Most important first	重要的在前
+a word you now know (same star as on the word cards)	已经学会的词（和单词卡上的星标相同）
+You know all the words of this level (★).	这个级别的词你都会了（★）。
+I know this word (★)	我会这个词了（★）
+Group review	本组总复习
+Review the {n} words from the {n} lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet.	按难度复习本组学过的 {n} 个单词（共 {n} 课）。给已经学会的词打 ★，然后隐藏它们，只看还不会的词。

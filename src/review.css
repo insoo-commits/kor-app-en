@@ -1,0 +1,147 @@
+/* 종합정리 (src/review.js) = SpeakWorld v1.152.0–v1.153.1 CSS (world index.html), RYU 2026-12-11. Jey: labels = Korean (.dk) big + explanation language (.de) small. */
+/* v1.152.0 (RYU 2026-12-11) 종합정리 (review bundle, app.js renderReview): counts in the lesson head, level pill + 아는 낱말 숨기기 in the controls row, table card = lit head row + rows with fading lines */
+html.rvon #controls>.seg:not(.rvseg),html.rvon #kbinfo{display:none!important}
+#app #controls .rvctl{order:99;margin-left:auto;display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px;cursor:pointer;color:inherit;background:var(--sheet);border:1px solid color-mix(in srgb,var(--lc) 25%,var(--line))}
+#app #controls .rvctl:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt,var(--lc))}
+#app #controls .rvctl .sw{width:30px;height:18px;border-radius:999px;background:color-mix(in srgb,var(--muted) 30%,transparent);position:relative;flex:none;transition:background .15s}
+#app #controls .rvctl .sw::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:left .15s}
+#app #controls .rvctl[aria-pressed="true"] .sw{background:linear-gradient(180deg,color-mix(in srgb,var(--lc) 85%,#fff),var(--lc));box-shadow:var(--litf,none)}
+#app #controls .rvctl[aria-pressed="true"] .sw::after{left:14px}
+#app .rvsum{display:flex;gap:12px;box-sizing:border-box;width:100%;padding:0 22px;margin:2px 0 16px}
+#app .rvsum .st{flex:1 1 0;min-width:0;border-radius:12px;padding:10px 14px;background:color-mix(in srgb,var(--lc) 6%,var(--sheet));border:1px solid color-mix(in srgb,var(--lc) 14%,var(--line))}
+#app .rvsum .st em{font-style:normal}
+#app .rvsum .st .lb,#app .rvsum .st .kn{display:block;font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap}
+#app .rvsum .st b{display:block;font-size:24px;line-height:1.15;color:var(--lc)}
+#app .rvsum .st b small{font-size:13px;color:var(--muted);font-weight:600}
+#app .rvsum .st i{display:block;height:5px;border-radius:3px;margin-top:8px;background:color-mix(in srgb,var(--lc) 14%,transparent);overflow:hidden}
+#app .rvsum .st i::before{content:"";display:block;height:100%;width:var(--p);background:var(--lc);border-radius:3px}
+#app .rvw{margin-top:22px;--rvcols:40px minmax(0,1.05fr) minmax(0,.95fr) minmax(0,1.45fr) minmax(0,2.4fr) 52px}
+#app .rvhead{border-radius:16px 16px 0 0;border:.77px solid color-mix(in srgb,var(--lc) 22%,transparent);border-bottom:.77px solid color-mix(in srgb,var(--lc) 14%,transparent);background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 18%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)));box-shadow:var(--litT)}
+#app .rvbody{border-radius:0 0 16px 16px;border:.77px solid color-mix(in srgb,var(--lc) 22%,transparent);border-top:0;background:var(--sheet);box-shadow:var(--lit,none),0 1px 2px rgba(16,24,40,.06),0 6px 14px -8px color-mix(in srgb,var(--lc) 40%,transparent)}
+#app .rvw .rr{display:grid;grid-template-columns:var(--rvcols);column-gap:14px;align-items:start;padding:11px 18px 11px 10px;position:relative}
+#app .rvw .rr.rh{padding-top:14px;padding-bottom:12px;font-size:13.5px;font-weight:700;color:var(--lc);letter-spacing:.02em}
+#app .rvbody .rr::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 26%,var(--line)),transparent)}
+#app .rvw .rr .no{text-align:center;font-size:13px;font-weight:700;color:var(--muted);padding-top:5px}
+#app .rvw .rr.rh .no{padding-top:0}
+#app .rvw .rr .ck{text-align:center}
+#app .rvw .rr .phh,#app .rvw .rr .cv,#app .rvw .rr .mm{display:none}
+#app .rvw .rr .w{all:unset;cursor:pointer;font-weight:700;font-size:21px;color:var(--lc);line-height:1.3;border-radius:6px;white-space:nowrap}
+#app .rvw .rr .w:hover{background:var(--hvb);box-shadow:0 0 0 3px var(--hvb)}
+#app .rvw .rr .rd{display:block;font-size:13px;color:var(--muted);font-weight:600}
+#app .rvw .rr .m{font-weight:600;padding-top:3px}
+#app .rvw .rr .rl{display:flex;flex-wrap:wrap;gap:2px 12px;padding-top:3px;line-height:1.5}
+#app .rvw .ri{white-space:normal;min-width:0}#app .rvw .rr>*{min-width:0}
+#app .rvw .ri s{text-decoration:none;color:var(--muted);font-weight:800;margin-right:3px}
+#app .rvw .ri .l{font-weight:700;font-size:16px}
+#app .rvw .ri .k{color:var(--muted);font-size:13.5px;margin-left:5px}
+#app .rvw .rr .s{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+#app .rvw .rvsp{flex:none;width:34px!important;height:34px!important;min-width:0!important;margin:0!important;position:static!important;padding:0!important;display:inline-grid!important;place-items:center}
+#app .rvw .rvsp svg{width:17px;height:17px}
+#app .rvw .rr .sl{display:block;font-size:17px;line-height:1.45}
+#app .rvw .rr .sl mark{background:none;color:var(--lc);font-weight:700}
+#app .rvw .rr .sk{display:block;font-size:13.5px;color:var(--muted)}
+#app .rvw .rvck{width:18px;height:18px;border-radius:4px;border:1.5px solid color-mix(in srgb,var(--lc) 45%,var(--line));background:var(--sheet);cursor:pointer;display:inline-grid;place-items:center;color:transparent;padding:0;margin-top:6px}
+#app .rvw .rvck svg{width:12px;height:12px}
+#app .rvw .rvck:hover{background:var(--hvb);border-color:var(--hve);color:color-mix(in srgb,var(--lc) 45%,transparent)}
+#app .rvw .rvck.on{background:linear-gradient(180deg,color-mix(in srgb,var(--lc) 88%,#fff),var(--lc));border-color:var(--lc);color:#fff;box-shadow:var(--litf,none)}
+#app .rvw .rr.known>:not(.ck){opacity:.5}
+#app .rvw .rvleg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);padding:12px 18px 14px}
+#app .rvw .rvleg s{text-decoration:none;font-weight:800;margin-right:3px}
+#app .rvw .rvnone{padding:22px 18px;color:var(--muted);margin:0}
+#app .rvw+.next,#app .rvw+*{margin-top:22px}
+@media (max-width:600px){
+ #app .rvsum{gap:6px;padding:0 14px;margin:0 0 12px}#app .rvsum .st{padding:7px 8px}#app .rvsum .st em,#app .rvsum .st b small{display:none}#app .rvsum .st .kn{font-size:11.5px}#app .rvsum .st b{font-size:20px}
+ html.rvon #controls{flex-wrap:wrap!important}#controls .rvctl{margin:8px 0 0 auto}
+ #app .rvw .rr{grid-template-columns:26px 1fr 16px 24px;column-gap:8px;row-gap:6px;padding:9px 8px 9px 4px;align-items:center}
+ #app .rvw .rr.rh>span{display:none}#app .rvw .rr.rh>.no,#app .rvw .rr.rh>.phh{display:block}#app .rvw .rr.rh .phh{grid-column:2/4;grid-row:1}#app .rvw .rr.rh>.ck{display:block;grid-column:3/5;grid-row:1;white-space:nowrap;text-align:right}
+ #app .rvbody .rr::after{left:12px;right:12px}
+ #app .rvw .rr .no{grid-row:1;padding-top:0}
+ #app .rvw .rr .wd{grid-column:2;grid-row:1;display:flex;align-items:baseline;gap:8px;min-width:0;overflow:hidden;white-space:nowrap}
+ #app .rvw .rr .w{font-size:19px}#app .rvw .rr .rd{display:inline;font-size:12.5px}
+ #app .rvw .rr .mm{display:inline;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis}
+ #app .rvw .rr .m{display:none}
+ #app .rvw .rr .cv{display:block;grid-column:3;grid-row:1;color:var(--muted);font-size:13px;text-align:center;transition:transform .2s}
+ #app .rvw .rr .ck{grid-column:4;grid-row:1}#app .rvw .rvck{margin-top:0}
+ #app .rvw .rr .rl,#app .rvw .rr .s{display:none}
+ #app .rvw .rr:not(.rh){cursor:pointer}
+ #app .rvw .rr.open{background:color-mix(in srgb,var(--lc) 4%,transparent)}
+ #app .rvw .rr.open .cv{transform:rotate(180deg);color:var(--lc)}
+ #app .rvw .rr.open .rl{display:flex;grid-column:2/5;grid-row:2;padding:0}
+ #app .rvw .rr.open .s{display:flex;grid-column:2/5;grid-row:3;padding-bottom:2px;justify-content:space-between}
+ #app .rvw .rr.open .s .rvsp{order:2;width:24px!important;height:24px!important;box-shadow:none!important;border:1px solid color-mix(in srgb,var(--lc) 25%,var(--line))!important;margin-top:2px!important}
+ #app .rvw .rr.open .s .rvsp svg{width:12px;height:12px}
+ #app .rvw .ri .l{font-size:15px}#app .rvw .ri .k{font-size:13px}
+ #app .rvw .rr .sl{font-size:16px}
+}
+html.rvon #controls .kbbtn{display:none!important}
+#app .rvw .rr .sr{text-align:center}#app .rvw .rr.rh>.sr{white-space:nowrap;font-size:12px;justify-self:end}
+#app .rvw .rvstar{all:unset;cursor:pointer;font-size:19px;line-height:1;color:color-mix(in srgb,var(--muted) 70%,transparent);border-radius:6px;padding:2px 3px;margin-top:2px;display:inline-block}
+#app .rvw .rvstar:hover{background:var(--hvb);color:var(--lc)}
+#app .rvw .rvstar.on{color:#E0A100}
+#app .rvw .rr.known>.sr{opacity:1}
+@media (max-width:600px){
+ #app .rvw .rr{grid-template-columns:26px 1fr 16px 26px}
+ #app .rvw .rr .sr{grid-column:4;grid-row:1}#app .rvw .rr.rh>.sr{display:block;grid-column:3/5;text-align:right;white-space:nowrap}
+ #app .rvw .rr.open .rl,#app .rvw .rr.open .s{grid-column:2/5}
+ #app .rvw .rvstar{font-size:17px;margin-top:0}
+}
+@media (prefers-color-scheme: dark){
+html:not([data-theme="light"]) body .rvsum .st{background:color-mix(in srgb,var(--lc) 10%,transparent)}
+html:not([data-theme="light"]) body .rvsum .st b,html:not([data-theme="light"]) body .rvw .rr .w,html:not([data-theme="light"]) body .rvw .rr .sl mark,html:not([data-theme="light"]) body .rvw .rr.rh{color:color-mix(in srgb,var(--lc) 40%,#fff)}
+html:not([data-theme="light"]) body .rvsum .st i::before{background:color-mix(in srgb,var(--lc) 60%,#fff)}
+html:not([data-theme="light"]) body .rvhead{background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 20%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)))}
+html:not([data-theme="light"]) body .rvw .ri .l{color:color-mix(in srgb,var(--lc) 25%,#eef)}
+html:not([data-theme="light"]) body .rvw .rvck{border-color:color-mix(in srgb,var(--lc) 50%,#889);background:transparent}
+html:not([data-theme="light"]) body .rvw .rvck.on{background:color-mix(in srgb,var(--lc) 80%,#fff);border-color:transparent}
+html:not([data-theme="light"]) body .rvw .rr .m,html:not([data-theme="light"]) body .rvw .rr .sl{color:color-mix(in srgb,var(--lc) 8%,#e9ecf5)}
+html:not([data-theme="light"]) body .rvbody .rr::after{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 45%,#334),transparent)}
+html:not([data-theme="light"]) body #controls .rvctl{background:color-mix(in srgb,var(--lc) 10%,transparent)}
+html:not([data-theme="light"]) body #controls .rvctl[aria-pressed="true"] .sw{background:color-mix(in srgb,var(--lc) 70%,#fff)}
+}
+html[data-theme="dark"] body .rvsum .st{background:color-mix(in srgb,var(--lc) 10%,transparent)}
+html[data-theme="dark"] body .rvsum .st b,html[data-theme="dark"] body .rvw .rr .w,html[data-theme="dark"] body .rvw .rr .sl mark,html[data-theme="dark"] body .rvw .rr.rh{color:color-mix(in srgb,var(--lc) 40%,#fff)}
+html[data-theme="dark"] body .rvsum .st i::before{background:color-mix(in srgb,var(--lc) 60%,#fff)}
+html[data-theme="dark"] body .rvhead{background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 20%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)))}
+html[data-theme="dark"] body .rvw .ri .l{color:color-mix(in srgb,var(--lc) 25%,#eef)}
+html[data-theme="dark"] body .rvw .rvck{border-color:color-mix(in srgb,var(--lc) 50%,#889);background:transparent}
+html[data-theme="dark"] body .rvw .rvck.on{background:color-mix(in srgb,var(--lc) 80%,#fff);border-color:transparent}
+html[data-theme="dark"] body .rvw .rr .m,html[data-theme="dark"] body .rvw .rr .sl{color:color-mix(in srgb,var(--lc) 8%,#e9ecf5)}
+html[data-theme="dark"] body .rvbody .rr::after{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 45%,#334),transparent)}
+html[data-theme="dark"] body #controls .rvctl{background:color-mix(in srgb,var(--lc) 10%,transparent)}
+html[data-theme="dark"] body #controls .rvctl[aria-pressed="true"] .sw{background:color-mix(in srgb,var(--lc) 70%,#fff)}
+/* v1.152.2 (RYU 2026-12-11): PC/pad 낱말 + 뜻 = one column: word, 독음, 뜻 (small, light) on three lines; long words wrap instead of running into 뜻. Phone keeps the folded one-line row. */
+@media (min-width:601px){#app .rvw{--rvcols:40px minmax(0,1.25fr) minmax(0,1.6fr) minmax(0,2.65fr) 52px}#app .rvw .rr>.m,#app .rvw .rr.rh>.hm{display:none}#app .rvw .rr .w{white-space:normal;overflow-wrap:anywhere}#app .rvw .rr .mm{display:block;margin-top:3px;font-size:14px;font-weight:400;line-height:1.35;color:var(--muted)}}
+/* v1.152.3 (RYU 2026-12-11): phone legend (↔ 반대말 …) tighter line spacing */
+@media (max-width:600px){#app .rvw .rvleg{row-gap:2px;column-gap:12px;line-height:1.35;padding:10px 14px 12px}}
+/* v1.152.4 (RYU 2026-12-11): 종합정리 dock = ▶묶음 only (plays the shown key sentences), no ▶▶연속; playing row tinted */
+html.rvon body #dock .dkch{display:none!important}
+#app .rvw .rr:has(.rvs.playing){background:color-mix(in srgb,var(--lc) 7%,transparent)}
+/* v1.153.1 (RYU 2026-12-11): 종합정리 key sentence gets its 독음 on the 2nd line (word column is 3 lines anyway); related words a step smaller, one line each (max 3 = 3 lines, long meaning ends with …); B-key word gaps in the sentence */
+#app .rvw .rr .srd{display:block;font-size:13px;color:color-mix(in srgb,var(--lc) 70%,var(--muted));font-weight:600;line-height:1.35}
+#app .rvw .rr .rl{flex-direction:column;flex-wrap:nowrap;gap:1px;line-height:1.45}
+#app .rvw .ri{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#app .rvw .ri .l{font-size:14.5px}#app .rvw .ri .k{font-size:12.5px}
+#app .rvw .rvs .sl .wg{display:inline-block;width:.34em}
+@media (max-width:600px){#app .rvw .rr.open .rl{flex-direction:row;flex-wrap:wrap;gap:2px 12px}#app .rvw .ri{white-space:normal}#app .rvw .ri .l{font-size:14px}#app .rvw .ri .k{font-size:12.5px}}
+
+/* Jey only */
+#app .rvw .dual{display:inline-flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+#app .rvw .dual .de,#app .rvctl .dual .de{font-size:.82em;font-weight:500;opacity:.75}
+#app .rvw .rr.rh .dual .dk{font-weight:700}
+#app .rvleg .dual{display:inline}#app .rvleg .dual .de{margin-left:4px}
+#app .rvsum .st .lb .ko{font-weight:700;color:var(--ink)}
+#app #controls .rvseg button{display:inline-flex;align-items:baseline;gap:5px}
+#app #controls .rvseg .rk{font-weight:700}#app #controls .rvseg .re{font-size:.8em;opacity:.8}
+#app .rvw .rr .w.ko{font-size:22px;letter-spacing:-.01em}
+#app .rvw .rr .sl.ko{font-size:17.5px}
+#app .rvw .rr .sl .hw{color:var(--lc);font-weight:700;background:none}
+#app .rvw .rvs.now,#app .rvw .rr:has(.rvs.now){background:color-mix(in srgb,var(--lc) 7%,transparent)}
+#app .rvw .rvsp{border-radius:50%}
+#app .rvw .rr .rd{font-weight:500}
+html.rvon #ctlrep .wrep:not(.wrepB){display:none!important}
+@media (max-width:600px){#app .rvw .rr .w.ko{font-size:19px}#app .rvw .rr .sl.ko{font-size:16px}#app #controls .rvseg .re{display:none}#app .rvctl .dual .de{display:none}#app .rvw .rr.rh .dual .de{display:none}#app .rvleg .dual .de{display:none}}
+#app .rvw .rr .w.ko{font-family:var(--ko)}
+#app .rvctl .dual{display:inline-flex;align-items:baseline;gap:6px}#app .rvctl .dual .de{font-size:.86em;font-weight:500;opacity:.75}
+html.rvon #controls .kbbtn,html.rvon #controls .kbtog{display:none!important}
+@media (max-width:600px){#app .rvw .rr.rh .no{font-size:11px;white-space:nowrap;letter-spacing:-.03em}}
+html body #app .rvw .rvstar.on{color:#E0A100!important}

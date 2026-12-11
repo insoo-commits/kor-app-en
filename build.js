@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-11 v1.145.1";
+const VER = "2026-12-11 v1.146.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -20,7 +20,7 @@ const idx = [], ALL = [], BY = {};
 const wordSet = new Set(), sentSet = new Set();
 for (const [a] of M.areas){
   const list = JSON.parse(fs.readFileSync(path.join(bundles, a + ".json"), "utf8"));
-  for (let i = list.length - 1; i >= 0; i--) if (list[i].code === "HP-C-01") list.splice(i, 1);
+  for (let i = list.length - 1; i >= 0; i--) if (list[i].code === "HP-C-01" || list[i].type === "review") list.splice(i, 1);   // review lessons are made again below (tools/review.js)
   if (a === "HP" && STATS_PUBLIC) list.push(JSON.parse(read("statspage.json")));   // 사용 통계 page (src/statspage.json) only when src/app-config.js says statsPublic: true
   for (const b of list){
     idx.push([b.code, b.t, b.lv, b.info ? "info" : b.type, tlo.get(b.code) || "", (b.w || []).length + (b.f || []).length, [].concat(b.w || [], b.f || []).reduce((t, w) => t + ((w[3] || []).length), 0) + (b.dl || []).length + (b.e || []).length]);
@@ -63,6 +63,19 @@ for (const lg of fs.existsSync(idir) ? fs.readdirSync(idir).filter(d => fs.statS
   console.log("language " + lg + ": " + L.S.size + " texts, " + L.T.size + " titles, " + L.U.size + " labels");
 }
 const SUBPIC = fs.existsSync(path.join(__dirname, "data", "subpics.json")) ? fs.readFileSync(path.join(__dirname, "data", "subpics.json"), "utf8") : "{}";   // one picture per sub-group (tools/pics/subpics.py, RYU 2026-11-24)
+/* 종합정리 (tools/review.js, = SpeakWorld v1.152–v1.153, RYU 2026-12-11): a review lesson <sub>-99 at the end of every sub-group with words */
+const RV = require(path.join(root, "tools/review.js"));
+{ const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), HS = M.hiddenSubs || [];
+  const VIS = {}; for (const [a] of M.areas) VIS[a] = BY[a].filter(b => !HS.includes(so(b.code)));
+  const P = RV.plan(VIS, M, so), put = (lists, dir, lg) => { const add = RV.lessons(P, Object.fromEntries(Object.keys(VIS).map(a => [a, lists[a].filter(b => !HS.includes(so(b.code)))])), M);
+    for (const a in add){ lists[a].push(...add[a]); fs.writeFileSync(path.join(dir, a + ".json"), JSON.stringify(lists[a])); } return add; };
+  const en = put(BY, path.join(root, "data"));
+  for (const lg in LDATA) put(LDATA[lg], path.join(root, "data", lg), lg);
+  for (const a in en) for (const b of en[a]) idx.push([b.code, b.t, 1, "info", "Group review", 0, 0]);
+  console.log("종합정리: " + Object.values(en).flat().length + " groups, " + Object.values(en).flat().reduce((t, b) => t + b.rv.length, 0) + " words, related " + Object.values(en).flat().reduce((t, b) => t + b.rv.filter(r => r[6].length).length, 0));
+  /* hidden sub-groups (meta.js hiddenSubs, RYU 2026-12-11 "9-02 일단 빼 놓자"): their lessons stay in the data (codes and progress kept), only the menu and lists leave them out */
+  for (let i = idx.length - 1; i >= 0; i--) if (HS.includes(so(idx[i][0]))) idx.splice(i, 1);
+  for (const k in REL){ if (HS.includes(so(k))) { delete REL[k]; continue; } REL[k] = REL[k].filter(c => !HS.includes(so(c))); if (!REL[k].length) delete REL[k]; } }
 // keep every shown sub-group's lessons together, in first-appearance order, so ‹ › and the lesson numbers follow the menu (2026-12-06 재배치; codes unchanged)
 { const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), G = new Map();
   for (const r of idx){ const k = so(r[0]); if (!G.has(k)) G.set(k, []); G.get(k).push(r); }
@@ -87,9 +100,9 @@ function tabCss(src){
 }
 const coreCss = fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".css") && f !== "look.css" && f !== "design.css").sort().map(f => read("core/" + f)).join("\n");   // shared CSS parts first, so the app's own CSS can still adjust them (core edge v1.0, 2026-11-28)
 const appCss = read("core/look.css") + "\n" + read("app.css");   // lesson-screen look: shared core look.css (PhasaKAO + JeyCampus), then this app's own app.css (2026-11-28)
-const css0 = coreCss + "\n" + appCss + tabCss(appCss) + "\n" + read("tab.css") + "\n" + read("skin.css") + "\n" + read("layout.css") + "\n" + read("intro.css") + "\n" + read("polish.css") + "\n" + read("xlate.css") + "\n" + read("core/design.css") + "\n" + read("fam.css").replace(/§/g, "html body #app#app#app#app#app#app#app#app") + "\n" + read("side.css");   // v1.136.0: SpeakWorld card family, Jey only (src/fam.css, last)   // core design v1.0 last: SpeakWorld's 2026-11-30 screen design (RYU)
+const css0 = coreCss + "\n" + appCss + tabCss(appCss) + "\n" + read("tab.css") + "\n" + read("skin.css") + "\n" + read("layout.css") + "\n" + read("intro.css") + "\n" + read("polish.css") + "\n" + read("xlate.css") + "\n" + read("core/design.css") + "\n" + read("fam.css").replace(/§/g, "html body #app#app#app#app#app#app#app#app") + "\n" + read("side.css") + "\n" + read("review.css");   // v1.136.0: SpeakWorld card family, Jey only (src/fam.css, last)   // core design v1.0 last: SpeakWorld's 2026-11-30 screen design (RYU)
 const PAL = require("./src/palette.js"), css = PAL.recolor(css0).css + "\n" + PAL.langCss(["en", ...Object.keys(LANGS)]);   // v1.34: colours per explanation language (src/palette.js)
-const body = read("body.html"), clip = read("clip.js"), js = read("app-config.js") + "\n" + fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".js")).sort().map(f => read("core/" + f)).join("\n") + "\n" + clip + "\n" + read("audiopack.js") + "\n" + read("xlate.js") + "\n" + read("app.js").replace("})();\n})();\n", () => "})();\n" + read("side-tx.js") + "\n" + read("side.js") + "\n})();\n") + "\n" + read("intro.js") + "\n" + read("vc.js");   // xlate.js = core xlate from SpeakWorld (v1.99.0, 번역 page)
+const body = read("body.html"), clip = read("clip.js"), js = read("app-config.js") + "\n" + fs.readdirSync(path.join(src, "core")).filter(f => f.endsWith(".js")).sort().map(f => read("core/" + f)).join("\n") + "\n" + clip + "\n" + read("audiopack.js") + "\n" + read("xlate.js") + "\n" + read("app.js").replace("})();\n})();\n", () => "})();\n" + read("side-tx.js") + "\n" + read("side.js") + "\n" + read("review.js") + "\n})();\n") + "\n" + read("intro.js") + "\n" + read("vc.js");   // xlate.js = core xlate from SpeakWorld (v1.99.0, 번역 page)
 
 // audio: audio/list.json = every clip the app can use; audio/index.js = the clips that exist as mp3 in audio/
 const {cleanKo, cleanLo, clipKey} = new Function(clip + "; return {cleanKo, cleanLo, clipKey};")();
