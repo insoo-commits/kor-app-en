@@ -316,3 +316,27 @@ html[data-theme="dark"] body,html[data-theme="dark"] body #app,html[data-theme="
 html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app#app :is(#view .whb>.k,#view .line.cl:not(.playing):not(.now) .lm>.k,#view .pair .pt>.k,#view .qq>.ko){color:color-mix(in srgb,var(--lc) 5%,#E6E9F0)!important}
 html[data-theme="dark"] body #app#app#app#app#app#app#app#app#app#app#app :is([aria-pressed="true"],[aria-pressed="true"] *,[aria-selected="true"],[aria-selected="true"] *,.on,.on *,#bselBtn>.ddn,#bselBtn>.ddn *,.ddi[aria-selected="true"] .ddn){color:color-mix(in srgb,var(--lc) 8%,#E8EBF2)!important}
 html body #app#app#app#app#app#app#app#app#app#app#app .playing *,html body #app#app#app#app#app#app#app#app#app#app#app .now *{text-shadow:none!important}
+
+/* v1.141.0 RYU 2026-12-11: lesson list ✓ (= opened before) read as a 2nd selection → hidden, like SpeakWorld (only the chosen row is marked);
+   the whole header button (number + title + Other lessons) got Chrome's dark focus box → no outline, keyboard focus shows on the Other lessons pill */
+html body #app#app#app#app#app#app#app#app#app#app #bselList .ddck{display:none!important}
+html body #app#app#app#app#app#app#app#app#app#app #bselBtn:focus{outline:none!important}
+html body #app#app#app#app#app#app#app#app#app#app #bselBtn:focus-visible .bh-pick{box-shadow:0 0 0 2px var(--lc)!important}
+
+/* v1.141.0 = SW v1.149.1 (RYU: SW = Jey): PC example/dialogue rows — speaker 48 screen px (37 css × zoom 1.3) centred on the Korean first line;
+   word-note box only as tall as its content, top = Korean line top; sentence : notes = 55 : 45 like SW */
+@media (hover:hover) and (pointer:fine) and (min-width:900px){
+html body #app#app#app#app#app#app#app#app#app#app#app :is(.word.wc .exs,.dlg) .line.cl>.spk{width:37px!important;height:37px!important;min-width:37px!important;margin-top:var(--spkmt,21.5px)!important}
+}
+@media (min-width:900px){
+html body #app#app#app#app#app#app#app#app#app#app#app :is(.word.wc,.dlg.dc) .line.cl{grid-template-columns:auto minmax(0,1fr) minmax(0,45%)!important}
+html body #app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{align-self:start!important;height:auto!important;min-height:0!important}
+}
+/* v1.141.0 = SW v1.149.2 hover: a row shows NO tint on mouse-over (tint = playing only), pointer cursor, click still plays; only its speaker lights up.
+   Buttons that had no hover now have one: dock Lesson/All, Repeat, Words-card speaker, quiz Show answer (when its row is hovered). Chosen items and the logo keep none. */
+@media (hover:hover) and (pointer:fine){
+html body #app#app#app#app#app#app#app#app#app#app#app #view :is(.word.wc .exs,.dlg,.dlg.lis) .line:not(.playing):not(.now):hover,html body #app#app#app#app#app#app#app#app#app#app#app #view .word.wc>.line.head:not(.playing):not(.now):hover,html body #app#app#app#app#app#app#app#app#app#app#app #view .pairs .pv:not(.playing):not(.now):hover,html body #app#app#app#app#app#app#app#app#app#app#app #view .sec>.qa:hover{background-color:transparent!important;box-shadow:none!important;outline:0!important;cursor:pointer}
+html body #app#app#app#app#app#app#app#app#app#app#app #view :is(.word.wc .exs,.dlg,.dlg.lis) .line:not(.playing):not(.now):hover>.spk,html body #app#app#app#app#app#app#app#app#app#app#app #view .word.wc>.line.head:not(.playing):not(.now):hover>.spk,html body #app#app#app#app#app#app#app#app#app#app#app #view .pairs .pv:not(.playing):not(.now):hover>.spk,html body #app#app#app#app#app#app#app#app#app#app#app #view .wcard:not(.playing):not(.now):hover .spk{background-color:color-mix(in srgb,var(--lc) 14%,var(--sheet))!important;border-color:color-mix(in srgb,var(--lc) 70%,var(--line))!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--lc) 70%,var(--line))!important;color:var(--lc)!important}
+html body #app#app#app#app#app#app#app#app#app#app#app #view .sec>.qa:hover .qr>.btn:not([aria-expanded="true"]),html body #app#app#app#app#app#app#app#app#app#app#app #view .wrep:hover{background-color:color-mix(in srgb,var(--lc) 14%,var(--sheet))!important;border-color:color-mix(in srgb,var(--lc) 70%,var(--line))!important}
+html body #dock#dock#dock :is(.dkgo1,.dkch):not(.on):not([aria-pressed="true"]):hover{background-color:color-mix(in srgb,var(--accent) 13%,var(--sheet))!important;border-color:color-mix(in srgb,var(--accent) 70%,var(--line))!important;cursor:pointer}
+}
