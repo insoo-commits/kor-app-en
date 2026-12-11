@@ -92,7 +92,8 @@ let L = null, R = null, key = "";
 function build(){ if (L) return; L = document.createElement("aside"); R = document.createElement("aside"); L.className = "sidep sidel notr"; R.className = "sidep sider notr";
   L.setAttribute("aria-label", tk("My ranking")); R.setAttribute("aria-label", tk("Today's study")); document.body.append(L, R);
   L.addEventListener("click", e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); }); }
-function left(){ const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
+function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* 학습안내 (src/guide.js, = SW v1.157.0): a learner new to Jey sees everyone's numbers */
+  const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
   const lp = Math.min(100, Math.max(0, Math.log10(Math.max(hrs, 1)) / 3 * 100)), nx = MS.find(m => m > hrs) || 1000;
   const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
@@ -103,7 +104,8 @@ function left(){ const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r
     `<div class="w"><div class="bar"><i style="width:${pr.bar}%"></i></div></div>` +
     `<div class="s w">${tdn ? esc(tk("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tk("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString("ko-KR", {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tk("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
 const wd = x => { try { return x.toLocaleDateString("ko-KR", {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
-function right(){ const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
+function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div><div class="clk" data-sclk></div></div>` + GDSIDE.right();   /* … and the path they chose */
+  const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
   return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div><div class="clk" data-sclk></div></div>` +
     `<div class="sc"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tk("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tk("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
@@ -119,7 +121,7 @@ function place(){ const tab = !mq.matches && mqT.matches; if ((!mq.matches && !t
   PZ = tab ? .9 : 1; const pz = PZ, sd = (vw - appW) / 2, w = Math.min(290, sd - (tab ? 22 : 36));
   [L, R].forEach(e => { const was = e.hidden; e.hidden = false; if (was) key = ""; e.style.zoom = pz / z; e.style.width = (w / pz) + "px"; e.classList.toggle("nar", w / pz < 240); e.classList.toggle("tb", tab); });
   L.style.left = Math.max(8, sd - w - (tab ? 11 : 18)) / pz + "px"; R.style.left = (vw - sd + (tab ? 11 : 18)) / pz + "px"; pos(); }
-function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day()].join(); if (k === key) return; key = k;
+function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day(), window.GDSIDE ? GDSIDE.k() : ""].join(); if (k === key) return; key = k;
   L.innerHTML = left(); R.innerHTML = right(); fit(); tick(1); }
 /* at most 2/3 of the screen height: the small notes give way first */
 function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".g2>.s.w", ".rkc .note"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
@@ -189,7 +191,7 @@ function follow(recs, devs){ let best = null; (recs || []).forEach(x => { if (!x
   const d = (devs || []).find(v => v.id === best.id); tip(tx("Opened the lesson you were studying on {d}", {d: d ? dname(d.dev, d.os) : tx("another device")})); }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) fresh = 1; });
 function mine(){ stamp(); const r = SIDEP.rec(), sd = {}; for (const k in S.star || {}) sd[k] = S.star[k];
-  return {v: 1, seen: S.seen || {}, days: S.days || [], star: SS, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: (r.r || []).slice(-1200), pos: PS, set: SET}; }
+  return {v: 1, seen: S.seen || {}, days: S.days || [], star: SS, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: (r.r || []).slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})}; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
 /* join other devices' rows into this one; O = their own time / days / visits */
 function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
   (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
@@ -200,6 +202,13 @@ function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = ne
     O2.t += Math.max(0, +d.t || 0); O2.n += Math.max(0, +d.n || 0); for (const k in d.td || {}) if (/^\d{4}-\d\d-\d\d$/.test(k)) O2.d[k] = (O2.d[k] || 0) + Math.max(0, +d.td[k] || 0); });
   /* a minute that 2+ devices were studying in counts once; overlap per day is kept in kolearn-en-syov (it stays off after the ranges age out) */
   { const OV = Object.assign(store.get("syov", {}), overlap(recs, O2.d)); store.set("syov", OV); let tot = 0; for (const k in OV){ tot += OV[k]; if (O2.d[k]) O2.d[k] = Math.max(0, O2.d[k] - OV[k]); } O2.t = Math.max(0, O2.t - tot); }
+  /* 학습안내 (= SW v1.157.13): the newer choices win; each tick / untick carries its time (kolearn-en-guidet), the newer one wins per lesson */
+  { let gc = 0; const GD = store.get("guide", null), GK = store.get("guideck", {}), GT = store.get("guidet", {});
+    (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
+      if (d.gd && d.gd.o && (!GD || +d.gd.at > +GD.at)){ store.set("guide", d.gd); gc = 1; }
+      const rk = d.gk || {}, rt = d.gt || {}; new Set(Object.keys(rk).concat(Object.keys(rt))).forEach(b => { if (!byCode.has(b)) return; const r = +rt[b] || 0, l = +GT[b] || 0;
+        if (r > l){ if (rk[b]) GK[b] = rk[b]; else delete GK[b]; GT[b] = r; gc = 1; } else if (!r && !l && rk[b] && !GK[b]){ GK[b] = rk[b]; gc = 1; } }); });
+    if (gc){ store.set("guideck", GK); store.set("guidet", GT); try { window.GDSYNC && GDSYNC(); } catch (e) {} } }
   if (ch) S.days = [...dd].sort().slice(-400); if (sc) store.set(SK, SS); if (ch || sc){ save0(); try { drawMine(); drawAll(); } catch (e) {} }
   store.set(OK, O2); SIDEP.others(O2); return O2; }
 const save0 = () => { try { localStorage.setItem("kolearn-en-v1", JSON.stringify(S)); } catch (e) {} };
