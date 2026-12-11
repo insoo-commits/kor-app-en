@@ -447,3 +447,5 @@ html body .sidep.sidep.sidep.sidep.tb .lcd .dw{font-size:9.5px}
 html body .sidep.sidep.sidep.sidep.nar .lcd .dw{font-size:11px}
 html body .sidep.sidep.sidep.sidep .hd .sdt{margin-left:auto;font-weight:700;color:var(--muted);font-size:.92em;letter-spacing:0}
 html body .sidep.sidep.sidep.sidep .lcd{align-items:center}
+/* = SW v1.151.3: no flex/grid gap between the 관련 묶음 card head and its list */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15) #view .relbox{gap:0!important;row-gap:0!important}
