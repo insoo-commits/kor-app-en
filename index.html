@@ -5966,6 +5966,59 @@ html.tab:not(.tabz) body #app#app .rvw .rr .w.ko{font-size:24px;line-height:31px
 html.tab.tabz body #app#app .rvw .rr .w.ko{font-size:24.7px;line-height:32px}html.tab.tabz body #app#app .rvw .rr .sl.ko{font-size:18.2px}html.tab.tabz body #app#app .rvw .rr :is(.mm,.sk){font-size:15.9px}html.tab.tabz body #app#app .rvw .rr :is(.rd,.srd){font-size:14.7px}html.tab.tabz body #app#app .rvw .ri,html.tab.tabz body #app#app .rvw .ri .l{font-size:15.9px}html.tab.tabz body #app#app .rvw .ri .k{font-size:14.7px}html.tab.tabz body #app#app .rvw .ri>s{font-size:15.9px}html.tab.tabz body #app#app .rvw .rr .no{font-size:14.7px}html.tab.tabz body #app#app .rvw .rr .wd,html.tab.tabz body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html.tab.tabz body #app#app .rvw .ri,html.tab.tabz body #app#app .rvw .ri>s,html.tab.tabz body #app#app .rvw .ri :is(.l,.k){line-height:27px}}
 @media (max-width:600px){html body #app#app .rvw .rr .w.ko{font-size:19px;line-height:25px}html body #app#app .rvw .rr .sl.ko{font-size:17px}html body #app#app .rvw .rr :is(.mm,.sk){font-size:14px}html body #app#app .rvw .rr :is(.rd,.srd){font-size:13px}html body #app#app .rvw .ri,html body #app#app .rvw .ri .l{font-size:14.5px}html body #app#app .rvw .ri .k{font-size:12.5px}html body #app#app .rvw .ri>s{font-size:14.5px}html body #app#app .rvw .rr .no{font-size:13px}html body #app#app .rvw .rr .wd,html body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html body #app#app .rvw .ri,html body #app#app .rvw .ri>s,html body #app#app .rvw .ri :is(.l,.k){line-height:24px}html body #app#app .rvw .rr .mm{font-size:15.5px}}
 
+/* v1.147.0 RYU 2026-12-11 (= SpeakWorld v1.154.0–v1.155.1): Search card + Translate card with lit section heads (no left line), and search results as
+   one lit card per lesson + one 기타 card. Korean title big (ink, like the lesson section heads), explanation language small. src/app.js renderSearch + XLATE glue */
+#sqhost .sqp,#sqhost .sqdiv,html.xlon #sqhost .sqdiv,#view .xl>.xl-head{display:none!important}
+html body #sqhost{padding:18px 16px 0}
+html body #sqhost .sqh{margin:0 0 14px}
+html.sqon:not(.xlon) body #sqhost{padding-bottom:14px}
+html:not(.xlon) #sqhost .sxp{display:none}
+html body #view .xl{padding:14px 0 10px;margin:0 -4px}
+.sxc{position:relative;border:.77px solid color-mix(in srgb,var(--lc) 22%,transparent);border-radius:16px;background:var(--sheet);box-shadow:var(--litB,none),0 1px 2px rgba(var(--jr95),.06),0 6px 14px -8px color-mix(in srgb,var(--lc) 40%,transparent);overflow:hidden}
+.sxh{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:14px 16px 12px 18px;border-bottom:.77px solid color-mix(in srgb,var(--lc) 14%,transparent);background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 18%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)));box-shadow:var(--litT,none);overflow:hidden;min-height:34px}
+.sxh>*{position:relative;z-index:1}
+.sxh .mgl{font-weight:800;font-size:calc(var(--ts-ttl,21px)*1.2);color:var(--ink);line-height:1.25}
+.sxh .mgk{font-size:calc(var(--ts-ttl,21px)*.78);font-weight:600;color:var(--muted)}
+.sxh .mgw{position:absolute;right:300px;top:-16px;font-size:96px;line-height:1;font-weight:700;color:var(--lc);opacity:.07;pointer-events:none;white-space:nowrap;z-index:0}
+.sxs .sxh .mgw,.sretc .sxh .mgw{right:40px}
+.sxb{padding:14px 18px 16px}
+.sxp{margin:0 0 12px;color:var(--muted);font-size:var(--ts-sm,15px);line-height:1.55}
+.sxn{white-space:nowrap}.sxn b{color:var(--accent);font-weight:700}
+.sxt .xl-pair{margin-left:auto}
+#view .sxt .xl-note{margin:14px 0 0}
+/* search results */
+html.qon #view .srw0{padding:6px 0 10px;margin:0 -4px;display:flex;flex-direction:column;gap:16px}
+.srsum{margin:4px 2px 0;color:var(--muted);font-size:var(--ts-sm,15px)}.srsum b{color:var(--ink);font-weight:800;font-size:1.12em}
+.srcnt{margin-left:auto;color:var(--muted);font-size:var(--ts-cap,13px);font-weight:700;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--sheet);white-space:nowrap}
+.srl{display:flex;flex-direction:column}.srx{display:flex;flex-direction:column}.srx[hidden]{display:none}
+#view .srw0 .srr,#view .srw0 .srmore{display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;color:inherit;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 18px;margin:0;cursor:pointer;box-shadow:none;min-height:0}
+.srl>.srr:first-child{border-top:0}
+.srw{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.srw .l{font-size:calc(var(--ts-sen,24px)*.85);font-weight:700;line-height:1.35;color:var(--ink)}
+.srr.sent .srw .l{font-size:calc(var(--ts-sen,24px)*.75);font-weight:600}
+.srw .sm{color:var(--muted);font-size:var(--ts-sm,15px)}.srw .rd{color:var(--lc);font-weight:600}
+#view .srw0 .srmore{color:var(--lc);font-weight:700;font-size:var(--ts-sm,15px);justify-content:flex-end}#view .srw0 .srall{justify-content:center}
+.srp{display:inline-flex;align-items:center;gap:8px;flex:none;max-width:46%;min-width:0}
+.srn{font-variant-numeric:tabular-nums;font-weight:700;font-size:var(--ts-cap,13px);color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,var(--line));background:color-mix(in srgb,var(--lc) 7%,var(--sheet));border-radius:999px;padding:3px 10px;white-space:nowrap}
+.srt{color:var(--ink);font-size:var(--ts-sm,15px);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#view .srw0 .srgh{width:100%;flex-wrap:nowrap;border:0;border-bottom:.77px solid color-mix(in srgb,var(--lc) 14%,transparent);border-radius:0;margin:0;cursor:pointer;font:inherit;text-align:left;color:inherit;min-height:0}
+.srgh .srp{max-width:none;flex:0 1 auto}.srgh .srn{font-size:var(--ts-sm,15px);padding:4px 12px}.srgh .srt{font-size:calc(var(--ts-ttl,21px)*.95);font-weight:800}
+.srsub{color:var(--muted);font-size:var(--ts-cap,13px);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 0}
+.srgo{flex:none;color:var(--lc);font-weight:700;font-size:var(--ts-cap,13px);border:1px solid color-mix(in srgb,var(--lc) 45%,var(--line));border-radius:999px;padding:4px 11px;background:var(--sheet);white-space:nowrap}
+@media (hover:hover) and (pointer:fine){.srr:hover .srn,.srgh:hover .srgo{background:var(--hvb,color-mix(in srgb,var(--lc) 14%,var(--sheet)));border-color:color-mix(in srgb,var(--lc) 70%,transparent)}
+ .srgh:hover .srt,.srr:hover .srw .l{color:var(--lc)}#view .srw0 .srmore:hover{text-decoration:underline}}
+@media (max-width:760px){
+ html body #sqhost{padding:14px 10px 0}html body #view .xl{padding:12px 0 8px;margin:0 2px}
+ .sxb{padding:12px 12px 14px}.sxh{padding:12px 12px 10px 14px}
+ .sxh .mgw,.sxs .sxh .mgw,.sretc .sxh .mgw{right:8px;top:-8px;font-size:64px;opacity:.06}
+ .sxt .xl-pair{margin-left:0;width:100%;margin-top:6px}
+ .sxp{font-size:13.5px;margin-bottom:10px}.sxn{display:block}
+ html.qon #view .srw0{padding:4px 0 8px;margin:0 2px;gap:12px}
+ #view .srw0 .srr{flex-direction:column;align-items:flex-start;gap:6px;padding:11px 14px}#view .srw0 .srmore{padding:10px 14px}.srp{max-width:100%}.srsum span{display:block}
+ #view .srw0 .srgh{flex-wrap:nowrap;gap:8px}.srgh .srcnt,.srgh .srsub{display:none}.srgh .srt{font-size:calc(var(--ts-ttl,21px)*.85)}.srgh .srgo{margin-left:auto;padding:4px 9px}}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) :is(.srw .rd,.srn,.srgo,#view .srw0 .srmore){color:color-mix(in srgb,var(--lc) 45%,#fff)}html:not([data-theme="light"]) .sxh .mgw{opacity:.1}}
+html[data-theme="dark"] :is(.srw .rd,.srn,.srgo,#view .srw0 .srmore){color:color-mix(in srgb,var(--lc) 45%,#fff)}html[data-theme="dark"] .sxh .mgw{opacity:.1}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#0072B1!important;color:#fff!important}
 #intro [data-lang="en"].on{border-color:#0072B1!important;background:#E6F0FA!important}
@@ -6210,8 +6263,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-11 v1.146.10",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-11%20v1.146.10","audio/index-"+L+".js?v=2026-12-11%20v1.146.10","app.js?v=2026-12-11%20v1.146.10"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-11 v1.147.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-11%20v1.147.0","audio/index-"+L+".js?v=2026-12-11%20v1.147.0","app.js?v=2026-12-11%20v1.147.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
