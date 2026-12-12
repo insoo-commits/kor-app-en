@@ -1412,7 +1412,7 @@ JC.tour = jcTour.again;
    are swapped in for ~0.13 s. Off with reduced motion and while the tab is hidden. */
 /* RYU 2026-12-01 (= SpeakWorld v1.21.2): the eyes did not close on screen with a src swap; now a closed-eye twin picture lies over the mascot. Blink also with reduced motion, only the tilt stops */
 (function(){const RM=matchMedia("(prefers-reduced-motion: reduce)");
- const Q="img.jeyhd,img.nxjey,img.jeyp",RE=/img\/jey\/(jey|jey_side)\.webp$/,L=new WeakMap();
+ const Q="img.jeyhd,img.nxjey,img.jeyp,#guide .wzh img",RE=/img\/jey\/(jey|jey_side)\.webp$/,L=new WeakMap();
  /* each mascot gets a twin <img> with the closed eyes, laid exactly over it and kept painted at opacity .001, so showing it is instant (swapping src waited for the decode and the eyes often never closed on screen) */
  const twin=e=>{let t=L.get(e);if(t&&t.parentNode!==e.parentNode){t.remove();t=null}
   if(!t){t=document.createElement("img");t.className="eleb";t.alt="";t.setAttribute("aria-hidden","true");t.src=e.getAttribute("src").replace(/\.webp$/,"-b.webp");e.after(t);L.set(e,t)}
@@ -1420,11 +1420,14 @@ JC.tour = jcTour.again;
  const vis=()=>[...document.querySelectorAll(Q)].filter(e=>RE.test(e.getAttribute("src")||"")&&e.complete&&e.offsetParent);
  const shut=(els,ms)=>{const ts=els.map(twin).filter(t=>t.complete&&t.naturalWidth);ts.forEach(t=>t.classList.add("on"));setTimeout(()=>ts.forEach(t=>t.classList.remove("on")),ms)};
  const mv=(e,c)=>{if(!e)return;e.classList.remove("eletilt","jeynod","jeyhop");void e.offsetWidth;e.classList.add(c)};
- let n=0;const tick=()=>{setTimeout(tick,2500+Math.random()*4000);if(document.hidden)return;const els=vis();if(!els.length)return;n++;
+ /* v1.152.0 RYU 2026-12-12 "학습안내의 제이도 움직이고": 학습안내 friends without a closed-eye picture (별이 byeori, 자테 jate) nod / tilt / hop with JeyJey (no blink) */
+ const oth=()=>[...document.querySelectorAll("#guide .wzh img:not(.eleb)")].filter(e=>!RE.test(e.getAttribute("src")||"")&&e.offsetParent&&!e.classList.contains("elejump"));
+ let n=0;const tick=()=>{setTimeout(tick,2500+Math.random()*4000);if(document.hidden)return;const els=vis(),o=oth();if(!els.length&&!o.length)return;n++;
+  if(n>=2&&!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";o.forEach(e=>mv(e,c))}if(!els.length)return;
   els.forEach(twin);/* first round only makes the twins (they load and decode), later rounds blink */
   if(n<2)return;
   /* v1.49.1 RYU: JeyJey's eyes are small, so the blink alone hardly shows; every blink also comes with a little nod, every 4th with a head tilt and every 8th with two small hops */
-  if(!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";/* v1.49.4 RYU: the hop came too seldom (every 8th blink, ~40 s) — now every 3rd blink (~12 s) */els.forEach(e=>{mv(e,c);mv(L.get(e),c)})}
+  if(!RM.matches){const c=n%3===0?"jeyhop":n%5===0?"eletilt":"jeynod";/* v1.49.4 RYU: the hop came too seldom (every 8th blink, ~40 s) — now every 3rd blink (~12 s) */els.forEach(e=>{if(e.classList.contains("elejump"))return;/* not in the middle of a hop */mv(e,c);mv(L.get(e),c)})}
   shut(els,140+Math.random()*40);if(Math.random()<.25)setTimeout(()=>shut(vis(),120),300)};
  setTimeout(tick,600);
  /* v1.131.0 RYU 2026-12-08 (= SpeakWorld v1.114.0–v1.116.0): on the intro, JeyJey
@@ -1433,7 +1436,9 @@ JC.tour = jcTour.again;
     - can be dragged sideways along the settings card under it (mouse on PC, finger on the pad), with the CSS translate property (the hop animates transform);
       the place is remembered on this device (share of the range, per layout), window.elePlace() puts it back after each intro render */
  const IQ=/img\/jey\/(jey|jey_side)\.webp$/;
- const hop=ev=>{if(ev.type==="pointerover"&&ev.pointerType!=="mouse")return;const e=ev.target;if(!(e instanceof HTMLImageElement)||!e.closest("#intro")||!IQ.test(e.getAttribute("src")||"")||e.classList.contains("elejump"))return;
+ /* v1.152.0 RYU 2026-12-12 "학습안내의 … 제이도 … 터치하면 깡총": the 학습안내 picture (제이 or a friend) also hops under the mouse / on a tap */
+ const GQ=/img\/jey\/[a-z_]+\.webp$/;
+ const hop=ev=>{if(ev.type==="pointerover"&&ev.pointerType!=="mouse")return;const e=ev.target;if(!(e instanceof HTMLImageElement)||e.classList.contains("eleb")||e.classList.contains("elejump"))return;const sr=e.getAttribute("src")||"";if(!(e.closest("#intro")&&IQ.test(sr))&&!(e.closest("#guide .wzh")&&GQ.test(sr)))return;
   const t=RE.test(e.getAttribute("src"))?twin(e):null;
   if(t&&t.complete&&t.naturalWidth){t.classList.add("on");setTimeout(()=>t.classList.remove("on"),150);setTimeout(()=>{t.classList.add("on");setTimeout(()=>t.classList.remove("on"),120)},330)}
   [e,t].forEach(x=>{if(!x)return;x.classList.remove("eletilt","jeynod","jeyhop","elejump");void x.offsetWidth;x.classList.add("elejump")});
@@ -1455,6 +1460,10 @@ JC.tour = jcTour.again;
    if(moved){dragged=Date.now();if(span>0){const r=pget();r[A.k]=Math.round(1000*(base+last*A.z-A.lo)/span)/1000;try{localStorage.setItem(PK,JSON.stringify(r))}catch(_){}}}};
   e.addEventListener("pointermove",mv);e.addEventListener("pointerup",up);e.addEventListener("pointercancel",up)});
  let hiA=null;
+ /* v1.152.0: a tap or click on the 학습안내 picture = hop + the same "안녕하세요!" voice (its speech bubble is already beside it, so no extra bubble) */
+ document.addEventListener("click",ev=>{const e=ev.target;if(!(e instanceof HTMLImageElement)||e.classList.contains("eleb")||!e.closest("#guide .wzh")||!GQ.test(e.getAttribute("src")||""))return;
+  e.classList.remove("elejump");hop({type:"click",target:e});
+  try{if(hiA)hiA.pause();hiA=new Audio("img/jey/hi-ko.mp3");hiA.setAttribute("playsinline","");const p=hiA.play();if(p&&p.catch)p.catch(()=>{})}catch(_){}});
  document.addEventListener("click",ev=>{const e=ev.target;if(!(e instanceof HTMLImageElement)||!e.closest("#intro")||!IQ.test(e.getAttribute("src")||""))return;
   if(Date.now()-dragged<400)return;
   e.classList.remove("elejump");hop({type:"click",target:e});
