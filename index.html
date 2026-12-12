@@ -5879,6 +5879,24 @@ html body .sidep.sidep.sidep .rk li.r3 .no{background:linear-gradient(135deg,#f1
 @media (hover:hover) and (pointer:fine) and (min-width:900px){#lsets .lsp{zoom:.86}#sysh .syp{zoom:.92}}
 .sidep .hd{white-space:nowrap}.sidep.nar .live{font-size:11px;gap:3px}.sidep.nar .hd{gap:6px}
 
+/* v1.154.0 (RYU 2026-12-12, = SpeakWorld v1.163.0 시안 B): two clocks side by side — 고향 + 서울 */
+html body .sidep.sidep.sidep.sidep .ck2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html body .sidep.sidep.sidep.sidep .ck2c{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+html body .sidep.sidep.sidep.sidep .ck2n{display:flex;align-items:center;gap:5px;font-size:14px;white-space:nowrap;max-width:100%}
+html body .sidep.sidep.sidep.sidep .ck2n b{font-weight:800;color:var(--ink);overflow:hidden;text-overflow:ellipsis}
+html body .sidep.sidep.sidep.sidep .cfl{width:16px;height:16px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+html body .sidep.sidep.sidep.sidep .ck2c small{color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap}
+html body .sidep.sidep.sidep.sidep .ck2 .xd{font-style:normal;font-size:11px;font-weight:800;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:6px;padding:0 4px;margin-left:3px}
+html body .sidep.sidep.sidep.sidep .ck2 .rdots{display:inline-flex;gap:4px}html body .sidep.sidep.sidep.sidep .ck2 .rdots i{width:6px;height:6px;border-radius:50%;background:color-mix(in srgb,var(--lc) 25%,transparent)}html body .sidep.sidep.sidep.sidep .ck2 .rdots i.on{background:var(--lc)}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l{width:100%;box-sizing:border-box;justify-content:center;align-items:flex-end;padding:7px 6px 6px;gap:4px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .hm{gap:2px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .sg{height:28px;width:15.5px}html body .sidep.sidep.sidep.sidep .lcd.ck2l .sgc{height:28px;width:6px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .dw{font-size:9.5px;transform:skewX(-7deg)}
+html body .sidep.sidep.sidep.sidep.nar .ck2,html body .sidep.sidep.sidep.sidep.tb .ck2{gap:6px}
+html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .sg,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .sg{height:22px;width:12px}html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .sgc,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .sgc{height:22px;width:5px}
+html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .dw,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .dw{display:none}
+html body .sidep.sidep.sidep.sidep.nar .ck2n,html body .sidep.sidep.sidep.sidep.tb .ck2n{font-size:12.5px}html body .sidep.sidep.sidep.sidep.nar .ck2c small,html body .sidep.sidep.sidep.sidep.tb .ck2c small{font-size:11px}
+
 /* 종합정리 (src/review.js) = SpeakWorld v1.152.0–v1.153.1 CSS (world index.html), RYU 2026-12-11. Jey: labels = Korean (.dk) big + explanation language (.de) small. */
 /* v1.152.0 (RYU 2026-12-11) 종합정리 (review bundle, app.js renderReview): counts in the lesson head, level pill + 아는 낱말 숨기기 in the controls row, table card = lit head row + rows with fading lines */
 html.rvon #controls>.seg:not(.rvseg),html.rvon #kbinfo{display:none!important}
@@ -6611,8 +6629,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-12 v1.153.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-12%20v1.153.1","audio/index-"+L+".js?v=2026-12-12%20v1.153.1","app.js?v=2026-12-12%20v1.153.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-12 v1.154.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-12%20v1.154.0","audio/index-"+L+".js?v=2026-12-12%20v1.154.0","app.js?v=2026-12-12%20v1.154.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

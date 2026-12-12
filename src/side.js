@@ -104,10 +104,10 @@ function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* �
     `<div class="w"><div class="bar"><i style="width:${pr.bar}%"></i></div></div>` +
     `<div class="s w">${tdn ? esc(tk("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tk("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString("ko-KR", {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tk("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
 const wd = x => { try { return x.toLocaleDateString("ko-KR", {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
-function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div><div class="clk" data-sclk></div></div>` + GDSIDE.right();   /* … and the path they chose */
+function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` + GDSIDE.right();   /* … and the path they chose */
   const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
-  return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div><div class="clk" data-sclk></div></div>` +
+  return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` +
     `<div class="sc"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tk("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tk("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
     `<div class="sc"><div class="hd">${esc(tk("Last 7 days"))}<small>${esc(wsum >= 60 ? tk("total {t}", {t: fk(wsum)}) : tk("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
 const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
@@ -128,13 +128,32 @@ function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBounding
 /* the clock = 7-segment LCD digits (unlit segments faint), as SpeakWorld v1.135.0 */
 const SEGS = {0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg"}, SEGP = {a: "M3 1h12l-2 3H5z", b: "M16 2v13l-2.5-2V5z", c: "M16 17v13l-2.5-2v-8z", d: "M3 31h12l-2-3H5z", e: "M2 17v13l2.5-2v-8z", f: "M2 2v13l2.5-2V5z", g: "M3.5 16l2-1.8h7l2 1.8-2 1.8h-7z"};
 const SEG = n => `<svg class="sg" viewBox="0 0 18 32">${Object.keys(SEGP).map(k => `<path d="${SEGP[k]}"${SEGS[n].includes(k) ? ' class="on"' : ""}/>`).join("")}</svg>`;
+/* v1.154.0 (RYU 2026-12-12, = SpeakWorld v1.163.0 시안 B): two small clocks side by side — left = 고향 (a city where the learner's explanation
+   language is spoken; English goes round 4 cities every 8 s, dots), right = 서울 with the time difference from 고향. Flags = img/flag/c/<cc>.svg (flag-icons, MIT). */
+const CK2 = (() => { const HOME = {en: [["뉴욕","us","America/New_York","미국"],["런던","gb","Europe/London","영국"],["마닐라","ph","Asia/Manila","필리핀"],["시드니","au","Australia/Sydney","호주"]],
+    zh: [["베이징","cn","Asia/Shanghai","중국"]], vi: [["하노이","vn","Asia/Ho_Chi_Minh","베트남"]], my: [["양곤","mm","Asia/Yangon","미얀마"]], uz: [["타슈켄트","uz","Asia/Tashkent","우즈베키스탄"]],
+    bn: [["다카","bd","Asia/Dhaka","방글라데시"]], ne: [["카트만두","np","Asia/Kathmandu","네팔"]], mn: [["울란바토르","mn","Asia/Ulaanbaatar","몽골"]], hi: [["뉴델리","in","Asia/Kolkata","인도"]], lo: [["비엔티안","la","Asia/Vientiane","라오스"]]};
+  const SEOUL = ["서울", "kr", "Asia/Seoul", "대한민국"]; let ri = 0, rAt = Date.now();
+  const P = (tz, d) => { const o = {}; try { new Intl.DateTimeFormat("en-US", {timeZone: tz, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", weekday: "short"}).formatToParts(d).forEach(x => o[x.type] = x.value); } catch (e) { return null; } if (o.hour === "24") o.hour = "00"; return o; },
+    U = o => Date.UTC(+o.year, o.month - 1, +o.day, +o.hour, +o.minute);
+  const fl = c => c ? `<img class="cfl" src="img/flag/c/${c}.svg" alt="" width="16" height="16">` : "",
+    lcd = (v, dw) => `<span class="lcd ck2l" aria-hidden="true"><span class="hm">${SEG(v[0])}${SEG(v[1])}<svg class="sgc" viewBox="0 0 6 32"><circle cx="3" cy="10" r="1.8" class="on"/><circle cx="3" cy="22" r="1.8" class="on"/></svg>${SEG(v[2])}${SEG(v[3])}</span><i class="dw">${dw}</i></span>`;
+  /* Seoul against 고향: "2시간 빠름", plus 내일/어제 when the date differs */
+  function gap(a, b){ if (!a || !b) return ""; const m = Math.round((U(a) - U(b)) / 60e3); if (!m) return "같은 시각"; const x = Math.abs(m), h = Math.floor(x / 60), mm = x % 60;
+    return `${h ? h + "시간" : ""}${mm ? (h ? " " : "") + mm + "분" : ""} ${m < 0 ? "느림" : "빠름"}${a.day !== b.day ? ` <em class="xd">${m > 0 ? "내일" : "어제"}</em>` : ""}`; }
+  return {html: () => `<div class="ck2" data-sclk></div>`,
+    draw(c, d){ const L = HOME[LG] || HOME.en; if (L.length > 1 && Date.now() - rAt >= 8e3){ ri = (ri + 1) % L.length; rAt = Date.now(); } if (ri >= L.length) ri = 0; const t = L[ri], ho = P(t[2], d), so = P(SEOUL[2], d);
+      const col = (x, o, sub, dots) => o ? `<div class="ck2c" title="${x[3]} · ${x[0]}"><div class="ck2n">${fl(x[1])}<b>${x[0]}</b></div>${lcd(o.hour + o.minute, o.weekday.toUpperCase())}<small>${sub}</small>${dots || ""}</div>` : "";
+      const dots = L.length > 1 ? `<span class="rdots">${L.map((_, i) => `<i class="${i === ri ? "on" : ""}"></i>`).join("")}</span>` : "";
+      const h = col(t, ho, "고향", dots) + col(SEOUL, so, gap(so, ho));
+      if (c.dataset.v !== h){ c.dataset.v = h; c.innerHTML = h; c.setAttribute("aria-label", [ho && `고향 ${t[0]} ${ho.hour}:${ho.minute}`, so && `서울 ${so.hour}:${so.minute}`].filter(Boolean).join(", ")); } }}; })();
 function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
   if (!only){ const a = active(); if (a){ const k = day(); T.d[k] = (T.d[k] || 0) + 1; T.t++; dirty++;
       /* active minutes as ranges T.r [[from, to]] (minute numbers), so linked devices open at the same time count once */
       const mi = Math.floor(Date.now() / 60e3), rr = T.r || (T.r = []), l = rr[rr.length - 1]; if (l && mi - l[1] <= 1 && mi >= l[0]) l[1] = mi; else rr.push([mi, mi]); if (dirty >= 15) save(); }
     if (a !== on){ on = a; if (R) R.classList.toggle("on", a); } }
   if (!R || R.hidden) return; const q = x => R.querySelector(x);
-  const c = q("[data-sclk]"); if (c){ const dw = ["SUN","MON","TUE","WED","THU","FRI","SAT"][d.getDay()], v = p2(h) + p2(m) + p2(s) + dw;  /* = SW v1.151.2 (RYU chose C): English weekday under the seconds, date in the title */ if (c.dataset.v !== v){ c.dataset.v = v; c.setAttribute("aria-label", `${p2(h)}:${p2(m)}:${p2(s)}`); c.innerHTML = `<span class="lcd" aria-hidden="true"><span class="hm">${SEG(v[0])}${SEG(v[1])}<svg class="sgc" viewBox="0 0 6 32"><circle cx="3" cy="10" r="1.8" class="on"/><circle cx="3" cy="22" r="1.8" class="on"/></svg>${SEG(v[2])}${SEG(v[3])}</span><span class="sw"><span class="ss">${SEG(v[4])}${SEG(v[5])}</span><i class="dw">${dw}</i></span></span>`; } }
+  const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
   const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tk("studying")) : esc(tk("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
