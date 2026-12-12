@@ -59,18 +59,35 @@ function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.
     CN = {at: Date.now(), n: +d.totals.devices || 0, td: last ? [String(last[0]), +last[1] || 0] : null}; store.set(CNT, CN); key = ""; draw(); }).catch(() => {}); }
 function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === "w") && RK.dk !== day()) return null;
   const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tk("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
+/* v1.155.0 (RYU 2026-12-12 "통계 그래픽을 jey에게 이식", = SpeakWorld v1.166.0 시안 A "링"): podium 2·1·3 with animal faces, my spot between
+   neighbours on a track, rings for study time (1·10·100·1천 on a log ring), days / last 7 days (7 parts) / lessons, today's ring toward a 1-hour goal. */
+const GOAL = 3600, AN = {고래: "🐳", 토끼: "🐰", 사슴: "🦌", 여우: "🦊", 참새: "🐦", 수달: "🦦", 펭귄: "🐧", 판다: "🐼", 거북: "🐢", 오리: "🦆", 나비: "🦋", 하마: "🦛", 기린: "🦒", 사자: "🦁", 곰: "🐻", 다람쥐: "🐿️", 돌고래: "🐬", 부엉이: "🦉", 코끼리: "🐘", 고양이: "🐱", 강아지: "🐶", 햄스터: "🐹", 앵무새: "🦜", 두루미: "🕊️", 반딧불: "✨", 개구리: "🐸", 문어: "🐙", 해마: "🐠", 너구리: "🦝", 오소리: "🦡", 고슴도치: "🦔", 알파카: "🦙"};
+const anm = n => String(n || "").split(" ")[0], av = (nm, me, c) => me ? `<span class="sk-av me ${c || ""}">나</span>` : `<span class="sk-av ${c || ""}" title="${esc(nm)}">${AN[anm(nm)] || esc(anm(nm).slice(0, 1))}</span>`;
+const SKI = {book: '<path d="M3 5.5h6a2.5 2.5 0 0 1 2.5 2.5v11a2 2 0 0 0-2-2H3z"/><path d="M21 5.5h-6a2.5 2.5 0 0 0-2.5 2.5v11a2 2 0 0 1 2-2H21z"/>', quiz: '<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/>',
+  flame: '<path d="M12 3c.6 3.6 5.5 5.6 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.3-5.4.7 1.3 1.3 2.2 2.4 2.7.3-2.6.2-5.3.8-7.8z"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'};
+const ski = (k, c) => `<svg class="sk-ic ${c || ""}" viewBox="0 0 24 24" aria-hidden="true">${SKI[k]}</svg>`;
+/* ring: p 0..1, o.segs = parts (o.on[i]), o.ticks = [{a, ok}] marks on the ring, o.id = gradient id, o.live = data attribute on the arc */
+function ring(p, sz, sw, inner, o){ o = o || {}; const h = sz / 2, r = h - sw / 2, c = 2 * Math.PI * r, id = "skg" + (o.id || "x"); p = Math.max(0, Math.min(1, p || 0));
+  const arc = o.segs ? Array.from({length: o.segs}, (_, i) => { const a = c / o.segs; return o.on[i] ? `<circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke-width="${sw}" stroke="url(#${id})" stroke-dasharray="${(a - 3).toFixed(2)} ${(c - a + 3).toFixed(2)}" stroke-dashoffset="${(-i * a).toFixed(2)}" transform="rotate(-90 ${h} ${h})"/>` : ""; }).join("")
+    : `<circle${o.live ? ` ${o.live} data-c="${c.toFixed(2)}"` : ""} cx="${h}" cy="${h}" r="${r}" fill="none" stroke="url(#${id})" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${(c * p).toFixed(2)} ${c.toFixed(2)}" transform="rotate(-90 ${h} ${h})"${p ? "" : ' opacity="0"'}/>`;
+  const tkm = (o.ticks || []).map(t => { const a = t.a * 2 * Math.PI - Math.PI / 2; return `<circle class="tk${t.ok ? " ok" : ""}" cx="${(h + r * Math.cos(a)).toFixed(1)}" cy="${(h + r * Math.sin(a)).toFixed(1)}" r="${sw / 2 + 1.5}"/>`; }).join("");
+  return `<span class="sk-ring" style="width:${sz}px;height:${sz}px"><svg viewBox="0 0 ${sz} ${sz}" width="${sz}" height="${sz}" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s0"/><stop offset="1" class="s1"/></linearGradient></defs><circle class="trk" cx="${h}" cy="${h}" r="${r}" stroke-width="${sw}" fill="none"/>${arc}${tkm}</svg><span class="in">${inner || ""}</span></span>`; }
+const fmS = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}:${p2(m)}` : `${Math.max(m, s > 0 ? 1 : 0)}분`; };
 function rkCard(){ const md = RM, x = rkList(md);
   const seg = `<span class="rkseg">${Object.keys(RKMS).map(m => `<button type="button" data-rkm="${m}" class="${m === md ? "on" : ""}" aria-pressed="${m === md}">${esc(tk(RKMS[m]))}</button>`).join("")}</span>`;
   let body;
   if (!x) body = `<div class="s">${esc(tk(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
   else { const ln = Math.max(x.n, CN && CN.n || 0);
     const of = md === "a" ? tk("of {n} learners in all languages", {n: NF(ln)}) : tk(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
-    const head = x.me ? `<div class="rkh"><span class="big"><em>#</em>${x.me}</span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tk("Not ranked yet · study 1 minute to join"))}</span></div>`;
-    const li = []; x.rows.forEach((r, i) => { const nx = x.rows[i + 1];
-      li.push(`<li class="${r.me ? "me " : ""}r${r.no}"><span class="no">${r.no}</span><span class="nm${r.me ? "" : " ko"}">${esc(r.nm)}</span><span class="tm">${esc(fk(r.t))}</span></li>`);
-      if (nx && nx.me) li.push(`<li class="gap">${tk("{t} more to reach #{n}", {t: "<b>" + esc(fk(r.t - nx.t + 60)) + "</b>", n: r.no})}</li>`);
-      else if (r.me && nx) li.push(`<li class="gap">${tk("{t} ahead of #{n}", {t: "<b>" + esc(fk(r.t - nx.t)) + "</b>", n: nx.no})}</li>`); });
-    body = head + (li.length ? `<ul class="rk">${li.join("")}</ul>` : "") + `<div class="note">${esc(tk("Others show as Korean animal nicknames, never names."))}${md === "d" ? " " + esc(tk("A new count starts at midnight.")) : md === "w" ? " " + esc(tk("Same days as the 7-day chart on the right.")) : ""}</div>`; }
+    const head = x.me ? `<div class="rkh"><span class="big">${x.me}<em>위</em></span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tk("Not ranked yet · study 1 minute to join"))}</span></div>`;
+    /* podium 2·1·3 (Code.gs top; without it only the neighbour rows) + my place on a track between the one below and the one above */
+    const tp = ((RK[md] && RK[md].top) || []).map(r => ({no: r[0], nm: r[3] ? "나" : r[1], t: r[3] ? Math.max(mySec()[md], r[2]) : r[2], me: !!r[3]})), src = tp.length ? tp : x.rows.filter(r => r.no <= 3), by = n => src.find(r => r.no === n);
+    const pod = src.length ? `<div class="sk-pod">${[2, 1, 3].map(n => { const r = by(n); return r ? `<div class="pd p${n}${r.me ? " me" : ""}">${av(r.nm, r.me, "m" + n)}<span class="pnm">${r.me ? "나" : esc(anm(r.nm))}</span><span class="pt">${fmS(r.t)}</span><div class="pl"><b>${n}</b></div></div>` : `<div class="pd p${n} empty"><div class="pl"><b>${n}</b></div></div>`; }).join("")}</div>` : "";
+    const mi = x.rows.findIndex(r => r.me), me = x.rows[mi], up = mi > 0 ? x.rows[mi - 1] : null, dn = me ? x.rows[mi + 1] : null;
+    let trk = ""; if (me){ const lo = dn ? dn.t : 0, hi = up ? up.t : me.t, mp = hi > lo ? Math.max(0, Math.min(100, (me.t - lo) / (hi - lo) * 100)) : 100;
+      trk = `<div class="sk-trk"><div class="ln"><i style="width:${mp.toFixed(1)}%"></i></div>${dn ? `<span class="pt" style="left:0">${av(dn.nm, 0, "s")}<small>${dn.no}위</small></span>` : ""}<span class="pt me" style="left:${mp.toFixed(1)}%">${av("", 1, "s")}</span>${up ? `<span class="pt" style="left:100%">${av(up.nm, 0, "s")}<small>${up.no}위</small></span>` : ""}</div>` +
+        `<div class="s c">${up ? tk("{t} more to reach #{n}", {t: "<b>" + esc(fk(up.t - me.t + 60)) + "</b>", n: up.no}) : dn ? `1위예요 · ${tk("{t} ahead of #{n}", {t: "<b>" + esc(fk(me.t - dn.t)) + "</b>", n: dn.no})}` : "1위예요"}</div>`; }
+    body = pod + `<div class="sk-me">${head}${trk}</div><div class="note">${esc(tk("Others show as Korean animal nicknames, never names."))}${md === "d" ? " " + esc(tk("A new count starts at midnight.")) : md === "w" ? " " + esc(tk("Same days as the 7-day chart on the right.")) : ""}</div>`; }
   return `<div class="sc rkc"><div class="hd">${esc(tk("My ranking"))}${seg}</div>${body}</div>`; }
 /* right panel: time left to pass the learner just above today (or the lead over 2nd when 1st) */
 function rkNext(){ const x = rkList("d"); if (!x || !x.me) return ""; const i = x.rows.findIndex(r => r.me); if (i < 0) return ""; const me = mySec().d, up = x.rows[i - 1], dn = x.rows[i + 1];
@@ -97,18 +114,25 @@ function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* �
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
   const lp = Math.min(100, Math.max(0, Math.log10(Math.max(hrs, 1)) / 3 * 100)), nx = MS.find(m => m > hrs) || 1000;
   const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
-  const tile = (k, v, u) => `<div><div class="k">${esc(k)}</div><div class="n sm">${v}<em>${esc(u)}</em></div></div>`, st = MINE.streak(S.days);
-  return rkCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="n">${hm(TT)}</div><div class="lad" style="--lp:${lp.toFixed(1)}%">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}"><i></i>${m === 1000 ? "1천" : m}</span>`).join("")}</div>` +
-    `<div class="s">${tk("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}${eta ? " · " + esc(tk("about {n} days to {m} h", {n: NF(eta), m: NF(nx)})) : ""}</div></div>` +
-    `<div class="sc g2 g3">${tile(tk("Days studied"), NF((S.days || []).length), tk("days"))}${tile(tk("In a row"), st, tk("days"))}${tile(tk("Lessons"), NF(pr.n), "/ " + NF(pr.all))}` +
-    `<div class="w"><div class="bar"><i style="width:${pr.bar}%"></i></div></div>` +
+  const st = MINE.streak(S.days);
+  /* v1.155.0 (= SW v1.166.0): study time on a log ring (ticks 1·10·100·1천), then 3 small rings: days since the record began, the last 7 days (7 parts), lessons */
+  const DY = S.days || [], d0 = [T.s, DY.slice().sort()[0]].filter(Boolean).sort()[0] || day(), span = Math.max(1, Math.round((Date.parse(day()) - Date.parse(d0)) / 864e5) + 1), nd = Math.min(DY.length, span);
+  const w7 = last7().map(k => DY.includes(k)), w7n = w7.filter(Boolean).length, MSN = m => m === 1000 ? "1천" : m;
+  return rkCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="sk-tw">${ring(lp / 100, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: MS.map((m, i) => ({a: Math.min(.999, i / 3), ok: hrs >= m}))})}` +
+    `<div class="sk-tl"><div class="k">다음 목표</div><div class="n sm">${MSN(nx)}<em>시간</em></div><div class="s">${tk("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}</div>${eta ? `<div class="s">약 ${NF(eta)}일 남았어요</div>` : ""}` +
+    `<div class="sk-mil">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}">${MSN(m)}</span>`).join("")}</div></div></div></div>` +
+    `<div class="sc"><div class="sk-r3"><div>${ring(nd / span, 64, 6, `<b>${NF(DY.length)}</b>`, {id: "d"})}<div class="k">${esc(tk("Days studied"))}</div><small>${NF(span)}일 중</small></div>` +
+    `<div>${ring(1, 64, 6, `${ski("flame", "fl")}<b>${st}</b>`, {id: "s", segs: 7, on: w7})}<div class="k">${esc(tk("In a row"))}</div><small>최근 7일 ${w7n}/7</small></div>` +
+    `<div>${ring(pr.all ? pr.n / pr.all : 0, 64, 6, `<b>${NF(pr.n)}</b>`, {id: "b"})}<div class="k">${esc(tk("Lessons"))}</div><small>/ ${NF(pr.all)}</small></div></div>` +
     `<div class="s w">${tdn ? esc(tk("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tk("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString("ko-KR", {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tk("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
 const wd = x => { try { return x.toLocaleDateString("ko-KR", {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
 function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` + GDSIDE.right();   /* … and the path they chose */
   const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
   return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` +
-    `<div class="sc"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="tmr" data-stmr></div><div class="s">${esc(tk("Today: {n} lessons", {n: nl}))}${t.q ? " · " + esc(tk("{n} quizzes", {n: t.q})) : ""}</div><div data-snxt>${rkNext()}</div></div>` +
+    /* v1.155.0 (= SW v1.166.0): today's ring toward a 1-hour day goal (tick() moves the arc and the minutes left) */
+    `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${ring(((T.d[td] || 0) + (O.d[td] || 0)) / GOAL, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 1시간</span>`, {id: "t", live: "data-sring"})}` +
+    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div></div></div><div data-snxt>${rkNext()}</div></div>` +
     `<div class="sc"><div class="hd">${esc(tk("Last 7 days"))}<small>${esc(wsum >= 60 ? tk("total {t}", {t: fk(wsum)}) : tk("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
 const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
 /* sideways tablet (= SpeakWorld v1.123.2): the whole page drawn at 92% (html.tabz) so the narrower body keeps more room and its text is a little smaller */
@@ -124,7 +148,7 @@ function place(){ const tab = !mq.matches && mqT.matches; if ((!mq.matches && !t
 function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day(), window.GDSIDE ? GDSIDE.k() : ""].join(); if (k === key) return; key = k;
   L.innerHTML = left(); R.innerHTML = right(); fit(); tick(1); }
 /* at most 2/3 of the screen height: the small notes give way first */
-function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".g2>.s.w", ".rkc .note"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
+function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".sc>.s.w", ".rkc .note", ".sk-mil", ".sk-r3 small"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
 /* the clock = 7-segment LCD digits (unlit segments faint), as SpeakWorld v1.135.0 */
 const SEGS = {0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg"}, SEGP = {a: "M3 1h12l-2 3H5z", b: "M16 2v13l-2.5-2V5z", c: "M16 17v13l-2.5-2v-8z", d: "M3 31h12l-2-3H5z", e: "M2 17v13l2.5-2v-8z", f: "M2 2v13l2.5-2V5z", g: "M3.5 16l2-1.8h7l2 1.8-2 1.8h-7z"};
 const SEG = n => `<svg class="sg" viewBox="0 0 18 32">${Object.keys(SEGP).map(k => `<path d="${SEGP[k]}"${SEGS[n].includes(k) ? ' class="on"' : ""}/>`).join("")}</svg>`;
@@ -156,6 +180,9 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
+  { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / GOAL); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
+    const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((GOAL - ts) / 60), v = m > 0 ? m + "분" : "달성"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
+    const gl = q("[data-sgoal]"); if (gl){ const v = ts >= GOAL ? "목표 달성!" : "목표 1시간"; if (gl.textContent !== v) gl.textContent = v; } }
   const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tk("studying")) : esc(tk("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
   const nx = q("[data-snxt]"); if (nx && on){ const x = rkNext(); if (nx.innerHTML !== x) nx.innerHTML = x; }
   if (Date.now() - rkAt > (RK ? 5 * 60e3 : 30e3) && Date.now() - rk0 > 8e3){ rank(); count(); } }
