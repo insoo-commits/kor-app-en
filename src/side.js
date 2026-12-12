@@ -64,6 +64,8 @@ function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === 
 /* v1.155.1 (RYU 2026-12-12 시안 OK "목표를 1시간으로 확정하지 말고"): today's goal grows — 30 min, then 1 hour, then one more hour each time it is reached */
 const goalOf = ts => ts < 1800 ? 1800 : ts < 3600 ? 3600 : (Math.floor(ts / 3600) + 1) * 3600, goalsDone = ts => { const o = []; if (ts >= 1800) o.push(1800); for (let h = 3600; h <= ts; h += 3600) o.push(h); return o; };
 const gName = g => g < 3600 ? (g / 60) + "분" : (g / 3600) + "시간";
+// v1.155.3 (RYU): last reached goal ✓ + the next goal unchecked, right-aligned
+const gChips = ts => goalsDone(ts).slice(-1).map(x => `<i>${gName(x)} ✓</i>`).join("") + `<i class="nx">${gName(goalOf(ts))}</i>`;
 const tdSec = () => (T.d[day()] || 0) + (O.d[day()] || 0);
 const AN = {고래: "🐳", 토끼: "🐰", 사슴: "🦌", 여우: "🦊", 참새: "🐦", 수달: "🦦", 펭귄: "🐧", 판다: "🐼", 거북: "🐢", 오리: "🦆", 나비: "🦋", 하마: "🦛", 기린: "🦒", 사자: "🦁", 곰: "🐻", 다람쥐: "🐿️", 돌고래: "🐬", 부엉이: "🦉", 코끼리: "🐘", 고양이: "🐱", 강아지: "🐶", 햄스터: "🐹", 앵무새: "🦜", 두루미: "🕊️", 반딧불: "✨", 개구리: "🐸", 문어: "🐙", 해마: "🐠", 너구리: "🦝", 오소리: "🦡", 고슴도치: "🦔", 알파카: "🦙"};
 const anm = n => String(n || "").split(" ")[0], av = (nm, me, c) => me ? `<span class="sk-av me ${c || ""}">나</span>` : `<span class="sk-av ${c || ""}" title="${esc(nm)}">${AN[anm(nm)] || esc(anm(nm).slice(0, 1))}</span>`;
@@ -116,7 +118,7 @@ function build(){ if (L) return; L = document.createElement("aside"); R = docume
 /* v1.155.2 (RYU 2026-12-12 배치 B, = SW v1.166.2): 오늘 공부 leads the LEFT panel (today → study time → small rings); right = clock → ranking → 최근 7일.
    Reached-goal chips show only the last two so the card keeps its height. */
 function todayCard(){ const t = today(), td = day(), nl = Object.keys(t.s || {}).length; return `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${(() => { const ts = tdSec(), g = goalOf(ts), dn = goalsDone(ts); return ring(ts / g, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 ${gName(g)}</span>`, {id: "t", live: "data-sring", ticks: dn.filter(x => x < g).map(x => ({a: x / g, ok: 1}))}); })()}` +
-    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div>${(() => { const dn = goalsDone(tdSec()); return dn.length ? `<div class="sk-gd">${dn.slice(-2).map(x => `<i>${gName(x)} ✓</i>`).join("")}</div>` : ""; })()}</div></div><div data-snxt>${rkNext()}</div></div>`; }
+    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div><div class="sk-gd" data-sgd>${gChips(tdSec())}</div></div></div><div data-snxt>${rkNext()}</div></div>`; }
 function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* 학습안내 (src/guide.js, = SW v1.157.0): a learner new to Jey sees everyone's numbers */
   const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
@@ -193,7 +195,8 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
   { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / goalOf(ts)); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
     const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((goalOf(ts) - ts) / 60), v = m + "분"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
-    const gl = q("[data-sgoal]"); if (gl){ const v = "목표 " + gName(goalOf(ts)); if (gl.textContent !== v) gl.textContent = v; } }
+    const gl = q("[data-sgoal]"); if (gl){ const v = "목표 " + gName(goalOf(ts)); if (gl.textContent !== v) gl.textContent = v; }
+    const gd = q("[data-sgd]"); if (gd){ const v = gChips(ts); if (gd.dataset.v !== v){ gd.dataset.v = v; gd.innerHTML = v; } } }
   const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tk("studying")) : esc(tk("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
   const nx = q("[data-snxt]"); if (nx && on){ const x = rkNext(); if (nx.innerHTML !== x) nx.innerHTML = x; }
   if (Date.now() - rkAt > (RK ? 5 * 60e3 : 30e3) && Date.now() - rk0 > 8e3){ rank(); count(); } }

@@ -1098,7 +1098,7 @@ function dlState(){
 }
 dlState();
 window.addEventListener("hashchange", route);
-$("ver").replaceChildren(META.ver + " · ", h("span", {class: "cl", "aria-hidden": "true"}, "©"), " Copyleft · Free to share and adapt");   // RYU v1.16.3: copyleft line (a mirrored ©, since the 🄯 character is missing on older phones)
+$("ver").replaceChildren(META.ver);   // RYU v1.155.3: Copyleft line removed (was v1.16.3)
 /* theme and text size (v1.4): kept on this device; "Auto" follows the phone's setting */
 /* now the shared part src/core/prefs.js (2026-11-28); labels in src/app-config.js */
 function applyPrefs(){ PREFS.apply(); }
