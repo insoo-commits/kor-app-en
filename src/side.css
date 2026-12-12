@@ -171,3 +171,21 @@ html body .sidep.sidep.sidep .rk li.r3 .no{background:linear-gradient(135deg,#f1
 /* v1.137.0 (= SpeakWorld v1.125.4, RYU "PC에서 설정 화면의 글씨가 너무 커서 한 화면에 안 들어가는 경우"): ⚙ settings sheet on the mouse PC drawn smaller */
 @media (hover:hover) and (pointer:fine) and (min-width:900px){#lsets .lsp{zoom:.86}#sysh .syp{zoom:.92}}
 .sidep .hd{white-space:nowrap}.sidep.nar .live{font-size:11px;gap:3px}.sidep.nar .hd{gap:6px}
+
+/* v1.154.0 (RYU 2026-12-12, = SpeakWorld v1.163.0 시안 B): two clocks side by side — 고향 + 서울 */
+html body .sidep.sidep.sidep.sidep .ck2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html body .sidep.sidep.sidep.sidep .ck2c{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+html body .sidep.sidep.sidep.sidep .ck2n{display:flex;align-items:center;gap:5px;font-size:14px;white-space:nowrap;max-width:100%}
+html body .sidep.sidep.sidep.sidep .ck2n b{font-weight:800;color:var(--ink);overflow:hidden;text-overflow:ellipsis}
+html body .sidep.sidep.sidep.sidep .cfl{width:16px;height:16px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+html body .sidep.sidep.sidep.sidep .ck2c small{color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap}
+html body .sidep.sidep.sidep.sidep .ck2 .xd{font-style:normal;font-size:11px;font-weight:800;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:6px;padding:0 4px;margin-left:3px}
+html body .sidep.sidep.sidep.sidep .ck2 .rdots{display:inline-flex;gap:4px}html body .sidep.sidep.sidep.sidep .ck2 .rdots i{width:6px;height:6px;border-radius:50%;background:color-mix(in srgb,var(--lc) 25%,transparent)}html body .sidep.sidep.sidep.sidep .ck2 .rdots i.on{background:var(--lc)}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l{width:100%;box-sizing:border-box;justify-content:center;align-items:flex-end;padding:7px 6px 6px;gap:4px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .hm{gap:2px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .sg{height:28px;width:15.5px}html body .sidep.sidep.sidep.sidep .lcd.ck2l .sgc{height:28px;width:6px}
+html body .sidep.sidep.sidep.sidep .lcd.ck2l .dw{font-size:9.5px;transform:skewX(-7deg)}
+html body .sidep.sidep.sidep.sidep.nar .ck2,html body .sidep.sidep.sidep.sidep.tb .ck2{gap:6px}
+html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .sg,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .sg{height:22px;width:12px}html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .sgc,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .sgc{height:22px;width:5px}
+html body .sidep.sidep.sidep.sidep.nar .lcd.ck2l .dw,html body .sidep.sidep.sidep.sidep.tb .lcd.ck2l .dw{display:none}
+html body .sidep.sidep.sidep.sidep.nar .ck2n,html body .sidep.sidep.sidep.sidep.tb .ck2n{font-size:12.5px}html body .sidep.sidep.sidep.sidep.nar .ck2c small,html body .sidep.sidep.sidep.sidep.tb .ck2c small{font-size:11px}
