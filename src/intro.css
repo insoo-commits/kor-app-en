@@ -906,3 +906,6 @@ html body #intro#intro#intro#intro .dl .go.ok{display:inline-flex!important;alig
 html body #intro#intro#intro#intro .dl .go.ok svg{width:14px;height:14px;flex:none}
 html[data-theme="dark"] body #intro#intro#intro#intro .dl .go.ok{background:color-mix(in srgb,#2FBF6B 18%,transparent)!important;color:#7FE0A6!important}
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #intro#intro#intro#intro .dl .go.ok{background:color-mix(in srgb,#2FBF6B 18%,transparent)!important;color:#7FE0A6!important}}
+
+/* v1.155.3 RYU: 휴대폰으로 열기 QR in the middle of its card (same as SpeakWorld v1.166.3) */
+#intro .igq .qrbox{justify-self:center;align-self:center;margin-inline:auto}
