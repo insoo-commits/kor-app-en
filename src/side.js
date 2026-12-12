@@ -113,6 +113,10 @@ let L = null, R = null, key = "";
 function build(){ if (L) return; L = document.createElement("aside"); R = document.createElement("aside"); L.className = "sidep sidel notr"; R.className = "sidep sider notr";
   L.setAttribute("aria-label", tk("My ranking")); R.setAttribute("aria-label", tk("Today's study")); document.body.append(L, R);
   L.addEventListener("click", e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); }); }
+/* v1.155.2 (RYU 2026-12-12 배치 B, = SW v1.166.2): 오늘 공부 leads the LEFT panel (today → study time → small rings); right = clock → ranking → 최근 7일.
+   Reached-goal chips show only the last two so the card keeps its height. */
+function todayCard(){ const t = today(), td = day(), nl = Object.keys(t.s || {}).length; return `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${(() => { const ts = tdSec(), g = goalOf(ts), dn = goalsDone(ts); return ring(ts / g, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 ${gName(g)}</span>`, {id: "t", live: "data-sring", ticks: dn.filter(x => x < g).map(x => ({a: x / g, ok: 1}))}); })()}` +
+    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div>${(() => { const dn = goalsDone(tdSec()); return dn.length ? `<div class="sk-gd">${dn.slice(-2).map(x => `<i>${gName(x)} ✓</i>`).join("")}</div>` : ""; })()}</div></div><div data-snxt>${rkNext()}</div></div>`; }
 function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* 학습안내 (src/guide.js, = SW v1.157.0): a learner new to Jey sees everyone's numbers */
   const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
@@ -122,7 +126,7 @@ function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* �
   /* v1.155.0 (= SW v1.166.0): study time on a log ring (ticks 1·10·100·1천), then 3 small rings: days since the record began, the last 7 days (7 parts), lessons */
   const DY = S.days || [], d0 = [T.s, DY.slice().sort()[0]].filter(Boolean).sort()[0] || day(), span = Math.max(1, Math.round((Date.parse(day()) - Date.parse(d0)) / 864e5) + 1), nd = Math.min(DY.length, span);
   const w7 = last7().map(k => DY.includes(k)), w7n = w7.filter(Boolean).length, MSN = m => m === 1000 ? "1천" : m;
-  return rkCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="sk-tw">${ring(lp / 100, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: MS.map((m, i) => ({a: Math.min(.999, i / 3), ok: hrs >= m}))})}` +
+  return todayCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="sk-tw">${ring(lp / 100, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: MS.map((m, i) => ({a: Math.min(.999, i / 3), ok: hrs >= m}))})}` +
     `<div class="sk-tl"><div class="k">다음 목표</div><div class="n sm">${MSN(nx)}<em>시간</em></div><div class="s">${tk("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}</div>${eta ? `<div class="s">약 ${NF(eta)}일 남았어요</div>` : ""}` +
     `<div class="sk-mil">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}">${MSN(m)}</span>`).join("")}</div></div></div></div>` +
     `<div class="sc"><div class="sk-r3"><div>${ring(nd / span, 64, 6, `<b>${NF(DY.length)}</b>`, {id: "d"})}<div class="k">${esc(tk("Days studied"))}</div><small>${NF(span)}일 중</small></div>` +
@@ -134,9 +138,7 @@ function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div
   const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
   return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` +
-    /* v1.155.0 (= SW v1.166.0): today's ring toward a 1-hour day goal (tick() moves the arc and the minutes left) */
-    `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${(() => { const ts = tdSec(), g = goalOf(ts), dn = goalsDone(ts); return ring(ts / g, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 ${gName(g)}</span>`, {id: "t", live: "data-sring", ticks: dn.filter(x => x < g).map(x => ({a: x / g, ok: 1}))}); })()}` +
-    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div>${(() => { const dn = goalsDone(tdSec()); return dn.length ? `<div class="sk-gd">${dn.map(x => `<i>${gName(x)} ✓</i>`).join("")}</div>` : ""; })()}</div></div><div data-snxt>${rkNext()}</div></div>` +
+    rkCard() +
     `<div class="sc"><div class="hd">${esc(tk("Last 7 days"))}<small>${esc(wsum >= 60 ? tk("total {t}", {t: fk(wsum)}) : tk("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
 const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
 /* sideways tablet (= SpeakWorld v1.123.2): the whole page drawn at 92% (html.tabz) so the narrower body keeps more room and its text is a little smaller */
@@ -150,9 +152,14 @@ function place(){ const tab = !mq.matches && mqT.matches; if ((!mq.matches && !t
   [L, R].forEach(e => { const was = e.hidden; e.hidden = false; if (was) key = ""; e.style.zoom = pz / z; e.style.width = (w / pz) + "px"; e.classList.toggle("nar", w / pz < 240); e.classList.toggle("tb", tab); });
   L.style.left = Math.max(8, sd - w - (tab ? 11 : 18)) / pz + "px"; R.style.left = (vw - sd + (tab ? 11 : 18)) / pz + "px"; pos(); }
 function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day(), goalOf(tdSec()), window.GDSIDE ? GDSIDE.k() : ""].join(); if (k === key) return; key = k;
-  L.innerHTML = left(); R.innerHTML = right(); fit(); tick(1); }
+  L.innerHTML = left(); R.innerHTML = right(); tick(1); fit(); setTimeout(fit, 400); }
 /* at most 2/3 of the screen height: the small notes give way first */
-function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".sc>.s.w", ".rkc .note", ".sk-mil", ".sk-r3 small"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
+function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".sc>.s.w", ".sk-mil", ".sk-r3 small"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); });
+  const e = R.querySelector(".rkc .note"); if (e && R.getBoundingClientRect().height > lim) e.remove();
+  /* v1.155.2 (RYU "좌우 높이를 같게"): the taller panel drops its small notes first, then the shorter panel's last card grows to the same bottom */
+  const h = x => x.getBoundingClientRect().height, cut = {L: [".sc>.s.w", ".sk-mil"], R: [".rkc .note"]}; [L, R].forEach(x => { const c = x.lastElementChild; if (c) c.style.minHeight = ""; });
+  for (let i = 0; i < 3; i++){ const d = h(L) - h(R); if (Math.abs(d) <= 24) break; const big = d > 0 ? L : R, q = cut[d > 0 ? "L" : "R"].find(q => big.querySelector(q)); if (!q) break; big.querySelector(q).remove(); }
+  const d = h(L) - h(R), sm = d > 0 ? R : L, c = sm.lastElementChild; if (c && Math.abs(d) > .5 && Math.abs(d) < 90){ const ch = c.getBoundingClientRect().height, z = c.offsetHeight ? ch / c.offsetHeight : 1; c.style.minHeight = (ch + Math.abs(d)) / z + "px"; } }
 /* the clock = 7-segment LCD digits (unlit segments faint), as SpeakWorld v1.135.0 */
 const SEGS = {0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg"}, SEGP = {a: "M3 1h12l-2 3H5z", b: "M16 2v13l-2.5-2V5z", c: "M16 17v13l-2.5-2v-8z", d: "M3 31h12l-2-3H5z", e: "M2 17v13l2.5-2v-8z", f: "M2 2v13l2.5-2V5z", g: "M3.5 16l2-1.8h7l2 1.8-2 1.8h-7z"};
 const SEG = n => `<svg class="sg" viewBox="0 0 18 32">${Object.keys(SEGP).map(k => `<path d="${SEGP[k]}"${SEGS[n].includes(k) ? ' class="on"' : ""}/>`).join("")}</svg>`;
@@ -179,8 +186,8 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   if (!only){ const a = active(); if (a){ const k = day(); T.d[k] = (T.d[k] || 0) + 1; T.t++; dirty++;
       /* active minutes as ranges T.r [[from, to]] (minute numbers), so linked devices open at the same time count once */
       const mi = Math.floor(Date.now() / 60e3), rr = T.r || (T.r = []), l = rr[rr.length - 1]; if (l && mi - l[1] <= 1 && mi >= l[0]) l[1] = mi; else rr.push([mi, mi]); if (dirty >= 15) save(); }
-    if (a !== on){ on = a; if (R) R.classList.toggle("on", a); } }
-  if (!R || R.hidden) return; const q = x => R.querySelector(x);
+    if (a !== on){ on = a; if (R){ R.classList.toggle("on", a); L.classList.toggle("on", a); } } }
+  if (!R || R.hidden) return; const q = x => R.querySelector(x) || L.querySelector(x);
   const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;

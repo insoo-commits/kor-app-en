@@ -28,8 +28,8 @@ html.tabz{zoom:.85}   /* v1.137.2 RYU 2026-12-10 ("태블릿 가로화면도 SW�
 .sidep .clk{font-size:40px;font-weight:800;letter-spacing:.02em;line-height:1}.sidep .clk small{font-size:20px;color:var(--muted);font-weight:700;margin-left:2px}
 .sidep .tmr{font-size:32px;font-weight:800;line-height:1.1;color:var(--sa)}
 .sidep .live{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--muted)}
-.sider.on .live{color:#1E7F4F}.sidep .live i{width:8px;height:8px;border-radius:50%;background:#1E7F4F;animation:sidepl 1.6s infinite}@keyframes sidepl{50%{opacity:.25}}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sider.on .live{color:#5BC98C}}:root[data-theme="dark"] .sider.on .live{color:#5BC98C}
+.sidep.on .live{color:#1E7F4F}.sidep .live i{width:8px;height:8px;border-radius:50%;background:#1E7F4F;animation:sidepl 1.6s infinite}@keyframes sidepl{50%{opacity:.25}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sidep.on .live{color:#5BC98C}}:root[data-theme="dark"] .sidep.on .live{color:#5BC98C}
 .sidep .wk{display:flex;gap:5px;align-items:flex-end;height:50px}
 .sidep .wk span{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;font-size:11px;color:var(--muted);height:100%}
 .sidep .wk span i{width:100%;border-radius:4px;background:var(--sl);min-height:3px}.sidep .wk span.td i{background:var(--sa)}.sidep .wk span.td{color:var(--sa);font-weight:700}
@@ -236,3 +236,7 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:23px;color:var(--ink);
 .sidep.tb .sk-trk{height:42px}.sidep.tb .sk-trk .sk-av.s{width:22px;height:22px;font-size:12px}.sidep.tb .sk-trk .ln{top:9px;height:5px}.sidep.tb .sk-r3+.s.w{display:none}
 /* v1.155.1: goals reached today as small chips under 목표까지 */
 .sidep .sk-gd{display:flex;flex-wrap:wrap;gap:3px;padding-top:6px;border:0!important}.sidep .sk-gd i{font-style:normal;font-size:10.5px;font-weight:700;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:9px;padding:0 6px;line-height:1.5}
+/* v1.155.2 (RYU 배치 B "나의 순위 높이는 조금 줄여서 좌우 높이를 같게", = SW v1.166.2): lower podium, tighter my-rank block */
+.sidep .sk-pod{margin-top:2px}.sidep .sk-pod .sk-av{width:30px;height:30px;font-size:17px}.sidep .sk-pod .sk-av.m1{width:34px;height:34px;font-size:19px}
+.sidep .sk-pod .pnm{margin-top:1px}.sidep .sk-pod .pl{margin-top:2px;padding-top:1px}.sidep .sk-pod .p1 .pl{height:34px}.sidep .sk-pod .p2 .pl{height:26px}.sidep .sk-pod .p3 .pl{height:20px}.sidep .sk-pod .pl b{font-size:14px}
+.sidep .sk-me{margin-top:6px;padding-top:6px}.sidep .sk-trk{height:36px;margin-top:4px}
