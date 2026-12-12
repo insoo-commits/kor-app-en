@@ -114,7 +114,9 @@ const mqT = matchMedia("(hover:none) and (pointer:coarse) and (orientation:lands
 let L = null, R = null, key = "";
 function build(){ if (L) return; L = document.createElement("aside"); R = document.createElement("aside"); L.className = "sidep sidel notr"; R.className = "sidep sider notr";
   L.setAttribute("aria-label", tk("My ranking")); R.setAttribute("aria-label", tk("Today's study")); document.body.append(L, R);
-  L.addEventListener("click", e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); }); }
+  // v1.155.3 (RYU "오늘·7일 버튼 클릭이 안 돼"): the ranking card moved to the RIGHT panel in layout B, so both panels listen
+  const rkClick = e => { const rb = e.target.closest("[data-rkm]"); if (!rb) return; RM = rb.dataset.rkm; store.set(RMK, RM); key = ""; draw(); if (Date.now() - rkAt > 60e3) rank(); };
+  L.addEventListener("click", rkClick); R.addEventListener("click", rkClick); }
 /* v1.155.2 (RYU 2026-12-12 배치 B, = SW v1.166.2): 오늘 공부 leads the LEFT panel (today → study time → small rings); right = clock → ranking → 최근 7일.
    Reached-goal chips show only the last two so the card keeps its height. */
 function todayCard(){ const t = today(), td = day(), nl = Object.keys(t.s || {}).length; return `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${(() => { const ts = tdSec(), g = goalOf(ts), dn = goalsDone(ts); return ring(ts / g, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 ${gName(g)}</span>`, {id: "t", live: "data-sring", ticks: dn.filter(x => x < g).map(x => ({a: x / g, ok: 1}))}); })()}` +
