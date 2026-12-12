@@ -22,6 +22,9 @@ html.gdon.gdnew #mine{display:none!important}
 #guide .gcard.wz{overflow:visible;padding:20px 22px 18px;background:radial-gradient(90% 120% at 100% 0%,color-mix(in srgb,var(--lc) 10%,transparent),transparent 60%),var(--sheet)}
 #guide .wzh{display:flex;gap:16px;align-items:center}
 #guide .wzh img{width:96px;height:auto;flex:none;filter:drop-shadow(0 6px 8px color-mix(in srgb,var(--lc) 25%,transparent))}
+/* v1.152.0 RYU 2026-12-12 (= SpeakWorld v1.159.0): 학습안내 제이 moves (blink, nod, tilt, small hops) and hops when pointed at / tapped; lower hop than the intro so it stays inside the card */
+#guide .wzh{position:relative}#guide .wzh img:not(.eleb){cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;touch-action:manipulation}
+@keyframes gdjump{0%,100%{transform:translateY(0) scale(1,1)}8%{transform:translateY(0) scale(1.1,.88)}28%{transform:translateY(-30%) scale(.94,1.07)}46%{transform:translateY(0) scale(1.1,.88)}54%{transform:translateY(0) scale(1,1)}70%{transform:translateY(-14%) scale(.97,1.04)}86%{transform:translateY(0) scale(1.05,.94)}}#guide .wzh img.elejump{animation-name:gdjump}
 #guide .bub2{position:relative;background:color-mix(in srgb,var(--lc) 6%,var(--sheet));border:1px solid var(--gl);border-radius:16px;padding:13px 16px;line-height:1.6;font-size:17px;flex:1}
 #guide .bub2::before{content:"";position:absolute;left:-8px;top:50%;margin-top:-7px;width:14px;height:14px;background:inherit;border-left:1px solid var(--gl);border-bottom:1px solid var(--gl);transform:rotate(45deg)}
 #guide .bub2 b{color:var(--gac)}
