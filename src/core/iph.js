@@ -1,4 +1,4 @@
-/* core iph.js v1.0 (RYU 2026-12-12 "윗쪽 흐림", same as SpeakWorld v1.165.0; RYU tested on iPhone: "흐림없어졌다").
+/* core iph v1.0 (master: kor-app src/core/iph.js) (RYU 2026-12-12 "윗쪽 흐림", same as SpeakWorld v1.165.0; RYU tested on iPhone: "흐림없어졌다").
    iPhone only. iOS 26 draws a soft blur over the page top unless a full-width opaque fixed bar sits at the very top
    (WebKit fixed-container edge: hit test at top centre 4px down, width >= 90%, solid background-color, no backdrop-filter).
    #ipedge = 12px bar; while the title band (header.top) is under it, it shows the band (solid colour = band's middle colour,
