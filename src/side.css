@@ -234,3 +234,5 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:23px;color:var(--ink);
 .sidep.nar .sk-pod .pnm{font-size:11px}.sidep.nar .sk-trk{margin:6px 12px 0}
 .sidep.tb .sk-pod .sk-av{width:28px;height:28px;font-size:16px}.sidep.tb .sk-pod .sk-av.m1{width:32px;height:32px;font-size:18px}.sidep.tb .sk-pod .p1 .pl{height:34px}.sidep.tb .sk-pod .p2 .pl{height:26px}.sidep.tb .sk-pod .p3 .pl{height:20px}.sidep.tb .sk-pod .pl b{font-size:13px}
 .sidep.tb .sk-trk{height:42px}.sidep.tb .sk-trk .sk-av.s{width:22px;height:22px;font-size:12px}.sidep.tb .sk-trk .ln{top:9px;height:5px}.sidep.tb .sk-r3+.s.w{display:none}
+/* v1.155.1: goals reached today as small chips under 목표까지 */
+.sidep .sk-gd{display:flex;flex-wrap:wrap;gap:3px;padding-top:6px;border:0!important}.sidep .sk-gd i{font-style:normal;font-size:10.5px;font-weight:700;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:9px;padding:0 6px;line-height:1.5}

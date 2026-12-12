@@ -61,7 +61,11 @@ function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === 
   const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tk("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
 /* v1.155.0 (RYU 2026-12-12 "통계 그래픽을 jey에게 이식", = SpeakWorld v1.166.0 시안 A "링"): podium 2·1·3 with animal faces, my spot between
    neighbours on a track, rings for study time (1·10·100·1천 on a log ring), days / last 7 days (7 parts) / lessons, today's ring toward a 1-hour goal. */
-const GOAL = 3600, AN = {고래: "🐳", 토끼: "🐰", 사슴: "🦌", 여우: "🦊", 참새: "🐦", 수달: "🦦", 펭귄: "🐧", 판다: "🐼", 거북: "🐢", 오리: "🦆", 나비: "🦋", 하마: "🦛", 기린: "🦒", 사자: "🦁", 곰: "🐻", 다람쥐: "🐿️", 돌고래: "🐬", 부엉이: "🦉", 코끼리: "🐘", 고양이: "🐱", 강아지: "🐶", 햄스터: "🐹", 앵무새: "🦜", 두루미: "🕊️", 반딧불: "✨", 개구리: "🐸", 문어: "🐙", 해마: "🐠", 너구리: "🦝", 오소리: "🦡", 고슴도치: "🦔", 알파카: "🦙"};
+/* v1.155.1 (RYU 2026-12-12 시안 OK "목표를 1시간으로 확정하지 말고"): today's goal grows — 30 min, then 1 hour, then one more hour each time it is reached */
+const goalOf = ts => ts < 1800 ? 1800 : ts < 3600 ? 3600 : (Math.floor(ts / 3600) + 1) * 3600, goalsDone = ts => { const o = []; if (ts >= 1800) o.push(1800); for (let h = 3600; h <= ts; h += 3600) o.push(h); return o; };
+const gName = g => g < 3600 ? (g / 60) + "분" : (g / 3600) + "시간";
+const tdSec = () => (T.d[day()] || 0) + (O.d[day()] || 0);
+const AN = {고래: "🐳", 토끼: "🐰", 사슴: "🦌", 여우: "🦊", 참새: "🐦", 수달: "🦦", 펭귄: "🐧", 판다: "🐼", 거북: "🐢", 오리: "🦆", 나비: "🦋", 하마: "🦛", 기린: "🦒", 사자: "🦁", 곰: "🐻", 다람쥐: "🐿️", 돌고래: "🐬", 부엉이: "🦉", 코끼리: "🐘", 고양이: "🐱", 강아지: "🐶", 햄스터: "🐹", 앵무새: "🦜", 두루미: "🕊️", 반딧불: "✨", 개구리: "🐸", 문어: "🐙", 해마: "🐠", 너구리: "🦝", 오소리: "🦡", 고슴도치: "🦔", 알파카: "🦙"};
 const anm = n => String(n || "").split(" ")[0], av = (nm, me, c) => me ? `<span class="sk-av me ${c || ""}">나</span>` : `<span class="sk-av ${c || ""}" title="${esc(nm)}">${AN[anm(nm)] || esc(anm(nm).slice(0, 1))}</span>`;
 const SKI = {book: '<path d="M3 5.5h6a2.5 2.5 0 0 1 2.5 2.5v11a2 2 0 0 0-2-2H3z"/><path d="M21 5.5h-6a2.5 2.5 0 0 0-2.5 2.5v11a2 2 0 0 1 2-2H21z"/>', quiz: '<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/>',
   flame: '<path d="M12 3c.6 3.6 5.5 5.6 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.3-5.4.7 1.3 1.3 2.2 2.4 2.7.3-2.6.2-5.3.8-7.8z"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'};
@@ -131,8 +135,8 @@ function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
   return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` +
     /* v1.155.0 (= SW v1.166.0): today's ring toward a 1-hour day goal (tick() moves the arc and the minutes left) */
-    `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${ring(((T.d[td] || 0) + (O.d[td] || 0)) / GOAL, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 1시간</span>`, {id: "t", live: "data-sring"})}` +
-    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div></div></div><div data-snxt>${rkNext()}</div></div>` +
+    `<div class="sc sk-today"><div class="hd">${esc(tk("Today's study"))}<span class="live" data-slive></span></div><div class="sk-tw">${(() => { const ts = tdSec(), g = goalOf(ts), dn = goalsDone(ts); return ring(ts / g, 120, 12, `<b class="tmr" data-stmr></b><span data-sgoal>목표 ${gName(g)}</span>`, {id: "t", live: "data-sring", ticks: dn.filter(x => x < g).map(x => ({a: x / g, ok: 1}))}); })()}` +
+    `<div class="sk-tl sk-ul"><div>${ski("book")}<span>${esc(tk("Lessons"))}</span><b>${nl}</b></div><div>${ski("quiz")}<span>퀴즈</span><b>${t.q || 0}</b></div><div>${ski("clock")}<span>목표까지</span><b data-sleft></b></div>${(() => { const dn = goalsDone(tdSec()); return dn.length ? `<div class="sk-gd">${dn.map(x => `<i>${gName(x)} ✓</i>`).join("")}</div>` : ""; })()}</div></div><div data-snxt>${rkNext()}</div></div>` +
     `<div class="sc"><div class="hd">${esc(tk("Last 7 days"))}<small>${esc(wsum >= 60 ? tk("total {t}", {t: fk(wsum)}) : tk("min"))}</small></div><div class="wk">${wk.map(w => `<span class="${w[2] ? "td" : ""}" title="${Math.round(w[1])}"><b>${w[1] < 1 ? "" : Math.round(w[1])}</b><i style="height:${Math.max(3, w[1] / mx * 30).toFixed(1)}px"></i>${esc(w[0])}</span>`).join("")}</div></div>`; }
 const cls = v => { if (H.classList.contains("hasside") !== v) H.classList.toggle("hasside", v); };
 /* sideways tablet (= SpeakWorld v1.123.2): the whole page drawn at 92% (html.tabz) so the narrower body keeps more room and its text is a little smaller */
@@ -145,7 +149,7 @@ function place(){ const tab = !mq.matches && mqT.matches; if ((!mq.matches && !t
   PZ = tab ? .9 : 1; const pz = PZ, sd = (vw - appW) / 2, w = Math.min(290, sd - (tab ? 22 : 36));
   [L, R].forEach(e => { const was = e.hidden; e.hidden = false; if (was) key = ""; e.style.zoom = pz / z; e.style.width = (w / pz) + "px"; e.classList.toggle("nar", w / pz < 240); e.classList.toggle("tb", tab); });
   L.style.left = Math.max(8, sd - w - (tab ? 11 : 18)) / pz + "px"; R.style.left = (vw - sd + (tab ? 11 : 18)) / pz + "px"; pos(); }
-function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day(), window.GDSIDE ? GDSIDE.k() : ""].join(); if (k === key) return; key = k;
+function draw(){ if (!L || L.hidden) return; const t = today(); const k = [T.t >> 6, O.t, VS.n, (S.days || []).length, Object.keys(S.seen || {}).length, Object.keys(t.s || {}).length, t.q, CN && CN.at, RK && RK.at, RM, day(), goalOf(tdSec()), window.GDSIDE ? GDSIDE.k() : ""].join(); if (k === key) return; key = k;
   L.innerHTML = left(); R.innerHTML = right(); fit(); tick(1); }
 /* at most 2/3 of the screen height: the small notes give way first */
 function fit(){ const lim = innerHeight * 2 / 3 - 92, over = () => L.getBoundingClientRect().height > lim; [".sc>.s.w", ".rkc .note", ".sk-mil", ".sk-r3 small"].forEach(q => { const e = L.querySelector(q); if (e && over()) e.remove(); }); }
@@ -180,9 +184,9 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
   const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
-  { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / GOAL); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
-    const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((GOAL - ts) / 60), v = m > 0 ? m + "분" : "달성"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
-    const gl = q("[data-sgoal]"); if (gl){ const v = ts >= GOAL ? "목표 달성!" : "목표 1시간"; if (gl.textContent !== v) gl.textContent = v; } }
+  { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / goalOf(ts)); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
+    const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((goalOf(ts) - ts) / 60), v = m + "분"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
+    const gl = q("[data-sgoal]"); if (gl){ const v = "목표 " + gName(goalOf(ts)); if (gl.textContent !== v) gl.textContent = v; } }
   const lv = q("[data-slive]"), lh = on ? "<i></i>" + esc(tk("studying")) : esc(tk("resting")); if (lv && lv.innerHTML !== lh) lv.innerHTML = lh;
   const nx = q("[data-snxt]"); if (nx && on){ const x = rkNext(); if (nx.innerHTML !== x) nx.innerHTML = x; }
   if (Date.now() - rkAt > (RK ? 5 * 60e3 : 30e3) && Date.now() - rk0 > 8e3){ rank(); count(); } }
