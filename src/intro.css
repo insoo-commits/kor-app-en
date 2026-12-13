@@ -584,7 +584,7 @@ html.introon{overflow:hidden}
 #intro .steps li,#intro .dl .tx b,#intro .addr,#intro .dl .go,#intro .addr button{font-size:var(--s-ui)}
 #intro .steps li::before{font-size:var(--s-cap)}
 #intro .dl .tx small{line-height:1.45}
-#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:keep-all;overflow-wrap:anywhere}
+#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:normal;overflow-wrap:anywhere}
 /* footer, toast */
 #intro .foot{font-size:var(--s-sm)}
 #intro .foot b{font-size:var(--s-body)}
@@ -853,7 +853,7 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro .iptip{display:flex;gap:6px;align-items:flex-start}
 #intro .iptip>i{flex:none;display:grid;width:1.15em;height:1.5em;place-items:center}
 #intro .iptip>i svg{width:1.15em;height:1.15em}
-#intro .iptip>span{word-break:keep-all;overflow-wrap:anywhere}
+#intro .iptip>span{word-break:normal;overflow-wrap:anywhere}
 
 /* v1.123.0 (RYU 2026-12-07, = SpeakWorld v1.105.0/1): country photo icon + round flag beside the title (intro.js hIcon).
    Phone: at the right end (G3); iPad (portrait + landscape) and PC: at the left of the title and the yellow line (G1). */

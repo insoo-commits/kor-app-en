@@ -45,7 +45,7 @@ html.tab #app .search input{font-size:17px}
   #app .mine{grid-template-columns:auto auto auto minmax(0,1fr);gap:6px;margin-top:6px}
   #app .mine .mn-nx{grid-column:auto;padding:6px 10px;flex-direction:row;align-items:center;gap:4px;min-width:0}
   #app .mine .mn-nx small,#app .mine .mn-nx .nxjey{display:none}
-  #app .mine .mn-nx>span{font-size:13px;line-height:1.25;white-space:normal;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  #app .mine .mn-nx>span{font-size:13px;line-height:1.25;white-space:normal;word-break:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
   #app .mine .mn-st,#app .mine .mn-pr,#app .mine .mn-td{padding:6px 8px;column-gap:4px}
   #app .mine .mn-st small,#app .mine .mn-pr small,#app .mine .mn-td small{font-size:11px}
 }

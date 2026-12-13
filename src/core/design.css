@@ -66,7 +66,7 @@ html.tab #app .sinfo .si-c,html.tab #app .sinfo .si-t{font-size:15px}html.tab #a
 #app .band #bsel .bsel.ddb,#app .band #bsel .bsel.ddb:hover{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;background:var(--dz-t)!important;color:var(--ink)!important;border:0!important;border-radius:12px!important;box-shadow:inset 4px 0 0 var(--accent)!important;padding:9px 12px 9px 14px!important;text-align:left!important;justify-content:flex-start!important;min-height:0!important;background-image:none!important}
 #app .band #bsel .bsel.ddb::after,#app .band #bsel .bsel.ddb::before{display:none!important}
 #app .band #bsel .bsel .ddn{flex:none;margin:0!important;font:600 12px/1 var(--display)!important;color:var(--accent)!important;opacity:1!important;background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:4px 9px;letter-spacing:.02em;align-self:center}
-#app .band #bsel .bsel .bh-tt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:keep-all}
+#app .band #bsel .bsel .bh-tt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:normal}
 #app .band #bsel .bsel .bh-tt .ddk{font-size:17px;font-weight:700;color:var(--ink)!important;white-space:normal;overflow:visible}
 #app .band #bsel .bsel .bh-tt .ddo{font-size:15px;font-weight:600;color:var(--accent)!important;opacity:1!important;white-space:normal;margin:0!important}
 #app .band #bsel .bsel .bh-pick{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:5px 10px 5px 12px;white-space:nowrap}
@@ -79,7 +79,7 @@ html.tab #app .sinfo .si-c,html.tab #app .sinfo .si-t{font-size:15px}html.tab #a
 #app .band .tipbox p.bl.ex .bk{display:block;color:var(--muted);margin-bottom:5px}
 #app .band .tipbox p.bl.ex .bk .ko{color:var(--ink);font-weight:600}
 #app .band .bch{display:flex;flex-wrap:wrap;gap:5px}
-#app .band .bch .ni{display:inline-flex;align-items:baseline;flex-wrap:wrap;column-gap:5px;max-width:100%;padding:2px 9px;border-radius:9px;background:var(--sheet);border:1px solid var(--line);font-size:12.5px;color:var(--muted);word-break:keep-all}
+#app .band .bch .ni{display:inline-flex;align-items:baseline;flex-wrap:wrap;column-gap:5px;max-width:100%;padding:2px 9px;border-radius:9px;background:var(--sheet);border:1px solid var(--line);font-size:12.5px;color:var(--muted);word-break:normal}
 #app .band .bch .ni .ko{font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}
 #app .band .bandpic,#app .band .bandpic svg,#app .band .bandpic img{box-shadow:none!important}
 #app .band .bandpic{border:0!important}
@@ -190,11 +190,11 @@ html.tab #app .wcard .fr .hn{font-size:18px}
 #app .qz-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;background:var(--dz-t);border:1px solid var(--dz-al);border-radius:18px;box-shadow:inset 5px 0 0 var(--accent);padding:16px 18px 18px 22px;min-height:150px}
 #app .qz-ask{font:600 12.5px/1.2 system-ui,sans-serif;color:var(--accent);background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:5px 11px}
 #app .qz-main{margin-top:6px;display:flex;flex-direction:column;align-items:center;gap:2px}
-#app .qz-w{font:700 40px/1.25 var(--display);color:var(--ink);word-break:keep-all}
+#app .qz-w{font:700 40px/1.25 var(--display);color:var(--ink);word-break:normal}
 #app .qz-w.ko{font-family:var(--ko)}
 #app .qz-w.qz-m{font-size:26px;line-height:1.35;font-weight:700}
 #app .qz-r{font-size:15px;color:var(--muted)}
-#app .qz-s{font-size:23px;line-height:1.6;color:var(--ink);word-break:keep-all}
+#app .qz-s{font-size:23px;line-height:1.6;color:var(--ink);word-break:normal}
 #app .qz-s .blank{display:inline-block;min-width:64px;margin:0 4px;padding:0 10px;border-radius:9px;border:2px dashed var(--accent);color:var(--accent);font-weight:700;line-height:1.35}
 #app .qz-s .blank.fill{border-style:solid;border-color:var(--good);background:color-mix(in srgb,var(--good) 13%,var(--sheet));color:var(--good)}
 #app .qz-spk .spk{width:46px;height:46px;border-radius:50%}
@@ -280,7 +280,7 @@ html.tab #app #bsel #bselList .ddi{font-size:18px!important}html.tab #app #bsel 
 #app .pairs.pc .pv.now{background:color-mix(in srgb,var(--accent) 12%,var(--sheet))}
 #app .pairs.pc .pv .spk{flex:none;position:static!important;margin:0!important}
 #app .pairs.pc .pt{min-width:0}
-#app .pairs.pc .pv .k{font-size:21px;font-weight:700;color:var(--ink);line-height:1.3;word-break:keep-all}
+#app .pairs.pc .pv .k{font-size:21px;font-weight:700;color:var(--ink);line-height:1.3;word-break:normal}
 #app .pairs.pc .pv .m{font-size:14.5px;color:var(--muted);margin-top:3px;line-height:1.35}
 #app .pairs.pc .vs{align-self:center;font-style:normal;color:var(--accent);opacity:.75;margin:0!important;font-size:15px}
 @media (max-width:600px){#app .pairs.pc .pair{gap:6px}#app .pairs.pc .pv{gap:10px;padding:10px 12px}#app .pairs.pc .pv .k{font-size:18px}#app .pairs.pc .pv .m{font-size:13px}}
@@ -465,7 +465,7 @@ html.tab #app .band .bch .ni{font-size:14.5px}html.tab #app .band .bch .ni .ko{f
 #app .fbox>*{margin:0!important}
 #app .fbox>.dlline,#app .fbox>.dlnote,#app .fbox>.ver{display:none!important}
 #app .fbox>.prefs,#app .fbox>.introline{order:1}
-#app .fbox>.foot{order:2;flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.55;word-break:keep-all;text-align:center}
+#app .fbox>.foot{order:2;flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.55;word-break:normal;text-align:center}
 #app .fbox>.foot .ko{font-size:inherit;display:block}
 #app .fbox .fi{width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:5px}
 #app .fbox .introline .pb{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink);padding:6px 15px;font-size:13px;line-height:1.4;cursor:pointer}
@@ -861,7 +861,7 @@ html[data-fz="3"] #view .word.wc>.line.head{padding-top:6px!important;padding-bo
 html[data-fz="3"] #view .line.cl>.gl.chips{row-gap:2px!important}
 html[data-fz="3"] #view .line.cl>.gl.chips .ni{line-height:1.3!important}
 @media (max-width:599px){#app .sec .word.wc>.line.head{padding-right:0!important}
- #app .sec .word.wc>.line.head>.wrep{position:static!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center;gap:3px!important;height:auto!important;width:auto!important;max-width:64px;white-space:normal!important;text-align:center;line-height:1.2!important;font-size:12.5px!important;word-break:keep-all;
+ #app .sec .word.wc>.line.head>.wrep{position:static!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center;gap:3px!important;height:auto!important;width:auto!important;max-width:64px;white-space:normal!important;text-align:center;line-height:1.2!important;font-size:12.5px!important;word-break:normal;
   border-radius:14px 0 0 14px!important;border-right:0!important;padding:12px 9px 12px 10px!important;margin:0!important;align-self:center!important;min-width:0!important}
  /* v1.45 (RYU 2026-12-04): KAO/Jey labels run across, so the tab keeps the side room as small as it can */
  #app .sec .word.wc>.line.head>.wrep{padding:11px 5px 11px 6px!important}
@@ -1224,7 +1224,7 @@ html.tab body #app#app#app #view .wcard .fr>.k{font-size:35.7px!important}
 @media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view .wcard .fr>.k{font-size:calc(24.75px / var(--tzr))!important}}
 html body #app#app#app #view .wcard .fr>.fp{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important}
 html body #app#app#app #view .wcard .fr>.hn{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.35!important}
-html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:keep-all;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
+html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:normal;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
 /* §61 (RYU 2026-12-04: "수업 조작 줄의 높이와 묶음이 SpeakWorld와 조금 다름"): the lesson controls row = SpeakWorld's metrics, own colours.
    Tabs pill 36 high (buttons 30, 3 padding, 2 gap, unselected 500); repeat + speed are two separate pills (no tinted group) 32 high with
    SpeakWorld's solid ▾; play buttons 32 high with a 1px accent outline; keyboard 32 round; meaning-voice box 32 pill. CSS px (PC zoom 1.3 on top). */
