@@ -194,7 +194,7 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   if (!R || R.hidden) return; const q = x => R.querySelector(x) || L.querySelector(x);
   const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
-  const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); if (tm) tm.textContent = `${Math.floor(ts / 3600)}:${p2(Math.floor(ts / 60) % 60)}:${p2(ts % 60)}`;
+  const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); /* v1.161.0 (RYU 2026-12-13, = SpeakWorld v1.174.0): hours:minutes big, seconds small so the time fits the ring past one hour; 2-digit hours one step smaller */ if (tm){ const hh = Math.floor(ts / 3600), v = `${hh}:${p2(Math.floor(ts / 60) % 60)}<small>:${p2(ts % 60)}</small>`; if (tm.innerHTML !== v){ tm.innerHTML = v; tm.classList.toggle("h2", hh >= 10); } }
   { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / goalOf(ts)); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
     const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((goalOf(ts) - ts) / 60), v = m + "분"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
     const gl = q("[data-sgoal]"); if (gl){ const v = "목표 " + gName(goalOf(ts)); if (gl.textContent !== v) gl.textContent = v; }
