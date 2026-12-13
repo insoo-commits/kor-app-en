@@ -1,0 +1,7 @@
+/* RYU 2026-12-14: iPad Safari in desktop mode (Mac UA + touch) used to boost every letter ~1.2x on its own (text autosizing). text-size-adjust:none turned that off so A-…A++ work, so here every font-size in our sheets is raised 1.2x on those iPads only — letters stay the size RYU set the design with (em/% follow their parent) */
+(function(){if(!/Macintosh/.test(navigator.userAgent)||!(navigator.maxTouchPoints>1))return;var R=document.documentElement;R.classList.add("ipd");var K=1.2,done=new WeakSet();
+function fix(list){for(var i=0;i<list.length;i++){var r=list[i];if(done.has(r))continue;done.add(r);var s=r.style;if(s){var v=s.getPropertyValue("font-size").trim();if(v&&!/^(0|inherit|initial|unset|revert|revert-layer|smaller|larger)$/.test(v)&&!/^-?[\d.]+(em|%)$/.test(v))s.setProperty("font-size","calc("+K+" * ("+v+"))",s.getPropertyPriority("font-size"))}try{if(r.cssRules)fix(r.cssRules)}catch(e){}}}
+function all(){for(var i=0;i<document.styleSheets.length;i++){try{fix(document.styleSheets[i].cssRules)}catch(e){}}}
+all();document.addEventListener("DOMContentLoaded",all);addEventListener("load",all);
+var q=0;try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++){var n=ms[i].addedNodes[j].nodeName;if(n==="STYLE"||n==="LINK"){if(!q)q=setTimeout(function(){q=0;all()},0);return}}}).observe(R,{childList:true,subtree:true})}catch(e){}
+document.addEventListener("load",function(e){if(e.target&&e.target.tagName==="LINK")all()},true)})();
