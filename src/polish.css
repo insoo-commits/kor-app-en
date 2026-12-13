@@ -122,7 +122,7 @@ html.introwait #app{visibility:hidden}
 html.introwait,html.introwait body{background:#0A2D52!important}
 
 /* v1.56.0 (개선안 2-1): the other languages' names in the language lists use the small name-only fonts loaded in the head (any explanation language) */
-#intro .lopt .nm,#intro .lchip,.lsopt .lsn{font-family:"Noto Sans","Noto Sans SC","Noto Sans Myanmar","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Lao","IBM Plex Sans KR",system-ui,sans-serif}
+#intro .lopt .nm,#intro .lchip,.lsopt .lsn{font-family:"Noto Sans","Noto Sans SC","Noto Sans Myanmar","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Lao","Pretendard",system-ui,sans-serif}
 
 /* v1.58.0 (RYU 2026-12-02, 개선안 2-2 A안): the explanation language first, the Korean name small and grey beside it */
 #app .kosm{font-size:.8em;font-weight:500;color:var(--muted)!important;margin-left:.45em;letter-spacing:0;white-space:nowrap}
@@ -134,7 +134,7 @@ html.introwait,html.introwait body{background:#0A2D52!important}
 @media (max-width:600px){#app .mine .mn .ml{display:block}#app .mine .mn .ml .kosm{display:block;margin-left:0;font-size:.9em;line-height:1.25}}
 /* v1.59.0 (RYU 2026-12-02, 개선안 2-4 A안): first-visit tips — the page dims, the real button stays lit, a bubble with Jey under / over it */
 .jctour-hole{position:fixed;z-index:2147483000;border-radius:16px;box-shadow:0 0 0 4px #fff,0 0 0 200vmax rgba(8,20,35,.58);pointer-events:none;transition:left .2s,top .2s,width .2s,height .2s}
-.jctour{position:fixed;z-index:2147483001;background:#fff;color:#14212E;border-radius:18px;padding:16px 16px 12px;box-shadow:0 14px 40px rgba(0,20,45,.35);width:min(340px,calc(100vw - 24px));box-sizing:border-box;font:15px/1.5 "Noto Sans","IBM Plex Sans KR",sans-serif;transition:left .2s,top .2s}
+.jctour{position:fixed;z-index:2147483001;background:#fff;color:#14212E;border-radius:18px;padding:16px 16px 12px;box-shadow:0 14px 40px rgba(0,20,45,.35);width:min(340px,calc(100vw - 24px));box-sizing:border-box;font:15px/1.5 "Noto Sans","Pretendard",sans-serif;transition:left .2s,top .2s}
 .jctour .hd{display:flex;gap:10px;align-items:center;margin-bottom:6px}.jctour .tjey{width:34px;height:46px;object-fit:contain;flex:none}
 .jctour b{font-size:16px;display:block;line-height:1.3}.jctour .hd .ko{display:block;color:#6a7787;font-size:12.5px}
 .jctour p{margin:0 0 10px}.jctour .ft{display:flex;align-items:center;gap:8px}

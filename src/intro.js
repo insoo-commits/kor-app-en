@@ -153,7 +153,7 @@ const ICON = {
  pc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg>',
  globe:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>'
 };
-const FONTS = {en:"", vi:"", ne:'"Noto Sans Devanagari","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', my:'"Noto Sans Myanmar","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', lo:'"Noto Sans Lao","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', zh:'"Noto Sans SC","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif', uz:"", bn:'"Noto Sans Bengali","Noto Sans","IBM Plex Sans KR",system-ui,sans-serif'};
+const FONTS = {en:"", vi:"", ne:'"Noto Sans Devanagari","Noto Sans","Pretendard",system-ui,sans-serif', my:'"Noto Sans Myanmar","Noto Sans","Pretendard",system-ui,sans-serif', lo:'"Noto Sans Lao","Noto Sans","Pretendard",system-ui,sans-serif', zh:'"Noto Sans SC","Noto Sans","Pretendard",system-ui,sans-serif', uz:"", bn:'"Noto Sans Bengali","Noto Sans","Pretendard",system-ui,sans-serif'};
 
 /* v1.74.0 (RYU 2026-12-03, = SpeakWorld v1.43.0): online, the language list goes by learners (most first) from the anonymous stats
    (Code.gs ?stats=1 → langs = [[code, learners]]); offline or before any numbers: the fixed order of meta LANG_LIST. Ties keep that order.

@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-13 v1.157.0";
+const VER = "2026-12-13 v1.158.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -138,19 +138,20 @@ for (const lg in mlessons){ const L = writePacks(path.join(root, "audio"), mless
   fs.writeFileSync(path.join(root, "audio/index-" + lg + ".js"), "window.AUDIO_LANG=" + JSON.stringify({index: L.index, packs: L.packs}) + ";\n");
   console.log("audio packs " + lg, L.packs.length, "clips", Object.keys(L.index).length); }
 /* v1.56.0 (RYU 2026-12-01, 개선안 2-1): fonts by need. Before, one request loaded 8 families, so an English learner's first visit took about 1 MB
-   of fonts (Myanmar, Bengali, Chinese… only to draw the language names). Now: Space Grotesk + IBM Plex Sans KR + Noto Sans always,
+   of fonts (Myanmar, Bengali, Chinese… only to draw the language names). Now: Space Grotesk + IBM Plex Sans KR (Pretendard since v1.158.0) + Noto Sans always,
    the full script font only for the saved explanation language, and for the other languages' names a tiny font made of just those
    letters (Google Fonts text=). Choosing another language restarts the app, so its font comes with the restart. */
 const SCRIPT_FONTS = {zh: "Noto+Sans+SC", my: "Noto+Sans+Myanmar", bn: "Noto+Sans+Bengali", ne: "Noto+Sans+Devanagari", hi: "Noto+Sans+Devanagari", lo: "Noto+Sans+Lao"};
 const LANG_NAMES = {zh: "中文", my: "မြန်မာ", bn: "বাংলা", ne: "नेपाली", hi: "हिन्दी", lo: "ພາສາລາວ"};   // as LANG_LIST in src/app.js
 const GF = "https://fonts.googleapis.com/css2?";
 const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-  + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans:wght@400;600&display=swap">'
+  + '<link rel="stylesheet" href="' + GF + 'family=Space+Grotesk:wght@500;600;700&family=Noto+Sans:wght@400;600&display=swap">'
   + '<script>(function(){var F=' + JSON.stringify(SCRIPT_FONTS) + ',N=' + JSON.stringify(LANG_NAMES) + ',L="en";try{L=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang||"en"}catch(e){}'
   + 'var a=function(h){var k=document.createElement("link");k.rel="stylesheet";k.href=h;document.head.appendChild(k)},o=[],t="";'
   + 'for(var l in F){if(l===L)continue;o.push("family="+F[l]+":wght@400;600");t+=N[l]}'
   + 'if(F[L])a("' + GF + 'family="+F[L]+":wght@400;600&display=swap");'
-  + 'a("' + GF + '"+o.join("&")+"&text="+encodeURIComponent(t)+"&display=swap")})()</script>';
+  + 'a("' + GF + '"+o.join("&")+"&text="+encodeURIComponent(t)+"&display=swap")})()</script>'
+  + '<link rel="stylesheet" href="fonts/pretendard/pretendard.css?v=1.3.9">'  /* v1.158.0 RYU 2026-12-13: Hangul + Latin body font = Pretendard (= SpeakWorld v1.169.0), kept in the app (fonts/pretendard) */;
 
 // standalone site
 fs.writeFileSync(path.join(root, "app.js"), meta + "\nwindow.KO_SW=true;\n" + js);
@@ -176,7 +177,7 @@ ${fonts}
 ${css}</style></head>
 <body>
 ${body}
-<div id="boot" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:#005595;color:#fff;font:600 14px 'Noto Sans','Noto Sans Lao','Noto Sans Myanmar','Noto Sans Bengali','Noto Sans Devanagari','Noto Sans SC','IBM Plex Sans KR',system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap;max-width:calc(100vw - 32px);box-sizing:border-box"><div style="flex:none;width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:bootspin .9s linear infinite"></div><span style="overflow:hidden;text-overflow:ellipsis"><span id="boott">Loading… please wait</span> <span style="font-family:'IBM Plex Sans KR',sans-serif">불러오는 중</span> <span id="bootsec"></span></span><style>@keyframes bootspin{to{transform:rotate(360deg)}}/* v1.61.1 (RYU 2026-12-02, = SpeakWorld v1.27.2): this bottom pill waits 1.2 s, so a normal start no longer blinks it */#boot{animation:bootin .25s ease-out 1.2s both}@keyframes bootin{from{opacity:0;visibility:hidden}}</style></div>
+<div id="boot" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:#005595;color:#fff;font:600 14px 'Noto Sans','Noto Sans Lao','Noto Sans Myanmar','Noto Sans Bengali','Noto Sans Devanagari','Noto Sans SC','Pretendard',system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap;max-width:calc(100vw - 32px);box-sizing:border-box"><div style="flex:none;width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:bootspin .9s linear infinite"></div><span style="overflow:hidden;text-overflow:ellipsis"><span id="boott">Loading… please wait</span> <span style="font-family:'Pretendard',sans-serif">불러오는 중</span> <span id="bootsec"></span></span><style>@keyframes bootspin{to{transform:rotate(360deg)}}/* v1.61.1 (RYU 2026-12-02, = SpeakWorld v1.27.2): this bottom pill waits 1.2 s, so a normal start no longer blinks it */#boot{animation:bootin .25s ease-out 1.2s both}@keyframes bootin{from{opacity:0;visibility:hidden}}</style></div>
 <style>${fs.readFileSync(path.join(src, "wait.css"), "utf8")}</style><script>${fs.readFileSync(path.join(src, "wait.js"), "utf8").replace("PAL=__PAL__", "PAL=" + JSON.stringify({en: "#005595", ...Object.fromEntries(Object.keys(PAL.HUES).map(l => [l, PAL.main(l)]))})).replace("BT=__BT__", "BT=" + JSON.stringify(Object.fromEntries(Object.keys(LANGS).map(lg => [lg, (LANGS[lg].u || {})["Loading… please wait"] || ""]).filter(x => x[1]))))}</script>
 <script>/* v1.33 (RYU 2026-11-28, as PhasaLAO / PhasaKAO v2.99): settings and the last screen at once from this device, before app.js (1 MB) and the lesson data arrive.
    app.js keeps the copy ("jc-snap") and takes it away with the pill at its first full render. The scripts load after this first paint, in order. */
@@ -237,7 +238,7 @@ const swr=(e,cn)=>{const c=caches.open(cn),m=c.then(x=>x.match(e.request)).catch
 self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET")return;
   if(u.hostname==="fonts.googleapis.com"||u.hostname==="fonts.gstatic.com"){swr(e,"koen-font");return}
   if(u.origin!==location.origin)return;
-  if(/\\.(png|jpe?g|webp|svg|gif|ico)$/i.test(u.pathname)&&!u.pathname.includes("/audio/")){swr(e,"koen-img");return}
+  if(/\\.(png|jpe?g|webp|svg|gif|ico|woff2)$/i.test(u.pathname)&&!u.pathname.includes("/audio/")){swr(e,"koen-img");return}
   if(/[?&]v=/.test(u.search)&&!e.request.mode.startsWith("nav")){e.respondWith(caches.match(e.request).then(m=>m||fetch(e.request).then(r=>{if(r.ok){const cl=r.clone();e.waitUntil(caches.open(SHELL).then(c=>c.put(e.request,cl)).catch(()=>{}))}return r}).catch(()=>caches.match(e.request,{ignoreSearch:true}).then(m=>m||Response.error()))));return}
   if(u.pathname.includes("/audio/p/"))return;   /* lesson packs: the app keeps them in IndexedDB itself (v0.5) */
   if(u.pathname.includes("/audio/")&&u.pathname.endsWith(".mp3")){const k=u.pathname.split("/").pop().slice(0,-4);

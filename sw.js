@@ -1,4 +1,4 @@
-const SHELL="koen-shell-2026-12-13-v1.157.0";
+const SHELL="koen-shell-2026-12-13-v1.158.0";
 const FILES=["./","index.html","app.js","audio/index.js","audio/index-en.js","audio/index-bn.js","audio/index-hi.js","audio/index-lo.js","audio/index-mn.js","audio/index-my.js","audio/index-ne.js","audio/index-uz.js","audio/index-vi.js","audio/index-zh.js","manifest.webmanifest","icon.svg","data/K2.json","data/K1.json","data/K6.json","data/K7.json","data/LS.json","data/TP.json","data/K4.json","data/K5.json","data/JB.json","data/KR.json","data/HP.json"];
 /* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones */
 const LG=new URL(location).searchParams.get("lang");if(["bn","hi","lo","mn","my","ne","uz","vi","zh"].includes(LG))FILES.push(["K2","K1","K6","K7","LS","TP","K4","K5","JB","KR","HP"].map(a=>"data/"+LG+"/"+a+".json"));
@@ -26,7 +26,7 @@ const swr=(e,cn)=>{const c=caches.open(cn),m=c.then(x=>x.match(e.request)).catch
 self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET")return;
   if(u.hostname==="fonts.googleapis.com"||u.hostname==="fonts.gstatic.com"){swr(e,"koen-font");return}
   if(u.origin!==location.origin)return;
-  if(/\.(png|jpe?g|webp|svg|gif|ico)$/i.test(u.pathname)&&!u.pathname.includes("/audio/")){swr(e,"koen-img");return}
+  if(/\.(png|jpe?g|webp|svg|gif|ico|woff2)$/i.test(u.pathname)&&!u.pathname.includes("/audio/")){swr(e,"koen-img");return}
   if(/[?&]v=/.test(u.search)&&!e.request.mode.startsWith("nav")){e.respondWith(caches.match(e.request).then(m=>m||fetch(e.request).then(r=>{if(r.ok){const cl=r.clone();e.waitUntil(caches.open(SHELL).then(c=>c.put(e.request,cl)).catch(()=>{}))}return r}).catch(()=>caches.match(e.request,{ignoreSearch:true}).then(m=>m||Response.error()))));return}
   if(u.pathname.includes("/audio/p/"))return;   /* lesson packs: the app keeps them in IndexedDB itself (v0.5) */
   if(u.pathname.includes("/audio/")&&u.pathname.endsWith(".mp3")){const k=u.pathname.split("/").pop().slice(0,-4);

@@ -1042,7 +1042,7 @@ html:root body #dock .dkbar>:is(.dkgo,.dkpa):hover{outline:3px solid color-mix(i
 #app .line.cl>.gl.chips .ni::before{background:var(--line)!important}
 html body #app .word .line.cl:not(.playing):not(.now)::before{border-color:transparent!important;background:transparent!important;box-shadow:none!important}
 html body #app#app#app .word .exs .line.cl~.line.cl{border-top:1px solid var(--line)!important;padding-top:16px!important;margin-top:8px!important}
-#app #stats b,#app .mn b,#app .sub .code{font-family:"IBM Plex Sans KR",system-ui,sans-serif!important;font-variant-numeric:tabular-nums}
+#app #stats b,#app .mn b,#app .sub .code{font-family:"Pretendard",system-ui,sans-serif!important;font-variant-numeric:tabular-nums}
 /* §54 fix (RYU 2026-12-04, = SpeakWorld v1.67.1): the second speaker's name pill keeps an accent outline and accent text (the clear pill + white text hid it); 짝 문장 boxes get a sheet + line */
 html body #app#app .dlg .line.s .role{background:transparent!important;color:var(--accent)!important;border-color:color-mix(in srgb,var(--accent) 50%,transparent)!important}
 html body #app#app .dlg .line.s .role *{color:inherit!important}
@@ -1169,10 +1169,10 @@ html body #dock#dock .dkbar,html body #app#app .hsb,html body .ddl{box-shadow:va
 html body #app#app#app header .eyebrow{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:6px 12px!important;opacity:1!important}
 html body #app#app#app header .eyebrow .hdsub{color:rgba(255,255,255,.85)}
 html body #app#app#app header .eyebrow .logo.lg{background:transparent!important;border:0!important;box-shadow:none!important;padding:0 4px 0 0!important;display:inline-flex!important;align-items:center!important;gap:8px!important;color:#fff!important;height:auto!important;min-height:0!important}
-html body #app#app#app #mine .mn b{font-family:"IBM Plex Sans KR",system-ui,sans-serif!important;font-variant-numeric:tabular-nums!important;letter-spacing:0!important}   /* main-tile numbers in Plex like the header stats (§54 lost to section 1's font shorthand) */
+html body #app#app#app #mine .mn b{font-family:"Pretendard",system-ui,sans-serif!important;font-variant-numeric:tabular-nums!important;letter-spacing:0!important}   /* main-tile numbers in Plex like the header stats (§54 lost to section 1's font shorthand) */
 html body #app#app#app header .eyebrow .logo.lg img{width:30px;height:30px;border-radius:var(--r-s);display:block;flex:none}
 html body #app#app#app header .eyebrow .logo.lg svg{display:none}
-html body #app#app#app header .eyebrow .logo.lg .lt b{font:700 17px "Space Grotesk","IBM Plex Sans KR",sans-serif;color:#fff;letter-spacing:.01em}
+html body #app#app#app header .eyebrow .logo.lg .lt b{font:700 17px "Space Grotesk","Pretendard",sans-serif;color:#fff;letter-spacing:.01em}
 html body #app#app#app header .eyebrow .hdsub{padding-left:12px;border-left:1px solid rgba(255,255,255,.35)}
 /* phones (= SpeakWorld v1.69.3): one line "[icon] AppName | subtitle", room on the right for the flag badge; the subtitle (no comma part to drop here) ends in … if it is too long */
 @media (max-width:599px){html body #app#app#app header .eyebrow{flex-wrap:nowrap!important;padding-right:70px;gap:10px!important;min-width:0;max-width:100%;box-sizing:border-box;margin-bottom:4px!important}

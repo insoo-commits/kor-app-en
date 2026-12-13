@@ -6,9 +6,9 @@
   --k4:#B0531C; --k4-soft:#F9E9DF; --k5:#966511; --k5-soft:#F6EEDC; --k6:#6A4C9C; --k6-soft:#EEE8F6;
   --k7:#1D7377; --k7-soft:#DFF1F1; --k8:#4A5FA8; --k8-soft:#E6EAF7; --k9:#7A5B3A; --k9-soft:#F1E9E0;
   --accent:var(--k1); --accent-soft:var(--k1-soft); --good:#1E7F4F; --good-soft:#E1F3E9; --bad:#B33A3A; --bad-soft:#FBE8E8;
-  --display:"Space Grotesk","IBM Plex Sans KR",system-ui,sans-serif;
-  --ko:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
-  --lao:"Noto Sans","Noto Sans Devanagari","Noto Sans Myanmar","Noto Sans Lao","Noto Sans Bengali","Noto Sans SC","IBM Plex Sans KR",system-ui,sans-serif;   /* English text (variable name kept from the Lao app) */
+  --display:"Space Grotesk","Pretendard",system-ui,sans-serif;
+  --ko:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --lao:"Noto Sans","Noto Sans Devanagari","Noto Sans Myanmar","Noto Sans Lao","Noto Sans Bengali","Noto Sans SC","Pretendard",system-ui,sans-serif;   /* English text (variable name kept from the Lao app) */
 }
 .letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 /* app screenshots in 도움말 (RYU 2026-11-25, v1.2): phone shots at phone size, a thin frame; three in a row when there is room */
