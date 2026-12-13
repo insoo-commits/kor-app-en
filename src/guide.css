@@ -128,7 +128,7 @@ html.gdon.gdnew #mine{display:none!important}
 #guide .gstb .gbr+.gbr::before{left:50px}
 @media (max-width:760px){#guide .gstb .gck{width:62px;padding-left:46px}#guide .gstb .gbr+.gbr::before{left:46px}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #guide :is(.gbr+.gbr,.stl li+li)::before{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 35%,#334),transparent)}}
-#guide .sth b{font-size:16px}#guide .sth small{color:var(--muted);font-size:13.5px;white-space:nowrap}#guide .sth .stt{min-width:0;line-height:1.4;word-break:keep-all}
+#guide .sth b{font-size:16px}#guide .sth small{color:var(--muted);font-size:13.5px;white-space:nowrap}#guide .sth .stt{min-width:0;line-height:1.4;word-break:normal}
 #guide .sth em{font-style:normal;color:var(--muted);transition:transform .2s}
 #guide li.op .sth em{transform:rotate(180deg)}
 #guide .gpb{width:52px;height:6px;border-radius:9px;background:color-mix(in srgb,var(--lc) 14%,transparent);overflow:hidden}
@@ -215,7 +215,7 @@ html[data-theme="dark"] #guide :is(.gbr+.gbr,.stl li+li)::before{background:line
  html[data-theme="dark"] .sidep .gsd :is(.gtop .no,.glink){color:color-mix(in srgb,var(--lc) 50%,#fff)}
 
 /* Jey: a lesson row = Korean title, then its translated title small on the next line (RYU 2026-12-11 "설명 외국어는 더 작은 글씨로, 우측 번호 정도", "줄바꿈되면 가운데 점 필요없이", "왼쪽 정렬", "중간격은 줄임") */
-#guide .gbr .tx{align-items:flex-start;text-align:left}#guide .gbr .tx b{line-height:1.25;word-break:keep-all}
+#guide .gbr .tx{align-items:flex-start;text-align:left}#guide .gbr .tx b{line-height:1.25;word-break:normal}
 #guide .gbr .tx small{font-size:12.5px;line-height:1.25;margin-top:0;text-align:left}
 /* NEXT on the path = two lines: NEXT, then "my path 3/38" small (= SW v1.157.14, RYU "두줄로 내리는 것 검토") */
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx{display:inline-flex!important;flex-direction:column;align-items:center;line-height:1.05!important;border-radius:12px!important;padding:4px 9px 3px!important}

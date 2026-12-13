@@ -169,7 +169,7 @@ const CSS = `html.jcbon #intro{pointer-events:none}#jcboard{position:fixed;inset
 #jcboard .xt-lang{background:#E4F1E8;color:#3B7650}#jcboard .xt-bug{background:#F8E6EB;color:#A23B57}#jcboard .xt-etc{background:#EEE8F6;color:#6A4C9C}
 #jcboard.dk .xt-lang{background:#1C3024;color:#7CC795}#jcboard.dk .xt-bug{background:#3A1E27;color:#EE8AA5}#jcboard.dk .xt-etc{background:#2A2238;color:#B79CEB}
 #jcboard .xdone{color:var(--ansb);font-weight:600}
-#jcboard .xbc h3{margin:8px 0 3px;font-size:1.02em;line-height:1.4;color:var(--tx);word-break:keep-all;overflow-wrap:anywhere}
+#jcboard .xbc h3{margin:8px 0 3px;font-size:1.02em;line-height:1.4;color:var(--tx);word-break:normal;overflow-wrap:anywhere}
 #jcboard .xwho{font-size:.78em;color:var(--mm)}
 #jcboard .xbc .xbd{margin:8px 0 0;font-size:.93em;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--tx)}
 #jcboard .xans{background:var(--ans);border-radius:10px;padding:9px 12px;margin-top:10px;font-size:.88em;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}

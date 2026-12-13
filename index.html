@@ -194,7 +194,7 @@ h1{font-family:var(--display);font-size:clamp(30px,7vw,48px);line-height:1.1;mar
 .letter b{font-size:34px;line-height:1.1;font-weight:600;color:var(--accent)}
 /* big for a single letter or syllable, smaller for a phrase such as "자음 + 모음(오른쪽)" */
 .letter b.mid{font-size:26px}
-.letter b.long{font-size:19px;line-height:1.35;word-break:keep-all}
+.letter b.long{font-size:19px;line-height:1.35;word-break:normal}
 .letter .llo{font-size:17px;color:var(--ink)}
 .letter .lsay{font-size:16px;color:var(--muted)}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
@@ -302,7 +302,7 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
   table{font-size:12.5px}
   th{font-size:12px}
   th,td{padding:7px 5px}
-  .tablewrap td,.tablewrap th{word-break:keep-all;overflow-wrap:break-word}
+  .tablewrap td,.tablewrap th{word-break:normal;overflow-wrap:break-word}
   .tablewrap th{white-space:normal}   /* v1.8: long headers (보통 (친구, 아랫사람에게)) wrap on the phone instead of widening the table */   /* phone tables a step smaller, words not split (RYU 2026-11-18, v1.90) */
   /* v1.8 (RYU 2026-12-07): the first column may wrap at spaces too. It used to stay on one line, so a long first cell
      ("있다 to have · 있다 to be (somewhere)") pushed the last column (예) off the phone screen. keep-all still keeps words whole. */
@@ -411,7 +411,7 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 .sec .word>.line.head>div{grid-column:1;grid-row:1}
 .sec .word>.line.head>.spk{grid-column:2;grid-row:1}
 .sec .word>.line.head>.wrep{grid-column:3;grid-row:1}
-.sec .word>.line.head .k{font-size:24px;word-break:keep-all}
+.sec .word>.line.head .k{font-size:24px;word-break:normal}
 .sec .word .exs .line.ex{grid-template-columns:60px minmax(0,1fr) 38px}
 .sec .word .exs .line.ex>.exn{grid-column:1;grid-row:1}
 .sec .word .exs .line.ex>div:not(.exn){grid-column:2;grid-row:1}
@@ -496,7 +496,7 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 .band .ttl .tlo{margin-top:0}
 /* lesson intro: Lao sentence and Korean sentence run on in one paragraph; the band is one full-width column now that the tags are gone (RYU 2026-11-14) */
 .band>div{flex:1 1 100%}
-.band p.intro .sub-ko{font-size:15px;color:var(--muted);word-break:keep-all}
+.band p.intro .sub-ko{font-size:15px;color:var(--muted);word-break:normal}
 /* lower control row (문장/단어/퀴즈, lesson picker, count, speed): about the height of the repeat buttons below,
    and tighter lines in the lesson list (RYU 2026-11-14) */
 .controls .seg button{height:30px;padding-top:0;padding-bottom:0;line-height:1}
@@ -508,7 +508,7 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
   .controls .bsel{height:32px}
 }
 /* Korean explanation under each tip: marked with ※ and right-aligned, like the ※ word notes (RYU 2026-11-14) */
-.note-ko{text-align:right;word-break:keep-all}
+.note-ko{text-align:right;word-break:normal}
 .note-ko::before{content:"※ "}
 /* ※ note line runs to the right edge of the card, under the speaker column (speaker 38px + 12px gap; phone 34 + 10) (RYU 2026-11-14) */
 .line .gl{margin-right:-50px}
@@ -694,18 +694,18 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 .wcard.now,.wcard.now.back{background:var(--now);border-color:var(--now-bar)}
 .wcard.now>.spk{border-color:var(--now-bar);background:var(--now)}
 @media (max-width:560px){ .wcards{grid-template-columns:1fr 1fr;gap:8px} .wcard{min-height:112px;padding:12px 40px 12px 12px} .wcard .k{font-size:22px} .wcard .m{font-size:16px} .wcard .ex{font-size:13px} .wcard .spk{top:6px;right:6px} }
-.wcard .k,.wcard .ex .ko{word-break:keep-all}
+.wcard .k,.wcard .ex .ko{word-break:normal}
 .wcard .k.long{font-size:21px}
 @media (max-width:560px){ .wcard .k.long{font-size:18px} .wcard{padding-right:34px} .wcard .spk{transform:scale(.85);transform-origin:top right} }
 /* word cards v1.70: same size and same height for every word, very long words smaller; four lines on the back */
 .wcard{align-content:start;min-height:150px;padding-top:16px}
-.wcard .k{font-size:24px;line-height:32px;height:32px;white-space:nowrap;overflow:hidden;word-break:keep-all}
+.wcard .k{font-size:24px;line-height:32px;height:32px;white-space:nowrap;overflow:hidden;word-break:normal}
 .wcard .k.long{font-size:20px}
 .wcard .k.xl{font-size:16px}
 .wcard .hn{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.45}
 .wcard .bk .p{color:var(--accent);font-size:15px;line-height:32px;height:32px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wcard .bk .m{font-size:17px;font-weight:600;margin-top:2px;line-height:1.4}
-.wcard .exk{margin-top:8px;font-size:14px;line-height:1.45;word-break:keep-all}
+.wcard .exk{margin-top:8px;font-size:14px;line-height:1.45;word-break:normal}
 .wcard .exm{font-size:14px;line-height:1.45;color:var(--muted)}
 @media (max-width:560px){ .wcard{min-height:150px;padding:12px 34px 12px 12px} .wcard .k{font-size:20px;line-height:28px;height:28px} .wcard .k.long{font-size:17px} .wcard .k.xl{font-size:14px} .wcard .bk .p{line-height:28px;height:28px;font-size:14px} .wcard .bk .m{font-size:15px} .wcard .exk,.wcard .exm,.wcard .hn{font-size:13px} }
 /* lesson picker: order number in front, smaller list with tighter rows (v1.70) */
@@ -716,13 +716,13 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 /* v1.72: list text a little bigger again; phone shows only the last part of the order number */
 .ddi{font-size:15px;padding:4px 10px;line-height:1.35}
 @media (max-width:560px){ .ddn .ddn-ab{display:none} .ddi{font-size:14.5px} }
-.wcard .hn{word-break:keep-all}
+.wcard .hn{word-break:normal}
 /* phones: picker text starts at the left edge so long names are cut less (RYU 2026-11-16, v1.73) */
 @media (max-width:560px){ .ddb{justify-content:flex-start;padding-left:10px;padding-right:26px;gap:5px} .ddi{justify-content:flex-start;padding-left:8px;padding-right:6px} }
 /* note after the mp3 zip download (v1.76) */
 .dlnote{max-width:560px;margin:4px auto 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--sheet);font-size:13px;line-height:1.55;color:var(--muted);text-align:left}
 .dlnote .ko{font-size:12.5px}
-.dlnote{word-break:keep-all}
+.dlnote{word-break:normal}
 /* phones only: progress / done mark on its own line under the save link (RYU 2026-11-16, v1.78) */
 @media (max-width:560px){ #dlbox #dlMsg{display:block;margin-top:2px} #dlbox #dlMsg:empty{display:none} }
 /* v1.80: review answer can be hidden again */
@@ -733,7 +733,7 @@ th{border-top:0;background:var(--accent-soft);font-size:16px;color:var(--ink);fo
 /* v1.80 quiz kinds: listen and pick, fill the blank */
 .quizq.listen{display:flex;justify-content:center}
 .quizq.listen .btn{font-size:18px;padding:10px 22px;display:inline-flex;align-items:center;gap:6px}
-.quizq.qblank .ko{font-size:clamp(20px,4.5vw,26px);line-height:1.5;word-break:keep-all}
+.quizq.qblank .ko{font-size:clamp(20px,4.5vw,26px);line-height:1.5;word-break:normal}
 .quizq.qblank .qlo{font-size:16px;color:var(--muted);margin-top:4px}
 .quizq .blank{display:inline-block;min-width:2.6em;margin:0 3px;border-bottom:2px solid var(--accent);color:var(--accent);text-align:center;font-weight:700}
 
@@ -889,7 +889,7 @@ html{overflow-y:scroll}   /* PC: scrollbar always shown so the page does not jum
 .info .ibs{display:grid;grid-template-columns:1fr;gap:0 14px}
 .info .says{display:grid;grid-template-columns:1fr;gap:10px;padding-bottom:8px}
 .info .says>div{border-left:4px solid var(--good);border-radius:0 10px 10px 0;background:var(--raise);padding:7px 12px}
-.info .says .ko{font-size:17px;font-weight:600;line-height:1.5;word-break:keep-all}
+.info .says .ko{font-size:17px;font-weight:600;line-height:1.5;word-break:normal}
 .info .says .m{font-size:15px;color:var(--muted);line-height:1.5}
 .info .ib-t .terms{background:none;border-radius:0;padding:0 0 6px;margin:0;display:grid;grid-template-columns:1fr;column-gap:24px}
 .info .ib-t .terms div{border-bottom:1px dashed var(--line)!important;padding:6px 0}
@@ -915,15 +915,15 @@ html{overflow-y:scroll}   /* PC: scrollbar always shown so the page does not jum
 .tq{margin:8px 4px 18px}
 .tq>h3{font-size:16.5px;margin:18px 0 10px;padding-left:9px;border-left:4px solid var(--accent);line-height:1.35}
 .tqi{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px}
-.tqd{font-size:17px;font-weight:600;line-height:1.5;word-break:keep-all}
+.tqd{font-size:17px;font-weight:600;line-height:1.5;word-break:normal}
 .tqdl{font-size:14.5px;color:var(--muted);margin:2px 0 10px;line-height:1.5}
 .tqa{margin:4px 0 12px}
 .tqa .tqplay{min-width:7.7em;justify-content:center}
-.tqp{font-size:17px;line-height:1.8;margin:4px 0 12px;word-break:keep-all}
+.tqp{font-size:17px;line-height:1.8;margin:4px 0 12px;word-break:normal}
 .tqp .notice,.info .notice{border:1.5px solid var(--accent);border-radius:10px;padding:10px 14px;background:var(--accent-soft);line-height:1.75}
 .info .notice{font-size:16px;margin:6px 0 14px}
 .tqo{grid-template-columns:1fr 1fr;gap:8px}
-.tqo .choice{font-size:16.5px;padding:10px 14px;line-height:1.45;word-break:keep-all}
+.tqo .choice{font-size:16.5px;padding:10px 14px;line-height:1.45;word-break:normal}
 .tqo .choice .n{color:var(--accent);font-weight:700}
 .tqo .choice:disabled{color:var(--ink);opacity:1;cursor:default}
 .tqx{margin-top:12px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;padding:10px 14px}
@@ -933,7 +933,7 @@ html{overflow-y:scroll}   /* PC: scrollbar always shown so the page does not jum
 .tqsd{margin:0 0 10px;border:1px dashed var(--line);border-radius:10px;padding:4px 12px}
 .tqsd summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14.5px}
 .tqsub{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
-.tqq{font-size:16px;font-weight:600;margin-bottom:8px;line-height:1.5;word-break:keep-all}
+.tqq{font-size:16px;font-weight:600;margin-bottom:8px;line-height:1.5;word-break:normal}
 .tqo.two{grid-template-columns:1fr 1fr}
 .tqsc{text-align:center;font-weight:700;color:var(--accent);margin:6px 0 10px;font-size:16px}
 .pics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0}
@@ -1141,7 +1141,7 @@ html.tab .kbinfo>span{display:inline-flex}
 .tqo.picgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .tqo .choice.picch{text-align:center;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0}
 .picch .pic span{display:block;font-size:30px;line-height:1.25;letter-spacing:1px;overflow-wrap:anywhere;word-break:break-all}
-.picch .pic span.tx{font-size:15px;letter-spacing:0;word-break:keep-all}
+.picch .pic span.tx{font-size:15px;letter-spacing:0;word-break:normal}
 .picch .pic small{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:2px}
 .pics>div{min-width:0}.pics span{overflow-wrap:anywhere;word-break:break-all}
 @media (max-width:600px){.tqo.picgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.picch .pic span{font-size:26px}.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -2185,7 +2185,7 @@ html.tab #app .search input{font-size:17px}
   #app .mine{grid-template-columns:auto auto auto minmax(0,1fr);gap:6px;margin-top:6px}
   #app .mine .mn-nx{grid-column:auto;padding:6px 10px;flex-direction:row;align-items:center;gap:4px;min-width:0}
   #app .mine .mn-nx small,#app .mine .mn-nx .nxjey{display:none}
-  #app .mine .mn-nx>span{font-size:13px;line-height:1.25;white-space:normal;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  #app .mine .mn-nx>span{font-size:13px;line-height:1.25;white-space:normal;word-break:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
   #app .mine .mn-st,#app .mine .mn-pr,#app .mine .mn-td{padding:6px 8px;column-gap:4px}
   #app .mine .mn-st small,#app .mine .mn-pr small,#app .mine .mn-td small{font-size:11px}
 }
@@ -2798,7 +2798,7 @@ html.introon{overflow:hidden}
 #intro .steps li,#intro .dl .tx b,#intro .addr,#intro .dl .go,#intro .addr button{font-size:var(--s-ui)}
 #intro .steps li::before{font-size:var(--s-cap)}
 #intro .dl .tx small{line-height:1.45}
-#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:keep-all;overflow-wrap:anywhere}
+#intro .mt .t small,#intro .dl .tx small,#intro .steps li>span{word-break:normal;overflow-wrap:anywhere}
 /* footer, toast */
 #intro .foot{font-size:var(--s-sm)}
 #intro .foot b{font-size:var(--s-body)}
@@ -3067,7 +3067,7 @@ html body #intro.P#intro.P .menus .mt{padding:9px 12px}
 #intro .iptip{display:flex;gap:6px;align-items:flex-start}
 #intro .iptip>i{flex:none;display:grid;width:1.15em;height:1.5em;place-items:center}
 #intro .iptip>i svg{width:1.15em;height:1.15em}
-#intro .iptip>span{word-break:keep-all;overflow-wrap:anywhere}
+#intro .iptip>span{word-break:normal;overflow-wrap:anywhere}
 
 /* v1.123.0 (RYU 2026-12-07, = SpeakWorld v1.105.0/1): country photo icon + round flag beside the title (intro.js hIcon).
    Phone: at the right end (G3); iPad (portrait + landscape) and PC: at the left of the title and the yellow line (G1). */
@@ -3466,7 +3466,7 @@ html.tab #app .sinfo .si-c,html.tab #app .sinfo .si-t{font-size:15px}html.tab #a
 #app .band #bsel .bsel.ddb,#app .band #bsel .bsel.ddb:hover{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;background:var(--dz-t)!important;color:var(--ink)!important;border:0!important;border-radius:12px!important;box-shadow:inset 4px 0 0 var(--accent)!important;padding:9px 12px 9px 14px!important;text-align:left!important;justify-content:flex-start!important;min-height:0!important;background-image:none!important}
 #app .band #bsel .bsel.ddb::after,#app .band #bsel .bsel.ddb::before{display:none!important}
 #app .band #bsel .bsel .ddn{flex:none;margin:0!important;font:600 12px/1 var(--display)!important;color:var(--accent)!important;opacity:1!important;background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:4px 9px;letter-spacing:.02em;align-self:center}
-#app .band #bsel .bsel .bh-tt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:keep-all}
+#app .band #bsel .bsel .bh-tt{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;word-break:normal}
 #app .band #bsel .bsel .bh-tt .ddk{font-size:17px;font-weight:700;color:var(--ink)!important;white-space:normal;overflow:visible}
 #app .band #bsel .bsel .bh-tt .ddo{font-size:15px;font-weight:600;color:var(--accent)!important;opacity:1!important;white-space:normal;margin:0!important}
 #app .band #bsel .bsel .bh-pick{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:5px 10px 5px 12px;white-space:nowrap}
@@ -3479,7 +3479,7 @@ html.tab #app .sinfo .si-c,html.tab #app .sinfo .si-t{font-size:15px}html.tab #a
 #app .band .tipbox p.bl.ex .bk{display:block;color:var(--muted);margin-bottom:5px}
 #app .band .tipbox p.bl.ex .bk .ko{color:var(--ink);font-weight:600}
 #app .band .bch{display:flex;flex-wrap:wrap;gap:5px}
-#app .band .bch .ni{display:inline-flex;align-items:baseline;flex-wrap:wrap;column-gap:5px;max-width:100%;padding:2px 9px;border-radius:9px;background:var(--sheet);border:1px solid var(--line);font-size:12.5px;color:var(--muted);word-break:keep-all}
+#app .band .bch .ni{display:inline-flex;align-items:baseline;flex-wrap:wrap;column-gap:5px;max-width:100%;padding:2px 9px;border-radius:9px;background:var(--sheet);border:1px solid var(--line);font-size:12.5px;color:var(--muted);word-break:normal}
 #app .band .bch .ni .ko{font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}
 #app .band .bandpic,#app .band .bandpic svg,#app .band .bandpic img{box-shadow:none!important}
 #app .band .bandpic{border:0!important}
@@ -3590,11 +3590,11 @@ html.tab #app .wcard .fr .hn{font-size:18px}
 #app .qz-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;background:var(--dz-t);border:1px solid var(--dz-al);border-radius:18px;box-shadow:inset 5px 0 0 var(--accent);padding:16px 18px 18px 22px;min-height:150px}
 #app .qz-ask{font:600 12.5px/1.2 system-ui,sans-serif;color:var(--accent);background:var(--sheet);border:1px solid var(--dz-al);border-radius:999px;padding:5px 11px}
 #app .qz-main{margin-top:6px;display:flex;flex-direction:column;align-items:center;gap:2px}
-#app .qz-w{font:700 40px/1.25 var(--display);color:var(--ink);word-break:keep-all}
+#app .qz-w{font:700 40px/1.25 var(--display);color:var(--ink);word-break:normal}
 #app .qz-w.ko{font-family:var(--ko)}
 #app .qz-w.qz-m{font-size:26px;line-height:1.35;font-weight:700}
 #app .qz-r{font-size:15px;color:var(--muted)}
-#app .qz-s{font-size:23px;line-height:1.6;color:var(--ink);word-break:keep-all}
+#app .qz-s{font-size:23px;line-height:1.6;color:var(--ink);word-break:normal}
 #app .qz-s .blank{display:inline-block;min-width:64px;margin:0 4px;padding:0 10px;border-radius:9px;border:2px dashed var(--accent);color:var(--accent);font-weight:700;line-height:1.35}
 #app .qz-s .blank.fill{border-style:solid;border-color:var(--good);background:color-mix(in srgb,var(--good) 13%,var(--sheet));color:var(--good)}
 #app .qz-spk .spk{width:46px;height:46px;border-radius:50%}
@@ -3680,7 +3680,7 @@ html.tab #app #bsel #bselList .ddi{font-size:18px!important}html.tab #app #bsel 
 #app .pairs.pc .pv.now{background:color-mix(in srgb,var(--accent) 12%,var(--sheet))}
 #app .pairs.pc .pv .spk{flex:none;position:static!important;margin:0!important}
 #app .pairs.pc .pt{min-width:0}
-#app .pairs.pc .pv .k{font-size:21px;font-weight:700;color:var(--ink);line-height:1.3;word-break:keep-all}
+#app .pairs.pc .pv .k{font-size:21px;font-weight:700;color:var(--ink);line-height:1.3;word-break:normal}
 #app .pairs.pc .pv .m{font-size:14.5px;color:var(--muted);margin-top:3px;line-height:1.35}
 #app .pairs.pc .vs{align-self:center;font-style:normal;color:var(--accent);opacity:.75;margin:0!important;font-size:15px}
 @media (max-width:600px){#app .pairs.pc .pair{gap:6px}#app .pairs.pc .pv{gap:10px;padding:10px 12px}#app .pairs.pc .pv .k{font-size:18px}#app .pairs.pc .pv .m{font-size:13px}}
@@ -3865,7 +3865,7 @@ html.tab #app .band .bch .ni{font-size:14.5px}html.tab #app .band .bch .ni .ko{f
 #app .fbox>*{margin:0!important}
 #app .fbox>.dlline,#app .fbox>.dlnote,#app .fbox>.ver{display:none!important}
 #app .fbox>.prefs,#app .fbox>.introline{order:1}
-#app .fbox>.foot{order:2;flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.55;word-break:keep-all;text-align:center}
+#app .fbox>.foot{order:2;flex-basis:100%;font-size:12.5px;color:var(--muted);line-height:1.55;word-break:normal;text-align:center}
 #app .fbox>.foot .ko{font-size:inherit;display:block}
 #app .fbox .fi{width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:5px}
 #app .fbox .introline .pb{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink);padding:6px 15px;font-size:13px;line-height:1.4;cursor:pointer}
@@ -4261,7 +4261,7 @@ html[data-fz="3"] #view .word.wc>.line.head{padding-top:6px!important;padding-bo
 html[data-fz="3"] #view .line.cl>.gl.chips{row-gap:2px!important}
 html[data-fz="3"] #view .line.cl>.gl.chips .ni{line-height:1.3!important}
 @media (max-width:599px){#app .sec .word.wc>.line.head{padding-right:0!important}
- #app .sec .word.wc>.line.head>.wrep{position:static!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center;gap:3px!important;height:auto!important;width:auto!important;max-width:64px;white-space:normal!important;text-align:center;line-height:1.2!important;font-size:12.5px!important;word-break:keep-all;
+ #app .sec .word.wc>.line.head>.wrep{position:static!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center;gap:3px!important;height:auto!important;width:auto!important;max-width:64px;white-space:normal!important;text-align:center;line-height:1.2!important;font-size:12.5px!important;word-break:normal;
   border-radius:14px 0 0 14px!important;border-right:0!important;padding:12px 9px 12px 10px!important;margin:0!important;align-self:center!important;min-width:0!important}
  /* v1.45 (RYU 2026-12-04): KAO/Jey labels run across, so the tab keeps the side room as small as it can */
  #app .sec .word.wc>.line.head>.wrep{padding:11px 5px 11px 6px!important}
@@ -4624,7 +4624,7 @@ html.tab body #app#app#app #view .wcard .fr>.k{font-size:35.7px!important}
 @media (hover:hover) and (pointer:fine) and (min-width:900px){html body #app#app#app #view .wcard .fr>.k{font-size:calc(24.75px / var(--tzr))!important}}
 html body #app#app#app #view .wcard .fr>.fp{font-size:calc(var(--ts-ui) / var(--tzr))!important;line-height:1.35!important}
 html body #app#app#app #view .wcard .fr>.hn{font-size:calc(var(--ts-body) / var(--tzn))!important;line-height:1.35!important}
-html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:keep-all;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
+html body #app#app#app #view :is(.line .lm,.pv .pt,.whb)>.k{word-break:normal;overflow-wrap:anywhere}   /* larger Korean lines wrap between words (반갑습니|다 → whole word); a word longer than the line still breaks */
 /* §61 (RYU 2026-12-04: "수업 조작 줄의 높이와 묶음이 SpeakWorld와 조금 다름"): the lesson controls row = SpeakWorld's metrics, own colours.
    Tabs pill 36 high (buttons 30, 3 padding, 2 gap, unselected 500); repeat + speed are two separate pills (no tinted group) 32 high with
    SpeakWorld's solid ▾; play buttons 32 high with a 1px accent outline; keyboard 32 round; meaning-voice box 32 pill. CSS px (PC zoom 1.3 on top). */
@@ -5719,6 +5719,14 @@ html body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8
 @media (prefers-color-scheme:dark){html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stg .strkseg button.on,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stg .strkseg button.on *,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stsw>.stb.on,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stsw>.stb.on *,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) .sidep .rkseg button.on,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) .sidep .rkseg button.on *,html:not([data-theme="light"]) body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #app .bsel>.ddn{color:color-mix(in srgb,var(--lc,var(--accent)) 8%,#E8EBF2)!important}}
 html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stg .strkseg button.on,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stg .strkseg button.on *,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stsw>.stb.on,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #view .stsw>.stb.on *,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) .sidep .rkseg button.on,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) .sidep .rkseg button.on *,html[data-theme="dark"] body:not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17) #app .bsel>.ddn{color:color-mix(in srgb,var(--lc,var(--accent)) 8%,#E8EBF2)!important}
 
+/* RYU 2026-12-13 "한글은 글자 단위로 줄바꿈, 영어는 필요시 - 넣어 줄바꿈" (앱 전체, = SpeakWorld v1.168.0): every word-break:keep-all became normal (Hangul breaks between any two syllables); Latin words hyphenate where the text's lang has a dictionary (Hangul is never hyphenated). Tablet only: lesson intro + tip boxes ×0.92 (final zoom = old own zoom × .92: sideways intro .971, upright 1, tips 1). */
+html{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:2}
+input,textarea,select,code,pre,a[href^="http"]{-webkit-hyphens:manual;hyphens:manual}
+html.tab:not(.hasside) body #app#app#app#app#app#app#app#app#app#app#app#app p.intro{zoom:.92!important}
+html.tab:not(.hasside) body #app#app#app#app#app#app#app#app#app#app#app#app .tipbox p.bl{zoom:.92!important}
+html.tab.hasside body #app#app#app#app#app#app#app#app#app#app#app#app p.intro{zoom:.893!important}
+html.tab.hasside body #app#app#app#app#app#app#app#app#app#app#app#app .tipbox p.bl{zoom:.92!important}
+
 /* v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.120–v1.139): PC side panels (src/side.js "sidep"), family look (SW v1.135.0), 기기 연결 sheet (#sysh). Jey only. */
 html.hasside body #app#app#app#app#app#app{max-width:var(--sidepw)!important}
 html.tabz{zoom:.85}   /* v1.137.2 RYU 2026-12-10 ("태블릿 가로화면도 SW처럼 글자 크기 한단계 줄여줘"): .92 → .85 */
@@ -6349,7 +6357,7 @@ html.gdon.gdnew #mine{display:none!important}
 #guide .gstb .gbr+.gbr::before{left:50px}
 @media (max-width:760px){#guide .gstb .gck{width:62px;padding-left:46px}#guide .gstb .gbr+.gbr::before{left:46px}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #guide :is(.gbr+.gbr,.stl li+li)::before{background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 35%,var(--jc79)),transparent)}}
-#guide .sth b{font-size:16px}#guide .sth small{color:var(--muted);font-size:13.5px;white-space:nowrap}#guide .sth .stt{min-width:0;line-height:1.4;word-break:keep-all}
+#guide .sth b{font-size:16px}#guide .sth small{color:var(--muted);font-size:13.5px;white-space:nowrap}#guide .sth .stt{min-width:0;line-height:1.4;word-break:normal}
 #guide .sth em{font-style:normal;color:var(--muted);transition:transform .2s}
 #guide li.op .sth em{transform:rotate(180deg)}
 #guide .gpb{width:52px;height:6px;border-radius:9px;background:color-mix(in srgb,var(--lc) 14%,transparent);overflow:hidden}
@@ -6436,7 +6444,7 @@ html[data-theme="dark"] #guide :is(.gbr+.gbr,.stl li+li)::before{background:line
  html[data-theme="dark"] .sidep .gsd :is(.gtop .no,.glink){color:color-mix(in srgb,var(--lc) 50%,#fff)}
 
 /* Jey: a lesson row = Korean title, then its translated title small on the next line (RYU 2026-12-11 "설명 외국어는 더 작은 글씨로, 우측 번호 정도", "줄바꿈되면 가운데 점 필요없이", "왼쪽 정렬", "중간격은 줄임") */
-#guide .gbr .tx{align-items:flex-start;text-align:left}#guide .gbr .tx b{line-height:1.25;word-break:keep-all}
+#guide .gbr .tx{align-items:flex-start;text-align:left}#guide .gbr .tx b{line-height:1.25;word-break:normal}
 #guide .gbr .tx small{font-size:12.5px;line-height:1.25;margin-top:0;text-align:left}
 /* NEXT on the path = two lines: NEXT, then "my path 3/38" small (= SW v1.157.14, RYU "두줄로 내리는 것 검토") */
 html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx{display:inline-flex!important;flex-direction:column;align-items:center;line-height:1.05!important;border-radius:12px!important;padding:4px 9px 3px!important}
@@ -6694,8 +6702,8 @@ var S={},L="en",r=document.documentElement;try{S=JSON.parse(localStorage.getItem
 try{var BT={"bn":"লোড হচ্ছে… একটু অপেক্ষা করুন","hi":"लोड हो रहा है… कृपया रुकें","lo":"ກຳລັງໂຫຼດ… ກະລຸນາລໍຖ້າ","mn":"Ачаалж байна… түр хүлээнэ үү","my":"ဖွင့်နေသည်… ခဏစောင့်ပါ","ne":"लोड हुँदैछ… कृपया पर्खनुहोस्","uz":"Yuklanmoqda… iltimos, kuting","vi":"Đang tải… vui lòng chờ","zh":"正在加载…请稍候"};if(BT[L])document.getElementById("boott").textContent=BT[L];
 if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S.fz)r.style.setProperty("--fz",String(S.fz));
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-13 v1.156.2",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-13%20v1.156.2","audio/index-"+L+".js?v=2026-12-13%20v1.156.2","app.js?v=2026-12-13%20v1.156.2"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-13 v1.157.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-13%20v1.157.0","audio/index-"+L+".js?v=2026-12-13%20v1.157.0","app.js?v=2026-12-13%20v1.157.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
