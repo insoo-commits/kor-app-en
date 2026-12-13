@@ -642,3 +642,7 @@ html body #intro#intro#intro#intro.dk .lopt.on{background:var(--accent)!importan
 html body #intro#intro#intro#intro.dk .lopt.on,html body #intro#intro#intro#intro.dk .lopt.on :is(.nm,small){color:var(--sheet)!important}
 html body #intro#intro#intro#intro.dk .lopt.on :is(.code,.ck){background:var(--sheet)!important;border-color:var(--sheet)!important;color:var(--accent)!important}
 html body #intro#intro#intro#intro.dk .lopt.on .ck::after{border-color:var(--accent)!important}
+/* RYU 2026-12-13 (= SpeakWorld v1.173.2): dark screen intro top band and hero photo veil one step deeper than the light screen (light = brighter, dark = darker, as the title band rule) */
+html body #intro#intro#intro#intro.dk .hero::after{box-shadow:inset 0 0 0 100vmax rgba(0,0,0,.2)}
+html body #intro#intro#intro#intro.dk .tband{background:color-mix(in srgb,var(--deep) 72%,transparent)!important}
+html body #intro#intro#intro#intro.dk .hero.tbhost>.tband.pin.sc{background:color-mix(in srgb,var(--deep) 94%,transparent)!important}
