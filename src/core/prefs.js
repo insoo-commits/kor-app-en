@@ -1,4 +1,4 @@
-/* core prefs v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core prefs v1.2 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Screen theme (auto / light / dark) and text size (A− A A+ A++), kept on this device (KoJey v1.4, RYU).
    "auto" follows the phone's setting: no data-theme on <html>. Text size = the CSS variable --fz on <html>.
@@ -22,6 +22,8 @@
     var p = O.get() || {}, th = p.theme || "auto", fz = p.fz || 1, r = document.documentElement;
     if (th === "light" || th === "dark") r.setAttribute("data-theme", th); else r.removeAttribute("data-theme");
     r.style.setProperty("--fz", String(fz));
+    /* v1.2 (RYU 2026-12-14, iPad Safari): Safari did not re-apply #view/#band{zoom:var(--fz)} when --fz changed (settings text grew, lesson text did not), so the zoom is also set on them directly */
+    ["view", "band"].forEach(function(id){ var e = document.getElementById(id); if (e) e.style.zoom = String(fz); });
     /* v1.1 RYU 2026-12-04 (= SpeakWorld v1.52.0): bigger text = a little less line spacing; data-fz 2 = A+, 3 = A++ (core design §line spacing) */
     r.setAttribute("data-fz", fz > 1.2 ? "3" : fz > 1.05 ? "2" : "1");
     var box = O.box && O.box(); if (!box) return;
