@@ -57,6 +57,8 @@
 .eyebrow .logo{display:inline-block;font:700 12px/1 var(--display);letter-spacing:.8px;padding:3px 7px 2px;border-radius:6px;background:#fff;color:#0E5A4F;margin-right:6px;vertical-align:1px}
 /* theme and text size (v1.4) */
 #view,#band{zoom:var(--fz,1)}
+/* (RYU 2026-12-14 "패드 사파리에서 A-~A++ 글씨는 그대로, 빈칸만 증감 / 크롬은 됨"): iPad Safari text autosizing kept font sizes from following this zoom; fixed at 100% so text follows A-…A++ (same as SpeakWorld v1.174.1) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .prefs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:14px 8px 6px;font-size:12px;color:var(--muted)}
 .pseg{display:flex;align-items:center;gap:8px}
 .pbtns{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--sheet)}
