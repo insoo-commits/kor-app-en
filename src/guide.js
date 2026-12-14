@@ -275,6 +275,8 @@ window.JC_GUIDE = {open: () => open(0), plan: o => GE.plan(Object.assign({}, DEF
 
 /* first time: open here (not when the address names a lesson) */
 const fromLink = byCode.has(decodeURIComponent(location.hash.replace(/^#/, "")));
+/* v1.163.0 (2026-12-14): the address had no hash before this line → the intro (src/intro.js, runs after this file) still opens for a first visit */
+window.JC_GDAUTO = location.hash.length <= 1;
 if (GOq() || (isNew() && !fromLink)){ try { history.replaceState(null, "", "#guide"); } catch (e) {} drawAll(); drawMine(); }
 else { drawGroups(); }
 /* everyone's numbers for the side panels of a new learner, once a day */

@@ -280,7 +280,7 @@ function downloads(dev){ const x = t(), ios = (dev === "phone" && os.phone === "
   return `<div class="dls">
    <div class="dl"><span class="ic"><img src="icon-192.png" alt=""></span><span class="tx"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span>${standalone ? `<span class="go ok" aria-label="Installed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>${esc(x.insd || "Installed")}</span>` : `<button type="button" class="go y" data-act="${ios ? "how" : "install"}">${esc(x.inst)}</button>`}</div>
    ${hasAudio ? `<div class="dl"><span class="ic">${ICON.audio}</span><span class="tx"><b>${esc(x.dlv)}</b><small>${esc(x.dlvd.replace("{L}", x.vname))}</small><small class="dlmsg" data-dlmsg></small></span><button type="button" class="go" data-act="audio">${esc(x.save)}</button></div>` : ""}
-   <div class="dl"><span class="ic">${ICON.img}</span><span class="tx"><b>${esc(x.dlp)}</b><small>${esc(x.dlpd)}</small></span><a class="go" href="img/help/poster-${poster}.webp?v=150" download="JeyCampus-poster-${poster}.webp">${esc(x.dl)}</a></div>
+   <div class="dl"><span class="ic">${ICON.img}</span><span class="tx"><b>${esc(x.dlp)}</b><small>${esc(x.dlpd)}</small></span><a class="go" href="img/help/poster-${poster}.webp?v=163" download="JeyCampus-poster-${poster}.webp">${esc(x.dl)}</a></div>
   </div>`; }
 function addr(){ return `<div class="addr"><span class="au">${URL_APP}</span><button type="button" data-act="copy">${esc(t().copy)}</button></div>`; }
 function foot(){ return `<div class="foot"><img src="img/jju/${isDark() ? "logo_ko_d" : "logo_ko_t"}.png" alt="전주대학교 Jeonju University"><div>${esc(t().foot)}</div><div>${URL_APP} · ${esc(JC.ver)}</div></div>`; }
@@ -558,7 +558,8 @@ document.addEventListener("click", ev => {
 /* open: no lesson link in the address, and not yet shown in this visit */
 /* refresh keeps whichever screen was showing: the intro stays open until Start is pressed */
 let st = null; try { st = sessionStorage.getItem("jc-intro"); } catch (e) {}
-if (st === "open" || (location.hash.length <= 1 && st !== "closed")) open();
+/* v1.163.0: #guide put in by guide.js for a new learner counts as "no address" (since v1.149.0 a first visit skipped the intro) */
+if (st === "open" || ((location.hash.length <= 1 || window.JC_GDAUTO) && st !== "closed")) open();
 /* v1.124.0 (RYU 2026-12-07): the phone main top band's language pill (core pband) opens the intro at the language list */
 try { if (sessionStorage.getItem("jc-tolangs")){ sessionStorage.removeItem("jc-tolangs"); if (box) setTimeout(toLangs, 450); } } catch (e) {}
 /* v1.57.0 (RYU 2026-12-02): from the lessons back to the intro = a fresh page load (as the first visit), so nothing of the lesson screen
