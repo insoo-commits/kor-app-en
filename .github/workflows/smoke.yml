@@ -1,0 +1,44 @@
+# 자동 화면 점검 (RYU 2026-12-14, 개선 2번): every PR to main (and main itself) opens the built site in Chromium and checks
+# what a learner sees first — new visitor → intro, lesson link → lesson, returning visitor → intro, all 10 explanation languages,
+# script errors, accessibility (axe). Details and how to run it locally: tools/smoke.js. A red run = do not merge before looking.
+# Screenshots of each check are attached to the run (Artifacts → smoke-screens).
+name: 자동 화면 점검
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: smoke-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # the sound files (1.6 GB) are not needed to look at the screens; only the audio index scripts
+          sparse-checkout: |
+            /*
+            !/audio/*
+            /audio/index*.js
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Playwright + axe
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright axe-core >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Check the screens
+        run: NODE_PATH=/tmp/pw/node_modules node tools/smoke.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-screens
+          path: /tmp/smoke/
+          retention-days: 7

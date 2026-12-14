@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-14 v1.162.0";
+const VER = "2026-12-15 v1.163.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -159,12 +159,12 @@ fs.writeFileSync(path.join(root, "index.html"), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><script>/* RYU 2026-12-05: a link opened inside KakaoTalk's in-app browser reopens the same address (path, query, #hash) in Safari/Chrome via KakaoTalk's kakaotalk://web/openExternal (same as SpeakWorld v1.88.0). The outside browser has no KAKAOTALK in its user agent, so it never loops; kt-ext (per in-app window) stops a second try after reloads  The KakaoTalk preview reader (UA "...kakaotalk-scrap...") must never be sent away, or the link loses its thumbnail: match upper-case KAKAOTALK only and skip scrap/bot UAs (RYU 2026-12-05).*/(function(){try{var u=navigator.userAgent;if(/KAKAOTALK/.test(u)&&!/scrap|bot|externalhit|preview/i.test(u)&&!sessionStorage.getItem("kt-ext")){sessionStorage.setItem("kt-ext","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href)}}catch(e){}})()</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script>/* (RYU 2026-12-06 "폰에서 검색 누르면 글자가 커지면서 앱이 화면 밖으로"): iPhone/iPad Safari zooms in on any input/select/textarea under 16px and stays zoomed. maximum-scale=1 stops that focus zoom; since iOS 10 it no longer blocks pinch zoom. iOS/iPadOS only (Android Chrome would block pinch zoom). Same as SpeakWorld v1.90.0. */(function(){var u=navigator.userAgent;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){var m=document.querySelector("meta[name=viewport]");if(m)m.content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"}})()</script>
 <title>JeyCampus</title>
-<meta name="description" content="Learn Korean: an app for English-track students at Jeonju University">
+<meta name="description" content="Learn Korean with Jey for university life at Jeonju University: conversation, Hangeul, grammar, vocabulary, listening and TOPIK, with Korean voice and explanations in 10 languages.">
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#005595"><meta name="apple-mobile-web-app-title" content="JeyCampus"><meta name="application-name" content="JeyCampus">
 <link rel="icon" href="icon-192.png" type="image/png">
 <!-- link preview in KakaoTalk, Facebook, LINE… (RYU 2026-11-28: was picking the Jeonju University logo from the page) -->
 <meta property="og:type" content="website"><meta property="og:site_name" content="JeyCampus"><meta property="og:url" content="https://jeycampus.pages.dev/">
-<meta property="og:title" content="JeyCampus · 캠퍼스라이프 한국어"><meta property="og:description" content="Korean for JJ Campus Life · 제이와 함께하는 한국어와 대학생활">
+<meta property="og:title" content="JeyCampus · 한국어 배우기"><meta property="og:description" content="Korean for JJ Campus Life · 제이와 함께하는 한국어와 대학생활">
 <meta property="og:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">${fs.readFileSync(path.join(root, "img", "splash", "links.html"), "utf8").trim()}
 ${fonts}
@@ -198,7 +198,7 @@ requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</scr
 const STORE = fs.existsSync(path.join(root, "img/store")) ? fs.readdirSync(path.join(root, "img/store")).filter(f => /\.jpg$/.test(f)).sort() : [];
 fs.writeFileSync(path.join(root, "manifest.webmanifest"), JSON.stringify({
   id: "./", name: "JeyCampus · Korean for JJ Campus Life", short_name: "JeyCampus", lang: "en", dir: "ltr",
-  description: "Learn Korean for university life at Jeonju University: conversation, Hangeul, grammar, vocabulary, listening and TOPIK, with Korean voice and explanations in 8 languages.",
+  description: "Learn Korean for university life at Jeonju University: conversation, Hangeul, grammar, vocabulary, listening and TOPIK, with Korean voice and explanations in 10 languages.",
   start_url: "./", scope: "./", display: "standalone", background_color: "#F3F4F2", theme_color: "#005595", categories: ["education"],
   icons: [{src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any"}, {src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "any"},   // JeyJey icon (v1.14, PNG from the official character file; background recolored green → JJ blue v1.24.3)
     {src: "icon-maskable-192.png", sizes: "192x192", type: "image/png", purpose: "maskable"}, {src: "icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable"}],

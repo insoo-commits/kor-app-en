@@ -46,8 +46,6 @@ if (!byCode.has(S.code)) S.code = IDX[0][0];
 function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
 /* explanation language (v1.20, RYU 2026-11-25): Korean stays Korean; meanings, tips, help and buttons in English or Tiếng Việt.
    Translations: src/i18n/<lang>/ (tools/i18n.js); the data of a language is data/<lang>/<area>.json; its audio packs audio/p/<lang>/ */
-/* v1.62.2 (RYU 2026-12-02): the first-visit tips (3 bubbles, jcTour) and their help button are OFF while the app is still being changed; set true again when development is done */
-const FIRST_TIPS = false;
 const LANGS = META.langs || {}, LG = LANGS[S.lang] ? S.lang : "en", LX = LANGS[LG] || null;
 const LANG_LIST = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["mn", "Монгол", "몽골어"], ["hi", "हिन्दी", "힌디어"], ["lo", "ພາສາລາວ", "라오스어"]];
 document.documentElement.lang = LG;
@@ -624,7 +622,6 @@ function render(){
     if (b.code.startsWith("TP-") && !art.querySelector(".ib")) ibGroup(art);
     if (b.code.startsWith("TP-") && !art.querySelector("#tpRandom")) tpBox(art);   // v1.50 (RYU 2026-12-01, as PhasaKAO v3.43): TOPIK guide = one pale box like the lesson head
     if (b.code.startsWith("HP-") && !b.code.startsWith("HP-C") && !art.querySelector(".ib")) hpBoxes(art, b.code);   // v1.21.13 (RYU): help pages in boxes, menu overview as area cards   // v1.19.18 (RYU): TOPIK guide pages, each group in a box   // TOPIK random practice (v1.17)
-    if (FIRST_TIPS && b.code === "HP-B-01") art.prepend(h("p", {class: "tourag"}, h("button", {type: "button", class: "retry", onclick: () => JC.tour && JC.tour()}, "Show the first-visit tips again", h("span", {class: "ko kosm"}, "처음 안내 다시 보기"))));   // v1.59.0
     const bq = !b.tq ? b : MOCK[b.code] ? mockBundle(b) : isPage(b.code) ? pageBundle(b) : b;   // mock tests: a new random sheet (v1.17)
     view.replaceChildren(art, bq.tq ? tqView(bq) : "", pnRow(b.code)); return; }
   /* the two repeat buttons sit in the control bar above its bottom line, learn tab only (RYU 2026-11-16, v1.67) */
@@ -1189,8 +1186,8 @@ addEventListener("online", () => jcNote.hide("off"));
 { const u0 = AP.url; let told = false;
   AP.url = k => u0(k).then(u => { if (!u && !told && AP.has(k)){ told = true; jcNote("snd", "The sound could not be downloaded, so the device voice is reading. Check the internet connection.", null, null, 8000); } return u; }); }
 setTimeout(() => { if (!document.getElementById("intro")) document.documentElement.classList.remove("introwait"); }, 1500);   // v1.55.0 guard: never keep the lesson screen hidden without an intro
-/* v1.62.1 (RYU 2026-12-02): the "new version · reload" note is OFF while the app is still being changed every day; set true again when development is done */
-const UPDATE_NOTE = false;
+/* v1.62.1 (RYU 2026-12-02): the "new version · reload" note was OFF while the app changed every day; v1.163.0 (RYU 2026-12-14, feature freeze): ON again */
+const UPDATE_NOTE = true;
 if ("serviceWorker" in navigator && window.KO_SW){
   const SW = navigator.serviceWorker, had = !!SW.controller, was = had ? SW.controller.scriptURL : ""; let told = false;
   SW.register("sw.js" + (LX ? "?lang=" + LG : "")).then(reg => {
@@ -1202,7 +1199,13 @@ if ("serviceWorker" in navigator && window.KO_SW){
   /* v1.61.4 (RYU 2026-12-02): each explanation language has its own sw.js?lang=<code>, so a language change also swaps the
      service worker; that is not a new version, so say nothing unless the new one is the same file (same ?lang) as before */
   SW.addEventListener("controllerchange", () => { const now = SW.controller ? SW.controller.scriptURL : "";
-    if (!UPDATE_NOTE || !had || told || !now || now !== was) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); });
+    if (!UPDATE_NOTE || !had || told || !now || now !== was) return;
+    /* v1.163.0 (RYU 2026-12-14 "한 기기에서 확인하면 또 뜨지 않지?"): a page opened after the update already runs the new files, and the new
+       sw.js takes over a moment later. Its cache is named after the version (koen-shell-<VER>, build.js); if the cache of THIS page's version
+       is there, the page is already new → no note. The note shows only on a screen that still runs an older version, once. */
+    const sc = document.querySelector('script[src*="app.js?v="]'), pv = sc ? decodeURIComponent((sc.getAttribute("src").split("v=")[1] || "")).replace(/\s+/g, "-") : "";
+    (pv && window.caches ? caches.has("koen-shell-" + pv).catch(() => false) : Promise.resolve(false)).then(cur => {
+      if (cur || told) return; told = true; jcNote("update", "A new version of JeyCampus is ready.", "Reload", () => location.reload()); }); });
 }
 /* v1.21.12 (RYU): tapping the title at the top left (or "JeyCampus" in the sticky bar) goes back to the first menu's first lesson, at the top */
 /* v1.25.5 (RYU 2026-11-27): it now opens the intro page (src/intro.js); the old jump stays as the fallback */
@@ -1212,63 +1215,7 @@ if ("serviceWorker" in navigator && window.KO_SW){
   for (const e of [document.querySelector(".top .brand"), document.querySelector("#stick .strow > b")]) if (e){
     e.style.cursor = "pointer"; e.setAttribute("role", "link"); e.setAttribute("tabindex", "0"); e.title = "JeyCampus";
     e.addEventListener("click", home); e.addEventListener("keydown", ev => { if (ev.key === "Enter") home(); }); } })();
-/* v1.59.0 (RYU 2026-12-02, 개선안 2-4 A안): first visit = three bubbles that point at the real buttons, once:
-   ① Play lesson ② the Sentences / Words / Quiz tabs ③ 내 학습 cards. Next / Skip / Got it (Esc = skip); "jc-tour" = seen.
-   A device that already has lessons in 내 학습 never sees it. Waits for the intro, the wait screen, a search, a quiz tab or sound.
-   도움말 > 처음 시작하기 (HP-B-01) has a button to see it again (JC.tour). Texts in ui.tsv; the Korean under each title stays. */
-const jcTour = (() => {
-  const K = "jc-tour", ST3 = [
-    {el: () => [...document.querySelectorAll("#ctlrep .wrepB")].find(b => b.offsetParent), t: "Start with Play lesson", ko: "묶음 재생", p: "Every line plays in Korean, then in your language. Tap any line to hear it again."},
-    {el: () => document.querySelector("#controls .seg"), t: "Then try Words and Quiz", ko: "단어 · 퀴즈", p: "Words shows each word with example sentences. Quiz checks what you learned."},
-    {el: () => $("mine"), t: "Your progress is saved here", ko: "내 학습", p: "A lesson counts after 10 seconds on screen. Come back each day to keep your streak."}];
-  let on = false, i = 0, hole, bub, raf = 0, iv = 0;
-  const get = () => { try { return localStorage.getItem(K); } catch (e) { return "1"; } };
-  const set = v => { try { if (v) localStorage.setItem(K, v); else localStorage.removeItem(K); } catch (e) {} };
-  const ready = () => !introUp() && !document.querySelector(".jw") && !query && !P.mode && S.mode === "learn" && !$("controls").hidden && document.visibilityState === "visible" && ST3[0].el();
-  function place(){
-    raf = 0; if (!on) return;
-    const el = ST3[i].el(); if (!el){ end(); return; }
-    const Z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1, q = el.getBoundingClientRect(), W = innerWidth / Z, H = innerHeight / Z;
-    const r = {l: q.left / Z, t: q.top / Z, w: q.width / Z, h: q.height / Z};
-    Object.assign(hole.style, {left: r.l - 6 + "px", top: r.t - 6 + "px", width: r.w + 12 + "px", height: r.h + 12 + "px"});
-    const bw = bub.offsetWidth, bh = bub.offsetHeight, left = Math.min(Math.max(12, r.l + r.w / 2 - bw / 2), W - bw - 12);
-    const below = r.t + r.h + 18 + bh < H || r.t < bh + 30;
-    bub.style.left = left + "px"; bub.style.top = (below ? r.t + r.h + 18 : r.t - bh - 18) + "px";
-    bub.classList.toggle("up", below); bub.classList.toggle("dn", !below);
-    bub.style.setProperty("--ax", Math.max(18, Math.min(bw - 32, r.l + r.w / 2 - left - 7)) + "px");
-  }
-  const later = () => { if (!raf) raf = requestAnimationFrame(place); };
-  function step(n){
-    i = n; const s = ST3[i], el = s.el(); if (!el){ end(); return; }
-    const q = el.getBoundingClientRect();
-    if (q.top < innerHeight * .15 || q.bottom > innerHeight * .55) scrollTo({top: Math.max(0, scrollY + q.top - innerHeight * .3), behavior: "instant"});
-    const last = i === ST3.length - 1;
-    bub.replaceChildren(
-      h("div", {class: "hd"}, jeyPic("jey", "tjey"), h("div", null, h("b", {id: "jctourT"}, s.t), h("span", {class: "ko"}, s.ko))),
-      h("p", null, s.p),
-      h("div", {class: "ft"}, h("div", {class: "dots", "aria-label": (i + 1) + " / " + ST3.length}, ...ST3.map((_, k) => h("i", {class: k === i ? "on" : null}))),
-        last ? null : h("button", {type: "button", class: "sk", onclick: end}, "Skip"),
-        h("button", {type: "button", class: "nx", onclick: () => last ? end() : step(i + 1)}, last ? "Got it" : "Next")));
-    later(); setTimeout(later, 60); setTimeout(() => { const b = bub.querySelector(".nx"); if (b) b.focus({preventScroll: true}); }, 30);
-  }
-  const key = e => { if (on && e.key === "Escape"){ e.stopPropagation(); end(); } };
-  function start(){
-    if (on) return; on = true; set("1");
-    hole = h("div", {class: "jctour-hole", "aria-hidden": "true"}); bub = h("div", {class: "jctour", role: "dialog", "aria-modal": "false", "aria-labelledby": "jctourT"});
-    document.body.append(hole, bub);
-    addEventListener("scroll", later, {passive: true}); addEventListener("resize", later); document.addEventListener("keydown", key, true);
-    step(0);
-  }
-  function end(){
-    on = false; if (hole) hole.remove(); if (bub) bub.remove(); hole = bub = null;
-    removeEventListener("scroll", later); removeEventListener("resize", later); document.removeEventListener("keydown", key, true);
-  }
-  function watch(){ clearInterval(iv); let n = 0; iv = setInterval(() => { if (on || get()){ clearInterval(iv); return; } if (++n > 600){ clearInterval(iv); return; } if (ready()){ clearInterval(iv); setTimeout(() => { if (!on && !get() && ready()) start(); else watch(); }, 700); } }, 1000); }
-  if (FIRST_TIPS && !get()){ if (Object.keys(S.seen || {}).length) set("1"); else watch(); }   // devices already in use: no tour
-  return {again(){ set(""); if (S.mode !== "learn"){ S.mode = "learn"; save(); drawControls(); }
-    const c = (S.lastA && S.lastA.K2) || (IDX.find(r => r[3] !== "info") || [])[0]; if (c) go(c); scrollTo(0, 0); watch(); }};
-})();
-JC.tour = jcTour.again;
+/* v1.163.0 (RYU 2026-12-14): the first-visit tips (3 bubbles, jcTour, v1.59.0) are removed: a new learner now lands on 학습안내, which shows where to start */
 /* v1.99.0 (RYU 2026-12-05 "지구본 자리에 번역 기능, 현지어 → 한국어가 우선"): 번역 page = core xlate (src/xlate.js, from SpeakWorld v1.82).
    The learner's language first, Korean second; app sentences first (Korean voice, link to the lesson), then machine translation and voice
    from SpeakWorld's server (https://speakworld.pages.dev/api/tr, /api/tts; one shared Google Apps Script). Opened by the 번역 button in the
