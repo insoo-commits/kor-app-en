@@ -1,4 +1,4 @@
-/* core design v1.97 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.98 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1721,3 +1721,5 @@ html body #app :is(.menubox.tabbed>#groups,.stin>#stickG).fl.fr{-webkit-mask-ima
 html body #app .menubox.tabbed .tabpanel>#subs.fl{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf))!important;mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf))!important}
 html body #app .menubox.tabbed .tabpanel>#subs.fr{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 var(--mf))!important;mask-image:linear-gradient(270deg,transparent 0,#000 var(--mf))!important}
 html body #app .menubox.tabbed .tabpanel>#subs.fl.fr{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf),#000 calc(100% - var(--mf)),transparent 100%)!important;mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf),#000 calc(100% - var(--mf)),transparent 100%)!important}
+/* v1.98 (RYU 2026-12-15): while the saved last screen shows (html.snap, core snap), the search box is not in the top yet: core phone moves it into the page card at once, so a refresh no longer shows it there for a moment */
+html.snap body #app#app#app#app#app#app header label.search{display:none!important}
