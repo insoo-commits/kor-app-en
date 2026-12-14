@@ -1,4 +1,4 @@
-/* core menu v1.0 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
+/* core menu v1.1 (from kor-app; copy, do not edit here). Shared by PhasaKAO, JeyCampus, PhasaLAO.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    Helpers for the sideways menu rows #groups, #subs and the sticky bar's #stickG, on a computer with a mouse only
    (hotel English app v1.55-v1.57, RYU 2026-11-24):
@@ -40,4 +40,17 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(upd);
     upd();
   });
+})();
+/* menu v1.1 (RYU 2026-12-14, = SpeakWorld v1.170.0): edge fade marks — which side of the main tabs / sub chips / sticky tabs still has more to scroll
+   (.fl left, .fr right); look in core design.css §menu-fade. Rows are re-rendered, so listen on the document (scroll doesn't bubble: capture)
+   and re-check after DOM / size changes. Runs on every device; the CSS only matches the touch layout. */
+(function(){ var S = ["groups", "subs", "stickG"], q = 0;
+  function f(e){ if (!e) return; var m = e.scrollWidth - e.clientWidth, l = e.scrollLeft > 2, r = m > 2 && e.scrollLeft < m - 2;
+    if (e.classList.contains("fl") !== l) e.classList.toggle("fl", l); if (e.classList.contains("fr") !== r) e.classList.toggle("fr", r); }
+  function all(){ q = 0; S.forEach(function(id){ f(document.getElementById(id)); }); }
+  function later(){ if (!q) q = requestAnimationFrame(all); }
+  document.addEventListener("scroll", function(e){ var t = e.target; if (t && t.id && S.indexOf(t.id) >= 0) f(t); else if (t === document) later(); }, {capture: true, passive: true});
+  addEventListener("resize", later);
+  function go(){ new MutationObserver(later).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "class", "aria-pressed"]}); all(); }
+  if (document.body) go(); else document.addEventListener("DOMContentLoaded", go);
 })();
