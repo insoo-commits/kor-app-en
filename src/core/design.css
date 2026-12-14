@@ -1,4 +1,4 @@
-/* core design v1.96 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
+/* core design v1.97 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus.
    Edit only this master, raise the version, then run  node tools/core-copy.js  to copy it to the other apps.
    SpeakWorld's screen design of 2026-11-30 (v1.6.0–v1.11.2) ported to the two Korean apps (RYU 2026-11-30: "화면 디자인 작업한 내용을 Jay 와 KAO에 그대로 적용"):
    word card, lesson head, main top area, lower lesson sections, word-study cards, quiz, phone control row, pad menu.
@@ -1709,3 +1709,15 @@ html body #app#app#app #controls#controls .kbbtn .kc{display:inline-flex!importa
 @media (max-width:600px){html body #app .kbbtn .kc{display:none!important}}
 /* §83 v1.96 (RYU 2026-12-08): the O key opens the ⚙ sheet on PC/iPad too → centred there; the phone keeps it at the bottom over the dock */
 @media (min-width:601px){#lsets .lsp{top:50%;bottom:auto!important;transform:translate(-50%,-50%);max-width:400px;max-height:calc(100% - 48px)}}
+/* §menu-fade (core design v1.97, RYU 2026-12-14 "SW의 폰과 태블릿 메뉴에 적용한 것과 같이 좌우측 끝쪽에 약간의 여백을 두고 흐림"): = SpeakWorld v1.170.0.
+   Phone/pad main tabs stop at the same inner line as the sub chips (--mi), and both rows fade softly (--mf) on the side that has more to scroll;
+   .fl/.fr set by core menu.js (v1.1). Touch only in practice: on a computer with a mouse the rows sit in .hs wrappers (core menu.js arrows) and these selectors do not match. */
+html{--mi:8px;--mf:22px}
+@media (min-width:641px){html{--mi:10px;--mf:30px}}
+html body #app :is(.menubox.tabbed>#groups,.stin>#stickG){-webkit-mask-image:linear-gradient(90deg,transparent var(--mi),#000 var(--mi),#000 calc(100% - var(--mi)),transparent calc(100% - var(--mi)))!important;mask-image:linear-gradient(90deg,transparent var(--mi),#000 var(--mi),#000 calc(100% - var(--mi)),transparent calc(100% - var(--mi)))!important}
+html body #app :is(.menubox.tabbed>#groups,.stin>#stickG).fl{-webkit-mask-image:linear-gradient(90deg,transparent var(--mi),#000 calc(var(--mi) + var(--mf)),#000 calc(100% - var(--mi)),transparent calc(100% - var(--mi)))!important;mask-image:linear-gradient(90deg,transparent var(--mi),#000 calc(var(--mi) + var(--mf)),#000 calc(100% - var(--mi)),transparent calc(100% - var(--mi)))!important}
+html body #app :is(.menubox.tabbed>#groups,.stin>#stickG).fr{-webkit-mask-image:linear-gradient(90deg,transparent var(--mi),#000 var(--mi),#000 calc(100% - var(--mi) - var(--mf)),transparent calc(100% - var(--mi)))!important;mask-image:linear-gradient(90deg,transparent var(--mi),#000 var(--mi),#000 calc(100% - var(--mi) - var(--mf)),transparent calc(100% - var(--mi)))!important}
+html body #app :is(.menubox.tabbed>#groups,.stin>#stickG).fl.fr{-webkit-mask-image:linear-gradient(90deg,transparent var(--mi),#000 calc(var(--mi) + var(--mf)),#000 calc(100% - var(--mi) - var(--mf)),transparent calc(100% - var(--mi)))!important;mask-image:linear-gradient(90deg,transparent var(--mi),#000 calc(var(--mi) + var(--mf)),#000 calc(100% - var(--mi) - var(--mf)),transparent calc(100% - var(--mi)))!important}
+html body #app .menubox.tabbed .tabpanel>#subs.fl{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf))!important;mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf))!important}
+html body #app .menubox.tabbed .tabpanel>#subs.fr{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 var(--mf))!important;mask-image:linear-gradient(270deg,transparent 0,#000 var(--mf))!important}
+html body #app .menubox.tabbed .tabpanel>#subs.fl.fr{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf),#000 calc(100% - var(--mf)),transparent 100%)!important;mask-image:linear-gradient(90deg,transparent 0,#000 var(--mf),#000 calc(100% - var(--mf)),transparent 100%)!important}
