@@ -3979,7 +3979,7 @@ if (isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(locat
   const tr = e => { try { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect(); } catch (x) { return e.getBoundingClientRect(); } };
   /* phone: the 4 right-wall buttons get one rendered size; parents carry different CSS zoom, so css size = target / that element's zoom (= SW v1.181.8) */
   const WW = 56, WH = 32;
-  function wall1(e){ if (!e || !e.isConnected) return; ["width", "min-width", "max-width", "height", "min-height"].forEach(k => e.style.removeProperty(k)); if (innerWidth > 600) return;
+  function wall1(e){ if (!e || !e.isConnected) return; if (e.__aiW){ ["width", "min-width", "max-width", "height", "min-height"].forEach(k => e.style.removeProperty(k)); e.__aiW = 0; } if (innerWidth > 600) return; e.__aiW = 1;
     const w = parseFloat(getComputedStyle(e).width), f = (e.getBoundingClientRect().width / w) || 1; if (!w) return;
     [["width", WW], ["min-width", WW], ["max-width", WW], ["height", WH], ["min-height", WH]].forEach(([k, v]) => e.style.setProperty(k, (v / f) + "px", "important")); }
   function wallTop(){ document.querySelectorAll("#bselBtn .bh-pick, .intro>.tiptog.tipfl>i").forEach(wall1); }
@@ -3987,14 +3987,14 @@ if (isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(locat
   try { new MutationObserver(wallSoon).observe($("app") || document.body, {childList: true, subtree: true}); } catch (e) {} addEventListener("resize", wallSoon); wallSoon();
   /* PC/pad: beside 단어 반복 on its row, unless that covers the word; else (and on phones) under 단어 반복, the pair centred in the head */
   function place(h){ const a = h.querySelector(".aiask"), sp = h.querySelector(".wrep"); if (!a || !sp || !h.isConnected) return; wall1(sp);
-    h.style.removeProperty("padding-bottom"); sp.style.removeProperty("align-self"); sp.style.removeProperty("margin-top"); a.classList.remove("below"); a.style.cssText = "";
+    h.style.removeProperty("padding-bottom"); if (sp.__aiM){ sp.style.removeProperty("translate"); sp.__aiM = 0; } a.classList.remove("below");   // PC/pad margin-top belongs to core align.js (letter-top line-up): never touch it here a.style.cssText = "";
     const hr = h.getBoundingClientRect(), s = sp.getBoundingClientRect(); if (!hr.width || !s.width) return; const z = hr.height / (h.offsetHeight || hr.height) || 1;
     if (innerWidth > 600){ const ic = sp.querySelector("svg"), c = ic ? ic.getBoundingClientRect() : s, cy = (c.top + c.bottom) / 2, ah = s.height / z;
       a.style.top = ((cy - hr.top) / z - ah / 2) + "px"; a.style.height = ah + "px"; a.style.right = ((hr.right - s.left) / z + 8) + "px"; try { const l = sp.querySelector(".wl"); if (l) a.style.fontSize = getComputedStyle(l).fontSize; } catch (e) {}
       const r = a.getBoundingClientRect(); if (![...h.querySelectorAll(".k,.ehs>*")].some(e => ov(r, tr(e)))) return; a.style.cssText = ""; }
     a.classList.add("below"); a.style.top = ((s.bottom - hr.top) / z + 6) + "px";
     if (innerWidth <= 600){ const bh = s.height / z, H = hr.height / z, g = 6, top = Math.max(8, (H - (2 * bh + g)) / 2); a.style.width = (s.width / z) + "px"; a.style.height = bh + "px";
-      sp.style.setProperty("align-self", "start", "important"); sp.style.setProperty("margin-top", (top - (sp.offsetTop - (parseFloat(getComputedStyle(sp).marginTop) || 0))) + "px", "important");
+      sp.__aiM = 1; sp.style.setProperty("translate", "0 " + (top - (s.top - hr.top) / z) + "px", "important");   // translate, not margin-top: core align.js clears margin-top when it runs
       const s2 = sp.getBoundingClientRect(); a.style.top = ((s2.bottom - hr.top) / z + g) + "px"; }
     const r = a.getBoundingClientRect(), need = (r.bottom - hr.bottom) / z + 6; if (need > 0){ const pb = parseFloat(getComputedStyle(h).paddingBottom) || 0; h.style.setProperty("padding-bottom", (pb + need) + "px", "important"); } }
   const RO = window.ResizeObserver ? new ResizeObserver(es => es.forEach(e => { const h = e.target; clearTimeout(h.__aiT); h.__aiT = setTimeout(() => place(h), 60); })) : {observe(){}};
