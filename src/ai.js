@@ -107,6 +107,10 @@
       a.style.top = ((cy - hr.top) / z - ah / 2) + "px"; a.style.height = ah + "px"; a.style.right = ((hr.right - s.left) / z + 8) + "px"; try { const l = sp.querySelector(".wl"); if (l) a.style.fontSize = getComputedStyle(l).fontSize; const i1 = sp.querySelector("svg"), i2 = a.querySelector("svg"); if (i1 && i2){ const w = getComputedStyle(i1).width; i2.style.width = w; i2.style.height = w; } } catch (e) {}   // RYU: same letters and icon as the lesson list / 단어 반복
       const r = a.getBoundingClientRect(); if (![...h.querySelectorAll(".k,.ehs>*")].some(e => ov(r, tr(e)))) return; a.style.cssText = ""; }
     a.classList.add("below"); a.style.top = ((s.bottom - hr.top) / z + 6) + "px";
+    if (innerWidth > 600){   // v1.166.2 (RYU "두줄로 내려오는 경우에는 AI글자를 조금 줄여서 단추의 폭과 높이는 맞추어야"): under 단어 반복 = same width and height, letters shrink to fit
+      a.style.width = (s.width / z) + "px"; a.style.height = (s.height / z) + "px"; a.style.justifyContent = "center"; a.style.padding = "0 6px 0 8px"; a.style.gap = "4px";
+      try { const l = sp.querySelector(".wl"); if (l) a.style.fontSize = getComputedStyle(l).fontSize; const i1 = sp.querySelector("svg"), i2 = a.querySelector("svg"); if (i1 && i2){ const w = getComputedStyle(i1).width; i2.style.width = w; i2.style.height = w; } } catch (e) {}
+      let f = parseFloat(getComputedStyle(a).fontSize) || 14; for (let k = 0; k < 16 && a.scrollWidth > a.clientWidth && f > 9; k++){ f -= .5; a.style.fontSize = f + "px"; } }
     if (innerWidth <= 600){ const bh = s.height / z, H = hr.height / z, g = 6, top = Math.max(8, (H - (2 * bh + g)) / 2); a.style.width = (s.width / z) + "px"; a.style.height = bh + "px";
       sp.__aiM = 1; sp.style.setProperty("translate", "0 " + (top - (s.top - hr.top) / z) + "px", "important");   // translate, not margin-top: core align.js clears margin-top when it runs
       const s2 = sp.getBoundingClientRect(); a.style.top = ((s2.bottom - hr.top) / z + g) + "px"; }
