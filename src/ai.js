@@ -99,7 +99,7 @@
     h.style.removeProperty("padding-bottom"); if (sp.__aiM){ sp.style.removeProperty("translate"); sp.__aiM = 0; } a.classList.remove("below");   // PC/pad margin-top belongs to core align.js (letter-top line-up): never touch it here a.style.cssText = "";
     const hr = h.getBoundingClientRect(), s = sp.getBoundingClientRect(); if (!hr.width || !s.width) return; const z = hr.height / (h.offsetHeight || hr.height) || 1;
     if (innerWidth > 600){ const ic = sp.querySelector("svg"), c = ic ? ic.getBoundingClientRect() : s, cy = (c.top + c.bottom) / 2, ah = s.height / z;
-      a.style.top = ((cy - hr.top) / z - ah / 2) + "px"; a.style.height = ah + "px"; a.style.right = ((hr.right - s.left) / z + 8) + "px"; try { const l = sp.querySelector(".wl"); if (l) a.style.fontSize = getComputedStyle(l).fontSize; } catch (e) {}
+      a.style.top = ((cy - hr.top) / z - ah / 2) + "px"; a.style.height = ah + "px"; a.style.right = ((hr.right - s.left) / z + 8) + "px"; try { const l = sp.querySelector(".wl"); if (l) a.style.fontSize = getComputedStyle(l).fontSize; const i1 = sp.querySelector("svg"), i2 = a.querySelector("svg"); if (i1 && i2){ const w = getComputedStyle(i1).width; i2.style.width = w; i2.style.height = w; } } catch (e) {}   // RYU: same letters and icon as the lesson list / 단어 반복
       const r = a.getBoundingClientRect(); if (![...h.querySelectorAll(".k,.ehs>*")].some(e => ov(r, tr(e)))) return; a.style.cssText = ""; }
     a.classList.add("below"); a.style.top = ((s.bottom - hr.top) / z + 6) + "px";
     if (innerWidth <= 600){ const bh = s.height / z, H = hr.height / z, g = 6, top = Math.max(8, (H - (2 * bh + g)) / 2); a.style.width = (s.width / z) + "px"; a.style.height = bh + "px";

@@ -80,3 +80,4 @@ html.aishon,html.aishon body{overflow:hidden}
 html body #app#app#app #view .word.wc>.line.head.wh>.aiask{position:absolute!important;left:auto!important;bottom:auto!important;margin:0!important;grid-area:auto!important}
 /* RYU 2026-12-15 ("AI 버튼은 마우스 온 안되니까 수정필요"): the one button hover on the word-card AI button */
 @media (hover:hover){html body #app#app #view .word.wc>.line.head.wh>.aiask:hover{background:color-mix(in srgb,var(--lc) 14%,var(--sheet))!important;border-color:color-mix(in srgb,var(--lc) 70%,transparent)!important;color:var(--lc)!important}}
+html body #app #view .word.wc>.line.head.wh>.aiask{font-weight:600}
