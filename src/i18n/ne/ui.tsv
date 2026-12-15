@@ -462,3 +462,46 @@ Go to lesson	पाठमा जानुहोस्
 {n} more in this lesson	यो पाठमा अरू {n} वटा
 {n} more	अरू {n} वटा
 Others	अन्य
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI लाई सोध्नुहोस्
+Free	निःशुल्क
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	एपमा नभएको कुरा आफ्नै भाषामा सोध्नुहोस्: अभिव्यक्ति, व्याकरण, कोरियाली संस्कृति।
+You need an internet connection	इन्टरनेट जडान चाहिन्छ
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI प्रश्न अनलाइन हुँदा मात्र चल्छ। Wi-Fi वा डेटा खोलेर तुरुन्तै सोध्नुहोस्।
+Meanwhile, use Search above to find words and sentences you learned.	त्यतिन्जेल माथिको खोज्नुहोस् प्रयोग गरेर सिकेका शब्द र वाक्य खोज्नुहोस्।
+You can ask when you are online	अनलाइन हुँदा सोध्न सकिन्छ
+Ask in your language	आफ्नै भाषामा सोध्नुहोस्
+Question for the AI	AI लाई सोध्ने प्रश्न
+{n} questions left today	आज अझै {n} पटक सोध्न सकिन्छ
+No questions left today	आजका प्रश्न सकिए
+Asking…	सोध्दै…
+Ask	सोध्नुहोस्
+Quick questions	छिटो प्रश्न
+Try asking	यसरी सोध्नुहोस्
+Call a waiter	वेटर बोलाउने
+How do I call a waiter in a Korean restaurant?	कोरियाली रेस्टुरेन्टमा वेटरलाई कसरी बोलाउने?
+More polite	अझ नम्र
+How do I greet a professor politely in Korean?	कोरियालीमा प्राध्यापकलाई नम्र भएर कसरी अभिवादन गर्ने?
+Korean manners	कोरियाली शिष्टाचार
+What manners should a foreign student know in Korea?	कोरियामा विदेशी विद्यार्थीले कुन शिष्टाचार जान्नुपर्छ?
+Pronunciation tips	उच्चारण सुझाव
+Which Korean sounds are hard for speakers of my language, and how do I say them?	मेरो भाषा बोल्नेलाई कुन कोरियाली ध्वनि गाह्रो हुन्छ, र कसरी बोल्ने?
+When to use it?	कहिले प्रयोग गर्ने?
+When do I use {w}? Please give an example.	{w} कहिले प्रयोग गर्ने? एउटा उदाहरण दिनुहोस्।
+How do I say {w} more politely?	{w} अझ नम्र भएर कसरी भन्ने?
+Similar words	मिल्दाजुल्दा शब्द
+What words are similar to {w}, or opposite?	{w} सँग मिल्ने वा उल्टो अर्थका शब्द के-के हुन्?
+Gestures · manners	हाउभाउ · शिष्टाचार
+Are there gestures or manners that go with {w}?	{w} भन्दा सँगै गर्ने हाउभाउ वा शिष्टाचार छ?
+Jey AI	Jey AI
+thinking…	सोच्दै…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	आज सबैका लागि निःशुल्क AI प्रश्न सकियो। बिहान ९ बजे (कोरिया समय) पछि फेरि सोध्न सकिन्छ। तलको अर्को AI प्रयोग गरेर हेर्नुहोस्।
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	यो उपकरणमा आजका २० प्रश्न सकिए। भोलि फेरि सोध्नुहोस्, वा तलको अर्को AI प्रयोग गर्नुहोस्।
+The internet connection dropped, so no answer came. Tap again when you are online.	इन्टरनेट जडान टुट्यो, त्यसैले उत्तर आएन। अनलाइन भएपछि फेरि थिच्नुहोस्।
+The AI server is not connected yet. Please try another AI below.	AI सर्भर अझै जोडिएको छैन। तलको अर्को AI प्रयोग गर्नुहोस्।
+No answer came. Please ask again in a moment.	उत्तर आएन। केही बेरपछि फेरि सोध्नुहोस्।
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI को उत्तर गलत हुन सक्छ। महत्त्वपूर्ण कुरामा (अस्पताल, सुरक्षा) एपका वाक्य प्रयोग गर्नुहोस् वा कोरियालीसँग फेरि सोध्नुहोस्।
+In the app · go to this lesson ›	एपमा छ · यो पाठमा जानुहोस् ›
+Ask another AI ↗	अर्को AI लाई सोध्नुहोस् ↗
+Google AI Mode	Google AI मोड
+Ask AI about this word	यो शब्दबारे AI लाई सोध्नुहोस्

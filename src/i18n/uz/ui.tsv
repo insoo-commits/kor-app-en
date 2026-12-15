@@ -462,3 +462,46 @@ Go to lesson	Darsga oʻtish
 {n} more in this lesson	Bu darsda yana {n} ta
 {n} more	Yana {n} ta
 Others	Boshqalar
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI'dan so'rash
+Free	Bepul
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	Ilovada yo'q narsani o'z tilingizda so'rang: iboralar, grammatika, Koreya madaniyati.
+You need an internet connection	Internet ulanishi kerak
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI savollari faqat internet bo'lganda ishlaydi. Wi-Fi yoki mobil internetni yoqing va darhol so'rang.
+Meanwhile, use Search above to find words and sentences you learned.	Hozircha yuqoridagi Qidiruv bilan o'rgangan so'z va gaplaringizni toping.
+You can ask when you are online	Internet bo'lganda so'rash mumkin
+Ask in your language	O'z tilingizda so'rang
+Question for the AI	AI uchun savol
+{n} questions left today	Bugun yana {n} ta savol bera olasiz
+No questions left today	Bugungi savollar tugadi
+Asking…	So'ralmoqda…
+Ask	So'rash
+Quick questions	Tezkor savollar
+Try asking	Shunday so'rang
+Call a waiter	Ofitsiantni chaqirish
+How do I call a waiter in a Korean restaurant?	Koreya restoranida ofitsiantni qanday chaqiraman?
+More polite	Odobliroq
+How do I greet a professor politely in Korean?	Professor bilan koreyschada qanday hurmat bilan salomlashaman?
+Korean manners	Koreya odobi
+What manners should a foreign student know in Korea?	Koreyada chet ellik talaba qanday odob qoidalarini bilishi kerak?
+Pronunciation tips	Talaffuz maslahatlari
+Which Korean sounds are hard for speakers of my language, and how do I say them?	Mening tilimda gapiradiganlarga qaysi koreyscha tovushlar qiyin va ularni qanday aytaman?
+When to use it?	Qachon ishlatiladi?
+When do I use {w}? Please give an example.	{w} qachon ishlatiladi? Misol keltiring.
+How do I say {w} more politely?	{w} ni qanday qilib odobliroq aytaman?
+Similar words	O'xshash so'zlar
+What words are similar to {w}, or opposite?	{w} ga o'xshash yoki zid so'zlar qaysilar?
+Gestures · manners	Imo-ishora · odob
+Are there gestures or manners that go with {w}?	{w} deganda birga qilinadigan imo-ishora yoki odob bormi?
+Jey AI	Jey AI
+thinking…	o'ylayapti…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	Bugun hamma uchun bepul AI savollari tugadi. Ertalab soat 9 dan keyin (Koreya vaqti) yana so'rash mumkin. Pastdagi boshqa AI'ni sinab ko'ring.
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	Bu qurilmada bugungi 20 ta savolni ishlatib bo'ldingiz. Ertaga yana so'rang yoki pastdagi boshqa AI'ni sinab ko'ring.
+The internet connection dropped, so no answer came. Tap again when you are online.	Internet uzilib qoldi, javob kelmadi. Internet bo'lganda yana bosing.
+The AI server is not connected yet. Please try another AI below.	AI serveri hali ulanmagan. Pastdagi boshqa AI'ni sinab ko'ring.
+No answer came. Please ask again in a moment.	Javob kelmadi. Birozdan keyin yana so'rang.
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI javoblari xato bo'lishi mumkin. Muhim ishlarda (kasalxona, xavfsizlik) ilovadagi gaplardan foydalaning yoki koreys kishidan yana bir bor so'rang.
+In the app · go to this lesson ›	Ilovada bor · shu darsga ›
+Ask another AI ↗	Boshqa AI'dan so'rash ↗
+Google AI Mode	Google AI rejimi
+Ask AI about this word	Bu so'z haqida AI'dan so'rash

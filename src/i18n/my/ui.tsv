@@ -462,3 +462,46 @@ Go to lesson	သင်ခန်းစာသို့ သွားရန်
 {n} more in this lesson	ဤသင်ခန်းစာတွင် နောက်ထပ် {n} ခု
 {n} more	နောက်ထပ် {n} ခု
 Others	အခြား
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI ကို မေးရန်
+Free	အခမဲ့
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	အက်ပ်ထဲမှာ မပါတာကို သင့်ဘာသာစကားနဲ့ မေးပါ- အသုံးအနှုန်း၊ သဒ္ဒါ၊ ကိုရီးယားယဉ်ကျေးမှု။
+You need an internet connection	အင်တာနက် ချိတ်ဆက်ရန် လိုသည်
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI မေးခွန်းများကို အွန်လိုင်းရှိမှသာ သုံးနိုင်သည်။ Wi-Fi သို့မဟုတ် ဒေတာ ဖွင့်ပြီး ချက်ချင်း မေးနိုင်သည်။
+Meanwhile, use Search above to find words and sentences you learned.	ထိုအတောအတွင်း အပေါ်က ရှာဖွေရန်ဖြင့် သင်ယူခဲ့သော စကားလုံးနှင့် ဝါကျများကို ရှာပါ။
+You can ask when you are online	အွန်လိုင်းဖြစ်မှ မေးနိုင်သည်
+Ask in your language	သင့်ဘာသာစကားဖြင့် မေးပါ
+Question for the AI	AI ကို မေးမည့်မေးခွန်း
+{n} questions left today	ယနေ့ {n} ကြိမ် ထပ်မေးနိုင်သည်
+No questions left today	ယနေ့ မေးခွန်း ကုန်သွားပြီ
+Asking…	မေးနေသည်…
+Ask	မေးရန်
+Quick questions	အမြန်မေးခွန်းများ
+Try asking	ဤသို့ မေးကြည့်ပါ
+Call a waiter	စားပွဲထိုးကို ခေါ်ရန်
+How do I call a waiter in a Korean restaurant?	ကိုရီးယား စားသောက်ဆိုင်မှာ စားပွဲထိုးကို ဘယ်လို ခေါ်ရမလဲ။
+More polite	ပိုယဉ်ကျေးစွာ
+How do I greet a professor politely in Korean?	ကိုရီးယားလို ပါမောက္ခကို ယဉ်ကျေးစွာ ဘယ်လို နှုတ်ဆက်ရမလဲ။
+Korean manners	ကိုရီးယား ယဉ်ကျေးမှုဓလေ့
+What manners should a foreign student know in Korea?	ကိုရီးယားမှာ နိုင်ငံခြားကျောင်းသား သိထားသင့်တဲ့ ယဉ်ကျေးမှုဓလေ့တွေက ဘာတွေလဲ။
+Pronunciation tips	အသံထွက် နည်းလမ်း
+Which Korean sounds are hard for speakers of my language, and how do I say them?	ကျွန်ုပ်ဘာသာစကား ပြောသူများအတွက် ဘယ်ကိုရီးယားအသံတွေ ခက်သလဲ၊ ဘယ်လို ထွက်ရမလဲ။
+When to use it?	ဘယ်အချိန် သုံးလဲ။
+When do I use {w}? Please give an example.	{w} ကို ဘယ်အချိန် သုံးလဲ။ ဥပမာ ဝါကျ ပေးပါ။
+How do I say {w} more politely?	{w} ကို ပိုယဉ်ကျေးစွာ ဘယ်လို ပြောရမလဲ။
+Similar words	ဆင်တူစကားလုံး
+What words are similar to {w}, or opposite?	{w} နှင့် ဆင်တူ သို့မဟုတ် ဆန့်ကျင်ဘက် စကားလုံးများက ဘာလဲ။
+Gestures · manners	ကိုယ်ဟန် · ယဉ်ကျေးမှု
+Are there gestures or manners that go with {w}?	{w} ပြောတဲ့အခါ တွဲလုပ်ရတဲ့ ကိုယ်ဟန် သို့မဟုတ် ယဉ်ကျေးမှု ရှိလား။
+Jey AI	Jey AI
+thinking…	စဉ်းစားနေသည်…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	ယနေ့ အားလုံးအတွက် အခမဲ့ AI မေးခွန်းများ ကုန်သွားပြီ။ နံနက် ၉ နာရီ (ကိုရီးယားစံတော်ချိန်) နောက်ပိုင်း ထပ်မေးနိုင်သည်။ အောက်က အခြား AI ကို စမ်းကြည့်ပါ။
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	ဤစက်ပေါ်တွင် ယနေ့ မေးခွန်း ၂၀ ကြိမ် ကုန်သွားပြီ။ မနက်ဖြန် ထပ်မေးပါ သို့မဟုတ် အောက်က အခြား AI ကို စမ်းကြည့်ပါ။
+The internet connection dropped, so no answer came. Tap again when you are online.	အင်တာနက် ပြတ်သွားလို့ အဖြေ မရပါ။ အွန်လိုင်းဖြစ်ရင် ထပ်နှိပ်ပါ။
+The AI server is not connected yet. Please try another AI below.	AI ဆာဗာ မချိတ်ဆက်ရသေးပါ။ အောက်က အခြား AI ကို စမ်းကြည့်ပါ။
+No answer came. Please ask again in a moment.	အဖြေ မရပါ။ ခဏနေမှ ထပ်မေးပါ။
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI အဖြေ မှားနိုင်သည်။ အရေးကြီးသော ကိစ္စ (ဆေးရုံ၊ ဘေးကင်းရေး) အတွက် အက်ပ်ထဲက ဝါကျကို သုံးပါ သို့မဟုတ် ကိုရီးယားလူကို ထပ်မေးပါ။
+In the app · go to this lesson ›	အက်ပ်ထဲတွင် ရှိ · ဤသင်ခန်းစာသို့ ›
+Ask another AI ↗	အခြား AI ကို မေးရန် ↗
+Google AI Mode	Google AI မုဒ်
+Ask AI about this word	ဤစကားလုံးကို AI ကို မေးရန်

@@ -462,3 +462,46 @@ Go to lesson	ໄປບົດຮຽນ
 {n} more in this lesson	ອີກ {n} ໃນບົດນີ້
 {n} more	ອີກ {n}
 Others	ອື່ນໆ
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	ຖາມ AI
+Free	ຟຣີ
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	ສິ່ງທີ່ແອັບບໍ່ມີ ຖາມເປັນພາສາຂອງທ່ານໄດ້: ສຳນວນ, ໄວຍາກອນ, ວັດທະນະທຳເກົາຫຼີ.
+You need an internet connection	ຕ້ອງເຊື່ອມຕໍ່ອິນເຕີເນັດ
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	ຖາມ AI ໄດ້ສະເພາະຕອນມີອິນເຕີເນັດ. ເປີດ Wi-Fi ຫຼື ອິນເຕີເນັດມືຖືແລ້ວຖາມໄດ້ທັນທີ.
+Meanwhile, use Search above to find words and sentences you learned.	ລະຫວ່າງນີ້ ໃຊ້ ຊອກຫາ ຂ້າງເທິງ ເພື່ອຊອກຄຳສັບ ແລະ ປະໂຫຍກທີ່ຮຽນແລ້ວ.
+You can ask when you are online	ມີອິນເຕີເນັດແລ້ວຈຶ່ງຖາມໄດ້
+Ask in your language	ຖາມເປັນພາສາຂອງທ່ານ
+Question for the AI	ຄຳຖາມສຳລັບ AI
+{n} questions left today	ມື້ນີ້ຖາມໄດ້ອີກ {n} ເທື່ອ
+No questions left today	ມື້ນີ້ໝົດສິດຖາມແລ້ວ
+Asking…	ກຳລັງຖາມ…
+Ask	ຖາມ
+Quick questions	ຄຳຖາມດ່ວນ
+Try asking	ລອງຖາມແບບນີ້
+Call a waiter	ເອີ້ນພະນັກງານ
+How do I call a waiter in a Korean restaurant?	ຢູ່ຮ້ານອາຫານເກົາຫຼີ ເອີ້ນພະນັກງານແນວໃດ?
+More polite	ສຸພາບກວ່າ
+How do I greet a professor politely in Korean?	ທັກທາຍອາຈານເປັນພາສາເກົາຫຼີແບບສຸພາບແນວໃດ?
+Korean manners	ມາລະຍາດເກົາຫຼີ
+What manners should a foreign student know in Korea?	ນັກສຶກສາຕ່າງປະເທດຢູ່ເກົາຫຼີ ຄວນຮູ້ມາລະຍາດຫຍັງແດ່?
+Pronunciation tips	ເຄັດລັບການອອກສຽງ
+Which Korean sounds are hard for speakers of my language, and how do I say them?	ສຽງພາສາເກົາຫຼີໃດທີ່ຍາກສຳລັບຄົນເວົ້າພາສາຂອງຂ້ອຍ ແລະ ອອກສຽງແນວໃດ?
+When to use it?	ໃຊ້ເມື່ອໃດ?
+When do I use {w}? Please give an example.	{w} ໃຊ້ເມື່ອໃດ? ຂໍຕົວຢ່າງປະໂຫຍກແດ່.
+How do I say {w} more politely?	ເວົ້າ {w} ໃຫ້ສຸພາບກວ່ານີ້ແນວໃດ?
+Similar words	ຄຳຄ້າຍກັນ
+What words are similar to {w}, or opposite?	ຄຳທີ່ຄ້າຍ ຫຼື ກົງກັນຂ້າມກັບ {w} ມີຫຍັງແດ່?
+Gestures · manners	ທ່າທາງ · ມາລະຍາດ
+Are there gestures or manners that go with {w}?	ເວລາເວົ້າ {w} ມີທ່າທາງ ຫຼື ມາລະຍາດທີ່ເຮັດນຳບໍ່?
+Jey AI	Jey AI
+thinking…	ກຳລັງຄິດ…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	ມື້ນີ້ ຄຳຖາມ AI ຟຣີສຳລັບທຸກຄົນໝົດແລ້ວ. ຫຼັງ 9 ໂມງເຊົ້າ (ເວລາເກົາຫຼີ) ຖາມໄດ້ອີກ. ລອງໃຊ້ AI ອື່ນຂ້າງລຸ່ມ.
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	ອຸປະກອນນີ້ໃຊ້ຄຳຖາມ 20 ເທື່ອຂອງມື້ນີ້ໝົດແລ້ວ. ຖາມໃໝ່ມື້ອື່ນ ຫຼື ລອງໃຊ້ AI ອື່ນຂ້າງລຸ່ມ.
+The internet connection dropped, so no answer came. Tap again when you are online.	ອິນເຕີເນັດຂາດ ຈຶ່ງບໍ່ໄດ້ຮັບຄຳຕອບ. ເມື່ອມີອິນເຕີເນັດແລ້ວ ກົດອີກຄັ້ງ.
+The AI server is not connected yet. Please try another AI below.	ເຊີບເວີ AI ຍັງບໍ່ໄດ້ເຊື່ອມຕໍ່. ລອງໃຊ້ AI ອື່ນຂ້າງລຸ່ມ.
+No answer came. Please ask again in a moment.	ບໍ່ໄດ້ຮັບຄຳຕອບ. ກະລຸນາຖາມອີກຄັ້ງໃນອີກຈັກໜ່ອຍ.
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	ຄຳຕອບຂອງ AI ອາດຜິດໄດ້. ເລື່ອງສຳຄັນ (ໂຮງໝໍ, ຄວາມປອດໄພ) ໃຫ້ໃຊ້ປະໂຫຍກໃນແອັບ ຫຼື ຖາມຄົນເກົາຫຼີອີກຄັ້ງ.
+In the app · go to this lesson ›	ມີໃນແອັບ · ໄປບົດນີ້ ›
+Ask another AI ↗	ຖາມ AI ອື່ນ ↗
+Google AI Mode	Google ໂໝດ AI
+Ask AI about this word	ຖາມ AI ກ່ຽວກັບຄຳນີ້

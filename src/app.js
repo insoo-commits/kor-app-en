@@ -1298,6 +1298,8 @@ if ("serviceWorker" in navigator && window.KO_SW){
     b.innerHTML = '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>';
     b.onclick = () => { if (XO){ try { XLATE.focus(); } catch (e) {} return; } XLATE.open(); }; hm.after(b); })(0);
   document.addEventListener("click", e => { if (!XO) return; const t = e.target.closest && e.target.closest("#dock .dkgo,#dock .dkgo1,#dock .dkch,#dock .dkmp"); if (t){ close(); try { history.replaceState(null, "", "#" + S.code); } catch (er) {} render(); } }, true);
+  /* v1.166.0 (= SpeakWorld v1.181–182, RYU 2026-12-15 "이기능을 그대로 Jey에 이식"): the AI에게 묻기 block (src/ai.js) finds and plays app sentences the same way as 번역 */
+  window.JY_AIX = {find, U, esc: escA, srv: SRV, tts: TTS[LG] || "en-US", name: me[1], open: () => open(true)};
   XLATE.button(document.querySelector("label.search"));
   if (location.hash === "#tr") open(false);
 })();
