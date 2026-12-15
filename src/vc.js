@@ -205,7 +205,7 @@ function topItem(its){ const sk = document.getElementById("stick"), T = sk && !s
  let j = its.findIndex(el => { const r = R(el); return r && r.top >= T - 8 && r.top < innerHeight * .75; });   // the first one that starts on screen
  if (j < 0) j = its.findIndex(el => { const r = R(el); return r && r.bottom > T + 24 && r.top < innerHeight * .75; });   // else one cut at the top
  return its[Math.max(0, j)]; }
-let fMd = null;
+let fMd = null, qf = 0;
 function run(k){
  /* v1.134.0: screen commands first leave whatever covers the page (settings sheet, intro, Search · Translate) */
  if (k === "sets"){ if (H.classList.contains("lsetson")){ window.LSETS && LSETS.close(); } else { if (P.mode && !P.paused) PL.togglePause(); window.LSETS && LSETS.open(); } flash(LAB[k]); return; }
@@ -239,7 +239,7 @@ function run(k){
   else { const el = k === "first" ? its[0] : topItem(its); if (md === "one"){ if (el.classList.contains("wcard")) PL.playCard(el); else PL.playSingle(el); } else PL.playBundle(md === "chain", el); } }
  else if (k === "nb" || k === "pb"){ /* v1.132.6 RYU: 건너/돌아 keep the way of listening (one line → first line of that 묶음 alone) */ const was = !!P.mode, md = was ? mdOf() : null; document.dispatchEvent(new KeyboardEvent("keydown", {key: k === "nb" ? "." : ",", code: k === "nb" ? "Period" : "Comma", bubbles: true, cancelable: true}));
   if (was) setTimeout(() => { if (P.mode) return; fMd = md; run("first"); }, 700); }
- flash(LAB[k]); }
+ if (!qf) flash(LAB[k]); }
 /* 제이야 */
 /* v1.132.1 RYU 2026-12-09 "말랑이와 제이는 좀 귀여운 목소리로": the answers are short recordings in the same cute child's voice as the intro greeting
    (img/jey/ans/*.mp3 = the app's own Korean clips, silence cut, pitched up ×1.26 with ffmpeg, like hi-ko.mp3); the device voice only if one fails */
@@ -318,6 +318,6 @@ const ROW = () => '<div class="row vcrow"><div class="lab">' + esc(X.nm) + '<spa
 new MutationObserver(() => { document.querySelectorAll("#lsets .passbody,#intro .pass .passbody").forEach(b => { if (b.querySelector(".vcrow")) return;
  const vr = b.querySelector("[data-voice]"), r = vr && vr.closest(".row"); if (r) r.insertAdjacentHTML("afterend", ROW()); else b.insertAdjacentHTML("beforeend", ROW()); }); }).observe(document.body, {childList: true, subtree: true});
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("#lsets [data-vc],#intro [data-vc]"); if (!b) return; e.preventDefault(); e.stopPropagation(); if (!SR) return; if (on) setOn(false); else if (get(OK)) setOn(true); else ask(); }, true);
-window.JC_VC = {on: () => on, set: setOn, heard};
+window.JC_VC = {on: () => on, set: setOn, heard, first: md => { fMd = md; qf = 1; try { run("first"); } finally { qf = 0; } }};
 if (sget(KEY) && get(OK) && SR){ on = true; asess(); H.classList.add("vcon"); idle(); start(); document.addEventListener("pointerdown", () => { if (on && !rec) start(); }, {once: true}); } else idle();
 })();

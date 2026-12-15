@@ -299,8 +299,8 @@ const hNorm = x => String(x || "").toLowerCase().replace(/[\s·,;/()~.…!?]+/g,
 function pnRow(code){
   const i = byCode.get(code), next = IDX[i + 1], prev = i > 0 ? IDX[i - 1] : null;
   return h("div", {class: "pnrow"},
-    prev ? h("button", {class: "pn pv", type: "button", onclick: () => go(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ordPill(prev[0]), h("span", {class: "nbt"}, prev[1]))) : h("span"),
-    next ? h("button", {class: "pn nx", type: "button", onclick: () => go(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음")), h("small", {class: "ko"}, ordPill(next[0]), h("span", {class: "nbt"}, next[1]))) : h("span"));
+    prev ? h("button", {class: "pn pv", type: "button", onclick: () => goKeep(prev[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "←"), h("b", null, "Previous ", h("span", {class: "ko"}, "이전 묶음")), h("small", {class: "ko"}, ordPill(prev[0]), h("span", {class: "nbt"}, prev[1]))) : h("span"),
+    next ? h("button", {class: "pn nx", type: "button", onclick: () => goKeep(next[0])}, h("span", {class: "nba", "aria-hidden": "true"}, "→"), h("b", null, "Next ", h("span", {class: "ko"}, "다음 묶음")), h("small", {class: "ko"}, ordPill(next[0]), h("span", {class: "nbt"}, next[1]))) : h("span"));
 }
 /* 듣기연습: the text is blurred until the learner has listened and taps 본문 보기 (RYU 2026-11-24) */
 const veilLbl = on => on ? ["Show text ", h("span", {class: "ko"}, "본문 보기")] : ["Hide text ", h("span", {class: "ko"}, "본문 가리기")];
@@ -858,6 +858,12 @@ function drawAll(){ drawStats(); drawGroups(); drawSubs(); drawControls(); rende
 /* RYU 2026-11-14: coming back to an area or sub-group reopens the lesson last opened there */
 function lastIn(m, k, rows){ const c = m && m[k]; return c && byCode.has(c) && c.startsWith(k + "-") ? c : rows[0][0]; }
 function go(code){ if (!byCode.has(code)) return; if (location.hash === "#" + code) route(); else location.hash = code; }
+/* v1.165.0 RYU 2026-12-15 (= SpeakWorld v1.180.0, "재생중에 이전/다음 묶음을 선택하면 같은 재생 조건으로 이전/다음 묶음의 첫 단어/문장이 재생되도록"):
+   ← Previous / Next → buttons, , . keys and the phone swipe keep the way of listening, like the voice commands 건너/돌아:
+   one line → the new bundle's first line alone (repeat count); 묶음 → 묶음 from its first line; 연속 → 연속. Only while sound plays (not paused). */
+let keepMd = null;
+function goKeep(code){ keepMd = P.mode && !P.paused ? (P.mode === "single" ? "one" : P.mode === "chain" ? "chain" : "bundle") : null; go(code); }
+function keepPlay(){ const m = keepMd; keepMd = null; if (m) setTimeout(() => { if (!P.mode && window.JC_VC && JC_VC.first) JC_VC.first(m); }, 300); }
 /* v1.56.0 (RYU 2026-12-01, 개선안 2-1): while the intro is up, only this lesson's sound is fetched (the intro's sample uses it);
    the next lesson's (about 300 KB on a first visit) waits until the intro closes (intro.js calls JC.warmNext) */
 const introUp = () => { const r = document.documentElement.classList; return r.contains("introon") || r.contains("introwait"); };
@@ -867,7 +873,7 @@ async function route(){
   if (byCode.has(name)) S.code = name;
   (S.lastA = S.lastA || {})[areaOf(S.code)] = S.code; (S.lastS = S.lastS || {})[subOf(S.code)] = S.code;
   if (P.nav) P.nav = false; else stopPlay();
-  quiz = null; save(); drawAll(); drawMine();
+  quiz = null; save(); drawAll(); drawMine(); keepPlay();
   ST.lesson(S.code, c => { track(c); save(); drawMine(); drawSubs(); });   // 10 s on screen: statistics + 내 학습 record (core stats v1.1, RYU 2026-11-28)
   { const c = S.code; AP.warm(c).then(() => { if (S.code === c && !introUp()) warmNext(); }); }   // this lesson's sound, then the next one's (for 연속 재생)
   const a = areaOf(S.code);
@@ -898,7 +904,7 @@ function setSayLo(v){ S.sayLo = !!v; save(); const c = $("loChk"); if (c) c.chec
 { const c = $("loChk"); if (c){ c.checked = S.sayLo !== false; c.addEventListener("change", () => { setSayLo(c.checked); try { c.blur(); } catch (e) {} }); } }
 /* the keys themselves: the shared part src/core/keys.js (2026-11-28); help-card words in src/app-config.js */
 KBD.init({busy: () => !!query, playing: () => !!P.mode, stop: stopPlay, voice: () => setSayLo(S.sayLo === false),
-  lesson: d => { const i = byCode.get(S.code); go(IDX[(i + d + IDX.length) % IDX.length][0]); window.scrollTo(0, 0); },
+  lesson: d => { const i = byCode.get(S.code); goKeep(IDX[(i + d + IDX.length) % IDX.length][0]); window.scrollTo(0, 0); },
   play: chain => playBundle(chain), pause: togglePause, hold: () => { if (P.mode === "single") return; P.hold = !P.hold; if (P.paused) togglePause(); }, skip: d => skipBy(d)});
 /* phones show short Korean option text (2회, x 1.0) so tabs, count and speed fit on one line (RYU 2026-11-22, v2.31) */
   { const mq = matchMedia("(max-width:560px)"), lab = () => { for (const o of $("repSel").options) o.textContent = o.value === "0" ? "∞" : o.value + "×";   /* v1.98.2 RYU 2026-12-05: phones too (the ⇄ icon + 2×, like PC; 회 was Korean only) */
