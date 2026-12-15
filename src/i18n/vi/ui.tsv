@@ -462,3 +462,46 @@ Go to lesson	Đến bài học
 {n} more in this lesson	Còn {n} câu trong bài này
 {n} more	Thêm {n} mục
 Others	Khác
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	Hỏi AI
+Free	Miễn phí
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	Hỏi bằng tiếng của bạn những gì ứng dụng không có: cách nói, ngữ pháp, văn hóa Hàn Quốc.
+You need an internet connection	Cần kết nối internet
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	Chỉ hỏi AI được khi có mạng. Bật Wi-Fi hoặc dữ liệu là hỏi được ngay.
+Meanwhile, use Search above to find words and sentences you learned.	Trong lúc đó, hãy dùng Tìm ở trên để tìm từ và câu đã học.
+You can ask when you are online	Có mạng thì hỏi được
+Ask in your language	Hỏi bằng tiếng của bạn
+Question for the AI	Câu hỏi cho AI
+{n} questions left today	Hôm nay còn hỏi được {n} lần
+No questions left today	Hôm nay đã hết lượt hỏi
+Asking…	Đang hỏi…
+Ask	Hỏi
+Quick questions	Hỏi nhanh
+Try asking	Thử hỏi
+Call a waiter	Gọi phục vụ
+How do I call a waiter in a Korean restaurant?	Ở nhà hàng Hàn Quốc gọi phục vụ thế nào?
+More polite	Lịch sự hơn
+How do I greet a professor politely in Korean?	Chào giáo sư một cách lịch sự bằng tiếng Hàn thế nào?
+Korean manners	Phép lịch sự ở Hàn
+What manners should a foreign student know in Korea?	Du học sinh ở Hàn Quốc cần biết những phép lịch sự nào?
+Pronunciation tips	Mẹo phát âm
+Which Korean sounds are hard for speakers of my language, and how do I say them?	Âm tiếng Hàn nào khó với người nói tiếng của tôi, và phát âm thế nào?
+When to use it?	Khi nào dùng?
+When do I use {w}? Please give an example.	Khi nào dùng {w}? Cho tôi một câu ví dụ.
+How do I say {w} more politely?	Nói {w} lịch sự hơn thế nào?
+Similar words	Từ tương tự
+What words are similar to {w}, or opposite?	Có những từ nào giống hoặc trái nghĩa với {w}?
+Gestures · manners	Cử chỉ · phép lịch sự
+Are there gestures or manners that go with {w}?	Khi nói {w} có cử chỉ hay phép lịch sự nào đi kèm không?
+Jey AI	Jey AI
+thinking…	đang nghĩ…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	Lượt hỏi AI miễn phí chung của mọi người hôm nay đã hết. Sau 9 giờ sáng (giờ Hàn Quốc) có thể hỏi lại. Hãy thử AI khác bên dưới.
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	Bạn đã dùng hết 20 lượt hỏi hôm nay trên thiết bị này. Hãy hỏi lại vào ngày mai, hoặc thử AI khác bên dưới.
+The internet connection dropped, so no answer came. Tap again when you are online.	Mất kết nối internet nên chưa nhận được câu trả lời. Có mạng thì chạm lại nhé.
+The AI server is not connected yet. Please try another AI below.	Máy chủ AI chưa được kết nối. Hãy thử AI khác bên dưới.
+No answer came. Please ask again in a moment.	Chưa nhận được câu trả lời. Hãy hỏi lại sau một lát.
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	Câu trả lời của AI có thể sai. Việc quan trọng (bệnh viện, an toàn) hãy dùng câu trong ứng dụng hoặc hỏi lại người Hàn.
+In the app · go to this lesson ›	Có trong ứng dụng · đến bài này ›
+Ask another AI ↗	Hỏi AI khác ↗
+Google AI Mode	Google Chế độ AI
+Ask AI about this word	Hỏi AI về từ này

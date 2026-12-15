@@ -462,3 +462,46 @@ Go to lesson	पाठ पर जाएँ
 {n} more in this lesson	इस पाठ में {n} और
 {n} more	{n} और
 Others	अन्य
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI से पूछें
+Free	मुफ़्त
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	ऐप में जो नहीं है, अपनी भाषा में पूछें: वाक्यांश, व्याकरण, कोरियाई संस्कृति।
+You need an internet connection	इंटरनेट कनेक्शन चाहिए
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI सवाल सिर्फ़ ऑनलाइन होने पर चलते हैं। Wi-Fi या डेटा चालू करें और तुरंत पूछें।
+Meanwhile, use Search above to find words and sentences you learned.	तब तक ऊपर खोजें से सीखे हुए शब्द और वाक्य ढूँढें।
+You can ask when you are online	ऑनलाइन होने पर पूछ सकते हैं
+Ask in your language	अपनी भाषा में पूछें
+Question for the AI	AI के लिए सवाल
+{n} questions left today	आज {n} सवाल और पूछ सकते हैं
+No questions left today	आज के सवाल ख़त्म
+Asking…	पूछ रहे हैं…
+Ask	पूछें
+Quick questions	झटपट सवाल
+Try asking	ऐसे पूछें
+Call a waiter	वेटर को बुलाना
+How do I call a waiter in a Korean restaurant?	कोरियाई रेस्तराँ में वेटर को कैसे बुलाऊँ?
+More polite	और विनम्र
+How do I greet a professor politely in Korean?	कोरियाई में प्रोफ़ेसर को विनम्रता से कैसे नमस्ते कहूँ?
+Korean manners	कोरियाई शिष्टाचार
+What manners should a foreign student know in Korea?	कोरिया में विदेशी छात्र को कौन-से शिष्टाचार पता होने चाहिए?
+Pronunciation tips	उच्चारण के टिप्स
+Which Korean sounds are hard for speakers of my language, and how do I say them?	मेरी भाषा बोलने वालों के लिए कौन-सी कोरियाई ध्वनियाँ कठिन हैं, और उन्हें कैसे बोलें?
+When to use it?	कब इस्तेमाल करें?
+When do I use {w}? Please give an example.	{w} कब इस्तेमाल करते हैं? एक उदाहरण दीजिए।
+How do I say {w} more politely?	{w} को और विनम्रता से कैसे कहें?
+Similar words	मिलते-जुलते शब्द
+What words are similar to {w}, or opposite?	{w} से मिलते-जुलते या उलटे शब्द कौन-से हैं?
+Gestures · manners	इशारे · शिष्टाचार
+Are there gestures or manners that go with {w}?	{w} कहते समय कोई इशारा या शिष्टाचार होता है?
+Jey AI	Jey AI
+thinking…	सोच रहा है…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	आज सबके लिए मुफ़्त AI सवाल ख़त्म हो गए। सुबह 9 बजे (कोरिया समय) के बाद फिर पूछ सकते हैं। नीचे कोई दूसरा AI आज़माएँ।
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	इस डिवाइस पर आज के 20 सवाल ख़त्म हो गए। कल फिर पूछें, या नीचे कोई दूसरा AI आज़माएँ।
+The internet connection dropped, so no answer came. Tap again when you are online.	इंटरनेट कट गया, इसलिए जवाब नहीं आया। ऑनलाइन होने पर फिर टैप करें।
+The AI server is not connected yet. Please try another AI below.	AI सर्वर अभी जुड़ा नहीं है। नीचे कोई दूसरा AI आज़माएँ।
+No answer came. Please ask again in a moment.	जवाब नहीं आया। थोड़ी देर बाद फिर पूछें।
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI के जवाब ग़लत हो सकते हैं। ज़रूरी बातों (अस्पताल, सुरक्षा) में ऐप के वाक्य इस्तेमाल करें या किसी कोरियाई से दोबारा पूछें।
+In the app · go to this lesson ›	ऐप में है · इस पाठ पर जाएँ ›
+Ask another AI ↗	दूसरे AI से पूछें ↗
+Google AI Mode	Google AI मोड
+Ask AI about this word	इस शब्द के बारे में AI से पूछें

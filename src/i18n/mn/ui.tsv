@@ -461,3 +461,46 @@ Go to lesson	Хичээл рүү очих
 {n} more in this lesson	Энэ хичээлд дахиад {n}
 {n} more	Дахиад {n}
 Others	Бусад
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI-аас асуух
+Free	Үнэгүй
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	Аппад байхгүй зүйлээ өөрийн хэлээр асуугаарай: хэллэг, дүрэм, Солонгосын соёл.
+You need an internet connection	Интернэт холболт хэрэгтэй
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI асуулт зөвхөн интернэттэй үед ажиллана. Wi-Fi эсвэл дата асаагаад шууд асуугаарай.
+Meanwhile, use Search above to find words and sentences you learned.	Энэ хооронд дээрх Хайлтаар сурсан үг, өгүүлбэрээ хайгаарай.
+You can ask when you are online	Интернэттэй үед асууж болно
+Ask in your language	Өөрийн хэлээр асуугаарай
+Question for the AI	AI-д тавих асуулт
+{n} questions left today	Өнөөдөр дахиад {n} асуулт асууж болно
+No questions left today	Өнөөдрийн асуулт дууслаа
+Asking…	Асууж байна…
+Ask	Асуух
+Quick questions	Түргэн асуулт
+Try asking	Ингэж асуугаарай
+Call a waiter	Зөөгч дуудах
+How do I call a waiter in a Korean restaurant?	Солонгос ресторанд зөөгчийг яаж дууддаг вэ?
+More polite	Илүү эелдэг
+How do I greet a professor politely in Korean?	Профессорт солонгосоор яаж эелдэг мэндлэх вэ?
+Korean manners	Солонгос ёс заншил
+What manners should a foreign student know in Korea?	Солонгост гадаад оюутан ямар ёс заншил мэдэх ёстой вэ?
+Pronunciation tips	Дуудлагын зөвлөгөө
+Which Korean sounds are hard for speakers of my language, and how do I say them?	Миний хэлээр ярьдаг хүмүүст солонгос хэлний ямар авиа хэцүү вэ, яаж дуудах вэ?
+When to use it?	Хэзээ хэрэглэх вэ?
+When do I use {w}? Please give an example.	{w}-г хэзээ хэрэглэдэг вэ? Жишээ өгүүлбэр өгөөч.
+How do I say {w} more politely?	{w}-г илүү эелдэг яаж хэлэх вэ?
+Similar words	Ойролцоо үг
+What words are similar to {w}, or opposite?	{w}-тэй ойролцоо эсвэл эсрэг утгатай үг юу вэ?
+Gestures · manners	Дохио зангаа · ёс
+Are there gestures or manners that go with {w}?	{w} гэж хэлэхэд дагалддаг дохио зангаа, ёс бий юу?
+Jey AI	Jey AI
+thinking…	бодож байна…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	Өнөөдөр бүгдэд зориулсан үнэгүй AI асуулт дууслаа. Өглөөний 9 цагаас (Солонгосын цагаар) хойш дахин асууж болно. Доорх өөр AI-г туршаарай.
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	Энэ төхөөрөмж дээр өнөөдрийн 20 асуултаа ашиглачихлаа. Маргааш дахин асуух эсвэл доорх өөр AI-г туршаарай.
+The internet connection dropped, so no answer came. Tap again when you are online.	Интернэт тасарсан тул хариулт ирсэнгүй. Интернэттэй болохоор дахин дарна уу.
+The AI server is not connected yet. Please try another AI below.	AI сервер хараахан холбогдоогүй байна. Доорх өөр AI-г туршаарай.
+No answer came. Please ask again in a moment.	Хариулт ирсэнгүй. Түр хүлээгээд дахин асуугаарай.
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI-ийн хариулт буруу байж болно. Чухал зүйлд (эмнэлэг, аюулгүй байдал) аппын өгүүлбэрийг ашиглах эсвэл солонгос хүнээс дахин тодруулаарай.
+In the app · go to this lesson ›	Аппад байгаа · энэ хичээл рүү ›
+Ask another AI ↗	Өөр AI-аас асуух ↗
+Google AI Mode	Google AI горим
+Ask AI about this word	Энэ үгийн талаар AI-аас асуух

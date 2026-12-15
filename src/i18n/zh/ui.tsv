@@ -462,3 +462,46 @@ Go to lesson	去这一课
 {n} more in this lesson	本课还有 {n} 句
 {n} more	还有 {n} 条
 Others	其他
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	问AI
+Free	免费
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	应用里没有的，用你的语言问吧：表达、语法、韩国文化都可以。
+You need an internet connection	需要连接网络
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI提问只能在联网时使用。打开Wi-Fi或移动数据就能马上问。
+Meanwhile, use Search above to find words and sentences you learned.	这期间可以用上面的查找，找学过的单词和句子。
+You can ask when you are online	联网后就能提问
+Ask in your language	用你的语言提问
+Question for the AI	要问AI的问题
+{n} questions left today	今天还能问{n}次
+No questions left today	今天的提问次数已用完
+Asking…	正在提问…
+Ask	提问
+Quick questions	快速提问
+Try asking	可以这样问
+Call a waiter	叫服务员
+How do I call a waiter in a Korean restaurant?	在韩国餐厅怎么叫服务员？
+More polite	更礼貌
+How do I greet a professor politely in Korean?	用韩语怎么礼貌地向教授问好？
+Korean manners	韩国礼节
+What manners should a foreign student know in Korea?	外国留学生在韩国应该注意哪些礼节？
+Pronunciation tips	发音要领
+Which Korean sounds are hard for speakers of my language, and how do I say them?	对说我的语言的人来说，哪些韩语发音比较难？怎么发？
+When to use it?	什么时候用？
+When do I use {w}? Please give an example.	{w}什么时候用？请举个例句。
+How do I say {w} more politely?	{w}怎么说更礼貌？
+Similar words	相似词
+What words are similar to {w}, or opposite?	和{w}相似或相反的词有哪些？
+Gestures · manners	手势·礼节
+Are there gestures or manners that go with {w}?	说{w}时有什么相应的手势或礼节吗？
+Jey AI	Jey AI
+thinking…	思考中…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	今天大家共用的免费AI提问已经用完了。韩国时间上午9点后可以再问。请试试下面的其他AI。
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	这台设备今天的20次提问已用完。请明天再问，或试试下面的其他AI。
+The internet connection dropped, so no answer came. Tap again when you are online.	网络断开了，没有收到回答。联网后请再点一次。
+The AI server is not connected yet. Please try another AI below.	AI服务器还没有连接。请试试下面的其他AI。
+No answer came. Please ask again in a moment.	没有收到回答。请稍后再问。
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI的回答可能有错。医院、安全等重要的事，请用应用里的句子，或向韩国人再确认一下。
+In the app · go to this lesson ›	应用里有 · 去这一课 ›
+Ask another AI ↗	问其他AI ↗
+Google AI Mode	Google AI 模式
+Ask AI about this word	就这个词问AI

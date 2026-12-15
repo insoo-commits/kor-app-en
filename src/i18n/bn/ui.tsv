@@ -462,3 +462,46 @@ Go to lesson	পাঠে যান
 {n} more in this lesson	এই পাঠে আরও {n}টি
 {n} more	আরও {n}টি
 Others	অন্যান্য
+# v1.166.0 AI에게 묻기 (Claude's translations, need a native check)
+Ask AI	AI-কে জিজ্ঞাসা
+Free	ফ্রি
+Ask anything the app doesn't have, in your language: expressions, grammar, Korean culture.	অ্যাপে যা নেই তা নিজের ভাষায় জিজ্ঞাসা করুন: অভিব্যক্তি, ব্যাকরণ, কোরীয় সংস্কৃতি।
+You need an internet connection	ইন্টারনেট সংযোগ দরকার
+AI questions work only when you are online. Turn on Wi-Fi or data and ask right away.	AI প্রশ্ন কেবল অনলাইনে কাজ করে। Wi-Fi বা ডেটা চালু করে এখনই জিজ্ঞাসা করুন।
+Meanwhile, use Search above to find words and sentences you learned.	এর মধ্যে উপরের খুঁজুন দিয়ে শেখা শব্দ ও বাক্য খুঁজুন।
+You can ask when you are online	অনলাইনে থাকলে জিজ্ঞাসা করা যাবে
+Ask in your language	নিজের ভাষায় জিজ্ঞাসা করুন
+Question for the AI	AI-এর জন্য প্রশ্ন
+{n} questions left today	আজ আর {n}টি প্রশ্ন করা যাবে
+No questions left today	আজকের প্রশ্ন শেষ
+Asking…	জিজ্ঞাসা করা হচ্ছে…
+Ask	জিজ্ঞাসা
+Quick questions	দ্রুত প্রশ্ন
+Try asking	এভাবে জিজ্ঞাসা করুন
+Call a waiter	ওয়েটার ডাকা
+How do I call a waiter in a Korean restaurant?	কোরিয়ান রেস্তোরাঁয় ওয়েটারকে কীভাবে ডাকব?
+More polite	আরও ভদ্রভাবে
+How do I greet a professor politely in Korean?	কোরিয়ান ভাষায় অধ্যাপককে ভদ্রভাবে কীভাবে অভিবাদন জানাব?
+Korean manners	কোরিয়ার শিষ্টাচার
+What manners should a foreign student know in Korea?	কোরিয়ায় বিদেশি শিক্ষার্থীর কোন শিষ্টাচার জানা উচিত?
+Pronunciation tips	উচ্চারণের কৌশল
+Which Korean sounds are hard for speakers of my language, and how do I say them?	আমার ভাষাভাষীদের জন্য কোন কোরিয়ান ধ্বনি কঠিন, আর কীভাবে বলব?
+When to use it?	কখন ব্যবহার হয়?
+When do I use {w}? Please give an example.	{w} কখন ব্যবহার করি? একটি উদাহরণ দিন।
+How do I say {w} more politely?	{w} আরও ভদ্রভাবে কীভাবে বলব?
+Similar words	সমার্থক শব্দ
+What words are similar to {w}, or opposite?	{w}-এর মতো বা বিপরীত শব্দ কী কী?
+Gestures · manners	অঙ্গভঙ্গি · শিষ্টাচার
+Are there gestures or manners that go with {w}?	{w} বলার সময় কোনো অঙ্গভঙ্গি বা শিষ্টাচার আছে কি?
+Jey AI	Jey AI
+thinking…	ভাবছে…
+Today's free AI questions for everyone are used up. You can ask again after 9 a.m. (Korea time). Try another AI below.	আজ সবার জন্য বিনামূল্যের AI প্রশ্ন শেষ। সকাল ৯টার (কোরিয়ার সময়) পর আবার জিজ্ঞাসা করা যাবে। নিচের অন্য AI ব্যবহার করে দেখুন।
+You have used today's 20 questions on this device. Please ask again tomorrow, or try another AI below.	এই ডিভাইসে আজকের ২০টি প্রশ্ন শেষ। কাল আবার জিজ্ঞাসা করুন, বা নিচের অন্য AI ব্যবহার করে দেখুন।
+The internet connection dropped, so no answer came. Tap again when you are online.	ইন্টারনেট সংযোগ বিচ্ছিন্ন হয়েছে, তাই উত্তর আসেনি। অনলাইনে এলে আবার চাপুন।
+The AI server is not connected yet. Please try another AI below.	AI সার্ভার এখনও যুক্ত হয়নি। নিচের অন্য AI ব্যবহার করে দেখুন।
+No answer came. Please ask again in a moment.	উত্তর আসেনি। একটু পরে আবার জিজ্ঞাসা করুন।
+AI answers can be wrong. For important things (hospital, safety), use the app's sentences or check with a Korean.	AI-এর উত্তর ভুল হতে পারে। গুরুত্বপূর্ণ বিষয়ে (হাসপাতাল, নিরাপত্তা) অ্যাপের বাক্য ব্যবহার করুন বা কোনো কোরিয়ানের কাছে আবার নিশ্চিত হন।
+In the app · go to this lesson ›	অ্যাপে আছে · এই পাঠে যান ›
+Ask another AI ↗	অন্য AI-কে জিজ্ঞাসা ↗
+Google AI Mode	Google AI মোড
+Ask AI about this word	এই শব্দ নিয়ে AI-কে জিজ্ঞাসা
