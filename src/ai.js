@@ -95,7 +95,12 @@
   let WT = 0; const wallSoon = () => { cancelAnimationFrame(WT); WT = requestAnimationFrame(wallTop); };
   try { new MutationObserver(wallSoon).observe($("app") || document.body, {childList: true, subtree: true}); } catch (e) {} addEventListener("resize", wallSoon); wallSoon();
   /* PC/pad: beside 단어 반복 on its row, unless that covers the word; else (and on phones) under 단어 반복, the pair centred in the head */
-  function place(h){ const a = h.querySelector(".aiask"), sp = h.querySelector(".wrep"); if (!a || !sp || !h.isConnected) return; wall1(sp);
+  /* v1.166.1 (RYU "AI 버튼의 초기 배경 색을 단어 반복 버튼과 같은 색으로"): rest look copied from 단어 반복, again when the theme changes */
+  function paint(h){ const a = h.querySelector(".aiask"), sp = h.querySelector(".wrep"); if (!a || !sp || sp.classList.contains("on") || sp.classList.contains("act")) return; const c = getComputedStyle(sp);
+    a.style.setProperty("--aibg", c.backgroundColor); a.style.setProperty("--aibi", c.backgroundImage); a.style.setProperty("--aibd", c.borderTopColor); }
+  try { new MutationObserver(() => setTimeout(() => document.querySelectorAll(HS).forEach(paint), 80)).observe(R, {attributes: true, attributeFilter: ["data-theme", "class"]}); } catch (e) {}
+  function place(h){ place0(h); paint(h); }
+  function place0(h){ const a = h.querySelector(".aiask"), sp = h.querySelector(".wrep"); if (!a || !sp || !h.isConnected) return; wall1(sp);
     h.style.removeProperty("padding-bottom"); if (sp.__aiM){ sp.style.removeProperty("translate"); sp.__aiM = 0; } a.classList.remove("below");   // PC/pad margin-top belongs to core align.js (letter-top line-up): never touch it here a.style.cssText = "";
     const hr = h.getBoundingClientRect(), s = sp.getBoundingClientRect(); if (!hr.width || !s.width) return; const z = hr.height / (h.offsetHeight || hr.height) || 1;
     if (innerWidth > 600){ const ic = sp.querySelector("svg"), c = ic ? ic.getBoundingClientRect() : s, cy = (c.top + c.bottom) / 2, ah = s.height / z;
