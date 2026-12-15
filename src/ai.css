@@ -81,3 +81,5 @@ html body #app#app#app #view .word.wc>.line.head.wh>.aiask{position:absolute!imp
 /* RYU 2026-12-15 ("AI 버튼은 마우스 온 안되니까 수정필요"): the one button hover on the word-card AI button */
 @media (hover:hover){html body #app#app #view .word.wc>.line.head.wh>.aiask:hover{background:color-mix(in srgb,var(--lc) 14%,var(--sheet))!important;border-color:color-mix(in srgb,var(--lc) 70%,transparent)!important;color:var(--lc)!important}}
 html body #app #view .word.wc>.line.head.wh>.aiask{font-weight:600}
+/* v1.166.1 RYU 2026-12-15: AI button at rest = 단어 반복's background and edge (src/ai.js paint()); hovering AI no longer lights the head's speaker (fam.css :has(.aiask:hover)) */
+html body #app#app #view .word.wc>.line.head.wh>.aiask{background-color:var(--aibg,var(--sheet));background-image:var(--aibi,none);border-color:var(--aibd,color-mix(in srgb,var(--lc) 45%,transparent))}
