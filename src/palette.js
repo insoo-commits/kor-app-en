@@ -16,7 +16,8 @@ const HUES = {
   mn: {h: 236, k: 1.15, name: "몽골 · 국기 파랑(푸른 하늘)"},
   hi: {h: 58, k: 1.15, name: "인도 · 국기 사프란"},
   my: {h: 86, k: 1.0, name: "미얀마 · 국기 노랑"},
-  lo: {h: 270, k: 1.1, name: "라오스 · 국기 파랑"}
+  /* v1.167.0 (RYU 2026-12-16): Lao = 호박 금 #8C5A10 (golden Buddha statues), same as SpeakWorld; l lifts it to that brightness */
+  lo: {h: 70, k: 0.94, l: 0.0675, name: "라오스 · 금불상 호박 금"}
 };
 const lin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
 const gam = c => { const v = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055; return v * 255; };
@@ -32,7 +33,9 @@ function fromLch(L, C, H){
   return [gam(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s), gam(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s), gam(-0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s)];
 }
 function turn(rgb, t){
-  const [L, C] = toLch(...rgb);
+  let [L, C] = toLch(...rgb);
+  /* v1.167.0 (RYU 2026-12-16, Lao gold): t.l lifts mid tones (main colours) by up to l; near-white and dark backgrounds stay */
+  if (t.l){ const up = Math.min(1, Math.max(0, (L - 0.3) / 0.12)), down = Math.min(1, Math.max(0, (0.92 - L) / 0.3)); L += t.l * up * down; }
   let c = C * t.k, out;
   for (let i = 0; i < 60; i++){ out = fromLch(L, c, t.h); if (out.every(v => v >= -0.5 && v <= 255.5)) break; c *= 0.94; }
   return out.map(v => Math.max(0, Math.min(255, Math.round(v))));
