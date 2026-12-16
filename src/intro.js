@@ -532,7 +532,12 @@ window.LSETS = {open: setsOpen, close: setsClose};
    ① the bottom dock gets an install button after ⚙ (icon + x.inst), ② the ⚙ sheet starts with the intro's 앱 설치 row (x.dla / x.dlad).
    Tap = the browser's install prompt (Chrome/Edge/Android) or a small sheet with this device's steps (x.steps, the intro's own texts). CSS src/ai.css end. */
 const DLI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
-function instRow(){ if (standalone) return ""; const x = t();
+/* v1.168.1 (RYU 2026-12-16 "PC에서 설치했는데 설치 버튼이 다시 나옴", = SpeakWorld v1.189.1): installed but opened in a browser tab is still a browser.
+   Chrome/Edge/Android only send beforeinstallprompt while NOT installed → there the door waits for it; Safari shows it as before; an install here is remembered. */
+const BIPOK = "onbeforeinstallprompt" in window;
+function instNeed(){ let done = false; try { done = localStorage.getItem("kolearn-en-inst-done") === "1"; } catch (e) {} return !standalone && !done && (!BIPOK || !!bip); }
+window.addEventListener("beforeinstallprompt", () => { try { localStorage.removeItem("kolearn-en-inst-done"); } catch (e) {} setTimeout(() => dkInst(0), 0); });
+function instRow(){ if (!instNeed()) return ""; const x = t();
   return `<div class="jcinrow"><img src="icon-192.png" alt=""><span class="t"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span><button type="button" class="jcinb" data-jcinst>${DLI}<span>${esc(x.inst)}</span></button></div>`; }
 let ibox = null;
 function instClose(){ if (ibox){ ibox.remove(); ibox = null; } document.documentElement.classList.remove("jcinston"); }
@@ -544,19 +549,20 @@ function instHow(){ instClose(); const x = t(), d = RDEV, k0 = os[d] === "atab" 
     ${detectChip(d)}<ol class="jcist">${st}</ol>
     <div class="jcift"><button type="button" class="jciok" data-jcinst-close>${esc(CLOSE[lang] || CLOSE.en)}</button></div></div>`;
   document.body.appendChild(ibox); document.documentElement.classList.add("jcinston"); }
-function instHide(){ document.querySelectorAll("#dock .dkinst, #lsets .jcinrow").forEach(e => e.remove()); }
+function instHide(){ try { localStorage.setItem("kolearn-en-inst-done", "1"); } catch (e) {} document.querySelectorAll("#dock .dkinst, #lsets .jcinrow").forEach(e => e.remove()); }
 function instGo(){ if (bip){ const e = bip; e.prompt(); e.userChoice.then(r => { bip = null; if (r && r.outcome === "accepted") instHide(); }, () => {}); } else instHow(); }
 window.addEventListener("appinstalled", instHide);
 document.addEventListener("click", ev => { const b = ev.target.closest && ev.target.closest("[data-jcinst],[data-jcinst-close]"); if (!b) return;
   ev.preventDefault(); ev.stopPropagation(); if (b.hasAttribute("data-jcinst-close")) instClose(); else { setsClose(); instGo(); } }, true);
 document.addEventListener("keydown", ev => { if (ibox && ev.key === "Escape"){ ev.preventDefault(); ev.stopImmediatePropagation(); instClose(); } }, true);
-if (!standalone) (function dkInst(n){ const s = document.querySelector("#dock .dkset"); if (!s){ if (n < 40) setTimeout(() => dkInst(n + 1), 250); return; }
+function dkInst(n){ if (!instNeed()) return; const s = document.querySelector("#dock .dkset"); if (!s){ if (n < 40) setTimeout(() => dkInst(n + 1), 250); return; }
   const bar = s.parentNode; if (bar.querySelector(".dkinst")) return;
   const b = document.createElement("button"); b.type = "button"; b.className = "dkinst"; b.setAttribute("data-jcinst", "");
   const lab = () => { const x = t(); b.setAttribute("aria-label", x.dla); b.title = x.dla; b.innerHTML = `<span class="ico">${DLI}</span><span class="lb2">${esc(x.inst)}</span>`; }; lab();
   s.after(b);
   /* core phone.js moves ⚙ back after 🔍; the install button follows it */
-  new MutationObserver(() => { const g = bar.querySelector(".dkset"); if (g && g.nextElementSibling !== b) g.after(b); }).observe(bar, {childList: true}); })(0);
+  new MutationObserver(() => { const g = bar.querySelector(".dkset"); if (g && g.nextElementSibling !== b) g.after(b); }).observe(bar, {childList: true}); }
+dkInst(0);
 document.addEventListener("keydown", ev => { if (box && ev.key === "Escape"){ if (lmenu){ lmenu = false; render(); } else close(); } }, true);
 
 /* the video card (intro and 도움말): the picture turns into the YouTube player in place */
