@@ -83,3 +83,36 @@ html body #app#app#app #view .word.wc>.line.head.wh>.aiask{position:absolute!imp
 html body #app #view .word.wc>.line.head.wh>.aiask{font-weight:600}
 /* v1.166.1 RYU 2026-12-15: AI button at rest = 단어 반복's background and edge (src/ai.js paint()); hovering AI no longer lights the head's speaker (fam.css :has(.aiask:hover)) */
 html body #app#app #view .word.wc>.line.head.wh>.aiask{background-color:var(--aibg,var(--sheet));background-image:var(--aibi,none);border-color:var(--aibd,color-mix(in srgb,var(--lc) 45%,transparent))}
+/* v1.168.0 RYU 2026-12-16 (= SpeakWorld v1.189.0): install door inside the app (src/intro.js instRow / instHow / dkInst), browser only, never in the installed app.
+   Dock install button = round like ⌂ 🔍 ⚙ with a small label; ⚙ sheet top row = the intro's 앱 설치 row; #jcinst = steps sheet. Narrow phones: dock buttons shrink so the row fits. */
+html body #dock .dkbar>.dkinst{width:46px!important;min-width:46px!important;padding:0 2px!important;justify-content:center!important;border-radius:999px!important;margin:0!important;flex-direction:column!important;gap:1px!important;overflow:hidden}
+html body #dock .dkbar>.dkinst .ico,html body #dock .dkbar>.dkinst .ico svg{width:17px!important;height:17px!important}
+#dock .dkinst .lb2{font-size:10px;font-weight:700;line-height:1.05;letter-spacing:-.02em;color:var(--accent);max-width:100%;overflow:hidden;text-overflow:clip;white-space:nowrap;font-family:var(--tf,inherit)}
+@media (min-width:601px){html body #dock#dock .dkbar>.dkinst{width:52px!important;min-width:52px!important}html body #dock#dock .dkbar>.dkinst .ico,html body #dock#dock .dkbar>.dkinst .ico svg{width:20px!important;height:20px!important}#dock .dkinst .lb2{font-size:11px}}
+#dock.play .dkinst{display:none!important}
+@media (max-width:380px){html body #dock#dock .dkbar{gap:3px!important;padding:5px 4px!important}html body #dock#dock .dkbar>button:not(.dkmin){height:42px!important}
+ html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkinst,.dkst){width:42px!important;min-width:42px!important}
+ html body #dock#dock .dkpair{gap:3px;margin-left:1px}html body #dock#dock .dkpair button{height:42px;min-width:52px;padding:2px 6px 3px}html body #dock#dock .dkbar>.dkmin{min-width:24px!important;width:24px!important;padding:0!important}}
+@media (max-width:340px){html body #dock#dock .dkbar>button:not(.dkmin){height:38px!important}html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkinst,.dkst){width:38px!important;min-width:38px!important}
+ html body #dock#dock .dkpair button{height:38px;min-width:46px;padding:2px 4px 3px}html body #dock#dock .dkpair .lb{font-size:10px}}
+#lsets .jcinrow{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 8%,var(--sheet,#fff)),var(--sheet,#fff))}
+#lsets .jcinrow img,#jcinst .jcihd img{width:40px;height:40px;border-radius:10px;flex:none}
+#lsets .jcinrow .t{flex:1;min-width:0;display:grid;gap:2px}#lsets .jcinrow b{font-size:15px;color:var(--ink)}#lsets .jcinrow small{font-size:12.5px;color:var(--muted);line-height:1.35}
+.jcinb{flex:none;height:38px;min-width:64px;padding:0 14px;border-radius:12px;border:0;background:var(--accent);color:#fff;font:inherit;font-weight:700;font-size:14.5px;display:inline-flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;white-space:nowrap}
+:root[data-theme="dark"] .jcinb{color:#10151d}
+.jcinb svg{width:16px;height:16px;flex:none}
+#jcinst{position:fixed;inset:0;z-index:85;font-family:var(--tf,inherit)}
+#jcinst .jcibg{position:absolute;inset:0;background:rgba(10,20,40,.4)}:root[data-theme="dark"] #jcinst .jcibg{background:rgba(0,0,0,.66)}
+#jcinst .jcip{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));width:calc(100vw - 32px);max-width:400px;max-height:calc(100% - 70px);overflow:auto;box-sizing:border-box;background:var(--sheet,#fff);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:20px;padding:18px 18px 14px;box-shadow:0 12px 40px rgba(0,0,0,.22)}
+@media (min-width:601px){#jcinst .jcip{top:50%;bottom:auto;transform:translate(-50%,-50%)}}
+#jcinst .jcihd{display:flex;align-items:center;gap:12px;margin-bottom:12px}#jcinst .jcihd img{width:46px;height:46px;border-radius:12px}
+#jcinst h3{margin:0;font-size:18px}#jcinst .jcihd p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+#jcinst .detect{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 5px;margin-bottom:10px}
+#jcinst .detect i{width:20px;height:20px;display:grid;place-items:center;font-style:normal;color:var(--accent)}#jcinst .detect i svg{width:13px;height:13px}#jcinst .detect b{color:var(--ink)}
+#jcinst .jcist{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:s}
+#jcinst .jcist li{counter-increment:s;display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45}
+#jcinst .jcist li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:1px}
+#jcinst .kbd{display:inline-flex;vertical-align:-5px;width:24px;height:24px;border:1px solid var(--line);border-radius:7px;align-items:center;justify-content:center;color:var(--accent)}#jcinst .kbd svg{width:16px;height:16px}
+#jcinst .jcift{display:flex;justify-content:flex-end;margin-top:14px}
+#jcinst .jciok{height:42px;padding:0 22px;border-radius:999px;border:1.5px solid var(--accent);background:var(--sheet,#fff);color:var(--accent);font:inherit;font-weight:700;cursor:pointer}
+@media (hover:hover){.jcinb:hover{filter:brightness(1.08)}#jcinst .jciok:hover{background:color-mix(in srgb,var(--accent) 14%,var(--sheet,#fff))}}

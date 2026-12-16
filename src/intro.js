@@ -521,13 +521,42 @@ function setsCss(){ if (scss) return; scss = true;
 function setsDraw(){ if (!sbox) return; const p = sbox.querySelector(".lsp"), y = p.scrollTop;
   sbox.className = "m P notr" + (isDark() ? " dk" : ""); sbox.setAttribute("data-l", lang); sbox.lang = lang; sbox.style.setProperty("--fz", fz());
   if (FONTS[lang]){ sbox.style.setProperty("--tf", FONTS[lang]); sbox.style.setProperty("--tf2", FONTS[lang]); }
-  p.innerHTML = pass(false) + '<div class="lsfoot"><button type="button" class="lsok" data-sets-close>' + esc(CLOSE[lang] || CLOSE.en) + '</button></div>'; p.scrollTop = y; }
+  p.innerHTML = instRow() + pass(false) + '<div class="lsfoot"><button type="button" class="lsok" data-sets-close>' + esc(CLOSE[lang] || CLOSE.en) + '</button></div>'; p.scrollTop = y; }
 function setsOpen(){ setsCss(); if (!sbox){ sbox = document.createElement("div"); sbox.id = "lsets";
     sbox.innerHTML = '<div class="lsbg" data-sets-close></div><div class="lsp" role="dialog" aria-modal="true" aria-label="' + esc(t().pass) + '"></div>'; document.body.appendChild(sbox); }
   setsDraw(); document.documentElement.classList.add("lsetson"); }
 function setsClose(){ stopSample(); if (sbox){ sbox.remove(); sbox = null; } document.documentElement.classList.remove("lsetson"); }
 document.addEventListener("keydown", ev => { if (sbox && ev.key === "Escape"){ ev.stopImmediatePropagation(); setsClose(); } }, true);
 window.LSETS = {open: setsOpen, close: setsClose};
+/* v1.168.0 RYU 2026-12-16 (= SpeakWorld v1.189.0): an install door inside the app, only when NOT running as the installed app (standalone):
+   ① the bottom dock gets an install button after ⚙ (icon + x.inst), ② the ⚙ sheet starts with the intro's 앱 설치 row (x.dla / x.dlad).
+   Tap = the browser's install prompt (Chrome/Edge/Android) or a small sheet with this device's steps (x.steps, the intro's own texts). CSS src/ai.css end. */
+const DLI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+function instRow(){ if (standalone) return ""; const x = t();
+  return `<div class="jcinrow"><img src="icon-192.png" alt=""><span class="t"><b>${esc(x.dla)}</b><small>${esc(x.dlad)}</small></span><button type="button" class="jcinb" data-jcinst>${DLI}<span>${esc(x.inst)}</span></button></div>`; }
+let ibox = null;
+function instClose(){ if (ibox){ ibox.remove(); ibox = null; } document.documentElement.classList.remove("jcinston"); }
+function instHow(){ instClose(); const x = t(), d = RDEV, k0 = os[d] === "atab" ? "android" : os[d];
+  const st = (k0 === "android" ? x.steps.android.slice(1) : x.steps[k0]).map(s => `<li><span>${kb(s)}</span></li>`).join("");
+  ibox = document.createElement("div"); ibox.id = "jcinst"; ibox.lang = lang; ibox.setAttribute("data-l", lang); if (FONTS[lang]) ibox.style.setProperty("--tf", FONTS[lang]);
+  ibox.innerHTML = `<div class="jcibg" data-jcinst-close></div><div class="jcip" role="dialog" aria-modal="true" aria-label="${esc(x.it)}">
+    <div class="jcihd"><img src="icon-192.png" alt=""><div><h3>${esc(x.it)}</h3><p lang="ko">홈 화면에 설치</p></div></div>
+    ${detectChip(d)}<ol class="jcist">${st}</ol>
+    <div class="jcift"><button type="button" class="jciok" data-jcinst-close>${esc(CLOSE[lang] || CLOSE.en)}</button></div></div>`;
+  document.body.appendChild(ibox); document.documentElement.classList.add("jcinston"); }
+function instHide(){ document.querySelectorAll("#dock .dkinst, #lsets .jcinrow").forEach(e => e.remove()); }
+function instGo(){ if (bip){ const e = bip; e.prompt(); e.userChoice.then(r => { bip = null; if (r && r.outcome === "accepted") instHide(); }, () => {}); } else instHow(); }
+window.addEventListener("appinstalled", instHide);
+document.addEventListener("click", ev => { const b = ev.target.closest && ev.target.closest("[data-jcinst],[data-jcinst-close]"); if (!b) return;
+  ev.preventDefault(); ev.stopPropagation(); if (b.hasAttribute("data-jcinst-close")) instClose(); else { setsClose(); instGo(); } }, true);
+document.addEventListener("keydown", ev => { if (ibox && ev.key === "Escape"){ ev.preventDefault(); ev.stopImmediatePropagation(); instClose(); } }, true);
+if (!standalone) (function dkInst(n){ const s = document.querySelector("#dock .dkset"); if (!s){ if (n < 40) setTimeout(() => dkInst(n + 1), 250); return; }
+  const bar = s.parentNode; if (bar.querySelector(".dkinst")) return;
+  const b = document.createElement("button"); b.type = "button"; b.className = "dkinst"; b.setAttribute("data-jcinst", "");
+  const lab = () => { const x = t(); b.setAttribute("aria-label", x.dla); b.title = x.dla; b.innerHTML = `<span class="ico">${DLI}</span><span class="lb2">${esc(x.inst)}</span>`; }; lab();
+  s.after(b);
+  /* core phone.js moves ⚙ back after 🔍; the install button follows it */
+  new MutationObserver(() => { const g = bar.querySelector(".dkset"); if (g && g.nextElementSibling !== b) g.after(b); }).observe(bar, {childList: true}); })(0);
 document.addEventListener("keydown", ev => { if (box && ev.key === "Escape"){ if (lmenu){ lmenu = false; render(); } else close(); } }, true);
 
 /* the video card (intro and 도움말): the picture turns into the YouTube player in place */
