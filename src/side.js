@@ -108,8 +108,8 @@ const save = () => { if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).
 document.addEventListener("visibilitychange", () => { if (document.hidden) save(); else { visit(); lastIn = Date.now(); } }); addEventListener("pagehide", save);
 const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
 const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tk("h"))}</em> ${m}<em>${esc(tk("min"))}</em>` : `${m}<em>${esc(tk("min"))}</em>`; };
-/* v1.169.0 (= SW v1.192.x, RYU 2026-12-16 "100시간 단위로"): total-time goals 10 → 50 → 100 → 200 → … → 1천, then +500 (1,500 → 2천 …); ring = previous goal → next goal */
-const hGoal = h => h < 10 ? 10 : h < 50 ? 50 : h < 1000 ? (Math.floor(h / 100) + 1) * 100 : (Math.floor(h / 500) + 1) * 500, hPrev = h => { const n = hGoal(h); return n <= 10 ? 0 : n === 50 ? 10 : n === 100 ? 50 : n <= 1000 ? n - 100 : n - 500; }, hName = g => g % 1000 ? NF(g) : (g / 1000) + "천";
+/* v1.169.0 (= SW v1.192.x, RYU 2026-12-16 "100시간 단위로"): total-time goals 10 → 50 → 100 → 200 → … → 1천, then +500 (1,500 → 2천 …); ring = total / next goal, dots at reached goals (RYU 2026-12-16 "200시간 목표이면 50%가 넘어야") */
+const hGoal = h => h < 10 ? 10 : h < 50 ? 50 : h < 1000 ? (Math.floor(h / 100) + 1) * 100 : (Math.floor(h / 500) + 1) * 500, hPrev = h => { const n = hGoal(h); return n <= 10 ? 0 : n === 50 ? 10 : n === 100 ? 50 : n <= 1000 ? n - 100 : n - 500; }, hDone = h => { const o = []; for (let g = 10; g <= h; g = hGoal(g)) o.push(g); return o; }, hName = g => g % 1000 ? NF(g) : (g / 1000) + "천";
 const hChips = h => { const pv = hPrev(h); return (pv ? `<i>${hName(pv)}시간 ✓</i>` : "") + `<i class="nx">${hName(hGoal(h))}시간</i>`; };
 const mq = matchMedia("(hover:hover) and (pointer:fine) and (min-width:900px)");
 const mqT = matchMedia("(hover:none) and (pointer:coarse) and (orientation:landscape) and (min-width:1100px)");
@@ -126,14 +126,14 @@ function todayCard(){ const t = today(), td = day(), nl = Object.keys(t.s || {})
 function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* 학습안내 (src/guide.js, = SW v1.157.0): a learner new to Jey sees everyone's numbers */
   const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
-  const nx = hGoal(hrs), pv = hPrev(hrs), gp = (hrs - pv) / (nx - pv), rs = Math.max(60, Math.ceil((nx * 3600 - TT) / 60) * 60);
+  const nx = hGoal(hrs), pv = hPrev(hrs), gp = hrs / nx, gd = hDone(hrs).slice(-4), rs = Math.max(60, Math.ceil((nx * 3600 - TT) / 60) * 60);
   const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
   const st = MINE.streak(S.days);
   /* v1.155.0 (= SW v1.166.0): study time on a log ring (ticks 1·10·100·1천), then 3 small rings: days since the record began, the last 7 days (7 parts), lessons */
   const DY = S.days || [], d0 = [T.s, DY.slice().sort()[0]].filter(Boolean).sort()[0] || day(), span = Math.max(1, Math.round((Date.parse(day()) - Date.parse(d0)) / 864e5) + 1), nd = Math.min(DY.length, span);
   const w7 = last7().map(k => DY.includes(k)), w7n = w7.filter(Boolean).length;
-  return todayCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>다음 목표 ${hName(nx)}시간</small></div><div class="sk-tw">${ring(gp, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: pv ? [{a: 0, ok: 1}] : []})}` +
-    `<div class="sk-tl"><div class="sk-gd sk-hc">${hChips(hrs)}</div><div class="n sm">${Math.floor(gp * 100)}<em>%</em></div><div class="s"><b>${rs >= 36000 ? NF(Math.ceil(rs / 3600)) + "시간" : hm(rs).replace(/<\/?em>/g, "")}</b> 남았어요</div>${eta ? `<div class="s">약 ${NF(eta)}일</div>` : ""}</div></div></div>` +
+  return todayCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>다음 목표 ${hName(nx)}시간</small></div><div class="sk-tw">${ring(gp, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: gd.map(g => ({a: g / nx, ok: 1}))})}` +
+    `<div class="sk-tl"><div class="sk-gd sk-hc">${hChips(hrs)}</div><div class="s sk-hl"><b>${rs >= 36000 ? NF(Math.ceil(rs / 3600)) + "시간" : hm(rs).replace(/<\/?em>/g, "")}</b> 남았어요</div><div class="s">${Math.floor(gp * 100)}%${eta ? ` · 약 ${NF(eta)}일` : ""}</div></div></div></div>` +
     `<div class="sc"><div class="sk-r3"><div>${ring(nd / span, 64, 6, `<b>${NF(DY.length)}</b>`, {id: "d"})}<div class="k">${esc(tk("Days studied"))}</div><small>${NF(span)}일 중</small></div>` +
     `<div>${ring(1, 64, 6, `${ski("flame", "fl")}<b>${st}</b>`, {id: "s", segs: 7, on: w7})}<div class="k">${esc(tk("In a row"))}</div><small>최근 7일 ${w7n}/7</small></div>` +
     `<div>${ring(pr.all ? pr.n / pr.all : 0, 64, 6, `<b>${NF(pr.n)}</b>`, {id: "b"})}<div class="k">${esc(tk("Lessons"))}</div><small>/ ${NF(pr.all)}</small></div></div>` +
