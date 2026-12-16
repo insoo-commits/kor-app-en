@@ -230,6 +230,7 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:27px;white-space:nowra
 .sidep .sk-trk .pt.me{z-index:1}
 .sidep.nar .rkh{flex-wrap:wrap;gap:2px 6px}.sidep.nar .rkh .of{font-size:11px;line-height:1.3}
 .sidep.nar .sk-tw{flex-direction:column;align-items:stretch;gap:6px}.sidep.nar .sk-tw>.sk-ring{align-self:center;zoom:.86}
+/* v1.169.0 (= SW v1.192.x): total-time goal chips "100시간 ✓ 200시간" lead the text beside the ring */.sidep .sk-gd.sk-hc{justify-content:flex-start;padding:0 0 3px}.sidep.nar .sk-gd.sk-hc{justify-content:center;padding-top:4px}
 .sidep.nar .sk-mil,.sidep.nar .sk-tl>.k,.sidep.nar .sk-tl>.n{display:none}.sidep.nar .sk-tl>.s{margin-top:2px;text-align:center}
 .sidep.nar .sk-ul>div{padding:3px 0;font-size:12px}.sidep.nar .sk-ul b{font-size:14px}
 .sidep.nar .sk-r3 .sk-ring{zoom:.66}.sidep.nar .sk-r3 small{display:none}.sidep.nar .sk-r3 .k{font-size:10.5px;white-space:normal;line-height:1.2}
