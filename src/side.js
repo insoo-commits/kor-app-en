@@ -60,7 +60,7 @@ function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.
 function rkList(md){ if (!RK || !RK[md]) return null; if ((md === "d" || md === "w") && RK.dk !== day()) return null;
   const me = mySec()[md], o = RK[md]; return {n: o.n, me: o.me, rows: (o.rows || []).map(r => ({no: r[0], nm: r[3] ? tk("Me") : r[1], t: r[3] ? Math.max(me, r[2]) : r[2], me: !!r[3]}))}; }
 /* v1.155.0 (RYU 2026-12-12 "통계 그래픽을 jey에게 이식", = SpeakWorld v1.166.0 시안 A "링"): podium 2·1·3 with animal faces, my spot between
-   neighbours on a track, rings for study time (1·10·100·1천 on a log ring), days / last 7 days (7 parts) / lessons, today's ring toward a 1-hour goal. */
+   neighbours on a track, rings for study time (goal steps 10·50·100·200…, v1.169.0), days / last 7 days (7 parts) / lessons, today's ring toward a 1-hour goal. */
 /* v1.155.1 (RYU 2026-12-12 시안 OK "목표를 1시간으로 확정하지 말고"): today's goal grows — 30 min, then 1 hour, then one more hour each time it is reached */
 const goalOf = ts => ts < 1800 ? 1800 : ts < 3600 ? 3600 : (Math.floor(ts / 3600) + 1) * 3600, goalsDone = ts => { const o = []; if (ts >= 1800) o.push(1800); for (let h = 3600; h <= ts; h += 3600) o.push(h); return o; };
 const gName = g => g < 3600 ? (g / 60) + "분" : (g / 3600) + "시간";
@@ -108,7 +108,9 @@ const save = () => { if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).
 document.addEventListener("visibilitychange", () => { if (document.hidden) save(); else { visit(); lastIn = Date.now(); } }); addEventListener("pagehide", save);
 const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
 const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tk("h"))}</em> ${m}<em>${esc(tk("min"))}</em>` : `${m}<em>${esc(tk("min"))}</em>`; };
-const MS = [1, 10, 100, 1000];
+/* v1.169.0 (= SW v1.192.x, RYU 2026-12-16 "100시간 단위로"): total-time goals 10 → 50 → 100 → 200 → … → 1천, then +500 (1,500 → 2천 …); ring = previous goal → next goal */
+const hGoal = h => h < 10 ? 10 : h < 50 ? 50 : h < 1000 ? (Math.floor(h / 100) + 1) * 100 : (Math.floor(h / 500) + 1) * 500, hPrev = h => { const n = hGoal(h); return n <= 10 ? 0 : n === 50 ? 10 : n === 100 ? 50 : n <= 1000 ? n - 100 : n - 500; }, hName = g => g % 1000 ? NF(g) : (g / 1000) + "천";
+const hChips = h => { const pv = hPrev(h); return (pv ? `<i>${hName(pv)}시간 ✓</i>` : "") + `<i class="nx">${hName(hGoal(h))}시간</i>`; };
 const mq = matchMedia("(hover:hover) and (pointer:fine) and (min-width:900px)");
 const mqT = matchMedia("(hover:none) and (pointer:coarse) and (orientation:landscape) and (min-width:1100px)");
 let L = null, R = null, key = "";
@@ -124,15 +126,14 @@ function todayCard(){ const t = today(), td = day(), nl = Object.keys(t.s || {})
 function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* 학습안내 (src/guide.js, = SW v1.157.0): a learner new to Jey sees everyone's numbers */
   const Lo = lessons(), seen = S.seen || {}, pr = MINE.prog(Lo, r => seen[r[0]]), TT = T.t + O.t, hrs = TT / 3600;
   const tdn = CN && CN.td && CN.td[0] === day() ? CN.td[1] : null;
-  const lp = Math.min(100, Math.max(0, Math.log10(Math.max(hrs, 1)) / 3 * 100)), nx = MS.find(m => m > hrs) || 1000;
+  const nx = hGoal(hrs), pv = hPrev(hrs), gp = (hrs - pv) / (nx - pv), rs = Math.max(60, Math.ceil((nx * 3600 - TT) / 60) * 60);
   const DD = allDays(), ds = Object.keys(DD).sort().slice(-14), avg = ds.length ? ds.reduce((a, k) => a + DD[k], 0) / ds.length : 0, eta = avg > 60 ? Math.ceil((nx - hrs) * 3600 / avg) : 0;
   const st = MINE.streak(S.days);
   /* v1.155.0 (= SW v1.166.0): study time on a log ring (ticks 1·10·100·1천), then 3 small rings: days since the record began, the last 7 days (7 parts), lessons */
   const DY = S.days || [], d0 = [T.s, DY.slice().sort()[0]].filter(Boolean).sort()[0] || day(), span = Math.max(1, Math.round((Date.parse(day()) - Date.parse(d0)) / 864e5) + 1), nd = Math.min(DY.length, span);
-  const w7 = last7().map(k => DY.includes(k)), w7n = w7.filter(Boolean).length, MSN = m => m === 1000 ? "1천" : m;
-  return todayCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>${esc(tk("goal 1,000 h"))}</small></div><div class="sk-tw">${ring(lp / 100, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: MS.map((m, i) => ({a: Math.min(.999, i / 3), ok: hrs >= m}))})}` +
-    `<div class="sk-tl"><div class="k">다음 목표</div><div class="n sm">${MSN(nx)}<em>시간</em></div><div class="s">${tk("{p} of 1,000 hours", {p: `<b>${(hrs / 10).toFixed(1)}%</b>`})}</div>${eta ? `<div class="s">약 ${NF(eta)}일 남았어요</div>` : ""}` +
-    `<div class="sk-mil">${MS.map(m => `<span class="${hrs >= m ? "ok" : ""}">${MSN(m)}</span>`).join("")}</div></div></div></div>` +
+  const w7 = last7().map(k => DY.includes(k)), w7n = w7.filter(Boolean).length;
+  return todayCard() + `<div class="sc"><div class="hd">${esc(tk("My study time"))}<small>다음 목표 ${hName(nx)}시간</small></div><div class="sk-tw">${ring(gp, 116, 11, `<b>${NF(Math.floor(hrs))}</b><span>시간 ${Math.floor(TT / 60) % 60}분</span>`, {id: "h", ticks: pv ? [{a: 0, ok: 1}] : []})}` +
+    `<div class="sk-tl"><div class="sk-gd sk-hc">${hChips(hrs)}</div><div class="n sm">${Math.floor(gp * 100)}<em>%</em></div><div class="s"><b>${rs >= 36000 ? NF(Math.ceil(rs / 3600)) + "시간" : hm(rs).replace(/<\/?em>/g, "")}</b> 남았어요</div>${eta ? `<div class="s">약 ${NF(eta)}일</div>` : ""}</div></div></div>` +
     `<div class="sc"><div class="sk-r3"><div>${ring(nd / span, 64, 6, `<b>${NF(DY.length)}</b>`, {id: "d"})}<div class="k">${esc(tk("Days studied"))}</div><small>${NF(span)}일 중</small></div>` +
     `<div>${ring(1, 64, 6, `${ski("flame", "fl")}<b>${st}</b>`, {id: "s", segs: 7, on: w7})}<div class="k">${esc(tk("In a row"))}</div><small>최근 7일 ${w7n}/7</small></div>` +
     `<div>${ring(pr.all ? pr.n / pr.all : 0, 64, 6, `<b>${NF(pr.n)}</b>`, {id: "b"})}<div class="k">${esc(tk("Lessons"))}</div><small>/ ${NF(pr.all)}</small></div></div>` +
