@@ -1,4 +1,4 @@
-/* core stats v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.7 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -53,7 +53,8 @@ var ST = (() => {
      10 s: a lesson read even briefly passes it; paging through lessons takes 2–3 s each. The same lesson twice in a row = once.
      lesson(code, done): done() runs at the same moment, so the app can write its 내 학습 record (seen, days, today) then too. */
   /* v1.6 (RYU 2026-12-17 "최소 1분 이상 걸리니까 1분으로", JeyCampus): APPCFG.stats.dwell = seconds before a lesson counts (default 10,
-     PhasaKAO unchanged; JeyCampus 60 = SpeakWorld v1.203.0). */
+     PhasaKAO unchanged; JeyCampus 60 = SpeakWorld v1.203.0).
+     v1.7 (RYU 2026-12-17 "KAO 도 같이"): PhasaKAO 60 too; the Korean note under the stats follows STATS_C.dwell. */
   const DWELL = +(STATS_C.dwell) > 0 ? +STATS_C.dwell : 10, root = document.documentElement;
   let last = "", pend = "", fn = null, sec = 0, tick = 0;
   const shown = () => document.visibilityState === "visible" && !root.classList.contains("introon");
@@ -185,7 +186,7 @@ var STP = (() => {
       ...(STATS_C.survey2 && d.survey && d.survey.v2 && d.survey.n ? sv2Cards(d.survey, areaName, tile) : [d.survey && d.survey.n ? card(TX.survey, "만족도 설문", el("div", null, el("div", {class: "sttiles"}, tile(fmt(d.survey.n), TX.sAnswers, "응답"), tile(d.survey.avg == null ? "–" : d.survey.avg + " ★", TX.sAvg, "평균 별점"), tile(d.survey.recPct == null ? "–" : d.survey.recPct + "%", TX.sRec, "추천 의향")), vbars(["★1", "★2", "★3", "★4", "★5"].map((l, i) => [l, d.survey.dist[i] || 0]), "var(--k5)"))) : null]),
       d.quizHist && d.quizHist.some(Boolean) ? card(TX.quizHist, "퀴즈 점수 분포", vbars(["0–19%", "20–39%", "40–59%", "60–79%", "80–100%"].map((l, i) => [l, d.quizHist[i] || 0]), "var(--good)")) : null,
       d.hours && d.hours.some(Boolean) ? card(TX.hours, "공부하는 시간", vbars(d.hours.map((v, i) => [String(i), v]), "var(--k6)"), true) : null,
-      el("p", {class: "stnote"}, TX.updated + " " + (d.updated || "–") + (d.first ? " · " + TX.since + " " + d.first : "") + ". " + TX.totals + " ", el("span", {class: "ko"}, "이름 없이 모은 전체 합계입니다."), TX.dwell ? " " + TX.dwell + " " : " ", el("span", {class: "ko"}, "2026-11-28부터 묶음 열람은 10초 넘게 본 묶음만 셉니다(그 전보다 적게 나와요)."))];
+      el("p", {class: "stnote"}, TX.updated + " " + (d.updated || "–") + (d.first ? " · " + TX.since + " " + d.first : "") + ". " + TX.totals + " ", el("span", {class: "ko"}, "이름 없이 모은 전체 합계입니다."), TX.dwell ? " " + TX.dwell + " " : " ", el("span", {class: "ko"}, +(STATS_C.dwell) >= 60 ? "묶음 열람·학습자는 1분 넘게 본 묶음만 셉니다(2026-12-17 전 기록은 다음 기록까지 걸린 시간으로 다시 셈)." : "2026-11-28부터 묶음 열람은 10초 넘게 본 묶음만 셉니다(그 전보다 적게 나와요)."))];
     box.replaceChildren(el("div", {class: "stwrap"}, kids));
   }
   function page(box){ requestAnimationFrame(() => page2(box)); }   // after the page is on screen, so the cards have their width
