@@ -7,6 +7,7 @@ window.APPCFG = {
   snap: { key: "jc-snap" },     /* core snap: the last screen; build.js reads the same key in index.html */
   stats: {                      /* core stats: usage statistics, the stats page and the survey */
     url: "https://script.google.com/macros/s/AKfycbzvzWxwoiKKui7T0CPud3mNIoTLaBNLEmjZTJlgqQTCtfrT4SHWZOhJOW0H3c8B_skQeQ/exec",   // RYU 2026-11-25
+    dwell: 60,                  /* v1.172.0 (RYU 2026-12-17): a lesson counts after 1 minute on screen (core stats v1.6; was 10 s) */
     key: "kolearn-en",          /* storage: kolearn-en-stats, -id, -statspage, -survey, -svq (unchanged) */
     /* v1.31.20 (RYU): the explanation language picked in the app goes in the code column of "open" */
     /* v1.37.5 (RYU 2026-11-30): 사용 통계 shows only the learners of the explanation language in use (core stats v1.2, Code.gs &el=) */
@@ -19,7 +20,7 @@ window.APPCFG = {
       tLessons: "Lessons opened", tPer: "Lessons per learner", tQuiz: "Quizzes finished", tQuizAvg: "Quiz average", tTopik: "TOPIK sets", tPlays: "Audio plays",
       tSpeak: "Sentences spoken", avg: "average", daily: "Every day", monthly: "Every month", cLearners: "learners", cLessons: "lessons opened", top: "Most opened lessons",
       areas: "By area", onlyLang: "Learners who use", allLangs: "all languages", allBtn: "All languages", devices: "Devices", os: "Systems", langs: "Explanation language", survey: "Satisfaction", sAnswers: "Answers", sAvg: "Average", sRec: "Would recommend",
-      quizHist: "Quiz scores", hours: "Time of day (Korea)", updated: "Updated", since: "counting since", dwell: "Since 2026-11-28 a lesson counts only after 10 seconds on screen, so numbers are lower than before.", totals: "Totals only: no names and no single person's results.",
+      quizHist: "Quiz scores", hours: "Time of day (Korea)", updated: "Updated", since: "counting since", dwell: "A lesson counts only after 1 minute on screen (10 seconds before 2026-12-17; older records are re-counted by the time to the next one), so numbers are lower than before.", totals: "Totals only: no names and no single person's results.",
       loading: "Loading statistics…", loadFail: "The statistics could not be loaded. Please try again with the internet on.",
       thanks: "Thank you for your answer!", stars: "Stars", nStars: "stars", yes: "Yes", maybe: "Maybe", no: "No", wish: "Anything to make the app better? (optional)",
       qMenu: "Which menu helped you most?", qRec: "Would you recommend JeyCampus to a friend?", send: "Send", later: "Later", how: "How do you like JeyCampus?", howKo: "제이캠퍼스 어때요?",
