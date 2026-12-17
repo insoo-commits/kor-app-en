@@ -1,4 +1,4 @@
-/* core play v1.15 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.16 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -30,6 +30,7 @@
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
    line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.16 (RYU 2026-12-17, = SpeakWorld v1.208.0): → on the last line goes back to the first (one-line repeat, and a held line in a list play)
    v1.15 (RYU 2026-12-17, JeyCampus 종합정리 = SpeakWorld v1.199.0/v1.201.0): optional A.chainNext(code) — when it gives a code, 연속 goes there next
    (JeyCampus: from a group review to the next group review, which the normal chain skips as "info"); ← → while one line repeats also step
    through visible group-review key sentences (.rvs[data-say]). Apps without them work as before. */
@@ -193,13 +194,14 @@ window.makePlay = function(A){
   function skipBy(d){ if (!P.mode) return;
     /* v2.86 (RYU): while one line repeats (🔊 or a tap), ← → move to the line before / after and repeat that one */
     if (P.mode === "single"){ const cur = document.querySelector("#view .now"); if (!cur) return;
-      const all = [...document.querySelectorAll("#view .line[data-say], #view .wcard[data-say], #view .rvs[data-say]")].filter(x => x === cur || !x.classList.contains("rvs") || x.offsetParent), i = all.indexOf(cur), nx = all[i + d];   // v1.15
+      const all = [...document.querySelectorAll("#view .line[data-say], #view .wcard[data-say], #view .rvs[data-say]")].filter(x => x === cur || !x.classList.contains("rvs") || x.offsetParent), i = all.indexOf(cur), nx = all[i + d] || (d > 0 ? all[0] : null);   // v1.16 (RYU 2026-12-17): → on the last line goes back to the first (v1.15: .rvs)
       if (i < 0 || !nx) return; if (nx.classList.contains("wcard")) playCard(nx); else playSingle(nx); return; }
     P.hold = false; P.skip = d; if (P.paused) togglePause(); quiet(); }
   /* v1.11: where a list play goes after a stop: P.jumpEl (a tapped line) or P.skip lines on; a held line (P.tap) follows the arrows */
   function moveI(q, i){ const d = P.skip, at = x => x && (x.el || x); P.skip = 0;
     if (P.jumpEl){ const j = q.findIndex(x => at(x) === P.jumpEl); P.jumpEl = null; if (j >= 0) return j - 1; }
-    const ni = Math.max(-1, i + d - 1); if (P.tap){ P.tap = at(q[ni + 1]) || null; markTap(); } return ni; }
+    let ni = Math.max(-1, i + d - 1); if (P.tap && d > 0 && ni + 1 >= q.length) ni = -1;   // v1.16: a held line on the last one → back to the first
+    if (P.tap){ P.tap = at(q[ni + 1]) || null; markTap(); } return ni; }
   function markTap(){ document.querySelectorAll("#view .tapheld").forEach(e => e.classList.remove("tapheld")); if (P.tap) P.tap.classList.add("tapheld"); }
   async function hold(tok){ while (P.paused && tok === P.tok) await gap(150); return tok === P.tok; }
   /* says one piece; if paused in the middle, says it again after resuming */
