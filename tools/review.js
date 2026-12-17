@@ -24,6 +24,10 @@ function plan(BY, M, so){
   const hand = path.join(__dirname, "rvrel.txt");
   if (fs.existsSync(hand)) for (const line of fs.readFileSync(hand, "utf8").split("\n")){ if (!line.trim() || line.startsWith("#")) continue;
     const [w, ...rs] = line.split("|").map(x => x.trim()); for (const r of rs){ const m = /^([↔≈≠+])\s*(.+)$/.exec(r); if (!m) continue; if (!PACK.has(norm(m[2]))) { if (process.env.RVWARN) console.warn("rvrel: not in pack " + m[2]); continue; } addH(w, m[1], m[2]); } }
+  /* v1.171.0 (RYU 2026-12-17): tools/rvrel2.txt = fallback for words that would show no related word at all (any group) */
+  const FALL = new Map(), fall = path.join(__dirname, "rvrel2.txt");
+  if (fs.existsSync(fall)) for (const line of fs.readFileSync(fall, "utf8").split("\n")){ if (!line.trim() || line.startsWith("#")) continue;
+    const [w, ...rs] = line.split("|").map(x => x.trim()), k = norm(w); for (const r of rs){ const m = /^([↔≈≠+])\s*(.+)$/.exec(r); if (!m) continue; const o = norm(m[2]); if (!PACK.has(o) || o === k) continue; if (!FALL.has(k)) FALL.set(k, []); if (!FALL.get(k).some(x => x[1] === o)) FALL.get(k).push([m[1], o]); } }
   const byCode = c => ALL.filter(b => b.code.startsWith(c));
   for (const b of byCode("K7-")){ const ws = words(b).map(w => norm(w[0])), opp = /^K7-[ABC]/.test(b.code);
     if (opp || /^K7-I/.test(b.code)) for (let i = 0; i + 1 < ws.length; i += 2){ add(ws[i], opp ? "↔" : "+", ws[i + 1]); add(ws[i + 1], opp ? "↔" : "+", ws[i]); } }
@@ -52,6 +56,7 @@ function plan(BY, M, so){
       if (seen.has(k)){ const r = seen.get(k); if (!r.codes.includes(b.code)) r.codes.push(b.code); return; }
       const ex = (w[3] || []).map((e, ei) => [e, ei]), hit = ex.filter(([e]) => tries(w[0]).some(t => e[0].includes(t))), key = (hit.length ? hit : ex).sort((x, y) => x[0][0].length - y[0][0].length)[0];
       const r = {k, at: [b.code, wi < (b.w || []).length ? "w" : "f", wi < (b.w || []).length ? wi : wi - (b.w || []).length, key ? key[1] : -1], codes: [b.code], f: freq(w[0]), syl: k.replace(/[^가-힣]/g, "").length, pos: bi, rel: (s.startsWith("K1-") ? (K1.get(k) || []).filter(x => PACK.has(x[1])).concat(REL.get(k) || []) : s.startsWith("K2-") ? (HAND.get(k) || []).concat(REL.get(k) || []) : (REL.get(k) || [])).filter((x, i, A) => A.findIndex(y => y[1] === x[1]) === i).slice(0, 3)};
+      if (!r.rel.length) r.rel = (FALL.get(k) || []).slice(0, 3);
       seen.set(k, r); rows.push(r); }));
     const pr = (key, inv) => { const v = rows.map(r => r[key]).sort((x, y) => x - y); rows.forEach(r => { const i = v.indexOf(r[key]), j = v.lastIndexOf(r[key]), p = v.length > 1 ? ((i + j) / 2) / (v.length - 1) : 0; r[key + "P"] = inv ? 1 - p : p; }); };
     pr("f", 1); pr("syl"); pr("pos"); rows.forEach(r => r.sc = .5 * r.fP + .3 * r.sylP + .2 * r.posP); rows.sort((x, y) => x.sc - y.sc);
