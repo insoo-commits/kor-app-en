@@ -6742,6 +6742,8 @@ html[data-theme="light"] .gm{--ok:#2E8B57;--no:#D1435B}
 @media (min-width:761px){.gm .g2c.gmbd{grid-template-columns:repeat(2,minmax(0,1fr))}
  @supports (grid-template-rows:subgrid){.gm .g2c.gmbd>.gcard2{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}.gm .g2c.gmbd>.gcard2>.gmh{align-self:stretch}}}
 .gm .gmst:has(+.gmbk){margin-bottom:2px}.gm .gmst.gmbk{font-size:14px}
+/* v1.179.3 (RYU "하단 리스트도 줄이 맞아야"): 오늘의 순위 rows = name + country on two lines, same row height as 나라별 대항 */
+.gm .gmtop .nm b{font-size:15px}.gm .gmbd .gmlb li,.gm .gmbd .gmtop li{min-height:62px;box-sizing:border-box}
 
 /* v1.166.0 AI에게 묻기 (= SpeakWorld v1.181.0–v1.182.0, RYU 2026-12-15 "이기능을 그대로 Jey에 이식"): card on the 찾기 · 번역 page + word-card AI button + sheet. Code: src/ai.js */
 .aish{--lc:var(--accent)}
