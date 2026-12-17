@@ -2,7 +2,7 @@
    language's words (SIDE_TX in src/side-tx.js; English is the key). JeyCampus only (src/side.js, after vc.js in the bundle).
    Left = 나의 순위 (today · 7 days · all) + my study time toward 1,000 h + days · in a row · lessons; right = LCD clock + today's study + last 7 days.
    Study time counts a second only when the page is on screen (no intro over it) AND a click / key / scroll / touch came in the last 60 s,
-   or a sentence is playing (not paused) with the last touch under 30 min ago. Kept in kolearn-en-time {t, d: {day: s}, s, since, r}.
+   or a sentence is playing (not paused) with the last touch under 10 min ago. Kept in kolearn-en-time {t, d: {day: s}, s, since, r}.
    Everyone in JeyCampus learns Korean, so there is ONE ranking board (Code.gs tl = "ko"). The panels sit in the empty sides of a wide
    mouse PC (or a touch tablet held sideways ≥1100 px); the body gets narrower then (html.hasside). */
 (() => {
@@ -30,7 +30,7 @@ const tk = (s, o) => { let v = KO[s] || s; if (o) for (const k in o) v = v.split
 const fk = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
   return h ? (m ? tk("{h} h {m} min", {h, m}) : tk("{h} h", {h})) : tk("{m} min", {m: Math.max(m, s > 0 ? 1 : 0)}); };
 /* ===== study time, ranking and the side panels ===== */
-const TK = "time", VK = "visit", IDLE = 60e3, PLAYMAX = 30 * 60e3, AWAY = 30 * 60e3;
+const TK = "time", VK = "visit", IDLE = 60e3, PLAYMAX = 10 * 60e3 /* v1.175.1 (RYU 2026-12-17, = SW v1.204.2): untouched playing counts 10 min, not 30 */, AWAY = 30 * 60e3;
 let T = store.get(TK, null); if (!T || typeof T.t !== "number") T = {t: 0, d: {}, s: day(), since: Date.now()};
 if (!T.since) T.since = Date.now();
 /* the time before this device timed itself, once from the stats sheet (Code.gs ?mytime: this device's own events, sittings under 10 min apart + 2 min) */
