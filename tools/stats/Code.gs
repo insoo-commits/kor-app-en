@@ -28,7 +28,7 @@
  * v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.121–v1.126): GET ?mytime=1 (one device's past study time, see myTime_), 기기 연결 sheet "sync"
  *   (GET ?sync=1 / POST {sync}, see syncGet_ / syncPut_; record code like sagwa-gorae-482), 나의 순위 sheet "rank" (GET ?rank=1, see rank_;
  *   one board for everyone, study language column = 'ko'; the first request seeds everyone's past time from "events", script property rankSeed=3).
- * 게임 (app v1.179.0, RYU 2026-12-17): sheet "game" (GET ?game=1, see game_): one row per player per day = the first 오늘의 도전 score
+ * 게임 (app v1.179.0, RYU 2026-12-17): sheet "game" (GET ?game=1, see game_): one row per player per day per explanation language (RYU 2026-12-17, v1.179.1) = the first 오늘의 도전 score
  *   of that day (later tries are practice and are not sent). The app shows 나라별 대항 (average by explanation language) and the top 10 of today.
  * After changing this file: Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy (the URL stays the same).
  */
@@ -585,7 +585,7 @@ function onEdit(e) {
 
 /* ===== 게임 오늘의 도전 (app v1.179.0, RYU 2026-12-17) =====
    GET ?game=1&dk=<yyyy-MM-dd>&el=<explanation language>&k=<record code, or device id>&id=<device id>[&s=<score>&r=<right>&sec=<seconds>]
-   With s: writes the player's first score of that day (a second one for the same day and player is ignored).
+   With s: writes the player's first score of that day in that explanation language (a second one for the same day, player and language is ignored).
    Answer: {ok, n: players today, me: my rank (0 = not played), langs: [[el, players, average]], top: [[rank, nickname, score, me 1/0, el]] (top 10)}.
    Nicknames = the same animal names as 나의 순위 (rkNick_). Only today's rows are read (from the bottom of the sheet up). */
 var GAME = 'game', GMHEAD = ['day', 'player', 'explanation language', 'score', 'right', 'seconds', 'received', 'device id'];
@@ -609,14 +609,14 @@ function game_(p) {
     var lock = LockService.getScriptLock(); lock.waitLock(20000);
     try {
       rows = read();
-      if (!rows.some(function (x) { return String(x[1]) === k; })) { var row = ["'" + dk, k, el, sc, r, sec, new Date(), id]; sh.appendRow(row); rows.push(row); }
+      if (!rows.some(function (x) { return String(x[1]) === k && String(x[2] || '') === el; })) { var row = ["'" + dk, k, el, sc, r, sec, new Date(), id]; sh.appendRow(row); rows.push(row); }
     } finally { lock.releaseLock(); }
   }
   var L = rows.map(function (x) { return {k: String(x[1]), el: String(x[2] || ''), s: Number(x[3]) || 0, sec: Number(x[5]) || 0, at: x[6] instanceof Date ? x[6].getTime() : 0}; });
   L.sort(function (a, b) { return b.s - a.s || a.sec - b.sec || a.at - b.at; });
   var by = {}, me = 0;
-  L.forEach(function (x, i) { if (x.k === k) me = i + 1; if (!x.el) return; var o = by[x.el] || (by[x.el] = [0, 0]); o[0]++; o[1] += x.s; });
+  L.forEach(function (x, i) { if (x.k === k && x.el === el) me = i + 1; if (!x.el) return; var o = by[x.el] || (by[x.el] = [0, 0]); o[0]++; o[1] += x.s; });
   var langs = Object.keys(by).map(function (l) { return [l, by[l][0], Math.round(by[l][1] / by[l][0] * 10) / 10]; });
-  var top = L.slice(0, 10).map(function (x, i) { return [i + 1, x.k === k ? '' : rkNick_(x.k, 'ko'), x.s, x.k === k ? 1 : 0, x.el]; });
+  var top = L.slice(0, 10).map(function (x, i) { return [i + 1, x.k === k ? '' : rkNick_(x.k, 'ko'), x.s, x.k === k && x.el === el ? 1 : 0, x.el]; });
   return {ok: true, n: L.length, me: me, langs: langs, top: top};
 }

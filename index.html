@@ -6024,6 +6024,9 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:27px;white-space:nowra
 .sidep .sk-pod{margin-top:2px}.sidep .sk-pod .sk-av{width:30px;height:30px;font-size:17px}.sidep .sk-pod .sk-av.m1{width:34px;height:34px;font-size:19px}
 .sidep .sk-pod .pnm{margin-top:1px}.sidep .sk-pod .pl{margin-top:2px;padding-top:1px}.sidep .sk-pod .p1 .pl{height:34px}.sidep .sk-pod .p2 .pl{height:26px}.sidep .sk-pod .p3 .pl{height:20px}.sidep .sk-pod .pl b{font-size:14px}
 .sidep .sk-me{margin-top:6px;padding-top:6px}.sidep .sk-trk{height:36px;margin-top:4px}
+/* RYU 2026-12-17 "2,3등이 없을 때 단상은 아래 정렬": the global .empty {padding:20px 0} lifted the empty 2nd/3rd stands */
+.sidep .sk-pod .pd.empty{padding:0;color:inherit;text-align:center}
+.stpod .pd.empty{padding:0!important}
 
 /* 종합정리 (src/review.js) = SpeakWorld v1.152.0–v1.153.1 CSS (world index.html), RYU 2026-12-11. Jey: labels = Korean (.dk) big + explanation language (.de) small. */
 /* v1.152.0 (RYU 2026-12-11) 종합정리 (review bundle, app.js renderReview): counts in the lesson head, level pill + 아는 낱말 숨기기 in the controls row, table card = lit head row + rows with fading lines */
@@ -6714,7 +6717,7 @@ html[data-theme="light"] .gm{--ok:#2E8B57;--no:#D1435B}
 .gm .nm{min-width:0;flex:1;display:flex;flex-direction:column;font-weight:600}
 .gm .nm b{font-size:16px}.gm .nm small{font-size:12.5px;color:var(--muted);font-weight:500}
 .gm .gmlb .nm{flex:0 0 104px}.gm .gmlb .nm b{font-size:15px}
-.gm .g2c.gmbd{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.gm .g2c.gmbd{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gm .gbar{flex:1;min-width:70px;height:10px;border-radius:6px;background:color-mix(in srgb,var(--lc) 9%,var(--sheet));overflow:hidden}
 .gm .gbar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 45%,var(--sheet)),color-mix(in srgb,var(--lc) 80%,var(--sheet)))}
 .gm .pt{text-align:right;min-width:44px;display:flex;flex-direction:column;line-height:1.15}
@@ -6733,6 +6736,10 @@ html[data-theme="light"] .gm{--ok:#2E8B57;--no:#D1435B}
  .seg button[data-mode]{min-width:0}
 }
 @media (max-width:760px){.gm .g2c.gmbd{grid-template-columns:1fr}}
+/* v1.179.1 (RYU 2026-12-17 "폭 조정해서 가능한한 한줄 또는 제목부분 높이가 같아지게"): 나라별 대항 | 오늘의 순위 = equal widths, and the two card heads share one row height (subgrid) */
+@media (min-width:761px){.gm .g2c.gmbd{grid-template-columns:repeat(2,minmax(0,1fr))}
+ @supports (grid-template-rows:subgrid){.gm .g2c.gmbd>.gcard2{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}.gm .g2c.gmbd>.gcard2>.gmh{align-self:stretch}}}
+.gm .gmst:has(+.gmbk){margin-bottom:2px}.gm .gmst.gmbk{font-size:14px}
 
 /* v1.166.0 AI에게 묻기 (= SpeakWorld v1.181.0–v1.182.0, RYU 2026-12-15 "이기능을 그대로 Jey에 이식"): card on the 찾기 · 번역 page + word-card AI button + sheet. Code: src/ai.js */
 .aish{--lc:var(--accent)}
@@ -7106,8 +7113,8 @@ if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S
 /* v1.164.1 (RYU 2026-12-15): the hero map (= app.js) now, so the restored lesson card's map shade (fam.css #band::after, masked by --hmap) is not a plain blue box until app.js runs */
 r.style.setProperty("--hmap","url(img/hero/map-"+L+".svg)");r.style.setProperty("--hmapp","url(img/hero/mapp-"+L+".svg)");
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-17 v1.179.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-17%20v1.179.0","audio/index-"+L+".js?v=2026-12-17%20v1.179.0","app.js?v=2026-12-17%20v1.179.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-17 v1.179.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-17%20v1.179.1","audio/index-"+L+".js?v=2026-12-17%20v1.179.1","app.js?v=2026-12-17%20v1.179.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
