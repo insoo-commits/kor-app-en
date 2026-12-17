@@ -168,6 +168,8 @@ html body .sidep.sidep.sidep .rk li.r3 .no{background:linear-gradient(135deg,#f1
 .sytip.out{opacity:0}
 #sysh .syh small.ko{font-size:12.5px;opacity:.75}
 .syrow .sy-st{font-size:14px!important}
+/* v1.179.3 (RYU 2026-12-17 "우측 알약 크기 조정, 언어에 따라 길이 고려"): pill = its text width, right edge like the toggles above (was stretched to the grid column); a long word never spills out */
+#lsets .passbody .row.syrow,#intro .pass .passbody .row.syrow{grid-template-columns:minmax(0,1fr) auto}.syrow .sy-st{justify-self:end;max-width:100%;min-width:0}.syrow .sy-st>span{overflow:hidden;text-overflow:ellipsis}
 /* v1.137.0 (= SpeakWorld v1.125.4, RYU "PC에서 설정 화면의 글씨가 너무 커서 한 화면에 안 들어가는 경우"): ⚙ settings sheet on the mouse PC drawn smaller */
 @media (hover:hover) and (pointer:fine) and (min-width:900px){#lsets .lsp{zoom:.86}#sysh .syp{zoom:.92}}
 .sidep .hd{white-space:nowrap}.sidep.nar .live{font-size:11px;gap:3px}.sidep.nar .hd{gap:6px}
