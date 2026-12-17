@@ -231,3 +231,23 @@ html body #app#app#app .rvw .rr>.rl .ri>s{position:absolute;left:0;top:0;margin:
 /* v1.171.0 (RYU 2026-12-17): V key → the star it changed pops once */
 @keyframes vpop{0%{transform:scale(1)}40%{transform:scale(1.45)}100%{transform:scale(1)}}
 #app .star.vpop{animation:vpop .5s ease-out}
+
+/* v1.176.0 (= SW v1.205.0–v1.205.2, RYU 2026-12-17 "종합정리에서도 단어장과 같이"): the key word in a 종합정리 sentence and the playing row copy the word-card
+   (learn) example line exactly — idle: word lc + the same lower highlighter shade (no underline); playing: sentence lc, key word ink with no shade;
+   playing row = filled square block (--now, like the card line), only a row at the very bottom of the table rounds its bottom corners. Dark = card dark colours. */
+html body #app#app#app #view .rvw .rr .sl .hw{color:var(--lc);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--lc) 18%,transparent) 62%);text-decoration:none;border-radius:2px;font-weight:700}
+html body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl{color:var(--lc)}
+html body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl .hw{color:var(--ink);background:none;-webkit-text-fill-color:currentColor}
+html body #app#app#app #view .rvw .rvs:is(.playing,.now){background:none}
+html body #app#app#app #view .rvw .rr:not(.rh):has(.rvs:is(.playing,.now)){background:var(--now);border-radius:0}
+html body #app#app#app #view .rvw .rvbody>.rr:not(.rh):last-child:has(.rvs:is(.playing,.now)){border-radius:0 0 15px 15px}
+@media (prefers-color-scheme:dark){
+html:not([data-theme="light"]) body #app#app#app #view .rvw .rr .sl{color:color-mix(in srgb,var(--lc) 5%,#E6E9F0)}
+html:not([data-theme="light"]) body #app#app#app #view .rvw .rr .sl .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)}
+html:not([data-theme="light"]) body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl{color:var(--lc)}
+html:not([data-theme="light"]) body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl .hw{color:var(--ink)}
+}
+html[data-theme="dark"] body #app#app#app #view .rvw .rr .sl{color:color-mix(in srgb,var(--lc) 5%,#E6E9F0)}
+html[data-theme="dark"] body #app#app#app #view .rvw .rr .sl .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)}
+html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl{color:var(--lc)}
+html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl .hw{color:var(--ink)}

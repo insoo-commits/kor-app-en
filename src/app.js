@@ -121,7 +121,7 @@ function drawMine(){
 }
 function drawStats(){
   const n = x => Number(x).toLocaleString("en-US");
-  $("stats").replaceChildren(h("span", null, h("b", null, n(IDX.filter(r => r[3] !== "info").length)), T.lessons), h("span", null, h("b", null, n(META.nWords)), T.words), h("span", null, h("b", null, n(META.nSents)), T.sents));
+  $("stats").replaceChildren(h("span", null, h("b", null, n(IDX.filter(countRow).length/* v1.176.0 (= SW v1.205.2, RYU "전체 묶음수 모두 넣어줘"): 종합정리 counted, same total as the side panel */)), T.lessons), h("span", null, h("b", null, n(META.nWords)), T.words), h("span", null, h("b", null, n(META.nSents)), T.sents));
 }
 /* areas: lesson count after the Korean name; subs: "N ບົດ · N ຄຳ" on its own line (RYU 2026-11-15) */
 /* bring the chosen menu button into view INSIDE its own scrolling list only (RYU 2026-11-29): scrollIntoView also moved the
