@@ -82,10 +82,17 @@ function odQs(b, n, r){ const out = [];
 
 /* ---- games ---- */
 const GAMES = [
-  {id: "ls", em: "🎧", ko: "듣고 고르기", en: "Listen & pick", d: "Hear a word and pick its meaning. 60 seconds! Right answers in a row give ×2, ×3.", mk: (b, pool) => lsQs(b, pool, 40, Math.random)},
+  {id: "ls", em: "🎧", ko: "듣고 고르기", en: "Listen & pick", d: "Hear a word and pick its meaning. 60 seconds! Right answers in a row give ×2, ×3.", mk: (b, pool) => lsMk(b, pool)},
   {id: "pt", em: "🧩", ko: "조사 빈칸", en: "Particle blank", d: "Fill the blank with the right particle: 을/를, 이/가, 에/에서 …", mk: b => ptQs(b, 10, Math.random)},
   {id: "od", em: "🧱", ko: "문장 조립", en: "Build the sentence", d: "Tap the word blocks in the right order to make the Korean sentence.", mk: b => odQs(b, 5, Math.random)}];
 const TIME = 60;
+/* RYU 2026-12-17 "단어가 몇 개 안 되는 묶음은 60초 동안 고를 것이 없다": under 12 words, the other lessons of the same group join in (this lesson's words first);
+   when the list runs out before 60 s, it is shuffled again and goes on (next()), never the same word twice in a row */
+const LSMIN = 12;
+function lsMk(b, pool){ const own = lsQs(b, pool, 40, Math.random); if (own.length >= LSMIN || !pool.length) return own;
+  const seen = new Set(own.map(q => q.ko)), more = lsQs({w: mix(pool, Math.random).filter(w => !seen.has(w.ko)).slice(0, 30).map(w => [w.ko, w.pr, w.lo])}, words(b).concat(pool), LSMIN * 2, Math.random);
+  return own.concat(more); }
+const lsCount = (b, pool) => { const n = words(b).length, p = new Set(pool.map(w => w.ko)); words(b).forEach(w => p.delete(w.ko)); return [n, n + p.size]; };
 let R = null, tick = 0;   // the round on screen: {gid, code, qs, at, sc, right, combo, best, t0, end, daily, pick, ans[], tries}
 const pool = b => (cache.get(areaOf(b.code)) || []).filter(o => subOf(o.code) === subOf(b.code) && o.code !== b.code).flatMap(words);
 function start(gid, b){ const g = GAMES.find(x => x.id === gid); stopPlay(); clearInterval(tick);
@@ -99,6 +106,7 @@ function answer(v){ const q = R.qs[R.at]; if (!q || R.pick != null) return; R.pi
   if (q.k !== "ls" || R.daily){ stopPlay(); const tok = ++P.tok; say(tok, q.say); }
   draw(); if (R.gid === "ls" && !R.daily) setTimeout(next, ok ? 450 : 1100); }
 function next(){ if (!R) return; stopPlay(); R.at++; R.pick = null; R.ans = []; R.tries = 0; R.qt = Date.now();
+  if (R.end && R.at >= R.qs.length && Date.now() < R.end){ const last = R.qs[R.qs.length - 1]; let again = mix(R.qs.map(q => Object.assign({}, q, {pickd: null, opts: mix(q.opts, Math.random)})), Math.random); if (again.length > 1 && again[0].ko === last.ko) again.push(again.shift()); R.qs = R.qs.concat(again); }
   if (R.at >= R.qs.length || (R.end && Date.now() >= R.end)) return finish(); draw(); hear(); }
 function finish(){ clearInterval(tick); if (!R) return; R.done = 1; stopPlay();
   if (R.daily) dailyDone(); else { const k = R.gid + ":" + R.code, o = G.best[k]; R.best = o ? o.s : 0; R.newBest = R.sc > R.best && R.sc > 0; if (R.newBest || !o) G.best[k] = {s: Math.max(R.sc, R.best), d: today()}; G.n++; gsave(); }
@@ -119,10 +127,10 @@ const spkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 const head = (ko, sm, side) => `<div class="gmh"><div class="tt"><span class="mgl ko">${esc(ko)}</span><span class="mgk">${sm}</span></div>${side ? `<span class="side">${side}</span>` : ""}</div>`;
 function pickerHTML(b){ return `<div class="gmw">${GAMES.map(g => { const n = g.mk(b, pool(b)).length, o = G.best[g.id + ":" + b.code], ok = g.id === "ls" ? n >= 4 : n >= 1;
   return `<div class="gmc${ok ? "" : " off"}"><div class="gmct"><span class="em" aria-hidden="true">${g.em}</span><span><b class="ko">${esc(g.ko)}</b><small>${esc(U(g.en))}</small></span></div><p>${esc(U(g.d))}</p>
-   <div class="gmcf"><span class="gmb">${o ? `🏆 ${esc(U("Best"))} <b>${NF(o.s)}</b>` : ok ? esc(g.id === "ls" ? U("{n} words", {n}) : g.id === "pt" ? U("{n} questions", {n}) : U("{n} sentences", {n})) : esc(U(g.id === "ls" ? "Not enough words in this lesson" : "Not enough sentences in this lesson"))}</span>${ok ? `<button type="button" class="gmgo" data-gmgo="${g.id}">▶ ${esc(U("Start"))}</button>` : ""}</div></div>`; }).join("")}</div>
+   <div class="gmcf"><span class="gmb">${o ? `🏆 ${esc(U("Best"))} <b>${NF(o.s)}</b>` : ok ? esc(g.id === "ls" ? (c => c[0] < LSMIN && c[1] > c[0] ? U("{n} words + {m} from this group", {n: c[0], m: c[1] - c[0]}) : U("{n} words", {n: c[0]}))(lsCount(b, pool(b))) : g.id === "pt" ? U("{n} questions", {n}) : U("{n} sentences", {n})) : esc(U(g.id === "ls" ? "Not enough words in this lesson" : "Not enough sentences in this lesson"))}</span>${ok ? `<button type="button" class="gmgo" data-gmgo="${g.id}">▶ ${esc(U("Start"))}</button>` : ""}</div></div>`; }).join("")}</div>
   <a class="gmday" href="#game"><span aria-hidden="true">🏁</span><span class="t"><b class="ko">오늘의 도전</b> <span>${esc(U("Same 10 questions for everyone today. How does your country do?"))}</span></span><span class="go">→</span></a>`; }
 function barHTML(){ const q = R.qs, N = q.length, i = R.at;
-  if (R.end) return `<div class="gmbar"><span class="gtime">⏱ <b>${Math.max(0, Math.ceil((R.end - Date.now()) / 1000))}</b>${esc(U("s"))}</span><span class="gsc">${esc(U("Score"))} <b>${NF(R.sc)}</b></span><span class="gcb${R.combo >= 3 ? " on" : ""}">🔥 ${R.combo}${mult() > 1 ? ` <em>×${mult()}</em>` : ""}</span><button type="button" class="gmx" data-gmx="1" aria-label="Stop">✕</button></div>`;
+  if (R.end) return `<div class="gmbar"><span class="gtime">⏱ <b>${Math.max(0, Math.ceil((R.end - Date.now()) / 1000))}</b> ${esc(U("s"))}</span><span class="gsc">${esc(U("Score"))} <b>${NF(R.sc)}</b></span><span class="gcb${R.combo >= 3 ? " on" : ""}">🔥 ${R.combo}${mult() > 1 ? ` <em>×${mult()}</em>` : ""}</span><button type="button" class="gmx" data-gmx="1" aria-label="Stop">✕</button></div>`;
   return `<div class="gmbar"><span class="gnum"><b>${Math.min(i + 1, N)}</b>/${N}</span><span class="gprog">${q.map((x, j) => `<i class="${j < i || (j === i && R.pick != null) ? (x.a === x.pickd ? "ok" : "no") : j === i ? "cur" : ""}"></i>`).join("")}</span><span class="gsc">${esc(U("Score"))} <b>${NF(R.sc)}</b></span><button type="button" class="gmx" data-gmx="1" aria-label="Stop">✕</button></div>`; }
 function qHTML(){ const q = R.qs[R.at], done = R.pick != null;
   const opt = (o, j, cls) => { const c = done ? (o === q.a ? " right" : o === R.pick ? " wrong" : " dim") : ""; return `<button type="button" class="gmo${cls || ""}${c}" data-gmo="${j}"${done ? " disabled" : ""}><span class="on">${j + 1}</span><span class="ot">${esc(o)}</span></button>`; };
