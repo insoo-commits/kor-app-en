@@ -94,9 +94,11 @@ const spk = () => h("button", {class: "spk", type: "button", "aria-label": "List
 /* ---------- chrome ---------- */
 /* 내 학습 card under the search box (RYU 2026-11-25, v1.4): days in a row, lessons visited, today, the next new lesson.
    Kept on this device only (S.seen = first day each lesson was opened, S.days = days with study, S.td = today's counts). */
-const dayStr = MINE.day;   // the card's sums are the shared core mine (2026-11-28)
+const dayStr = MINE.day;
+/* v1.175.0 (RYU 2026-12-17, = SW v1.204.0): 종합정리 (-99, IDX type "info") counts as a studied lesson too (seen, today, 공부한 묶음 + total); other info pages do not */
+function countRow(r){ return !!r && (r[3] !== "info" || /-99$/.test(r[0])); }   // the card's sums are the shared core mine (2026-11-28)
 function track(code){
-  const t = dayStr(new Date()), r = IDX[byCode.get(code)]; if (!r || r[3] === "info") return;
+  const t = dayStr(new Date()), r = IDX[byCode.get(code)]; if (!r || !countRow(r)) return;
   S.seen = S.seen || {}; if (!S.seen[code]) S.seen[code] = t;
   S.days = MINE.addDay(S.days, t);
   S.td = MINE.fresh(S.td, d => ({d: d, l: 0, q: 0}), t); S.td.s = S.td.s || {};
@@ -106,7 +108,7 @@ const streak = () => MINE.streak(S.days);
 function drawMine(){
   const box = $("mine"); if (!box) return;
   /* v1.115.0 (RYU 2026-12-06): no survey card popping up under 내 학습 any more; the survey is only in 도움말 > 통계·의견 > 의견 보내기 */
-  const L = IDX.filter(r => r[3] !== "info"), seen = S.seen || {}, isSeen = r => seen[r[0]], {n, pct, bar} = MINE.prog(L, isSeen);
+  const L = IDX.filter(countRow), seen = S.seen || {}, isSeen = r => seen[r[0]], {n, pct, bar} = MINE.prog(L, isSeen);
   const nx = MINE.next(L, L.findIndex(r => r[0] === S.code), isSeen);
   const td = MINE.fresh(S.td, () => ({l: 0, q: 0})), st = streak();
   box.replaceChildren(...[
@@ -148,9 +150,9 @@ function drawGroups(){
   showIn($("groups").querySelector('[aria-pressed="true"]'));
 }
 /* progress marks (v1.4): a thin line under each sub-group button (lessons opened / lessons), a check in the lesson list */
-function subProg(rows){ const L = rows.filter(r => r[3] !== "info"); if (!L.length) return null; const n = L.filter(r => (S.seen || {})[r[0]]).length; if (!n) return null;
+function subProg(rows){ const L = rows.filter(countRow); if (!L.length) return null; const n = L.filter(r => (S.seen || {})[r[0]]).length; if (!n) return null;
   return h("i", {class: "sprog" + (n === L.length ? " full" : ""), style: "--p:" + (100 * n / L.length).toFixed(0) + "%", title: n + " / " + L.length}); }
-function subFr(rows){ const L = rows.filter(r => r[3] !== "info"); if (!L.length) return null; const n = L.filter(r => (S.seen || {})[r[0]]).length;
+function subFr(rows){ const L = rows.filter(countRow); if (!L.length) return null; const n = L.filter(r => (S.seen || {})[r[0]]).length;
   return h("span", {class: "sfr" + (n ? " on" : ""), "aria-hidden": "true"}, n + "/" + L.length); }   // "3/8" at the right of a sub, wide left menu only (v1.31.9)
 function drawSubs(){
   const a = areaOf(S.code), cur = subOf(S.code);
