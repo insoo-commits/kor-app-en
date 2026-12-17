@@ -254,6 +254,14 @@ document.addEventListener("keydown", e => { if (!R || R.done || !(GMq() || S.mod
   if (e.key === "Enter" && R.pick != null && !(R.gid === "ls" && !R.daily)){ e.preventDefault(); e.stopImmediatePropagation(); next(); return; }
   if (e.key === " " && q.k === "ls"){ e.preventDefault(); e.stopImmediatePropagation(); stopPlay(); say(++P.tok, q.say); } }, true);
 
+/* keys (RYU 2026-12-17 "Game에 [G], 묶음 재생은 [M]"): G = 게임 mode, M = 묶음 재생 (again = stop), in front of core keys v1.5 where G was 묶음 재생.
+   Same guards as the core keys; Korean keyboard ㅎ / ㅡ too. Phones show no key badges (PC and pad only). */
+document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altKey || $("kbhelp") || $("lsets")) return; const t = e.target, tn = t && t.tagName;
+  if (tn === "INPUT" || tn === "TEXTAREA" || tn === "SELECT" || (t && t.isContentEditable)) return;
+  const k = (e.key || "").toLowerCase(), g = e.code === "KeyG" || k === "g" || k === "ㅎ", m = e.code === "KeyM" || k === "m" || k === "ㅡ"; if (!g && !m) return;
+  e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
+  if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
+  const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
 window.JC_GAME = {open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
 if (GMq()){ drawAll(); drawMine(); } else drawGroups();
 })();
