@@ -9,7 +9,13 @@ var RVK = ["하", "중", "상", "전체"], RVE = ["Easy", "Medium", "Hard", "All
 function isRv(b){ return !!(b && b.type === "review"); }
 function rvKeys(r){ return r[4].map(c => nbKey(c, r[0])); }
 function rvKnown(r){ return rvKeys(r).some(k => (S.star || {})[k]); }
-function rvStar(r){ const on = rvKnown(r); S.star = S.star || {}; rvKeys(r).forEach((k, i) => { if (on) delete S.star[k]; else S.star[k] = [r[0], r[1], r[2], r[4][i]]; }); save(); drawMine(); render(); }
+/* v1.171.1 (RYU 2026-12-17, = SW v1.202.1): ★ (click or V) changes the button, the row and the counts in place — no redraw, so 묶음/연속 keeps its playing
+   line and shade, and with "Hide known words" a ★ row stays (faded) until the next redraw / next visit (RYU "곧바로 사라지지 않도록") */
+var RVSUMF = null;
+function rvStar(r, btn){ const on = rvKnown(r); S.star = S.star || {}; rvKeys(r).forEach((k, i) => { if (on) delete S.star[k]; else S.star[k] = [r[0], r[1], r[2], r[4][i]]; }); save(); drawMine();
+  if (!btn){ render(); return; }
+  btn.classList.toggle("on", !on); btn.textContent = on ? "☆" : "★"; btn.setAttribute("aria-pressed", on ? "false" : "true"); const rr = btn.closest(".rr"); if (rr) rr.classList.toggle("known", !on);
+  if (RVSUMF) RVSUMF(); }
 function rvIntro(b){ const n = b.rv.length, nl = b.nl || 0;
   b.i = ["이 분류 " + nl + "묶음에서 배운 낱말 " + n + "개를 난이도별로 다시 봐요. 알게 된 낱말에 ★ 하면 숨기고, 아직 모르는 낱말만 볼 수 있어요.",
     "Review the " + n + " words from the " + nl + " lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet."]; }
@@ -40,6 +46,7 @@ function rvRender(b){
     return h("div", {class: "st"}, h("span", {class: "lb"}, h("span", {class: "ko"}, RVK[l]), l < 3 ? h("em", null, " · " + RVE[l]) : null), h("b", null, String(n), h("small", null, " ", h("span", {class: "ko"}, "낱말"))),
       h("span", {class: "kn"}, "★ " + k), h("i", {style: "--p:" + (n ? Math.round(k / n * 100) : 0) + "%"})); }));
   c.before(sum);
+  RVSUMF = () => { const o = document.getElementById("rvsum"); if (!o) return; o.querySelectorAll(".st").forEach((d, l) => { const n = cnt(l), k = kn(l), x = d.querySelector(".kn"), i = d.querySelector("i"); if (x) x.textContent = "★ " + k; if (i) i.style.setProperty("--p", (n ? Math.round(k / n * 100) : 0) + "%"); }); };
   const sg = c.querySelector(".seg");
   if (sg) sg.after(h("div", {class: "seg rvseg", role: "group", "aria-label": "Level"}, [0, 1, 2, 3].map(l => h("button", {type: "button", "aria-pressed": l === lv ? "true" : "false",
     onclick: () => { stopPlay(); R.lv = l; save(); render(); }}, h("span", {class: "rk ko"}, RVK[l]), l < 3 ? h("span", {class: "re"}, RVE[l]) : null))));
@@ -56,7 +63,7 @@ function rvRender(b){
         h("span", {class: "sx"}, sl, s[1] ? h("span", {class: "srd"}, s[1]) : null, h("span", {class: "sk"}, s[2]))) : h("span", {class: "s"}),
       h("span", {class: "cv", "aria-hidden": "true"}, "▾"),
       h("span", {class: "sr"}, h("button", {type: "button", class: "star rvstar" + (on ? " on" : ""), "aria-pressed": on ? "true" : "false", "aria-label": "I know this word (★)", title: "I know this word (★)",
-        onclick: ev => { ev.stopPropagation(); rvStar(r); }}, on ? "★" : "☆")));
+        onclick: ev => { ev.stopPropagation(); rvStar(r, ev.currentTarget); }}, on ? "★" : "☆")));
   };
   const head = h("div", {class: "rvhead"}, h("div", {class: "rr rh"}, h("span", {class: "no ko"}, "번호"), dual("낱말", "Word"), dual("관련 낱말", "Related words"), dual("핵심 문장", "Key sentence"),
     h("span", {class: "sr"}, dual("아는 낱말", "Known")), h("span", {class: "phh"}, dual("낱말 · 뜻", "Word · meaning"))));
@@ -75,7 +82,7 @@ function rvRender(b){
 var STSEL = null;
 function stHost(el){ return el && el.closest ? (el.closest("#view .wcard") || el.closest("#view .rvw .rr:not(.rh)")) : null; }
 function stSel(c){ return c.classList.contains("rr") ? '#view .rvw .rr[data-rvw="' + CSS.escape(c.dataset.rvw || "") + '"]' : '#view .wcard[data-say="' + CSS.escape(c.dataset.say || "") + '"]'; }
-function stBtn(){ let hst = null; document.querySelectorAll("#view .playing").forEach(el => { if (!hst) hst = stHost(el); });
+function stBtn(){ let hst = null; document.querySelectorAll("#view .playing, #view .now").forEach(el => { if (!hst) hst = stHost(el); });   // Jey marks the playing line .now
   if (!hst && STSEL){ try { hst = document.querySelector(STSEL); } catch (e) {} }
   if (hst) STSEL = stSel(hst); return hst && hst.querySelector(".star"); }
 document.addEventListener("click", e => { const c = stHost(e.target); if (c) STSEL = stSel(c); }, true);
