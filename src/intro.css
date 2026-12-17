@@ -60,6 +60,11 @@ html.introon body{overflow:hidden}
 #intro .lopt.on .code{background:var(--blue2);color:#fff}
 #intro .lopt.on .ck{background:var(--blue2);border-color:var(--blue2)}
 #intro .lopt.on .ck::after{content:"";width:9px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+/* v1.174.0 (RYU 2026-12-17 "SW와 색감 맞춰"): chosen language = filled with the language colour + white text, as SpeakWorld #intro .lrow.on (dark mode: fam.css) */
+#intro .lopt.on{background:var(--blue);border-color:var(--blue);color:#fff}
+#intro .lopt.on .nm,#intro .lopt.on .nm small{color:#fff}#intro .lopt.on .nm small{opacity:.86}
+#intro .lopt.on .code{background:#fff;color:var(--blue)}
+#intro .lopt.on .ck{background:#fff;border-color:#fff}#intro .lopt.on .ck::after{border-color:var(--blue)}
 #intro .lchips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
 #intro .lchip{flex:none;border:1.5px solid var(--ml);background:var(--ms);color:var(--mi);border-radius:99px;padding:8px 14px;font-weight:600;font-size:.9em;display:flex;gap:8px;align-items:center}
 #intro .lchip b{font-family:var(--display);font-size:.75em;color:var(--blue2)}
@@ -181,7 +186,8 @@ html.introon body{overflow:hidden}
 #intro.T .frow{padding:26px 30px 30px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
 #intro.D .hero{min-height:600px;padding:22px 64px 48px}
 #intro.D .hero>img.bg{object-position:center 40%;filter:saturate(1.05)}
-#intro.D .hero::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,42,84,.84) 36%,rgba(0,45,90,.35) 62%,rgba(0,45,90,.12) 100%),linear-gradient(180deg,rgba(0,25,55,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 72%,rgba(0,25,55,.5) 100%)}
+/* v1.174.0 (RYU 2026-12-17 "인트로 색감이 SW와 다른데 맞춰줘"): = SpeakWorld html.lc #intro.m.D overlay (deep .94 → colour 85% .82 at 42% → .45 at 72% → deep .6), so the photo is tinted to the right edge as in SW */
+#intro.D .hero::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,72,127,.82) 42%,rgba(0,55,100,.45) 72%,rgba(0,32,66,.6) 100%),linear-gradient(180deg,rgba(0,32,66,.5) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 70%,rgba(0,32,66,.55) 100%)}
 #intro.D .hero h1,#intro.D .hero .lead,#intro.D .hero .hello,#intro.D .stats{text-shadow:0 2px 14px rgba(0,20,45,.45)}
 #intro.D .nav{display:flex;align-items:center;gap:28px}
 #intro.D .nav a{color:#fff;opacity:.85;text-decoration:none;font-size:.88em;font-weight:500}
@@ -486,7 +492,7 @@ html.introon{overflow:hidden}
 /* the photo stops part-way down the language card; below it the page colour, so both cards sit on the edge instead of floating */
 #intro.D .hero.cut{background:var(--mb)}
 #intro.D .hero.cut>img.bg,#intro.D .hero.cut::after{bottom:auto;height:var(--cut)}
-#intro.D .hero.cut::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,42,84,.84) 36%,rgba(0,45,90,.35) 62%,rgba(0,45,90,.12) 100%),linear-gradient(180deg,rgba(0,25,55,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 60%,rgba(0,25,55,.6) 100%)}
+#intro.D .hero.cut::after{background:linear-gradient(90deg,rgba(0,32,66,.94) 0%,rgba(0,72,127,.82) 42%,rgba(0,55,100,.45) 72%,rgba(0,32,66,.6) 100%),linear-gradient(180deg,rgba(0,32,66,.5) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 70%,rgba(0,32,66,.55) 100%)}
 #intro.D .hero.cut .cta .btn.ghost{background:var(--tint);color:var(--blue);border:1px solid var(--ml);text-shadow:none}
 #intro.D .hero.cut .lcard,#intro.D .hero.cut .pass{box-shadow:0 14px 34px rgba(0,30,70,.16)}
 
