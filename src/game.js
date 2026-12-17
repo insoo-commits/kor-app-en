@@ -185,7 +185,7 @@ const GMq = () => location.hash === "#game";
 let PSUB = 0, BOARD = st.get(GMK + "board", null), bBusy = 0;
 const DAREAS = ["K2", "K4", "K6", "K5", "K2", "K7", "LS"];   // the challenge's lessons come from one menu a day (one data file to load), 기초회화 twice a week
 const dayArea = d => DAREAS[Math.floor(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / 864e5) % DAREAS.length];
-async function dailyQs(d){ const a = dayArea(d); await loadArea(a); const r = seeded("jcgame|" + d), L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
+async function dailyQs(d){ const a = dayArea(d); await loadArea(a); const r = seeded("jcgame|" + d + "|" + pkey())   /* RYU 2026-12-17: each player gets their own 10 questions (same menu and mix), so watching someone else does not help */, L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
   const pick = mix(L, r), qs = [], all = L.flatMap(words);
   for (const b of pick){ if (qs.filter(q => q.k === "ls").length >= 4) break; const x = lsQs(b, all, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(4)){ if (qs.filter(q => q.k === "pt").length >= 4) break; const x = ptQs(b, 1, r)[0]; if (x) qs.push(x); }
@@ -200,10 +200,12 @@ function dailyDone(){ const d = R.daily, c = G.cl[CK(d)], sec = Math.round((Date
   G.n++; gsave(); send(); }
 const streak = () => { let n = 0; const x = new Date(); if (!G.ch[MINE.day(x)]) x.setDate(x.getDate() - 1); while (G.ch[MINE.day(x)]){ n++; x.setDate(x.getDate() - 1); } return n; };
 /* Code.gs ?game=1: sends today's first score once (s=), and reads the boards (today by language, top 10) */
+/* the player: 기기 연결 code (linked devices = one player, same key as 나의 순위), else this device */
+function pkey(){ const sy = st.get("kolearn-en-sync", null) || {}; return /^[a-z]{2,9}-[a-z]{2,9}-\d{3}$/.test(sy.code || "") ? sy.code : ST.meta().id || ""; }
 const local = () => /^(localhost|127\.)/.test(location.hostname);
 function send(force){ if (!STATS_URL || !navigator.onLine || bBusy || window.__GAME_DEMO || local()) return;
   if (!force && BOARD && BOARD.dk === today() && Date.now() - BOARD.at < 60e3 && !(G.cl[CK(today())] && !G.cl[CK(today())].sent)) return;
-  const id = ST.meta().id, sy = st.get("kolearn-en-sync", null) || {}, k = /^[a-z]{2,9}-[a-z]{2,9}-\d{3}$/.test(sy.code || "") ? sy.code : id;   /* 기기 연결: linked devices = one player (same key as 나의 순위) */
+  const id = ST.meta().id, k = pkey();
   const c = G.cl[CK(today())], q = "?game=1&dk=" + today() + "&el=" + LG + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + (c && !c.sent ? "&s=" + c.s + "&r=" + c.r + "&sec=" + c.sec : "");
   bBusy = 1; fetch(STATS_URL + q, {cache: "no-store"}).then(r => r.json()).then(o => { bBusy = 0; if (!o || !o.ok) return; if (c && !c.sent){ c.sent = 1; gsave(); }
     BOARD = Object.assign(o, {at: Date.now(), dk: today()}); st.set(GMK + "board", BOARD); if (GMq()) page(); }).catch(() => { bBusy = 0; }); }
@@ -217,7 +219,7 @@ function dayCard(){ const d = today(), c = G.cl[CK(d)], s = streak();
       <p class="gmmsg">${R.first ? `✓ ${esc(U("This score counts for today's ranking."))}` : esc(U("Practice round: only your first try of the day counts."))}</p>
       <div class="gmeb"><button type="button" class="gmgo" data-gpsub="1">🏆 ${esc(U("See the ranking"))}</button><button type="button" class="gmgo ghost" data-gday="1">↻ ${esc(U("Practice again"))}</button></div></div></div></div>`; }
   return `<div class="gcard2 gdayc">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
-    <p class="gmlead">${c ? `<b>${esc(U("Done today: {s} points", {s: NF(c.s)}))}</b><br>${esc(U("Come back tomorrow for new questions. You can still practise."))}` : `<b>${esc(U("10 questions, the same for everyone today."))}</b><br>${esc(U("Listening 4 · particles 4 · sentence building 2. Faster answers get bonus points. Your first try counts for your country."))}`}</p>
+    <p class="gmlead">${c ? `<b>${esc(U("Done today: {s} points", {s: NF(c.s)}))}</b><br>${esc(U("Come back tomorrow for new questions. You can still practise."))}` : `<b>${esc(U("10 questions from today's menu, picked just for you."))}</b><br>${esc(U("Listening 4 · particles 4 · sentence building 2. Faster answers get bonus points. Your first try counts for your country."))}`}</p>
     ${PERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}
     <button type="button" class="gmgo big" data-gday="1">▶ ${esc(U(c ? "Practice" : "Start the challenge"))}</button></div></div>
     <ul class="gmrule"><li><span>🎧</span>${esc(U("Listen and pick the meaning"))}</li><li><span>🧩</span>${esc(U("Pick the particle for the blank"))}</li><li><span>🧱</span>${esc(U("Put the blocks in order"))}</li></ul></div>`; }
