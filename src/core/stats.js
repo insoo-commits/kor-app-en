@@ -1,4 +1,4 @@
-/* core stats v1.5 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
+/* core stats v1.6 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own, RYU 2026-11-28,
    so its sheet's columns stay as they are). Edit only this master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Three parts: ST = anonymous usage events sent to the app's Google Sheet, STP = the public 학습 통계 page, SV = the short survey.
    What is sent (rows [time, event, code, a, b] and the batch fields id, v, dev, os, pwa, lang) must not change: the sheet's
@@ -52,7 +52,9 @@ var ST = (() => {
      are not counted. Seconds count only while the page is visible and the intro (html.introon) does not cover it.
      10 s: a lesson read even briefly passes it; paging through lessons takes 2–3 s each. The same lesson twice in a row = once.
      lesson(code, done): done() runs at the same moment, so the app can write its 내 학습 record (seen, days, today) then too. */
-  const DWELL = 10, root = document.documentElement;
+  /* v1.6 (RYU 2026-12-17 "최소 1분 이상 걸리니까 1분으로", JeyCampus): APPCFG.stats.dwell = seconds before a lesson counts (default 10,
+     PhasaKAO unchanged; JeyCampus 60 = SpeakWorld v1.203.0). */
+  const DWELL = +(STATS_C.dwell) > 0 ? +STATS_C.dwell : 10, root = document.documentElement;
   let last = "", pend = "", fn = null, sec = 0, tick = 0;
   const shown = () => document.visibilityState === "visible" && !root.classList.contains("introon");
   function lesson(code, done){

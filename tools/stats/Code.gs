@@ -289,6 +289,39 @@ function trCount_() {
   return {total: t, month: m, mon: mon};
 }
 
+/* v1.172.0 (RYU 2026-12-17 "그전의 것도 1분 이상으로 다시 카운트", = SpeakWorld Code.gs lessonOk_): which "lesson" rows count as a lesson
+   studied for 1 minute. App v1.172.0+ sends "lesson" only after 1 minute: always kept. Older apps sent it after 10 s, so the time on the lesson
+   is estimated from the device's own clock (device time; the received time is per batch): a lesson is written at the 10 s mark, so the gap to
+   the same device's next "lesson" = the time spent on that lesson. Kept when that gap is 60 s or more. When no next lesson comes within
+   30 minutes, it is kept only if another event of that sitting (quiz, topik, play, speak, not open) came 50 s or more after it.
+   Rows whose device time cannot be read are kept. */
+function lessonOk_(rows) {
+  var ok = {}, by = {}, NEW = 1172000, GAP = 30 * 60000;
+  var ver = function (v) { var m = /v(\d+)\.(\d+)(?:\.(\d+))?/.exec(String(v || '')); return m ? (+m[1]) * 1e6 + (+m[2]) * 1e3 + (+(m[3] || 0)) : 0; };
+  var tms = function (s) { var m = /^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)([+-])(\d\d):(\d\d)$/.exec(String(s || '')); if (!m) return NaN;
+    return Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) - (m[7] === '-' ? -1 : 1) * (+m[8] * 60 + +m[9]) * 60000; };
+  rows.forEach(function (r, i) {
+    var ev = r[3]; if (ev === 'open') return;
+    if (ev === 'lesson' && ver(r[9]) >= NEW) { ok[i] = 1; return; }
+    var t = tms(r[1]); if (isNaN(t)) { if (ev === 'lesson') ok[i] = 1; return; }
+    var k = String(r[2]); (by[k] || (by[k] = [])).push([t, i, ev === 'lesson']);
+  });
+  Object.keys(by).forEach(function (k) {
+    var a = by[k].sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; });
+    for (var j = 0; j < a.length; j++) {
+      if (!a[j][2]) continue;
+      var t0 = a[j][0], keep = false, far = 0;
+      for (var n = j + 1; n < a.length && a[n][0] - t0 <= GAP; n++) {
+        if (a[n][2]) { keep = a[n][0] - t0 >= 60000; far = -1; break; }
+        far = Math.max(far, a[n][0] - t0);
+      }
+      if (far >= 0 && !keep) keep = far >= 50000;
+      if (keep) ok[a[j][1]] = 1;
+    }
+  });
+  return ok;
+}
+
 function stats_(only) {
   var TZ = 'Asia/Seoul', sh = sheet_(EVENTS), n = sh.getLastRow() - 1;
   var rows = n > 0 ? sh.getRange(2, 1, n, HEAD.length).getValues() : [];
@@ -299,17 +332,28 @@ function stats_(only) {
   for (var i = 0; i < 24; i++) hours.push(0);
   var t = {devices: 0, returning: 0, lessons: 0, quizzes: 0, quizAvg: null, topik: 0, topikAvg: null, plays: 0, opens: 0, installed: 0, perLearner: null};
   var qR = 0, qN = 0, tR = 0, tN = 0, spS = 0, first = null;
-  rows.forEach(function (r) {
+  /* v1.172.0 (RYU 2026-12-17, same as SpeakWorld v1.203.0/1): a learner = a device that studied at least one lesson for 1 minute
+     (lessonOk_ re-counts the older 10 s "lesson" rows from the device clock). Devices that only opened the app still count in opens,
+     quizzes etc. and in visitors, not as learners. */
+  var okL = lessonOk_(rows), studied = {};
+  rows.forEach(function (r, i) { if (r[3] === 'lesson' && okL[i]) studied[String(r[2])] = 1; });
+  Object.keys(all).forEach(function (id) { if (!studied[id]) delete all[id]; });
+  t.visitors = 0; var seen = {};
+  rows.forEach(function (r, i) {
     var when = r[0] instanceof Date ? r[0] : new Date(r[0]); if (isNaN(when)) return;
+    if (r[3] === 'lesson' && !okL[i]) return;   // a lesson seen for less than 1 minute
     var id = String(r[2]), ev = r[3], code = String(r[4] || ''), day = Utilities.formatDate(when, TZ, 'yyyy-MM-dd'), mon = day.slice(0, 7);
     if (ev === 'open' && LANGS.indexOf(code) >= 0) cur[id] = code;
-    var al = cur[id] || firstL[id]; if (al) (langIds[al] || (langIds[al] = {}))[id] = 1;
+    var lrn = studied[id];
+    var al = cur[id] || firstL[id]; if (al && lrn) (langIds[al] || (langIds[al] = {}))[id] = 1;
     if (only && (cur[id] || firstL[id]) !== only) return;
     if (!first || when < first) first = when;
-    var d = dev[id] || (dev[id] = {days: {}, dev: '', os: '', pwa: false});
-    d.days[day] = 1; if (r[7]) d.dev = r[7]; if (r[8]) d.os = r[8]; if (r[11] === 'yes') d.pwa = true;
-    var D = days[day] || (days[day] = {ids: {}, lessons: 0}); D.ids[id] = 1;
-    var M = months[mon] || (months[mon] = {ids: {}, lessons: 0}); M.ids[id] = 1;
+    if (!seen[id]) { seen[id] = 1; t.visitors++; }
+    var D = days[day] || (days[day] = {ids: {}, lessons: 0});
+    var M = months[mon] || (months[mon] = {ids: {}, lessons: 0});
+    if (lrn) { var d = dev[id] || (dev[id] = {days: {}, dev: '', os: '', pwa: false});
+      d.days[day] = 1; if (r[7]) d.dev = r[7]; if (r[8]) d.os = r[8]; if (r[11] === 'yes') d.pwa = true;
+      D.ids[id] = 1; M.ids[id] = 1; }
     hours[+Utilities.formatDate(when, TZ, 'H')]++;
     if (ev === 'open') t.opens++;   // app v1.31.20+: explanation language in the lesson column
     else if (ev === 'lesson') { t.lessons++; D.lessons++; M.lessons++; lessons[code] = (lessons[code] || 0) + 1; var a = code.split('-')[0]; areas[a] = (areas[a] || 0) + 1; }
