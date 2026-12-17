@@ -4,7 +4,7 @@
    Rules (RYU, as SpeakWorld): ★ = "a word I now know" — the same ★ as on the word cards (S.star; every lesson of the group that has the word);
    하/중/상/전체 pill + "아는 낱말 숨기기" switch in the controls row (study-mode buttons hidden here); PC/pad word column = word / romanization / meaning;
    related words max 3 (one line each, small); key sentence with romanization + meaning and its own 🔊; phone rows fold to one line, tap opens.
-   The dock ▶ Lesson (Play lesson) plays the key sentences shown; ▶▶ All is hidden. Jey labels: Korean big, explanation language small (ui.tsv). */
+   The dock ▶ Lesson (Play lesson) plays the key sentences shown; ▶▶ All goes on to the next 종합정리 (v1.170.0). Jey labels: Korean big, explanation language small (ui.tsv). */
 var RVK = ["하", "중", "상", "전체"], RVE = ["Easy", "Medium", "Hard", "All"], RVOPEN = new Set();   // var / function: render() runs before this part of the IIFE is reached
 function isRv(b){ return !!(b && b.type === "review"); }
 function rvKeys(r){ return r[4].map(c => nbKey(c, r[0])); }
@@ -13,6 +13,19 @@ function rvStar(r){ const on = rvKnown(r); S.star = S.star || {}; rvKeys(r).forE
 function rvIntro(b){ const n = b.rv.length, nl = b.nl || 0;
   b.i = ["이 분류 " + nl + "묶음에서 배운 낱말 " + n + "개를 난이도별로 다시 봐요. 알게 된 낱말에 ★ 하면 숨기고, 아직 모르는 낱말만 볼 수 있어요.",
     "Review the " + n + " words from the " + nl + " lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet."]; }
+/* v1.170.0 = SW v1.198.0 (RYU 2026-12-17 "외우기 쉬운 순서로"): inside each level, words that belong together sit side by side — a word is followed by the
+   words linked to it (related words ↔ ≈ + ≠ either way, one built from the other, same first meaning), then the next easiest word starts the next cluster */
+function rvOrder(b){ if (b._ord) return b._ord; const rows = b.rv, at = new Map(rows.map(r => [r[0], r])), ix = new Map(rows.map((r, i) => [r, i])), ln = new Map(rows.map(r => [r, new Set()]));
+  const mk = r => String(r[2] || "").split(/[,;(]/)[0].trim().toLowerCase(), lk = (x, y) => { if (x && y && x !== y && x[3] === y[3]){ ln.get(x).add(y); ln.get(y).add(x); } };
+  rows.forEach(r => { for (const e of r[6] || []) lk(r, at.get(e[1])); const m = mk(r); for (const o of rows){ if (o === r) continue; if ((r[0].length > 1 && o[0].length > r[0].length && o[0].includes(r[0])) || (m && mk(o) === m)) lk(r, o); } });
+  const out = [], done = new Set(), put = r => { if (done.has(r)) return; done.add(r); out.push(r); [...ln.get(r)].filter(o => !done.has(o)).sort((x, y) => ix.get(x) - ix.get(y)).forEach(put); };
+  rows.forEach(put); return b._ord = out; }
+/* v1.170.0 = SW v1.176.1/v1.199.0: 묶음 · 연속 play opens every folded phone row first (the key sentences are inside), also on the next 종합정리 of 연속 */
+function rvOpenAll(){ if (!document.documentElement.classList.contains("rvon")) return; document.querySelectorAll("#view .rvw .rr:not(.rh)").forEach(r => { r.classList.add("open"); RVOPEN.add(r.dataset.rvw); }); }
+function rvListPlay(){ const m = ($("ctlrep") || {}).dataset; return !!(m && (m.on === "bundle" || m.on === "chain")); }
+try { new MutationObserver(() => { if (rvListPlay()) rvOpenAll(); }).observe(document.body, {subtree: true, attributes: true, attributeFilter: ["data-on"]}); } catch (e) {}
+/* v1.170.0 = SW v1.199.0: 연속 from a 종합정리 goes on to the next 종합정리 (core play v1.15 A.chainNext) */
+function rvChainNext(code){ if (!/-99$/.test(code)) return null; let i = byCode.get(code); if (i == null) return null; for (let k = 1; k < IDX.length; k++){ const r = IDX[(i + k) % IDX.length]; if (/-99$/.test(r[0])) return r[0]; } return null; }
 function rvOff(){ const o = document.getElementById("rvsum"); if (o) o.remove(); const c = $("controls"); document.documentElement.classList.remove("rvon"); if (c) c.querySelectorAll(".rvseg,.rvctl").forEach(x => x.remove()); }
 function dual(ko, en, cls){ return h("span", {class: "dual" + (cls ? " " + cls : "")}, h("span", {class: "dk ko"}, ko), en ? h("span", {class: "de"}, en) : null); }
 function rvRender(b){
@@ -20,7 +33,8 @@ function rvRender(b){
   if (S.mode !== "learn"){ S.mode = "learn"; save(); }
   document.documentElement.classList.add("rvon");
   $("kbinfo").hidden = true; $("ctlrep").hidden = false;
-  $("ctlrep").replaceChildren(h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "G")));
+  $("ctlrep").replaceChildren(h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true)}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
+    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "G")));   // v1.170.0 (= SW v1.199.0): ▶▶ All too, on to the next 종합정리
   const cnt = l => l === 3 ? rows.length : rows.filter(r => r[3] === l).length, kn = l => rows.filter(r => (l === 3 || r[3] === l) && rvKnown(r)).length;
   const sum = h("div", {class: "rvsum", id: "rvsum"}, [0, 1, 2, 3].map(l => { const n = cnt(l), k = kn(l);
     return h("div", {class: "st"}, h("span", {class: "lb"}, h("span", {class: "ko"}, RVK[l]), l < 3 ? h("em", null, " · " + RVE[l]) : null), h("b", null, String(n), h("small", null, " ", h("span", {class: "ko"}, "낱말"))),
@@ -31,7 +45,7 @@ function rvRender(b){
     onclick: () => { stopPlay(); R.lv = l; save(); render(); }}, h("span", {class: "rk ko"}, RVK[l]), l < 3 ? h("span", {class: "re"}, RVE[l]) : null))));
   c.append(h("button", {type: "button", class: "rvctl", "aria-pressed": R.hide ? "true" : "false", onclick: () => { stopPlay(); R.hide = R.hide ? 0 : 1; save(); render(); }},
     h("span", {class: "sw", "aria-hidden": "true"}), dual("아는 낱말 숨기기", "Hide known words")));
-  let list = lv === 3 ? rows : rows.filter(r => r[3] === lv); if (R.hide) list = list.filter(r => !rvKnown(r));
+  const ord = rvOrder(b); let list = lv === 3 ? ord : ord.filter(r => r[3] === lv); if (R.hide) list = list.filter(r => !rvKnown(r));
   const row = (r, i) => { const on = rvKnown(r), s = r[5];
     const sl = s ? h("span", {class: "sl ko"}, ...(hlWord(s[0], r[0]) || [s[0]])) : null;
     return h("div", {class: "rr" + (on ? " known" : "") + (RVOPEN.has(r[0]) ? " open" : ""), "data-rvw": r[0]},
@@ -54,4 +68,5 @@ function rvRender(b){
   sec.addEventListener("click", e => { if (e.target.closest("button,a")) return; const rs = e.target.closest(".rvs"); if (rs){ playSingle(rs); return; }
     const rr = e.target.closest(".rr:not(.rh)"); if (rr && matchMedia("(max-width:600px)").matches){ const w = rr.dataset.rvw; if (RVOPEN.has(w)) RVOPEN.delete(w); else RVOPEN.add(w); rr.classList.toggle("open"); } });
   view.replaceChildren(sec, pnRow(b.code));
+  if (rvListPlay()) rvOpenAll();
 }

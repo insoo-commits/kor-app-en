@@ -909,3 +909,6 @@ html[data-theme="dark"] body #intro#intro#intro#intro .dl .go.ok{background:colo
 
 /* v1.155.3 RYU: 휴대폰으로 열기 QR in the middle of its card (same as SpeakWorld v1.166.3) */
 #intro .igq .qrbox{justify-self:center;align-self:center;margin-inline:auto}
+/* v1.170.0 = SW v1.193.4 (RYU 2026-12-16 "패드에서 설정창이 너무 좁게 나타나니까 넓히고 글자 크기는 조금 줄여도"): ⚙ 학습 설정 sheet on the pad = wider
+   (about 600px on screen instead of 400) and drawn at 88% so the letters are a little smaller; phone/PC unchanged */
+html.tab body #lsets .lsp{zoom:.88;max-width:720px}
