@@ -72,9 +72,10 @@ function langCss(langs){
     const sel = n => '#intro [data-lang="' + lg + '"]' + n, dk = n => '#intro.m.dk [data-lang="' + lg + '"]' + n;
     const m = c(lg, "#005595"), m2 = c(lg, "#0072B1"), soft = c(lg, "#E6F0FA"), lt = c(lg, "#4EA3E0"), dsoft = c(lg, "#18293D");
     out += sel(" .code") + "," + sel(" b") + "{background:" + soft + "!important;color:" + m + "!important}\n";
-    out += sel(".on .code") + "," + sel(".on b") + "{background:" + m2 + "!important;color:#fff!important}\n";
-    out += sel(".on") + "{border-color:" + m2 + "!important;background:" + soft + "!important}\n";
-    out += sel(".on .ck") + "{background:" + m2 + "!important;border-color:" + m2 + "!important}\n";
+    /* v1.174.0 (RYU 2026-12-17 "SW와 색감 맞춰"): the chosen row is filled with its colour + white text, as SpeakWorld .lrow.on */
+    out += sel(".on .code") + "," + sel(".on b") + "{background:#fff!important;color:" + m + "!important}\n";
+    out += sel(".on") + "{border-color:" + m + "!important;background:" + m + "!important;color:#fff!important}\n";
+    out += sel(".on .ck") + "{background:#fff!important;border-color:#fff!important}" + sel(".on .ck::after") + "{border-color:" + m + "!important}\n";
     out += dk(" .code") + "," + dk(" b") + "{background:" + dsoft + "!important;color:" + lt + "!important}\n";
     out += dk(".on") + "{background:" + dsoft + "!important;border-color:" + lt + "!important}\n";
     out += dk(".on .code") + "," + dk(".on b") + "," + dk(".on .ck") + "{background:" + lt + "!important;border-color:" + lt + "!important;color:#0C141F!important}\n";
