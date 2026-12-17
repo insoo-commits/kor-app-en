@@ -17,7 +17,7 @@ const store = {get: (k, d) => { try { const v = localStorage.getItem(LK + k); re
 const day = () => MINE.day(new Date());
 const local = () => /^(localhost|127\.)/.test(location.hostname);
 const playing = () => !!P.mode && !P.paused;
-const lessons = () => IDX.filter(r => r[3] !== "info");
+const lessons = () => IDX.filter(r => r[3] !== "info" || /-99$/.test(r[0]));   // v1.175.0: 종합정리 counts
 const today = () => MINE.fresh(S.td, () => ({l: 0, q: 0, s: {}}));
 /* "1 h 5 min", "12 min" in the explanation language */
 const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
