@@ -228,3 +228,6 @@ html body #app#app#app .rvw .rr>.rl .ri>s{position:absolute;left:0;top:0;margin:
  html.tab body #app#app#app#app .rvw .rr>.rl:empty{display:none}
  html.tab body #app#app#app#app .rvw .rr>.rl:not(:empty){margin:2px 0 0 -33px;padding:6px 26px 6px 16px}
 }
+/* v1.171.0 (RYU 2026-12-17): V key → the star it changed pops once */
+@keyframes vpop{0%{transform:scale(1)}40%{transform:scale(1.45)}100%{transform:scale(1)}}
+#app .star.vpop{animation:vpop .5s ease-out}

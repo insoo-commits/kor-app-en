@@ -70,3 +70,19 @@ function rvRender(b){
   view.replaceChildren(sec, pnRow(b.code));
   if (rvListPlay()) rvOpenAll();
 }
+/* v1.171.0 (RYU 2026-12-17, = SpeakWorld v1.202.0): V (ㅍ) = ★ on / off for the word card or 종합정리 row that is playing, or else the one tapped last.
+   Kept by a selector, because ★ in 종합정리 redraws the table. Capture phase: runs before core keys (which closes an open H list on any key). */
+var STSEL = null;
+function stHost(el){ return el && el.closest ? (el.closest("#view .wcard") || el.closest("#view .rvw .rr:not(.rh)")) : null; }
+function stSel(c){ return c.classList.contains("rr") ? '#view .rvw .rr[data-rvw="' + CSS.escape(c.dataset.rvw || "") + '"]' : '#view .wcard[data-say="' + CSS.escape(c.dataset.say || "") + '"]'; }
+function stBtn(){ let hst = null; document.querySelectorAll("#view .playing").forEach(el => { if (!hst) hst = stHost(el); });
+  if (!hst && STSEL){ try { hst = document.querySelector(STSEL); } catch (e) {} }
+  if (hst) STSEL = stSel(hst); return hst && hst.querySelector(".star"); }
+document.addEventListener("click", e => { const c = stHost(e.target); if (c) STSEL = stSel(c); }, true);
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !(e.code === "KeyV" || /^[vVㅍ]$/.test(e.key || ""))) return;
+  const t = e.target, tn = t && t.tagName; if (tn === "INPUT" || tn === "TEXTAREA" || tn === "SELECT" || (t && t.isContentEditable)) return;
+  if (document.getElementById("kbhelp") || document.getElementById("lsets") || document.querySelector("#intro:not([hidden])")) return;
+  const b = stBtn(); if (!b) return; e.preventDefault(); b.click();
+  requestAnimationFrame(() => { const n = stBtn(); if (!n) return; n.classList.remove("vpop"); void n.offsetWidth; n.classList.add("vpop"); setTimeout(() => n.classList.remove("vpop"), 600); });
+}, true);
