@@ -238,3 +238,7 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
 #app .info .gdlink{margin:6px 0 14px}
 #app .info .gdlink a{color:inherit}
 #guide .gsent .gbl.nw{white-space:nowrap}
+
+/* v1.178.0 (RYU 2026-12-17, = SW v1.206.0): auto tick = pale ✓ (studied over 1 minute), the learner's own tick keeps the dark filled ✓ */
+#guide .gck.auto[aria-pressed="true"] i{background:color-mix(in srgb,var(--lc) 14%,transparent);border-color:color-mix(in srgb,var(--lc) 38%,transparent);color:color-mix(in srgb,var(--lc) 75%,transparent);box-shadow:none}
+#guide .gck.auto:hover i{border-color:var(--gac)}
