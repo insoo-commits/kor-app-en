@@ -243,3 +243,6 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:27px;white-space:nowra
 .sidep .sk-pod{margin-top:2px}.sidep .sk-pod .sk-av{width:30px;height:30px;font-size:17px}.sidep .sk-pod .sk-av.m1{width:34px;height:34px;font-size:19px}
 .sidep .sk-pod .pnm{margin-top:1px}.sidep .sk-pod .pl{margin-top:2px;padding-top:1px}.sidep .sk-pod .p1 .pl{height:34px}.sidep .sk-pod .p2 .pl{height:26px}.sidep .sk-pod .p3 .pl{height:20px}.sidep .sk-pod .pl b{font-size:14px}
 .sidep .sk-me{margin-top:6px;padding-top:6px}.sidep .sk-trk{height:36px;margin-top:4px}
+/* RYU 2026-12-17 "2,3등이 없을 때 단상은 아래 정렬": the global .empty {padding:20px 0} lifted the empty 2nd/3rd stands */
+.sidep .sk-pod .pd.empty{padding:0;color:inherit;text-align:center}
+.stpod .pd.empty{padding:0!important}

@@ -18,7 +18,10 @@ const U = (s, o) => { let v = GX[s] || s; if (o) for (const k in o) v = v.split(
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const st = {get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
-let G = Object.assign({best: {}, ch: {}, n: 0}, st.get(GMK, {}));
+let G = Object.assign({best: {}, ch: {}, cl: {}, n: 0}, st.get(GMK, {}));
+if (!G.cl) G.cl = {};
+/* RYU 2026-12-17: today's challenge counts once per day PER explanation language (G.cl["day|lang"]); G.ch[day] = the day's first score (streak, 내 기록) */
+const CK = d => d + "|" + LG;
 const gsave = () => st.set(GMK, G);
 const today = () => MINE.day(new Date());
 const NF = n => Number(n || 0).toLocaleString("en-US");
@@ -100,9 +103,11 @@ function start(gid, b){ const g = GAMES.find(x => x.id === gid); stopPlay(); cle
   if (gid === "ls") R.end = Date.now() + TIME * 1000;
   draw(); hear(); if (R.end) tick = setInterval(() => { if (!R || !R.end){ clearInterval(tick); return; } if (Date.now() >= R.end){ clearInterval(tick); finish(); } else { const t = document.querySelector("#gm .gtime b"); if (t) t.textContent = Math.max(0, Math.ceil((R.end - Date.now()) / 1000)); } }, 250); }
 function hear(){ const q = R && R.qs[R.at]; if (q && q.k === "ls"){ stopPlay(); const tok = ++P.tok; setTimeout(() => { if (R && R.qs[R.at] === q) say(tok, q.say); }, 120); } }
+/* RYU 2026-12-17 "점수 계산 맞니? 만점도 보여줘": 10 a right answer + speed bonus (+5 under 5 s, +2 under 10 s), max = questions × 15 */
+const brk = () => `<p class="gmst gmbk">${esc(U("Answers {a}/{am} + speed {b}/{bm}", {a: NF(R.sc - (R.bon || 0)), am: NF(R.qs.length * 10), b: NF(R.bon || 0), bm: NF(R.qs.length * 5)}))}</p>`;
 const mult = () => R.combo >= 6 ? 3 : R.combo >= 3 ? 2 : 1;
 function answer(v){ const q = R.qs[R.at]; if (!q || R.pick != null) return; R.pick = q.pickd = v; const ok = v === q.a, sec = (Date.now() - R.qt) / 1000;
-  if (ok){ R.right++; R.combo++; R.sc += R.gid === "ls" && !R.daily ? 10 * mult() : 10 + (sec < 5 ? 5 : sec < 10 ? 2 : 0); } else R.combo = 0;
+  if (ok){ R.right++; R.combo++; if (R.gid === "ls" && !R.daily) R.sc += 10 * mult(); else { const bn = sec < 5 ? 5 : sec < 10 ? 2 : 0; R.sc += 10 + bn; R.bon = (R.bon || 0) + bn; } } else R.combo = 0;
   if (q.k !== "ls" || R.daily){ stopPlay(); const tok = ++P.tok; say(tok, q.say); }
   draw(); if (R.gid === "ls" && !R.daily) setTimeout(next, ok ? 450 : 1100); }
 function next(){ if (!R) return; stopPlay(); R.at++; R.pick = null; R.ans = []; R.tries = 0; R.qt = Date.now();
@@ -146,9 +151,9 @@ function qHTML(){ const q = R.qs[R.at], done = R.pick != null;
     ${R.pick != null ? `<div class="gmfb ${shown ? "no" : "ok"}"><b>${shown ? "✕ " + esc(U("The answer is")) : "✓ " + esc(U("Correct!"))}</b><span class="gfm ko" data-gmsay="1" role="button">🔊 ${esc(q.say)}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`; }
 function endHTML(){ const N = R.qs.length, g = GAMES.find(x => x.id === R.gid), msg = R.gid === "ls" ? (R.sc >= 200 ? ["대단해요!", "Amazing!"] : R.sc >= 100 ? ["잘했어요!", "Great job!"] : ["좋아요, 한 번 더!", "Good, one more try!"]) : R.right === N ? ["완벽해요!", "Perfect!"] : R.right >= N * .7 ? ["잘했어요!", "Great job!"] : ["다시 해 봐요.", "Let's try again."];
   const pic = R.gid === "ls" ? (R.sc >= 100 ? "jey" : "byeori") : R.right >= N * .7 ? "jey" : "jate";
-  return `<div class="gmrun gmendw"><div class="gmend"><img src="img/jey/${pic}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(R.sc)}</b><span>${esc(U("points"))}</span></div>
+  return `<div class="gmrun gmendw"><div class="gmend"><img src="img/jey/${pic}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(R.sc)}</b><span>${R.gid === "ls" && !R.daily ? esc(U("points")) : esc(U("/ {m} points", {m: NF(R.qs.length * 15)}))}</span></div>
     <p class="gmmsg"><b class="ko">${msg[0]}</b> ${esc(U(msg[1]))}</p>
-    <p class="gmst">${R.gid === "ls" ? esc(U("{r} right in 60 seconds", {r: R.right})) : esc(U("{r} of {n} right", {r: R.right, n: N}))}${R.newBest ? ` · <b class="nb">🏆 ${esc(U("New best!"))}</b>` : R.best ? ` · ${esc(U("Best"))} ${NF(R.best)}` : ""}</p>
+    <p class="gmst">${R.gid === "ls" ? esc(U("{r} right in 60 seconds", {r: R.right})) : esc(U("{r} of {n} right", {r: R.right, n: N}))}${R.newBest ? ` · <b class="nb">🏆 ${esc(U("New best!"))}</b>` : R.best ? ` · ${esc(U("Best"))} ${NF(R.best)}` : ""}</p>${R.gid === "ls" ? "" : brk()}
     <div class="gmeb"><button type="button" class="gmgo" data-gmgo="${R.gid}">↻ ${esc(U("Play again"))}</button><button type="button" class="gmgo ghost" data-gmx="1">${esc(U("Other games"))}</button></div></div></div></div>
     <a class="gmday" href="#game"><span aria-hidden="true">🏁</span><span class="t"><b class="ko">오늘의 도전</b> <span>${esc(U("Same 10 questions for everyone today. How does your country do?"))}</span></span><span class="go">→</span></a>`; }
 function draw(){ const v = $("view"); if (!v) return; let root = $("gm");
@@ -190,25 +195,25 @@ async function dailyStart(){ stopPlay(); clearInterval(tick); const d = today();
   if (!qs.length){ PERR = 1; page(); return; }
   R = {gid: "day", daily: d, code: "#game", qs, at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0}; page(); hear(); }
 let PERR = 0;
-function dailyDone(){ const d = R.daily, c = G.ch[d], sec = Math.round((Date.now() - R.t0) / 1000);
-  R.first = !c; if (!c){ G.ch[d] = {s: R.sc, r: R.right, n: R.qs.length, sec, sent: 0}; } else { c.p = Math.max(c.p || 0, R.sc); }
+function dailyDone(){ const d = R.daily, c = G.cl[CK(d)], sec = Math.round((Date.now() - R.t0) / 1000);
+  R.first = !c; if (!c){ G.cl[CK(d)] = {s: R.sc, r: R.right, n: R.qs.length, sec, sent: 0}; if (!G.ch[d]) G.ch[d] = {s: R.sc, r: R.right, n: R.qs.length, sec, el: LG}; } else { c.p = Math.max(c.p || 0, R.sc); }
   G.n++; gsave(); send(); }
 const streak = () => { let n = 0; const x = new Date(); if (!G.ch[MINE.day(x)]) x.setDate(x.getDate() - 1); while (G.ch[MINE.day(x)]){ n++; x.setDate(x.getDate() - 1); } return n; };
 /* Code.gs ?game=1: sends today's first score once (s=), and reads the boards (today by language, top 10) */
 const local = () => /^(localhost|127\.)/.test(location.hostname);
 function send(force){ if (!STATS_URL || !navigator.onLine || bBusy || window.__GAME_DEMO || local()) return;
-  if (!force && BOARD && BOARD.dk === today() && Date.now() - BOARD.at < 60e3 && !(G.ch[today()] && !G.ch[today()].sent)) return;
+  if (!force && BOARD && BOARD.dk === today() && Date.now() - BOARD.at < 60e3 && !(G.cl[CK(today())] && !G.cl[CK(today())].sent)) return;
   const id = ST.meta().id, sy = st.get("kolearn-en-sync", null) || {}, k = /^[a-z]{2,9}-[a-z]{2,9}-\d{3}$/.test(sy.code || "") ? sy.code : id;   /* 기기 연결: linked devices = one player (same key as 나의 순위) */
-  const c = G.ch[today()], q = "?game=1&dk=" + today() + "&el=" + LG + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + (c && !c.sent ? "&s=" + c.s + "&r=" + c.r + "&sec=" + c.sec : "");
+  const c = G.cl[CK(today())], q = "?game=1&dk=" + today() + "&el=" + LG + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + (c && !c.sent ? "&s=" + c.s + "&r=" + c.r + "&sec=" + c.sec : "");
   bBusy = 1; fetch(STATS_URL + q, {cache: "no-store"}).then(r => r.json()).then(o => { bBusy = 0; if (!o || !o.ok) return; if (c && !c.sent){ c.sent = 1; gsave(); }
     BOARD = Object.assign(o, {at: Date.now(), dk: today()}); st.set(GMK + "board", BOARD); if (GMq()) page(); }).catch(() => { bBusy = 0; }); }
 const LNAME = {en: ["영어", "English"], zh: ["중국", "中国"], vi: ["베트남", "Việt Nam"], my: ["미얀마", "Myanmar"], uz: ["우즈베키스탄", "Oʻzbekiston"], bn: ["방글라데시", "Bangladesh"], ne: ["네팔", "Nepal"], mn: ["몽골", "Монгол"], hi: ["인도", "India"], lo: ["라오스", "Laos"]};
 const flag = l => `<img class="gfl" src="img/flag/${esc(l)}.svg" alt="" loading="lazy">`;
-function dayCard(){ const d = today(), c = G.ch[d], s = streak();
+function dayCard(){ const d = today(), c = G.cl[CK(d)], s = streak();
   if (R && R.daily === d && !R.done) return `<div class="gcard2 gmrun g-day">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmin">${barHTML()}${qHTML()}</div></div>`;
   if (R && R.daily === d && R.done){ const N = R.qs.length;
-    return `<div class="gcard2">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmend"><img src="img/jey/${R.right >= N * .7 ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(R.sc)}</b><span>${esc(U("points"))}</span></div>
-      <p class="gmst">${esc(U("{r} of {n} right", {r: R.right, n: N}))} · ${esc(U("{s} s", {s: Math.round((Date.now() - R.t0) / 1000)}))}</p>
+    return `<div class="gcard2">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmend"><img src="img/jey/${R.right >= N * .7 ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(R.sc)}</b><span>${R.gid === "ls" && !R.daily ? esc(U("points")) : esc(U("/ {m} points", {m: NF(R.qs.length * 15)}))}</span></div>
+      <p class="gmst">${esc(U("{r} of {n} right", {r: R.right, n: N}))} · ${esc(U("{s} s", {s: Math.round((Date.now() - R.t0) / 1000)}))}</p>${brk()}
       <p class="gmmsg">${R.first ? `✓ ${esc(U("This score counts for today's ranking."))}` : esc(U("Practice round: only your first try of the day counts."))}</p>
       <div class="gmeb"><button type="button" class="gmgo" data-gpsub="1">🏆 ${esc(U("See the ranking"))}</button><button type="button" class="gmgo ghost" data-gday="1">↻ ${esc(U("Practice again"))}</button></div></div></div></div>`; }
   return `<div class="gcard2 gdayc">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
@@ -219,10 +224,10 @@ function dayCard(){ const d = today(), c = G.ch[d], s = streak();
 function boardCard(){ const B = window.__GAME_DEMO || BOARD, ok = B && B.dk === today();
   if (!ok) return `<div class="gcard2">${head("나라별 대항", esc(U("Countries")) + " · " + esc(U("today")))}<p class="gmempty">${esc(STATS_URL && navigator.onLine ? U("Loading…") : U("Shown when you are online."))}</p></div>`;
   const L = (B.langs || []).slice().sort((a, b) => b[2] - a[2] || b[1] - a[1]), mx = Math.max(1, ...L.map(x => x[2]));
-  const rows = L.map((x, i) => `<li class="${x[0] === LG ? "me" : ""}"><span class="rk">${i + 1}</span>${flag(x[0])}<span class="nm"><b class="ko">${esc((LNAME[x[0]] || [x[0]])[0])}</b><small>${esc(U("{n} players", {n: x[1]}))}</small></span><span class="gbar"><i style="width:${Math.round(x[2] / mx * 100)}%"></i></span><span class="pt"><b>${NF(Math.round(x[2]))}</b></span></li>`).join("");
-  const T = (B.top || []).map(x => `<li class="${x[3] ? "me" : ""}"><span class="rk">${x[0] <= 3 ? ["🥇", "🥈", "🥉"][x[0] - 1] : x[0]}</span>${flag(x[4] || "en")}<span class="nm ko">${x[3] ? "나" : esc(x[1])}</span><span class="pt"><b>${NF(x[2])}</b></span></li>`).join("");
+  const rows = L.map((x, i) => `<li class="${x[0] === LG ? "me" : ""}"><span class="rk">${i + 1}</span>${flag(x[0])}<span class="nm"><b class="ko">${esc((LNAME[x[0]] || [x[0]])[0])}</b><small>${esc(U((x[1]) === 1 && LG === "en" ? "{n} player" : "{n} players", {n: x[1]}))}</small></span><span class="gbar"><i style="width:${Math.round(x[2] / mx * 100)}%"></i></span><span class="pt"><b>${NF(Math.round(x[2]))}</b></span></li>`).join("");
+  const T = (B.top || []).map(x => `<li class="${x[3] ? "me" : ""}"><span class="rk">${x[0] <= 3 ? ["🥇", "🥈", "🥉"][x[0] - 1] : x[0]}</span>${flag(x[4] || "en")}<span class="nm ko">${x[3] || !x[1] ? "나" : esc(x[1])}</span><span class="pt"><b>${NF(x[2])}</b></span></li>`).join("");
   return `<div class="g2c gmbd"><div class="gcard2">${head("나라별 대항", esc(U("Countries")) + " · " + esc(U("today")), esc(U("average score")))}<ol class="gmlb">${rows || `<li class="none">${esc(U("No one has played yet today. Be the first!"))}</li>`}</ol><p class="gmnote">${esc(U("By explanation language. Average of everyone's first try today."))}</p></div>
-    <div class="gcard2">${head("오늘의 순위", esc(U("Top players")) + " · " + esc(U("today")), B.n ? esc(U("{n} players", {n: B.n})) : "")}<ol class="gmtop">${T || `<li class="none">${esc(U("No one has played yet today. Be the first!"))}</li>`}</ol>${B.me > 10 ? `<p class="gmnote">${esc(U("My rank: {r} of {n}", {r: B.me, n: B.n}))}</p>` : ""}</div></div>`; }
+    <div class="gcard2">${head("오늘의 순위", esc(U("Top players")) + " · " + esc(U("today")), B.n ? esc(U((B.n) === 1 && LG === "en" ? "{n} player" : "{n} players", {n: B.n})) : "")}<ol class="gmtop">${T || `<li class="none">${esc(U("No one has played yet today. Be the first!"))}</li>`}</ol>${B.me > 10 ? `<p class="gmnote">${esc(U("My rank: {r} of {n}", {r: B.me, n: B.n}))}</p>` : ""}</div></div>`; }
 function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), s = streak(), bests = Object.entries(G.best).sort((a, b) => b[1].s - a[1].s).slice(0, 8);
   const lessonName = k => { const c = k.split(":")[1], r = IDX[byCode.get(c)]; return r ? r[1] : c; };
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
