@@ -84,7 +84,7 @@ let TIPOPEN = false;   // v1.19.19: phone tips folded until opened
 let loLbl = document.getElementById("loLbl");   // taken at start: on a phone the restored last screen (v1.33) has it inside #ctlrep, which the first render empties ("null" fix)
 const AP = makeAudioPack({db: "koen-audio"});   // clips come in one pack per lesson (v0.5)
 /* playback = core play (src/core/play.js, 2026-11-28); this app keeps the audio pack (AP) and flipCard */
-const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a)});
+const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a), chainNext: c => rvChainNext(c)});   // v1.170.0: 연속 from a 종합정리 → next 종합정리 (src/review.js)
 window.JC_PL = PL;   // v1.132.0: for the voice commands (src/vc.js)
 const {P, markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem, playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause} = PL;
 /* pair box: data-say only for the moment playSingle reads it, so the pairs never join 묶음 재생 */
@@ -597,6 +597,10 @@ function renderSearch(){
   const d = h("section", {class: "srw0"}); d.innerHTML = o; return [d];
 }
 
+/* v1.170.0 = SW v1.193.5 (RYU 2026-12-16 "더 보기를 누르면 펼쳐질 때도 있고 … 알 수 없는 묶음으로 이동"): pressing a button in the search results took the focus
+   from the search box → the Korean IME committed the last syllable and the page moved between mouse down and up, so the click landed on another row (or
+   nowhere). Buttons in the results never take the focus now; the same text coming back from the IME is not drawn again (input handler below). */
+addEventListener("mousedown", e => { if (e.button === 0 && e.target.closest && e.target.closest("#view .srw0 button")) e.preventDefault(); }, true);
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("#view .srw0 .srall,#view .srw0 [data-jgo]"); if (!t) return;
   if (t.classList.contains("srall")){ const x = t.previousElementSibling; if (x) x.hidden = false; t.remove(); return; }
   $("q").value = ""; query = ""; go(t.getAttribute("data-jgo")); });
@@ -1066,6 +1070,7 @@ let qTimer = 0;
 $("q").addEventListener("input", ev => {
   clearTimeout(qTimer);
   qTimer = setTimeout(() => {
+    if (ev.target.value.trim() === query && query) return;   // v1.170.0: same text (IME commit) → nothing redrawn under the pointer
     query = ev.target.value.trim(); render();
     if (query) Promise.all(AREAS.map(a => loadArea(a[0]).catch(() => null))).then(() => { if (query) render(); });
   }, 200);

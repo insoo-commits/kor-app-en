@@ -114,7 +114,7 @@ html[data-theme="dark"] body #controls .rvctl[aria-pressed="true"] .sw{backgroun
 /* v1.152.3 (RYU 2026-12-11): phone legend (↔ 반대말 …) tighter line spacing */
 @media (max-width:600px){#app .rvw .rvleg{row-gap:2px;column-gap:12px;line-height:1.35;padding:10px 14px 12px}}
 /* v1.152.4 (RYU 2026-12-11): 종합정리 dock = ▶묶음 only (plays the shown key sentences), no ▶▶연속; playing row tinted */
-html.rvon body #dock .dkch{display:none!important}
+/* v1.170.0: ▶▶ All shown again (goes on to the next 종합정리) */
 #app .rvw .rr:has(.rvs.playing){background:color-mix(in srgb,var(--lc) 7%,transparent)}
 /* v1.153.1 (RYU 2026-12-11): 종합정리 key sentence gets its 독음 on the 2nd line (word column is 3 lines anyway); related words a step smaller, one line each (max 3 = 3 lines, long meaning ends with …); B-key word gaps in the sentence */
 #app .rvw .rr .srd{display:block;font-size:13px;color:color-mix(in srgb,var(--lc) 70%,var(--muted));font-weight:600;line-height:1.35}
@@ -138,7 +138,7 @@ html.rvon body #dock .dkch{display:none!important}
 #app .rvw .rvs.now,#app .rvw .rr:has(.rvs.now){background:color-mix(in srgb,var(--lc) 7%,transparent)}
 #app .rvw .rvsp{border-radius:50%}
 #app .rvw .rr .rd{font-weight:500}
-html.rvon #ctlrep .wrep:not(.wrepB){display:none!important}
+
 @media (max-width:600px){#app .rvw .rr .w.ko{font-size:19px}#app .rvw .rr .sl.ko{font-size:16px}#app #controls .rvseg .re{display:none}#app .rvctl .dual .de{display:none}#app .rvw .rr.rh .dual .de{display:none}#app .rvleg .dual .de{display:none}}
 #app .rvw .rr .w.ko{font-family:var(--ko)}
 #app .rvctl .dual{display:inline-flex;align-items:baseline;gap:6px}#app .rvctl .dual .de{font-size:.86em;font-weight:500;opacity:.75}
@@ -196,3 +196,35 @@ html body #app#app .rvw .rr.open .rl{column-gap:12px}}
 html.tab:not(.tabz) body #app#app .rvw .rr .w.ko{font-size:24px;line-height:31px}html.tab:not(.tabz) body #app#app .rvw .rr .sl.ko{font-size:17.5px}html.tab:not(.tabz) body #app#app .rvw .rr :is(.mm,.sk){font-size:15.5px}html.tab:not(.tabz) body #app#app .rvw .rr :is(.rd,.srd){font-size:14.5px}html.tab:not(.tabz) body #app#app .rvw .ri,html.tab:not(.tabz) body #app#app .rvw .ri .l{font-size:15.5px}html.tab:not(.tabz) body #app#app .rvw .ri .k{font-size:14px}html.tab:not(.tabz) body #app#app .rvw .ri>s{font-size:15.5px}html.tab:not(.tabz) body #app#app .rvw .rr .no{font-size:14px}html.tab:not(.tabz) body #app#app .rvw .rr .wd,html.tab:not(.tabz) body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html.tab:not(.tabz) body #app#app .rvw .ri,html.tab:not(.tabz) body #app#app .rvw .ri>s,html.tab:not(.tabz) body #app#app .rvw .ri :is(.l,.k){line-height:26px}
 html.tab.tabz body #app#app .rvw .rr .w.ko{font-size:24.7px;line-height:32px}html.tab.tabz body #app#app .rvw .rr .sl.ko{font-size:18.2px}html.tab.tabz body #app#app .rvw .rr :is(.mm,.sk){font-size:15.9px}html.tab.tabz body #app#app .rvw .rr :is(.rd,.srd){font-size:14.7px}html.tab.tabz body #app#app .rvw .ri,html.tab.tabz body #app#app .rvw .ri .l{font-size:15.9px}html.tab.tabz body #app#app .rvw .ri .k{font-size:14.7px}html.tab.tabz body #app#app .rvw .ri>s{font-size:15.9px}html.tab.tabz body #app#app .rvw .rr .no{font-size:14.7px}html.tab.tabz body #app#app .rvw .rr .wd,html.tab.tabz body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html.tab.tabz body #app#app .rvw .ri,html.tab.tabz body #app#app .rvw .ri>s,html.tab.tabz body #app#app .rvw .ri :is(.l,.k){line-height:27px}}
 @media (max-width:600px){html body #app#app .rvw .rr .w.ko{font-size:19px;line-height:25px}html body #app#app .rvw .rr .sl.ko{font-size:17px}html body #app#app .rvw .rr :is(.mm,.sk){font-size:14px}html body #app#app .rvw .rr :is(.rd,.srd){font-size:13px}html body #app#app .rvw .ri,html body #app#app .rvw .ri .l{font-size:14.5px}html body #app#app .rvw .ri .k{font-size:12.5px}html body #app#app .rvw .ri>s{font-size:14.5px}html body #app#app .rvw .rr .no{font-size:13px}html body #app#app .rvw .rr .wd,html body #app#app .rvw .rr :is(.rd,.mm,.sl,.srd,.sk),html body #app#app .rvw .ri,html body #app#app .rvw .ri>s,html body #app#app .rvw .ri :is(.l,.k){line-height:24px}html body #app#app .rvw .rr .mm{font-size:15.5px}}
+
+/* v1.170.0 = SW v1.195.0–v1.197.0 + v1.200.0 (RYU 2026-12-17 "모두 이식"): 종합정리 related words (↔ ≈ + ≠)
+   - phone open row: word → key sentence (독음, meaning) → related words LAST
+   - related words = the torn paper-tape note box of the word lessons (--tape left edge, torn --tapeR right edge, left→right colour wash), all devices
+   - PC and upright pad: word | key sentence side by side, related words on a full row under them (sideways pad keeps its columns)
+   - tape start rule (RYU chose B): the note WORDS line up with the text above, the ↔ ≈ + ≠ hangs just in front (17px slot), the tape starts 16px before that */
+html body #app#app#app .rvw .rr>.rl:not(:empty){align-self:start;box-sizing:border-box;margin:0 0 0 -33px;padding:6px 26px 6px 16px;-webkit-mask:var(--tape) 0 0/9px 26px repeat-y,var(--tapeR) 100% 0/18px 26px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 26px) 100% no-repeat;mask:var(--tape) 0 0/9px 26px repeat-y,var(--tapeR) 100% 0/18px 26px repeat-y,linear-gradient(#000 0 0) 8.5px 0/calc(100% - 26px) 100% no-repeat;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 10%,var(--sheet)),color-mix(in srgb,var(--lc) 3%,var(--sheet)) 70%,var(--sheet))}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app#app#app .rvw .rr>.rl:not(:empty){background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 16%,var(--sheet)),color-mix(in srgb,var(--lc) 5%,var(--sheet)) 70%,var(--sheet))}}
+html[data-theme="dark"] body #app#app#app .rvw .rr>.rl:not(:empty){background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 16%,var(--sheet)),color-mix(in srgb,var(--lc) 5%,var(--sheet)) 70%,var(--sheet))}
+html body #app#app#app .rvw .rr>.rl .ri{position:relative;padding-left:17px;text-indent:0}
+html body #app#app#app .rvw .rr>.rl .ri>s{position:absolute;left:0;top:0;margin:0;text-indent:0}
+@media (max-width:600px){
+ html body #app#app#app .rvw .rr.open>.rl{grid-row:3;padding-bottom:2px}html body #app#app#app .rvw .rr.open>.s{grid-row:2;padding-bottom:0}
+ html body #app#app#app .rvw .rr.open>.rl:not(:empty){margin:2px 0 0 -33px;padding:6px 24px 6px 16px}}
+/* sideways pad: the related-words column is narrow → the tape reaches into the column gaps on both sides */
+@media (min-width:601px){html body #app#app#app .rvw .rr>.rl:not(:empty){margin:-6px -14px 0 -33px;padding:6px 14px 6px 16px}}
+@media (min-width:601px){
+ html:not(.tab) body #app#app#app#app .rvw .rr{grid-template-columns:40px minmax(0,1.1fr) minmax(0,2.3fr) 52px;row-gap:6px}
+ html:not(.tab) body #app#app#app#app .rvw .rr>.no{grid-column:1;grid-row:1}html:not(.tab) body #app#app#app#app .rvw .rr>.wd{grid-column:2;grid-row:1}html:not(.tab) body #app#app#app#app .rvw .rr>.s{grid-column:3;grid-row:1}html:not(.tab) body #app#app#app#app .rvw .rr>.sr{grid-column:4;grid-row:1}
+ html:not(.tab) body #app#app#app#app .rvw .rr.rh>:nth-child(2){grid-column:2;grid-row:1}html:not(.tab) body #app#app#app#app .rvw .rr.rh>:nth-child(3){display:none}html:not(.tab) body #app#app#app#app .rvw .rr.rh>:nth-child(4){grid-column:3;grid-row:1}
+ html:not(.tab) body #app#app#app#app .rvw .rr>.rl{grid-column:2/4;grid-row:2;flex-direction:row;flex-wrap:wrap;gap:0 18px}
+ html:not(.tab) body #app#app#app#app .rvw .rr>.rl:empty{display:none}
+ html:not(.tab) body #app#app#app#app .rvw .rr>.rl:not(:empty){margin:2px 0 0 -33px;padding:6px 26px 6px 16px}
+}
+@media (orientation:portrait){
+ html.tab body #app#app#app#app .rvw .rr{grid-template-columns:40px minmax(0,1.1fr) minmax(0,2.3fr) 52px;row-gap:6px}
+ html.tab body #app#app#app#app .rvw .rr>.no{grid-column:1;grid-row:1}html.tab body #app#app#app#app .rvw .rr>.wd{grid-column:2;grid-row:1}html.tab body #app#app#app#app .rvw .rr>.s{grid-column:3;grid-row:1}html.tab body #app#app#app#app .rvw .rr>.sr{grid-column:4;grid-row:1}
+ html.tab body #app#app#app#app .rvw .rr.rh>:nth-child(2){grid-column:2;grid-row:1}html.tab body #app#app#app#app .rvw .rr.rh>:nth-child(3){display:none}html.tab body #app#app#app#app .rvw .rr.rh>:nth-child(4){grid-column:3;grid-row:1}
+ html.tab body #app#app#app#app .rvw .rr>.rl{grid-column:2/4;grid-row:2;flex-direction:row;flex-wrap:wrap;gap:0 18px}
+ html.tab body #app#app#app#app .rvw .rr>.rl:empty{display:none}
+ html.tab body #app#app#app#app .rvw .rr>.rl:not(:empty){margin:2px 0 0 -33px;padding:6px 26px 6px 16px}
+}

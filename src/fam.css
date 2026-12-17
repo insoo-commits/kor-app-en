@@ -646,3 +646,6 @@ html body #intro#intro#intro#intro.dk .lopt.on .ck::after{border-color:var(--acc
 html body #intro#intro#intro#intro.dk .hero::after{box-shadow:inset 0 0 0 100vmax rgba(0,0,0,.2)}
 html body #intro#intro#intro#intro.dk .tband{background:color-mix(in srgb,var(--deep) 72%,transparent)!important}
 html body #intro#intro#intro#intro.dk .hero.tbhost>.tband.pin.sc{background:color-mix(in srgb,var(--deep) 94%,transparent)!important}
+/* v1.170.0 = SW v1.200.0 (RYU chose B 2026-12-17): the paper-tape word-note box starts at the same place everywhere — on phones and the upright pad
+   (<900px) the box spans from the text column (not under the speaker) and starts 27px before the text: tape 16px + the bullet, the note words on the text's left edge */
+@media (max-width:899px){html body #app#app#app#app#app#app#app#app#app#app#app#app#app .line.cl>.gl.chips{grid-column:2/-1!important;margin-left:-27px!important;padding-left:17px!important}}

@@ -1,4 +1,4 @@
-/* core play v1.14 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.15 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -29,7 +29,10 @@
    line before / after; tapping the held line again lets the list go on at once. The word's own head line plays like a sentence
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
-   line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before. */
+   line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.15 (RYU 2026-12-17, JeyCampus 종합정리 = SpeakWorld v1.199.0/v1.201.0): optional A.chainNext(code) — when it gives a code, 연속 goes there next
+   (JeyCampus: from a group review to the next group review, which the normal chain skips as "info"); ← → while one line repeats also step
+   through visible group-review key sentences (.rvs[data-say]). Apps without them work as before. */
 window.makePlay = function(A){
   const C = (window.APPCFG && window.APPCFG.play) || {}, LG = A.lg;
   const {$, h, ico, T, S, IDX, byCode, AP, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard} = A, ST = {log: A.log};
@@ -190,7 +193,7 @@ window.makePlay = function(A){
   function skipBy(d){ if (!P.mode) return;
     /* v2.86 (RYU): while one line repeats (🔊 or a tap), ← → move to the line before / after and repeat that one */
     if (P.mode === "single"){ const cur = document.querySelector("#view .now"); if (!cur) return;
-      const all = [...document.querySelectorAll("#view .line[data-say], #view .wcard[data-say]")], i = all.indexOf(cur), nx = all[i + d];
+      const all = [...document.querySelectorAll("#view .line[data-say], #view .wcard[data-say], #view .rvs[data-say]")].filter(x => x === cur || !x.classList.contains("rvs") || x.offsetParent), i = all.indexOf(cur), nx = all[i + d];   // v1.15
       if (i < 0 || !nx) return; if (nx.classList.contains("wcard")) playCard(nx); else playSingle(nx); return; }
     P.hold = false; P.skip = d; if (P.paused) togglePause(); quiet(); }
   /* v1.11: where a list play goes after a stop: P.jumpEl (a tapped line) or P.skip lines on; a held line (P.tap) follows the arrows */
@@ -276,7 +279,8 @@ window.makePlay = function(A){
         }
       }
       if (chain){
-        let ni = byCode.get(S.code); do ni = (ni + 1) % IDX.length; while (IDX[ni][3] === "info"); const next = IDX[ni][0];   // info pages skipped
+        let next = A.chainNext ? A.chainNext(S.code) : null;   // v1.15
+        if (!next){ let ni = byCode.get(S.code); do ni = (ni + 1) % IDX.length; while (IDX[ni][3] === "info"); next = IDX[ni][0]; }   // info pages skipped
         P.nav = true; S.code = next; S.mode = cards ? "cards" : "learn";
         try { await loadArea(areaOf(next)); } catch (e) { P.nav = false; return stopPlay(); }
         if (tok !== P.tok){ P.nav = false; return; }
