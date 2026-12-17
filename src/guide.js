@@ -128,7 +128,10 @@ const saveGD = (o, cust) => { GD = {o: Object.assign({}, DEF, o), cust: cust != 
 let GSUB = 0, WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
 const GOq = () => location.hash === "#guide";
 const isNew = () => !Object.keys(S.seen || {}).length;
-let GCK = st.get(CK, {}); const pSeen = b => !!GCK[b];
+let GCK = st.get(CK, {});
+/* v1.178.0 (RYU 2026-12-17, = SW v1.206.0 "수강한 묶음을 자동으로 체크"): a lesson studied over 1 minute (S.seen) gets a pale ✓ by itself; the learner's own tick stays the dark ✓.
+   ck(b): 2 = own tick (GCK = day), 1 = auto (studied, no own mark), 0 = none; GCK "x" = the learner turned an auto ✓ off. Tap: pale → dark → off → dark … */
+const ck = b => { const v = GCK[b]; return v === "x" ? 0 : v ? 2 : (S.seen && S.seen[b]) ? 1 : 0; }, pSeen = b => ck(b) > 0, tday = b => { const k = ck(b); return k === 2 ? GCK[b] : k === 1 ? S.seen[b] : ""; };
 const MODE = {listen: "learn", words: "cards", quiz: "quiz", read: "learn", story: "learn", auto: "learn"};
 function seqOf(R){ const q = []; R.S.forEach(s => { s.b.forEach(b => q.push(b)); if (s.rv) q.push(s.rv); }); return q; }
 function wordsOf(o, R){ const inn = R.S.filter(s => s.in).reduce((a, s) => a + s.b.length + (s.rv ? 1 : 0), 0);
@@ -145,17 +148,17 @@ const SETS = {listen: ["3", .8], words: ["2", 1], quiz: ["2", 1], read: ["1", 1]
 const no = b => { try { return ordParts(b).join(""); } catch (e) { return b; } };
 const hd = (ko, sm, side) => `<div class="ghd"><div class="tt row"><span class="mgl ko">${esc(ko)}</span><span class="mgk">${sm}</span></div><span class="mgw ko" aria-hidden="true">${esc(ko)}</span>${side ? `<span class="side">${side}</span>` : ""}</div>`;
 const mins = n => U("{n} min", {n});
-const brow = b => { const sn = pSeen(b), rv = isRv(b), tr = btr(b);
-  return `<div class="gbr${sn ? " done" : ""}${rv ? " rv" : ""}"><button type="button" class="gck" data-gck="${esc(b)}" aria-pressed="${sn}" aria-label="${esc(sn ? U("Done (tap to undo)") : U("Tick when done"))}" title="${esc(sn ? U("Done (tap to undo)") : U("Tick when done"))}"><i aria-hidden="true">✓</i></button><button type="button" class="gbgo" data-gst="${esc(b)}"><span class="no">${esc(no(b))}</span><span class="tx"><b class="ko">${esc(bko(b))}</b>${tr ? `<small>${esc(tr)}</small>` : ""}</span><span class="st">${esc(sn ? U("Done") : rv ? U("Stage check") : mins(10))}</span></button></div>`; };
+const brow = b => { const k = ck(b), sn = k > 0, rv = isRv(b), tr = btr(b), lb = k === 1 ? U("Studied over 1 minute (tap to tick)") : sn ? U("Done (tap to undo)") : U("Tick when done");
+  return `<div class="gbr${sn ? " done" : ""}${rv ? " rv" : ""}"><button type="button" class="gck${k === 1 ? " auto" : ""}" data-gck="${esc(b)}" aria-pressed="${sn}" aria-label="${esc(lb)}" title="${esc(lb)}"><i aria-hidden="true">✓</i></button><button type="button" class="gbgo" data-gst="${esc(b)}"><span class="no">${esc(no(b))}</span><span class="tx"><b class="ko">${esc(bko(b))}</b>${tr ? `<small>${esc(tr)}</small>` : ""}</span><span class="st">${esc(k === 2 ? U("Done") : k === 1 ? U("Studied") : rv ? U("Stage check") : mins(10))}</span></button></div>`; };
 function pathCard(o, R, q){ const L = R.S;
   return `<div class="gcard gpath">${hd("내 공부 길", esc(U("My study path")) + " · " + esc(U("{s} stages · {n} lessons", {s: L.length, n: q.length})))}<ol class="stl">${L.map((s, i) => { const all = s.b.concat(s.rv ? [s.rv] : []), d = all.filter(pSeen).length, op = OPEN.has(i);
     return `<li class="${op ? "op" : ""}${d === all.length ? " fin" : ""}"><button type="button" class="sth" data-gstg="${i}" aria-expanded="${op}"><i>${d === all.length ? "✓" : i + 1}</i><span class="stt"><b class="ko">${esc(s.t)}</b><small> · ${esc(U("{n} lessons", {n: all.length}))}${s.in ? "" : " · " + esc(U("extra"))}</small></span><span class="gpb"><i style="width:${Math.round(d / all.length * 100)}%"></i></span><em aria-hidden="true">▾</em></button>${op ? `<div class="gstb">${all.map(brow).join("")}${s.note ? `<p class="snote"><span class="se" aria-hidden="true">💡</span><span>${esc(U(s.note))}</span></p>` : ""}</div>` : ""}</li>`; }).join("")}</ol>
    ${R.prep.length ? `<p class="snote prep"><span class="se" aria-hidden="true">🧳</span><span>${esc(U(o.time === "here" ? "Also read these pages:" : "Before you come, also read these pages:"))} ${R.prep.map(b => `<button type="button" class="glink ko" data-gst="${esc(b)}">${esc(bko(b))}</button>`).join(" · ")}</span></p>` : ""}</div>`; }
-function todayCard(o, q){ const per = o.daily / 10, td = MINE.day(new Date()), done = q.filter(b => GCK[b] === td), todo = q.filter(b => !pSeen(b)).slice(0, Math.max(0, per - done.length) || (done.length ? 1 : per)), nx = done.concat(todo), started = q.some(pSeen);
+function todayCard(o, q){ const per = o.daily / 10, td = MINE.day(new Date()), done = q.filter(b => tday(b) === td), todo = q.filter(b => !pSeen(b)).slice(0, Math.max(0, per - done.length) || (done.length ? 1 : per)), nx = done.concat(todo), started = q.some(pSeen);
   if (!nx.length) return `<div class="gcard gtoday">${hd("다 했어요!", esc(U("All done!")))}<p class="gdone">🎉 ${esc(U("You've ticked every lesson on this path. Make a new path with another purpose or level."))}</p></div>`;
   const how = U({listen: "Listen to each sentence 3 times and say it aloud", words: "Word cards first; mark ★ on words you know", quiz: "Quiz first, then only the sentences you missed", read: "Read the pairs and dialogues aloud", story: "Listen to the whole dialogue, then only the hard sentences", auto: "Listen to each sentence 3 times and say it aloud"}[o.how]);
   const [hk, hs] = done.length >= per ? ["오늘 할 일 끝! 🎉", "Done for today!"] : started ? ["오늘 할 일", "Today's lessons"] : ["오늘은 이것부터", "Start with these today"];
-  return `<div class="gcard gtoday">${hd(hk, esc(U(hs)), `${done.length ? `${Math.min(done.length, per)}/${per} · ` : ""}${esc(U("about {n} min", {n: o.daily}))}`)}<div class="tlist">${nx.map(brow).join("")}</div><p class="gckh">☑ ${esc(U("When you finish a lesson, tick the box on the left. The path moves forward as you tick."))}</p>
+  return `<div class="gcard gtoday">${hd(hk, esc(U(hs)), `${done.length ? `${Math.min(done.length, per)}/${per} · ` : ""}${esc(U("about {n} min", {n: o.daily}))}`)}<div class="tlist">${nx.map(brow).join("")}</div><p class="gckh">☑ ${esc(U("A lesson studied over 1 minute gets a pale ✓ by itself. When you finish it, tap the box on the left for a dark tick. The path moves forward as you tick."))}</p>
    <div class="startbar"><span>💡 ${esc(how)}</span>${todo.length ? `<button type="button" class="gstart" data-gst="${esc(todo[0])}">▶ ${esc(U(started ? (done.length >= per ? "One more lesson" : "Continue") : "Start the first lesson"))}</button>` : ""}</div></div>`; }
 const curSet = () => { const r = $("repSel"), a = $("rateSel"); return [r ? r.value : S.rep, a ? +a.value : +S.rate]; };
 const repT = v => v === "0" ? "∞" : v + "×";
@@ -212,14 +215,15 @@ function placePop(){ const g = $("guide"), bl = g && g.querySelector(`[data-gbl=
 
 /* ---- menu tab, sub tabs, page ---- */
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GOq();
-  if (!g.querySelector(".gdtab")) g.insertAdjacentHTML("afterbegin", `<button class="group gdtab" type="button" data-gd="1" aria-pressed="false"><span class="gn ko">학습안내</span></button>`);
+  /* v1.178.0 (RYU 2026-12-17, = SW v1.206.0): the tab sits at the end of the study tabs, right after TOPIK (before 대학생활) */
+  if (!g.querySelector(".gdtab")){ const t = `<button class="group gdtab" type="button" data-gd="1" aria-pressed="false"><span class="gn ko">학습안내</span></button>`, tp = g.querySelector('[data-g="TP"]'); if (tp) tp.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("afterbegin", t); }
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gdtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gdtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GOq()) return _ds();
   $("subs").innerHTML = [["01", "내 공부 길"], ["02", "추천 코스"], ["03", "공부 요령"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gsub="${i}" aria-selected="${i === GSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 const _sl = snapLater; snapLater = function(){ if (!GOq()) _sl(); };
-const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gdon", on); H.classList.toggle("gdnew", on && isNew());
+const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gdon", on); 
   if (!on || query) return _r();
   try { rvOff(); } catch (e) {} H.classList.remove("qon"); const cr = $("ctlrep"); if (cr) cr.hidden = true; view(); try { bootDone(); } catch (e) {} };
 /* a lesson does not count as opened (내 진도, 10 s) while the guide is on screen */
@@ -228,7 +232,7 @@ function open(sub){ if (P.mode) stopPlay(); if (sub != null) GSUB = sub; WZ = 0;
   if (!GOq()){ location.hash = "guide"; const mb = qs("#app .menubox"); if (mb){ const y = mb.getBoundingClientRect().top + scrollY - 8; if (scrollY > y + 40) scrollTo({top: Math.max(0, y)}); } }
   else { drawSubs(); view(); } }
 /* leave the page at once without a hashchange (so a play button pressed in the dock is not stopped by route()) */
-function closeNow(){ if (!GOq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gdon", "gdnew"); drawAll(); drawMine(); }
+function closeNow(){ if (!GOq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gdon"); drawAll(); drawMine(); }
 function start(id){ const o = O(); if (!GD) saveGD(o, false); const m = MODE[o.how], r = row(id);
   if (r && r[3] !== "info" && !isRv(id)){ S.mode = m; save(); }
   if (location.hash === "#" + id) route(); else location.hash = id; scrollTo({top: 0}); }
@@ -239,7 +243,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gd){ if (GOq() && GSUB === 0 && !WZ) return; open(0); return; }
   if (d.gsub != null){ GSUB = +d.gsub; WZ = 0; POP = ""; drawSubs(); view(); return; }
-  if (d.gck){ const b = d.gck; if (GCK[b]) delete GCK[b]; else GCK[b] = MINE.day(new Date()); st.set(CK, GCK); { const tt = st.get(TK, {}); tt[b] = Date.now(); st.set(TK, tt); } if (!GD) saveGD(O(), false); view(); try { drawMine(); } catch (e2) {} try { SIDEP.redraw(); } catch (e2) {} return; }
+  if (d.gck){ const b = d.gck; if (ck(b) === 2){ if (S.seen && S.seen[b]) GCK[b] = "x"; else delete GCK[b]; } else GCK[b] = MINE.day(new Date()); st.set(CK, GCK); { const tt = st.get(TK, {}); tt[b] = Date.now(); st.set(TK, tt); } if (!GD) saveGD(O(), false); view(); try { drawMine(); } catch (e2) {} try { SIDEP.redraw(); } catch (e2) {} return; }
   if (d.gst){ start(d.gst); return; }
   if (d.sgo){ start(d.sgo); return; }
   if (d.gstg != null){ const i = +d.gstg, y0 = t.getBoundingClientRect().top; OPEN = new Set(OPEN.has(i) ? [] : [i]); view(); const hh = qs(`#guide [data-gstg="${i}"]`); if (hh){ const dy = hh.getBoundingClientRect().top - y0; if (Math.abs(dy) > 1) scrollBy(0, dy); } return; }
@@ -266,7 +270,8 @@ const _dm = drawMine; drawMine = function(){ _dm(); if (!GD) return; const b = q
 /* side panels of a learner who has not opened a lesson yet: everyone's numbers + the path they chose (always Korean, like the other panels) */
 const NF = n => Number(n || 0).toLocaleString("en-US");
 const SKEY = LK + "gdstats";
-window.GDSIDE = {on: () => isNew(), k: () => (isNew() ? "n" : "o") + (GD ? GD.at : 0) + ":" + Object.keys(GCK).length + ":" + (GOq() ? 1 : 0),
+/* v1.178.0 (RYU 2026-12-17, = SW v1.206.0 "값이 0이더라도 그대로"): side panels always show the learner's own record, from 0; the new-learner view below is kept but off */
+window.GDSIDE = {on: () => false, k: () => (isNew() ? "n" : "o") + (GD ? GD.at : 0) + ":" + Object.keys(GCK).length + ":" + (GOq() ? 1 : 0),
   left: () => { const d = st.get(SKEY, null), t = d && d.totals || {}, top = (d && d.top || []).map(r => [String(r[0]).replace(/^[a-z]+:/, ""), r[1]]).filter(r => ok(r[0]) && row(r[0])[3] !== "info").slice(0, 5);
     const td = d && d.daily && d.daily.length ? d.daily[d.daily.length - 1] : null;
     return `<div class="sc gsd"><div class="hd">함께 배우는 사람들</div>${d ? `<div class="n">${NF(t.devices)}<em>명</em></div><div class="s">한국어를 배운 사람${td ? ` · 최근 하루 ${NF(td[1])}명` : ""}</div><div class="s">묶음 ${NF(t.lessons)}번 공부 · 음성 ${NF(t.plays)}번 재생</div>` : `<div class="s">${navigator.onLine ? "통계를 불러오는 중이에요." : "인터넷에 연결되면 보여요."}</div>`}</div>` +
@@ -282,9 +287,10 @@ window.JC_GUIDE = {open: () => open(0), plan: o => GE.plan(Object.assign({}, DEF
 const fromLink = byCode.has(decodeURIComponent(location.hash.replace(/^#/, "")));
 /* v1.163.0 (2026-12-14): the address had no hash before this line → the intro (src/intro.js, runs after this file) still opens for a first visit */
 window.JC_GDAUTO = location.hash.length <= 1;
-if (GOq() || (isNew() && !fromLink)){ try { history.replaceState(null, "", "#guide"); } catch (e) {} drawAll(); drawMine(); }
+/* v1.178.0 (RYU 2026-12-17, = SW v1.206.0 "호기심에 접속한 사람은 학습안내가 처음에 뜨면 부담"): no longer opens by itself for a new learner, only from its tab or #guide */
+if (GOq()){ try { history.replaceState(null, "", "#guide"); } catch (e) {} drawAll(); drawMine(); }
 else { drawGroups(); }
 /* everyone's numbers for the side panels of a new learner, once a day */
-if (isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(location.hostname)){ const c = st.get(SKEY, null);
+if (false && isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(location.hostname)){ const c = st.get(SKEY, null);
   if (!c || Date.now() - (c.at || 0) > 864e5) setTimeout(() => fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (d && d.totals){ d.at = Date.now(); st.set(SKEY, d); try { SIDEP.redraw(); } catch (e) {} } }).catch(() => {}), 3000); }
 })();
