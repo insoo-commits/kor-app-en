@@ -270,7 +270,8 @@ const _dm = drawMine; drawMine = function(){ _dm(); if (!GD) return; const b = q
 /* side panels of a learner who has not opened a lesson yet: everyone's numbers + the path they chose (always Korean, like the other panels) */
 const NF = n => Number(n || 0).toLocaleString("en-US");
 const SKEY = LK + "gdstats";
-window.GDSIDE = {on: () => isNew(), k: () => (isNew() ? "n" : "o") + (GD ? GD.at : 0) + ":" + Object.keys(GCK).length + ":" + (GOq() ? 1 : 0),
+/* v1.178.0 (RYU 2026-12-17, = SW v1.206.0 "값이 0이더라도 그대로"): side panels always show the learner's own record, from 0; the new-learner view below is kept but off */
+window.GDSIDE = {on: () => false, k: () => (isNew() ? "n" : "o") + (GD ? GD.at : 0) + ":" + Object.keys(GCK).length + ":" + (GOq() ? 1 : 0),
   left: () => { const d = st.get(SKEY, null), t = d && d.totals || {}, top = (d && d.top || []).map(r => [String(r[0]).replace(/^[a-z]+:/, ""), r[1]]).filter(r => ok(r[0]) && row(r[0])[3] !== "info").slice(0, 5);
     const td = d && d.daily && d.daily.length ? d.daily[d.daily.length - 1] : null;
     return `<div class="sc gsd"><div class="hd">함께 배우는 사람들</div>${d ? `<div class="n">${NF(t.devices)}<em>명</em></div><div class="s">한국어를 배운 사람${td ? ` · 최근 하루 ${NF(td[1])}명` : ""}</div><div class="s">묶음 ${NF(t.lessons)}번 공부 · 음성 ${NF(t.plays)}번 재생</div>` : `<div class="s">${navigator.onLine ? "통계를 불러오는 중이에요." : "인터넷에 연결되면 보여요."}</div>`}</div>` +
@@ -290,6 +291,6 @@ window.JC_GDAUTO = location.hash.length <= 1;
 if (GOq()){ try { history.replaceState(null, "", "#guide"); } catch (e) {} drawAll(); drawMine(); }
 else { drawGroups(); }
 /* everyone's numbers for the side panels of a new learner, once a day */
-if (isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(location.hostname)){ const c = st.get(SKEY, null);
+if (false && isNew() && STATS_URL && navigator.onLine && !/^(localhost|127\.)/.test(location.hostname)){ const c = st.get(SKEY, null);
   if (!c || Date.now() - (c.at || 0) > 864e5) setTimeout(() => fetch(STATS_URL + "?stats=1", {cache: "no-store"}).then(r => r.json()).then(d => { if (d && d.totals){ d.at = Date.now(); st.set(SKEY, d); try { SIDEP.redraw(); } catch (e) {} } }).catch(() => {}), 3000); }
 })();
