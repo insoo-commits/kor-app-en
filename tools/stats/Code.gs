@@ -28,6 +28,8 @@
  * v1.137.0 (RYU 2026-12-10, = SpeakWorld v1.121–v1.126): GET ?mytime=1 (one device's past study time, see myTime_), 기기 연결 sheet "sync"
  *   (GET ?sync=1 / POST {sync}, see syncGet_ / syncPut_; record code like sagwa-gorae-482), 나의 순위 sheet "rank" (GET ?rank=1, see rank_;
  *   one board for everyone, study language column = 'ko'; the first request seeds everyone's past time from "events", script property rankSeed=3).
+ * 게임 (app v1.179.0, RYU 2026-12-17): sheet "game" (GET ?game=1, see game_): one row per player per day = the first 오늘의 도전 score
+ *   of that day (later tries are practice and are not sent). The app shows 나라별 대항 (average by explanation language) and the top 10 of today.
  * After changing this file: Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy (the URL stays the same).
  */
 var EVENTS = 'events', SUMMARY = 'summary';
@@ -98,6 +100,7 @@ function doGet(e) {
   }
   if (e && e.parameter && e.parameter.sync) return json_(syncGet_(e.parameter));     // app v1.137.0: 기기 연결 records of one code
   if (e && e.parameter && e.parameter.rank) { try { return json_(rank_(e.parameter)); } catch (err) { return json_({ok: false}); } }   // app v1.137.0: 나의 순위
+  if (e && e.parameter && e.parameter.game) { try { return json_(game_(e.parameter)); } catch (err) { return json_({ok: false}); } }   // app v1.179.0: 게임 오늘의 도전
   if (e && e.parameter && e.parameter.mytime) return json_(myTime_(e.parameter));   // app v1.137.0: this device's past study time
   if (!e || !e.parameter || !e.parameter.stats) return ContentService.createTextOutput('JeyCampus stats endpoint is working.');
   var el = LANGS.indexOf(e.parameter.el) >= 0 ? e.parameter.el : '';
@@ -578,4 +581,42 @@ function notify_(cat, ti, bd, nk, tl) {
 /** RYU's own edits in the sheet (an answer, 숨김) show in the app at once instead of after the 2-minute cache. */
 function onEdit(e) {
   try { if (e && e.range && e.range.getSheet().getName() === BOARD) CacheService.getScriptCache().remove(BCACHE); } catch (err) {}
+}
+
+/* ===== 게임 오늘의 도전 (app v1.179.0, RYU 2026-12-17) =====
+   GET ?game=1&dk=<yyyy-MM-dd>&el=<explanation language>&k=<record code, or device id>&id=<device id>[&s=<score>&r=<right>&sec=<seconds>]
+   With s: writes the player's first score of that day (a second one for the same day and player is ignored).
+   Answer: {ok, n: players today, me: my rank (0 = not played), langs: [[el, players, average]], top: [[rank, nickname, score, me 1/0, el]] (top 10)}.
+   Nicknames = the same animal names as 나의 순위 (rkNick_). Only today's rows are read (from the bottom of the sheet up). */
+var GAME = 'game', GMHEAD = ['day', 'player', 'explanation language', 'score', 'right', 'seconds', 'received', 'device id'];
+function game_(p) {
+  var dk = /^\d{4}-\d\d-\d\d$/.test(p.dk || '') ? p.dk : '', el = LANGS.indexOf(p.el) >= 0 ? p.el : '', k = syCode_(p.k) || clean_(p.k, 40), id = clean_(p.id, 40);
+  if (!dk || !k) return {ok: false, err: 'bad'};
+  var sh = sheet_(GAME);
+  if (sh.getLastRow() === 0) sh.getRange(1, 1, 1, GMHEAD.length).setValues([GMHEAD]).setFontWeight('bold');
+  var read = function () {
+    var n = sh.getLastRow(), out = [], step = 500;
+    for (var end = n; end >= 2; end -= step) {
+      var from = Math.max(2, end - step + 1), rows = sh.getRange(from, 1, end - from + 1, GMHEAD.length).getValues(), older = false;
+      for (var i = rows.length - 1; i >= 0; i--) { var d = rkDay_(rows[i][0]); if (d === dk) out.push(rows[i]); else if (d < dk) older = true; }
+      if (older) break;
+    }
+    return out;
+  };
+  var rows = read();
+  if (p.s != null && p.s !== '') {
+    var sc = Math.max(0, Math.min(200, Math.round(Number(p.s) || 0))), r = Math.max(0, Math.min(10, Math.round(Number(p.r) || 0))), sec = Math.max(0, Math.min(36000, Math.round(Number(p.sec) || 0)));
+    var lock = LockService.getScriptLock(); lock.waitLock(20000);
+    try {
+      rows = read();
+      if (!rows.some(function (x) { return String(x[1]) === k; })) { var row = ["'" + dk, k, el, sc, r, sec, new Date(), id]; sh.appendRow(row); rows.push(row); }
+    } finally { lock.releaseLock(); }
+  }
+  var L = rows.map(function (x) { return {k: String(x[1]), el: String(x[2] || ''), s: Number(x[3]) || 0, sec: Number(x[5]) || 0, at: x[6] instanceof Date ? x[6].getTime() : 0}; });
+  L.sort(function (a, b) { return b.s - a.s || a.sec - b.sec || a.at - b.at; });
+  var by = {}, me = 0;
+  L.forEach(function (x, i) { if (x.k === k) me = i + 1; if (!x.el) return; var o = by[x.el] || (by[x.el] = [0, 0]); o[0]++; o[1] += x.s; });
+  var langs = Object.keys(by).map(function (l) { return [l, by[l][0], Math.round(by[l][1] / by[l][0] * 10) / 10]; });
+  var top = L.slice(0, 10).map(function (x, i) { return [i + 1, x.k === k ? '' : rkNick_(x.k, 'ko'), x.s, x.k === k ? 1 : 0, x.el]; });
+  return {ok: true, n: L.length, me: me, langs: langs, top: top};
 }
