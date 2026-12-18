@@ -247,9 +247,12 @@ const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
+/* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
+   ⚙ settings, the install button and the dock size buttons keep it. */
+const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday]");
-  if (!t){ if (GMq() && e.target.closest && e.target.closest("#dock")) closeNow(); return; }
+  if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gmtab){ if (GMq()) { PSUB = 0; drawSubs(); page(); return; } if (P.mode) stopPlay(); location.hash = "game"; return; }
   if (d.gpsub != null){ PSUB = +d.gpsub; if (R && R.daily && R.done) R = null; drawSubs(); page(); if (PSUB === 1) send(true); return; }

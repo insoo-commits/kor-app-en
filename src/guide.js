@@ -242,8 +242,11 @@ function start(id){ const o = O(); if (!GD) saveGD(o, false); const m = MODE[o.h
   if (location.hash === "#" + id) route(); else location.hash = id; scrollTo({top: 0}); }
 function setTo(o, cust){ saveGD(o, cust); OPEN = new Set(innerWidth > 760 ? [0] : []); view(); }
 function finish(){ const o = Object.assign({}, O(), WA); if (o.how === "auto") o.how = "listen"; const any = Object.keys(WA).length; WZ = 0; WA = {}; if (any) setTo(o, true); else view(); }
+/* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
+   ⚙ settings, the install button and the dock size buttons keep it. */
+const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol]");
-  if (!t){ if (GOq()){ if (e.target.closest && e.target.closest("#dock")) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
+  if (!t){ if (GOq()){ if (dockLeaves(e.target)) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gd){ if (GOq() && GSUB === 0 && !WZ) return; open(0); return; }
   if (d.gsub != null){ GSUB = +d.gsub; WZ = 0; POP = ""; drawSubs(); view(); return; }
