@@ -57,16 +57,25 @@ const rs = (a, n) => Array.from({length: n}, (_, i) => a[Math.min(a.length - 1, 
 function corr(a, b){ const n = a.length, ma = a.reduce((s, v) => s + v, 0) / n, mb = b.reduce((s, v) => s + v, 0) / n; let c = 0, va = 0, vb = 0; for (let i = 0; i < n; i++){ c += (a[i] - ma) * (b[i] - mb); va += (a[i] - ma) ** 2; vb += (b[i] - mb) ** 2; } return va && vb ? c / Math.sqrt(va * vb) : 0; }
 const fill = a => { const v = a.filter(x => x != null); if (v.length < 4) return null; const med = v.slice().sort((p, q) => p - q)[v.length >> 1]; let last = med; return a.map(x => x == null ? last : (last = x)).map(x => x - med); };
 const end = c => { const n = c.length, t = c.slice(Math.floor(n * .7)); return t[t.length - 1] - Math.min(...t); };   // rise at the end (semitones)
+/* RYU 2026-12-18 "한국 사람이 말해도 80점을 넘기 어렵다, 사기를 꺾지 않도록, 하지만 발전은 보이게": the model is a machine voice, so a person never matches it exactly.
+   Gentler: speed counts only beyond ±11% (band .15 in log2), rhythm / pitch lines are smoothed and may slide a little (best of ±2 steps), the 0–100 maps start lower,
+   and the total is lifted by a curve (raw^.8: 50 → 57, 70 → 75) that keeps the order, so getting better still shows. Calibrated on the Lao female vs male clips of the
+   same sentence (avg 96, was 82) against different sentences (avg 59, was 38). Pauses: at most −10. */
+const sm = a => a.map((v, i) => (a[i - 1] ?? v) * .25 + v * .5 + (a[i + 1] ?? v) * .25);
+const bestc = (a, b, sh) => { let m = -1; for (let s = -sh; s <= sh; s++){ const x = [], y = []; for (let i = 0; i < a.length; i++){ const j = i + s; if (j >= 0 && j < b.length){ x.push(a[i]); y.push(b[j]); } } m = Math.max(m, corr(x, y)); } return m; };
 function score(M, Me){ const A = feat(M), B = feat(Me); if (!A || !B) return null;
-  const ratio = B.len / A.len, sp = Math.max(0, 100 - Math.abs(Math.log2(ratio)) * 130);
-  const rh = Math.max(0, Math.min(100, (corr(rs(A.env, 60), rs(B.env, 60)) - .15) / .65 * 100));
+  const ratio = B.len / A.len, sp = Math.max(0, 100 - Math.max(0, Math.abs(Math.log2(ratio)) - .15) * 110);
+  const rh = Math.max(0, Math.min(100, (bestc(sm(rs(A.env, 60)), sm(rs(B.env, 60)), 2) - .05) / .6 * 100));
   const ca = fill(A.f0), cb = fill(B.f0); let it = null, tip = "";
-  if (ca && cb){ const a = rs(ca, 40), b = rs(cb, 40); it = Math.max(0, Math.min(100, (corr(a, b) - .05) / .7 * 100)); if (end(a) > 2.5 && end(b) < 1.2) tip = "Raise your voice at the end, like the model."; }
-  const pd = B.pause - A.pause, pz = Math.round(Math.min(15, Math.max(0, Math.abs(pd) - .15) * 25 + (A.np !== B.np ? 5 : 0)));
-  if (pz >= 8 && !tip && ratio <= 1.2 && ratio >= .83) tip = pd > 0 ? "You pause too long. Pause briefly, like the model." : "Pause briefly where the model pauses.";
-  const tot = Math.max(0, Math.round((it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3) - pz));
-  if (!tip) tip = ratio > 1.3 ? "A little slow. Try a bit faster." : ratio < .77 ? "A little fast. Slow down a bit." : rh < 55 ? "Copy where the model pauses and stresses." : it != null && it < 50 ? "Follow the model's rise and fall." : tot >= 80 ? "Very close to the model!" : "Good. Listen once more and try again.";
+  if (ca && cb){ const a = rs(ca, 40), b = rs(cb, 40); it = Math.max(0, Math.min(100, bestc(sm(a), sm(b), 1) / .65 * 100)); if (end(a) > 2.5 && end(b) < 1.2) tip = "Raise your voice at the end, like the model."; }
+  const pd = B.pause - A.pause, pz = Math.round(Math.min(10, Math.max(0, Math.abs(pd) - .2) * 15 + (A.np !== B.np ? 3 : 0)));
+  if (pz >= 6 && !tip && ratio <= 1.25 && ratio >= .8) tip = pd > 0 ? "You pause too long. Pause briefly, like the model." : "Pause briefly where the model pauses.";
+  const raw = it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3, tot = Math.max(0, Math.round(100 * Math.pow(raw / 100, .8) - pz));
+  if (!tip) tip = ratio > 1.25 ? "A little slow. Try a bit faster." : ratio < .8 ? "A little fast. Slow down a bit." : rh < 45 ? "Copy where the model pauses and stresses." : it != null && it < 40 ? "Follow the model's rise and fall." : tot >= 85 ? "Very close to the model!" : "Good. Listen once more and try again.";
   return {tot, stars: Math.max(1, Math.min(5, Math.round(tot / 20))), sp: Math.round(sp), rh: Math.round(rh), it: it == null ? null : Math.round(it), pz, tip}; }
+/* RYU 2026-12-18 "발전되는 모습은 평가가 되어야": the last score of each sentence stays on this device (number only), the box shows 지난번 n점 → ▲/▼ */
+const SCK = "kolearn-en-recsc", lastSc = t => { try { return (JSON.parse(localStorage.getItem(SCK) || "{}"))[t]; } catch (e) { return null; } };
+const keepSc = (t, n) => { try { const o = JSON.parse(localStorage.getItem(SCK) || "{}"); delete o[t]; o[t] = n; const k = Object.keys(o); k.slice(0, Math.max(0, k.length - 300)).forEach(x => delete o[x]); localStorage.setItem(SCK, JSON.stringify(o)); } catch (e) {} };
 async function model(ko){ try { const t = cleanKo(ko), key = clipKey("ko", t); if (!AP.has(key)) return null; const u = AP.now(key) || await AP.url(key); if (!u) return null; const r = await fetch(u); return await peaksOf(await r.arrayBuffer(), 40, 1); } catch (e) { return null; } }
 /* the 🎙 buttons: same box as the line's 🔊, right under it (absolute, so the sentence layout never moves) */
 function place(){ document.querySelectorAll(SEL).forEach(ln => { const sp = ln.querySelector(":scope>.spk"); if (!sp) return;
@@ -100,7 +109,8 @@ async function startRec(ln){ drop(); stopPlay(); const mic = ln.querySelector(".
   mr.onstop = async () => { clearTimeout(raf); if (REC && REC.cancel) return; const bl = new Blob(parts, {type: mr.mimeType || mt || "audio/webm"}); if (!bl.size) return fail(ln);
     const me = await peaksOf(await bl.arrayBuffer(), 40, 1), url = URL.createObjectURL(me && me.wv || bl), md = await mp; REC = null;
     let sc = null; try { if (md && me) sc = score(md, me); } catch (e) {}
-    BOX = {line: ln, url, me, md, sc}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); };
+    const tx = ln.dataset.say, prev = lastSc(tx); if (sc) keepSc(tx, sc.tot);
+    BOX = {line: ln, url, me, md, sc, prev}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); };
   mr.start(); }
 function restore(){ try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {} }
 function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel = 1; REC = null; } try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac && r.ac.close(); } catch (e) {} restore();
@@ -108,7 +118,7 @@ function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel
 function fail(ln){ REC = null; const b = boxOf(ln); b.className = "rbox rerr"; b.innerHTML = `<b>${esc(U("Nothing was recorded. Try again."))}</b><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; }
 const sec = d => d ? (Math.round(d * 10) / 10).toFixed(1) : "";
 function draw(){ if (!BOX || !BOX.line.isConnected) return; const b = boxOf(BOX.line), M = BOX.md, Me = BOX.me;
-  const scH = BOX.sc ? `<div class="rsc"><span class="st" aria-label="${BOX.sc.stars} / 5">${"★".repeat(BOX.sc.stars)}<i>${"★".repeat(5 - BOX.sc.stars)}</i></span><b>${esc(U("About {n} points", {n: BOX.sc.tot}))}</b><small>${esc(U("speed"))} ${BOX.sc.sp} · ${esc(U("rhythm"))} ${BOX.sc.rh}${BOX.sc.it != null ? ` · ${esc(U("intonation"))} ${BOX.sc.it}` : ""}${BOX.sc.pz ? ` · ${esc(U("pause"))} −${BOX.sc.pz}` : ""}</small><span class="rtip">💡 ${esc(U(BOX.sc.tip))}</span></div>` : `<div class="rsc"><small>${esc(U("Only on this device, never uploaded"))}</small></div>`;
+  const scH = BOX.sc ? `<div class="rsc"><span class="st" aria-label="${BOX.sc.stars} / 5">${"★".repeat(BOX.sc.stars)}<i>${"★".repeat(5 - BOX.sc.stars)}</i></span><b>${esc(U("About {n} points", {n: BOX.sc.tot}))}</b>${BOX.prev != null ? `<em class="rpv${BOX.sc.tot > BOX.prev ? " up" : ""}">지난번 ${BOX.prev}점${BOX.sc.tot !== BOX.prev ? ` ${BOX.sc.tot > BOX.prev ? "▲" : "▼"}${Math.abs(BOX.sc.tot - BOX.prev)}` : ""}</em>` : ""}<small>${esc(U("speed"))} ${BOX.sc.sp} · ${esc(U("rhythm"))} ${BOX.sc.rh}${BOX.sc.it != null ? ` · ${esc(U("intonation"))} ${BOX.sc.it}` : ""}${BOX.sc.pz ? ` · ${esc(U("pause"))} −${BOX.sc.pz}` : ""}</small><span class="rtip">💡 ${esc(U(BOX.sc.tip))}</span></div>` : `<div class="rsc"><small>${esc(U("Only on this device, never uploaded"))}</small></div>`;
   /* RYU 2026-12-18: PC/pad = one full row, the two voices on the left, score + buttons on the right (phone: one column) */
   b.className = "rbox rcmp"; b.innerHTML = `<button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>
     <div class="rl"><div class="rr ro"><button type="button" class="rpb" data-rec="m" aria-label="${esc(U("Play the model"))}">${PLAY}</button>${bars(M && M.pk, 40)}<span class="rtm"><b class="ko">원음</b> ${sec(M && M.dur)}${M ? esc(U("s")) : ""}</span></div>
