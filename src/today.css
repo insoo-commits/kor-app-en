@@ -147,3 +147,7 @@ html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
 
 /* the lesson name would be cut: no number pill (today.js pillFit) */
 § .today .tdi.nopill .tdno{display:none}
+/* RYU 2026-12-18 "정렬이 좀 안된 느낌": the lesson tile's name, ✓n, number pill and lesson name share one centre line (not text baselines) */
+@media (min-width:901px){§ .today .tdtx,§ .today .tds{align-items:center}}
+§ .today .tds em,§ .today .tds .ko{line-height:18px}
+§ .today .tds em.tdn{font-size:12px;font-weight:700;color:var(--ok)}
