@@ -85,7 +85,6 @@ const GE = (function(){
     if (o.lv === 4) S.push(ST("뉴스 듣기", ["Lh"]));
     return S; }
   const DAYS = {w1: 7, m1: 30, m3: 90, here: 30, none: 30};
-  const rvOf = c => { const r = subOf(c) + "-99"; return byCode.has(r) ? r : null; };
   /* groups for filling the time, in this order (TOPIK, 전북생활, 대한민국 and 도움말 are pages, not lessons) */
   const FILL = () => { const out = [], seen = new Set(); ["K2", "K4", "LS", "K6", "K7", "K5", "K1"].forEach(a => IDX.forEach(r => { const s = subOf(r[0]); if (areaOf(r[0]) === a && !seen.has(s)){ seen.add(s); out.push(s); } })); return out; };
   function plan(o){ const used = new Set(), S = [];
@@ -93,16 +92,18 @@ const GE = (function(){
       s.keys.forEach(k => { if (k[0] === "@"){ const r = k.slice(1) + "-99"; if (byCode.has(r) && !used.has(r)){ used.add(r); b.push(r); } return; }
         (K[k] || []).forEach(list => list.forEach(x => { if (!used.has(x)){ used.add(x); b.push(x); } })); });
       if (!b.length) return;
-      const cnt = {}; b.forEach(x => { if (!isRv(x)){ const r = rvOf(x); if (r) cnt[r] = (cnt[r] || 0) + 1; } });
-      const rv = s.keys[0][0] === "@" ? null : Object.keys(cnt).filter(r => !used.has(r)).sort((a, c) => cnt[c] - cnt[a])[0] || null;
-      if (rv) used.add(rv);
-      S.push({t: s.t, note: s.note || "", b, rv}); });
+      S.push({t: s.t, note: s.note || "", b, rv: null}); });
     const budget = Math.round(DAYS[o.time] * o.daily / 10);
     { let n = S.reduce((a, s) => a + s.b.length + (s.rv ? 1 : 0), 0);
       for (const sb of FILL()){ if (n >= budget) break;
         const b = IDX.filter(r => subOf(r[0]) === sb && ok(r[0]) && r[3] !== "info" && !used.has(r[0])).map(r => r[0]); if (!b.length) continue; b.forEach(x => used.add(x));
-        const r = byCode.has(sb + "-99") && !used.has(sb + "-99") ? sb + "-99" : null; if (r) used.add(r);
-        S.push({t: ((SUBS[sb] || [sb])[0]), note: "", b, rv: r, more: 1}); n += b.length + (r ? 1 : 0); } }
+        const r = byCode.has(sb + "-99") && !used.has(sb + "-99") ? sb + "-99" : null;
+        S.push({t: ((SUBS[sb] || [sb])[0]), note: "", b, rv: null, more: 1}); n += b.length + (r ? 1 : 0); } }
+    /* = SpeakWorld v1.211.2 (RYU 2026-12-18 "소분류의 모든 항목과 종합정리를 끝내야 해당 소분류가 끝나는 것"): a group's review (-99) comes only once every lesson of that group is in the path,
+       at the end of the stage that holds its last lesson (a stage can end with more than one); a group the path covers only in part gets no review; groups without one end with their lessons */
+    { const inP = new Map(); S.forEach((s, i) => s.b.forEach(x => inP.set(x, i))); const subs = new Set(IDX.map(r => subOf(r[0])));
+      subs.forEach(sb => { const r = sb + "-99"; if (!byCode.has(r) || inP.has(r)) return; const all = IDX.filter(x => subOf(x[0]) === sb && ok(x[0]) && x[3] !== "info").map(x => x[0]);
+        if (!all.length || !all.every(x => inP.has(x))) return; const at = Math.max(...all.map(x => inP.get(x))); S[at].b.push(r); inP.set(r, at); }); }
     let c = 0; S.forEach(s => { s.in = c < budget; c += s.b.length + (s.rv ? 1 : 0); });
     const prep = (o.who === "travel" ? ["KR-I-01", "KR-I-02", "JB-C-01"] : o.who === "kjob" ? ["KR-G-01", "KR-D-02", "KR-G-02"] : o.time === "here" ? ["JB-E-01", "JB-E-02", "KR-G-04"] : ["KR-G-01", "KR-G-04", "KR-F-03"]).filter(x => byCode.has(x));
     return {S, prep, n: c, budget}; }
