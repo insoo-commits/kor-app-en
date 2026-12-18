@@ -88,9 +88,8 @@ function rvDraw(){ let ov = $("tdrv"); if (!RV){ if (ov) ov.remove(); H.classLis
       <button type="button" class="tdgo" data-tdrv="x">${esc(U("Back to today"))}</button></div>`; }
   else { const q = RV.qs[RV.at];
     body = `<div class="rvbar"><i style="width:${Math.round(RV.at / N * 100)}%"></i></div><div class="rvq"><button type="button" class="rvspk" data-tdrv="say" aria-label="${esc(U("Listen again"))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
-      <div class="rvw"><b class="ko">${esc(q.ko)}</b>${RV.pick != null && q.pr ? `<small>${esc(q.pr)}</small>` : ""}</div><p class="rvfrom ko">${esc(rowOf(q.b) ? rowOf(q.b)[1] : "")}${SR.w[q.ko] && RV.pick == null ? ` · ${esc(U("review"))}` : ""}</p></div>
-      <div class="rvo">${q.opts.map(o => `<button type="button" class="rvc${RV.pick == null ? "" : o === q.lo ? " right" : o === RV.pick ? " wrong" : " dim"}" data-tdpick="${esc(o)}">${esc(o)}</button>`).join("")}</div>
-      ${RV.pick != null && RV.pick !== q.lo ? `<button type="button" class="tdgo" data-tdrv="next">${esc(U("Next"))} →</button>` : ""}`; }
+      <div class="rvw"><b class="ko">${esc(q.ko)}</b><small${RV.pick != null && q.pr ? "" : ' class="hold" aria-hidden="true"'}>${esc(q.pr || "") || "&nbsp;"}</small></div><p class="rvfrom ko">${esc(rowOf(q.b) ? rowOf(q.b)[1] : "")}${SR.w[q.ko] && RV.pick == null ? ` · ${esc(U("review"))}` : ""}</p><button type="button" class="tdgo rvnx${RV.pick != null && RV.pick !== q.lo ? "" : " hold"}" data-tdrv="next"${RV.pick != null && RV.pick !== q.lo ? "" : ' tabindex="-1" aria-hidden="true"'} aria-label="${esc(U("Next"))}"><span class="nxt">${esc(U("Next"))} </span>→</button></div>
+      <div class="rvo">${q.opts.map(o => `<button type="button" class="rvc${RV.pick == null ? "" : o === q.lo ? " right" : o === RV.pick ? " wrong" : " dim"}" data-tdpick="${esc(o)}">${esc(o)}</button>`).join("")}</div>`; }
   ov.innerHTML = `<div class="rvbg" data-tdrv="x"></div><div class="rvcard">${top}${body}</div>`; }
 
 /* ---- A1 오늘 카드 ---- */
