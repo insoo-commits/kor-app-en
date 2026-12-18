@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-17 v1.180.0";
+const VER = "2026-12-18 v1.180.1";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -218,8 +218,9 @@ fs.writeFileSync(path.join(root, ".nojekyll"), "");
 fs.copyFileSync(path.join(src, "board.js"), path.join(root, "board.js"));
 fs.writeFileSync(path.join(root, "sw.js"), `const SHELL="koen-shell-${VER.replace(/\s+/g, "-")}";
 const FILES=["./","index.html","app.js","audio/index.js",${["en", ...Object.keys(LANGS)].map(l => '"audio/index-' + l + '.js"').join(",")},"manifest.webmanifest","icon.svg",${M.areas.map(a => '"data/' + a[0] + '.json"').join(",")}];
-/* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones */
-const LG=new URL(location).searchParams.get("lang");if(${JSON.stringify(Object.keys(LANGS))}.includes(LG))FILES.push(${JSON.stringify(M.areas.map(a => a[0]))}.map(a=>"data/"+LG+"/"+a+".json"));
+/* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones.
+   v1.180.1 (RYU 2026-12-18): push(...list) — push(list) added ONE bad address and no language file was ever kept at install */
+const LG=new URL(location).searchParams.get("lang");if(${JSON.stringify(Object.keys(LANGS))}.includes(LG))FILES.push(...${JSON.stringify(M.areas.map(a => a[0]))}.map(a=>"data/"+LG+"/"+a+".json"));
 /* v1.37.4 (RYU 2026-11-30): the intro sample's meaning clips (audio/sample/<lang>.mp3, 8 files, ~40 KB) are kept at install, so the sample works offline in every language */
 const SAMPLES=${JSON.stringify(fs.readdirSync(path.join(root, "audio/sample")).filter(f => f.endsWith(".mp3")).map(f => f.slice(0, -4)).sort())};
 /* v1.38.3 (RYU 2026-11-30, as SpeakWorld v1.3.8): Cloudflare answers index.html with a redirect to ./, so the copy saved at install was a
