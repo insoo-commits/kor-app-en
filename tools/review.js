@@ -73,7 +73,7 @@ function lessons(P, BY, M){
   const mean = new Map(); for (const l of Object.values(BY)) for (const b of l) for (const w of words(b)){ const k = norm(w[0]); if (k && !mean.has(k)) mean.set(k, [w[1] || "", String(w[2] || "")]); }
   for (const [s, p] of Object.entries(P)){
     const rv = p.rows.map(r => { const [c, kk, i, ei] = r.at, b = find(c), w = (b[kk] || [])[i] || [], e = ei >= 0 ? (w[3] || [])[ei] : null;
-      return [w[0], w[1] || "", w[2] || "", r.lv, r.codes, e ? [e[0], e[1] || "", e[2] || ""] : null, r.rel.map(([sym, k]) => [sym, k, (mean.get(k) || ["", ""])[1]])]; });
+      return [w[0], w[1] || "", w[2] || "", r.lv, r.codes, e ? [e[0], e[1] || "", e[2] || "", e[3] || []] : null   /* v1.187.0: e[3] = the example's ※ notes, as in its lesson */, r.rel.map(([sym, k]) => [sym, k, (mean.get(k) || ["", ""])[1]])]; });
     (res[p.a] = res[p.a] || []).push({code: s + "-99", t: (M.subs[s] || [s])[0] + " 종합정리", lv: 1, type: "review", i: ["", ""], m: [], l: [], w: [], f: [], c: [], e: [], x: [], tp: [], pr: [], dl: [], sm: [], qz: [], rv, nl: p.n});
   }
   return res;

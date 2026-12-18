@@ -5,7 +5,7 @@
    하/중/상/전체 pill + "아는 낱말 숨기기" switch in the controls row (study-mode buttons hidden here); PC/pad word column = word / romanization / meaning;
    related words max 3 (one line each, small); key sentence with romanization + meaning and its own 🔊; phone rows fold to one line, tap opens.
    The dock ▶ Lesson (Play lesson) plays the key sentences shown; ▶▶ All goes on to the next 종합정리 (v1.170.0). Jey labels: Korean big, explanation language small (ui.tsv). */
-var RVK = ["하", "중", "상", "전체"], RVE = ["Easy", "Medium", "Hard", "All"], RVOPEN = new Set(), RVALL = 1;   // v1.186.0: RVALL = 모두 펴기 (default) / 접기, RVOPEN = rows tapped the other way; var / function: render() runs before this part of the IIFE is reached
+var RVK = ["하", "중", "상", "전체"], RVE = ["Easy", "Medium", "Hard", "All"], RVOPEN = new Set(), RVALL = 1, RVTAPE = 1;   // v1.186.0: RVALL = 모두 펴기 (default) / 접기, RVOPEN = rows tapped the other way; var / function: render() runs before this part of the IIFE is reached
 function isRv(b){ return !!(b && b.type === "review"); }
 function rvKeys(r){ return r[4].map(c => nbKey(c, r[0])); }
 function rvKnown(r){ return rvKeys(r).some(k => (S.star || {})[k]); }
@@ -30,7 +30,8 @@ function rvOrder(b){ if (b._ord) return b._ord; const rows = b.rv, at = new Map(
 /* v1.170.0 = SW v1.176.1/v1.199.0: 묶음 · 연속 play opens every folded phone row first (the key sentences are inside), also on the next 종합정리 of 연속 */
 function rvOpenAll(){ if (!document.documentElement.classList.contains("rvon")) return; RVALL = 1; RVOPEN.clear(); const sw = document.querySelector("#view .rvw"); if (sw) sw.classList.add("rvall"); const fb = document.querySelector("#controls .rvfold"); if (fb) fb.replaceChildren(...rvFoldLbl()); document.querySelectorAll("#view .rvw .rr:not(.rh)").forEach(r => r.classList.add("open")); }
 /* v1.186.0 (RYU 2026-12-18 "스피크월드처럼 모두 접기/펴기 단추, 기본값은 모두 열림"): phone rows start open; one button folds / opens them all */
-function rvFoldLbl(){ return [dual(RVALL ? "모두 접기" : "모두 펴기", RVALL ? "Fold all" : "Open all"), RVALL ? " ▴" : " ▾"]; }
+function rvFoldLbl(){ return [dual(RVTAPE ? "설명 숨기기" : "설명 보이기", RVTAPE ? "Hide notes" : "Show notes"), RVTAPE ? " ▴" : " ▾"]; }
+/* v1.187.0 (RYU 2026-12-18 "모두 접기 대신 설명 숨기기·보이기, 아래 종이띠만"): the button hides / shows only the two paper tapes (관련 낱말 + 문장 설명), every device; shown at first. Rows stay open. */
 function rvListPlay(){ const m = ($("ctlrep") || {}).dataset; return !!(m && (m.on === "bundle" || m.on === "chain")); }
 try { new MutationObserver(() => { if (rvListPlay()) rvOpenAll(); }).observe(document.body, {subtree: true, attributes: true, attributeFilter: ["data-on"]}); } catch (e) {}
 /* v1.170.0 = SW v1.199.0: 연속 from a 종합정리 goes on to the next 종합정리 (core play v1.15 A.chainNext) */
@@ -53,7 +54,7 @@ function rvRender(b){
   const sg = c.querySelector(".seg");
   if (sg) sg.after(h("div", {class: "seg rvseg", role: "group", "aria-label": "Level"}, [0, 1, 2, 3].map(l => h("button", {type: "button", "aria-pressed": l === lv ? "true" : "false",
     onclick: () => { stopPlay(); R.lv = l; save(); render(); }}, h("span", {class: "rk ko"}, RVK[l]), l < 3 ? h("span", {class: "re"}, RVE[l]) : null))));
-  c.append(h("button", {type: "button", class: "rvctl rvfold", onclick: () => { RVALL = RVALL ? 0 : 1; RVOPEN.clear(); render(); }}, ...rvFoldLbl()));
+  c.append(h("button", {type: "button", class: "rvctl rvfold", onclick: ev => { RVTAPE = RVTAPE ? 0 : 1; const sw = document.querySelector("#view .rvw"); if (sw) sw.classList.toggle("notape", !RVTAPE); ev.currentTarget.replaceChildren(...rvFoldLbl()); }}, ...rvFoldLbl()));
   c.append(h("button", {type: "button", class: "rvctl", "aria-pressed": R.hide ? "true" : "false", onclick: () => { stopPlay(); R.hide = R.hide ? 0 : 1; save(); render(); }},
     h("span", {class: "sw", "aria-hidden": "true"}), dual("아는 낱말 숨기기", "Hide known words")));
   const ord = rvOrder(b); let list = lv === 3 ? ord : ord.filter(r => r[3] === lv); if (R.hide) list = list.filter(r => !rvKnown(r));
@@ -62,7 +63,9 @@ function rvRender(b){
     return h("div", {class: "rr" + (on ? " known" : "") + ((!!RVALL !== RVOPEN.has(r[0])) ? " open" : ""), "data-rvw": r[0]},
       h("span", {class: "no"}, String(i + 1)),
       h("span", {class: "wd"}, h("button", {type: "button", class: "w ko", "data-ps": r[0], "data-lo": r[2], onclick: pairPlay}, r[0]), h("span", {class: "rd"}, r[1]), h("span", {class: "mm"}, r[2])),
-      h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
+      h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", x[0] === "↔" ? {class: "ar"} : null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
+      /* v1.187.0 (RYU 2026-12-18 "Jey 도 sw 와 같은 형식으로", = SW v1.215.0): 2nd paper tape = the key sentence's ※ notes, exactly as in its lesson (example g) */
+      s && s[3] && s[3].length ? h("span", {class: "rl rn"}, s[3].map(x => h("span", {class: "ri"}, h("s", {class: "nb"}), h("span", {class: "l ko"}, x[0]), x[1] ? h("span", {class: "k nr"}, x[1]) : null, h("span", {class: "k"}, x[2])))) : null,
       s ? h("span", {class: "s rvs", "data-say": s[0], "data-lo": s[2]}, (() => { const b = spk(); b.classList.add("rvsp"); b.setAttribute("aria-label", "Listen"); return b; })(),
         h("span", {class: "sx"}, sl, s[1] ? h("span", {class: "srd"}, s[1]) : null, h("span", {class: "sk"}, s[2]))) : h("span", {class: "s"}),
       h("span", {class: "cv", "aria-hidden": "true"}, "▾"),
@@ -72,9 +75,9 @@ function rvRender(b){
   const head = h("div", {class: "rvhead"}, h("div", {class: "rr rh"}, h("span", {class: "no ko"}, "번호"), dual("낱말", "Word"), dual("관련 낱말", "Related words"), dual("핵심 문장", "Key sentence"),
     h("span", {class: "sr"}, dual("아는 낱말", "Known")), h("span", {class: "phh"}, dual("낱말 · 뜻", "Word · meaning"))));
   const leg = h("div", {class: "rvleg"}, [["↔", "반대말", "Opposite"], ["≈", "비슷한 말", "Similar"], ["+", "함께 쓰는 말", "Goes with"], ["≠", "헷갈리는 말", "Easy to confuse"]].map(x => h("span", null, h("s", null, x[0]), dual(x[1], x[2]))),
-    h("span", null, dual("관련 낱말은 중요한 것부터", "Most important first")), h("span", null, "★ ", dual("알게 된 낱말 (단어카드 별표와 같아요)", "a word you now know (same star as on the word cards)")));
+    h("span", null, h("s", {class: "nb"}), dual("핵심 문장 속 낱말 (본 묶음 설명과 같아요)", "Words in the key sentence (as in the lesson)")), h("span", null, dual("관련 낱말은 중요한 것부터", "Most important first")), h("span", null, "★ ", dual("알게 된 낱말 (단어카드 별표와 같아요)", "a word you now know (same star as on the word cards)")));
   const body = h("div", {class: "rvbody"}, list.length ? list.map(row) : h("p", {class: "rvnone"}, R.hide ? dual("이 난이도의 낱말은 모두 ★ 아는 낱말이에요.", "You know all the words of this level (★).") : "—"), leg);
-  const sec = h("section", {class: "rvw" + (RVALL ? " rvall" : "")}, head, body);
+  const sec = h("section", {class: "rvw" + (RVALL ? " rvall" : "") + (RVTAPE ? "" : " notape")}, head, body);
   /* tap on a key sentence = its 🔊; phone: tap on a row opens / folds it */
   sec.addEventListener("click", e => { if (e.target.closest("button,a")) return; const rs = e.target.closest(".rvs"); if (rs){ playSingle(rs); return; }
     const rr = e.target.closest(".rr:not(.rh)"); if (rr && matchMedia("(max-width:600px)").matches){ const w = rr.dataset.rvw; if (RVOPEN.has(w)) RVOPEN.delete(w); else RVOPEN.add(w); rr.classList.toggle("open"); } });
