@@ -1,0 +1,114 @@
+/* ---------- 녹음하고 비교하기 (RYU 2026-12-18 "진행해"; 🎙 = the same size as the 🔊, RYU). JeyCampus only.
+   Under the 🔊 of every example / dialogue sentence: 🎙 → record (tap again to stop, or it stops by itself) → the model clip and my voice side by side
+   as wave bars; ▶ each, ⇄ 번갈아 (model, then me), ↻ 다시, ✕ closes. One box at a time; a new lesson clears it. Nothing leaves the phone:
+   the recording lives in memory only (MediaRecorder + getUserMedia, not speech recognition, which failed in the iPhone home-screen app 2026-11-25).
+   Spliced into app.js's IIFE by build.js, after today.js (uses say, stopPlay, P, AP, S, ST and TODAY_TX). */
+(() => {
+/* RYU 2026-12-18 "한국어를 공부하는 거니까, 녹음기에 한국어만 표시": every word of the recorder is Korean, whatever the explanation language */
+const KO = {"Record my voice": "내 목소리 녹음", "Stop recording": "녹음 멈추기", "Allow the microphone…": "마이크를 허용해 주세요…", "The microphone is not allowed.": "마이크가 허용되지 않았어요.",
+  "Allow the microphone for this site, then press 🎙 again.": "이 사이트에 마이크를 허용한 뒤 🎙을 다시 눌러 주세요.", "Recording": "녹음 중", "When you finish, press 🎙 again (it stops by itself after {n} s)": "다 말하면 🎙을 다시 눌러요 ({n}초 뒤 저절로 끝나요)",
+  "Only on this device, never uploaded": "폰에만 잠깐 남고 서버로 가지 않아요", "Nothing was recorded. Try again.": "녹음된 소리가 없어요. 다시 해 보세요.", "Close": "닫기", "Play the model": "원음 듣기", "Play my voice": "내 목소리 듣기", "s": "초",
+  "Model, then me": "번갈아 듣기", "Record again": "다시 녹음", "About {n} points": "약 {n}점", "speed": "속도", "rhythm": "리듬", "intonation": "억양",
+  "Raise your voice at the end, like the model.": "원음처럼 끝을 올려 보세요.", "A little slow. Try a bit faster.": "조금 느려요. 조금 더 빠르게 말해 보세요.", "A little fast. Slow down a bit.": "조금 빨라요. 조금 천천히 말해 보세요.",
+  "Copy where the model pauses and stresses.": "원음이 쉬고 힘주는 곳을 따라 해 보세요.", "Follow the model's rise and fall.": "원음의 높낮이를 따라 해 보세요.", "Very close to the model!": "원음과 아주 비슷해요!", "Good. Listen once more and try again.": "좋아요. 한 번 더 듣고 다시 해 보세요."};
+const H = document.documentElement;
+const U = (s, o) => { let v = KO[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const OK = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+const MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
+const SEL = "#view :is(.word.wc .exs,.dlg) .line.cl[data-say]:not(.head)";
+let REC = null, BOX = null, ME = null, code0 = "";   // REC = recording now; BOX = {line, url, dur, peaks, mp}; ME = <audio> for my voice
+const bars = (pk, n) => { const out = []; for (let i = 0; i < n; i++){ const v = pk ? pk[Math.floor(i * pk.length / n)] || 0 : 0; out.push(`<i style="height:${Math.max(8, Math.round(v * 100))}%"></i>`); } return `<span class="rwv">${out.join("")}</span>`; };
+/* loudness per slice (0–1) of an audio file, for the wave bars */
+async function peaksOf(buf, n){ try { const C = window.AudioContext || window.webkitAudioContext, c = new C(), ab = await new Promise((res, rej) => { const p = c.decodeAudioData(buf, res, rej); if (p && p.then) p.then(res, rej); });
+  const d = ab.getChannelData(0), step = Math.max(1, Math.floor(d.length / n)), pk = []; let mx = 0;
+  for (let i = 0; i < n; i++){ let m = 0; for (let j = i * step, e = Math.min(d.length, j + step); j < e; j += 4) m = Math.max(m, Math.abs(d[j])); pk.push(m); mx = Math.max(mx, m); }
+  const f = Math.max(1, Math.round(ab.sampleRate / 12000)), x = new Float32Array(Math.floor(d.length / f)); for (let i = 0; i < x.length; i++) x[i] = d[i * f];
+  try { c.close(); } catch (e) {} return {pk: pk.map(v => mx ? Math.pow(v / mx, .7) : 0), dur: ab.duration, x, sr: ab.sampleRate / f}; } catch (e) { return null; } }
+/* RYU 2026-12-18 "원음과 내 음성의 유사성을 점수로, 대략적으로": no speech recognition, so it compares the SOUND only —
+   speed (spoken length), rhythm (loud/soft flow incl. pauses) and intonation (pitch rise and fall, e.g. a question's end). Rough on purpose: stars + ~score + one tip. */
+function feat(a){ const sr = a.sr, x = a.x, hop = Math.round(sr * .02), win = hop * 2, rms = [];
+  for (let i = 0; i + win <= x.length; i += hop){ let e = 0; for (let j = i; j < i + win; j++) e += x[j] * x[j]; rms.push(Math.sqrt(e / win)); }
+  const mx = Math.max(...rms, 1e-9), on = rms.map(v => v > mx * .12); let s0 = on.indexOf(true), s1 = on.lastIndexOf(true); if (s0 < 0) return null;
+  const env = rms.slice(s0, s1 + 1).map(v => v / mx), len = (s1 - s0 + 1) * .02, f0 = [];
+  for (let k = s0; k <= s1; k++){ const i = k * hop, n = Math.round(sr * .04); if (i + n + 200 > x.length || rms[k] < mx * .25){ f0.push(null); continue; }
+    let best = 0, bl = 0; for (let l = Math.floor(sr / 400); l <= Math.ceil(sr / 75); l++){ let c = 0, e1 = 0, e2 = 0; for (let j = 0; j < n; j++){ const p = x[i + j], q = x[i + j + l]; c += p * q; e1 += p * p; e2 += q * q; } const r = c / Math.sqrt(e1 * e2 + 1e-12); if (r > best){ best = r; bl = l; } }
+    f0.push(best > .55 && bl ? 12 * Math.log2(sr / bl) : null); }
+  return {env, len, f0}; }
+const rs = (a, n) => Array.from({length: n}, (_, i) => a[Math.min(a.length - 1, Math.floor(i * a.length / n))]);
+function corr(a, b){ const n = a.length, ma = a.reduce((s, v) => s + v, 0) / n, mb = b.reduce((s, v) => s + v, 0) / n; let c = 0, va = 0, vb = 0; for (let i = 0; i < n; i++){ c += (a[i] - ma) * (b[i] - mb); va += (a[i] - ma) ** 2; vb += (b[i] - mb) ** 2; } return va && vb ? c / Math.sqrt(va * vb) : 0; }
+const fill = a => { const v = a.filter(x => x != null); if (v.length < 4) return null; const med = v.slice().sort((p, q) => p - q)[v.length >> 1]; let last = med; return a.map(x => x == null ? last : (last = x)).map(x => x - med); };
+const end = c => { const n = c.length, t = c.slice(Math.floor(n * .7)); return t[t.length - 1] - Math.min(...t); };   // rise at the end (semitones)
+function score(M, Me){ const A = feat(M), B = feat(Me); if (!A || !B) return null;
+  const ratio = B.len / A.len, sp = Math.max(0, 100 - Math.abs(Math.log2(ratio)) * 130);
+  const rh = Math.max(0, Math.min(100, (corr(rs(A.env, 60), rs(B.env, 60)) - .15) / .65 * 100));
+  const ca = fill(A.f0), cb = fill(B.f0); let it = null, tip = "";
+  if (ca && cb){ const a = rs(ca, 40), b = rs(cb, 40); it = Math.max(0, Math.min(100, (corr(a, b) - .05) / .7 * 100)); if (end(a) > 2.5 && end(b) < 1.2) tip = "Raise your voice at the end, like the model."; }
+  const tot = Math.round(it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3);
+  if (!tip) tip = ratio > 1.3 ? "A little slow. Try a bit faster." : ratio < .77 ? "A little fast. Slow down a bit." : rh < 55 ? "Copy where the model pauses and stresses." : it != null && it < 50 ? "Follow the model's rise and fall." : tot >= 80 ? "Very close to the model!" : "Good. Listen once more and try again.";
+  return {tot, stars: Math.max(1, Math.min(5, Math.round(tot / 20))), sp: Math.round(sp), rh: Math.round(rh), it: it == null ? null : Math.round(it), tip}; }
+async function model(ko){ try { const t = cleanKo(ko), key = clipKey("ko", t); if (!AP.has(key)) return null; const u = AP.now(key) || await AP.url(key); if (!u) return null; const r = await fetch(u); return await peaksOf(await r.arrayBuffer(), 40); } catch (e) { return null; } }
+/* the 🎙 buttons: same box as the line's 🔊, right under it (absolute, so the sentence layout never moves) */
+function place(){ document.querySelectorAll(SEL).forEach(ln => { const sp = ln.querySelector(":scope>.spk"); if (!sp) return;
+    let b = ln.querySelector(":scope>.rmic"); if (!OK){ if (b) b.remove(); return; }
+    if (!b){ b = document.createElement("button"); b.type = "button"; b.className = "rmic"; b.setAttribute("aria-label", U("Record my voice")); b.title = U("Record my voice"); b.innerHTML = MIC; ln.appendChild(b); ln.classList.add("hasrmic"); }
+    const w = sp.offsetWidth, h = sp.offsetHeight; if (!w) return;
+    b.style.width = w + "px"; b.style.height = h + "px"; b.style.left = sp.offsetLeft + "px"; b.style.top = (sp.offsetTop + h + 8) + "px";
+    const need = sp.offsetTop + 2 * h + 12; if (ln.offsetHeight < need) ln.style.minHeight = need + "px"; }); }
+let pt = 0; const placeSoon = () => { clearTimeout(pt); pt = setTimeout(() => { if (S.code !== code0){ code0 = S.code; drop(); } place(); align(); }, 60); };
+function drop(){ stopRec(true); if (BOX){ try { URL.revokeObjectURL(BOX.url); } catch (e) {} } BOX = null; if (ME){ try { ME.pause(); } catch (e) {} } document.querySelectorAll(".rbox").forEach(x => x.remove()); document.querySelectorAll(".rmic.on").forEach(x => x.classList.remove("on")); }
+/* RYU 2026-12-18: on phones the box starts where the word-note paper tape starts (less empty room on the left) */
+function align(){ document.querySelectorAll("#view .rbox").forEach(b => { b.style.marginLeft = ""; if (innerWidth > 600) return; const ln = b.closest(".line"), g = ln && ln.querySelector(".gl.chips"); if (!g) return;
+  const dx = g.getBoundingClientRect().left - b.getBoundingClientRect().left; if (dx < 0) b.style.marginLeft = Math.round(dx) + "px"; }); }
+function boxOf(ln){ let b = ln.querySelector(".rbox"); if (!b){ document.querySelectorAll(".rbox").forEach(x => x.remove()); b = document.createElement("div"); b.className = "rbox"; (innerWidth > 600 ? ln : ln.querySelector(".lm") || ln).appendChild(b); requestAnimationFrame(align); }   /* PC/pad: under the sentence and its notes, full width */ return b; }
+/* record */
+async function startRec(ln){ drop(); stopPlay(); const mic = ln.querySelector(".rmic"), box = boxOf(ln);
+  box.className = "rbox rwait"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Allow the microphone…"))}</b>`;
+  let stream; try { try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch (e) {} stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}}); }
+  catch (e) { box.className = "rbox rerr"; box.innerHTML = `<b>${esc(U("The microphone is not allowed."))}</b> <span>${esc(U("Allow the microphone for this site, then press 🎙 again."))}</span><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; restore(); return; }
+  const ko = ln.dataset.say, mt = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find(t => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) || "";
+  const mr = new MediaRecorder(stream, mt ? {mimeType: mt} : undefined), parts = [], mp = model(ko);
+  const C = window.AudioContext || window.webkitAudioContext; let ac = null, an = null, raf = 0; try { ac = new C(); an = ac.createAnalyser(); an.fftSize = 512; ac.createMediaStreamSource(stream).connect(an); } catch (e) {}
+  REC = {ln, mr, stream, ac, t0: Date.now()}; mic.classList.add("on"); mic.setAttribute("aria-label", U("Stop recording"));
+  const lim = Math.min(12, Math.max(4, Math.ceil(ko.length / 4) + 3));   // about 4 syllables a second, plus room
+  box.className = "rbox ron"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Recording"))} <span class="rt">0:00</span></b><small>${esc(U("When you finish, press 🎙 again (it stops by itself after {n} s)", {n: lim}))} · ${esc(U("Only on this device, never uploaded"))}</small><span class="rwv live"></span>`;
+  const lv = box.querySelector(".live"), lvl = []; const tickL = () => { if (!REC || REC.mr !== mr) return; let v = 0; if (an){ const a = new Uint8Array(an.fftSize); an.getByteTimeDomainData(a); for (const x of a) v = Math.max(v, Math.abs(x - 128) / 128); }
+      lvl.push(Math.min(1, v * 1.6)); if (lvl.length > 40) lvl.shift(); lv.innerHTML = lvl.map(x => `<i style="height:${Math.max(8, Math.round(x * 100))}%"></i>`).join(""); const s = Math.floor((Date.now() - REC.t0) / 1000), t = box.querySelector(".rt"); if (t) t.textContent = "0:" + String(s).padStart(2, "0");
+      if (s >= lim) return stopRec(); raf = setTimeout(tickL, 80); }; tickL();
+  mr.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
+  mr.onstop = async () => { clearTimeout(raf); if (REC && REC.cancel) return; const bl = new Blob(parts, {type: mr.mimeType || mt || "audio/webm"}); if (!bl.size) return fail(ln);
+    const url = URL.createObjectURL(bl), me = await peaksOf(await bl.arrayBuffer(), 40), md = await mp; REC = null;
+    let sc = null; try { if (md && me) sc = score(md, me); } catch (e) {}
+    BOX = {line: ln, url, me, md, sc}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); };
+  mr.start(); }
+function restore(){ try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {} }
+function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel = 1; REC = null; } try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac && r.ac.close(); } catch (e) {} restore();
+  const m = r.ln.querySelector(".rmic"); if (m){ m.classList.remove("on"); m.setAttribute("aria-label", U("Record my voice")); } }
+function fail(ln){ REC = null; const b = boxOf(ln); b.className = "rbox rerr"; b.innerHTML = `<b>${esc(U("Nothing was recorded. Try again."))}</b><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; }
+const sec = d => d ? (Math.round(d * 10) / 10).toFixed(1) : "";
+function draw(){ if (!BOX || !BOX.line.isConnected) return; const b = boxOf(BOX.line), M = BOX.md, Me = BOX.me;
+  const scH = BOX.sc ? `<div class="rsc"><span class="st" aria-label="${BOX.sc.stars} / 5">${"★".repeat(BOX.sc.stars)}<i>${"★".repeat(5 - BOX.sc.stars)}</i></span><b>${esc(U("About {n} points", {n: BOX.sc.tot}))}</b><small>${esc(U("speed"))} ${BOX.sc.sp} · ${esc(U("rhythm"))} ${BOX.sc.rh}${BOX.sc.it != null ? ` · ${esc(U("intonation"))} ${BOX.sc.it}` : ""}</small><span class="rtip">💡 ${esc(U(BOX.sc.tip))}</span></div>` : `<div class="rsc"><small>${esc(U("Only on this device, never uploaded"))}</small></div>`;
+  /* RYU 2026-12-18: PC/pad = one full row, the two voices on the left, score + buttons on the right (phone: one column) */
+  b.className = "rbox rcmp"; b.innerHTML = `<button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>
+    <div class="rl"><div class="rr ro"><button type="button" class="rpb" data-rec="m" aria-label="${esc(U("Play the model"))}">${PLAY}</button>${bars(M && M.pk, 40)}<span class="rtm"><b class="ko">원음</b> ${sec(M && M.dur)}${M ? esc(U("s")) : ""}</span></div>
+    <div class="rr rme"><button type="button" class="rpb" data-rec="me" aria-label="${esc(U("Play my voice"))}">${PLAY}</button>${bars(Me && Me.pk, 40)}<span class="rtm"><b class="ko">나</b> ${sec(Me && Me.dur)}${Me ? esc(U("s")) : ""}</span></div></div>
+    <div class="rs">${scH}<div class="rbt"><button type="button" class="ra" data-rec="ab">${esc(U("Model, then me"))}</button><button type="button" data-rec="again">↻ ${esc(U("Record again"))}</button></div></div>`; }
+const playMe = () => new Promise(res => { if (!BOX) return res(); if (ME) try { ME.pause(); } catch (e) {} ME = new Audio(BOX.url); ME.setAttribute("playsinline", ""); ME.onended = ME.onerror = () => res(); const p = ME.play(); if (p && p.catch) p.catch(() => res()); });
+const on = (k, v) => { const b = BOX && BOX.line.querySelector(`.rbox [data-rec="${k}"]`); if (b) b.classList.toggle("now", v); };
+async function act(k, ln){
+  if (k === "x"){ drop(); return; }
+  if (k === "again"){ startRec(BOX ? BOX.line : ln); return; }
+  if (!BOX) return; if (ME) try { ME.pause(); } catch (e) {} stopPlay();
+  const tok = ++P.tok, ko = BOX.line.dataset.say;
+  if (k === "m"){ on("m", 1); await say(tok, ko); on("m", 0); }
+  else if (k === "me"){ on("me", 1); await playMe(); on("me", 0); }
+  else if (k === "ab"){ on("ab", 1); on("m", 1); await say(tok, ko); on("m", 0); if (tok !== P.tok) return on("ab", 0); await new Promise(r => setTimeout(r, 350)); on("me", 1); await playMe(); on("me", 0); on("ab", 0); }
+}
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest(".rmic,[data-rec]"); if (!t) return; e.preventDefault(); e.stopPropagation();
+  const ln = t.closest(".line"); if (t.classList.contains("rmic")){ if (REC && REC.ln === ln) stopRec(); else startRec(ln); return; } act(t.dataset.rec, ln); }, true);
+const mo = new MutationObserver(placeSoon); const v = $("view"); if (v) mo.observe(v, {childList: true, subtree: true});
+addEventListener("resize", placeSoon); document.addEventListener("visibilitychange", () => { if (document.hidden) stopRec(); });
+placeSoon();
+window.JC_REC = {place, drop, state: () => ({REC, BOX}), _t: {peaksOf, score, model, draw}};
+})();

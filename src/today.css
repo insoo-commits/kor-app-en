@@ -165,3 +165,68 @@ html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
 #tdrv .rvw small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #tdrv .rvq .rvw,#tdrv .rvq .rvfrom{grid-column:2}
 @media (max-width:600px){#tdrv .rvq .rvnx{width:48px;height:48px;padding:0;border-radius:50%;font-size:20px}#tdrv .rvq .rvnx .nxt{display:none}}
+
+/* v1.184.0 녹음하고 비교하기 (src/rec.js): 🎙 = the 🔊's own size, right under it; the box sits under the sentence */
+§ #view .line.cl.hasrmic{position:relative!important}
+§ #view .line.cl>.rmic{position:absolute!important;margin:0!important;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center!important;cursor:pointer;z-index:1;
+  background:var(--sheet)!important;border:1.5px solid color-mix(in srgb,#D9363E 45%,var(--line))!important;color:#D9363E!important;box-shadow:none!important}
+§ #view .line.cl>.rmic svg{width:52%;height:52%}
+§ #view .line.cl>.rmic:hover{background:color-mix(in srgb,#D9363E 10%,var(--sheet))!important;border-color:#D9363E!important}
+§ #view .line.cl>.rmic.on{background:#D9363E!important;border-color:#D9363E!important;color:#fff!important;box-shadow:0 0 0 5px color-mix(in srgb,#D9363E 22%,transparent)!important;animation:rmicp 1.2s ease-in-out infinite}
+@keyframes rmicp{50%{box-shadow:0 0 0 9px color-mix(in srgb,#D9363E 10%,transparent)}}
+§ #view .rbox{position:relative;margin:10px 0 4px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:color-mix(in srgb,var(--lc) 3%,var(--sheet));display:grid;gap:8px;max-width:720px;font-size:15px;line-height:1.35;color:var(--ink)}
+§ #view .rbox.ron,§ #view .rbox.rwait{grid-template-columns:auto 1fr;align-items:center;gap:4px 10px;background:color-mix(in srgb,#D9363E 7%,var(--sheet));border-color:color-mix(in srgb,#D9363E 35%,var(--line));color:#B0262D}
+§ #view .rbox .rdot{width:11px;height:11px;border-radius:50%;background:#D9363E;box-shadow:0 0 0 4px color-mix(in srgb,#D9363E 25%,transparent)}
+§ #view .rbox.ron small{grid-column:2;color:var(--muted);font-size:13px}
+§ #view .rbox .rwv{display:flex;align-items:center;gap:1.5px;overflow:hidden;height:32px;min-width:0}
+§ #view .rbox .rwv i{flex:1;min-width:0;border-radius:2px;background:currentColor;opacity:.75}
+§ #view .rbox .rwv.live{grid-column:1/-1;height:28px;color:#D9363E}
+§ #view .rbox.rerr{grid-template-columns:1fr;padding-right:46px;background:color-mix(in srgb,#D9363E 6%,var(--sheet))}
+§ #view .rbox.rcmp{padding-right:46px}
+§ #view .rbox .rx{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--sheet);color:var(--muted);display:grid;place-items:center;font-size:14px;cursor:pointer;padding:0}
+§ #view .rbox .rx:hover,§ #view .rbox .rbt button:hover,§ #view .rbox .rpb:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+§ #view .rbox .rr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center}
+§ #view .rbox .ro{color:var(--lc)} § #view .rbox .rme{color:#D9363E}
+§ #view .rbox .rpb{width:34px;height:34px;border-radius:50%;border:1.5px solid currentColor;background:var(--sheet);color:inherit;display:grid;place-items:center;cursor:pointer;padding:0}
+§ #view .rbox .rpb svg{width:14px;height:14px}
+§ #view .rbox .rpb.now{background:currentColor}§ #view .rbox .rpb.now svg{color:#fff}
+§ #view .rbox .rtm{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}§ #view .rbox .rtm b{color:var(--ink);font-weight:700}
+§ #view .rbox .rbt{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+§ #view .rbox .rbt button{border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink);font-weight:600;font-size:14px;padding:6px 14px;cursor:pointer}
+§ #view .rbox .rbt button.ra{border-color:color-mix(in srgb,var(--lc) 55%,var(--line));color:var(--lc)}§ #view .rbox .rbt button.now{background:var(--selg,var(--lc));color:#fff}
+§ #view .rbox .rbt>small{color:var(--muted);font-size:12px;margin-left:auto}
+@media (max-width:600px){§ #view .rbox .rbt>small{display:none}}
+
+§ #view .line.cl>.rbox{grid-column:2/-1!important;grid-row:auto!important;margin-top:12px}
+§ #view .rbox .rl{display:grid;gap:8px;min-width:0}
+§ #view .rbox .rs{display:grid;gap:8px;align-content:center;min-width:0}
+§ #view .rbox .rsc{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+§ #view .rbox .rsc .st{color:#F2B200;font-size:18px;letter-spacing:1px}§ #view .rbox .rsc .st i{font-style:normal;color:color-mix(in srgb,var(--ink) 15%,transparent)}
+§ #view .rbox .rsc b{font-size:15.5px}§ #view .rbox .rsc small{color:var(--muted);font-size:12.5px}§ #view .rbox .rsc .rtip{flex-basis:100%;font-size:14px;margin-top:2px}
+@media (min-width:601px){§ #view .line.cl>.rbox.rcmp{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 22px;max-width:none;align-items:center}
+ § #view .rbox.rcmp .rs{border-left:1px dashed var(--line);padding-left:20px}}
+@media (max-width:600px){§ #view .rbox .rs{border-top:1px dashed var(--line);padding-top:8px}}
+§ #view .rbox .rbt{flex-wrap:nowrap}§ #view .rbox .rbt button{font-size:13.5px;padding:6px 12px;white-space:nowrap}
+@media (max-width:600px){§ #view .rbox .rsc small{display:none}§ #view .rbox .rbt button{font-size:13px;padding:6px 10px}}
+/* RYU 2026-12-18 chose C 녹음기: grey recorder body, pale-green LCD strips (like the side clock), dark mechanical buttons */
+§ #view .rbox.rcmp,§ #view .rbox.ron,§ #view .rbox.rwait{border-radius:16px;border:3px solid #48525E;background:linear-gradient(180deg,#5A6573,#3E4752);padding:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 6px 14px -8px rgba(0,0,0,.5);color:#E9EEF3}
+§ #view .rbox.rcmp .rr,§ #view .rbox.ron .rwv.live{background:linear-gradient(180deg,#C9D9B4,#B4C79C);border-radius:6px;padding:6px 8px;box-shadow:inset 0 2px 4px rgba(0,0,0,.25);color:#2B3A22}
+§ #view .rbox.ron .rwv.live{height:34px;color:#8A2A20}
+§ #view .rbox.rcmp .rr.rme{color:#6A2B22}
+§ #view .rbox.rcmp .rpb{background:transparent;border-color:currentColor;width:30px;height:30px}
+§ #view .rbox.rcmp .rpb.now{background:currentColor}
+§ #view .rbox.rcmp .rtm,§ #view .rbox.rcmp .rtm b{font-family:ui-monospace,Menlo,Consolas,monospace;color:#2B3A22}
+§ #view .rbox.rcmp .rbt button{background:#2E353E;border-color:#1E242A;color:#fff;box-shadow:0 2px 0 #1E242A}
+§ #view .rbox.rcmp .rbt button:active{transform:translateY(2px);box-shadow:none}
+§ #view .rbox.rcmp .rbt button.ra{color:#FFD45A}
+§ #view .rbox.rcmp .rbt button:hover{background:#38414B;color:#fff;box-shadow:0 2px 0 #1E242A}§ #view .rbox.rcmp .rbt button.ra:hover{color:#FFE08A}
+§ #view .rbox.rcmp .rsc small,§ #view .rbox.rcmp .rsc .rtip,§ #view .rbox.rcmp .rsc b{color:#E9EEF3}
+§ #view .rbox.rcmp .rsc .st i{color:rgba(255,255,255,.22)}
+§ #view .rbox.rcmp .rs{border-color:rgba(255,255,255,.28)!important}
+§ #view .rbox.ron b,§ #view .rbox.rwait b{color:#FFB3AC}§ #view .rbox.ron small{color:#D6DCE4}
+§ #view .rbox.rcmp .rx{top:-12px;right:-12px;background:#2E353E;border-color:#1E242A;color:#fff;z-index:2}
+§ #view .rbox.rcmp .rx:hover{background:#38414B;color:#fff}
+§ #view .rbox.rcmp{padding-right:12px}
+@media (max-width:600px){§ #view .rbox.rcmp .rbt{flex-wrap:wrap}§ #view .rbox.rcmp .rbt button{flex:1 1 auto}}
+§ #view .rbox .rbt{flex-wrap:wrap}
+@media (min-width:601px){§ #view .line.cl>.rbox.rcmp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
