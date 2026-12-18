@@ -254,3 +254,19 @@ html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl 
 /* v1.186.0 (RYU 2026-12-18, = SW): 모두 접기/펴기 button — phone only (only phone rows fold); all-open rows are not tinted */
 #app #controls .rvfold{display:none}
 @media (max-width:600px){#app #controls .rvfold{display:inline-flex}#app #controls .rvfold+.rvctl{margin-left:8px}#app .rvw.rvall .rr.open{background:none}}
+/* v1.187.0 (RYU 2026-12-18 "Jey 도 sw 와 같은 형식으로", = SW v1.215.0): 2nd paper tape (.rl.rn) = the key sentence's ※ notes from its lesson.
+   Phone: under the 관련 낱말 tape. PC + pad: side by side on row 2 — left 관련 낱말 under the word, right notes under the sentence (words on the sentence text's
+   left edge: speaker + gap in, square bullet in the 17px slot, tape 16px before it). Items wrap instead of "…". */
+html body #app .rvw s.nb{display:inline-block;width:5px;height:5px;border-radius:1px;background:color-mix(in srgb,var(--lc) 40%,var(--line2,var(--line)));vertical-align:.2em;margin-right:6px}
+html body #app#app#app#app .rvw .rr>.rn .ri>s.nb{top:.62em;left:4px}
+html body #app#app .rvw .rr .rn .ri>.nr{font-weight:600;color:color-mix(in srgb,var(--lc) 70%,var(--muted));margin-left:5px}
+html body #app#app .rvw .rr .rn .ri>.nr+.k{margin-left:5px}
+html body #app#app#app .rvw .rr>.rl+.rn:not(:empty){margin-top:2px}
+@media (max-width:600px){html body #app#app#app#app .rvw .rr.open>.rn{grid-row:4}html body #app#app#app#app .rvw .rr.open>.rn:not(:empty){margin-top:4px}}
+@media (min-width:601px){
+ html body #app#app#app#app#app .rvw .rr>.rl{grid-column:2;grid-row:2;flex-direction:row;flex-wrap:wrap;gap:0 16px}
+ html body #app#app#app#app#app .rvw .rr>.rn{grid-column:3;grid-row:2}
+ html body #app#app#app#app#app .rvw .rr>.rl:not(:empty){margin:2px 0 0 -33px;padding:6px 22px 6px 16px}
+ html body #app#app#app#app#app .rvw .rr>.rn:not(:empty){margin:2px 0 0 calc(var(--rvsx,44px) - 33px)}
+ html body #app#app#app#app#app .rvw .rr>.rl .ri{white-space:normal;overflow:visible}}
+html.tab body #app .rvw{--rvsx:47px}

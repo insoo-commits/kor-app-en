@@ -63,6 +63,8 @@ function rvRender(b){
       h("span", {class: "no"}, String(i + 1)),
       h("span", {class: "wd"}, h("button", {type: "button", class: "w ko", "data-ps": r[0], "data-lo": r[2], onclick: pairPlay}, r[0]), h("span", {class: "rd"}, r[1]), h("span", {class: "mm"}, r[2])),
       h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
+      /* v1.187.0 (RYU 2026-12-18 "Jey 도 sw 와 같은 형식으로", = SW v1.215.0): 2nd paper tape = the key sentence's ※ notes, exactly as in its lesson (example g) */
+      s && s[3] && s[3].length ? h("span", {class: "rl rn"}, s[3].map(x => h("span", {class: "ri"}, h("s", {class: "nb"}), h("span", {class: "l ko"}, x[0]), x[1] ? h("span", {class: "k nr"}, x[1]) : null, h("span", {class: "k"}, x[2])))) : null,
       s ? h("span", {class: "s rvs", "data-say": s[0], "data-lo": s[2]}, (() => { const b = spk(); b.classList.add("rvsp"); b.setAttribute("aria-label", "Listen"); return b; })(),
         h("span", {class: "sx"}, sl, s[1] ? h("span", {class: "srd"}, s[1]) : null, h("span", {class: "sk"}, s[2]))) : h("span", {class: "s"}),
       h("span", {class: "cv", "aria-hidden": "true"}, "▾"),
@@ -72,7 +74,7 @@ function rvRender(b){
   const head = h("div", {class: "rvhead"}, h("div", {class: "rr rh"}, h("span", {class: "no ko"}, "번호"), dual("낱말", "Word"), dual("관련 낱말", "Related words"), dual("핵심 문장", "Key sentence"),
     h("span", {class: "sr"}, dual("아는 낱말", "Known")), h("span", {class: "phh"}, dual("낱말 · 뜻", "Word · meaning"))));
   const leg = h("div", {class: "rvleg"}, [["↔", "반대말", "Opposite"], ["≈", "비슷한 말", "Similar"], ["+", "함께 쓰는 말", "Goes with"], ["≠", "헷갈리는 말", "Easy to confuse"]].map(x => h("span", null, h("s", null, x[0]), dual(x[1], x[2]))),
-    h("span", null, dual("관련 낱말은 중요한 것부터", "Most important first")), h("span", null, "★ ", dual("알게 된 낱말 (단어카드 별표와 같아요)", "a word you now know (same star as on the word cards)")));
+    h("span", null, h("s", {class: "nb"}), dual("핵심 문장 속 낱말 (본 묶음 설명과 같아요)", "Words in the key sentence (as in the lesson)")), h("span", null, dual("관련 낱말은 중요한 것부터", "Most important first")), h("span", null, "★ ", dual("알게 된 낱말 (단어카드 별표와 같아요)", "a word you now know (same star as on the word cards)")));
   const body = h("div", {class: "rvbody"}, list.length ? list.map(row) : h("p", {class: "rvnone"}, R.hide ? dual("이 난이도의 낱말은 모두 ★ 아는 낱말이에요.", "You know all the words of this level (★).") : "—"), leg);
   const sec = h("section", {class: "rvw" + (RVALL ? " rvall" : "")}, head, body);
   /* tap on a key sentence = its 🔊; phone: tap on a row opens / folds it */
