@@ -10,7 +10,7 @@ const KO = {"Record my voice": "내 목소리 녹음", "Stop recording": "녹음
   "Only on this device, never uploaded": "폰에만 잠깐 남고 서버로 가지 않아요", "Nothing was recorded. Try again.": "녹음된 소리가 없어요. 다시 해 보세요.", "Close": "닫기", "Play the model": "원음 듣기", "Play my voice": "내 목소리 듣기", "s": "초",
   "Model, then me": "번갈아 듣기", "Record again": "다시 녹음", "About {n} points": "약 {n}점", "speed": "속도", "rhythm": "리듬", "intonation": "억양",
   "Raise your voice at the end, like the model.": "원음처럼 끝을 올려 보세요.", "A little slow. Try a bit faster.": "조금 느려요. 조금 더 빠르게 말해 보세요.", "A little fast. Slow down a bit.": "조금 빨라요. 조금 천천히 말해 보세요.",
-  "Copy where the model pauses and stresses.": "원음이 쉬고 힘주는 곳을 따라 해 보세요.", "Follow the model's rise and fall.": "원음의 높낮이를 따라 해 보세요.", "Very close to the model!": "원음과 아주 비슷해요!", "Good. Listen once more and try again.": "좋아요. 한 번 더 듣고 다시 해 보세요."};
+  "Copy where the model pauses and stresses.": "원음이 쉬고 힘주는 곳을 따라 해 보세요.", "Follow the model's rise and fall.": "원음의 높낮이를 따라 해 보세요.", "Very close to the model!": "원음과 아주 비슷해요!", "You pause too long. Pause briefly, like the model.": "쉬는 시간이 길어요. 원음처럼 잠깐만 쉬어 보세요.", "Pause briefly where the model pauses.": "원음이 쉬는 곳에서 잠깐 쉬어 보세요.", "pause": "쉼", "Good. Listen once more and try again.": "좋아요. 한 번 더 듣고 다시 해 보세요."};
 const H = document.documentElement;
 const U = (s, o) => { let v = KO[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -43,11 +43,16 @@ async function peaksOf(buf, n, cut){ try { const C = window.AudioContext || wind
 function feat(a){ const sr = a.sr, x = a.x, hop = Math.round(sr * .02), win = hop * 2, rms = [];
   for (let i = 0; i + win <= x.length; i += hop){ let e = 0; for (let j = i; j < i + win; j++) e += x[j] * x[j]; rms.push(Math.sqrt(e / win)); }
   const mx = Math.max(...rms, 1e-9), on = rms.map(v => v > mx * .12); let s0 = on.indexOf(true), s1 = on.lastIndexOf(true); if (s0 < 0) return null;
-  const env = rms.slice(s0, s1 + 1).map(v => v / mx), len = (s1 - s0 + 1) * .02, f0 = [];
-  for (let k = s0; k <= s1; k++){ const i = k * hop, n = Math.round(sr * .04); if (i + n + 200 > x.length || rms[k] < mx * .25){ f0.push(null); continue; }
+  const env0 = rms.slice(s0, s1 + 1).map(v => v / mx), f00 = [];
+  for (let k = s0; k <= s1; k++){ const i = k * hop, n = Math.round(sr * .04); if (i + n + 200 > x.length || rms[k] < mx * .25){ f00.push(null); continue; }
     let best = 0, bl = 0; for (let l = Math.floor(sr / 400); l <= Math.ceil(sr / 75); l++){ let c = 0, e1 = 0, e2 = 0; for (let j = 0; j < n; j++){ const p = x[i + j], q = x[i + j + l]; c += p * q; e1 += p * p; e2 += q * q; } const r = c / Math.sqrt(e1 * e2 + 1e-12); if (r > best){ best = r; bl = l; } }
-    f0.push(best > .55 && bl ? 12 * Math.log2(sr / bl) : null); }
-  return {env, len, f0}; }
+    f00.push(best > .55 && bl ? 12 * Math.log2(sr / bl) : null); }
+  /* RYU 2026-12-18 "두 문장이나 쉼표에서 쉬는 시간이 길고 짧음이 평가에 영향": a pause inside the sentence (≥ .16 s under 8% of the loudest) is shortened to .06 s
+     before speed / rhythm / intonation are compared, so the parts are matched with each other; the pause difference only takes a few points (score() pz) */
+  const env = [], f0 = []; let pause = 0, np = 0;
+  for (let k = 0; k < env0.length;){ if (env0[k] < .08){ let e = k; while (e < env0.length && env0[e] < .08) e++; if (e - k >= 8 && k > 0 && e < env0.length){ pause += (e - k) * .02; np++; for (let j = k; j < k + 3; j++){ env.push(env0[j]); f0.push(null); } k = e; continue; } }
+    env.push(env0[k]); f0.push(f00[k]); k++; }
+  return {env, len: env.length * .02, f0, pause, np}; }
 const rs = (a, n) => Array.from({length: n}, (_, i) => a[Math.min(a.length - 1, Math.floor(i * a.length / n))]);
 function corr(a, b){ const n = a.length, ma = a.reduce((s, v) => s + v, 0) / n, mb = b.reduce((s, v) => s + v, 0) / n; let c = 0, va = 0, vb = 0; for (let i = 0; i < n; i++){ c += (a[i] - ma) * (b[i] - mb); va += (a[i] - ma) ** 2; vb += (b[i] - mb) ** 2; } return va && vb ? c / Math.sqrt(va * vb) : 0; }
 const fill = a => { const v = a.filter(x => x != null); if (v.length < 4) return null; const med = v.slice().sort((p, q) => p - q)[v.length >> 1]; let last = med; return a.map(x => x == null ? last : (last = x)).map(x => x - med); };
@@ -57,9 +62,11 @@ function score(M, Me){ const A = feat(M), B = feat(Me); if (!A || !B) return nul
   const rh = Math.max(0, Math.min(100, (corr(rs(A.env, 60), rs(B.env, 60)) - .15) / .65 * 100));
   const ca = fill(A.f0), cb = fill(B.f0); let it = null, tip = "";
   if (ca && cb){ const a = rs(ca, 40), b = rs(cb, 40); it = Math.max(0, Math.min(100, (corr(a, b) - .05) / .7 * 100)); if (end(a) > 2.5 && end(b) < 1.2) tip = "Raise your voice at the end, like the model."; }
-  const tot = Math.round(it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3);
+  const pd = B.pause - A.pause, pz = Math.round(Math.min(15, Math.max(0, Math.abs(pd) - .15) * 25 + (A.np !== B.np ? 5 : 0)));
+  if (pz >= 8 && !tip && ratio <= 1.2 && ratio >= .83) tip = pd > 0 ? "You pause too long. Pause briefly, like the model." : "Pause briefly where the model pauses.";
+  const tot = Math.max(0, Math.round((it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3) - pz));
   if (!tip) tip = ratio > 1.3 ? "A little slow. Try a bit faster." : ratio < .77 ? "A little fast. Slow down a bit." : rh < 55 ? "Copy where the model pauses and stresses." : it != null && it < 50 ? "Follow the model's rise and fall." : tot >= 80 ? "Very close to the model!" : "Good. Listen once more and try again.";
-  return {tot, stars: Math.max(1, Math.min(5, Math.round(tot / 20))), sp: Math.round(sp), rh: Math.round(rh), it: it == null ? null : Math.round(it), tip}; }
+  return {tot, stars: Math.max(1, Math.min(5, Math.round(tot / 20))), sp: Math.round(sp), rh: Math.round(rh), it: it == null ? null : Math.round(it), pz, tip}; }
 async function model(ko){ try { const t = cleanKo(ko), key = clipKey("ko", t); if (!AP.has(key)) return null; const u = AP.now(key) || await AP.url(key); if (!u) return null; const r = await fetch(u); return await peaksOf(await r.arrayBuffer(), 40, 1); } catch (e) { return null; } }
 /* the 🎙 buttons: same box as the line's 🔊, right under it (absolute, so the sentence layout never moves) */
 function place(){ document.querySelectorAll(SEL).forEach(ln => { const sp = ln.querySelector(":scope>.spk"); if (!sp) return;
@@ -101,7 +108,7 @@ function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel
 function fail(ln){ REC = null; const b = boxOf(ln); b.className = "rbox rerr"; b.innerHTML = `<b>${esc(U("Nothing was recorded. Try again."))}</b><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; }
 const sec = d => d ? (Math.round(d * 10) / 10).toFixed(1) : "";
 function draw(){ if (!BOX || !BOX.line.isConnected) return; const b = boxOf(BOX.line), M = BOX.md, Me = BOX.me;
-  const scH = BOX.sc ? `<div class="rsc"><span class="st" aria-label="${BOX.sc.stars} / 5">${"★".repeat(BOX.sc.stars)}<i>${"★".repeat(5 - BOX.sc.stars)}</i></span><b>${esc(U("About {n} points", {n: BOX.sc.tot}))}</b><small>${esc(U("speed"))} ${BOX.sc.sp} · ${esc(U("rhythm"))} ${BOX.sc.rh}${BOX.sc.it != null ? ` · ${esc(U("intonation"))} ${BOX.sc.it}` : ""}</small><span class="rtip">💡 ${esc(U(BOX.sc.tip))}</span></div>` : `<div class="rsc"><small>${esc(U("Only on this device, never uploaded"))}</small></div>`;
+  const scH = BOX.sc ? `<div class="rsc"><span class="st" aria-label="${BOX.sc.stars} / 5">${"★".repeat(BOX.sc.stars)}<i>${"★".repeat(5 - BOX.sc.stars)}</i></span><b>${esc(U("About {n} points", {n: BOX.sc.tot}))}</b><small>${esc(U("speed"))} ${BOX.sc.sp} · ${esc(U("rhythm"))} ${BOX.sc.rh}${BOX.sc.it != null ? ` · ${esc(U("intonation"))} ${BOX.sc.it}` : ""}${BOX.sc.pz ? ` · ${esc(U("pause"))} −${BOX.sc.pz}` : ""}</small><span class="rtip">💡 ${esc(U(BOX.sc.tip))}</span></div>` : `<div class="rsc"><small>${esc(U("Only on this device, never uploaded"))}</small></div>`;
   /* RYU 2026-12-18: PC/pad = one full row, the two voices on the left, score + buttons on the right (phone: one column) */
   b.className = "rbox rcmp"; b.innerHTML = `<button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>
     <div class="rl"><div class="rr ro"><button type="button" class="rpb" data-rec="m" aria-label="${esc(U("Play the model"))}">${PLAY}</button>${bars(M && M.pk, 40)}<span class="rtm"><b class="ko">원음</b> ${sec(M && M.dur)}${M ? esc(U("s")) : ""}</span></div>
