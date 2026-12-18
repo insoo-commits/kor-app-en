@@ -4021,7 +4021,10 @@ const words = b => { const o = [], seen = new Set(), add = w => { const ko = Str
   [].concat(b.w || [], b.f || []).forEach(add); sents(b).forEach(s => s[2].forEach(add)); return o; };
 
 /* 1) 듣고 고르기: hear a Korean word, pick its meaning */
-function lsQs(b, pool, n, r){ const own = words(b).filter(x => x.ko.length > 0), all = own.concat(pool || []);
+/* RYU 2026-12-18 (iPhone "소리가 안나와"): a word with no recorded clip (e.g. "-에 대한") fell back to the device voice, which an iPhone in silent mode does not play.
+   듣고 고르기 only asks words that have a clip. */
+const hasK = ko => { try { return !window.AUDIO_INDEX || !!AUDIO_INDEX[clipKey("ko", cleanKo(ko))]; } catch (e) { return true; } };
+function lsQs(b, pool, n, r){ const own = words(b).filter(x => x.ko.length > 0 && hasK(x.ko)), all = words(b).filter(x => x.ko.length > 0).concat(pool || []);
   const out = [], used = new Set();
   for (const it of mix(own, r)){ if (out.length >= n) break; if (used.has(it.lo)) continue; used.add(it.lo);
     const seen = new Set([it.lo, it.ko]), wrong = [];
