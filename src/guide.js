@@ -289,7 +289,8 @@ window.GDSIDE = {on: () => false, k: () => (isNew() ? "n" : "o") + (GD ? GD.at :
       `<div class="sc gsd"><div class="hd">오늘은 이것부터</div><ol class="gtop">${nx.map((b, i) => `<li data-sgo="${esc(b)}"><span class="no">${i + 1}</span><span class="nm">${esc(bko(b))}</span></li>`).join("")}</ol></div>`; }};
 /* 기기 연결 (src/side.js mine / join): the choices and ticks of another device came in */
 window.GDSYNC = () => { GCK = st.get(CK, {}); GD = st.get(GK, null); if (GOq()) view(); try { drawMine(); } catch (e) {} try { SIDEP.redraw(); } catch (e) {} };
-window.JC_GUIDE = {open: () => open(0), plan: o => GE.plan(Object.assign({}, DEF, o)), seq: o => seqOf(GE.plan(Object.assign({}, DEF, o)))};
+window.JC_GUIDE = {open: () => open(0), next: () => { try { return seqOf(GE.plan(O())).find(b => !pSeen(b)) || ""; } catch (e) { return ""; } },   /* today card (today.js) = the first lesson of 오늘 할 일 here */
+   plan: o => GE.plan(Object.assign({}, DEF, o)), seq: o => seqOf(GE.plan(Object.assign({}, DEF, o)))};
 
 /* first time: open here (not when the address names a lesson) */
 const fromLink = byCode.has(decodeURIComponent(location.hash.replace(/^#/, "")));

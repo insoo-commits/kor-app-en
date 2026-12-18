@@ -99,6 +99,7 @@ const rvDone = () => { const d = st.get(DK, {}); return d[today()] && d[today()]
 const tdL = () => { const td = MINE.fresh(S.td, () => ({l: 0, q: 0})); return td.l || 0; };
 function nextLesson(){ const L = IDX.filter(r => r[3] !== "info" || /-99$/.test(r[0])), seen = S.seen || {}, isS = r => seen[r[0]];
   const GD = st.get(LK + "guide", null), ck = st.get(LK + "guideck", {});
+  if (GD && window.JC_GUIDE && JC_GUIDE.next){ const nx = JC_GUIDE.next(); if (nx) return [nx, 1]; }   // RYU 2026-12-18 "학습안내 좌측과 서로 달라": the same lesson as 학습안내 오늘 할 일
   if (GD && window.JC_GUIDE){ try { const q = JC_GUIDE.seq(GD.o || {}); const nx = q.find(c => !(ck[c] && ck[c] !== "x") && !seen[c]) || q.find(c => !(ck[c] && ck[c] !== "x")); if (nx) return [nx, 1]; } catch (e) {} }
   if (!seen[S.code] && !isInfo(S.code)) return [S.code, 0];   // the lesson on screen, when it is new
   const r = MINE.next(L, L.findIndex(x => x[0] === S.code), isS); return r ? [r[0], 0] : [S.code, 0]; }
@@ -116,11 +117,12 @@ function item(k, done, ko, sub, dis, tip){ return `<button type="button" class="
 function card(){ const nw = isNew(), l = tdL(), [nx, onPath] = nextLesson(), r = rowOf(nx), rv = rvDone(), gd = gameDone(), n = rvCount(), si = streakInfo(S.days);
   const done = [l > 0, !!rv, gd], k = done.filter(Boolean).length, all = k === 3;
   const pr = (() => { const L = IDX.filter(x => x[3] !== "info" || /-99$/.test(x[0])), s = S.seen || {}; return MINE.prog(L, x => s[x[0]]).pct; })();
-  const lt = l > 0 ? Object.keys((S.td && S.td.s) || {}).filter(c => byCode.has(c)).pop() : "", lc = lt || (r ? nx : "");
-  const lsub = lc ? `<span class="tdno">${esc(ordNo(lc))}</span><span class="ko">${esc(rowOf(lc)[1])}</span>${l > 1 ? `<em>+${l - 1}</em>` : ""}` : "";
+  /* RYU 2026-12-18: always the NEXT lesson (= 학습안내 오늘 할 일 first line); after studying, today's count shows small as ✓n */
+  const lc = r ? nx : "";
+  const lsub = lc ? `${l > 0 ? `<em class="tdn">✓${l}</em>` : ""}<span class="tdno">${esc(ordNo(lc))}</span><span class="ko">${esc(rowOf(lc)[1])}</span>` : "";
   const rest = !nw && si.n && si.rests.length && si.rests[0] >= addD(today(), -6) ? si.rests[0] : "";
   const items = [
-    item("l", l > 0, nw ? "첫 묶음" : "오늘 묶음", lsub, false, U(nw ? "Your first lesson" : "Today's lesson") + (onPath ? " · " + U("my path") : "")),
+    item("l", l > 0, nw ? "첫 묶음" : l > 0 ? "다음 묶음" : "오늘 묶음", lsub, false, U(nw ? "Your first lesson" : l > 0 ? "Next lesson" : "Today's lesson") + (onPath ? " · " + U("my path") : "")),
     item("r", !!rv, "3분 복습", rv ? `<span>✓ ${esc(rv)}</span>` : n && !nw ? `<span>${esc(U("{n} words", {n}))}</span>` : `<span>${esc(U("from tomorrow"))}</span>`, !rv && (!n || nw), U("3-minute review: words of earlier days come back")),
     item("g", gd, "오늘의 도전", `<span>${esc(U(gd ? "see the rank" : "10 Qs"))}</span>`, false, U("Today's challenge: 10 questions, your country's score"))];
   const hk = nw ? "처음 오셨네요" : all ? "오늘 할 일 끝!" : "오늘 할 일", hs = nw ? U("Start with one lesson") : all ? U("See you tomorrow") + " 🎉" : U("Today") + ` · ${k}/3`;
