@@ -94,7 +94,7 @@ html body #dock .dkbar>.dkinst .ico,html body #dock .dkbar>.dkinst .ico svg{widt
  html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkinst,.dkst){width:42px!important;min-width:42px!important}
  html body #dock#dock .dkpair{gap:3px;margin-left:1px}html body #dock#dock .dkpair button{height:42px;min-width:52px;padding:2px 6px 3px}html body #dock#dock .dkbar>.dkmin{min-width:24px!important;width:24px!important;padding:0!important}}
 @media (max-width:340px){html body #dock#dock .dkbar>button:not(.dkmin){height:38px!important}html body #dock#dock .dkbar>:is(.dkhome,.dksrch,.dkset,.dkinst,.dkst){width:38px!important;min-width:38px!important}
- html body #dock#dock .dkpair button{height:38px;min-width:46px;padding:2px 4px 3px}html body #dock#dock .dkpair .lb{font-size:10px}}
+ html body #dock#dock .dkpair button{height:38px;min-width:46px;padding:2px 4px 3px}html body #dock#dock .dkpair .lb{font-size:11px;letter-spacing:-.3px}}   /* v1.180.2 (점검 10번): 10 → 11 px on 320 px phones */
 #lsets .jcinrow{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 8%,var(--sheet,#fff)),var(--sheet,#fff))}
 #lsets .jcinrow img,#jcinst .jcihd img{width:40px;height:40px;border-radius:10px;flex:none}
 #lsets .jcinrow .t{flex:1;min-width:0;display:grid;gap:2px}#lsets .jcinrow b{font-size:15px;color:var(--ink)}#lsets .jcinrow small{font-size:12.5px;color:var(--muted);line-height:1.35}

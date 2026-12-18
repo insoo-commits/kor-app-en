@@ -253,8 +253,8 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gmtab){ if (GMq()) { PSUB = 0; drawSubs(); page(); return; } if (P.mode) stopPlay(); location.hash = "game"; return; }
   if (d.gpsub != null){ PSUB = +d.gpsub; if (R && R.daily && R.done) R = null; drawSubs(); page(); if (PSUB === 1) send(true); return; }
-  if (d.gday){ PERR = 0; dailyStart(); return; }
-  if (d.gmgo){ const b = bundle(S.code); if (b) start(d.gmgo, b); return; }
+  if (d.gday){ PERR = 0; dailyStart().then(() => window.JC_toBox && JC_toBox(".gmrun")); return; }   // v1.180.2: phone, the question comes up to the top
+  if (d.gmgo){ const b = bundle(S.code); if (b){ start(d.gmgo, b); if (window.JC_toBox) JC_toBox(".gmrun"); } return; }
   if (d.gmx){ clearInterval(tick); stopPlay(); R = null; draw(); return; }
   if (d.gmsay){ const q = R && R.qs[R.at]; if (q){ stopPlay(); say(++P.tok, q.say); } return; }
   if (d.gmo != null){ const q = R && R.qs[R.at]; if (q && q.opts) answer(q.opts[+d.gmo]); return; }

@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-18 v1.180.1";
+const VER = "2026-12-18 v1.180.2";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -65,22 +65,22 @@ for (const lg of fs.existsSync(idir) ? fs.readdirSync(idir).filter(d => fs.statS
 const SUBPIC = fs.existsSync(path.join(__dirname, "data", "subpics.json")) ? fs.readFileSync(path.join(__dirname, "data", "subpics.json"), "utf8") : "{}";   // one picture per sub-group (tools/pics/subpics.py, RYU 2026-11-24)
 /* 종합정리 (tools/review.js, = SpeakWorld v1.152–v1.153, RYU 2026-12-11): a review lesson <sub>-99 at the end of every sub-group with words */
 const RV = require(path.join(root, "tools/review.js"));
-{ const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), HS = M.hiddenSubs || [];
-  const VIS = {}; for (const [a] of M.areas) VIS[a] = BY[a].filter(b => !HS.includes(so(b.code)));
-  const P = RV.plan(VIS, M, so), put = (lists, dir, lg) => { const add = RV.lessons(P, Object.fromEntries(Object.keys(VIS).map(a => [a, lists[a].filter(b => !HS.includes(so(b.code)))])), M);
+{ const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), HS0 = M.hiddenSubs || [], HL = M.hiddenLessons || [];   // hidden = a whole sub (hiddenSubs) or one lesson (hiddenLessons, v1.180.2)
+  const VIS = {}; for (const [a] of M.areas) VIS[a] = BY[a].filter(b => !(HS0.includes(so(b.code)) || HL.includes(b.code)));
+  const P = RV.plan(VIS, M, so), put = (lists, dir, lg) => { const add = RV.lessons(P, Object.fromEntries(Object.keys(VIS).map(a => [a, lists[a].filter(b => !(HS0.includes(so(b.code)) || HL.includes(b.code)))])), M);
     for (const a in add){ lists[a].push(...add[a]); fs.writeFileSync(path.join(dir, a + ".json"), JSON.stringify(lists[a])); } return add; };
   const en = put(BY, path.join(root, "data"));
   for (const lg in LDATA) put(LDATA[lg], path.join(root, "data", lg), lg);
   for (const a in en) for (const b of en[a]) idx.push([b.code, b.t, 1, "info", "Group review", 0, 0]);
   console.log("종합정리: " + Object.values(en).flat().length + " groups, " + Object.values(en).flat().reduce((t, b) => t + b.rv.length, 0) + " words, related " + Object.values(en).flat().reduce((t, b) => t + b.rv.filter(r => r[6].length).length, 0));
   /* hidden sub-groups (meta.js hiddenSubs, RYU 2026-12-11 "9-02 일단 빼 놓자"): their lessons stay in the data (codes and progress kept), only the menu and lists leave them out */
-  for (let i = idx.length - 1; i >= 0; i--) if (HS.includes(so(idx[i][0]))) idx.splice(i, 1);
-  for (const k in REL){ if (HS.includes(so(k))) { delete REL[k]; continue; } REL[k] = REL[k].filter(c => !HS.includes(so(c))); if (!REL[k].length) delete REL[k]; } }
+  for (let i = idx.length - 1; i >= 0; i--) if ((HS0.includes(so(idx[i][0])) || HL.includes(idx[i][0]))) idx.splice(i, 1);
+  for (const k in REL){ if ((HS0.includes(so(k)) || HL.includes(k))) { delete REL[k]; continue; } REL[k] = REL[k].filter(c => !(HS0.includes(so(c)) || HL.includes(c))); if (!REL[k].length) delete REL[k]; } }
 // keep every shown sub-group's lessons together, in first-appearance order, so ‹ › and the lesson numbers follow the menu (2026-12-06 재배치; codes unchanged)
 { const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), G = new Map();
   for (const r of idx){ const k = so(r[0]); if (!G.has(k)) G.set(k, []); G.get(k).push(r); }
   idx.splice(0, idx.length, ...[].concat(...G.values())); }
-const meta = "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs: LANGS, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
+const meta = "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({linkTo: M.linkTo || {}, areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs: LANGS, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
 // iPad / large touch screens (html.tab, set by the same check as the Lao app): text bigger, layout width unchanged.
 // Every px font-size in app.css gets an html.tab copy scaled by TAB_K, inside the same @media block (RYU 2026-11-14, v0.96).
 const TAB_K = 1.2;

@@ -400,12 +400,13 @@ function hnParts(t){ const ps = String(t || "").split(" · ").filter(Boolean), m
 function renderCards(b){
   const list = cardItems(b);
   if (!list.length) return [h("p", {class: "empty"}, T.noCards), pnRow(b.code)];
-  return [h("div", {class: "wcardsw"}, h("div", {class: "wcards"}, list.map(it => h("div", {class: "wcard", role: "button", tabindex: "0", "data-say": it.say || it.ko, "data-lo": it.lo, onclick: ev => playCard(ev.currentTarget)},
+  return [h("div", {class: "wcardsw"}, h("div", {class: "wcards"}, list.map(it => h("div", {class: "wcard", "data-say": it.say || it.ko, "data-lo": it.lo, onclick: ev => playCard(ev.currentTarget)},
     h("span", {class: "spk", "aria-hidden": "true"}, ico("spk")),
     (on => h("button", {class: "star" + (on ? " on" : ""), type: "button", "aria-pressed": on ? "true" : "false", "aria-label": "I know this word (★)", title: "I know this word (★)",   /* v1.146.0 (RYU 2026-12-11, = SpeakWorld v1.152.0): ★ = a word I now know (same ★ as 종합정리) */
       onclick: ev => { ev.stopPropagation(); starToggle(b.code, it, ev.currentTarget); }}, on ? "★" : "☆"))(!!(S.star || {})[nbKey(b.code, it.ko)]),   // ☆ save a word (v1.33)
     /* front: Korean word, short note; back: Lao-script reading, Lao meaning, Korean example, its Lao meaning (RYU 2026-11-16, v1.70) */
-    h("div", {class: "fr"}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, hnParts(it.hn)),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
+    /* v1.180.2 (점검 7번): the card held the ★ button inside a role=button (screen readers could not tell them apart); the word face is the button now */
+    h("div", {class: "fr", role: "button", tabindex: "0", onkeydown: ev => { if (ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); ev.stopPropagation(); playCard(ev.currentTarget.closest(".wcard")); } }}, h("div", {class: "k ko" + (it.ko.length > 9 ? " xl" : it.ko.length > 6 ? " long" : "")}, it.ko), it.pr ? h("div", {class: "fp"}, it.pr) : null, hnParts(it.hn)),   // Lao-script reading on the front too (RYU 2026-11-18, v1.89)
     h("div", {class: "bk"}, h("div", {class: "p"}, it.pr || ""), h("div", {class: "m"}, it.lo),
       it.ex ? [h("div", {class: "exk ko"}, it.ex[0]), h("div", {class: "exm"}, it.ex[2])] : null))))),   // .wcardsw: width box for the SpeakWorld card columns (core design §25)
     pnRow(b.code)];   // prev / next lesson at the bottom, as on the sentence tab (RYU 2026-11-21, v2.26; Space on the key line v2.27)
@@ -520,7 +521,7 @@ function qzHead(){
   const N = quiz.qs.length, i = quiz.at, cont = N > 16;
   const segs = quiz.qs.map((x, j) => h("i", {class: j < i ? (x.picked === x.a ? "ok" : "no") : j === i ? (x.picked != null ? (x.picked === x.a ? "ok" : "no") : "cur") : null}));
   return h("div", {class: "qz-head"}, h("span", {class: "qz-type ko"}, QTYPE[quiz.qs[i].kind] || ""),
-    h("div", {class: "qz-bar" + (cont ? " cont" : ""), role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(N), "aria-valuenow": String(i)}, cont ? h("i", {class: "ok", style: "width:" + (100 * i / N) + "%"}) : segs),
+    h("div", {class: "qz-bar" + (cont ? " cont" : ""), role: "progressbar", "aria-label": Math.min(i + 1, N) + " / " + N, "aria-valuemin": "0", "aria-valuemax": String(N), "aria-valuenow": String(i)}, cont ? h("i", {class: "ok", style: "width:" + (100 * i / N) + "%"}) : segs),
     h("span", {class: "qz-n"}, h("b", null, String(Math.min(i + 1, N))), "/" + N), h("span", {class: "qz-sc", "aria-label": "✓ Correct"}, qIco(QOK, "qi"), String(quiz.right)));
 }
 function qzNext(){ const q = quiz.qs[quiz.at]; stopPlay(); if (quiz.review && q.picked === q.a && q.rm){ if (q.st){ if (S.star) delete S.star[q.st]; } else wbDrop(q); save(); } quiz.at++; if (quiz.at === quiz.qs.length){ if (!quiz.review){ if (!quiz.again) ST.log("quiz", quiz.code, quiz.right, quiz.qs.length); wbAdd(quiz); } else save(); S.td = MINE.quiz(S.td, d => ({d: d, l: 0, q: 0})); save(); drawMine(); } render(); const nq = quiz.qs[quiz.at], el = document.querySelector(".qz-play"); if (nq && nq.kind === "listen" && el) playSingle(el); }
@@ -875,7 +876,8 @@ function keepPlay(){ const m = keepMd; keepMd = null; if (m) setTimeout(() => { 
 const introUp = () => { const r = document.documentElement.classList; return r.contains("introon") || r.contains("introwait"); };
 function warmNext(){ const i = IDX.findIndex(x => x[0] === S.code), n = IDX[i + 1]; if (n) AP.warm(n[0]); }
 async function route(){
-  const name = decodeURIComponent(location.hash.replace(/^#/, ""));
+  let name = decodeURIComponent(location.hash.replace(/^#/, ""));
+  { const to = ((window.KO_META || {}).linkTo || {})[name]; if (to && byCode.has(to)){ name = to; history.replaceState(null, "", "#" + to); } }   // v1.180.2: hidden lessons' old links
   if (byCode.has(name)) S.code = name;
   (S.lastA = S.lastA || {})[areaOf(S.code)] = S.code; (S.lastS = S.lastS || {})[subOf(S.code)] = S.code;
   if (P.nav) P.nav = false; else stopPlay();
@@ -890,7 +892,13 @@ async function route(){
     if (areaOf(S.code) === a) render();
   }
 }
-document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { S.mode = b.dataset.mode; stopPlay(); save(); drawControls(); render(); }));
+/* v1.180.2 (RYU 2026-12-18, 점검 3번): on a phone the quiz / game started below the screen (question 592 px, first answer 776 px on a
+   664 px iPhone); after the tab tap, the quiz or game card slides up to the top. Only downward, and never on iPad / PC. */
+const toBox = sel => requestAnimationFrame(() => { if (innerWidth > 759) return; const el = document.querySelector(sel); if (!el) return;
+  const y = el.getBoundingClientRect().top + scrollY - 8; if (y > scrollY + 40) scrollTo({top: y, behavior: "smooth"}); });
+window.JC_toBox = toBox;
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { S.mode = b.dataset.mode; stopPlay(); save(); drawControls(); render();
+  if (S.mode === "quiz" || S.mode === "game") toBox("#view .qz2, #view .gm"); }));
 function ddClose(){ $("bselList").hidden = true; $("bselBtn").setAttribute("aria-expanded", "false"); }
 $("bselBtn").addEventListener("click", e => {
   if (!e.isTrusted || Date.now() - (window.SWIPED_AT || 0) < 600) return;   // only a real tap opens the list, never the end of a swipe (rwanda-app fix, v2.52)
