@@ -124,7 +124,17 @@ const kol = (A, k) => { const r = A.find(x => x[0] === k); return r ? r[r.length
 const WHOS = {study: "university study", lang: "a Korean language course", life: "life in Jeonju and Korea", work: "a part-time job", kjob: "a job at a Korean company", topik: "the TOPIK exam", travel: "travel in Korea", free: "fun"};
 const HOWW = {listen: "listening and repeating", words: "starting with words", quiz: "solving quizzes", read: "reading aloud", story: "listening to stories", auto: "listening and repeating"};
 let GD = st.get(GK, null); if (GD && GD.o && GD.o.daily === 40) GD.o.daily = 60;
-const O = () => Object.assign({}, DEF, GD && GD.o || {});
+/* RYU 2026-12-18 "학습안내를 선택하지 않은 경우, 기존에 수강했던 묶음들을 보고 내 공부길을 자동으로 설정, 본인이 설정하면 그것이 우선":
+   until the learner picks anything (GD.cust), purpose / level / minutes a day come from the lessons studied (S.seen) and the last 7 days' study time. */
+function auto(){ const seen = Object.keys(S.seen || {}).filter(c => !/^HP-/.test(c)), n = seen.length; if (!n) return null;
+  const by = {}; seen.forEach(c => { const a = c.split("-")[0]; by[a] = (by[a] || 0) + 1; }); const sh = a => (by[a] || 0) / n;
+  const who = sh("TP") >= .25 ? "topik" : sh("K5") >= .2 ? "work" : sh("K4") >= .2 ? "study" : sh("JB") >= .2 ? "life" : sh("KR") >= .3 ? "travel" : DEF.who;
+  const lv = n <= 3 || sh("K1") >= .4 ? 1 : n < 25 ? 2 : n < 80 ? 3 : 4;
+  let daily = DEF.daily; try { const T = (st.get(LK + "time", {}) || {}).d || {}, ds = Object.keys(T).sort().slice(-7).map(k => T[k] / 60).filter(m => m >= 1);
+    if (ds.length){ const m = ds.reduce((a, b) => a + b, 0) / ds.length; daily = m <= 15 ? 10 : m <= 25 ? 20 : m <= 45 ? 30 : 60; } } catch (e) {}
+  return {who, lv, daily}; }
+const isAuto = () => !(GD && GD.cust) && !!auto();
+const O = () => Object.assign({}, DEF, GD && GD.cust ? GD.o : (auto() || GD && GD.o || {}));
 const saveGD = (o, cust) => { GD = {o: Object.assign({}, DEF, o), cust: cust != null ? cust : !!(GD && GD.cust), at: Date.now()}; st.set(GK, GD); try { drawMine(); } catch (e) {} try { window.SIDEP && SIDEP.redraw(); } catch (e) {} };
 let GSUB = 0, WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
 const GOq = () => location.hash === "#guide";
@@ -182,7 +192,7 @@ function popHTML(o){ const ch = (A, k, v, f) => `<div class="gchs">${A.map(r => 
 /* the sentence with blanks: the template comes whole from the translation (word order differs), the blanks go in at {who} {time} {lv} {d} {how} */
 const fill = (t, m) => esc(t).replace(/\{(who|time|lv|d|how)\}/g, (x, k) => m[k]);
 function welcome(o, R, q){ const W = wordsOf(o, R), stt = q.some(pSeen);
-  const msg = !GD || !GD.cust ? (stt ? `<b>${esc(U("Welcome back!"))}</b><br>${esc(W.lead)}` : `<b>${esc(U("Welcome! Nice to meet you."))}</b><br>${esc(U("Jey has picked the most common basic path. Start as it is, or tap the underlined words to make it yours."))}`)
+  const msg = !GD || !GD.cust ? (isAuto() ? `<b>${esc(U("Welcome back!"))}</b><br>${esc(U("Jey set this path from the lessons you have studied. Tap the underlined words to change it."))}` : stt ? `<b>${esc(U("Welcome back!"))}</b><br>${esc(W.lead)}` : `<b>${esc(U("Welcome! Nice to meet you."))}</b><br>${esc(U("Jey has picked the most common basic path. Start as it is, or tap the underlined words to make it yours."))}`)
     : `<b>${esc(U("Your path for {who}!", {who: U(WHOS[o.who])}))}</b><br>${esc(W.lead)} ${esc(W.body)}`;
   const m = {who: blank("who", U(WHOS[o.who])), time: blank("time", lab(TIME, o.time)), lv: blank("lv", lab(LVL, o.lv)), d: blank("d", lab(DAILY, o.daily)), how: blank("how", U(HOWW[o.how]))};
   return `<div class="gcard wz welcome"><div class="wzh"><img src="img/jey/${GD && GD.cust ? "byeori" : "jey"}.webp" alt=""><div class="bub2">${msg}</div></div>
