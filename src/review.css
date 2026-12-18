@@ -251,3 +251,6 @@ html[data-theme="dark"] body #app#app#app #view .rvw .rr .sl{color:color-mix(in 
 html[data-theme="dark"] body #app#app#app #view .rvw .rr .sl .hw{color:color-mix(in srgb,var(--lc) 45%,#fff)}
 html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl{color:var(--lc)}
 html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl .hw{color:var(--ink)}
+/* v1.186.0 (RYU 2026-12-18, = SW): 모두 접기/펴기 button — phone only (only phone rows fold); all-open rows are not tinted */
+#app #controls .rvfold{display:none}
+@media (max-width:600px){#app #controls .rvfold{display:inline-flex}#app #controls .rvfold+.rvctl{margin-left:8px}#app .rvw.rvall .rr.open{background:none}}
