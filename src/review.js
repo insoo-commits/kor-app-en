@@ -62,7 +62,7 @@ function rvRender(b){
     return h("div", {class: "rr" + (on ? " known" : "") + ((!!RVALL !== RVOPEN.has(r[0])) ? " open" : ""), "data-rvw": r[0]},
       h("span", {class: "no"}, String(i + 1)),
       h("span", {class: "wd"}, h("button", {type: "button", class: "w ko", "data-ps": r[0], "data-lo": r[2], onclick: pairPlay}, r[0]), h("span", {class: "rd"}, r[1]), h("span", {class: "mm"}, r[2])),
-      h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
+      h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", x[0] === "↔" ? {class: "ar"} : null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
       /* v1.187.0 (RYU 2026-12-18 "Jey 도 sw 와 같은 형식으로", = SW v1.215.0): 2nd paper tape = the key sentence's ※ notes, exactly as in its lesson (example g) */
       s && s[3] && s[3].length ? h("span", {class: "rl rn"}, s[3].map(x => h("span", {class: "ri"}, h("s", {class: "nb"}), h("span", {class: "l ko"}, x[0]), x[1] ? h("span", {class: "k nr"}, x[1]) : null, h("span", {class: "k"}, x[2])))) : null,
       s ? h("span", {class: "s rvs", "data-say": s[0], "data-lo": s[2]}, (() => { const b = spk(); b.classList.add("rvsp"); b.setAttribute("aria-label", "Listen"); return b; })(),
