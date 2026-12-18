@@ -1,6 +1,6 @@
 # 자동 화면 점검 (RYU 2026-12-14, 개선 2번): every PR to main (and main itself) opens the built site in Chromium and checks
 # what a learner sees first — new visitor → intro, lesson link → lesson, returning visitor → intro, all 10 explanation languages,
-# script errors, accessibility (axe). Details and how to run it locally: tools/smoke.js. A red run = do not merge before looking.
+# script errors, accessibility (axe), offline for a non-English learner, and (PRs) VER higher than main's. Details and how to run it locally: tools/smoke.js. A red run = do not merge before looking.
 # Screenshots of each check are attached to the run (Artifacts → smoke-screens).
 name: 자동 화면 점검
 on:
@@ -30,6 +30,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Version is higher than main (PRs only)
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --depth=1 --no-tags origin "${{ github.base_ref }}"
+          git show FETCH_HEAD:build.js > /tmp/main-build.js
+          # only tools / workflow / notes changed (e.g. Code.gs): the app is not re-released, no new version needed
+          if git diff --name-only FETCH_HEAD HEAD | grep -qvE '^(tools/|\.github/|README|.*\.md$)'; then node tools/vercheck.js /tmp/main-build.js; else echo "app files unchanged: skip"; fi
       - name: Playwright + axe
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright axe-core >/dev/null

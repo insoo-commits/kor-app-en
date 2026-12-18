@@ -5,6 +5,7 @@
      3. a returning visitor sees the intro again
      4. every explanation language opens its first lesson (data loads, no script error)
      5. automatic accessibility check (axe-core, WCAG 2 A/AA): no serious/critical problem
+     6. offline: a non-English learner can open a lesson they never opened (v1.180.1)
    Script errors (pageerror) fail the run; failed network loads do not (the stats server and fonts are blocked here).
    Usage, from the repo root after `node build.js`:  node tools/smoke.js        (needs playwright; axe-core optional)
    Screenshots go to /tmp/smoke/ (the GitHub workflow uploads them). Exit code 1 = something failed. */
@@ -64,6 +65,17 @@ const check = (cond, msg) => { (cond ? ok : fails).push(msg); console.log((cond 
       check(!p.errs.length, `${l}: no script error ${p.errs.join(" | ")}`);
       await p.screenshot({path: `${OUT}/lang-${l}.png`}); await c.close();
     }
+    // 6. offline (v1.180.1, RYU 2026-12-18): a Vietnamese learner who installed the app opens a lesson they never opened, with no internet
+    { const c = await b.newContext({...DEV.pc, deviceScaleFactor: 1}); await c.route(/script\.google|googleapis|gstatic|youtube|speakworld/, r => r.abort());
+      await c.addInitScript(() => { try { sessionStorage.setItem("jc-intro", "closed"); if (!localStorage.getItem("kolearn-en-v1")) localStorage.setItem("kolearn-en-v1", JSON.stringify({lang: "vi"})); } catch (e) {} });
+      const p = await page(c); await p.goto(BASE + "#K2-A-01");
+      const kept = await p.evaluate(async () => { const t0 = Date.now(); while (Date.now() - t0 < 20000){ const r = await navigator.serviceWorker.getRegistration(); if (r && r.active) break; await new Promise(z => setTimeout(z, 300)); }
+        let n = 0; for (const k of await caches.keys()) if (k.startsWith("koen-shell-")) n += (await (await caches.open(k)).keys()).filter(q => /\/data\/vi\//.test(q.url)).length; return n; });
+      check(kept >= 10, `offline: Vietnamese lesson files kept at install (${kept})`);
+      await c.setOffline(true); await p.goto(BASE + "#K7-A-01"); await p.waitForTimeout(3000);
+      const s = await p.evaluate(() => ({lesson: !!document.querySelector("#view .card, #view .sent, #view .line, #view .w"), lang: document.documentElement.lang}));
+      check(s.lesson && s.lang === "vi", `offline: a lesson never opened before opens in Vietnamese (lang=${s.lang})`);
+      await p.screenshot({path: `${OUT}/offline-vi.png`}); await c.close(); }
   } finally { await b.close(); server.close(); }
   console.log(`\n${ok.length} passed, ${fails.length} failed`);
   if (fails.length){ console.log(fails.map(f => " - " + f).join("\n")); process.exit(1); }
