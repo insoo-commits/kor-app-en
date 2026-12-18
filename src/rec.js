@@ -21,11 +21,23 @@ const SEL = "#view :is(.word.wc .exs,.dlg) .line.cl[data-say]:not(.head)";
 let REC = null, BOX = null, ME = null, code0 = "";   // REC = recording now; BOX = {line, url, dur, peaks, mp}; ME = <audio> for my voice
 const bars = (pk, n) => { const out = []; for (let i = 0; i < n; i++){ const v = pk ? pk[Math.floor(i * pk.length / n)] || 0 : 0; out.push(`<i style="height:${Math.max(8, Math.round(v * 100))}%"></i>`); } return `<span class="rwv">${out.join("")}</span>`; };
 /* loudness per slice (0–1) of an audio file, for the wave bars */
-async function peaksOf(buf, n){ try { const C = window.AudioContext || window.webkitAudioContext, c = new C(), ab = await new Promise((res, rej) => { const p = c.decodeAudioData(buf, res, rej); if (p && p.then) p.then(res, rej); });
-  const d = ab.getChannelData(0), step = Math.max(1, Math.floor(d.length / n)), pk = []; let mx = 0;
+/* RYU 2026-12-18 "녹음을 1,2초 늦게 시작하면 앞쪽을 잘라 시작 포인트를 맞추기": cut = trim the silence before and after the voice
+   (10 ms frames, voice = 3 frames in a row above 10% of the loudest), keep .12 s before / .25 s after; my voice is then replayed from the trimmed copy (WAV) */
+function edges(d, sr){ const h = Math.max(1, Math.round(sr * .01)), r = []; let mx = 0;
+  for (let i = 0; i + h <= d.length; i += h){ let e = 0; for (let j = i; j < i + h; j += 2) e += d[j] * d[j]; e = Math.sqrt(e / (h / 2)); r.push(e); mx = Math.max(mx, e); }
+  if (!mx) return [0, d.length]; const th = mx * .1, run = k => r[k] > th && r[k + 1] > th && r[k + 2] > th;
+  let a = 0; while (a < r.length - 3 && !run(a)) a++; let b = r.length - 1; while (b > a && r[b] <= th) b--;
+  return [Math.max(0, (a - 12) * h), Math.min(d.length, (b + 26) * h)]; }
+function wav(d, sr){ const n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
+  w(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); w(8, "WAVEfmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++){ const x = Math.max(-1, Math.min(1, d[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7FFF, true); } return new Blob([v], {type: "audio/wav"}); }
+async function peaksOf(buf, n, cut){ try { const C = window.AudioContext || window.webkitAudioContext, c = new C(), ab = await new Promise((res, rej) => { const p = c.decodeAudioData(buf, res, rej); if (p && p.then) p.then(res, rej); });
+  let d = ab.getChannelData(0); const sr0 = ab.sampleRate; let wv = null;
+  if (cut){ const [a, b] = edges(d, sr0); if (b - a > sr0 * .3 && (a > 0 || b < d.length)){ d = d.slice(a, b); wv = wav(d, sr0); } }
+  const step = Math.max(1, Math.floor(d.length / n)), pk = []; let mx = 0;
   for (let i = 0; i < n; i++){ let m = 0; for (let j = i * step, e = Math.min(d.length, j + step); j < e; j += 4) m = Math.max(m, Math.abs(d[j])); pk.push(m); mx = Math.max(mx, m); }
-  const f = Math.max(1, Math.round(ab.sampleRate / 12000)), x = new Float32Array(Math.floor(d.length / f)); for (let i = 0; i < x.length; i++) x[i] = d[i * f];
-  try { c.close(); } catch (e) {} return {pk: pk.map(v => mx ? Math.pow(v / mx, .7) : 0), dur: ab.duration, x, sr: ab.sampleRate / f}; } catch (e) { return null; } }
+  const f = Math.max(1, Math.round(sr0 / 12000)), x = new Float32Array(Math.floor(d.length / f)); for (let i = 0; i < x.length; i++) x[i] = d[i * f];
+  try { c.close(); } catch (e) {} return {pk: pk.map(v => mx ? Math.pow(v / mx, .7) : 0), dur: d.length / sr0, x, sr: sr0 / f, wv}; } catch (e) { return null; } }
 /* RYU 2026-12-18 "원음과 내 음성의 유사성을 점수로, 대략적으로": no speech recognition, so it compares the SOUND only —
    speed (spoken length), rhythm (loud/soft flow incl. pauses) and intonation (pitch rise and fall, e.g. a question's end). Rough on purpose: stars + ~score + one tip. */
 function feat(a){ const sr = a.sr, x = a.x, hop = Math.round(sr * .02), win = hop * 2, rms = [];
@@ -48,7 +60,7 @@ function score(M, Me){ const A = feat(M), B = feat(Me); if (!A || !B) return nul
   const tot = Math.round(it == null ? sp * .45 + rh * .55 : sp * .3 + rh * .4 + it * .3);
   if (!tip) tip = ratio > 1.3 ? "A little slow. Try a bit faster." : ratio < .77 ? "A little fast. Slow down a bit." : rh < 55 ? "Copy where the model pauses and stresses." : it != null && it < 50 ? "Follow the model's rise and fall." : tot >= 80 ? "Very close to the model!" : "Good. Listen once more and try again.";
   return {tot, stars: Math.max(1, Math.min(5, Math.round(tot / 20))), sp: Math.round(sp), rh: Math.round(rh), it: it == null ? null : Math.round(it), tip}; }
-async function model(ko){ try { const t = cleanKo(ko), key = clipKey("ko", t); if (!AP.has(key)) return null; const u = AP.now(key) || await AP.url(key); if (!u) return null; const r = await fetch(u); return await peaksOf(await r.arrayBuffer(), 40); } catch (e) { return null; } }
+async function model(ko){ try { const t = cleanKo(ko), key = clipKey("ko", t); if (!AP.has(key)) return null; const u = AP.now(key) || await AP.url(key); if (!u) return null; const r = await fetch(u); return await peaksOf(await r.arrayBuffer(), 40, 1); } catch (e) { return null; } }
 /* the 🎙 buttons: same box as the line's 🔊, right under it (absolute, so the sentence layout never moves) */
 function place(){ document.querySelectorAll(SEL).forEach(ln => { const sp = ln.querySelector(":scope>.spk"); if (!sp) return;
     let b = ln.querySelector(":scope>.rmic"); if (!OK){ if (b) b.remove(); return; }
@@ -78,7 +90,7 @@ async function startRec(ln){ drop(); stopPlay(); const mic = ln.querySelector(".
       if (s >= lim) return stopRec(); raf = setTimeout(tickL, 80); }; tickL();
   mr.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
   mr.onstop = async () => { clearTimeout(raf); if (REC && REC.cancel) return; const bl = new Blob(parts, {type: mr.mimeType || mt || "audio/webm"}); if (!bl.size) return fail(ln);
-    const url = URL.createObjectURL(bl), me = await peaksOf(await bl.arrayBuffer(), 40), md = await mp; REC = null;
+    const me = await peaksOf(await bl.arrayBuffer(), 40, 1), url = URL.createObjectURL(me && me.wv || bl), md = await mp; REC = null;
     let sc = null; try { if (md && me) sc = score(md, me); } catch (e) {}
     BOX = {line: ln, url, me, md, sc}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); };
   mr.start(); }
