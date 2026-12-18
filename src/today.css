@@ -144,3 +144,6 @@ html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
 #tdtoast button.x{border:0;color:var(--muted);padding:6px 8px}
 #tdtoast button:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
 #tdtoast.mile{border-color:#E0B23A}
+
+/* the lesson name would be cut: no number pill (today.js pillFit) */
+§ .today .tdi.nopill .tdno{display:none}

@@ -135,7 +135,11 @@ const dueTomorrow = () => { const t = addD(today(), 1), K = known(); return Math
 function draw(){ let box = $("today"); const mb = document.querySelector("#app .menubox"); if (!mb) return;
   if (!box){ box = document.createElement("section"); box.id = "today"; box.className = "today"; box.setAttribute("aria-label", "오늘 할 일"); }
   if (box.nextElementSibling !== mb) mb.parentNode.insertBefore(box, mb);   // src/side.js wraps the top of the page after start, so place it again
-  box.innerHTML = card(); H.classList.add("hastoday"); H.classList.toggle("tdnew", isNew()); }
+  box.innerHTML = card(); H.classList.add("hastoday"); H.classList.toggle("tdnew", isNew()); pillFit(); }
+/* RYU 2026-12-18 "칸이 부족하면 1-01-05 알약을 떼도": when the lesson name would be cut, the number pill goes away first */
+function pillFit(){ const t = document.querySelector('#today [data-td="l"]'); if (!t) return; t.classList.remove("nopill"); const k = t.querySelector(".tds .ko");
+  if (k && k.scrollWidth > k.clientWidth + 1) t.classList.add("nopill"); }
+addEventListener("resize", () => { clearTimeout(pillFit.t); pillFit.t = setTimeout(pillFit, 150); });
 
 /* ---- A3 ⏰ 매일 알림: the phone's calendar (.ics, repeats daily) or Google Calendar ---- */
 const URL0 = "https://jeycampus.pages.dev/#today";
