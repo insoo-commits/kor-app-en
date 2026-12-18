@@ -193,6 +193,12 @@ addEventListener("hashchange", () => setTimeout(draw, 50));
     const to = dir < 0 ? 0 : dir > 0 ? y1 : (y < y1 / 2 ? 0 : y1);
     busy = 1; scrollTo({top: to, behavior: "smooth"}); setTimeout(() => { busy = 0; }, 600); };
   addEventListener("scroll", () => { const y = scrollY; if (y !== lastY) dir = y < lastY ? -1 : 1; lastY = y; clearTimeout(tm); tm = setTimeout(settle, 160); }, {passive: true}); }
+/* RYU 2026-12-18 "1-03-99 … 1이 어느 것인지 … 주메뉴에 살짝 보여지도록 숫자": each main menu tab shows its number (the first digit of lesson numbers), faint */
+{ const _dgN = drawGroups; drawGroups = function(){ _dgN(); const g = $("groups"); if (!g) return;
+    const put = (b, n) => { if (b && !b.querySelector(".gno")){ const e = document.createElement("span"); e.className = "gno"; e.setAttribute("aria-hidden", "true"); e.textContent = n; b.prepend(e); } };
+    AREAS.forEach(a => { if (!(META.hidden || []).includes(a[0])) put(g.querySelector(`.group[data-g="${a[0]}"]`), areaNo(a[0])); });
+    const t = AREAS.findIndex(x => x[0] === "TP"); if (t >= 0){ put(g.querySelector(".gdtab"), t + 2); put(g.querySelector(".gmtab"), t + 3); } };
+  try { drawGroups(); } catch (e) {} }
 window.JC_TODAY = {draw, review: rvStart, streak: streakInfo, srs: () => SR, toast};
 try { drawMine(); } catch (e) { draw(); }   // 내 학습 again, now with the rest-day streak
 [300, 1500].forEach(ms => setTimeout(draw, ms));

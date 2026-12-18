@@ -7043,6 +7043,12 @@ html body #app#app#app#app#app#app#app#app .today .tdi.nopill .tdno{display:none
 html body #app#app#app#app#app#app#app#app .today .tds em,html body #app#app#app#app#app#app#app#app .today .tds .ko{line-height:18px}
 html body #app#app#app#app#app#app#app#app .today .tds em.tdn{font-size:12px;font-weight:700;color:var(--ok)}
 
+/* main menu numbers (today.js), RYU 2026-12-18 chose B: a tiny number at the top left of each tab (tab size unchanged) */
+html body #app#app#app#app#app#app#app#app #groups .group{position:relative}
+html body #app#app#app#app#app#app#app#app #groups .group .gno{position:absolute;left:6px;top:3px;font-size:10px;font-weight:700;line-height:1;opacity:.5;font-variant-numeric:tabular-nums;letter-spacing:0;pointer-events:none}
+html body #app#app#app#app#app#app#app#app #groups .group[aria-pressed="true"] .gno{opacity:.75}
+#stickG .gno{display:none}
+
 #intro [data-lang="en"] .code,#intro [data-lang="en"] b{background:#E6F0FA!important;color:#005595!important}
 #intro [data-lang="en"].on .code,#intro [data-lang="en"].on b{background:#fff!important;color:#005595!important}
 #intro [data-lang="en"].on{border-color:#005595!important;background:#005595!important;color:#fff!important}
