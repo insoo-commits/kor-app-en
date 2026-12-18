@@ -157,3 +157,11 @@ html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
 § #groups .group .gno{position:absolute;left:6px;top:3px;font-size:10px;font-weight:700;line-height:1;opacity:.5;font-variant-numeric:tabular-nums;letter-spacing:0;pointer-events:none}
 § #groups .group[aria-pressed="true"] .gno{opacity:.75}
 #stickG .gno{display:none}
+/* v1.183.5 3분 복습: the card keeps one size — the line under the word and the Next button hold their room before the answer */
+#tdrv .hold{visibility:hidden;pointer-events:none}
+#tdrv .rvq{grid-template-columns:auto minmax(0,1fr) auto}
+#tdrv .rvq .rvnx{grid-column:3;grid-row:1/3;align-self:center;margin:0;white-space:nowrap}
+#tdrv .rvfrom{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tdrv .rvw small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tdrv .rvq .rvw,#tdrv .rvq .rvfrom{grid-column:2}
+@media (max-width:600px){#tdrv .rvq .rvnx{width:48px;height:48px;padding:0;border-radius:50%;font-size:20px}#tdrv .rvq .rvnx .nxt{display:none}}
