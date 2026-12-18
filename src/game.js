@@ -185,13 +185,14 @@ const GMq = () => location.hash === "#game";
 let PSUB = 0, BOARD = st.get(GMK + "board", null), bBusy = 0;
 const DAREAS = ["K2", "K4", "K6", "K5", "K2", "K7", "LS"];   // the challenge's lessons come from one menu a day (one data file to load), 기초회화 twice a week
 const dayArea = d => DAREAS[Math.floor(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / 864e5) % DAREAS.length];
-async function dailyQs(d){ const a = dayArea(d); await loadArea(a); const r = seeded("jcgame|" + d + "|" + pkey())   /* RYU 2026-12-17: each player gets their own 10 questions (same menu and mix), so watching someone else does not help */, L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
+/* RYU 2026-12-18 "같은 문제가 계속 나옴 … 다양하게": once today's first try is done, each practice round draws new questions from any challenge menu */
+async function dailyQs(d, prac){ const a = prac ? DAREAS[Math.floor(Math.random() * DAREAS.length)] : dayArea(d); await loadArea(a); const r = prac ? seeded("jcprac|" + Date.now() + "|" + Math.random()) : seeded("jcgame|" + d + "|" + pkey())   /* RYU 2026-12-17: each player gets their own 10 questions (same menu and mix), so watching someone else does not help */, L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
   const pick = mix(L, r), qs = [], all = L.flatMap(words);
   for (const b of pick){ if (qs.filter(q => q.k === "ls").length >= 4) break; const x = lsQs(b, all, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(4)){ if (qs.filter(q => q.k === "pt").length >= 4) break; const x = ptQs(b, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(9)){ if (qs.filter(q => q.k === "od").length >= 2) break; const x = odQs(b, 1, r)[0]; if (x) qs.push(x); }
   return qs; }
-async function dailyStart(){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d); } catch (e) { qs = []; }
+async function dailyStart(){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d, !!G.cl[CK(d)]); } catch (e) { qs = []; }
   if (!qs.length){ PERR = 1; page(); return; }
   R = {gid: "day", daily: d, code: "#game", qs, at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0}; page(); hear(); }
 let PERR = 0;
@@ -247,6 +248,11 @@ const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
+/* RYU 2026-12-18 "폰 패드 pc에서 가급적 문제는 스크롤 없이": iPad / PC — when the question card does not fit below the page top, it slides up under the menu band
+   (the phone already does this with JC_toBox). Only downward. */
+const fitRun = () => setTimeout(() => { if (innerWidth <= 759) return; const el = document.querySelector("#view .gmrun"); if (!el) return;
+  const r = el.getBoundingClientRect(), dk = document.querySelector("#dock .dkbar"), bot = dk && dk.getBoundingClientRect().top < innerHeight ? dk.getBoundingClientRect().top - 8 : innerHeight - 8;
+  if (r.bottom <= bot) return; const y = r.top + scrollY - 76; if (y > scrollY + 20) scrollTo({top: y, behavior: "smooth"}); }, 120);
 /* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
    ⚙ settings, the install button and the dock size buttons keep it. */
 const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
@@ -256,8 +262,8 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gmtab){ if (GMq()) { PSUB = 0; drawSubs(); page(); return; } if (P.mode) stopPlay(); location.hash = "game"; return; }
   if (d.gpsub != null){ PSUB = +d.gpsub; if (R && R.daily && R.done) R = null; drawSubs(); page(); if (PSUB === 1) send(true); return; }
-  if (d.gday){ PERR = 0; dailyStart().then(() => window.JC_toBox && JC_toBox(".gmrun")); return; }   // v1.180.2: phone, the question comes up to the top
-  if (d.gmgo){ const b = bundle(S.code); if (b){ start(d.gmgo, b); if (window.JC_toBox) JC_toBox(".gmrun"); } return; }
+  if (d.gday){ PERR = 0; dailyStart().then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); return; }   // v1.180.2: phone, the question comes up to the top
+  if (d.gmgo){ const b = bundle(S.code); if (b){ start(d.gmgo, b); if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); } return; }
   if (d.gmx){ clearInterval(tick); stopPlay(); R = null; draw(); return; }
   if (d.gmsay){ const q = R && R.qs[R.at]; if (q){ stopPlay(); say(++P.tok, q.say); } return; }
   if (d.gmo != null){ const q = R && R.qs[R.at]; if (q && q.opts) answer(q.opts[+d.gmo]); return; }
