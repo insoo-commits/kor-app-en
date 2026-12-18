@@ -148,10 +148,10 @@ function calAdd(kind){ const t = ($("tdtime") || {}).value || "21:00", [hh, mm] 
   const en = MINE.day(e).replace(/-/g, "") + "T" + String(e.getHours()).padStart(2, "0") + String(e.getMinutes()).padStart(2, "0") + "00";
   const title = "JeyCampus · 오늘의 한국어 10분", desc = U("Today's lesson, a 3-minute review and today's challenge.") + " " + URL0;
   st.set(AK, {t, at: Date.now(), k: kind}); ALO = false; draw();
-  if (kind === "g"){ open("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) + "&dates=" + st0 + "/" + en + "&recur=" + encodeURIComponent("RRULE:FREQ=DAILY") + "&details=" + encodeURIComponent(desc), "_blank", "noopener"); return; }
+  if (kind === "g"){ open("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) + "&dates=" + st0 + "/" + en + "&recur=" + encodeURIComponent("RRULE:FREQ=DAILY;COUNT=30") + "&details=" + encodeURIComponent(desc), "_blank", "noopener"); return; }
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//JeyCampus//Daily//KO", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:jc-daily-" + Date.now() + "@jeycampus", "DTSTAMP:" + stamp, "DTSTART:" + st0, "DTEND:" + en,
-    "RRULE:FREQ=DAILY", "SUMMARY:" + title, "DESCRIPTION:" + desc.replace(/,/g, "\\,"), "URL:" + URL0, "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", "DESCRIPTION:" + title, "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    "RRULE:FREQ=DAILY;COUNT=30", "SUMMARY:" + title, "DESCRIPTION:" + desc.replace(/,/g, "\\,"), "URL:" + URL0, "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", "DESCRIPTION:" + title, "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], {type: "text/calendar"})); a.download = "jeycampus-daily.ics"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000); }
 
 /* ---- A5 끝났을 때: a strip above the dock when a lesson counts (1 minute) ---- */
