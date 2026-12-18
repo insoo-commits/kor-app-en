@@ -165,7 +165,7 @@ function drawSubs(){
       h("span", {class: "code"}, String(ids.indexOf(s) + 1).padStart(2, "0")), h("span", {class: "name ko"}, n[0].replace(/\s+/g, "")), subProg(rows), subFr(rows))].filter(Boolean);
   }));
   /* line under the sub tabs, like lao-app: [1-01] name · N묶음 N단어 N문장 */
-  const sr = IDX.filter(r => subOf(r[0]) === cur), ai = AREAS.findIndex(x => x[0] === a) + 1, sn = SUBS[cur] || [cur];
+  const sr = IDX.filter(r => subOf(r[0]) === cur), ai = areaNo(a), sn = SUBS[cur] || [cur];
   /* SpeakWorld v1.8.0 (RYU 2026-11-30): title + count chips */
   const sic = (n, w) => h("span", {class: "si-c ko"}, h("b", null, n.toLocaleString("en-US")), w);
   $("sinfo").replaceChildren(h("span", {class: "si-t ko"}, sn[0]), sic(sr.length, "묶음"), ...(sr[0] && sr[0][3] === "info" ? [] : [sic(sr.reduce((t, r) => t + (r[5] || 0), 0), "단어"), sic(sr.reduce((t, r) => t + (r[6] || 0), 0), "문장")]));
@@ -175,10 +175,13 @@ function drawSubs(){
 const ordTag = code => { const [o, l] = ordParts(code); return ["[", h("span", {class: "ord-ab"}, o), l + "]"]; };
 /* v1.136.0 (SpeakWorld v1.132.0, RYU 2026-12-10): 이전/다음 number = pill with a gradient border, 관련 묶음 number = outline pill; no [ ] */
 const ordPill = code => { const [o, l] = ordParts(code); return h("span", {class: "nbc"}, h("span", {class: "ord-ab"}, o), l); };   // phones show only [01] (RYU 2026-11-19, v2.04)
+/* RYU 2026-12-18 (v1.183.3 "학습안내와 게임에도 일련번호" → chose 뒤 메뉴 번호를 밀기): the number of a main menu = its place in the tab row.
+   학습안내 and 게임 sit right after TOPIK and take the next two numbers, so every menu after TOPIK is +2 (대학생활 7 → 9). Lesson codes (K8-…) do not change. */
+function areaNo(a){ const i = AREAS.findIndex(x => x[0] === a), t = AREAS.findIndex(x => x[0] === "TP"); return i + 1 + (t >= 0 && i > t ? 2 : 0); }
 function ordParts(code){
   const a = areaOf(code), sb = subOf(code), subsA = [...new Set(IDX.filter(r => areaOf(r[0]) === a).map(r => subOf(r[0])))];
   const rows = IDX.filter(r => subOf(r[0]) === sb), pad = n => String(n).padStart(2, "0");
-  return [(AREAS.findIndex(x => x[0] === a) + 1) + "-" + pad(subsA.indexOf(sb) + 1) + "-", /-99$/.test(code) ? "99" : pad(rows.findIndex(r => r[0] === code) + 1)];   // 종합정리 = 99 in every group (RYU 2026-12-11)
+  return [areaNo(a) + "-" + pad(subsA.indexOf(sb) + 1) + "-", /-99$/.test(code) ? "99" : pad(rows.findIndex(r => r[0] === code) + 1)];   // 종합정리 = 99 in every group (RYU 2026-12-11)
 }
 function drawControls(){
   const s = subOf(S.code), rows = IDX.filter(r => subOf(r[0]) === s);

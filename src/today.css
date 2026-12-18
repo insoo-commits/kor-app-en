@@ -151,3 +151,9 @@ html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
 @media (min-width:901px){§ .today .tdtx,§ .today .tds{align-items:center}}
 § .today .tds em,§ .today .tds .ko{line-height:18px}
 § .today .tds em.tdn{font-size:12px;font-weight:700;color:var(--ok)}
+
+/* main menu numbers (today.js), RYU 2026-12-18 chose B: a tiny number at the top left of each tab (tab size unchanged) */
+§ #groups .group{position:relative}
+§ #groups .group .gno{position:absolute;left:6px;top:3px;font-size:10px;font-weight:700;line-height:1;opacity:.5;font-variant-numeric:tabular-nums;letter-spacing:0;pointer-events:none}
+§ #groups .group[aria-pressed="true"] .gno{opacity:.75}
+#stickG .gno{display:none}
