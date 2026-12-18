@@ -109,29 +109,26 @@ const IC = {
   r: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg>',
   g: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
   ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>'};
-function item(k, done, ko, en, sub, meta, dis){ return `<button type="button" class="tdi${done ? " done" : ""}${dis ? " dis" : ""}" data-td="${k}"${dis ? " disabled" : ""}><span class="tdic" aria-hidden="true">${done ? IC.ok : IC[k]}</span><span class="tdtx"><span class="tdt"><b class="ko">${esc(ko)}</b><small>${esc(en)}</small></span>${sub ? `<span class="tds">${sub}</span>` : ""}</span><span class="tdm">${esc(meta)}</span><span class="tdgo2" aria-hidden="true">${done || dis ? "" : "›"}</span></button>`; }
+/* RYU 2026-12-18 18:36 "너무 두껍지 않게 컴팩트하게": one row of three small tiles (icon + Korean name + one short line); 매일 알림 = ⏰ in the head (opens a small row);
+   the rest day = 🛌 beside 🔥; all three done = the head says so (no extra banner) */
+let ALO = false;
+function item(k, done, ko, sub, dis, tip){ return `<button type="button" class="tdi${done ? " done" : ""}${dis ? " dis" : ""}" data-td="${k}"${dis ? " disabled" : ""}${tip ? ` title="${esc(tip)}"` : ""}><span class="tdic" aria-hidden="true">${done ? IC.ok : IC[k]}</span><span class="tdtx"><b class="ko">${esc(ko)}</b><span class="tds">${sub}</span></span><span class="tdgo2" aria-hidden="true">${dis ? "" : "›"}</span></button>`; }
 function card(){ const nw = isNew(), l = tdL(), [nx, onPath] = nextLesson(), r = rowOf(nx), rv = rvDone(), gd = gameDone(), n = rvCount(), si = streakInfo(S.days);
   const done = [l > 0, !!rv, gd], k = done.filter(Boolean).length, all = k === 3;
   const pr = (() => { const L = IDX.filter(x => x[3] !== "info" || /-99$/.test(x[0])), s = S.seen || {}; return MINE.prog(L, x => s[x[0]]).pct; })();
-  const fire = `<span class="tdst${si.n ? " on" : ""}"><span aria-hidden="true">🔥</span><b>${si.n}</b>일</span>`;
-  const side = `${fire}<span class="tdpr ko">진도 <b>${pr}%</b></span>`;
-  const lt = l > 0 ? Object.keys((S.td && S.td.s) || {}).filter(c => byCode.has(c)).pop() : "";
-  const lsub = l > 0 ? (lt ? `<span class="tdno">${esc(ordNo(lt))}</span><span class="ko">${esc(rowOf(lt)[1])}</span>${l > 1 ? `<em>+${l - 1}</em>` : ""}` : "") : r ? `<span class="tdno">${esc(ordNo(nx))}</span><span class="ko">${esc(r[1])}</span>${onPath ? `<em>${esc(U("my path"))}</em>` : ""}` : "";
-  const items = nw ? [
-      item("l", false, "첫 묶음", U("Your first lesson"), lsub, U("3 min")),
-      item("r", false, "3분 복습", U("3-minute review"), `<span>${esc(U("Opens tomorrow with today's words"))}</span>`, "", true),
-      item("g", gd, "오늘의 도전", U("Today's challenge"), `<span>${esc(U("10 questions · your country's score"))}</span>`, U("10 Qs"))]
-    : [item("l", l > 0, "오늘 묶음", U("Today's lesson"), lsub, l > 0 ? "" : U("10 min")),
-      item("r", !!rv, "3분 복습", U("3-minute review"), rv ? `<span>${esc(U("{r} right · next words come back later", {r: rv}))}</span>` : n ? `<span>${esc(U("{n} words from earlier days", {n}))}</span>` : `<span>${esc(U("Opens tomorrow with today's words"))}</span>`, rv ? "" : n ? U("{n} words", {n}) : "", !rv && !n),
-      item("g", gd, "오늘의 도전", U("Today's challenge"), `<span>${esc(U(gd ? "Done · see your country's rank" : "10 questions · your country's score"))}</span>`, gd ? "" : U("10 Qs"))];
-  const hk = nw ? "처음 오셨네요" : all ? "오늘 할 일 끝!" : "오늘 할 일", hs = nw ? U("Welcome! Start with one lesson") : all ? U("See you tomorrow") : U("Today") + ` · ${k}/3`;
-  const rest = !nw && si.n ? (si.rests.length && si.rests[0] >= addD(today(), -6) ? `<span class="tdrest">🛌 ${esc(U("{d} was your rest day. Streak kept.", {d: si.rests[0].slice(5).replace("-", "/")}))}</span>` : "") : "";
+  const lt = l > 0 ? Object.keys((S.td && S.td.s) || {}).filter(c => byCode.has(c)).pop() : "", lc = lt || (r ? nx : "");
+  const lsub = lc ? `<span class="tdno">${esc(ordNo(lc))}</span><span class="ko">${esc(rowOf(lc)[1])}</span>${l > 1 ? `<em>+${l - 1}</em>` : ""}` : "";
+  const rest = !nw && si.n && si.rests.length && si.rests[0] >= addD(today(), -6) ? si.rests[0] : "";
+  const items = [
+    item("l", l > 0, nw ? "첫 묶음" : "오늘 묶음", lsub, false, U(nw ? "Your first lesson" : "Today's lesson") + (onPath ? " · " + U("my path") : "")),
+    item("r", !!rv, "3분 복습", rv ? `<span>✓ ${esc(rv)}</span>` : n && !nw ? `<span>${esc(U("{n} words", {n}))}</span>` : `<span>${esc(U("from tomorrow"))}</span>`, !rv && (!n || nw), U("3-minute review: words of earlier days come back")),
+    item("g", gd, "오늘의 도전", `<span>${esc(U(gd ? "see the rank" : "10 Qs"))}</span>`, false, U("Today's challenge: 10 questions, your country's score"))];
+  const hk = nw ? "처음 오셨네요" : all ? "오늘 할 일 끝!" : "오늘 할 일", hs = nw ? U("Start with one lesson") : all ? U("See you tomorrow") + " 🎉" : U("Today") + ` · ${k}/3`;
   const A = st.get(AK, null), tm = A && A.t || "21:00";
   const opts = ["07:30", "08:00", "12:00", "18:00", "20:00", "21:00", "22:00"].map(x => `<option${x === tm ? " selected" : ""}>${x}</option>`).join("");
-  const foot = `<div class="tdfoot"><span class="tdal"><span aria-hidden="true">⏰</span><b class="ko">매일 알림</b><small>${esc(U("Daily reminder"))}</small></span><select id="tdtime" aria-label="${esc(U("Time"))}">${opts}</select><button type="button" class="tdcal" data-tdcal="ics">📅 ${esc(U("Calendar"))}</button><button type="button" class="tdcal" data-tdcal="g">Google</button>${A ? `<span class="tdalok">✓ ${esc(A.t)}</span>` : ""}${rest}</div>`;
-  return `<div class="tdh"><div class="tt"><span class="mgl ko">${hk}</span><span class="mgk">${esc(hs)}</span></div><span class="side">${nw ? "" : `<span class="tddots" aria-label="${k}/3">${done.map(x => `<i class="${x ? "on" : ""}"></i>`).join("")}</span>`}${side}</span><span class="mgw ko" aria-hidden="true">${hk}</span></div>
-    ${all ? `<div class="tdall"><img src="img/jey/jey.webp" alt=""><p><b class="ko">잘했어요! 🎉</b> ${esc(U("All three done. Your streak is {n} days.", {n: si.n}))}<br><small>${esc(U("Tomorrow {n} words come back for review.", {n: dueTomorrow()}))}</small></p><button type="button" class="tdmore" data-td="l">${esc(U("One more lesson"))} ›</button></div>` : ""}
-    <div class="tdl">${items.join("")}</div>${foot}`; }
+  const alrow = ALO ? `<div class="tdfoot"><span class="tdal"><b class="ko">매일 알림</b><small>${esc(U("A daily reminder in your calendar"))}</small></span><select id="tdtime" aria-label="${esc(U("Time"))}">${opts}</select><button type="button" class="tdcal" data-tdcal="ics">📅 ${esc(U("Calendar"))}</button><button type="button" class="tdcal" data-tdcal="g">Google</button></div>` : "";
+  const side = `<span class="tdst${si.n ? " on" : ""}" title="${esc(U("{n} days in a row", {n: si.n}))}"><span aria-hidden="true">🔥</span><b>${si.n}</b>일</span>${rest ? `<span class="tdrs" title="${esc(U("{d} was your rest day. Streak kept.", {d: rest.slice(5).replace("-", "/")}))}" aria-label="${esc(U("Rest day used this week"))}">🛌</span>` : ""}<span class="tdpr ko">진도 <b>${pr}%</b></span><button type="button" class="tdalb${A ? " set" : ""}" data-tdal="1" aria-expanded="${ALO}" title="${esc(U("Daily reminder"))}"><span aria-hidden="true">⏰</span>${A ? `<small>${esc(A.t)}</small>` : ""}</button>`;
+  return `<div class="tdh"><div class="tt"><span class="mgl ko">${hk}</span><span class="mgk">${esc(hs)}</span></div><span class="side">${side}</span><span class="mgw ko" aria-hidden="true">${hk}</span></div>${alrow}<div class="tdl">${items.join("")}</div>`; }
 const dueTomorrow = () => { const t = addD(today(), 1), K = known(); return Math.min(PER, Object.entries(SR.w).filter(([k, v]) => v.s < GAPS.length && v.due <= t && !K.has(k)).length + (tdL() ? 3 : 0)); };
 function draw(){ let box = $("today"); const mb = document.querySelector("#app .menubox"); if (!mb) return;
   if (!box){ box = document.createElement("section"); box.id = "today"; box.className = "today"; box.setAttribute("aria-label", "오늘 할 일"); }
@@ -144,7 +141,7 @@ function calAdd(kind){ const t = ($("tdtime") || {}).value || "21:00", [hh, mm] 
   const ymd = MINE.day(d0).replace(/-/g, ""), st0 = ymd + "T" + hh + mm + "00", e = new Date(d0); e.setHours(+hh, +mm + 10, 0, 0);
   const en = MINE.day(e).replace(/-/g, "") + "T" + String(e.getHours()).padStart(2, "0") + String(e.getMinutes()).padStart(2, "0") + "00";
   const title = "JeyCampus · 오늘의 한국어 10분", desc = U("Today's lesson, a 3-minute review and today's challenge.") + " " + URL0;
-  st.set(AK, {t, at: Date.now(), k: kind}); draw();
+  st.set(AK, {t, at: Date.now(), k: kind}); ALO = false; draw();
   if (kind === "g"){ open("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) + "&dates=" + st0 + "/" + en + "&recur=" + encodeURIComponent("RRULE:FREQ=DAILY") + "&details=" + encodeURIComponent(desc), "_blank", "noopener"); return; }
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//JeyCampus//Daily//KO", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:jc-daily-" + Date.now() + "@jeycampus", "DTSTAMP:" + stamp, "DTSTART:" + st0, "DTEND:" + en,
@@ -161,10 +158,11 @@ function toast(){ const l = tdL(), si = streakInfo(S.days), d = [l > 0, !!rvDone
 const _dm = drawMine; drawMine = function(){ _dm(); const l = tdL(); if (l > lastL){ lastL = l; toast(); } else lastL = l; draw(); };
 
 /* ---- clicks ---- */
-document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-td],[data-tdrv],[data-tdpick],[data-tdcal],[data-tdx]"); if (!t) return; const d = t.dataset;
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-td],[data-tdrv],[data-tdpick],[data-tdcal],[data-tdx],[data-tdal]"); if (!t) return; const d = t.dataset;
   e.preventDefault(); e.stopPropagation();
   if (d.tdx){ const x = $("tdtoast"); if (x) x.classList.remove("on"); return; }
   if (d.tdcal){ calAdd(d.tdcal); return; }
+  if (d.tdal){ ALO = !ALO; draw(); return; }
   if (d.tdpick != null){ rvAnswer(d.tdpick); return; }
   if (d.tdrv === "x"){ RV = null; stopPlay(); rvDraw(); draw(); return; }
   if (d.tdrv === "say"){ rvHear(); return; }
