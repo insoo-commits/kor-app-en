@@ -6284,8 +6284,8 @@ html[data-theme="dark"] body #app#app#app #view .rvw .rr .sl .hw{color:color-mix
 html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl{color:var(--lc)}
 html[data-theme="dark"] body #app#app#app #view .rvw .rvs:is(.playing,.now) .sl .hw{color:var(--ink)}
 /* v1.186.0 (RYU 2026-12-18, = SW): 모두 접기/펴기 button — phone only (only phone rows fold); all-open rows are not tinted */
-#app #controls .rvfold{display:none}
-@media (max-width:600px){#app #controls .rvfold{display:inline-flex}#app #controls .rvfold+.rvctl{margin-left:8px}#app .rvw.rvall .rr.open{background:none}}
+#app #controls .rvfold+.rvctl{margin-left:8px}
+@media (max-width:600px){#app .rvw.rvall .rr.open{background:none}}
 /* v1.187.0 (RYU 2026-12-18 "Jey 도 sw 와 같은 형식으로", = SW v1.215.0): 2nd paper tape (.rl.rn) = the key sentence's ※ notes from its lesson.
    Phone: under the 관련 낱말 tape. PC + pad: side by side on row 2 — left 관련 낱말 under the word, right notes under the sentence (words on the sentence text's
    left edge: speaker + gap in, square bullet in the 17px slot, tape 16px before it). Items wrap instead of "…". */
@@ -6310,6 +6310,13 @@ html body #app#app#app#app#app .rvw .rr>.rl:not(.rn) .ri>s{position:static;displ
 html body #app#app#app#app#app .rvw .rr>.rl:not(.rn) .ri>s.ar{font-size:.7em}
 @media (max-width:600px){html body #app#app#app#app#app .rvw .rr.open>.rl:not(.rn):not(:empty){margin-left:-31px}}
 @media (min-width:601px){html body #app#app#app#app#app .rvw .rr>.rl:not(.rn):not(:empty){margin-left:-31px}}
+/* v1.187.0: 설명 숨기기 → both paper tapes hidden */
+html body #app#app#app#app#app#app .rvw.notape .rr>.rl{display:none!important}
+html body #app#app #controls .rvctl{white-space:nowrap;flex:none}html body #app#app #controls .rvfold .dual .de{display:none}
+html body #app#app #controls .rvseg button{white-space:nowrap}html.tab body #app#app #controls .rvctl .dual .de{display:none}
+/* v1.187.0 (RYU 2026-12-18 "공간이 부족하면 상중하 전체·단추는 영어 없이 한글만, 한 줄로"): the 종합정리 controls row = Korean only (no Easy/Medium/Hard, no English on the buttons), one line on every device */
+html body #app#app #controls .rvseg .re,html body #app#app #controls .rvctl .dual .de{display:none}
+@media (min-width:601px){html.rvon body #app#app #controls{flex-wrap:nowrap!important}}
 
 /* v1.147.0 RYU 2026-12-11 (= SpeakWorld v1.154.0–v1.155.1): Search card + Translate card with lit section heads (no left line), and search results as
    one lit card per lesson + one 기타 card. Korean title big (ink, like the lesson section heads), explanation language small. src/app.js renderSearch + XLATE glue */
