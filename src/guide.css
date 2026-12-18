@@ -78,7 +78,7 @@ html.gdon.gdnew #mine{display:none!important}
 #guide .gbr .tx b{font-size:16.5px;line-height:1.35}
 #guide .gbr .tx small{font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
 #guide .gbr .st{font-size:13.5px;font-weight:700;white-space:nowrap;color:var(--muted)}
-#guide .gbr.done .tx b{color:var(--muted)}#guide .gbr.done .st{color:#2E8B57}
+#guide .gbr.done .tx b{color:var(--muted)}#guide .gbr.done .st{color:#23784A}
 #guide .gbr.rv{background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--lc) 4%,transparent) 9px 18px)}
 #guide .gbr.rv .no{color:#C98A00}
 #guide .tlist{padding:4px 0}

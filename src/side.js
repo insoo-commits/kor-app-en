@@ -25,7 +25,7 @@ const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600
 const p2 = n => String(n).padStart(2, "0");
 
 /* v1.137.4 RYU 2026-12-10 ("한국어 앱이니까 국가 관계없이 한국어로"): the side panels speak Korean in every explanation language */
-const KO = {"{h} h {m} min": "{h}시간 {m}분", "{h} h": "{h}시간", "{m} min": "{m}분", "Me": "나", "Today": "오늘", "7 days": "최근 7일", "All": "전체", "Loading the ranking…": "순위를 불러오는 중이에요.", "The ranking shows when you are online.": "인터넷에 연결되면 순위가 보여요.", "of {n} learners in all languages": "모든 언어 학습자 {n}명 중", "of {n} who studied in the last 7 days": "최근 7일 동안 공부한 {n}명 중", "of {n} who studied today": "오늘 공부한 {n}명 중", "Not ranked yet · study 1 minute to join": "아직 순위에 없어요 · 1분 이상 공부하면 들어가요", "{t} more to reach #{n}": "{t} 더 하면 {n}위", "{t} ahead of #{n}": "{n}위와 {t} 차이", "Others show as Korean animal nicknames, never names.": "이름 대신 동물 별명만 보여요.", "A new count starts at midnight.": "매일 0시에 새로 세요.", "Same days as the 7-day chart on the right.": "오른쪽 최근 7일과 같은 기간이에요.", "My ranking": "나의 순위", "{t} left to pass #{n} today": "오늘 {n}위까지 {t} 남았어요", "You are {b}#1{/b} today": "오늘 {b}1위{/b}예요", "h": "시간", "min": "분", "Today's study": "오늘 공부", "My study time": "나의 공부 시간", "goal 1,000 h": "1천 시간까지", "{p} of 1,000 hours": "1천 시간의 {p}", "about {n} days to {m} h": "{m}시간까지 약 {n}일", "Days studied": "공부한 날", "days": "일", "In a row": "연속", "Lessons": "묶음", "{n} learners studied today": "오늘 {n}명이 함께 공부했어요", "counted from {d}": "{d}부터 센 기록", "(earlier {n} min from usage records)": "(예전 {n}분은 사용 기록으로 계산)", "Time now": "지금 시각", "Today: {n} lessons": "오늘 {n}묶음", "{n} quizzes": "퀴즈 {n}번", "Last 7 days": "최근 7일", "total {t}": "합계 {t}", "studying": "공부 중", "resting": "쉬는 중"};
+const KO = {"{h} h {m} min": "{h}시간 {m}분", "{h} h": "{h}시간", "{m} min": "{m}분", "Me": "나", "Today": "오늘", "7 days": "최근 7일", "All": "전체", "Loading the ranking…": "순위를 불러오는 중이에요.", "The ranking shows when you are online.": "인터넷에 연결되면 순위가 보여요.", "The ranking can't be loaded now. It will try again soon.": "지금은 순위를 불러올 수 없어요. 잠시 뒤 다시 불러와요.", "of {n} learners in all languages": "모든 언어 학습자 {n}명 중", "of {n} who studied in the last 7 days": "최근 7일 동안 공부한 {n}명 중", "of {n} who studied today": "오늘 공부한 {n}명 중", "Not ranked yet · study 1 minute to join": "아직 순위에 없어요 · 1분 이상 공부하면 들어가요", "{t} more to reach #{n}": "{t} 더 하면 {n}위", "{t} ahead of #{n}": "{n}위와 {t} 차이", "Others show as Korean animal nicknames, never names.": "이름 대신 동물 별명만 보여요.", "A new count starts at midnight.": "매일 0시에 새로 세요.", "Same days as the 7-day chart on the right.": "오른쪽 최근 7일과 같은 기간이에요.", "My ranking": "나의 순위", "{t} left to pass #{n} today": "오늘 {n}위까지 {t} 남았어요", "You are {b}#1{/b} today": "오늘 {b}1위{/b}예요", "h": "시간", "min": "분", "Today's study": "오늘 공부", "My study time": "나의 공부 시간", "goal 1,000 h": "1천 시간까지", "{p} of 1,000 hours": "1천 시간의 {p}", "about {n} days to {m} h": "{m}시간까지 약 {n}일", "Days studied": "공부한 날", "days": "일", "In a row": "연속", "Lessons": "묶음", "{n} learners studied today": "오늘 {n}명이 함께 공부했어요", "counted from {d}": "{d}부터 센 기록", "(earlier {n} min from usage records)": "(예전 {n}분은 사용 기록으로 계산)", "Time now": "지금 시각", "Today: {n} lessons": "오늘 {n}묶음", "{n} quizzes": "퀴즈 {n}번", "Last 7 days": "최근 7일", "total {t}": "합계 {t}", "studying": "공부 중", "resting": "쉬는 중"};
 const tk = (s, o) => { let v = KO[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
 const fk = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
   return h ? (m ? tk("{h} h {m} min", {h, m}) : tk("{h} h", {h})) : tk("{m} min", {m: Math.max(m, s > 0 ? 1 : 0)}); };
@@ -42,15 +42,18 @@ function past(){ if (T.pd || !STATS_URL || !navigator.onLine || local()) return;
 setTimeout(past, 6000);
 /* 나의 순위 (Code.gs rank_): today / last 7 days / all; linked devices = one learner (the record code); others are Korean animal nicknames */
 const RKK = "rank", RMK = "rkm", RKMS = {d: "Today", w: "7 days", a: "All"};
-let RK = store.get(RKK, null), RM = store.get(RMK, "w"), rkAt = 0, rkBusy = 0; const rk0 = Date.now(); if (!RKMS[RM]) RM = "w";
+let RK = store.get(RKK, null), RM = store.get(RMK, "w"), rkAt = 0, rkBusy = 0, rkFail = 0; const rk0 = Date.now(); if (!RKMS[RM]) RM = "w";
 const last7 = () => { const o = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); o.push(MINE.day(x)); } return o; };
 let O = {t: 0, n: 0, d: {}};   // other linked devices' own time / days / visits (sync below)
 const allDays = () => { const DD = Object.assign({}, T.d); for (const k in O.d) DD[k] = (DD[k] || 0) + O.d[k]; return DD; };
 const mySec = () => { const td = day(), DD = allDays(), dd = {}; let w = 0; last7().forEach(k => { if (DD[k]){ dd[k] = Math.round(DD[k]); w += DD[k]; } }); return {d: DD[td] || 0, w, a: T.t + O.t, dd}; };
+/* v1.180.2 (RYU 2026-12-18, 점검 5번): the stats server unreachable (school wifi, slow server, error) left "순위를 불러오는 중" for ever.
+   A failure or 15 s without an answer now says so; the next try (online / page back on screen) clears it. A saved ranking still shows first. */
+const rkMsg = () => !navigator.onLine ? "The ranking shows when you are online." : rkFail || !STATS_URL || local() ? "The ranking can't be loaded now. It will try again soon." : "Loading the ranking…";
 function rank(f){ if (rkBusy || !STATS_URL || !navigator.onLine || local() || (!f && (!L || L.hidden))) return;
-  const id = ST.meta().id, g = syncState(), k = okCode(g.code) ? g.code : id; if (!k) return; const m = mySec(); rkBusy = 1; rkAt = Date.now();
+  const id = ST.meta().id, g = syncState(), k = okCode(g.code) ? g.code : id; if (!k) return; const m = mySec(); rkBusy = 1; rkAt = Date.now(); const tmo = setTimeout(() => { if (rkBusy){ rkFail = 1; key = ""; draw(); } }, 15000);
   fetch(STATS_URL + "?rank=1&tl=" + TL + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + "&dk=" + day() + "&ds=" + Math.round(m.d) + "&dd=" + encodeURIComponent(JSON.stringify(m.dd)) + "&t=" + Math.round(m.a), {cache: "no-store"})
-    .then(r => r.json()).then(o => { rkBusy = 0; if (!o || !o.ok) return; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); document.dispatchEvent(new Event("jcrank")); }).catch(() => { rkBusy = 0; }); }
+    .then(r => r.json()).then(o => { rkBusy = 0; clearTimeout(tmo); if (!o || !o.ok){ rkFail = 1; key = ""; draw(); return; } rkFail = 0; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); document.dispatchEvent(new Event("jcrank")); }).catch(() => { rkBusy = 0; clearTimeout(tmo); rkFail = 1; key = ""; draw(); }); }
 /* all JeyCampus learners (the 학습 통계 "All languages" number), asked at most every 6 h */
 const CNT = "sidecnt"; let CN = store.get(CNT, null);
 function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.now() - CN.at < 6 * 3600e3)) return;
@@ -82,7 +85,7 @@ const fmS = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; 
 function rkCard(){ const md = RM, x = rkList(md);
   const seg = `<span class="rkseg">${Object.keys(RKMS).map(m => `<button type="button" data-rkm="${m}" class="${m === md ? "on" : ""}" aria-pressed="${m === md}">${esc(tk(RKMS[m]))}</button>`).join("")}</span>`;
   let body;
-  if (!x) body = `<div class="s">${esc(tk(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</div>`;
+  if (!x) body = `<div class="s">${esc(tk(rkMsg()))}</div>`;
   else { const ln = Math.max(x.n, CN && CN.n || 0);
     const of = md === "a" ? tk("of {n} learners in all languages", {n: NF(ln)}) : tk(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(x.n)});
     const head = x.me ? `<div class="rkh"><span class="big">${x.me}<em>위</em></span><span class="of">${esc(of)}</span></div>` : `<div class="rkh"><span class="of">${esc(tk("Not ranked yet · study 1 minute to join"))}</span></div>`;
@@ -412,7 +415,7 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
     let o = R && R[md]; if (o && (md === "d" || md === "w") && R.dk !== day()) o = null;
     const seg = `<div class="strkhd"><span class="strkseg" role="group" aria-label="순위 기간">${Object.keys(RKN).map(m => `<button type="button" data-strk="${m}" class="${m === md0 ? "on" : ""}" aria-pressed="${m === md0}">${RKN[m]}</button>`).join("")}</span></div>`;
     let b;
-    if (!o) b = `<p class="stnote">${esc(tk(navigator.onLine ? "Loading the ranking…" : "The ranking shows when you are online."))}</p>`;
+    if (!o) b = `<p class="stnote">${esc(tk(rkMsg()))}</p>`;
     else { const me = mySec()[md], fix = r => r[3] ? [r[0], "나", Math.max(me, r[2]), 1] : r, near = (o.rows || []).map(fix), top = (o.top || near.filter(r => r[0] <= 3)).map(fix), mine = near.find(r => r[3]), by = n => top.find(r => r[0] === n);
       const med = n => `<i class="stmd m${n}">${n}</i>`, ln = md === "a" ? Math.max(o.n, CN && CN.n || 0) : o.n;
       const of = md === "a" ? tk("of {n} learners in all languages", {n: NF(ln)}) : tk(md === "w" ? "of {n} who studied in the last 7 days" : "of {n} who studied today", {n: NF(o.n)});

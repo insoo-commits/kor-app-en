@@ -170,7 +170,8 @@ function tipsCard(o){ const s = SETS[o.how], [cr, ca] = curSet(), eqR = cr === s
    <div class="gsetf"><button type="button" class="glink" data-gsets="1">⚙ ${esc(U("Change settings"))} →</button></div></div></div></div>`; }
 /* v1.164.0 (RYU 2026-12-15, 개선 14): a span, not a <button>, so a long blank wraps with the sentence (a button never breaks across lines);
    role=button + tabindex + Enter/Space below keep it a button for keyboards and screen readers */
-const blank = (k, txt) => `<span role="button" tabindex="0" class="gbl${POP === k ? " open" : ""}${String(txt).length <= 14 ? " nw" : ""}" data-gbl="${k}" aria-expanded="${POP === k}">${esc(txt)}<i aria-hidden="true">▾</i></span>`;
+/* v1.180.2 (점검 9번): "in about a month" (16) broke inside and left "month ▾." alone on PC; a blank of up to 20 letters stays on one line */
+const blank = (k, txt) => `<span role="button" tabindex="0" class="gbl${POP === k ? " open" : ""}${String(txt).length <= 20 ? " nw" : ""}" data-gbl="${k}" aria-expanded="${POP === k}">${esc(txt)}<i aria-hidden="true">▾</i></span>`;
 document.addEventListener("keydown", e => { const t = e.target; if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches("#guide .gbl[data-gbl]")){ e.preventDefault(); t.click(); } });
 function popHTML(o){ const ch = (A, k, v, f) => `<div class="gchs">${A.map(r => `<button type="button" class="gch${r[0] === v ? " on" : ""}" data-gpick="${k}:${r[0]}" aria-pressed="${r[0] === v}">${esc(f(r))}</button>`).join("")}</div>`;
   const t4 = r => r[1] + " " + U(r[2]);
