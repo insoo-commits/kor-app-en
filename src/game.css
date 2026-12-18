@@ -158,3 +158,20 @@ html[data-theme="light"] .gm{--ok:#2E8B57;--no:#D1435B}
 
 /* RYU 2026-12-18 "패드에서는 오늘 할 일까지는 괜찮은데 나머지 글자는 크기를 조금만 더": iPad (upright and sideways) game screens one step bigger */
 html.tab #view .gm{zoom:1.12}
+/* RYU 2026-12-18 "폰에서는 답안의 높이를 줄여서 가능한 한 페이지에서, 스피커 나오는 부분도": phone question on one screen —
+   answers 2 × 2 and lower, smaller speaker/question box, slimmer feedback row */
+@media (max-width:560px){
+ .gm .gmq{padding:10px 12px;gap:6px}
+ .gm .gask{font-size:12.5px;padding:2px 10px}
+ .gm .gmplay{width:52px;height:52px}.gm .gmplay svg{width:28px;height:28px}
+ .gm .gmw1{font-size:24px;min-height:30px}
+ .gm .gms{font-size:21px;line-height:1.5}.gm .gmm{font-size:14.5px}
+ .gm .gmos,.gm .gmos.ko{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+ .gm .gmo{padding:7px 10px;gap:7px;min-height:44px;font-size:15px;line-height:1.25}
+ .gm .gmos.ko .gmo{font-size:19px}
+ .gm .gmo .on{width:22px;height:22px;font-size:12px}
+ .gm .gmfb{margin-top:10px;padding:8px 12px;gap:4px 10px}
+ .gm .gmfb>b{font-size:15.5px}.gm .gmfb>b .ko{font-size:19px}.gm .gfm{font-size:14px}
+ .gm .gmnext{padding:5px 14px;font-size:14.5px;order:1}.gm .gmfb>b{order:0}.gm .gmfb>.gfm{order:2;flex-basis:100%}
+ .gm .gans{min-height:52px;padding:8px}.gm .gpool{gap:7px}
+}
