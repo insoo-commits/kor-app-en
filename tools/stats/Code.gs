@@ -11,6 +11,7 @@
  * Sheet "summary": totals and tables made with formulas from "events".
  * Sheet "survey" (v1.11): one row per answer of the in-app satisfaction survey.
  *   received | device id | stars (1-5) | most helpful menu | recommend (yes/maybe/no) | comment | app version | device | OS | language
+ * v1.173.0 (RYU 2026-12-18): 나의 순위 ranks only learners (learnerIds_), same count as 학습자.
  * v1.37.5 (RYU 2026-11-30): GET ?stats=1&el=en gives only the learners who use that explanation language (intro "Learners" and 도움말 > 사용 통계).
  *   The language is the code column of "open" (app v1.31.20+). Each event goes to the language of the device's latest "open" before it
  *   (events before its first such "open": that first language). Devices that never sent a language are only in the all-languages numbers.
@@ -220,9 +221,20 @@ function rank_(p) {
     if (o) rows[mine] = row; else rows.push(row);
     for (var j = drop.length - 1; j >= 0; j--) { sh.deleteRow(drop[j] + 2); rows.splice(drop[j], 1); }
   } finally { lock.releaseLock(); }
+  /* v1.173.0 (RYU 2026-12-18 "인트로 학습자 수와 순위 인원이 다름", = SpeakWorld v1.210.0): only learners are ranked — the same rule as the
+     학습자 count (a device that studied at least one lesson for 1 minute, see learnerIds_). A record code counts when any of its devices is one. */
+  var lrn = learnerIds_(), cdev = null;
+  var isL = function (r) {
+    var k0 = String(r[0]); if (lrn[k0] || lrn[String(r[8] || '')]) return true;
+    if (!syCode_(k0)) return false;
+    if (!cdev) { cdev = {}; var sy = sheet_(SYNC), sn = sy.getLastRow();
+      if (sn >= 2) sy.getRange(2, 1, sn - 1, 2).getValues().forEach(function (x) { var c = syCode_(x[0]); if (c) (cdev[c] || (cdev[c] = [])).push(String(x[1])); }); }
+    return (cdev[k0] || []).some(function (d) { return lrn[d]; });
+  };
+  var okR = rows.map(function (r) { return String(r[1]) === tl && isL(r); });
   var list = function (val) {
     var L = [];
-    rows.forEach(function (r) { if (String(r[1]) !== tl) return; var v = val(r); if (v >= 60) L.push({k: String(r[0]), v: v, at: r[7] instanceof Date ? r[7].getTime() : 0}); });
+    rows.forEach(function (r, i) { if (!okR[i]) return; var v = val(r); if (v >= 60) L.push({k: String(r[0]), v: v, at: r[7] instanceof Date ? r[7].getTime() : 0}); });
     L.sort(function (a, b) { return b.v - a.v || a.at - b.at; });
     var me = -1; for (var i = 0; i < L.length; i++) if (L[i].k === k) { me = i; break; }
     var from = me < 0 ? 0 : Math.max(0, Math.min(me - 1, L.length - 3)), out = [];
@@ -323,6 +335,16 @@ function lessonOk_(rows) {
     }
   });
   return ok;
+}
+
+/* v1.173.0: device ids that are learners (>= 1 lesson studied for 1 minute, same as stats_ totals.devices). Cached 2 minutes. */
+function learnerIds_() {
+  var c = CacheService.getScriptCache(), hit = c.get('lrn');
+  if (hit) { try { return JSON.parse(hit); } catch (e) {} }
+  var sh = sheet_(EVENTS), n = sh.getLastRow() - 1, rows = n > 0 ? sh.getRange(2, 1, n, HEAD.length).getValues() : [], o = {}, ok = lessonOk_(rows);
+  rows.forEach(function (r, i) { if (r[3] === 'lesson' && ok[i]) o[String(r[2])] = 1; });
+  var j = JSON.stringify(o); if (j.length < 90000) c.put('lrn', j, 120);
+  return o;
 }
 
 function stats_(only) {
