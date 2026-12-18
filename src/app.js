@@ -46,7 +46,8 @@ if (!byCode.has(S.code)) S.code = IDX[0][0];
 function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
 /* explanation language (v1.20, RYU 2026-11-25): Korean stays Korean; meanings, tips, help and buttons in English or Tiếng Việt.
    Translations: src/i18n/<lang>/ (tools/i18n.js); the data of a language is data/<lang>/<area>.json; its audio packs audio/p/<lang>/ */
-const LANGS = META.langs || {}, LG = LANGS[S.lang] ? S.lang : "en", LX = LANGS[LG] || null;
+const LANGS = META.langs || {}, LG = LANGS[S.lang] && LANGS[S.lang].t ? S.lang : "en",   // v1.180.3: .t = the language file (audio/index-<lang>.js) arrived
+  LX = LANGS[LG] || null;
 const LANG_LIST = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["mn", "Монгол", "몽골어"], ["hi", "हिन्दी", "힌디어"], ["lo", "ພາສາລາວ", "라오스어"]];
 document.documentElement.lang = LG;
 /* v1.51.0 RYU 2026-12-01: the round badge at the hero top-right shows the flag of the country of the language chosen on the intro (English: a globe)
