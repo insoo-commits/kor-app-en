@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-18 v1.180.2";
+const VER = "2026-12-18 v1.180.3";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -80,7 +80,16 @@ const RV = require(path.join(root, "tools/review.js"));
 { const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), G = new Map();
   for (const r of idx){ const k = so(r[0]); if (!G.has(k)) G.set(k, []); G.get(k).push(r); }
   idx.splice(0, idx.length, ...[].concat(...G.values())); }
-const meta = "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({linkTo: M.linkTo || {}, areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs: LANGS, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
+const mkMeta = langs => "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({linkTo: M.linkTo || {}, areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
+/* v1.180.3 (RYU 2026-12-18, 점검 6번 first-load weight): app.js carried every explanation language's words (KO_META.langs ≈ 390 KB) and the
+   three phrase books (guide / side / game *-tx.js ≈ 310 KB) for all 9 languages, though a learner uses one. Now app.js keeps only a stub per
+   language ({}, so the language lists still know it exists) and audio/index-<lang>.js — already loaded before app.js, one per language —
+   brings that language's words (KO_LANGX) and phrase books. The one-page preview keeps everything (metaFull + the *-tx.js files). */
+const TXF = ["side-tx.js", "guide-tx.js", "game-tx.js"], TXO = Object.fromEntries(TXF.map(f => { const w = {}; new Function("window", read(f))(w); return [f, w]; }));
+const langTail = lg => (LANGS[lg] ? "window.KO_LANGX=" + JSON.stringify({c: lg, d: LANGS[lg]}) + ";\n" : "") +
+  TXF.map(f => Object.entries(TXO[f]).map(([k, v]) => v[lg] ? "window." + k + "=" + JSON.stringify({[lg]: v[lg]}) + ";\n" : "").join("")).join("");
+const metaFull = mkMeta(LANGS);   // the one-page preview
+const meta = mkMeta(Object.fromEntries(Object.keys(LANGS).map(l => [l, {}]))) + "\n(function(x){if(x&&KO_META.langs[x.c])KO_META.langs[x.c]=x.d})(window.KO_LANGX);";
 // iPad / large touch screens (html.tab, set by the same check as the Lao app): text bigger, layout width unchanged.
 // Every px font-size in app.css gets an html.tab copy scaled by TAB_K, inside the same @media block (RYU 2026-11-14, v0.96).
 const TAB_K = 1.2;
@@ -135,7 +144,7 @@ const AP = writePacks(path.join(root, "audio"), lessons, "");
 fs.writeFileSync(path.join(root, "audio/index.js"), "window.AUDIO_INDEX=" + (have.length ? JSON.stringify(AP.index) : "null") + ";\nwindow.AUDIO_PACKS=" + JSON.stringify(AP.packs) + ";\n");
 console.log("audio packs ko", AP.packs.length, "clips", Object.keys(AP.index).length, "of", have.length);
 for (const lg in mlessons){ const L = writePacks(path.join(root, "audio"), mlessons[lg], lg);
-  fs.writeFileSync(path.join(root, "audio/index-" + lg + ".js"), "window.AUDIO_LANG=" + JSON.stringify({index: L.index, packs: L.packs}) + ";\n");
+  fs.writeFileSync(path.join(root, "audio/index-" + lg + ".js"), "window.AUDIO_LANG=" + JSON.stringify({index: L.index, packs: L.packs}) + ";\n" + langTail(lg));
   console.log("audio packs " + lg, L.packs.length, "clips", Object.keys(L.index).length); }
 /* v1.56.0 (RYU 2026-12-01, 개선안 2-1): fonts by need. Before, one request loaded 8 families, so an English learner's first visit took about 1 MB
    of fonts (Myanmar, Bengali, Chinese… only to draw the language names). Now: Space Grotesk + IBM Plex Sans KR (Pretendard since v1.158.0) + Noto Sans always,
@@ -154,7 +163,8 @@ const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link 
   + '<link rel="stylesheet" href="fonts/pretendard/pretendard.css?v=1.3.9">'  /* v1.158.0 RYU 2026-12-13: Hangul + Latin body font = Pretendard (= SpeakWorld v1.169.0), kept in the app (fonts/pretendard) */;
 
 // standalone site
-fs.writeFileSync(path.join(root, "app.js"), meta + "\nwindow.KO_SW=true;\n" + js);
+const jsLean = TXF.reduce((j, f) => j.replace(read(f), () => "/* " + f + ": in audio/index-<lang>.js (v1.180.3) */"), js);
+fs.writeFileSync(path.join(root, "app.js"), meta + "\nwindow.KO_SW=true;\n" + jsLean);
 fs.writeFileSync(path.join(root, "index.html"), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><script>/* RYU 2026-12-05: a link opened inside KakaoTalk's in-app browser reopens the same address (path, query, #hash) in Safari/Chrome via KakaoTalk's kakaotalk://web/openExternal (same as SpeakWorld v1.88.0). The outside browser has no KAKAOTALK in its user agent, so it never loops; kt-ext (per in-app window) stops a second try after reloads  The KakaoTalk preview reader (UA "...kakaotalk-scrap...") must never be sent away, or the link loses its thumbnail: match upper-case KAKAOTALK only and skip scrap/bot UAs (RYU 2026-12-05).*/(function(){try{var u=navigator.userAgent;if(/KAKAOTALK/.test(u)&&!/scrap|bot|externalhit|preview/i.test(u)&&!sessionStorage.getItem("kt-ext")){sessionStorage.setItem("kt-ext","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href)}}catch(e){}})()</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script>/* (RYU 2026-12-06 "폰에서 검색 누르면 글자가 커지면서 앱이 화면 밖으로"): iPhone/iPad Safari zooms in on any input/select/textarea under 16px and stays zoomed. maximum-scale=1 stops that focus zoom; since iOS 10 it no longer blocks pinch zoom. iOS/iPadOS only (Android Chrome would block pinch zoom). Same as SpeakWorld v1.90.0. */(function(){var u=navigator.userAgent;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){var m=document.querySelector("meta[name=viewport]");if(m)m.content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"}})()</script>
@@ -169,8 +179,8 @@ fs.writeFileSync(path.join(root, "index.html"), `<!doctype html>
 <!-- link preview in KakaoTalk, Facebook, LINE… (RYU 2026-11-28: was picking the Jeonju University logo from the page) -->
 <meta property="og:type" content="website"><meta property="og:site_name" content="JeyCampus"><meta property="og:url" content="https://jeycampus.pages.dev/">
 <meta property="og:title" content="JeyCampus · 한국어 배우기"><meta property="og:description" content="Korean for JJ Campus Life · 제이와 함께하는 한국어와 대학생활">
-<meta property="og:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://jeycampus.pages.dev/og.jpg?v=1"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">${fs.readFileSync(path.join(root, "img", "splash", "links.html"), "utf8").trim()}
+<meta property="og:image" content="https://jeycampus.pages.dev/og.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://jeycampus.pages.dev/og.jpg?v=2"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">${fs.readFileSync(path.join(root, "img", "splash", "links.html"), "utf8").trim()}
 ${fonts}
 <script>/* v1.25.1 (RYU): the old address kor4et.pages.dev moves to jeycampus.pages.dev, taking this device's progress along */(function(){var K="kolearn-en-v1",h=location.hostname;try{if(h==="kor4et.pages.dev"){var d=localStorage.getItem(K)||"";location.replace("https://jeycampus.pages.dev/"+(d?"?jcm="+encodeURIComponent(d):"")+location.hash);return}var m=/[?&]jcm=([^&]*)/.exec(location.search);if(m){if(!localStorage.getItem(K)){var v=JSON.parse(decodeURIComponent(m[1]));delete v.offline;localStorage.setItem(K,JSON.stringify(v))}history.replaceState(null,"",location.pathname+location.hash)}}catch(e){}})()</script>
 <script>/* v1.34: colour set of the saved explanation language, before the CSS */(function(){try{var l=(JSON.parse(localStorage.getItem("kolearn-en-v1")||"{}")||{}).lang;if(/^(${Object.keys(PAL.HUES).join("|")})$/.test(l)){document.documentElement.setAttribute("data-c",l);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=${JSON.stringify(Object.fromEntries(Object.keys(PAL.HUES).map(l=>[l,PAL.main(l)])))}[l]}}catch(e){}})()</script>
@@ -267,7 +277,7 @@ ${fonts}
 <style>
 ${css}</style>
 ${body}
-<script>${meta}window.AUDIO_INDEX=null;</script>
+<script>${metaFull}window.AUDIO_INDEX=null;</script>
 <script>
 ${js}</script>
 `);
