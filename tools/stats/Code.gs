@@ -393,6 +393,24 @@ function stats_(only) {
     var d = dev[id]; t.devices++; if (Object.keys(d.days).length > 1) t.returning++; if (d.pwa) t.installed++;
     var dv = d.dev || 'other', os = d.os || 'other'; devs[dv] = (devs[dv] || 0) + 1; oss[os] = (oss[os] || 0) + 1;
   });
+  /* v1.182.0 (RYU 2026-12-18, Jey 오늘 할 일 1단계 E5): 다시 온 비율. Of the learners whose first study day is far enough back:
+     d1 = studied again the next day, d7 = studied again within 7 days, d30 = studied on day 30 or later. wau = learners who studied in the last 7 days.
+     weeks = the same by the week of the first study day (Monday), newest last, to compare before and after a change: [week, learners, d1 %, d7 %]. */
+  var tdy = Utilities.formatDate(new Date(), TZ, 'yyyy-MM-dd'), dd_ = function (a, b) { return Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5); };
+  var ret = {d1: [0, 0], d7: [0, 0], d30: [0, 0], wau: 0}, cw = {};
+  Object.keys(dev).forEach(function (id) {
+    var ds = Object.keys(dev[id].days).sort(), f = ds[0], age = dd_(f, tdy), g = ds.map(function (x) { return dd_(f, x); });
+    var x = new Date(f + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() - (x.getUTCDay() + 6) % 7); var w = Utilities.formatDate(x, 'UTC', 'yyyy-MM-dd');
+    var W = cw[w] || (cw[w] = {n: 0, a1: 0, b1: 0, a7: 0, b7: 0}); W.n++;
+    var r1 = g.indexOf(1) >= 0, r7 = g.some(function (k) { return k >= 1 && k <= 7; });
+    if (age >= 1) { ret.d1[1]++; W.b1++; if (r1) { ret.d1[0]++; W.a1++; } }
+    if (age >= 7) { ret.d7[1]++; W.b7++; if (r7) { ret.d7[0]++; W.a7++; } }
+    if (age >= 30) { ret.d30[1]++; if (g.some(function (k) { return k >= 30; })) ret.d30[0]++; }
+    if (dd_(ds[ds.length - 1], tdy) <= 6) ret.wau++;
+  });
+  var pc_ = function (a, b) { return b ? Math.round(100 * a / b) : null; };
+  ret.weeks = Object.keys(cw).sort().slice(-10).map(function (w) { var W = cw[w]; return [w, W.n, pc_(W.a1, W.b1), pc_(W.a7, W.b7)]; });
+  t.ret = ret;
   if (qN) t.quizAvg = Math.round(1000 * qR / qN) / 10;
   if (tN) t.topikAvg = Math.round(1000 * tR / tN) / 10;
   if (t.speaks) t.speakAvg = Math.round(spS / t.speaks);

@@ -242,8 +242,11 @@ function start(id){ const o = O(); if (!GD) saveGD(o, false); const m = MODE[o.h
   if (location.hash === "#" + id) route(); else location.hash = id; scrollTo({top: 0}); }
 function setTo(o, cust){ saveGD(o, cust); OPEN = new Set(innerWidth > 760 ? [0] : []); view(); }
 function finish(){ const o = Object.assign({}, O(), WA); if (o.how === "auto") o.how = "listen"; const any = Object.keys(WA).length; WZ = 0; WA = {}; if (any) setTo(o, true); else view(); }
+/* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
+   ⚙ settings, the install button and the dock size buttons keep it. */
+const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol]");
-  if (!t){ if (GOq()){ if (e.target.closest && e.target.closest("#dock")) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
+  if (!t){ if (GOq()){ if (dockLeaves(e.target)) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gd){ if (GOq() && GSUB === 0 && !WZ) return; open(0); return; }
   if (d.gsub != null){ GSUB = +d.gsub; WZ = 0; POP = ""; drawSubs(); view(); return; }
@@ -286,7 +289,8 @@ window.GDSIDE = {on: () => false, k: () => (isNew() ? "n" : "o") + (GD ? GD.at :
       `<div class="sc gsd"><div class="hd">오늘은 이것부터</div><ol class="gtop">${nx.map((b, i) => `<li data-sgo="${esc(b)}"><span class="no">${i + 1}</span><span class="nm">${esc(bko(b))}</span></li>`).join("")}</ol></div>`; }};
 /* 기기 연결 (src/side.js mine / join): the choices and ticks of another device came in */
 window.GDSYNC = () => { GCK = st.get(CK, {}); GD = st.get(GK, null); if (GOq()) view(); try { drawMine(); } catch (e) {} try { SIDEP.redraw(); } catch (e) {} };
-window.JC_GUIDE = {open: () => open(0), plan: o => GE.plan(Object.assign({}, DEF, o)), seq: o => seqOf(GE.plan(Object.assign({}, DEF, o)))};
+window.JC_GUIDE = {open: () => open(0), next: () => { try { return seqOf(GE.plan(O())).find(b => !pSeen(b)) || ""; } catch (e) { return ""; } },   /* today card (today.js) = the first lesson of 오늘 할 일 here */
+   plan: o => GE.plan(Object.assign({}, DEF, o)), seq: o => seqOf(GE.plan(Object.assign({}, DEF, o)))};
 
 /* first time: open here (not when the address names a lesson) */
 const fromLink = byCode.has(decodeURIComponent(location.hash.replace(/^#/, "")));

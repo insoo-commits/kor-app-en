@@ -1,0 +1,149 @@
+/* 오늘 할 일 (RYU 2026-12-18, 1단계 시안), JeyCampus only: src/today.js draws #today (above the main menu), #tdrv (3분 복습) and #tdtoast.
+   Same card family as 학습안내 / 게임: lit card, pale head band, one hover; filled colour only for a chosen item (RYU 2026-12-03), so a done item
+   gets an outlined ✓, never a filled box. § = html body #app×8 (build.js). */
+§ .today{--tdl:color-mix(in srgb,var(--lc) 22%,transparent);--ok:#2E8B57;
+ --hd:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 18%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 9%,var(--sheet)),color-mix(in srgb,var(--lc) 2.5%,var(--sheet)));
+ background:var(--sheet);border:1px solid var(--tdl);border-radius:var(--r-c,16px);box-shadow:var(--lit),var(--lw-sh);overflow:hidden;text-align:left}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) body #app .today{--ok:#6FCF97}}
+html[data-theme="dark"] body #app .today{--ok:#6FCF97}
+§ .today *{box-sizing:border-box}
+§ .today button{font:inherit;color:inherit}
+/* RYU 2026-12-18 18:36: the number cards (#mine) go and this card sits over the bottom of the title band where they were (-52px PC / -26px phone, as core design #mine) */
+html.hastoday body #app#app#app .mine{display:none!important}
+§ .today{margin:-52px 0 4px;position:relative;z-index:4}
+/* head: one slim line */
+§ .today .tdh{background:var(--hd);box-shadow:var(--litT,none);padding:6px 10px 6px 16px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;min-height:38px}
+§ .today .tdh .tt{display:flex;align-items:baseline;gap:2px 9px;min-width:0;flex:1;position:relative;z-index:1;white-space:nowrap;overflow:hidden}
+§ .today .tdh .mgl{font-weight:700;font-size:17px;line-height:1.25;color:var(--lc)}
+§ .today .tdh .mgk{font-size:13px;font-weight:600;color:var(--muted);overflow:hidden;text-overflow:ellipsis}
+§ .today .tdh .mgw{position:absolute;right:-4px;bottom:-14px;font-size:46px;font-weight:800;opacity:.05;pointer-events:none;white-space:nowrap;color:var(--lc)}
+§ .today .tdh .side{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;font-weight:600;white-space:nowrap;position:relative;z-index:1}
+§ .today .tdst b,§ .today .tdpr b{color:var(--ink);font-size:14px;margin:0 1px}
+§ .today .tdst:not(.on){filter:grayscale(1);opacity:.75}
+§ .today .tdrs{font-size:14px;cursor:help}
+§ .today .tdalb{display:inline-flex;align-items:center;gap:3px;height:28px;min-width:28px;padding:0 7px;border-radius:999px;border:1px solid color-mix(in srgb,var(--lc) 35%,var(--line));background:var(--sheet);cursor:pointer;font-size:13px}
+§ .today .tdalb small{font-size:12px;font-weight:700;color:var(--lc)}
+§ .today .tdalb[aria-expanded="true"]{box-shadow:inset 0 0 0 1px var(--hve)}
+§ .today .tdalb:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+/* three tiles in one row */
+§ .today .tdl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+/* RYU 2026-12-18 "3개 칸의 폭이 조금 달라도 괜찮겠음": on PC the lesson tile is wider so its name fits on the one line */
+@media (min-width:901px){§ .today .tdl{grid-template-columns:minmax(0,1fr) auto auto}}
+§ .today .tdi{display:grid;grid-template-columns:30px minmax(0,1fr) 10px;align-items:center;gap:0 9px;padding:7px 10px 7px 12px;min-height:50px;background:transparent;border:0;border-right:1px solid var(--line);text-align:left;cursor:pointer}
+§ .today .tdi:last-child{border-right:0}
+§ .today .tdi:not(.dis):hover{background:var(--hvb)}
+§ .today .tdi:not(.dis):hover b{color:var(--hvt)}
+§ .today .tdic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--lc) 40%,var(--line));color:var(--lc);background:color-mix(in srgb,var(--lc) 6%,var(--sheet))}
+§ .today .tdic svg{width:16px;height:16px}
+§ .today .tdi.done .tdic{border-color:var(--ok);color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--sheet))}
+§ .today .tdtx{display:flex;align-items:baseline;gap:2px 10px;min-width:0;flex-wrap:nowrap;overflow:hidden}
+/* RYU 2026-12-18 "pc에서도 오늘 묶음 1-01-01 네.아니오 ... 1줄로": PC keeps the title, number and lesson name on one line, the name ends in … */
+§ .today .tdtx>.tds{flex:1 1 auto}
+§ .today .tds>span{min-width:0;white-space:nowrap}
+§ .today .tdtx>b{font-size:15.5px;font-weight:700;color:var(--ink);white-space:nowrap}
+§ .today .tds{font-size:13px;color:var(--muted);display:flex;align-items:baseline;gap:5px;min-width:0;white-space:nowrap;overflow:hidden}
+§ .today .tds>span{overflow:hidden;text-overflow:ellipsis}
+§ .today .tds .ko{color:var(--ink);font-weight:600}
+§ .today .tds .tdno{font-size:11px;font-weight:700;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));border-radius:999px;padding:0 6px;line-height:16px;flex:none}
+§ .today .tds em{font-style:normal;font-size:11px;color:var(--lc);flex:none}
+§ .today .tdgo2{font-size:19px;line-height:1;color:color-mix(in srgb,var(--lc) 60%,var(--muted))}
+§ .today .tdi.done b{color:var(--muted)}
+§ .today .tdi.done .tds{color:var(--ok);font-weight:600}
+§ .today .tdi.dis{cursor:default}
+§ .today .tdi.dis .tdic{opacity:.45}
+§ .today .tdi.dis b{color:var(--muted)}
+@keyframes tdhop{0%,100%{transform:translateY(0)}30%{transform:translateY(-10px)}55%{transform:translateY(0)}70%{transform:translateY(-4px)}}
+/* ⏰ row (opens from the head) */
+§ .today .tdfoot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 12px 6px 16px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--lc) 3%,var(--sheet));font-size:13px}
+§ .today .tdal{display:flex;align-items:baseline;gap:6px;margin-right:auto}
+§ .today .tdal b{font-size:13.5px;color:var(--ink)}
+§ .today .tdal small{color:var(--muted);font-size:12px}
+§ .today #tdtime{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:2px 4px}
+§ .today .tdcal{border:1px solid color-mix(in srgb,var(--lc) 45%,var(--line));border-radius:999px;background:var(--sheet);color:var(--lc);font-weight:700;font-size:12.5px;padding:3px 10px;cursor:pointer}
+§ .today .tdcal:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+/* narrow (phone, small tablets): the line under the name goes under it */
+@media (max-width:900px){§ .today .tdtx{flex-direction:column;align-items:flex-start;gap:0}}
+@media (max-width:600px){
+ § .today{margin:-26px 0 2px}
+ § .today .tdh{padding:5px 8px 5px 12px;min-height:34px;gap:6px}
+ § .today .tdh .mgl{font-size:15.5px}
+ § .today .tdh .mgk{font-size:12px}
+ § .today .tdh .side{gap:7px;font-size:12px}
+ § .today .tdst b,§ .today .tdpr b{font-size:13px}
+ § .today .tdalb{height:26px;min-width:26px;padding:0 5px}
+ § .today .tdi{grid-template-columns:minmax(0,1fr);justify-items:start;padding:7px 8px 7px 10px;min-height:0;gap:3px;position:relative}
+ § .today .tdic{width:24px;height:24px;position:absolute;right:7px;top:7px;border-width:1.2px}
+ § .today .tdic svg{width:13px;height:13px}
+ § .today .tdgo2{display:none}
+ § .today .tdtx>b{font-size:14px}
+ § .today .tds{font-size:12px;max-width:100%}
+ § .today .tds .tdno{display:none}
+ § .today .tdal small{display:none}}
+@media (max-width:360px){§ .today .tdpr{display:none}}
+
+/* 3분 복습 (#tdrv): a card over the page (phone: a sheet from the bottom) */
+html.tdrvon{overflow:hidden}
+#tdrv{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;font-size:16px;--lc:var(--accent);--ok:#2E8B57;--no:#D1435B}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) #tdrv{--ok:#6FCF97;--no:#FF8A9B}}
+html[data-theme="dark"] #tdrv{--ok:#6FCF97;--no:#FF8A9B}
+#tdrv *{box-sizing:border-box}
+#tdrv button{font:inherit;color:inherit}
+#tdrv .rvbg{position:absolute;inset:0;background:rgba(12,20,31,.45);backdrop-filter:blur(2px)}
+#tdrv .rvcard{position:relative;width:min(520px,calc(100vw - 32px));max-height:calc(100dvh - 40px);overflow:auto;background:var(--sheet);color:var(--ink);border-radius:18px;border:1px solid color-mix(in srgb,var(--lc) 22%,transparent);box-shadow:var(--lit),0 24px 60px -20px rgba(0,0,0,.45)}
+#tdrv .rvh{display:flex;align-items:center;gap:10px;padding:12px 12px 10px 18px;border-bottom:1px solid var(--line);background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--lc) 18%,transparent) 0%,transparent 55%),linear-gradient(120deg,color-mix(in srgb,var(--lc) 9%,var(--sheet)),color-mix(in srgb,var(--lc) 2.5%,var(--sheet)))}
+#tdrv .rvh .tt{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;flex:1}
+#tdrv .rvh .mgl{font-weight:700;font-size:21px;color:var(--lc)}
+#tdrv .rvh .mgk{font-size:14px;font-weight:600;color:var(--muted)}
+#tdrv .rvx{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--sheet);cursor:pointer;color:var(--muted)}
+#tdrv .rvx:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+#tdrv .rvbar{height:4px;background:color-mix(in srgb,var(--lc) 12%,var(--sheet))}
+#tdrv .rvbar i{display:block;height:100%;background:var(--lc);transition:width .3s}
+#tdrv .rvq{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 16px;padding:22px 22px 8px}
+#tdrv .rvspk{grid-row:span 2;width:64px;height:64px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--lc) 55%,var(--line));background:color-mix(in srgb,var(--lc) 6%,var(--sheet));color:var(--lc);cursor:pointer;display:grid;place-items:center}
+#tdrv .rvspk svg{width:30px;height:30px}
+#tdrv .rvspk:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve)}
+#tdrv .rvw b{font-size:34px;font-weight:700;line-height:1.15}
+#tdrv .rvw small{display:block;font-size:15px;color:var(--muted);margin-top:2px}
+#tdrv .rvfrom{margin:0;font-size:13px;color:var(--muted)}
+#tdrv .rvo{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 22px 20px}
+#tdrv .rvc{min-height:58px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--sheet);text-align:left;font-size:16px;font-weight:600;cursor:pointer;line-height:1.3}
+#tdrv .rvc:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+#tdrv .rvc.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--sheet));color:var(--ink)}
+#tdrv .rvc.wrong{border-color:var(--no);box-shadow:inset 0 0 0 1px var(--no);background:color-mix(in srgb,var(--no) 9%,var(--sheet));color:var(--ink)}
+#tdrv .rvc.dim{opacity:.5}
+#tdrv .tdgo{display:block;margin:0 auto 20px;border:1px solid color-mix(in srgb,var(--lc) 55%,var(--line));border-radius:999px;background:var(--sheet);color:var(--lc);font-weight:700;font-size:16px;padding:10px 26px;cursor:pointer}
+#tdrv .tdgo:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+#tdrv .rvmsg{padding:0 22px;color:var(--muted);text-align:center;line-height:1.5;font-size:15px}
+#tdrv .rvmsg b{color:var(--ink)}
+#tdrv .rvend{display:flex;flex-direction:column;align-items:center;padding-top:16px}
+#tdrv .rvend img{width:84px;height:84px;object-fit:contain;animation:tdhop 1.2s ease 1}
+#tdrv .rvsc{display:flex;align-items:baseline;gap:6px;margin-top:4px}
+#tdrv .rvsc b{font-size:40px;color:var(--lc)}
+#tdrv .rvsc span{font-size:18px;color:var(--muted);font-weight:700}
+#tdrv .rvres{list-style:none;margin:4px 0 16px;padding:0 22px;width:100%}
+#tdrv .rvres li{display:grid;grid-template-columns:22px auto 1fr auto;align-items:baseline;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line);font-size:15px}
+#tdrv .rvres .mk{font-weight:800}
+#tdrv .rvres li.ok .mk{color:var(--ok)}
+#tdrv .rvres li.no .mk{color:var(--no)}
+#tdrv .rvres b{font-size:17px}
+#tdrv .rvres .m{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tdrv .rvres .nx{font-size:12.5px;font-weight:700;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));border-radius:999px;padding:0 8px;line-height:20px}
+@media (max-width:600px){#tdrv{align-items:flex-end}#tdrv .rvcard{width:100%;border-radius:20px 20px 0 0;max-height:92dvh}
+ #tdrv .rvq{padding:18px 16px 6px}#tdrv .rvspk{width:56px;height:56px}#tdrv .rvw b{font-size:30px}#tdrv .rvo{grid-template-columns:1fr;padding:12px 16px 18px;gap:8px}#tdrv .rvc{min-height:50px}}
+
+/* A5: the strip after a lesson counts */
+#tdtoast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,24px);opacity:0;pointer-events:none;z-index:8500;display:flex;align-items:center;gap:12px;padding:9px 10px 9px 12px;min-width:min(420px,calc(100vw - 24px));max-width:calc(100vw - 24px);
+ background:var(--sheet);color:var(--ink);border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:16px;box-shadow:var(--lit),0 14px 34px -14px rgba(0,0,0,.4);transition:transform .3s,opacity .3s;font-size:15px}
+#tdtoast.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+#tdtoast .tk{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #2E8B57;color:#2E8B57;font-weight:800;flex:none}
+#tdtoast img{width:46px;height:46px;object-fit:contain;flex:none;animation:tdhop 1.2s ease 1}
+#tdtoast .tx{display:flex;flex-direction:column;flex:1;min-width:0}
+#tdtoast .tx b{font-size:16px}
+#tdtoast .tx small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tdtoast button{font:inherit;border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line));border-radius:999px;background:var(--sheet);color:var(--accent);font-weight:700;font-size:14px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+#tdtoast button.x{border:0;color:var(--muted);padding:6px 8px}
+#tdtoast button:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+#tdtoast.mile{border-color:#E0B23A}
+
+/* the lesson name would be cut: no number pill (today.js pillFit) */
+§ .today .tdi.nopill .tdno{display:none}

@@ -177,6 +177,14 @@ var STP = (() => {
         tile(fmt(t.topik), TX.tTopik, "TOPIK 연습"), tile(fmt(t.plays), TX.tPlays, "음성 재생"),
         t.speaks ? tile(fmt(t.speaks), TX.tSpeak, "말하기 연습", t.speakAvg == null ? null : TX.avg + " " + t.speakAvg + "%") : null),
       STATS_C.langs && !LN && d.langs && d.langs.length ? card(TX.langs, "설명 언어", hbars(d.langs.map(r => [STATS_C.langs[r[0]] || r[0], r[1]])), true) : null,
+      /* JeyCampus v1.182.0 (RYU 2026-12-18, 1단계 E5): 다시 온 비율, only when Code.gs sends totals.ret */
+      t.ret && t.ret.d1 ? card(TX.ret || "Coming back", "다시 온 비율", el("div", null,
+        el("div", {class: "sttiles"}, ...[["d1", TX.rD1 || "Next day", "다음 날 다시"], ["d7", TX.rD7 || "Within 7 days", "7일 안에 다시"], ["d30", TX.rD30 || "After 30 days", "30일 뒤에도"]].map(([k, en, ko]) => { const a = t.ret[k] || [0, 0];
+          return tile(a[1] ? Math.round(100 * a[0] / a[1]) + "%" : "–", en, ko, fmt(a[0]) + " / " + fmt(a[1])); }), tile(fmt(t.ret.wau), TX.rWau || "Studied this week", "최근 7일 학습자")),
+        t.ret.weeks && t.ret.weeks.length ? el("table", {class: "stret", style: "width:100%;border-collapse:collapse;margin-top:12px;font-size:13.5px;text-align:right"},
+          el("tr", {style: "color:var(--muted)"}, el("th", {style: "text-align:left;font-weight:600;padding:4px 6px"}, TX.rWeek || "First week", " ", el("span", {class: "ko"}, "처음 온 주")), el("th", {style: "padding:4px 6px"}, el("span", {class: "ko"}, "학습자")), el("th", {style: "padding:4px 6px"}, el("span", {class: "ko"}, "다음 날")), el("th", {style: "padding:4px 6px"}, el("span", {class: "ko"}, "7일 안"))),
+          ...t.ret.weeks.slice().reverse().map(r => el("tr", {style: "border-top:1px solid var(--line)"}, el("td", {style: "text-align:left;padding:5px 6px"}, r[0].slice(5).replace("-", "/") + " ~"), el("td", {style: "padding:5px 6px"}, fmt(r[1])), el("td", {style: "padding:5px 6px;font-weight:700"}, r[2] == null ? "–" : r[2] + "%"), el("td", {style: "padding:5px 6px;font-weight:700"}, r[3] == null ? "–" : r[3] + "%")))) : null,
+        el("p", {class: "stnote"}, TX.rNote || "Learners who studied at least one lesson for 1 minute. A week's numbers show only once enough days have passed.", " ", el("span", {class: "ko"}, "1분 이상 공부한 학습자 기준. 날짜가 충분히 지난 사람만 셉니다."))), true) : null,
       d.daily && d.daily.length ? card(TX.daily, "날마다", timeChart(d.daily, TX.cLearners, TX.cLessons), true) : null,
       d.monthly && d.monthly.length > 1 ? card(TX.monthly, "달마다", timeChart(d.monthly, TX.cLearners, TX.cLessons), true) : null,
       d.top && d.top.length ? card(TX.top, "많이 본 묶음", hbars(d.top.slice(0, 10).map(r => { const ti = titles.get(r[0]); return [ti ? ti[0] : r[0], r[1], AC[r[0].split("-")[0]], (ti && ti[1] ? ti[1] + " · " : "") + r[0]]; })), true) : null,
