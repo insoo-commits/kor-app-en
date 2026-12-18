@@ -174,6 +174,19 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 document.addEventListener("keydown", e => { if (RV && e.key === "Escape"){ RV = null; stopPlay(); rvDraw(); draw(); } else if (RV && RV.qs && !RV.done && /^[1-4]$/.test(e.key)){ const q = RV.qs[RV.at]; if (q && RV.pick == null){ e.preventDefault(); e.stopPropagation(); rvAnswer(q.opts[+e.key - 1]); } } else if (RV && RV.pick != null && !RV.done && e.key === "Enter"){ e.preventDefault(); rvNext(); } }, true);
 addEventListener("storage", e => { if (e.key && e.key.indexOf(LK + "game") === 0) draw(); });
 addEventListener("hashchange", () => setTimeout(draw, 50));
+/* RYU 2026-12-18 18:46 "PC에서 스크롤 업할 때 이 부분에서 좀 애매": a wheel/key scroll that stops between the page top and the main menu (the card half cut)
+   slides on to the page top (scrolling up) or to the menu (scrolling down). PC/mouse only; scrolls made by the app (playback) are left alone. */
+{ let dir = 0, lastY = scrollY, userAt = 0, tm = 0, busy = 0;
+  const pc = () => matchMedia("(min-width:901px) and (pointer:fine)").matches;
+  const mark = () => { userAt = Date.now(); };
+  addEventListener("wheel", mark, {passive: true}); addEventListener("keydown", e => { if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key)) mark(); });
+  const settle = () => { if (busy || !pc() || RV || Date.now() - userAt > 900 || H.classList.contains("gmon")) return;
+    const mb = document.querySelector("#app .menubox"), bx = $("today"); if (!mb || !bx) return;
+    const y1 = Math.round(mb.getBoundingClientRect().top + scrollY - 8), y = scrollY;
+    if (y <= 2 || y >= y1 - 2) return;
+    const to = dir < 0 ? 0 : dir > 0 ? y1 : (y < y1 / 2 ? 0 : y1);
+    busy = 1; scrollTo({top: to, behavior: "smooth"}); setTimeout(() => { busy = 0; }, 600); };
+  addEventListener("scroll", () => { const y = scrollY; if (y !== lastY) dir = y < lastY ? -1 : 1; lastY = y; clearTimeout(tm); tm = setTimeout(settle, 160); }, {passive: true}); }
 window.JC_TODAY = {draw, review: rvStart, streak: streakInfo, srs: () => SR, toast};
 try { drawMine(); } catch (e) { draw(); }   // 내 학습 again, now with the rest-day streak
 [300, 1500].forEach(ms => setTimeout(draw, ms));
