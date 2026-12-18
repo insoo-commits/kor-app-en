@@ -47,6 +47,13 @@ def spoken(clip):
     return "".join(VOWEL.get(ch, ch) for ch in t).replace('"', "")
 
 
+def rate_of(clip):
+    """RYU 2026-12-18 (게임 듣고 고르기 "봄" sounded like "곰"): a one-syllable Korean clip is read 20% slower; RYU chose this from 4 samples."""
+    if clip["lang"] in ("ko", "km") and len(re.findall("[가-힣]", clip["text"])) == 1 and not re.search("[A-Za-z]", clip["text"]):
+        return "-20%"
+    return "+0%"
+
+
 async def make(clip, sem, proxy, failed):
     import edge_tts
     out = os.path.join(AUDIO, clip["key"] + ".mp3")
@@ -55,7 +62,7 @@ async def make(clip, sem, proxy, failed):
             fd, raw = tempfile.mkstemp(suffix=".mp3")
             os.close(fd)
             try:
-                await edge_tts.Communicate(spoken(clip), VOICE[clip["lang"]], proxy=proxy).save(raw)
+                await edge_tts.Communicate(spoken(clip), VOICE[clip["lang"]], rate=rate_of(clip), proxy=proxy).save(raw)
                 if os.path.getsize(raw) < 200:
                     raise RuntimeError("empty audio")
                 tmp = out + ".part"
@@ -73,6 +80,7 @@ async def make(clip, sem, proxy, failed):
 
 async def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--remake-short", action="store_true", help="make the one-syllable Korean clips again (slower, see rate_of)")
     ap.add_argument("--lang", choices=["ko", "en", "km", "vi", "ne", "mn", "hi", "my", "lo", "zh", "uz", "bn"])
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=4)
@@ -94,6 +102,8 @@ async def main():
     todo = [c for c in todo if c["lang"] != "uz" or c["text"] not in en_txt]
     if a.all:
         todo = todo_all
+    if a.remake_short:
+        todo = [c for c in clips if (not a.lang or c["lang"] == a.lang) and rate_of(c) != "+0%"]
     if a.limit:
         todo = todo[: a.limit]
     print(f"{len(clips)} clips in the list, {len(todo)} to make")
