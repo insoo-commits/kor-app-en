@@ -19,13 +19,14 @@ function rvStar(r, btn){ const on = rvKnown(r); S.star = S.star || {}; rvKeys(r)
 function rvIntro(b){ const n = b.rv.length, nl = b.nl || 0;
   b.i = ["이 분류 " + nl + "묶음에서 배운 낱말 " + n + "개를 난이도별로 다시 봐요. 알게 된 낱말에 ★ 하면 숨기고, 아직 모르는 낱말만 볼 수 있어요.",
     "Review the " + n + " words from the " + nl + " lessons of this group, by level. Mark ★ on the words you now know, then hide them to see only the ones you don't know yet."]; }
-/* v1.170.0 = SW v1.198.0 (RYU 2026-12-17 "외우기 쉬운 순서로"): inside each level, words that belong together sit side by side — a word is followed by the
-   words linked to it (related words ↔ ≈ + ≠ either way, one built from the other, same first meaning), then the next easiest word starts the next cluster */
+/* v1.185.0 = SW v1.214.0 (RYU 2026-12-18 "단어 순서는 묶음순서로 하되 비교나 관련되는 사항들은 서로 가까이"): words keep lesson order (b.rv is built in lesson order);
+   a word is followed at once by the later words linked to it (related words ↔ ≈ + ≠ either way, one built from the other, same first meaning), and those by their
+   own links (2 steps), then the list goes on in lesson order. Levels only filter this one list. (v1.170.0 = SW v1.198.0 sorted each level by difficulty first.) */
 function rvOrder(b){ if (b._ord) return b._ord; const rows = b.rv, at = new Map(rows.map(r => [r[0], r])), ix = new Map(rows.map((r, i) => [r, i])), ln = new Map(rows.map(r => [r, new Set()]));
-  const mk = r => String(r[2] || "").split(/[,;(]/)[0].trim().toLowerCase(), lk = (x, y) => { if (x && y && x !== y && x[3] === y[3]){ ln.get(x).add(y); ln.get(y).add(x); } };
+  const mk = r => String(r[2] || "").split(/[,;(]/)[0].trim().toLowerCase(), lk = (x, y) => { if (x && y && x !== y){ ln.get(x).add(y); ln.get(y).add(x); } };
   rows.forEach(r => { for (const e of r[6] || []) lk(r, at.get(e[1])); const m = mk(r); for (const o of rows){ if (o === r) continue; if ((r[0].length > 1 && o[0].length > r[0].length && o[0].includes(r[0])) || (m && mk(o) === m)) lk(r, o); } });
-  const out = [], done = new Set(), put = r => { if (done.has(r)) return; done.add(r); out.push(r); [...ln.get(r)].filter(o => !done.has(o)).sort((x, y) => ix.get(x) - ix.get(y)).forEach(put); };
-  rows.forEach(put); return b._ord = out; }
+  const out = [], done = new Set(), put = (r, d) => { if (done.has(r)) return; done.add(r); out.push(r); if (d < 2) [...ln.get(r)].filter(o => !done.has(o)).sort((x, y) => ix.get(x) - ix.get(y)).forEach(o => put(o, d + 1)); };
+  rows.forEach(r => put(r, 0)); return b._ord = out; }
 /* v1.170.0 = SW v1.176.1/v1.199.0: 묶음 · 연속 play opens every folded phone row first (the key sentences are inside), also on the next 종합정리 of 연속 */
 function rvOpenAll(){ if (!document.documentElement.classList.contains("rvon")) return; document.querySelectorAll("#view .rvw .rr:not(.rh)").forEach(r => { r.classList.add("open"); RVOPEN.add(r.dataset.rvw); }); }
 function rvListPlay(){ const m = ($("ctlrep") || {}).dataset; return !!(m && (m.on === "bundle" || m.on === "chain")); }

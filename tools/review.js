@@ -59,8 +59,10 @@ function plan(BY, M, so){
       if (!r.rel.length) r.rel = (FALL.get(k) || []).slice(0, 3);
       seen.set(k, r); rows.push(r); }));
     const pr = (key, inv) => { const v = rows.map(r => r[key]).sort((x, y) => x - y); rows.forEach(r => { const i = v.indexOf(r[key]), j = v.lastIndexOf(r[key]), p = v.length > 1 ? ((i + j) / 2) / (v.length - 1) : 0; r[key + "P"] = inv ? 1 - p : p; }); };
-    pr("f", 1); pr("syl"); pr("pos"); rows.forEach(r => r.sc = .5 * r.fP + .3 * r.sylP + .2 * r.posP); rows.sort((x, y) => x.sc - y.sc);
+    rows.forEach((r, i) => r.o = i); pr("f", 1); pr("syl"); pr("pos"); rows.forEach(r => r.sc = .5 * r.fP + .3 * r.sylP + .2 * r.posP); rows.sort((x, y) => x.sc - y.sc);
     const N = rows.length; rows.forEach((r, i) => r.lv = i < N / 3 ? 0 : i < 2 * N / 3 ? 1 : 2);
+    /* v1.185.0 = SW v1.214.0 (RYU 2026-12-18 "단어 순서는 묶음순서로"): after the levels are set, the rows go back to lesson order (rvOrder then pulls related words close) */
+    rows.sort((x, y) => x.o - y.o);
     out[s] = {a, rows, n: lessons.length};
   }
   return out;
