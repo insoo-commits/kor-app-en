@@ -44,7 +44,9 @@ const words = b => { const o = [], seen = new Set(), add = w => { const ko = Str
 /* RYU 2026-12-18 (iPhone "소리가 안나와"): a word with no recorded clip (e.g. "-에 대한") fell back to the device voice, which an iPhone in silent mode does not play.
    듣고 고르기 only asks words that have a clip. */
 const hasK = ko => { try { return !window.AUDIO_INDEX || !!AUDIO_INDEX[clipKey("ko", cleanKo(ko))]; } catch (e) { return true; } };
-function lsQs(b, pool, n, r){ const own = words(b).filter(x => x.ko.length > 0 && hasK(x.ko)), all = words(b).filter(x => x.ko.length > 0).concat(pool || []);
+/* RYU 2026-12-18 "음성문제는 가급적 한 글자가 아닌 두 글자 이상": one-syllable words (봄/곰, 불/풀) are easy to mishear, so they are asked only when a lesson has nothing longer */
+const syl = ko => (ko.match(/[가-힣]/g) || []).length;
+function lsQs(b, pool, n, r){ const own0 = words(b).filter(x => x.ko.length > 0 && hasK(x.ko)), own2 = own0.filter(x => syl(x.ko) >= 2), own = own2.length ? own2 : own0, all = words(b).filter(x => x.ko.length > 0).concat(pool || []);
   const out = [], used = new Set();
   for (const it of mix(own, r)){ if (out.length >= n) break; if (used.has(it.lo)) continue; used.add(it.lo);
     const seen = new Set([it.lo, it.ko]), wrong = [];
