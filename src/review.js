@@ -100,3 +100,15 @@ document.addEventListener("keydown", e => {
   const b = stBtn(); if (!b) return; e.preventDefault(); b.click();
   requestAnimationFrame(() => { const n = stBtn(); if (!n) return; n.classList.remove("vpop"); void n.offsetWidth; n.classList.add("vpop"); setTimeout(() => n.classList.remove("vpop"), 600); });
 }, true);
+/* v1.189.0 (RYU 2026-12-18 "[] 로 하자", = SpeakWorld v1.216.0): [ ] = previous / next 종합정리 (-99), wraps; from any other lesson both keys go to the 종합정리
+   of that lesson's own group first. e.code, so it works with the Korean IME on. < > stay lesson steps (core keys). */
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !(e.code === "BracketLeft" || e.code === "BracketRight")) return;
+  const t = e.target, tn = t && t.tagName; if (tn === "INPUT" || tn === "TEXTAREA" || tn === "SELECT" || (t && t.isContentEditable)) return;
+  if (document.getElementById("kbhelp") || document.getElementById("lsets") || document.querySelector("#intro:not([hidden])")) return;
+  const cur = S.code, i = byCode.get(cur); if (i == null) return;
+  const nx = e.code === "BracketRight"; let to = null;
+  if (!/-99$/.test(cur)){ const own = cur.replace(/-[^-]+$/, "") + "-99"; if (byCode.has(own)) to = own; }
+  if (!to){ for (let k = 1; k < IDX.length; k++){ const r = IDX[(i + (nx ? k : -k) + IDX.length * 2) % IDX.length]; if (/-99$/.test(r[0])){ to = r[0]; break; } } }
+  if (!to || to === cur) return; e.preventDefault(); e.stopPropagation(); try { stopPlay(); } catch (x) {} goKeep(to); window.scrollTo(0, 0);
+}, true);

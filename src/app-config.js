@@ -39,7 +39,7 @@ window.APPCFG = {
   },
   keys: { title: "Keyboard shortcuts",          /* core keys: the H help card */
     rows: [["Space", "Pause · Resume (idle: play lesson)", "일시정지 · 재개"], ["C", "Play all lessons", "연속 재생"], ["M", "Play lesson", "묶음 재생"],
-          ["Esc", "Stop", "정지"], ["← →", "Previous · next line", "이전 · 다음 문장"], ["< >  (, .)", "Previous · next lesson", "이전 · 다음 묶음"],
+          ["Esc", "Stop", "정지"], ["← →", "Previous · next line", "이전 · 다음 문장"], ["< >  (, .)", "Previous · next lesson", "이전 · 다음 묶음"], ["[  ]", "Previous · next group review", "이전 · 다음 종합정리"],
           ["K", "English voice on · off", "영어 음성 켜기 · 끄기"], ["1 ~ 5, 0", "Times (0 = ∞)", "반복 횟수 (0 = ∞)"], ["-  =", "Slower · faster", "배속"],
           ["S W Q G", "Sentences · Words · Quiz · Game", "문장 · 단어 · 퀴즈 · 게임"], ["V", "Star ★ on · off (playing or tapped word)", "별표 켜기 · 끄기"], ["O", "Settings (⚙) · open · close", "학습 설정"], ["/  ?", "Search · Translate", "찾기 · 번역"], ["H", "Show · hide this list", "단축키 목록"]] },
   menu: { follow: true },       /* core menu: the row scrolls to show the pressed button */
