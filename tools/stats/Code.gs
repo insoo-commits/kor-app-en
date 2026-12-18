@@ -244,7 +244,10 @@ function rank_(p) {
     return {n: L.length, me: me + 1, rows: out, top: top};
   };
   return {ok: true, d: list(function (r) { return rkDays_(r[4])[dk] || 0; }), w: list(function (r) { var m = rkDays_(r[4]), s = 0; win.forEach(function (d) { s += m[d] || 0; }); return s; }),
-    a: list(function (r) { return Number(r[6]) || 0; })};
+    a: list(function (r) { return Number(r[6]) || 0; }),
+    /* v1.188.0 (RYU 2026-12-19, = SpeakWorld v1.216.0): my own merged day map (bigger number per day from every linked device),
+       so the app's 7-day bars and today ring never show less than the ranking does */
+    my: (function () { var m = rkDays_(row[4]), o = {}; win.forEach(function (d) { if (m[d]) o[d] = m[d]; }); return o; })()};
 }
 
 /* v1.126.0: the seed runs once more (rankSeed=3) and turns every row into a day map for the last-7-days ranking.

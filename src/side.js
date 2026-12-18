@@ -45,7 +45,11 @@ const RKK = "rank", RMK = "rkm", RKMS = {d: "Today", w: "7 days", a: "All"};
 let RK = store.get(RKK, null), RM = store.get(RMK, "w"), rkAt = 0, rkBusy = 0, rkFail = 0; const rk0 = Date.now(); if (!RKMS[RM]) RM = "w";
 const last7 = () => { const o = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); o.push(MINE.day(x)); } return o; };
 let O = {t: 0, n: 0, d: {}};   // other linked devices' own time / days / visits (sync below)
-const allDays = () => { const DD = Object.assign({}, T.d); for (const k in O.d) DD[k] = (DD[k] || 0) + O.d[k]; return DD; };
+/* v1.188.0 (RYU 2026-12-19 "Jey 도 문제 있으면 고쳐줘", = SpeakWorld v1.216.0): a day's seconds = this device + linked devices, and never less than
+   the ranking sheet's copy of that day (RK.my: Code.gs keeps the bigger number per day from every linked device). So when another device's
+   sync row is late, the 7-day bars, today's ring and the ranking show the same time. */
+const svDay = k => { const m = RK && RK.my; return m && +m[k] > 0 ? +m[k] : 0; }, daySec = k => Math.max((T.d[k] || 0) + (O.d[k] || 0), svDay(k));
+const allDays = () => { const DD = Object.assign({}, T.d); for (const k in O.d) DD[k] = (DD[k] || 0) + O.d[k]; if (RK && RK.my) for (const k in RK.my) if (/^\d{4}-\d\d-\d\d$/.test(k)) DD[k] = Math.max(DD[k] || 0, +RK.my[k] || 0); return DD; };
 const mySec = () => { const td = day(), DD = allDays(), dd = {}; let w = 0; last7().forEach(k => { if (DD[k]){ dd[k] = Math.round(DD[k]); w += DD[k]; } }); return {d: DD[td] || 0, w, a: T.t + O.t, dd}; };
 /* v1.180.2 (RYU 2026-12-18, 점검 5번): the stats server unreachable (school wifi, slow server, error) left "순위를 불러오는 중" for ever.
    A failure or 15 s without an answer now says so; the next try (online / page back on screen) clears it. A saved ranking still shows first. */
@@ -53,7 +57,7 @@ const rkMsg = () => !navigator.onLine ? "The ranking shows when you are online."
 function rank(f){ if (rkBusy || !STATS_URL || !navigator.onLine || local() || (!f && (!L || L.hidden))) return;
   const id = ST.meta().id, g = syncState(), k = okCode(g.code) ? g.code : id; if (!k) return; const m = mySec(); rkBusy = 1; rkAt = Date.now(); const tmo = setTimeout(() => { if (rkBusy){ rkFail = 1; key = ""; draw(); } }, 15000);
   fetch(STATS_URL + "?rank=1&tl=" + TL + "&k=" + encodeURIComponent(k) + "&id=" + encodeURIComponent(id || "") + "&dk=" + day() + "&ds=" + Math.round(m.d) + "&dd=" + encodeURIComponent(JSON.stringify(m.dd)) + "&t=" + Math.round(m.a), {cache: "no-store"})
-    .then(r => r.json()).then(o => { rkBusy = 0; clearTimeout(tmo); if (!o || !o.ok){ rkFail = 1; key = ""; draw(); return; } rkFail = 0; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a}; store.set(RKK, RK); key = ""; draw(); document.dispatchEvent(new Event("jcrank")); }).catch(() => { rkBusy = 0; clearTimeout(tmo); rkFail = 1; key = ""; draw(); }); }
+    .then(r => r.json()).then(o => { rkBusy = 0; clearTimeout(tmo); if (!o || !o.ok){ rkFail = 1; key = ""; draw(); return; } rkFail = 0; RK = {at: Date.now(), dk: day(), v: 2, d: o.d, w: o.w, a: o.a, my: o.my && typeof o.my === "object" ? o.my : null}; store.set(RKK, RK); key = ""; draw(); document.dispatchEvent(new Event("jcrank")); }).catch(() => { rkBusy = 0; clearTimeout(tmo); rkFail = 1; key = ""; draw(); }); }
 /* all JeyCampus learners (the 학습 통계 "All languages" number), asked at most every 6 h */
 const CNT = "sidecnt"; let CN = store.get(CNT, null);
 function count(){ if (!STATS_URL || !navigator.onLine || local() || (CN && Date.now() - CN.at < 6 * 3600e3)) return;
@@ -69,7 +73,7 @@ const goalOf = ts => ts < 1800 ? 1800 : ts < 3600 ? 3600 : (Math.floor(ts / 3600
 const gName = g => g < 3600 ? (g / 60) + "분" : (g / 3600) + "시간";
 // v1.155.3 (RYU): last reached goal ✓ + the next goal unchecked, right-aligned
 const gChips = ts => goalsDone(ts).slice(-1).map(x => `<i>${gName(x)} ✓</i>`).join("") + `<i class="nx">${gName(goalOf(ts))}</i>`;
-const tdSec = () => (T.d[day()] || 0) + (O.d[day()] || 0);
+const tdSec = () => daySec(day());
 const AN = {고래: "🐳", 토끼: "🐰", 사슴: "🦌", 여우: "🦊", 참새: "🐦", 수달: "🦦", 펭귄: "🐧", 판다: "🐼", 거북: "🐢", 오리: "🦆", 나비: "🦋", 하마: "🦛", 기린: "🦒", 사자: "🦁", 곰: "🐻", 다람쥐: "🐿️", 돌고래: "🐬", 부엉이: "🦉", 코끼리: "🐘", 고양이: "🐱", 강아지: "🐶", 햄스터: "🐹", 앵무새: "🦜", 두루미: "🕊️", 반딧불: "✨", 개구리: "🐸", 문어: "🐙", 해마: "🐠", 너구리: "🦝", 오소리: "🦡", 고슴도치: "🦔", 알파카: "🦙"};
 const anm = n => String(n || "").split(" ")[0], av = (nm, me, c) => me ? `<span class="sk-av me ${c || ""}">나</span>` : `<span class="sk-av ${c || ""}" title="${esc(nm)}">${AN[anm(nm)] || esc(anm(nm).slice(0, 1))}</span>`;
 const SKI = {book: '<path d="M3 5.5h6a2.5 2.5 0 0 1 2.5 2.5v11a2 2 0 0 0-2-2H3z"/><path d="M21 5.5h-6a2.5 2.5 0 0 0-2.5 2.5v11a2 2 0 0 1 2-2H21z"/>', quiz: '<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/>',
@@ -143,7 +147,7 @@ function left(){ if (window.GDSIDE && GDSIDE.on()) return GDSIDE.left();   /* �
     `<div class="s w">${tdn ? esc(tk("{n} learners studied today", {n: NF(tdn)})) + " · " : ""}${esc(tk("counted from {d}", {d: new Date(T.s + "T12:00:00").toLocaleDateString("ko-KR", {month: "short", day: "numeric"})}))}${T.past >= 60 ? " " + esc(tk("(earlier {n} min from usage records)", {n: NF(Math.round(T.past / 60))})) : ""}</div></div>`; }
 const wd = x => { try { return x.toLocaleDateString("ko-KR", {weekday: "narrow"}); } catch (e) { return "SMTWTFS"[x.getDay()]; } };
 function right(){ if (window.GDSIDE && GDSIDE.on()) return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` + GDSIDE.right();   /* … and the path they chose */
-  const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), ((T.d[k] || 0) + (O.d[k] || 0)) / 60, k === td]); }
+  const t = today(), td = day(), wk = []; for (let i = 6; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); wk.push([wd(x), daySec(k) / 60, k === td]); }
   const mx = Math.max(10, ...wk.map(w => w[1])), wsum = wk.reduce((a, w) => a + w[1], 0) * 60, nl = Object.keys(t.s || {}).length;
   return `<div class="sc"><div class="hd">${esc(tk("Time now"))}<span class="sdt" data-sdate></span></div>${CK2.html()}</div>` +
     rkCard() +
@@ -198,7 +202,7 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
   if (!R || R.hidden) return; const q = x => R.querySelector(x) || L.querySelector(x);
   const c = q("[data-sclk]"); if (c) CK2.draw(c, d);   /* v1.154.0: 고향 + 서울 (was one clock with seconds) */
   const dt = q("[data-sdate]"); if (dt){ let s2 = ""; try { s2 = `${d.getMonth() + 1}월 ${d.getDate()}일`; } catch (e) { s2 = d.toDateString(); } if (dt.textContent !== s2) dt.textContent = s2; }
-  const tm = q("[data-stmr]"), ts = (T.d[day()] || 0) + (O.d[day()] || 0); /* v1.161.0 (RYU 2026-12-13, = SpeakWorld v1.174.0): hours:minutes big, seconds small so the time fits the ring past one hour; 2-digit hours one step smaller */ if (tm){ const hh = Math.floor(ts / 3600), v = `${hh}:${p2(Math.floor(ts / 60) % 60)}<small>:${p2(ts % 60)}</small>`; if (tm.innerHTML !== v){ tm.innerHTML = v; tm.classList.toggle("h2", hh >= 10); } }
+  const tm = q("[data-stmr]"), ts = Math.round(daySec(day())); /* v1.161.0 (RYU 2026-12-13, = SpeakWorld v1.174.0): hours:minutes big, seconds small so the time fits the ring past one hour; 2-digit hours one step smaller */ if (tm){ const hh = Math.floor(ts / 3600), v = `${hh}:${p2(Math.floor(ts / 60) % 60)}<small>:${p2(ts % 60)}</small>`; if (tm.innerHTML !== v){ tm.innerHTML = v; tm.classList.toggle("h2", hh >= 10); } }
   { const rg = q("[data-sring]"); if (rg){ const c = +rg.dataset.c, p = Math.min(1, ts / goalOf(ts)); rg.setAttribute("stroke-dasharray", `${(c * p).toFixed(2)} ${c}`); rg.setAttribute("opacity", p > 0 ? "1" : "0"); }
     const lf = q("[data-sleft]"); if (lf){ const m = Math.ceil((goalOf(ts) - ts) / 60), v = m + "분"; if (lf.textContent !== v) lf.textContent = v; lf.classList.toggle("ok", m <= 0); }
     const gl = q("[data-sgoal]"); if (gl){ const v = "목표 " + gName(goalOf(ts)); if (gl.textContent !== v) gl.textContent = v; }
@@ -257,7 +261,13 @@ function follow(recs, devs){ let best = null; (recs || []).forEach(x => { if (!x
   const d = (devs || []).find(v => v.id === best.id); tip(tx("Opened the lesson you were studying on {d}", {d: d ? dname(d.dev, d.os) : tx("another device")})); }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) fresh = 1; });
 function mine(){ stamp(); const r = SIDEP.rec(), sd = {}; for (const k in S.star || {}) sd[k] = S.star[k];
-  return {v: 1, seen: S.seen || {}, days: S.days || [], star: SS, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: (r.r || []).slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})}; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  /* v1.188.0 (= SpeakWorld v1.216.0, RYU 2026-12-19): Code.gs refuses a row over 45,000 characters and the post is no-cors, so a big record
+     silently stopped reaching the other devices. Minute ranges only for the last 8 days (older overlap stays in "syov"), removed ★ only for
+     60 days, and if still too big: fewer ranges, then no removed ★ — study time (t, td) always goes. */
+  const lo = Math.floor(Date.now() / 60e3) - 8 * 1440, rs = (r.r || []).filter(x => x[1] >= lo), old = Date.now() - 60 * 864e5, st = {}; for (const k in SS) if (SS[k] > 0 || -SS[k] > old) st[k] = SS[k];
+  const o = {v: 1, seen: S.seen || {}, days: S.days || [], star: st, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: rs.slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})};   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  const big = () => JSON.stringify(o).length > 42000;
+  if (big()) o.r = rs.slice(-400); if (big()) o.r = rs.slice(-100); if (big()){ o.star = {}; for (const k in st) if (st[k] > 0) o.star[k] = st[k]; } if (big()) o.gt = {}; if (big()) o.r = []; return o; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
 /* join other devices' rows into this one; O = their own time / days / visits */
 function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
   (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
