@@ -34,7 +34,8 @@ let D = st.get(CK + "-me", null), T = null, BUSY = 0, ERR = "", MODE = "", SORT 
 if (D && (!C.s || !D.c || D.c.code !== C.s.code)) D = null;
 
 /* ---- server ---- */
-async function call(a, o){ const u = URL0(); if (!u || !navigator.onLine){ const e = new Error("offline"); e.code = "offline"; throw e; }
+/* v1.192.1: Apps Script reserves the URL parameter names "c" and "sid" (Google answers 400 before the script runs), so the class code goes as "cd" */
+async function call(a, o){ if (o && o.c != null){ o = Object.assign({}, o, {cd: o.c}); delete o.c; } const u = URL0(); if (!u || !navigator.onLine){ const e = new Error("offline"); e.code = "offline"; throw e; }
   const q = Object.entries(Object.assign({cls: 1, a}, o)).filter(([, v]) => v != null && v !== "").map(([k, v]) => k + "=" + encodeURIComponent(typeof v === "object" ? JSON.stringify(v) : v)).join("&");
   const r = await fetch(u + (u.includes("?") ? "&" : "?") + q, {cache: "no-store"}); const j = await r.json(); if (!j || !j.ok){ const e = new Error((j && j.err) || "bad"); e.code = (j && j.err) || "bad"; throw e; } return j; }
 const pk = () => window.JC_GAME && JC_GAME.pkey ? JC_GAME.pkey() : (ST.meta().id || "");
