@@ -4309,7 +4309,7 @@ function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), 
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
     <div class="gcard2">${head("묶음 게임 최고 점수", esc(U("Best scores in lessons")))}<ol class="gmtop">${bests.map(([k, o]) => { const g = GAMES.find(x => x.id === k.split(":")[0]); return `<li><span class="rk sm" aria-hidden="true">${g ? g.em : ""}</span><span class="nm"><b class="ko">${esc(lessonName(k))}</b><small class="ko">${esc(g ? g.ko : "")}</small></span><span class="pt"><b>${NF(o.s)}</b></span></li>`; }).join("") || `<li class="none">${esc(U("Open a lesson and press 게임 next to 퀴즈."))}</li>`}</ol></div></div>`; }
 function page(){ const v = $("view"); if (!v || !GMq()) return;
-  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
+  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : PSUB === 4 ? xwCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
@@ -4317,7 +4317,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
-  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"], ["05", "낱말 퍼즐"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
@@ -4386,6 +4386,108 @@ async function dareClick(k){
     if (b) b.textContent = ok ? "✓ " + U("Copied") : U("Could not copy. Select the link and copy it."); try { ST.log("dare", "copy", o.s); } catch (e) {} }
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("gdsh")){ e.preventDefault(); e.stopImmediatePropagation(); dareClose(); } }, true);
+/* ---- 낱말 퍼즐 (crossword) 시안 (RYU 2026-12-19 "게임마당에 크로스워드 퍼즐 만들어 줄래. 시안줘"): 게임마당 5th sub.
+   One cell = one Hangul syllable (as Korean crosswords do). RYU 2026-12-19 "풀 때마다 달라지면 좋겠음 … 난이도 · 문제 영역 선택": a new random puzzle
+   every time, from the menu the learner picks (or all), at the level they pick (XLV: words, syllables, decoy tiles, 🔊 hint). Clue = meaning in the explanation language + 🔊. No Korean keyboard needed: the selected word's
+   syllables (+ 4 decoys) come up as tiles to tap. Right word → green + its sound. 💡 shows one syllable (−3 points). */
+const XN = 9;
+let XW = null, XO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-xw", {}));
+const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, dec: 2, say: 0, d: "5 words · 2–3 syllables · free 🔊"}, {ko: "보통", en: "Normal", n: 7, mx: 4, dec: 4, say: 2, d: "7 words · 🔊 costs 2 points"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, dec: 6, say: -1, d: "10 words · more decoy tiles · no 🔊"}];
+const XAREAS = ["K2", "K7", "K4", "K5", "K6", "TP"];
+function xwBuild(pool, r, maxW, mxs){ const cand = mix(pool.filter(w => new RegExp("^[가-힣]{2," + (mxs || 4) + "}$").test(w.ko) && hasK(w.ko) && w.lo.length <= 46), r);
+  let best = null;
+  for (let t = 0; t < 14; t++){ const g = {}, P = [], used = new Set(), at = (x, y) => g[x + "," + y];
+    const fits = (w, x, y, d) => { const s = [...w.ko], dx = d ? 0 : 1, dy = d ? 1 : 0; let hit = 0;
+      if (at(x - dx, y - dy) || at(x + dx * s.length, y + dy * s.length)) return -1;
+      for (let i = 0; i < s.length; i++){ const cx = x + dx * i, cy = y + dy * i, c = at(cx, cy);
+        if (c){ if (c.s !== s[i] || c[d ? "d" : "a"]) return -1; hit++; }
+        else if (at(cx + dy, cy + dx) || at(cx - dy, cy - dx)) return -1; }
+      const xs = Object.keys(g).map(k => +k.split(",")[0]).concat([x, x + dx * (s.length - 1)]), ys = Object.keys(g).map(k => +k.split(",")[1]).concat([y, y + dy * (s.length - 1)]);
+      if (Math.max(...xs) - Math.min(...xs) >= XN || Math.max(...ys) - Math.min(...ys) >= XN) return -1; return hit; };
+    const put = (w, x, y, d) => { [...w.ko].forEach((s, i) => { const k = (x + (d ? 0 : i)) + "," + (y + (d ? i : 0)); g[k] = g[k] || {s}; g[k][d ? "d" : "a"] = 1; }); P.push({w, x, y, d}); used.add(w.ko); };
+    const L = mix(cand, r), first = L.find(w => syl(w.ko) >= 3) || L[0]; if (!first) return null; put(first, 0, 0, 0);
+    for (let k = 0; k < 400 && P.length < maxW; k++){ let pick = null;
+      for (const w of L){ if (used.has(w.ko)) continue; const s = [...w.ko];
+        for (const key in g){ const [gx, gy] = key.split(",").map(Number), c = g[key]; if (c.a && c.d) continue;
+          s.forEach((ch, i) => { if (ch !== c.s) return; const d = c.a ? 1 : 0, x = gx - (d ? 0 : i), y = gy - (d ? i : 0), h = fits(w, x, y, d); if (h > 0 && (!pick || h + r() * .5 > pick.h)) pick = {w, x, y, d, h: h + r() * .5}; }); }
+        if (pick && pick.h >= 2) break; }
+      if (!pick) break; put(pick.w, pick.x, pick.y, pick.d); }
+    if (!best || P.length > best.P.length) best = {g, P}; if (P.length >= maxW) break; }
+  if (!best || best.P.length < 4) return null;
+  const xs = Object.keys(best.g).map(k => +k.split(",")[0]), ys = Object.keys(best.g).map(k => +k.split(",")[1]), x0 = Math.min(...xs), y0 = Math.min(...ys);
+  const W = best.P.map(p => ({ko: p.w.ko, pr: p.w.pr, lo: p.w.lo, x: p.x - x0, y: p.y - y0, d: p.d}));
+  const starts = [...new Set(W.map(w => w.y * 100 + w.x))].sort((a, b) => a - b); W.forEach(w => { w.n = starts.indexOf(w.y * 100 + w.x) + 1; });
+  W.sort((a, b) => a.d - b.d || a.n - b.n);
+  const cells = {}; W.forEach((w, i) => [...w.ko].forEach((s, j) => { const k = (w.x + (w.d ? 0 : j)) + "," + (w.y + (w.d ? j : 0)); (cells[k] = cells[k] || {s, w: []}).w.push(i); }));
+  const decoy = mix([...new Set(pool.flatMap(w => [...w.ko.replace(/[^가-힣]/g, "")]))], r);
+  return {W, cells, cw: Math.max(...xs) - x0 + 1, ch: Math.max(...ys) - y0 + 1, decoy}; }
+async function xwStart(){ const lv = XLV[XO.lv], a = XO.a === "all" ? XAREAS[Math.floor(Math.random() * XAREAS.length)] : XO.a;
+  await loadArea(a); const L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code)), pz = xwBuild(L.flatMap(words), Math.random, Math.min(lv.n, innerWidth <= 759 ? 9 : 10), lv.mx);
+  if (!pz) return; XW = Object.assign(pz, {a, lv, fill: {}, ok: new Set(), gv: new Set(), hint: 0, cur: 0, t0: Date.now(), done: 0}); XW.tiles = xwTiles(); page(); }
+const aName = a => (AREAS.find(x => x[0] === a) || [a, a, a]);
+function xwTiles(){ const w = XW.W[XW.cur], own = [...w.ko], ks = xwKeys(XW.cur), dec = XW.decoy.filter(s => !own.includes(s)), out = own.filter((_, j) => !xwLocked(ks[j]) && !(XW.fill[ks[j]] && XW.fill[ks[j]].lock));   // syllables already open (crossing words, hints) get no tile
+  const want = out.length + XW.lv.dec; for (let i = 0; out.length < want && i < dec.length; i++){ const s = dec[(i * 7 + XW.cur * 13) % dec.length]; if (!out.includes(s)) out.push(s); }
+  return mix(out, Math.random).map(s => ({s, u: 0})); }
+const xwKeys = i => { const w = XW.W[i]; return [...w.ko].map((_, j) => (w.x + (w.d ? 0 : j)) + "," + (w.y + (w.d ? j : 0))); };
+const xwLocked = k => XW.cells[k].w.some(i => XW.ok.has(i));
+function xwSel(i){ XW.cur = i; XW.tiles = xwTiles(); XW.bad = 0; page(); }
+function xwTap(ti){ const t = XW.tiles[ti]; if (!t || t.u) return; const ks = xwKeys(XW.cur), k = ks.find(k => !XW.fill[k] && !xwLocked(k)); if (!k) return;
+  XW.fill[k] = {s: t.s, t: ti}; t.u = 1; XW.bad = 0;
+  if (ks.every(k => XW.fill[k] || xwLocked(k))){ const w = XW.W[XW.cur];
+    if (ks.every((k, j) => (XW.fill[k] ? XW.fill[k].s : XW.cells[k].s) === [...w.ko][j])){ XW.ok.add(XW.cur); ks.forEach(k => { XW.fill[k] = {s: XW.cells[k].s, lock: 1}; }); stopPlay(); say(++P.tok, w.ko);
+      return xwNext(); }
+    else { XW.bad = 1; ks.forEach(k => { if (XW.fill[k] && !XW.fill[k].lock) delete XW.fill[k]; }); XW.tiles.forEach(t => { t.u = 0; }); } }
+  page(); }
+/* RYU 2026-12-19 "풀지 못하는 문제는 답을 요구하면 색을 달리해서 틀린 문제 표시를 하면서 펼쳐져서 다음 문제를": 정답 보기 = the word opens in red, counts 0, on to the next */
+function xwNext(){ if (XW.ok.size === XW.W.length){ XW.done = 1; XW.sec = Math.round((Date.now() - XW.t0) / 1000); return page(); }
+  const nx = XW.W.findIndex((_, i) => i > XW.cur && !XW.ok.has(i)); XW.cur = nx >= 0 ? nx : XW.W.findIndex((_, i) => !XW.ok.has(i)); XW.tiles = xwTiles(); XW.bad = 0; page(); }
+function xwGive(){ const w = XW.W[XW.cur]; XW.ok.add(XW.cur); XW.gv.add(XW.cur); xwKeys(XW.cur).forEach(k => { XW.fill[k] = {s: XW.cells[k].s, lock: 1}; }); stopPlay(); say(++P.tok, w.ko); xwNext(); }
+function xwBack(){ const ks = xwKeys(XW.cur).filter(k => XW.fill[k] && !XW.fill[k].lock); const k = ks.pop(); if (!k) return; const f = XW.fill[k]; if (XW.tiles[f.t]) XW.tiles[f.t].u = 0; delete XW.fill[k]; page(); }
+function xwHint(){ const w = XW.W[XW.cur], ks = xwKeys(XW.cur), j = ks.findIndex(k => !xwLocked(k) && !(XW.fill[k] && XW.fill[k].lock)); if (j < 0) return;
+  const k = ks[j]; if (XW.fill[k] && XW.tiles[XW.fill[k].t]) XW.tiles[XW.fill[k].t].u = 0; XW.fill[k] = {s: XW.cells[k].s, lock: 1, h: 1}; XW.hint++;
+  const ti = XW.tiles.findIndex(t => !t.u && t.s === [...w.ko][j]); if (ti >= 0) XW.tiles[ti].u = 1; page(); }
+function xwCard(){ const d = today();
+  if (!XW) return `<div class="gcard2">${head("낱말 퍼즐", esc(U("Crossword")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
+    <p class="gmlead"><b>${esc(U("Fill the grid with Korean words. A new puzzle every time."))}</b><br>${esc(U("The clue is the meaning. Tap the syllable tiles to write the word, no Korean keyboard needed."))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4><div class="xwchips">${XLV.map((l, i) => `<button type="button" class="xwchip lv${i === XO.lv ? " on" : ""}" data-xwlv="${i}" aria-pressed="${i === XO.lv}"><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div><p class="xwlvd">${esc(U(XLV[XO.lv].d))}</p>
+    <h4><span class="ko">문제 영역</span> ${esc(U("Words from"))}</h4><div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === XO.a ? " on" : ""}" data-xwa="${a}" aria-pressed="${a === XO.a}"><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>
+    <button type="button" class="gmgo big" data-xw="new">▶ ${esc(U("Start a puzzle"))}</button></div>
+    <ul class="gmrule"><li><span>🧩</span>${esc(U("One box = one syllable"))}</li><li><span>🔊</span>${esc(U("Hear the word when you get it right"))}</li><li><span>💡</span>${esc(U("Stuck? A hint shows one syllable"))}</li></ul></div>`;
+  const N = XW.W.length, R1 = XW.ok.size - XW.gv.size, sc = Math.max(0, R1 * 10 - XW.hint * 3 - (XW.said || 0) * XW.lv.say);
+  if (XW.done) return `<div class="gcard2">${head("낱말 퍼즐", esc(U("Crossword")))}<div class="gmend"><img src="img/jey/jey.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(sc)}</b><span>${esc(U("/ {m} points", {m: NF(N * 10)}))}</span></div>
+    <p class="gmmsg"><b class="ko">퍼즐 완성!</b> ${esc(U("Puzzle complete!"))}</p><p class="gmst">${esc(U("{r} of {n} right", {r: R1, n: N}))} · ${esc(U("{s} s", {s: XW.sec}))}${XW.hint ? " · 💡 " + XW.hint : ""}</p>
+    <div class="xwlist done">${XW.W.map((w, i) => `<span class="ko${XW.gv.has(i) ? " gv" : ""}" data-xwsay="${esc(w.ko)}" role="button">🔊 ${esc(w.ko)}</span>`).join("")}</div>
+    <div class="gmeb"><button type="button" class="gmgo" data-xw="new">↻ ${esc(U("New puzzle"))}</button><button type="button" class="gmgo ghost" data-xw="quit">${esc(U("Change level or menu"))}</button></div></div></div>${xwGrid()}</div>`;
+  const w = XW.W[XW.cur];
+  return `<div class="gcard2 gmrun xw">${head("낱말 퍼즐", esc(U("Crossword")) + " · " + XW.lv.ko + " · " + esc(aName(XW.a)[1]), `<b>${XW.ok.size}</b>/${N} · ${esc(U("Score"))} <b>${NF(sc)}</b>`)}
+    <div class="xwbody">${xwGrid()}<div class="xwside">
+      <div class="xwclue${XW.bad ? " shake" : ""}"><span class="xwn">${w.n} ${w.d ? "세로 ↓" : "가로 →"}</span><span class="xwm">${esc(w.lo)}</span><span class="xwlen">${[...w.ko].length} ${esc(U("syllables"))}</span>${XW.lv.say >= 0 ? `<button type="button" class="xwsay" data-xw="say" aria-label="Listen">${spkSvg}${XW.lv.say ? `<small>−${XW.lv.say}</small>` : ""}</button>` : ""}</div>
+      ${XW.bad ? `<p class="gmhint">${esc(U("Not quite. Try again."))}</p>` : ""}
+      <div class="xwtiles">${XW.tiles.map((t, i) => `<button type="button" class="gblk ko${t.u ? " used" : ""}" data-xwt="${i}"${t.u ? " disabled" : ""}>${esc(t.s)}</button>`).join("")}</div>
+      <div class="xwact"><button type="button" class="gmgo ghost" data-xw="back">⌫ ${esc(U("Erase"))}</button><button type="button" class="gmgo ghost" data-xw="hint">💡 ${esc(U("Hint"))} <small>−3</small></button><button type="button" class="gmgo ghost xwgive" data-xw="give">👁 ${esc(U("Show answer"))}</button><button type="button" class="gmx" data-xw="quit" aria-label="Stop">✕</button></div>
+      <div class="xwcl">${[0, 1].map(dd => `<div><h4><span class="ko">${dd ? "세로" : "가로"}</span> ${esc(U(dd ? "Down" : "Across"))}</h4><ol>${XW.W.map((x, i) => x.d !== dd ? "" : `<li class="${i === XW.cur ? "on" : ""}${XW.ok.has(i) ? (XW.gv.has(i) ? " gv" : " ok") : ""}" data-xws="${i}" role="button"><b>${x.n}</b><span>${XW.ok.has(i) ? `<span class="ko">${XW.gv.has(i) ? "✕ " : "✓ "}${esc(x.ko)}</span> · ` : ""}${esc(x.lo)}</span></li>`).join("")}</ol></div>`).join("")}</div>
+    </div></div></div>`; }
+function xwGrid(){ const on = new Set(XW.done ? [] : xwKeys(XW.cur)), nums = {}; XW.W.forEach(w => { nums[w.x + "," + w.y] = w.n; });
+  let h = `<div class="xwg" style="--cw:${XW.cw};--ch:${XW.ch}">`;
+  for (let y = 0; y < XW.ch; y++) for (let x = 0; x < XW.cw; x++){ const k = x + "," + y, c = XW.cells[k];
+    if (!c){ h += `<i></i>`; continue; } const f = XW.fill[k], ok = xwLocked(k) || XW.done, gv = c.w.some(i => XW.gv.has(i)) && !c.w.some(i => XW.ok.has(i) && !XW.gv.has(i));
+    h += `<button type="button" class="xc${on.has(k) ? " on" : ""}${ok ? (gv ? " gv" : " ok") : ""}${f && f.h ? " hint" : ""}" data-xwc="${k}">${nums[k] ? `<em>${nums[k]}</em>` : ""}<span class="ko">${ok ? esc(c.s) : f ? esc(f.s) : ""}</span></button>`; }
+  return h + `</div>`; }
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-xwlv],[data-xwa],[data-xw],[data-xwt],[data-xwc],[data-xws],[data-xwsay]"); if (!t || !GMq()) return;
+  e.preventDefault(); e.stopPropagation(); const d = t.dataset;
+  if (d.xwlv != null || d.xwa){ if (d.xwlv != null) XO.lv = +d.xwlv; else XO.a = d.xwa; st.set(GMK + "-xw", XO); return page(); }
+  if (d.xw === "new"){ xwStart().then(() => { if (window.JC_toBox) JC_toBox(".xw"); fitRun(); }); return; }
+  if (!XW) return;
+  if (d.xw === "quit"){ XW = null; return page(); }
+  if (d.xw === "back") return xwBack();
+  if (d.xw === "hint") return xwHint();
+  if (d.xw === "give") return xwGive();
+  if (d.xw === "say"){ XW.said = (XW.said || 0) + (XW.sayW === XW.cur ? 0 : 1); XW.sayW = XW.cur; stopPlay(); say(++P.tok, XW.W[XW.cur].ko); return page(); }
+  if (d.xwsay){ stopPlay(); say(++P.tok, d.xwsay); return; }
+  if (d.xwt != null) return xwTap(+d.xwt);
+  if (d.xws != null){ if (!XW.ok.has(+d.xws)) xwSel(+d.xws); return; }
+  if (d.xwc){ const ws = XW.cells[d.xwc].w.filter(i => !XW.ok.has(i)); if (!ws.length) return; xwSel(ws.includes(XW.cur) && ws.length > 1 ? ws.find(i => i !== XW.cur) : ws[0]); }
+}, true);
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
   if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
