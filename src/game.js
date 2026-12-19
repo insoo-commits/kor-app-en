@@ -256,15 +256,17 @@ function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), 
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
     <div class="gcard2">${head("묶음 게임 최고 점수", esc(U("Best scores in lessons")))}<ol class="gmtop">${bests.map(([k, o]) => { const g = GAMES.find(x => x.id === k.split(":")[0]); return `<li><span class="rk sm" aria-hidden="true">${g ? g.em : ""}</span><span class="nm"><b class="ko">${esc(lessonName(k))}</b><small class="ko">${esc(g ? g.ko : "")}</small></span><span class="pt"><b>${NF(o.s)}</b></span></li>`; }).join("") || `<li class="none">${esc(U("Open a lesson and press 게임 next to 퀴즈."))}</li>`}</ol></div></div>`; }
 function page(){ const v = $("view"); if (!v || !GMq()) return;
-  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : PSUB === 4 ? xwCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
+  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : PSUB === 4 ? xwCard() : PSUB === 5 ? mmCard() : PSUB === 6 ? hgCard() : PSUB === 7 ? spCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
   if (!g.querySelector(".gmtab")){ const t = `<button class="group gmtab" type="button" data-gmtab="1" aria-pressed="false"><span class="gn ko">게임마당</span></button>`, a = g.querySelector(".gdtab") || g.querySelector('[data-g="TP"]'); if (a) a.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("beforeend", t); }
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
+/* PSUB ids stay the same (links, 우리 반 code use them); v1.197.0 (RYU 2026-12-20 "소메뉴 순서도 생각해 줘"): shown as 겨루기 → games from easy to hard → 내 기록 last */
+const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전"], GMORD = [0, 1, 2, 6, 5, 7, 4, 3];
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
-  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"], ["05", "낱말 퍼즐"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = GMORD.map((i, n) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${String(n + 1).padStart(2, "0")}</span><span class="name ko">${GMSUB[i]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
@@ -460,6 +462,179 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.xws != null){ if (!XW.ok.has(+d.xws)) xwSel(+d.xws); return; }
   if (d.xwc){ const ws = XW.cells[d.xwc].w.filter(i => !XW.ok.has(i)); if (!ws.length) return; xwSel(ws.includes(XW.cur) && ws.length > 1 ? ws.find(i => i !== XW.cur) : ws[0]); }
 }, true);
+/* ---- v1.197.0 (RYU 2026-12-20 "좋아, 모두 진행해"): new 게임마당 games. 06 짝 맞추기 (memory: flip cards, pair a Korean word with its meaning) and
+   07 한글 조립 (hear a word from 한글발음, build it from consonant / vowel tiles). Words, meanings and sound are the lessons' own; only screen lines are new. */
+const pickChips = (L, cur, key) => `<div class="xwchips">${L.map((l, i) => `<button type="button" class="xwchip lv${i === cur ? " xon" : ""}" data-${key}="${i}"${i === cur ? ' aria-current="true"' : ""}><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div>`;
+/* 06 짝 맞추기 */
+let MM = null, MERR = 0, MO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-mm", {}));
+const MLV = [{ko: "쉬움", en: "Easy", n: 6, c: 4}, {ko: "보통", en: "Normal", n: 8, c: 4}, {ko: "어려움", en: "Hard", n: 10, c: 5, ear: 1}];
+async function mmStart(){ const lv = MLV[MO.lv], a = MO.a === "all" ? XAREAS[Math.floor(Math.random() * XAREAS.length)] : MO.a;
+  MERR = 0; try { await loadArea(a); } catch (e) { MERR = 1; return page(); }
+  const L = (cache.get(a) || []).filter(b => !isRv(b) && !/-99$/.test(b.code)), seen = new Set(), P = [];
+  for (const w of mix(L.flatMap(b => b.info ? xwTerms(b) : words(b)), Math.random)){ if (P.length >= lv.n) break; if (syl(w.ko) < 2 || !hasK(w.ko) || w.lo.length > 30 || seen.has(w.ko) || seen.has(w.lo)) continue; seen.add(w.ko); seen.add(w.lo); P.push(w); }
+  if (P.length < lv.n){ MERR = 1; return page(); }
+  const C = mix(P.flatMap((w, i) => [{p: i, k: 1, t: w.ko}, {p: i, k: 0, t: w.lo}]), Math.random);
+  MM = {a, lv, P, C, open: [], ok: new Set(), miss: 0, t0: Date.now(), done: 0}; page(); }
+function mmTap(i){ const c = MM.C[i]; if (MM.ok.has(c.p) || MM.open.includes(i) || MM.open.length >= 2) return;
+  MM.open.push(i); if (c.k){ stopPlay(); say(++P.tok, c.t); }
+  if (MM.open.length === 2){ const [x, y] = MM.open.map(j => MM.C[j]);
+    if (x.p === y.p){ MM.ok.add(x.p); MM.open = []; MM.last = x.p; if (MM.ok.size === MM.P.length){ MM.done = 1; MM.sec = Math.round((Date.now() - MM.t0) / 1000); } }
+    else { MM.miss++; MM.bad = 1; setTimeout(() => { if (MM){ MM.open = []; MM.bad = 0; mmDraw(); } }, 1000); } }
+  mmDraw(); }
+function mmDraw(){ const old = document.querySelector("#gmp .mm"); if (!old || !MM) return page(); const t = document.createElement("div"); t.innerHTML = mmCard(); old.replaceWith(t.firstElementChild); }
+const mmScore = () => Math.max(0, MM.ok.size * 10 - MM.miss * 2);
+function mmCard(){
+  if (!MM) return `<div class="gcard2 mm">${head("짝 맞추기", esc(U("Memory match")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
+    <p class="gmlead"><b>${esc(U("Turn over two cards: a Korean word and its meaning make a pair."))}</b><br>${esc(U("You hear the word when a Korean card turns. Remember where each card is!"))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4>${pickChips(MLV, MO.lv, "mmlv")}<p class="xwlvd">${esc(U("{n} pairs · {c} cards", {n: MLV[MO.lv].n, c: MLV[MO.lv].n * 2}))}${MLV[MO.lv].ear ? " · 🔊 " + esc(U("Korean cards: sound only")) : ""}</p>
+    <h4><span class="ko">문제 영역</span> ${esc(U("Words from"))}</h4><div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === MO.a ? " xon" : ""}" data-mma="${a}"${a === MO.a ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>
+    ${MERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-mm="new">▶ ${esc(U("Start"))}</button></div>
+    <ul class="gmrule"><li><span>🃏</span>${esc(U("A pair = 10 points"))}</li><li><span>↩</span>${esc(U("Not a pair: −2, the cards turn back"))}</li><li><span>🔊</span>${esc(U("Korean cards say the word"))}</li></ul></div>`;
+  const sub = esc(U("Memory match")) + " · " + MM.lv.ko + " · " + esc(aName(MM.a)[1]);
+  if (MM.done) return `<div class="gcard2 mm">${head("짝 맞추기", sub)}<div class="gmend"><img src="img/jey/${MM.miss <= MM.P.length ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(mmScore())}</b><span>${esc(U("/ {m} points", {m: NF(MM.P.length * 10)}))}</span></div>
+    <p class="gmmsg"><b class="ko">${MM.miss <= MM.P.length / 2 ? "기억력 최고!" : "다 찾았어요!"}</b> ${esc(U(MM.miss <= MM.P.length / 2 ? "Super memory!" : "All pairs found!"))}</p><p class="gmst">${esc(U("{n} pairs", {n: MM.P.length}))} · ↩ ${MM.miss} · ${esc(U("{s} s", {s: MM.sec}))}</p>
+    <ul class="mmlist">${MM.P.map(w => `<li data-mmsay="${esc(w.ko)}" role="button"><b class="ko">🔊 ${esc(w.ko)}</b><span>${esc(w.lo)}</span></li>`).join("")}</ul>
+    <div class="gmeb"><button type="button" class="gmgo" data-mm="new">↻ ${esc(U("New cards"))}</button><button type="button" class="gmgo ghost" data-mm="quit">${esc(U("Change level or menu"))}</button></div></div></div></div>`;
+  return `<div class="gcard2 gmrun mm">${head("짝 맞추기", sub, `<b>${MM.ok.size}</b>/${MM.P.length} · ↩ ${MM.miss} · ${esc(U("Score"))} <b>${NF(mmScore())}</b>`)}
+    <div class="mmg" style="--mc:${MM.lv.c}">${MM.C.map((c, i) => { const ok = MM.ok.has(c.p), up = ok || MM.open.includes(i);
+      return `<button type="button" class="mmc${up ? " up" : ""}${ok ? " ok" : ""}${ok && c.p === MM.last ? " new" : ""}${MM.bad && MM.open.includes(i) ? " bad" : ""}${c.k ? " k" : " m"}" data-mmc="${i}"${up ? ' aria-pressed="true"' : ""}>${up ? (c.k ? (MM.lv.ear && !ok ? `<span class="mmear">${spkSvg}</span>` : `<span class="ko">${esc(c.t)}</span>`) : `<span>${esc(c.t)}</span>`) : `<span class="mmb" aria-hidden="true">?</span>`}</button>`; }).join("")}</div>
+    <div class="spft"><span>${esc(U("Find the pairs: Korean word + meaning"))}</span><button type="button" class="gmx" data-mm="quit" aria-label="Stop">✕</button></div></div>`; }
+/* 07 한글 조립 */
+const CHO = [..."ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"], JUNG = [..."ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"], JONG = ["", ..."ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"];
+const jamo = ch => { const c = ch.charCodeAt(0) - 0xAC00; return [CHO[Math.floor(c / 588)], JUNG[Math.floor(c % 588 / 28)], JONG[c % 28]]; };
+const joinJ = (a, b, z) => b ? String.fromCharCode(0xAC00 + CHO.indexOf(a) * 588 + JUNG.indexOf(b) * 28 + JONG.indexOf(z || "")) : a || "";
+const LIKE = ["ㄱㅋㄲ", "ㄷㅌㄸ", "ㅂㅍㅃ", "ㅈㅊㅉ", "ㅅㅆ", "ㄴㄹ", "ㅁㅇㄴ", "ㅓㅗ", "ㅡㅜ", "ㅐㅔ", "ㅏㅓ", "ㅕㅛ", "ㅑㅕ", "ㅢㅡㅣ", "ㅚㅙㅞ", "ㅘㅝ", "ㅟㅢ", "ㅠㅜ"];
+const HLV = [{ko: "쉬움", en: "Easy", t: 4, max: 2, jong: 0, mean: 1}, {ko: "보통", en: "Normal", t: 6, max: 3, jong: 1, mean: 1}, {ko: "어려움", en: "Hard", t: 8, max: 3, jong: 2, mean: 0}];
+const HAREAS = [["all", "전체", "All"], ["A,F", "모음", "Vowels"], ["B,E", "자음", "Consonants"], ["C,G", "받침", "Final consonants"], ["D", "단어 읽기", "Reading words"]];
+let HG = null, HERR = 0, HO = Object.assign({lv: 0, a: 0}, st.get(GMK + "-hg", {}));
+const HN = 10;
+async function hgStart(){ const lv = HLV[HO.lv], subs = HAREAS[HO.a][0] === "all" ? "ABCDEFG" : HAREAS[HO.a][0].replace(/,/g, "");
+  HERR = 0; try { await loadArea("K1"); } catch (e) { HERR = 1; return page(); }
+  const seen = new Set(); let relax = 0; const ok = w => { const s = [...w.ko]; if (!/^[가-힣]{1,3}$/.test(w.ko) || s.length > lv.max || !hasK(w.ko) || seen.has(w.ko)) return false; const J = s.map(jamo);
+    const ej = Math.min(2, lv.jong + relax);
+    if (ej === 0 && J.some(j => j[2] || "ㄲㄸㅃㅆㅉ".includes(j[0]) || !"ㅏㅓㅗㅜㅡㅣㅐㅔ".includes(j[1]))) return false;
+    if (ej === 1 && J.some(j => j[2].length && "ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ".includes(j[2]))) return false; return true; };
+  const L = (cache.get("K1") || []).filter(b => !isRv(b) && subs.includes(b.code[3])), Q = [];
+  const all = mix(L.flatMap(b => (b.w || []).map(x => ({ko: String(x[0]).trim(), pr: x[1], lo: x[2]}))), Math.random);
+  for (; relax < 2 && Q.length < HN; relax++) for (const w of all){ if (Q.length >= HN) break; if (ok(w)){ seen.add(w.ko); Q.push(w); } }   // 쉬움 + 받침: few words without a final, so finals come in (1–2 letters still)
+  if (Q.length < 5){ HERR = 1; return page(); }
+  HG = {lv: Q.some(w => [...w.ko].some(c => jamo(c)[2])) && !lv.jong ? Object.assign({}, lv, {jong: 1}) : lv, a: HO.a, Q, at: 0, sy: 0, st: 0, put: [], res: [], hint: 0, t0: Date.now()}; hgNew(); page(); hgSay(); }
+const hgW = () => HG.Q[HG.at], hgJ = () => [...hgW().ko].map(jamo);
+function hgNew(){ HG.sy = 0; HG.st = 0; HG.put = [...hgW().ko].map(() => ["", "", ""]); HG.hs = new Set(); HG.mark = 0; hgTiles(); }
+function hgSay(){ stopPlay(); say(++P.tok, hgW().ko); }
+function hgTiles(){ const J = hgJ()[HG.sy], want = J[HG.st], n = HG.lv.t, base = HG.st === 1 ? JUNG.filter(v => HG.lv.jong || "ㅏㅓㅗㅜㅡㅣㅐㅔㅑㅕㅛㅠ".includes(v)) : CHO.filter(c => HG.st === 0 || JONG.includes(c));
+  const like = LIKE.filter(g => want && g.includes(want)).join("").replace(new RegExp("[" + (want || "") + "]", "g"), ""), o = [want || null];
+  if (HG.st === 2 && want) o.push(null);   // 받침 step: "no final" is always a choice
+  for (const x of mix([...like], Math.random).concat(mix(base, Math.random))){ if (o.length >= n) break; if (!o.includes(x) && (HG.st !== 2 || JONG.includes(x))) o.push(x); }
+  HG.tiles = mix(o, Math.random); }
+function hgTap(i){ const t = HG.tiles[i]; HG.put[HG.sy][HG.st] = t || ""; hgStep(); }
+function hgStep(){ const J = hgJ(); if (HG.st < (HG.lv.jong ? 2 : 1)) HG.st++; else { HG.st = 0; HG.sy++; }
+  if (HG.st === 2 && !HG.lv.jong){ HG.st = 0; HG.sy++; }
+  if (HG.sy >= J.length) return hgCheck(); hgTiles(); hgDraw(); }
+function hgCheck(){ const w = hgW(), got = HG.put.map(p => joinJ(...p)).join(""), ok = got === w.ko; HG.mark = ok ? 1 : -1; HG.got = got; HG.res.push({w, ok, got, h: HG.hs.size}); hgSay(); hgDraw(); }
+function hgNext(){ HG.at++; if (HG.at >= HG.Q.length){ HG.done = 1; HG.sec = Math.round((Date.now() - HG.t0) / 1000); return page(); } hgNew(); hgDraw(); hgSay(); }
+function hgBack(){ if (HG.mark) return; if (HG.st > 0) HG.st--; else if (HG.sy > 0){ HG.sy--; HG.st = HG.lv.jong ? 2 : 1; } else return; HG.put[HG.sy][HG.st] = ""; hgTiles(); hgDraw(); }
+function hgHint(){ if (HG.mark) return; HG.hint++; HG.hs.add(HG.sy + ":" + HG.st); HG.put[HG.sy][HG.st] = hgJ()[HG.sy][HG.st]; hgStep(); }
+function hgDraw(){ const old = document.querySelector("#gmp .hg"); if (!old || !HG) return page(); const t = document.createElement("div"); t.innerHTML = hgCard(); old.replaceWith(t.firstElementChild); }
+const hgScore = () => HG.res.reduce((s, r) => s + (r.ok ? Math.max(0, 10 - r.h * 3) : 0), 0);
+function hgCard(){
+  if (!HG) return `<div class="gcard2 hg">${head("한글 조립", esc(U("Build Hangeul")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
+    <p class="gmlead"><b>${esc(U("Listen and build the word from consonants and vowels."))}</b><br>${esc(U("Tap a consonant, then a vowel, then the final consonant (if any). The letter is put together as you tap."))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4>${pickChips(HLV, HO.lv, "hglv")}<p class="xwlvd">${esc(U(["1–2 letters, no final consonant · meaning shown", "Up to 3 letters, with final consonants · meaning shown", "Double final consonants, all vowels · sound only"][HO.lv]))} · ${esc(U("{t} tiles", {t: HLV[HO.lv].t}))}</p>
+    <h4><span class="ko">문제 범위</span> ${esc(U("Words from 한글발음"))}</h4><div class="xwchips">${HAREAS.map((a, i) => `<button type="button" class="xwchip${i === HO.a ? " xon" : ""}" data-hga="${i}"${i === HO.a ? ' aria-current="true"' : ""}><b class="ko">${a[1]}</b><small>${esc(U(a[2]))}</small></button>`).join("")}</div>
+    ${HERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-hg="new">▶ ${esc(U("Start"))}</button></div>
+    <ul class="gmrule"><li><span>🔊</span>${esc(U("Replay the word as often as you like"))}</li><li><span>🧱</span>${esc(U("10 words · 10 points each"))}</li><li><span>💡</span>${esc(U("Hint fills one tile: −3"))}</li></ul></div>`;
+  const sub = esc(U("Build Hangeul")) + " · " + HG.lv.ko + " · " + HAREAS[HG.a][1];
+  if (HG.done){ const sc = hgScore(), r = HG.res.filter(x => x.ok).length;
+    return `<div class="gcard2 hg">${head("한글 조립", sub)}<div class="gmend"><img src="img/jey/${r >= 7 ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(sc)}</b><span>${esc(U("/ {m} points", {m: NF(HG.Q.length * 10)}))}</span></div>
+    <p class="gmmsg"><b class="ko">${r === HG.Q.length ? "완벽해요!" : r >= 7 ? "잘했어요!" : "다시 해 봐요."}</b> ${esc(U(r === HG.Q.length ? "Perfect!" : r >= 7 ? "Great job!" : "Let's try again."))}</p><p class="gmst">${esc(U("{r} of {n} right", {r, n: HG.Q.length}))} · ${esc(U("{s} s", {s: HG.sec}))}${HG.hint ? " · 💡 " + HG.hint : ""}</p>
+    <ul class="mmlist">${HG.res.map(x => `<li data-mmsay="${esc(x.w.ko)}" role="button" class="${x.ok ? "ok" : "no"}"><b class="ko">${x.ok ? "✓" : "✕"} 🔊 ${esc(x.w.ko)}</b>${x.ok ? "" : `<s class="ko">${esc(x.got)}</s>`}<span>${esc(x.w.lo)}</span></li>`).join("")}</ul>
+    <div class="gmeb"><button type="button" class="gmgo" data-hg="new">↻ ${esc(U("Play again"))}</button><button type="button" class="gmgo ghost" data-hg="quit">${esc(U("Change level or range"))}</button></div></div></div></div>`; }
+  const w = hgW(), J = hgJ(), S = ["첫소리", "모음", "받침"], SE = ["Pick the first consonant", "Pick the vowel", "Pick the final consonant"];
+  const box = (p, i) => { const cur = !HG.mark && i === HG.sy, part = cur ? p.slice(0, HG.st) : p, ch = HG.mark ? (HG.mark > 0 ? w.ko[i] : [...w.ko][i]) : i < HG.sy ? joinJ(...p) : cur ? joinJ(part[0], part[1], part[2]) : "";
+    return `<span class="hgs${cur ? " cur" : ""}${HG.mark ? (HG.mark > 0 ? " ok" : (joinJ(...p) === [...w.ko][i] ? " ok" : " no")) : ""}"><b class="ko">${esc(ch)}</b><small class="ko">${(HG.lv.jong ? [0, 1, 2] : [0, 1]).map(k => `<i class="${cur && k === HG.st ? "on" : ""}">${esc((HG.mark ? J[i][k] : (i < HG.sy || (cur && k < HG.st)) ? p[k] : "") || (k === 2 && (HG.mark || i < HG.sy || (cur && k < HG.st)) ? "∅" : "·"))}</i>`).join("")}</small></span>`; };
+  return `<div class="gcard2 gmrun hg">${head("한글 조립", sub, `<b>${HG.at + 1}</b>/${HG.Q.length} · ${esc(U("Score"))} <b>${NF(hgScore())}</b>`)}
+    <div class="hgbody"><div class="hgtop"><button type="button" class="gmplay" data-hg="say" aria-label="Listen">${spkSvg}</button><div class="hgm">${HG.lv.mean || HG.mark ? `<span class="hgmean">${esc(w.lo)}</span>` : `<span class="hgmean dim">${esc(U("Listen carefully"))}</span>`}${HG.mark ? `<span class="hgpr">${esc(w.pr || "")}</span>` : ""}</div></div>
+    <div class="hgw">${HG.put.map(box).join("")}</div>
+    ${HG.mark ? `<div class="gmfb ${HG.mark > 0 ? "ok" : "no"}"><b>${HG.mark > 0 ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(w.ko)}</span></b>${HG.mark < 0 ? `<span class="gfm">${esc(U("You built"))} <s class="ko">${esc(HG.got)}</s></span>` : ""}<button type="button" class="gmnext" data-hg="next">${esc(U("Next"))} →</button></div>`
+    : `<p class="hgask"><span class="ko">${S[HG.st]}</span> · ${esc(U(SE[HG.st]))}</p><div class="xwtiles hgt">${HG.tiles.map((t, i) => `<button type="button" class="gblk ko${t ? "" : " none"}" data-hgt="${i}">${t ? esc(t) : esc(U("none"))}</button>`).join("")}</div>
+    <div class="xwact"><button type="button" class="gmgo ghost" data-hg="back">⌫ ${esc(U("Erase"))}</button><button type="button" class="gmgo ghost" data-hg="hint">💡 ${esc(U("Hint"))} <small>−3</small></button><button type="button" class="gmx" data-hg="quit" aria-label="Stop">✕</button></div>`}</div></div>`; }
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-mmlv],[data-mma],[data-mm],[data-mmc],[data-mmsay],[data-hglv],[data-hga],[data-hg],[data-hgt]"); if (!t || !GMq()) return;
+  e.preventDefault(); e.stopPropagation(); const d = t.dataset, keep = () => { const y = scrollY; page(); if (scrollY !== y) scrollTo(0, y); };
+  if (d.mmlv != null || d.mma){ if (d.mmlv != null) MO.lv = +d.mmlv; else MO.a = d.mma; st.set(GMK + "-mm", MO); return keep(); }
+  if (d.hglv != null || d.hga != null){ if (d.hglv != null) HO.lv = +d.hglv; else HO.a = +d.hga; st.set(GMK + "-hg", HO); return keep(); }
+  if (d.mmsay){ stopPlay(); say(++P.tok, d.mmsay); return; }
+  if (d.mm === "new"){ mmStart().then(() => { if (window.JC_toBox) JC_toBox(".mm"); fitRun(); }); return; }
+  if (d.hg === "new"){ hgStart().then(() => { if (window.JC_toBox) JC_toBox(".hg"); fitRun(); }); return; }
+  if (d.mm === "quit"){ MM = null; return page(); }
+  if (d.hg === "quit"){ HG = null; return page(); }
+  if (d.mmc != null && MM) return mmTap(+d.mmc);
+  if (!HG) return;
+  if (d.hgt != null) return hgTap(+d.hgt);
+  if (d.hg === "say") return hgSay();
+  if (d.hg === "back") return hgBack();
+  if (d.hg === "hint") return hgHint();
+  if (d.hg === "next") return hgNext();
+}, true);
+window.__MG = () => ({MM, HG});
+/* ---- 듣고 고르기 속도전 (speed listening), v1.197.0 (RYU 2026-12-20 "듣고 고르기도 다 해 놓자 … 나중에 종합 겨루기에서 모을 수도"): 게임마당 08. Hear a word, pick its meaning out of 4 before the time bar runs out.
+   The time per question gets shorter after every right answer (SLV t0 → tmin, −dt). Wrong or too late = one heart. 5 right in a row = a heart back (up to the start count).
+   Score: 10 a right answer + 1 per whole second left. Words, meanings and sound: the menu's own (same as 낱말 퍼즐). The clock starts when the word has been played. */
+let SP = null, SPT = 0, SERR = 0, SO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-sp", {}));
+const SLV = [{ko: "쉬움", en: "Easy", t0: 10, tmin: 5, dt: .3, hp: 5, rep: 1}, {ko: "보통", en: "Normal", t0: 8, tmin: 3.5, dt: .4, hp: 3, rep: 1}, {ko: "어려움", en: "Hard", t0: 6, tmin: 2.5, dt: .5, hp: 3, rep: 0}];
+const spLim = () => Math.max(SP.lv.tmin, SP.lv.t0 - SP.right * SP.lv.dt);
+async function spStart(){ const lv = SLV[SO.lv], a = SO.a === "all" ? XAREAS[Math.floor(Math.random() * XAREAS.length)] : SO.a;
+  SERR = 0; try { await loadArea(a); } catch (e) { SERR = 1; return page(); }
+  const L = (cache.get(a) || []).filter(b => !isRv(b) && !/-99$/.test(b.code)), pool = L.flatMap(b => b.info ? xwTerms(b) : words(b));
+  const qs = lsQs({w: pool.map(w => [w.ko, w.pr, w.lo])}, [], 400, Math.random);
+  if (qs.length < 8){ SERR = 1; return page(); }
+  SP = {a, lv, qs, q: qs[0], lim: lv.t0, at: 0, hp: lv.hp, sc: 0, right: 0, run: 0, best: 0, miss: [], fast: 0, pick: null, t0: Date.now()}; page(); spAsk(); }
+function spAsk(){ const q = SP.qs[SP.at % SP.qs.length]; SP.q = q; SP.pick = null; SP.lim = spLim(); SP.end = 0; stopPlay(); const tok = ++P.tok;
+  spDraw(); let go = 0; const run = () => { if (go++ || !SP || SP.q !== q || SP.pick != null) return; SP.qt = Date.now(); SP.end = SP.qt + SP.lim * 1000; spTick(); };
+  Promise.resolve(say(tok, q.say)).then(() => setTimeout(run, 150), run); clearTimeout(SP.wt); SP.wt = setTimeout(run, 3000); }   // the clock starts when the word has been played (at the latest after 3 s)
+function spTick(){ clearInterval(SPT); SPT = setInterval(() => { if (SP && !SP.done && !document.querySelector("#gmp .sp")){ clearInterval(SPT); clearTimeout(SP.wt); SP = null; return; }   // left the page or the sub: the round ends quietly
+    if (!SP || !SP.end || SP.pick != null || SP.freeze) return; const left = SP.end - Date.now(); if (left <= 0) return spAns(-1); spBar(left); }, 50); }
+function spBar(left){ const b = document.querySelector("#gmp .sptm"); if (!b) return; const f = Math.max(0, left / (SP.lim * 1000)); b.style.setProperty("--f", f); b.classList.toggle("hot", f < .35); const s = b.querySelector("b"); if (s) s.textContent = (left / 1000).toFixed(1); }
+function spAns(j){ if (!SP || SP.pick != null) return; clearInterval(SPT); const q = SP.q, ok = j >= 0 && q.opts[j] === q.a, left = SP.end ? Math.max(0, SP.end - Date.now()) : SP.lim * 1000;
+  SP.pick = j; SP.left = left;
+  if (ok){ SP.right++; SP.run++; SP.best = Math.max(SP.best, SP.run); const bn = Math.floor(left / 1000); SP.sc += 10 + bn; SP.gain = 10 + bn; const t = (Date.now() - (SP.qt || Date.now())) / 1000; if (!SP.fast || t < SP.fast) SP.fast = t;
+    if (SP.run % 5 === 0 && SP.hp < SP.lv.hp){ SP.hp++; SP.heal = 1; } }
+  else { SP.run = 0; SP.hp--; SP.gain = 0; SP.miss.push(q); stopPlay(); say(++P.tok, q.say); }
+  const me = SP; spDraw(); setTimeout(() => { if (!SP || SP !== me || !document.querySelector("#gmp .sp")) return; SP.heal = 0; if (SP.hp <= 0){ SP.done = 1; SP.sec = Math.round((Date.now() - SP.t0) / 1000); const k = SP.lv.ko + "|" + SP.a, o = (G.spb = G.spb || {})[k]; SP.old = o ? o.s : 0; if (SP.sc > SP.old) G.spb[k] = {s: SP.sc, d: today()}; gsave(); return page(); } SP.at++; spAsk(); }, ok ? 550 : 1400); }
+function spDraw(){ const old = document.querySelector("#gmp .sp"); if (!old || !SP || SP.done) return page(); const t = document.createElement("div"); t.innerHTML = spCard(); old.replaceWith(t.firstElementChild); }
+const hearts = () => Array.from({length: SP.lv.hp}, (_, i) => `<i class="${i < SP.hp ? "on" : ""}">${i < SP.hp ? "❤" : "♡"}</i>`).join("");
+function spCard(){
+  if (!SP) return `<div class="gcard2 sp">${head("듣고 고르기 속도전", esc(U("Speed listening")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
+    <p class="gmlead"><b>${esc(U("Hear a Korean word and pick its meaning before time runs out."))}</b><br>${esc(U("Every right answer makes the time a little shorter. How far can you go?"))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4><div class="xwchips">${SLV.map((l, i) => `<button type="button" class="xwchip lv${i === SO.lv ? " xon" : ""}" data-splv="${i}"${i === SO.lv ? ' aria-current="true"' : ""}><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div>
+    <p class="xwlvd">⏱ ${esc(U("{a} s → {b} s", {a: SLV[SO.lv].t0, b: SLV[SO.lv].tmin}))} · ${"❤".repeat(SLV[SO.lv].hp)} · ${SLV[SO.lv].rep ? "🔊 ↻" : "🔊 1×"}</p>
+    <h4><span class="ko">문제 영역</span> ${esc(U("Words from"))}</h4><div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === SO.a ? " xon" : ""}" data-spa="${a}"${a === SO.a ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>
+    ${SERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-sp="new">▶ ${esc(U("Start"))}</button></div>
+    <ul class="gmrule"><li><span>⏱</span>${esc(U("The clock starts after the word is played"))}</li><li><span>❤</span>${esc(U("Wrong or too late: lose a heart"))}</li><li><span>🔥</span>${esc(U("5 right in a row: get a heart back"))}</li></ul></div>`;
+  if (SP.done){ const nb = SP.sc > SP.old;
+    return `<div class="gcard2 sp">${head("듣고 고르기 속도전", esc(U("Speed listening")) + " · " + SP.lv.ko + " · " + esc(aName(SP.a)[1]))}<div class="gmend"><img src="img/jey/${SP.right >= 15 ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(SP.sc)}</b><span>${esc(U("points"))}</span></div>
+    <p class="gmmsg"><b class="ko">${SP.right >= 25 ? "대단해요!" : SP.right >= 12 ? "잘했어요!" : "좋아요, 한 번 더!"}</b> ${esc(U(SP.right >= 25 ? "Amazing!" : SP.right >= 12 ? "Great job!" : "Good, one more try!"))}</p>
+    <p class="gmst">${esc(U("{r} right", {r: SP.right}))} · 🔥 ${SP.best} · ⏱ ${esc(U("down to {s} s", {s: spLim().toFixed(1)}))}${nb ? ` · <b class="nb">🏆 ${esc(U("New best!"))}</b>` : SP.old ? ` · ${esc(U("Best"))} ${NF(SP.old)}` : ""}</p>
+    ${SP.miss.length ? `<h4 class="spmh"><span class="ko">다시 들어 볼 단어</span> ${esc(U("Words to hear again"))}</h4><ul class="spmiss">${SP.miss.map(q => `<li data-mmsay="${esc(q.ko)}" role="button"><b class="ko">🔊 ${esc(q.ko)}</b><span>${esc(q.a)}</span></li>`).join("")}</ul>` : ""}
+    <div class="gmeb"><button type="button" class="gmgo" data-sp="new">↻ ${esc(U("Play again"))}</button><button type="button" class="gmgo ghost" data-sp="quit">${esc(U("Change level or menu"))}</button></div></div></div></div>`; }
+  const q = SP.q, done = SP.pick != null, f = SP.end ? Math.max(0, (SP.end - Date.now()) / (SP.lim * 1000)) : 1, ok = done && SP.pick >= 0 && q.opts[SP.pick] === q.a;
+  const opt = (o, j) => { const c = done ? (o === q.a ? " right" : j === SP.pick ? " wrong" : " dim") : ""; return `<button type="button" class="gmo${c}" data-spo="${j}"${done ? " disabled" : ""}><span class="on">${j + 1}</span><span class="ot">${esc(o)}</span></button>`; };
+  return `<div class="gcard2 gmrun sp">${head("듣고 고르기 속도전", esc(U("Speed listening")) + " · " + SP.lv.ko + " · " + esc(aName(SP.a)[1]), `<span class="sphp${SP.heal ? " heal" : ""}">${hearts()}</span> · ${esc(U("Score"))} <b>${NF(SP.sc)}</b>`)}
+    <div class="spbody"><div class="sptm${f < .35 ? " hot" : ""}" style="--f:${f}"><i></i><span>⏱ <b>${(done ? SP.left / 1000 : SP.end ? (SP.end - Date.now()) / 1000 : SP.lim).toFixed(1)}</b> / ${SP.lim.toFixed(1)} ${esc(U("s"))}</span></div>
+    <div class="gmq ls"><span class="gask"><b class="spn">${SP.right + SP.miss.length + 1}</b> ${esc(U("Listen and pick the meaning"))}${SP.run >= 2 ? ` <span class="sprun">🔥 ${SP.run}</span>` : ""}</span><button type="button" class="gmplay" data-sp="say" aria-label="Listen"${SP.lv.rep ? "" : " disabled"}>${spkSvg}</button>${done ? `<div class="gmw1 ko">${esc(q.ko)}${q.pr ? `<small>${esc(q.pr)}</small>` : ""}</div>` : `<div class="gmw1 hid">?</div>`}</div>
+    <div class="gmos">${q.opts.map(opt).join("")}</div>
+    <div class="spft">${done ? (ok ? `<b class="spok">✓ +${SP.gain}</b>${SP.heal ? ` <b class="spheal">❤ +1</b>` : ""}` : `<b class="spno">${SP.pick < 0 ? "⏱ " + esc(U("Time's up!")) : "✕"} ❤ −1</b>`) : `<span>${esc(U("Next: {s} s", {s: Math.max(SP.lv.tmin, SP.lim - SP.lv.dt).toFixed(1)}))}</span>`}<button type="button" class="gmx" data-sp="quit" aria-label="Stop">✕</button></div></div></div>`; }
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-splv],[data-spa],[data-sp],[data-spo]"); if (!t || !GMq()) return;
+  e.preventDefault(); e.stopPropagation(); const d = t.dataset;
+  if (d.splv != null || d.spa){ if (d.splv != null) SO.lv = +d.splv; else SO.a = d.spa; st.set(GMK + "-sp", SO); const y = scrollY; page(); if (scrollY !== y) scrollTo(0, y); return; }
+  if (d.sp === "new"){ spStart().then(() => { if (window.JC_toBox) JC_toBox(".sp"); fitRun(); }); return; }
+  if (!SP) return;
+  if (d.sp === "quit"){ clearInterval(SPT); SP = null; stopPlay(); return page(); }
+  if (d.sp === "say"){ if (SP.lv.rep){ stopPlay(); say(++P.tok, SP.q.say); } return; }
+  if (d.spo != null) return spAns(+d.spo);
+}, true);
+document.addEventListener("keydown", e => { if (!SP || SP.done || !GMq() || PSUB !== 7 || e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || "") || !/^[1-4]$/.test(e.key)) return; e.preventDefault(); spAns(+e.key - 1); });
+window.__SP = () => SP;   // used by tools/smoke-style checks
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
   if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
