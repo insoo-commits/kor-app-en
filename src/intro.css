@@ -918,3 +918,9 @@ html[data-theme="dark"] body #intro#intro#intro#intro .dl .go.ok{background:colo
 /* v1.170.0 = SW v1.193.4 (RYU 2026-12-16 "패드에서 설정창이 너무 좁게 나타나니까 넓히고 글자 크기는 조금 줄여도"): ⚙ 학습 설정 sheet on the pad = wider
    (about 600px on screen instead of 400) and drawn at 88% so the letters are a little smaller; phone/PC unchanged */
 html.tab body #lsets .lsp{zoom:.88;max-width:720px}
+/* v1.193.3 RYU 2026-12-19 "반복횟수 무한대 표시가 범위를 벗어난다": at text size A+/A++ (and on a narrow pad) the six repeat buttons
+   (1× … 5× ∞) were wider than the column left after the 7.6em label, so ∞ stuck out of the card (the A− A A+ A++ row did the same on a narrow portrait pad). The label column now gives way
+   (it may wrap to two lines) and the buttons are packed a little tighter, so the row always fits inside the card. */
+html body #intro#intro#intro#intro .pass .row:has(>.seg){grid-template-columns:minmax(0,var(--labw)) minmax(max-content,1fr)}
+html body #intro#intro#intro#intro .pass .row>.seg{min-width:0}html body #intro#intro#intro#intro .pass .row>.seg:not(.txt){gap:1px!important}
+html body #intro#intro#intro#intro .pass .row>.seg:not(.txt)>button{min-width:0!important;padding-left:5px!important;padding-right:5px!important}
