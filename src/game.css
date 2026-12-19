@@ -326,3 +326,9 @@ html[data-theme="dark"] .gm :is(.xwchip.xon,.xwchip.xon *,.xwsay,.xwsay *){color
 .gm .spmiss li b{color:var(--no)}
 .gm .gmplay[disabled]{opacity:.45;cursor:default}
 @media (max-width:759px){.gm .spbody{padding:10px 10px 14px}}
+/* v1.197.0 dark theme: card backs and the time bar keep their contrast */
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .gm .mmc:not(.up){background:linear-gradient(135deg,#2f6db0,#0d3b6e)!important}}
+html[data-theme="dark"] .gm .mmc:not(.up){background:linear-gradient(135deg,#2f6db0,#0d3b6e)!important}
+.gm .sptm>i{background:color-mix(in srgb,var(--lc) 40%,var(--sheet))}
+.gm .sptm.hot>i{background:color-mix(in srgb,#e5484d 45%,var(--sheet))}
+.gm .sphp i.on{color:#e5484d!important}

@@ -263,8 +263,10 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   if (!g.querySelector(".gmtab")){ const t = `<button class="group gmtab" type="button" data-gmtab="1" aria-pressed="false"><span class="gn ko">게임마당</span></button>`, a = g.querySelector(".gdtab") || g.querySelector('[data-g="TP"]'); if (a) a.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("beforeend", t); }
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
+/* PSUB ids stay the same (links, 우리 반 code use them); v1.197.0 (RYU 2026-12-20 "소메뉴 순서도 생각해 줘"): shown as 겨루기 → games from easy to hard → 내 기록 last */
+const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전"], GMORD = [0, 1, 2, 6, 5, 7, 4, 3];
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
-  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"], ["05", "낱말 퍼즐"], ["06", "짝 맞추기"], ["07", "한글 조립"], ["08", "속도전"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = GMORD.map((i, n) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${String(n + 1).padStart(2, "0")}</span><span class="name ko">${GMSUB[i]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
@@ -460,7 +462,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.xws != null){ if (!XW.ok.has(+d.xws)) xwSel(+d.xws); return; }
   if (d.xwc){ const ws = XW.cells[d.xwc].w.filter(i => !XW.ok.has(i)); if (!ws.length) return; xwSel(ws.includes(XW.cur) && ws.length > 1 ? ws.find(i => i !== XW.cur) : ws[0]); }
 }, true);
-/* ---- MOCKUP (RYU 2026-12-20): two new 게임마당 games. 06 짝 맞추기 (memory: flip cards, pair a Korean word with its meaning) and
+/* ---- v1.197.0 (RYU 2026-12-20 "좋아, 모두 진행해"): new 게임마당 games. 06 짝 맞추기 (memory: flip cards, pair a Korean word with its meaning) and
    07 한글 조립 (hear a word from 한글발음, build it from consonant / vowel tiles). Words, meanings and sound are the lessons' own; only screen lines are new. */
 const pickChips = (L, cur, key) => `<div class="xwchips">${L.map((l, i) => `<button type="button" class="xwchip lv${i === cur ? " xon" : ""}" data-${key}="${i}"${i === cur ? ' aria-current="true"' : ""}><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div>`;
 /* 06 짝 맞추기 */
@@ -508,13 +510,15 @@ let HG = null, HERR = 0, HO = Object.assign({lv: 0, a: 0}, st.get(GMK + "-hg", {
 const HN = 10;
 async function hgStart(){ const lv = HLV[HO.lv], subs = HAREAS[HO.a][0] === "all" ? "ABCDEFG" : HAREAS[HO.a][0].replace(/,/g, "");
   HERR = 0; try { await loadArea("K1"); } catch (e) { HERR = 1; return page(); }
-  const seen = new Set(), ok = w => { const s = [...w.ko]; if (!/^[가-힣]{1,3}$/.test(w.ko) || s.length > lv.max || !hasK(w.ko) || seen.has(w.ko)) return false; const J = s.map(jamo);
-    if (lv.jong === 0 && J.some(j => j[2] || "ㄲㄸㅃㅆㅉ".includes(j[0]) || !"ㅏㅓㅗㅜㅡㅣㅐㅔ".includes(j[1]))) return false;
-    if (lv.jong === 1 && J.some(j => j[2].length && "ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ".includes(j[2]))) return false; return true; };
+  const seen = new Set(); let relax = 0; const ok = w => { const s = [...w.ko]; if (!/^[가-힣]{1,3}$/.test(w.ko) || s.length > lv.max || !hasK(w.ko) || seen.has(w.ko)) return false; const J = s.map(jamo);
+    const ej = Math.min(2, lv.jong + relax);
+    if (ej === 0 && J.some(j => j[2] || "ㄲㄸㅃㅆㅉ".includes(j[0]) || !"ㅏㅓㅗㅜㅡㅣㅐㅔ".includes(j[1]))) return false;
+    if (ej === 1 && J.some(j => j[2].length && "ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ".includes(j[2]))) return false; return true; };
   const L = (cache.get("K1") || []).filter(b => !isRv(b) && subs.includes(b.code[3])), Q = [];
-  for (const w of mix(L.flatMap(b => (b.w || []).map(x => ({ko: String(x[0]).trim(), pr: x[1], lo: x[2]}))), Math.random)){ if (Q.length >= HN) break; if (ok(w)){ seen.add(w.ko); Q.push(w); } }
+  const all = mix(L.flatMap(b => (b.w || []).map(x => ({ko: String(x[0]).trim(), pr: x[1], lo: x[2]}))), Math.random);
+  for (; relax < 2 && Q.length < HN; relax++) for (const w of all){ if (Q.length >= HN) break; if (ok(w)){ seen.add(w.ko); Q.push(w); } }   // 쉬움 + 받침: few words without a final, so finals come in (1–2 letters still)
   if (Q.length < 5){ HERR = 1; return page(); }
-  HG = {lv, a: HO.a, Q, at: 0, sy: 0, st: 0, put: [], res: [], hint: 0, t0: Date.now()}; hgNew(); page(); hgSay(); }
+  HG = {lv: Q.some(w => [...w.ko].some(c => jamo(c)[2])) && !lv.jong ? Object.assign({}, lv, {jong: 1}) : lv, a: HO.a, Q, at: 0, sy: 0, st: 0, put: [], res: [], hint: 0, t0: Date.now()}; hgNew(); page(); hgSay(); }
 const hgW = () => HG.Q[HG.at], hgJ = () => [...hgW().ko].map(jamo);
 function hgNew(){ HG.sy = 0; HG.st = 0; HG.put = [...hgW().ko].map(() => ["", "", ""]); HG.hs = new Set(); HG.mark = 0; hgTiles(); }
 function hgSay(){ stopPlay(); say(++P.tok, hgW().ko); }
@@ -546,14 +550,14 @@ function hgCard(){
     <p class="gmmsg"><b class="ko">${r === HG.Q.length ? "완벽해요!" : r >= 7 ? "잘했어요!" : "다시 해 봐요."}</b> ${esc(U(r === HG.Q.length ? "Perfect!" : r >= 7 ? "Great job!" : "Let's try again."))}</p><p class="gmst">${esc(U("{r} of {n} right", {r, n: HG.Q.length}))} · ${esc(U("{s} s", {s: HG.sec}))}${HG.hint ? " · 💡 " + HG.hint : ""}</p>
     <ul class="mmlist">${HG.res.map(x => `<li data-mmsay="${esc(x.w.ko)}" role="button" class="${x.ok ? "ok" : "no"}"><b class="ko">${x.ok ? "✓" : "✕"} 🔊 ${esc(x.w.ko)}</b>${x.ok ? "" : `<s class="ko">${esc(x.got)}</s>`}<span>${esc(x.w.lo)}</span></li>`).join("")}</ul>
     <div class="gmeb"><button type="button" class="gmgo" data-hg="new">↻ ${esc(U("Play again"))}</button><button type="button" class="gmgo ghost" data-hg="quit">${esc(U("Change level or range"))}</button></div></div></div></div>`; }
-  const w = hgW(), J = hgJ(), S = ["첫소리", "모음", "받침"], SE = ["first consonant", "vowel", "final consonant"];
+  const w = hgW(), J = hgJ(), S = ["첫소리", "모음", "받침"], SE = ["Pick the first consonant", "Pick the vowel", "Pick the final consonant"];
   const box = (p, i) => { const cur = !HG.mark && i === HG.sy, part = cur ? p.slice(0, HG.st) : p, ch = HG.mark ? (HG.mark > 0 ? w.ko[i] : [...w.ko][i]) : i < HG.sy ? joinJ(...p) : cur ? joinJ(part[0], part[1], part[2]) : "";
     return `<span class="hgs${cur ? " cur" : ""}${HG.mark ? (HG.mark > 0 ? " ok" : (joinJ(...p) === [...w.ko][i] ? " ok" : " no")) : ""}"><b class="ko">${esc(ch)}</b><small class="ko">${(HG.lv.jong ? [0, 1, 2] : [0, 1]).map(k => `<i class="${cur && k === HG.st ? "on" : ""}">${esc((HG.mark ? J[i][k] : (i < HG.sy || (cur && k < HG.st)) ? p[k] : "") || (k === 2 && (HG.mark || i < HG.sy || (cur && k < HG.st)) ? "∅" : "·"))}</i>`).join("")}</small></span>`; };
   return `<div class="gcard2 gmrun hg">${head("한글 조립", sub, `<b>${HG.at + 1}</b>/${HG.Q.length} · ${esc(U("Score"))} <b>${NF(hgScore())}</b>`)}
     <div class="hgbody"><div class="hgtop"><button type="button" class="gmplay" data-hg="say" aria-label="Listen">${spkSvg}</button><div class="hgm">${HG.lv.mean || HG.mark ? `<span class="hgmean">${esc(w.lo)}</span>` : `<span class="hgmean dim">${esc(U("Listen carefully"))}</span>`}${HG.mark ? `<span class="hgpr">${esc(w.pr || "")}</span>` : ""}</div></div>
     <div class="hgw">${HG.put.map(box).join("")}</div>
     ${HG.mark ? `<div class="gmfb ${HG.mark > 0 ? "ok" : "no"}"><b>${HG.mark > 0 ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(w.ko)}</span></b>${HG.mark < 0 ? `<span class="gfm">${esc(U("You built"))} <s class="ko">${esc(HG.got)}</s></span>` : ""}<button type="button" class="gmnext" data-hg="next">${esc(U("Next"))} →</button></div>`
-    : `<p class="hgask"><span class="ko">${S[HG.st]}</span> · ${esc(U("Pick the " + SE[HG.st]))}</p><div class="xwtiles hgt">${HG.tiles.map((t, i) => `<button type="button" class="gblk ko${t ? "" : " none"}" data-hgt="${i}">${t ? esc(t) : esc(U("none"))}</button>`).join("")}</div>
+    : `<p class="hgask"><span class="ko">${S[HG.st]}</span> · ${esc(U(SE[HG.st]))}</p><div class="xwtiles hgt">${HG.tiles.map((t, i) => `<button type="button" class="gblk ko${t ? "" : " none"}" data-hgt="${i}">${t ? esc(t) : esc(U("none"))}</button>`).join("")}</div>
     <div class="xwact"><button type="button" class="gmgo ghost" data-hg="back">⌫ ${esc(U("Erase"))}</button><button type="button" class="gmgo ghost" data-hg="hint">💡 ${esc(U("Hint"))} <small>−3</small></button><button type="button" class="gmx" data-hg="quit" aria-label="Stop">✕</button></div>`}</div></div>`; }
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-mmlv],[data-mma],[data-mm],[data-mmc],[data-mmsay],[data-hglv],[data-hga],[data-hg],[data-hgt]"); if (!t || !GMq()) return;
   e.preventDefault(); e.stopPropagation(); const d = t.dataset, keep = () => { const y = scrollY; page(); if (scrollY !== y) scrollTo(0, y); };
@@ -573,7 +577,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.hg === "next") return hgNext();
 }, true);
 window.__MG = () => ({MM, HG});
-/* ---- 듣고 고르기 속도전 (speed listening), MOCKUP (RYU 2026-12-20 "좋아 시안"): 게임마당 06. Hear a word, pick its meaning out of 4 before the time bar runs out.
+/* ---- 듣고 고르기 속도전 (speed listening), v1.197.0 (RYU 2026-12-20 "듣고 고르기도 다 해 놓자 … 나중에 종합 겨루기에서 모을 수도"): 게임마당 08. Hear a word, pick its meaning out of 4 before the time bar runs out.
    The time per question gets shorter after every right answer (SLV t0 → tmin, −dt). Wrong or too late = one heart. 5 right in a row = a heart back (up to the start count).
    Score: 10 a right answer + 1 per whole second left. Words, meanings and sound: the menu's own (same as 낱말 퍼즐). The clock starts when the word has been played. */
 let SP = null, SPT = 0, SERR = 0, SO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-sp", {}));
@@ -585,16 +589,18 @@ async function spStart(){ const lv = SLV[SO.lv], a = SO.a === "all" ? XAREAS[Mat
   const qs = lsQs({w: pool.map(w => [w.ko, w.pr, w.lo])}, [], 400, Math.random);
   if (qs.length < 8){ SERR = 1; return page(); }
   SP = {a, lv, qs, q: qs[0], lim: lv.t0, at: 0, hp: lv.hp, sc: 0, right: 0, run: 0, best: 0, miss: [], fast: 0, pick: null, t0: Date.now()}; page(); spAsk(); }
-function spAsk(){ const q = SP.qs[SP.at % SP.qs.length]; SP.q = q; SP.pick = null; SP.lim = spLim(); SP.end = 0; stopPlay(); const tok = ++P.tok; say(tok, q.say);
-  spDraw(); clearTimeout(SP.wt); SP.wt = setTimeout(() => { if (!SP || SP.q !== q || SP.pick != null) return; SP.qt = Date.now(); SP.end = SP.qt + SP.lim * 1000; spTick(); }, 900); }
-function spTick(){ clearInterval(SPT); SPT = setInterval(() => { if (!SP || !SP.end || SP.pick != null || SP.freeze) return; const left = SP.end - Date.now(); if (left <= 0) return spAns(-1); spBar(left); }, 50); }
+function spAsk(){ const q = SP.qs[SP.at % SP.qs.length]; SP.q = q; SP.pick = null; SP.lim = spLim(); SP.end = 0; stopPlay(); const tok = ++P.tok;
+  spDraw(); let go = 0; const run = () => { if (go++ || !SP || SP.q !== q || SP.pick != null) return; SP.qt = Date.now(); SP.end = SP.qt + SP.lim * 1000; spTick(); };
+  Promise.resolve(say(tok, q.say)).then(() => setTimeout(run, 150), run); clearTimeout(SP.wt); SP.wt = setTimeout(run, 3000); }   // the clock starts when the word has been played (at the latest after 3 s)
+function spTick(){ clearInterval(SPT); SPT = setInterval(() => { if (SP && !SP.done && !document.querySelector("#gmp .sp")){ clearInterval(SPT); clearTimeout(SP.wt); SP = null; return; }   // left the page or the sub: the round ends quietly
+    if (!SP || !SP.end || SP.pick != null || SP.freeze) return; const left = SP.end - Date.now(); if (left <= 0) return spAns(-1); spBar(left); }, 50); }
 function spBar(left){ const b = document.querySelector("#gmp .sptm"); if (!b) return; const f = Math.max(0, left / (SP.lim * 1000)); b.style.setProperty("--f", f); b.classList.toggle("hot", f < .35); const s = b.querySelector("b"); if (s) s.textContent = (left / 1000).toFixed(1); }
 function spAns(j){ if (!SP || SP.pick != null) return; clearInterval(SPT); const q = SP.q, ok = j >= 0 && q.opts[j] === q.a, left = SP.end ? Math.max(0, SP.end - Date.now()) : SP.lim * 1000;
   SP.pick = j; SP.left = left;
   if (ok){ SP.right++; SP.run++; SP.best = Math.max(SP.best, SP.run); const bn = Math.floor(left / 1000); SP.sc += 10 + bn; SP.gain = 10 + bn; const t = (Date.now() - (SP.qt || Date.now())) / 1000; if (!SP.fast || t < SP.fast) SP.fast = t;
     if (SP.run % 5 === 0 && SP.hp < SP.lv.hp){ SP.hp++; SP.heal = 1; } }
   else { SP.run = 0; SP.hp--; SP.gain = 0; SP.miss.push(q); stopPlay(); say(++P.tok, q.say); }
-  spDraw(); setTimeout(() => { if (!SP) return; SP.heal = 0; if (SP.hp <= 0){ SP.done = 1; SP.sec = Math.round((Date.now() - SP.t0) / 1000); const k = SP.lv.ko + "|" + SP.a, o = G.best["sp:" + k]; SP.old = o ? o.s : 0; if (SP.sc > SP.old) G.best["sp:" + k] = {s: SP.sc, d: today()}; gsave(); return page(); } SP.at++; spAsk(); }, ok ? 550 : 1400); }
+  const me = SP; spDraw(); setTimeout(() => { if (!SP || SP !== me || !document.querySelector("#gmp .sp")) return; SP.heal = 0; if (SP.hp <= 0){ SP.done = 1; SP.sec = Math.round((Date.now() - SP.t0) / 1000); const k = SP.lv.ko + "|" + SP.a, o = (G.spb = G.spb || {})[k]; SP.old = o ? o.s : 0; if (SP.sc > SP.old) G.spb[k] = {s: SP.sc, d: today()}; gsave(); return page(); } SP.at++; spAsk(); }, ok ? 550 : 1400); }
 function spDraw(){ const old = document.querySelector("#gmp .sp"); if (!old || !SP || SP.done) return page(); const t = document.createElement("div"); t.innerHTML = spCard(); old.replaceWith(t.firstElementChild); }
 const hearts = () => Array.from({length: SP.lv.hp}, (_, i) => `<i class="${i < SP.hp ? "on" : ""}">${i < SP.hp ? "❤" : "♡"}</i>`).join("");
 function spCard(){
@@ -627,8 +633,8 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.sp === "say"){ if (SP.lv.rep){ stopPlay(); say(++P.tok, SP.q.say); } return; }
   if (d.spo != null) return spAns(+d.spo);
 }, true);
-document.addEventListener("keydown", e => { if (!SP || SP.done || !GMq() || !/^[1-4]$/.test(e.key)) return; e.preventDefault(); spAns(+e.key - 1); });
-window.__SP = () => SP;
+document.addEventListener("keydown", e => { if (!SP || SP.done || !GMq() || PSUB !== 7 || e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || "") || !/^[1-4]$/.test(e.key)) return; e.preventDefault(); spAns(+e.key - 1); });
+window.__SP = () => SP;   // used by tools/smoke-style checks
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
   if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
