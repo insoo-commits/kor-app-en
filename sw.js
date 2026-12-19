@@ -1,4 +1,4 @@
-const SHELL="koen-shell-2026-12-19-v1.196.1";
+const SHELL="koen-shell-2026-12-19-v1.196.2";
 const FILES=["./","index.html","app.js","audio/index.js","audio/index-en.js","audio/index-bn.js","audio/index-hi.js","audio/index-lo.js","audio/index-mn.js","audio/index-my.js","audio/index-ne.js","audio/index-uz.js","audio/index-vi.js","audio/index-zh.js","manifest.webmanifest","icon.svg","data/K2.json","data/K1.json","data/K6.json","data/K7.json","data/LS.json","data/TP.json","data/K4.json","data/K5.json","data/JB.json","data/KR.json","data/HP.json"];
 /* v1.30.7: the app registers sw.js?lang=<code>, so the lessons of the student's own language are kept for offline use too, not only the English ones.
    v1.180.1 (RYU 2026-12-18): push(...list) — push(list) added ONE bad address and no language file was ever kept at install */
