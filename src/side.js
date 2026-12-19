@@ -213,7 +213,12 @@ function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(),
 /* on the page top the panels start under the title band, then move up with the page and stay at the sticky-bar place */
 let pq = 0; const pos = () => { pq = 0; if (!L || L.hidden) return; const hd = document.querySelector("#app header.top"), hb = hd && hd.offsetParent ? hd.getBoundingClientRect().bottom : 0, t = Math.round(Math.max(PZ < 1 ? 84 : 92, hb + 16) / PZ) + "px"; if (L.style.top !== t){ L.style.top = R.style.top = t; } };
 addEventListener("scroll", () => { if (!pq){ pq = 1; requestAnimationFrame(pos); } }, {passive: true});
-place(); pos(); addEventListener("resize", () => { place(); key = ""; draw(); pos(); }); mq.addEventListener && mq.addEventListener("change", place); mqT.addEventListener && mqT.addEventListener("change", () => { place(); key = ""; draw(); pos(); });
+/* v1.193.2 (RYU 2026-12-19 "화면 분할 후 한개를 삭제하니 전체 화면으로 돌아가지 않네", = SpeakWorld v1.183.2): right after a turn or a split-view change
+   iPad Safari still reports the old width for a moment, so the panels were laid out for it and never redone. Every turn/resize lays out again
+   once the width has settled (120/400/900 ms), only when the width really differs from the last layout. */
+let pw = -1, rT = []; const vwNow = () => (window.visualViewport && visualViewport.width) || innerWidth, re = () => { place(); key = ""; draw(); pos(); pw = vwNow(); },
+  later = () => { re(); rT.forEach(clearTimeout); rT = [120, 400, 900].map(t => setTimeout(() => { if (vwNow() !== pw) re(); }, t)); };
+place(); pos(); addEventListener("resize", later); addEventListener("orientationchange", later); if (window.visualViewport) visualViewport.addEventListener("resize", later); mq.addEventListener && mq.addEventListener("change", place); mqT.addEventListener && mqT.addEventListener("change", later);
 new MutationObserver(place).observe(H, {attributes: true, attributeFilter: ["class"]});
 let s5 = 0; setInterval(() => { tick(); if (s5++ % 5 === 0) draw(); }, 1000); draw();
 const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []}), days: () => allDays()};   // v1.192.0: days = study seconds per day incl. linked devices (우리 반)
