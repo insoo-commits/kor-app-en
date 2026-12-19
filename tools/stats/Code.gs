@@ -680,7 +680,7 @@ function game_(p) {
    rule tm = study minutes (max 60 a day each) ÷ members; rule both = the two added. Week = Monday–Sunday (Asia/Seoul).
    수업 중 겨루기: the teacher starts it → live = {r: round, a: menu, s: seed, t1: end ms}; every student plays the same 10 questions;
    team = average of the members who finished. When it ends, the winning 모둠 gets +20 for that day (bonus column). */
-var CLS = 'class', CLHEAD = ['code', 'name', 'teams', 'rule', 'pick', 'pin', 'created', 'teacher device', 'live', 'bonus', 'closed'];
+var CLS = 'class', CLHEAD = ['code', 'name', 'teams', 'rule', 'pick', 'pin', 'created', 'teacher device', 'live', 'bonus', 'closed', 'since'];
 var CLM = 'classmem', CMHEAD = ['code', 'player', 'name', 'team', 'explanation language', 'joined', 'last seen', 'stats', 'left'];
 var CLL = 'classlive', CLLHEAD = ['code', 'round', 'player', 'team', 'score', 'right', 'seconds', 'received'];
 var CL_TEAMS = {an: [['🐯', '호랑이'], ['🐬', '돌고래'], ['🦊', '여우'], ['🐼', '판다'], ['🦁', '사자'], ['🐰', '토끼'], ['🐻', '곰'], ['🐧', '펭귄']],
@@ -701,10 +701,23 @@ function clWeek_() {   // Monday … Sunday of this week (Asia/Seoul) as yyyy-MM
 function clFind_(code) {
   var sh = clSheet_(CLS, CLHEAD), n = sh.getLastRow(); if (n < 2) return null;
   var rows = sh.getRange(2, 1, n - 1, CLHEAD.length).getValues();
-  for (var i = 0; i < rows.length; i++) if (String(rows[i][0]) === code && !rows[i][10]) return {sh: sh, row: i + 2, v: rows[i]};
+  for (var i = 0; i < rows.length; i++) if (String(rows[i][0]) === code) return {sh: sh, row: i + 2, v: rows[i], closed: rows[i][10] instanceof Date ? rows[i][10].getTime() : rows[i][10] ? 1 : 0};
   return null;
 }
-function clInfo_(f) { return {code: f.v[0], name: String(f.v[1]), teams: clJ_(f.v[2], []), rule: String(f.v[3] || 'ch'), pick: String(f.v[4] || 'self')}; }
+/* v1.194.0: since = the day the 모둠 were made again (모둠 다시 짜기) — this week's team scores count from that day */
+function clSince_(f) { var v = f.v[11]; return v instanceof Date ? Utilities.formatDate(v, 'Asia/Seoul', 'yyyy-MM-dd') : String(v || '').replace(/^'/, ''); }
+function clInfo_(f) { return {code: f.v[0], name: String(f.v[1]), teams: clJ_(f.v[2], []), rule: String(f.v[3] || 'ch'), pick: String(f.v[4] || 'self'), closed: f.closed || 0, since: clSince_(f)}; }
+/* v1.194.0 반 완전 삭제: every row of this class in one sheet (bottom up, in runs) */
+function clDel_(name, head, code) {
+  var sh = clSheet_(name, head), n = sh.getLastRow(); if (n < 2) return 0;
+  var col = sh.getRange(2, 1, n - 1, 1).getValues(), del = 0, end = -1;
+  for (var i = col.length - 1; i >= -1; i--) {
+    var hit = i >= 0 && String(col[i][0]) === code;
+    if (hit && end < 0) end = i;
+    if (!hit && end >= 0) { sh.deleteRows(i + 3, end - i); del += end - i; end = -1; }
+  }
+  return del;
+}
 function clMembers_(code) {
   var sh = clSheet_(CLM, CMHEAD), n = sh.getLastRow(), out = [];
   if (n >= 2) sh.getRange(2, 1, n - 1, CMHEAD.length).getValues().forEach(function (r, i) {
@@ -715,11 +728,11 @@ function clMembers_(code) {
 function clPin_(f, pin) { return f && /^\d{4}$/.test(String(pin || '')) && String(f.v[5]) === clHash_(f.v[0] + '|' + pin); }
 /* per team and per day of this week: the 모둠 점수 (see the rule above) */
 function clScores_(c, mem, f) {
-  var wk = clWeek_(), td = clDay_(), bonus = clJ_(f.v[9], {}), rule = c.rule;
+  var wk = clWeek_(), td = clDay_(), bonus = clJ_(f.v[9], {}), rule = c.rule, since = clSince_(f);
   return c.teams.map(function (t) {
     var ms = mem.filter(function (m) { return m.t === t[0]; }), n = Math.max(1, ms.length);
     var days = wk.map(function (dk) {
-      if (dk > td) return null;
+      if (dk > td || (since && dk < since)) return null;
       var sum = 0; ms.forEach(function (m) { var x = (m.st.d || {})[dk] || [];
         var ch = Number(x[2]) >= 0 ? Number(x[2]) || 0 : 0, mn = Math.min(60, Math.round((Number(x[0]) || 0) / 60));
         sum += rule === 'tm' ? mn : rule === 'both' ? ch + mn : ch; });
@@ -736,24 +749,35 @@ function clRow_(m, td, wk) {   // one student's numbers: [name, el, today's chal
 }
 function clLive_(f, k) {
   var lv = clJ_(f.v[8], null); if (!lv) return null;
-  var now = Date.now(), out = {r: lv.r, a: lv.a, s: lv.s, t1: lv.t1, left: Math.max(0, Math.round((lv.t1 - now) / 1000)), done: lv.done || now > lv.t1 ? 1 : 0, win: lv.win || 0};
+  var now = Date.now(), out = {r: lv.r, a: lv.a, s: lv.s, q: lv.q || 'mix', g: lv.g || '', ind: lv.ind ? 1 : 0, t1: lv.t1, left: Math.max(0, Math.round((lv.t1 - now) / 1000)), done: lv.done || now > lv.t1 ? 1 : 0, win: lv.win || 0, wn: lv.wn || ''};
   if (out.done && now - lv.t1 > 30 * 60000) return null;   // an old contest is gone from the screens after 30 minutes
   return out;
 }
 function clBoard_(code, lv, mem) {   // live board: per team [id, finished, members, average]
-  var sh = clSheet_(CLL, CLLHEAD), n = sh.getLastRow(), by = {}, mine = {};
+  var sh = clSheet_(CLL, CLLHEAD), n = sh.getLastRow(), by = {}, mine = {}, ppl = [];
   if (n >= 2) { var from = Math.max(2, n - 1999); sh.getRange(from, 1, n - from + 1, CLLHEAD.length).getValues().forEach(function (r) {
-    if (String(r[0]) !== code || String(r[1]) !== String(lv.r)) return; var t = Number(r[3]) || 0, o = by[t] || (by[t] = [0, 0]); o[0]++; o[1] += Number(r[4]) || 0; mine[String(r[2])] = Number(r[4]) || 0; }); }
-  return {mine: mine, teams: Object.keys(by).map(Number).map(function (t) { return [t, by[t][0], mem.filter(function (m) { return m.t === t; }).length, Math.round(by[t][1] / by[t][0] * 10) / 10]; })};
+    if (String(r[0]) !== code || String(r[1]) !== String(lv.r)) return; var t = Number(r[3]) || 0, o = by[t] || (by[t] = [0, 0]); o[0]++; o[1] += Number(r[4]) || 0; mine[String(r[2])] = Number(r[4]) || 0;
+    ppl.push({k: String(r[2]), t: t, s: Number(r[4]) || 0, sec: Number(r[6]) || 0}); }); }
+  /* v1.194.0 개인전: everyone who finished, best score first (ties: faster first) */
+  ppl.sort(function (x, y) { return y.s - x.s || x.sec - y.sec; });
+  var nm = {}; mem.forEach(function (m) { nm[m.k] = m.nm; });
+  return {mine: mine, ppl: ppl.map(function (x) { return [nm[x.k] || 'Student', x.s, x.t, x.sec, x.k]; }), teams: Object.keys(by).map(Number).map(function (t) { return [t, by[t][0], mem.filter(function (m) { return m.t === t; }).length, Math.round(by[t][1] / by[t][0] * 10) / 10]; })};
 }
 function clEnd_(f, code, mem, td) {   // ends a contest (teacher's 끝내기, or 1 minute after its time ran out): the best 모둠 gets +20 that day
   var lv0 = clJ_(f.v[8], null); if (!lv0 || lv0.done) return f;
   lv0.done = 1; lv0.t1 = Math.min(lv0.t1, Date.now());
-  var bd2 = clBoard_(code, lv0, mem).teams.sort(function (x, y) { return y[3] - x[3]; });
-  if (bd2.length) { var bo = clJ_(f.v[9], {}), dd = bo[td] || (bo[td] = {}); dd[bd2[0][0]] = (dd[bd2[0][0]] || 0) + 20; f.sh.getRange(f.row, 10).setValue(JSON.stringify(bo)); lv0.win = bd2[0][0]; }
+  var bd0 = clBoard_(code, lv0, mem), bd2 = bd0.teams.sort(function (x, y) { return y[3] - x[3]; });
+  if (lv0.ind) { if (bd0.ppl.length) lv0.wn = bd0.ppl[0][0]; }   // 개인전: no 모둠 bonus, the best student is named
+  else if (bd2.length) { var bo = clJ_(f.v[9], {}), dd = bo[td] || (bo[td] = {}); dd[bd2[0][0]] = (dd[bd2[0][0]] || 0) + 20; f.sh.getRange(f.row, 10).setValue(JSON.stringify(bo)); lv0.win = bd2[0][0]; }
   f.sh.getRange(f.row, 9).setValue(JSON.stringify(lv0));
   return clFind_(code);
 }
+function clPplOut_(lv, b, k, top) {   // 개인전 board: [name, score, team, seconds, me]; my rank among those who finished
+  if (!lv.ind) return; var r = 0;
+  lv.ppl = b.ppl.slice(0, top).map(function (x) { return [x[0], x[1], x[2], x[3], k && x[4] === k ? 1 : 0]; });
+  b.ppl.forEach(function (x, i) { if (k && x[4] === k) r = i + 1; }); lv.rank = r; lv.fin = b.ppl.length;
+}
+var CL_Q = ['mix', 'ls', 'pt', 'od'];
 function cls_(p) {
   var a = String(p.a || ''), code = clCode_(p.cd || p.c), k = syCode_(p.k) || clean_(p.k, 40), lock;
   if (a === 'make') {
@@ -773,6 +797,7 @@ function cls_(p) {
   if (!code) return {ok: false, err: 'code'};
   var f = clFind_(code); if (!f) return {ok: false, err: 'nocls'};
   var c0 = clInfo_(f), td = clDay_(), wk = clWeek_();
+  if (f.closed && (a === 'join' || a === 'me' || a === 'lsend' || a === 'lboard')) return {ok: false, err: 'closed', c: c0};   // v1.194.0 반 닫기: no joining, students see "the class has ended"
   if (a === 'join' || a === 'me' || a === 'leave' || a === 'lsend') {
     if (!k) return {ok: false, err: 'bad'};
     lock = LockService.getScriptLock(); lock.waitLock(20000);
@@ -798,17 +823,28 @@ function cls_(p) {
         var lsh = clSheet_(CLL, CLLHEAD), bd = clBoard_(code, lv, mem);
         if (bd.mine[k] == null) lsh.appendRow([code, "'" + lv.r, "'" + k, me.t, Math.max(0, Math.min(200, Math.round(Number(p.s) || 0))), Math.max(0, Math.min(10, Math.round(Number(p.rt) || 0))), Math.max(0, Math.min(3600, Math.round(Number(p.sec) || 0))), new Date()]);
       }
-      if (lv) { var b2 = clBoard_(code, lv, mem); lv.mine = b2.mine[k] == null ? null : b2.mine[k]; lv.teams = b2.teams; }
+      if (lv) { var b2 = clBoard_(code, lv, mem); lv.mine = b2.mine[k] == null ? null : b2.mine[k]; lv.teams = b2.teams; clPplOut_(lv, b2, k, 10); }
       var mates = mem.filter(function (m) { return m.t === me.t; }).map(function (m) { var r = clRow_(m, td, wk); return [r[0], r[1], r[2], r[3], r[5], m.k === k ? 1 : 0]; });
       return {ok: true, c: c0, me: {t: me.t, nm: me.nm}, n: mem.length, wk: wk, td: td, teams: clScores_(c0, mem, f), mates: mates, live: lv};
     } finally { lock.releaseLock(); }
   }
   if (a === 'lboard' && p.info) return {ok: true, c: c0};   // join form: the class's name and teams (no student data)
-  if (a === 'lboard') { var mm = clMembers_(code), l2 = clLive_(f, k); if (l2) { var b3 = clBoard_(code, l2, mm); l2.teams = b3.teams; l2.fin = Object.keys(b3.mine).length; l2.mine = k && b3.mine[k] != null ? b3.mine[k] : null; } return {ok: true, live: l2, n: mm.length}; }
+  if (a === 'lboard') { var mm = clMembers_(code), l2 = clLive_(f, k); if (l2) { var b3 = clBoard_(code, l2, mm); l2.teams = b3.teams; l2.fin = Object.keys(b3.mine).length; l2.mine = k && b3.mine[k] != null ? b3.mine[k] : null; clPplOut_(l2, b3, k, 10); } return {ok: true, live: l2, n: mm.length}; }
   /* teacher */
   if (!clPin_(f, p.pin)) return {ok: false, err: 'pin'};
+  if (f.closed && a !== 'teach' && a !== 'reopen' && a !== 'del') return {ok: false, err: 'closed'};
   lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
+    /* v1.194.0 반 닫기 → (보관) → 완전 삭제. Delete only a closed class: the class, its students and its contest rows are gone for good. */
+    if (a === 'del') {
+      if (!f.closed) return {ok: false, err: 'open'};
+      var dn = clDel_(CLM, CMHEAD, code) + clDel_(CLL, CLLHEAD, code); clDel_(CLS, CLHEAD, code);
+      return {ok: true, deleted: code, rows: dn};
+    }
+    if (a === 'close' || a === 'reopen') {
+      if (a === 'close') { var lc = clJ_(f.v[8], null); if (lc && !lc.done) clEnd_(f, code, clMembers_(code), td); }
+      f = clFind_(code); f.sh.getRange(f.row, 11).setValue(a === 'close' ? new Date() : ''); f = clFind_(code); c0 = clInfo_(f);
+    }
     var mem2 = clMembers_(code), msh2 = clSheet_(CLM, CMHEAD);
     var lz2 = clJ_(f.v[8], null); if (lz2 && !lz2.done && Date.now() > lz2.t1 + 60000) f = clEnd_(f, code, mem2, td);
     if (a === 'move' || a === 'kick') {
@@ -816,6 +852,21 @@ function cls_(p) {
       if (a === 'kick') msh2.getRange(who.row, 9).setValue(new Date());
       else { var t2 = Math.round(Number(p.t) || 0); if (!c0.teams.some(function (x) { return x[0] === t2; })) return {ok: false, err: 'bad'}; msh2.getRange(who.row, 4).setValue(t2); }
       mem2 = clMembers_(code);
+    }
+    /* v1.194.0 모둠 다시 짜기: n 모둠 (2–8), how = rand (뒤섞기) or even (이번 주 공부가 고르게: snake order by this week's numbers); this week's 모둠 대항 starts again today */
+    if (a === 'shuffle') {
+      var lsh0 = clJ_(f.v[8], null); if (lsh0 && !lsh0.done) return {ok: false, err: 'live'};   // not while a contest runs
+      var nT2 = Math.max(2, Math.min(8, Math.round(Number(p.n) || c0.teams.length))), em = (c0.teams[0] || [])[1], sty = 'an';
+      Object.keys(CL_TEAMS).forEach(function (x) { if (CL_TEAMS[x][0][0] === em) sty = x; });
+      var tms = nT2 === c0.teams.length ? c0.teams : CL_TEAMS[sty].slice(0, nT2).map(function (x, i) { return [i + 1, x[0], x[1]]; });
+      var order;
+      if (p.how === 'even') { var wsc = function (m) { var r = clRow_(m, td, wk), ch = 0, nd = 0; wk.forEach(function (d) { var x = (m.st.d || {})[d]; if (x && Number(x[2]) >= 0) { ch += Number(x[2]); nd++; } }); return (nd ? ch / nd : 0) + r[3]; };
+        order = mem2.slice().sort(function (x, y) { return wsc(y) - wsc(x); }); }
+      else { order = mem2.slice(); for (var si = order.length - 1; si > 0; si--) { var sj = Math.floor(Math.random() * (si + 1)), tmp = order[si]; order[si] = order[sj]; order[sj] = tmp; } }
+      order.forEach(function (m, i) { var rd = Math.floor(i / nT2), pos = i % nT2, ti = rd % 2 && p.how === 'even' ? nT2 - 1 - pos : pos; msh2.getRange(m.row, 4).setValue(tms[ti][0]); });
+      if (!f.sh.getRange(1, 12).getValue()) f.sh.getRange(1, 12).setValue('since');
+      f.sh.getRange(f.row, 3).setValue(JSON.stringify(tms)); f.sh.getRange(f.row, 12).setValue("'" + td);
+      f = clFind_(code); c0 = clInfo_(f); mem2 = clMembers_(code);
     }
     if (a === 'set') {
       if (p.nm) f.sh.getRange(f.row, 2).setValue(clean_(p.nm, 30));
@@ -826,12 +877,14 @@ function cls_(p) {
     if (a === 'live') {
       var lv0 = clJ_(f.v[8], null), now = Date.now();
       if (p.op === 'start') { var mins = Math.max(2, Math.min(20, Math.round(Number(p.min) || 5)));
-        lv0 = {r: String(now).slice(-7), a: CL_MENUS[Math.floor(Math.random() * CL_MENUS.length)], s: 'jcclass|' + code + '|' + now.toString(36), t0: now, t1: now + mins * 60000}; }
+        /* v1.194.0 겨루기 설정: a = menu (or random), q = kind (mix · ls 듣고 고르기 · pt 조사 빈칸 · od 문장 조립), g = one 단원 of that menu, ind = 개인전 */
+        var am = CL_MENUS.indexOf(p.am) >= 0 ? p.am : CL_MENUS[Math.floor(Math.random() * CL_MENUS.length)], gq = /^[A-Z][A-Z0-9]-[A-Z]$/.test(String(p.g || '')) ? String(p.g) : '';
+        lv0 = {r: String(now).slice(-7), a: am, s: 'jcclass|' + code + '|' + now.toString(36), q: CL_Q.indexOf(p.q) >= 0 ? p.q : 'mix', g: gq, ind: p.ind === '1' || p.ind === 1 ? 1 : 0, t0: now, t1: now + mins * 60000}; }
       else if (lv0 && p.op === 'add' && !lv0.done) lv0.t1 = Math.max(lv0.t1, now) + 60000;
       if (lv0 && p.op === 'end') f = clEnd_(f, code, mem2, td);
       else { f.sh.getRange(f.row, 9).setValue(lv0 ? JSON.stringify(lv0) : ''); f = clFind_(code); }
     }
-    var lv3 = clLive_(f, ''); if (lv3) { var b4 = clBoard_(code, lv3, mem2); lv3.teams = b4.teams; lv3.fin = Object.keys(b4.mine).length; }
+    var lv3 = clLive_(f, ''); if (lv3) { var b4 = clBoard_(code, lv3, mem2); lv3.teams = b4.teams; lv3.fin = Object.keys(b4.mine).length; clPplOut_(lv3, b4, '', 40); }
     return {ok: true, c: c0, wk: wk, td: td, n: mem2.length, teams: clScores_(c0, mem2, f), rows: mem2.map(function (m) { return clRow_(m, td, wk); }), live: lv3};
   } finally { lock.releaseLock(); }
 }
