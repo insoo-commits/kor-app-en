@@ -60,7 +60,7 @@ function rvRender(b){
   const ord = rvOrder(b); let list = lv === 3 ? ord : ord.filter(r => r[3] === lv); if (R.hide) list = list.filter(r => !rvKnown(r));
   const row = (r, i) => { const on = rvKnown(r), s = r[5];
     const sl = s ? h("span", {class: "sl ko"}, ...(hlWord(s[0], r[0]) || [s[0]])) : null;
-    return h("div", {class: "rr" + (on ? " known" : "") + ((!!RVALL !== RVOPEN.has(r[0])) ? " open" : ""), "data-rvw": r[0]},
+    return h("div", {class: "rr" + (on ? " known" : "") + " open", "data-rvw": r[0]},
       h("span", {class: "no"}, String(i + 1)),
       h("span", {class: "wd"}, h("button", {type: "button", class: "w ko", "data-ps": r[0], "data-lo": r[2], onclick: pairPlay}, r[0]), h("span", {class: "rd"}, r[1]), h("span", {class: "mm"}, r[2])),
       h("span", {class: "rl"}, r[6].map(x => h("span", {class: "ri"}, h("s", x[0] === "↔" ? {class: "ar"} : null, x[0]), h("span", {class: "l ko"}, x[1]), h("span", {class: "k"}, x[2])))),
@@ -80,7 +80,7 @@ function rvRender(b){
   const sec = h("section", {class: "rvw" + (RVALL ? " rvall" : "") + (RVTAPE ? "" : " notape")}, head, body);
   /* tap on a key sentence = its 🔊; phone: tap on a row opens / folds it */
   sec.addEventListener("click", e => { if (e.target.closest("button,a")) return; const rs = e.target.closest(".rvs"); if (rs){ playSingle(rs); return; }
-    const rr = e.target.closest(".rr:not(.rh)"); if (rr && matchMedia("(max-width:600px)").matches){ const w = rr.dataset.rvw; if (RVOPEN.has(w)) RVOPEN.delete(w); else RVOPEN.add(w); rr.classList.toggle("open"); } });
+    /* v1.191.0 RYU 2026-12-19 "폰에 개별적으로 열고 닫는 거 삭제, 전체적으로만": rows always open, 설명 숨기기/보이기 only */ });
   view.replaceChildren(sec, pnRow(b.code));
   if (rvListPlay()) rvOpenAll();
 }
