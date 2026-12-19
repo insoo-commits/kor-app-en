@@ -333,13 +333,13 @@ async function dareClick(k){
     if (b) b.textContent = ok ? "✓ " + U("Copied") : U("Could not copy. Select the link and copy it."); try { ST.log("dare", "copy", o.s); } catch (e) {} }
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("gdsh")){ e.preventDefault(); e.stopImmediatePropagation(); dareClose(); } }, true);
-/* ---- 낱말 퍼즐 (crossword) 시안 (RYU 2026-12-19 "게임마당에 크로스워드 퍼즐 만들어 줄래. 시안줘"): 게임마당 5th sub.
+/* ---- 낱말 퍼즐 (crossword), v1.196.0 (RYU 2026-12-19 "게임마당에 크로스워드 퍼즐 만들어 줄래. 시안줘"): 게임마당 5th sub.
    One cell = one Hangul syllable (as Korean crosswords do). RYU 2026-12-19 "풀 때마다 달라지면 좋겠음 … 난이도 · 문제 영역 선택": a new random puzzle
    every time, from the menu the learner picks (or all), at the level they pick (XLV: words, syllables, decoy tiles, 🔊 hint). Clue = meaning in the explanation language + 🔊. No Korean keyboard needed: the selected word's
    syllables (+ 4 decoys) come up as tiles to tap. Right word → green + its sound. 💡 shows one syllable (−3 points). */
 const XN = 9;
 let XW = null, XO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-xw", {}));
-const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, tiles: 8, say: 0, d: "5 words · 2–3 syllables · 8 tiles per box · free 🔊"}, {ko: "보통", en: "Normal", n: 7, mx: 4, tiles: 10, say: 2, d: "7 words · 10 tiles per box · 🔊 costs 2 points"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, tiles: 12, say: -1, d: "10 words · 12 tiles per box · no 🔊"}];
+const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, tiles: 8, say: 0, sm: "🔊 ✓"}, {ko: "보통", en: "Normal", n: 7, mx: 4, tiles: 10, say: 2, sm: "🔊 −2"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, tiles: 12, say: -1, sm: "🔊 ✕"}];
 const XAREAS = ["K2", "K7", "K4", "K5", "K6", "TP"];
 function xwBuild(pool, r, maxW, mxs){ const cand = mix(pool.filter(w => new RegExp("^[가-힣]{2," + (mxs || 4) + "}$").test(w.ko) && hasK(w.ko) && w.lo.length <= 46), r);
   let best = null;
@@ -381,7 +381,7 @@ function xwLike(ch){ const c = ch.charCodeAt(0) - 0xAC00; if (c < 0 || c > 11171
    Each box keeps its own set (XW.ts), so Erase brings the same tiles back. The word is checked when its last box is filled. */
 const xwAt = () => xwKeys(XW.cur).find(k => !XW.fill[k] && !xwLocked(k));
 function xwTiles(){ const k = xwAt(); XW.at = k; if (!k) return []; const id = XW.cur + ":" + k; if (XW.ts[id]) return XW.ts[id];
-  const c = XW.cells[k].s, out = [c], want = XW.lv.tiles, like = mix(xwLike(c), Math.random), dec = mix(XW.decoy.filter(s => s !== c), Math.random), nl = Math.ceil((want - 1) * .6);
+  const c = XW.cells[k].s, out = [c], want = XW.lv.tiles, real = new Set(XW.decoy), like = mix(xwLike(c).filter(x => real.has(x)), Math.random) /* only syllables that the menu's own words use: no odd-looking decoys */, dec = mix(XW.decoy.filter(s => s !== c), Math.random), nl = Math.ceil((want - 1) * .6);
   for (const s of like){ if (out.length > nl) break; if (!out.includes(s)) out.push(s); }
   for (const s of dec){ if (out.length >= want) break; if (!out.includes(s)) out.push(s); }
   return XW.ts[id] = mix(out, Math.random).map(s => ({s, u: 0})); }
@@ -406,8 +406,8 @@ function xwHint(){ const k = xwAt(); if (!k) return; XW.fill[k] = {s: XW.cells[k
   XW.tiles = xwTiles(); page(); }
 function xwCard(){ const d = today();
   if (!XW) return `<div class="gcard2">${head("낱말 퍼즐", esc(U("Crossword")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
-    <p class="gmlead"><b>${esc(U("Fill the grid with Korean words. A new puzzle every time."))}</b><br>${esc(U("The clue is the meaning. Each box gets its own tiles: tap the right syllable, box by box. No Korean keyboard needed."))}</p></div></div>
-    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4><div class="xwchips">${XLV.map((l, i) => `<button type="button" class="xwchip lv${i === XO.lv ? " on" : ""}" data-xwlv="${i}" aria-pressed="${i === XO.lv}"><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div><p class="xwlvd">${esc(U(XLV[XO.lv].d))}</p>
+    <p class="gmlead"><b>${esc(U("Fill the grid with Korean words. A new puzzle every time."))}</b><br>${esc(U("Each box gets its own tiles: tap the right syllable, box by box. No Korean keyboard needed."))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4><div class="xwchips">${XLV.map((l, i) => `<button type="button" class="xwchip lv${i === XO.lv ? " on" : ""}" data-xwlv="${i}" aria-pressed="${i === XO.lv}"><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div><p class="xwlvd">${esc(U("{n} words · {t} tiles per box", {n: XLV[XO.lv].n, t: XLV[XO.lv].tiles}))} · ${XLV[XO.lv].sm}</p>
     <h4><span class="ko">문제 영역</span> ${esc(U("Words from"))}</h4><div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === XO.a ? " on" : ""}" data-xwa="${a}" aria-pressed="${a === XO.a}"><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>
     <button type="button" class="gmgo big" data-xw="new">▶ ${esc(U("Start a puzzle"))}</button></div>
     <ul class="gmrule"><li><span>🧩</span>${esc(U("One box = one syllable"))}</li><li><span>🔊</span>${esc(U("Hear the word when you get it right"))}</li><li><span>💡</span>${esc(U("Stuck? A hint shows one syllable"))}</li></ul></div>`;
