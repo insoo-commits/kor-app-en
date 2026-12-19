@@ -668,3 +668,7 @@ LS-I-09 | Cupid - FIFTY FIFTY
 LS-I-10 | FANCY - TWICE
 HP-A-04 | Áp phích hướng dẫn
 HP-A-05 | Cấu trúc và cách hoạt động
+HP-B-07 | Kế hoạch hôm nay
+HP-B-08 | Trò chơi
+HP-B-09 | Ghi âm và so sánh
+HP-B-10 | Hỏi AI

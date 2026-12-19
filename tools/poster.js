@@ -2,12 +2,13 @@
 // v1.128.0 (2026-12-08, RYU "도움말과 포스터 마무리"): new source (the old posters had none). Matches the current screens:
 // bottom bar ⌂ 🔍 ⚙ ▶ Lesson ▶▶ All ⌄, audio save on the first screen, 11 menu tabs, 10 languages.
 // v1.150.0 (2026-12-11, RYU "Jey 도움말, 포스터 갱신"): title 한국어 배우기, 학습안내 tab first (12 tabs), save audio = Downloads, quiz without saved mistakes, ⚙ voice commands · connect devices.
+// v1.193.0 (2026-12-19, RYU "도움말과 포스터 수정"): menu in app order with numbers (13 tabs, 게임 added, 학습안내 after TOPIK), new card 7 = 오늘 할 일 · 게임 · 녹음 비교 · AI에게 묻기 (texts tools/poster-new.json).
 // Run from the repo root after the help screenshots: node tools/poster.js [lang ...]
 const {chromium} = require("playwright"), fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), img = f => "data:image/" + (f.endsWith(".png") ? "png" : f.endsWith(".jpg") ? "jpeg" : "webp") + ";base64," + fs.readFileSync(path.join(ROOT, f)).toString("base64");
 const LANGS = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["mn", "Монгол", "몽골어"], ["hi", "हिन्दी", "힌디어"], ["lo", "ລາວ", "라오스어"]];
 const GD = {"en": "Study guide", "zh": "学习指南", "vi": "Hướng dẫn học", "my": "လေ့လာရေး လမ်းညွှန်", "uz": "Oʻqish yoʻriqnomasi", "bn": "পড়ার নির্দেশিকা", "ne": "अध्ययन निर्देशिका", "mn": "Сурах заавар", "hi": "पढ़ाई की गाइड", "lo": "ຄູ່ມືການຮຽນ"};
-const TABS = [["GD", "학습안내"], ["K2", "기초회화"], ["K1", "한글발음"], ["K6", "문장규칙"], ["K7", "단어공부"], ["LS", "듣기연습"], ["TP", "TOPIK"], ["K4", "대학생활"], ["K5", "아르바이트"], ["JB", "전북생활"], ["KR", "대한민국"], ["HP", "도움말"]];
+const TABS = [["K2", "기초회화"], ["K1", "한글발음"], ["K6", "문장규칙"], ["K7", "단어공부"], ["LS", "듣기연습"], ["TP", "TOPIK"], ["GD", "학습안내"], ["GM", "게임"], ["K4", "대학생활"], ["K5", "아르바이트"], ["JB", "전북생활"], ["KR", "대한민국"], ["HP", "도움말"]];
 /* menu names = intro.js MENUS */
 const MENU = {};
 { const s = fs.readFileSync(path.join(ROOT, "src/intro.js"), "utf8"), all = [...s.matchAll(/\{K2:"[^}]*\}/g)].map(m => Function("return " + m[0])()), order = ["en", "zh", "uz", "bn", "vi", "ne", "mn", "hi", "my", "lo"]; order.forEach((l, i) => MENU[l] = all[i]); }
@@ -83,6 +84,7 @@ const T = {
   s5: "ແຕ່ລະບົດມີ 3 ແຖບ", t1: "ປະໂຫຍກ", t1d: "ຄຳ, ຕົວຢ່າງ ແລະ ບົດສົນທະນາ. ແຕະ 🔊 ເພື່ອຟັງ.", t2: "ຄຳສັບ", t2d: "ບັດຄຳ: ແຕະເພື່ອຟັງ, ພິກເພື່ອເບິ່ງຄວາມໝາຍ.", t3: "ແບບທົດສອບ", t3d: "ເລືອກ 1 ໃນ 4. ເບິ່ງຄະແນນ ແລ້ວເຮັດຄືນສະເພາະຂໍ້ທີ່ຜິດ.",
   s6: "ແຖວປຸ່ມລຸ່ມ", b1: "<b>▶ ບົດ</b> ຫຼິ້ນບົດນີ້; <b>▶▶ ທັງໝົດ</b> ຫຼິ້ນຕໍ່ບົດຕໍ່ໄປ.", b2: "<b>⚙</b> ຫຼິ້ນຊ້ຳ 1–5 · ∞, ຄວາມໄວ, ລະດັບສຽງ, ສຽງຄວາມໝາຍ, ຄຳສັ່ງດ້ວຍສຽງ (“제이야!”), ເຊື່ອມອຸປະກອນ, ຂະໜາດຕົວໜັງສື.", b3: "<b>🔍</b> ຊອກຫາຄຳ ແລະ ປະໂຫຍກ, ຫຼື ແປ.", b4: "<b>⌂</b> ໜ້າທຳອິດ · <b>⌄</b> ຫຍໍ້ແຖວປຸ່ມ."},
 };
+const NEW = JSON.parse(fs.readFileSync(path.join(__dirname, "poster-new.json"), "utf8"));
 const KO = {sub: "제이와 함께하는 한국어와 대학생활 · 유학생을 위한 무료 한국어 앱", s1: "앱 설치하기", s2: "설명 언어", s3: "음성 저장", s4: "메뉴 → 소그룹 → 묶음", s5: "문장 · 단어 · 퀴즈", s6: "아래 단추 줄", free: "무료 · 회원가입 없음 · 오프라인 사용"};
 function html(l, n){
   const t = T[l], m = MENU[l] || MENU.en, crop = (f, h) => `<div class="shot" style="background-image:url(${img("img/help/" + f + ".jpg")});height:${h}px"></div>`;
@@ -106,11 +108,14 @@ h1{font-size:62px;margin:10px 0 6px;letter-spacing:-.01em;line-height:1.1}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 p{margin:0 0 8px;font-size:17.5px;line-height:1.45}ul{margin:0;padding-left:20px;font-size:17.5px;line-height:1.5}li{margin-bottom:6px}
 .langs{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:6px}.langs span{border:1.5px solid #C9D6E4;border-radius:12px;padding:4px 2px;text-align:center;font-weight:700;font-size:16px;line-height:1.2}.langs span small{display:block;font-weight:400;color:#6B7B8C;font-size:12.5px}.langs span.on{border-color:#0F5FAF;background:#E8F1FA;color:#0F5FAF}
-.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}.tabs span{background:#E8F1FA;border-radius:12px;padding:6px 4px;text-align:center;font-weight:700;font-size:18px;line-height:1.2}.tabs span small{display:block;font-weight:400;color:#4A5B6C;font-size:13.5px}
+.tabs{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}.tabs span{background:#E8F1FA;border-radius:12px;padding:6px 4px;text-align:center;font-weight:700;font-size:18px;line-height:1.2}.tabs span i{font-style:normal;color:#0F5FAF;font-size:13px;margin-right:4px}.tabs span small{display:block;font-weight:400;color:#4A5B6C;font-size:13.5px}
 .tip{font-size:17px;margin-top:10px}
 .t3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.t3>div{background:#E8F1FA;border-radius:16px;overflow:hidden}.shot{background-size:100% auto;background-position:center -94px;border-bottom:1px solid #C9D6E4}.t3 b{display:block;color:#0F5FAF;font-size:19px;padding:8px 14px 0}.t3 p{padding:2px 14px 10px;font-size:15.5px;margin:0}
 .dockrow{display:grid;grid-template-columns:330px 1fr;gap:18px;align-items:center}.dockrow img{width:330px;border-radius:14px;border:1px solid #D5DEE8}
 body.tight p,body.tight ul,body.tight .box{font-size:15.5px;line-height:1.38}body.tight li{margin-bottom:3px}body.tight .t3 p{font-size:14.5px}body.tight{gap:8px}body.tight .card{padding:10px 20px 12px}body.tight .h{margin-bottom:6px}body.tight .h h2{font-size:25px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.g4 .box{padding:10px 14px;font-size:15.5px;line-height:1.38}.g4 .box b.t{font-size:18px}.g4 .box b.t small{display:block;font-weight:500;color:#4A5B6C;font-size:13.5px}
+body.tight2 .hd{min-height:226px;padding:18px 32px 18px}body.tight2 h1{font-size:52px;margin:6px 0 4px}body.tight2 .fr{width:210px;top:56px}body.tight2 .qr{top:36px}body.tight2 .dockrow{grid-template-columns:250px 1fr}body.tight2 .dockrow img{width:250px}body.tight2 .g4 .box{font-size:14.5px;line-height:1.32}body.tight2 .tip{font-size:15px;margin-top:6px}body.tight2 .langs span{padding:2px}body.tight2 .addr{padding:8px 20px}body.tight3 .c67{display:grid;grid-template-columns:1fr 1fr;gap:16px}body.tight3 .c67 .dockrow{display:block}body.tight3 .c67 .dockrow img{display:none}body.tight3 .g4{grid-template-columns:1fr 1fr;gap:8px}body.tight3 .g4 .box{padding:8px 12px}
+.c67{display:flex;flex-direction:column;gap:12px}body.tight .c67{gap:8px}
 .ft{display:flex;align-items:center;gap:14px;color:#4A5B6C;font-size:16px;margin-top:auto}.ft img{height:38px}.ft span{margin-left:auto}
 </style>
 <div class="hd"><div class="pill"><b>JeyCampus</b><span>Korean for JJ Campus Life</span></div><h1>한국어 배우기</h1><p class="sub">${t.sub}</p><p class="sub2">${KO.sub}</p>
@@ -122,21 +127,22 @@ body.tight p,body.tight ul,body.tight .box{font-size:15.5px;line-height:1.38}bod
 <div class="two"><div class="card" style="--c:#1F8A5B"><div class="h"><span class="n">2</span><h2>${t.s2}</h2><small>${KO.s2}</small></div><p>${t.s2d}</p>
  <div class="langs">${LANGS.map(x => `<span${x[0] === l ? ' class="on"' : ""}>${x[1]}<small>${x[2]}</small></span>`).join("")}</div></div>
  <div class="card" style="--c:#E0A21B"><div class="h"><span class="n">3</span><h2>${t.s3}</h2><small>${KO.s3}</small></div><ul><li>${t.s3a}</li><li>${t.s3b}</li><li>${t.s3c}</li></ul></div></div>
-<div class="card"><div class="h"><span class="n">4</span><h2>${t.s4}</h2><small>${KO.s4}</small></div><div class="tabs">${TABS.map(([c, k]) => `<span>${k}${c === "TP" ? "" : `<small>${c === "GD" ? GD[l] : m[c] || ""}</small>`}</span>`).join("")}</div><p class="tip">${t.s4d}</p></div>
+<div class="card"><div class="h"><span class="n">4</span><h2>${t.s4}</h2><small>${KO.s4}</small></div><div class="tabs">${TABS.map(([c, k], i) => `<span><i>${i + 1}</i>${k}${c === "TP" ? "" : `<small>${c === "GD" ? GD[l] : c === "GM" ? NEW[l].gm : m[c] || ""}</small>`}</span>`).join("")}</div><p class="tip">${t.s4d}</p></div>
 <div class="card"><div class="h"><span class="n">5</span><h2>${t.s5}</h2><small>${KO.s5}</small></div><div class="t3">
  <div>${crop("sentences", n.sh)}<b>${t.t1} 문장</b><p>${t.t1d}</p></div><div>${crop("cards", n.sh)}<b>${t.t2} 단어</b><p>${t.t2d}</p></div><div>${crop("quiz", n.sh)}<b>${t.t3} 퀴즈</b><p>${t.t3d}</p></div></div></div>
-<div class="card" style="--c:#E0A21B"><div class="h"><span class="n">6</span><h2>${t.s6}</h2><small>${KO.s6}</small></div><div class="dockrow"><img src="${img("img/help/dock.jpg")}"><ul><li>${t.b1}</li><li>${t.b2}</li><li>${t.b3}</li><li>${t.b4}</li></ul></div></div>
-<div class="ft"><img src="${img("img/jju/logo_en_t.png")}"><span>JeyCampus · 한국어 배우기 · jeycampus.pages.dev</span></div>`; }
+<div class="c67"><div class="card" style="--c:#E0A21B"><div class="h"><span class="n">6</span><h2>${t.s6}</h2><small>${KO.s6}</small></div><div class="dockrow"><img src="${img("img/help/dock.jpg")}"><ul><li>${t.b1}</li><li>${t.b2}</li><li>${t.b3}</li><li>${t.b4}</li></ul></div></div>
+<div class="card" style="--c:#1F8A5B"><div class="h"><span class="n">7</span><h2>${NEW[l].s7}</h2><small>매일 조금씩</small></div><div class="g4">${[["📅", "HP-B-07", "오늘 할 일", "d1"], ["🏆", "HP-B-08", "게임", "d2"], ["🎙", "HP-B-09", "녹음 비교", "d3"], ["✨", "HP-B-10", "AI에게 묻기", "d4"]].map(([e, c, k, d]) => `<div class="box"><b class="t">${e} ${NEW[l].t[c]}<small>${k}</small></b>${NEW[l][d]}</div>`).join("")}</div></div></div>
+<div class="ft"><img src="${img("img/jju/logo_en_t.png")}"><span>JeyCampus v1.193.0 · 한국어 배우기 · jeycampus.pages.dev</span></div>`; }
 (async () => {
   const want = process.argv.slice(2), n = {lessons: process.env.LESSONS || "532"};
   const b = await chromium.launch(), p = await b.newPage({viewport: {width: 1240, height: 1754}});
   for (const [l] of LANGS){ if (want.length && !want.includes(l)) continue;
     let over = 0; n.sh = 170;
-    for (let i = 0; i < 4; i++){
+    for (let i = 0; i < 7; i++){
       await p.setContent(html(l, n), {waitUntil: "networkidle"}); await p.waitForTimeout(500); await p.evaluate(() => document.fonts.ready);
-      if (i > 1) await p.evaluate(() => document.body.classList.add("tight"));
+      if (i > 1) await p.evaluate(() => document.body.classList.add("tight")); if (i > 2) await p.evaluate(() => document.body.classList.add("tight2")); if (i > 4) await p.evaluate(() => document.body.classList.add("tight3"));
       over = await p.evaluate(() => [...document.body.children].reduce((m, e) => Math.max(m, e.getBoundingClientRect().bottom), 0) + 22 - 1754);
-      if (over <= 0) break; n.sh = Math.max(112, n.sh - Math.ceil(over)); }
+      if (over <= 0) break; n.sh = Math.max(96, n.sh - Math.ceil(over)); }
     if (over > 0) console.log(l, "TOO TALL by", over);
     const png = await p.screenshot({type: "png"}); fs.writeFileSync("/tmp/poster-" + l + ".png", png); console.log(l); }
   await b.close();
