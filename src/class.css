@@ -156,3 +156,34 @@
  .cl .clbig{font-size:42px}
 }
 .cl .clteach.sm{border-style:dotted;padding:8px 14px;opacity:.85}.cl .clteach.sm>span:first-child{font-size:18px}.cl .clteach.sm b{font-size:14.5px}
+
+/* v1.194.0 겨루기 설정 · 모둠 다시 짜기 · 반 닫기/보관함/삭제 · 개인전 */
+.cl .clstart2{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;padding:14px 18px 16px;border-top:1px dashed var(--line)}
+.cl .clstart2 .clin:nth-child(2){grid-row:span 2}
+.cl .clstart2 .gmeb,.cl .clstart2>.clhint{grid-column:1/-1}
+.cl .clstart2 .clseg.col button{padding:7px 12px}
+.cl .clsel{display:flex;flex-direction:column;gap:8px}
+.cl .clsel select{font:inherit;font-size:15px;padding:9px 12px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));background:var(--sheet);color:var(--ink);cursor:pointer}
+.cl .clsel select:disabled{opacity:.55;cursor:default}
+.cl .cltag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:999px;padding:1px 9px;vertical-align:middle;white-space:nowrap}
+.cl .cltagl{margin:0;padding:10px 18px 0}
+.cl .clbq .cltag{font-size:13px}
+.cl .clshuf{display:flex;flex-direction:column;gap:12px;padding:12px 18px 14px;border-bottom:1px dashed var(--line)}
+.cl .clshuf .gmnote{margin:0}
+.cl .clshut{border:1px solid color-mix(in srgb,var(--lc) 35%,var(--line))}
+.cl :is(.clshut,.clended) .clrow{display:flex;align-items:center;gap:12px;padding:14px 18px;flex-wrap:wrap}.cl .clshut .clnm{min-width:260px}
+.cl .clshut .gmnote{padding:0 18px 14px;margin:0}
+.cl .cldanger{display:flex;align-items:center;gap:12px;margin:4px 18px 16px;padding:12px 14px;border:1px dashed color-mix(in srgb,#C8553D 45%,var(--line));border-radius:12px}
+.cl .cldanger .t{flex:1;display:flex;flex-direction:column;gap:3px}.cl .cldanger small{font-size:12.5px;color:var(--muted)}
+.cl .gmgo.sure{color:#C8553D;box-shadow:inset 0 0 0 2px #C8553D}
+
+.cl .clppl .nm{flex:1;min-width:0}.cl .clppl .nm b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}
+.cl .clppl.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;padding:12px 22px}
+.cl .clppl.board li{border-bottom:1px solid var(--line2,var(--line))}
+.cl .clppl.board .nm b{font-size:20px}
+@media (max-width:760px){
+ .cl .clstart2{grid-template-columns:1fr;padding:12px 12px 14px}.cl .clstart2 .clin:nth-child(2){grid-row:auto}
+ .cl .clppl.board{grid-template-columns:1fr;padding:8px 10px}
+ .cl .cldanger{flex-direction:column;align-items:stretch;margin:4px 12px 14px}
+ .cl .clshuf{padding:10px 12px 12px}
+}

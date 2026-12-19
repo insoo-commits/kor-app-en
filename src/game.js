@@ -194,12 +194,22 @@ const dayArea = d => DAREAS[Math.floor(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) -
 /* RYU 2026-12-18 친구 도전 링크: fix = {a: menu, s: seed} from a dare link → the very same 10 questions. Seeds never hold the record code (hk = its hash). */
 const hk = x => { let h = 0x811c9dc5; for (const c of String(x)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return h.toString(36); };
 async function dailyQs(d, prac, fix){ const a = fix ? fix.a : prac ? DAREAS[Math.floor(Math.random() * DAREAS.length)] : dayArea(d); await loadArea(a); const ss = fix ? fix.s : prac ? "jcprac|" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) : "jcgame|" + d + "|" + hk(pkey()); dailyQs.last = {a, s: ss}; const r = seeded(ss)   /* RYU 2026-12-17: each player gets their own 10 questions (same menu and mix), so watching someone else does not help */, L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
+  if (fix && ((fix.q && fix.q !== "mix") || fix.g)){ const Lg = fix.g ? L.filter(b => subOf(b.code) === fix.g) : L; return clsQs(Lg.length ? Lg : L, L.flatMap(words), fix.q || "mix", r); }
   const pick = mix(L, r), qs = [], all = L.flatMap(words);
   for (const b of pick){ if (qs.filter(q => q.k === "ls").length >= 4) break; const x = lsQs(b, all, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(4)){ if (qs.filter(q => q.k === "pt").length >= 4) break; const x = ptQs(b, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(9)){ if (qs.filter(q => q.k === "od").length >= 2) break; const x = odQs(b, 1, r)[0]; if (x) qs.push(x); }
   return qs; }
-async function dailyStart(dare){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d, !!G.cl[CK(d)], dare ? {a: dare.a, s: dare.s} : null); } catch (e) { qs = []; }
+/* v1.194.0 수업 중 겨루기 설정 (RYU 2026-12-19 "1,3,5 해줘"): one kind only (ls 듣고 고르기 · pt 조사 빈칸 · od 문장 조립) or the usual 4/4/2 mix, from one 단원 when the teacher picks one.
+   A 단원 has only a few 묶음, so each 묶음 may give more than one question (never the same one twice); a kind that runs short is filled from the other kinds. */
+function clsQs(L, all, q, r){ const want = q === "mix" ? [["ls", 4], ["pt", 4], ["od", 2]] : [[q, 10]], gen = {ls: (b, n) => lsQs(b, all, n, r), pt: (b, n) => ptQs(b, n, r), od: (b, n) => odQs(b, n, r)};
+  const qs = [], seen = new Set(), key = x => [x.k, x.say || "", x.a || "", x.stem || ""].join("|");
+  const fill = (k, need) => { let got = 0; for (let pass = 1; pass <= 4 && got < need; pass++) for (const b of mix(L, r)){ if (got >= need) break; let xs = []; try { xs = gen[k](b, pass) || []; } catch (e) {}
+      for (const x of xs){ if (!x.k) x.k = k; const y = key(x); if (seen.has(y)) continue; seen.add(y); qs.push(x); got++; break; } } return got; };
+  let short = 0; for (const [k, n] of want) short += n - fill(k, n);
+  for (const k of ["ls", "pt", "od"]){ if (short <= 0) break; short -= fill(k, short); }
+  return qs.slice(0, 10); }
+async function dailyStart(dare){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d, !!G.cl[CK(d)], dare ? {a: dare.a, s: dare.s, q: dare.q, g: dare.g} : null); } catch (e) { qs = []; }
   if (!qs.length){ PERR = 1; page(); return; }
   R = {gid: "day", daily: d, code: "#game", qs, at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0, kr: {}, fix: dailyQs.last, dare: dare || null}; page(); hear(); }
 let PERR = 0;
@@ -354,6 +364,8 @@ document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altK
   e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
   if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
   const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
-window.JC_GAME = {page: () => page(), pkey: () => pkey(), sub: n => { PSUB = n; if (GMq()){ drawSubs(); page(); } }, psub: () => PSUB, clear: () => { if (R && R.dare && R.dare.cls){ clearInterval(tick); R = null; } }, cls: fix => { PERR = 0; R = null; return dailyStart(fix).then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); }, open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
+window.JC_GAME = {page: () => page(), pkey: () => pkey(), sub: n => { PSUB = n; if (GMq()){ drawSubs(); page(); } }, psub: () => PSUB, clear: () => { if (R && R.dare && R.dare.cls){ clearInterval(tick); R = null; } }, cls: fix => { PERR = 0; R = null; return dailyStart(fix).then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); }, open: () => { location.hash = "game"; },
+  /* v1.194.0: the 단원 of a challenge menu for the teacher's 겨루기 설정: [[sub code, Korean name, 묶음]] */
+  groups: async a => { await loadArea(a); const n = {}; (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code)).forEach(b => { const g = subOf(b.code); n[g] = (n[g] || 0) + 1; }); return Object.keys(n).map(g => [g, (SUBS[g] || [g])[0], n[g]]); }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
 if (GMq()){ drawAll(); drawMine(); } else drawGroups();
 })();
