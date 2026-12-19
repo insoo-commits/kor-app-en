@@ -1,116 +1,302 @@
-/* ---------- 우리 반 (반 코드) — MOCKUP (RYU 2026-12-19 "반코드는 모둠간 경쟁에서도 필요한데 시안 보여줘"), JeyCampus only.
-   One class code serves two jobs:
-   1) the teacher sees the class's study (time this week, bundles, days in a row, today's challenge) — proposal D1 (jeycampus-daily);
-   2) 모둠 대항: the class is split into 모둠 (teams) that compete
-      - every day: each member's FIRST 오늘의 도전 score (same rule as 나라별 대항) → 모둠 점수 = sum ÷ members, so a member who does not play counts 0
-        (the whole team has to take part; a big team gets no edge), added up Mon–Sun → this week's 모둠 순위;
-      - in class: the teacher presses 수업 중 겨루기 → every student gets the very same 10 questions (one seed, like the friend dare link),
-        live board by 모둠 on the teacher's screen (projector), result card on each phone.
-   Class code = 3 letters + 3 digits (KOR-472), Latin only so every keyboard can type it; join by code, QR or link #class/KOR-472.
-   The teacher sees only the name a student typed for the class, never the record code. A student can leave the class.
-   This mockup uses demo data only (DEMO below); nothing is sent. A real version needs Code.gs sheets "class" + "classlive".
-   Spliced after game.js by build.js; game.js draws this as 게임 › 03 우리 반 (window.JC_CLASS.html()). */
+/* ---------- 우리 반 (반 코드) + 모둠 대항 + 수업 중 겨루기 (RYU 2026-12-19 "반코드는 모둠간 경쟁에서도 필요한데 시안 보여줘" → "좋아 진행해"), JeyCampus only.
+   One class code does two jobs:
+   1) the teacher sees the class's study (today's challenge, study time and bundles this week, days in a row, last seen) — proposal D1;
+   2) 모둠 대항: the class is split into 모둠 (teams)
+      - every day: 모둠 점수 = members' first 오늘의 도전 scores ÷ members (not played = 0), Monday–Sunday added up (rule "ch");
+        the teacher may pick study minutes (max 60 a day each) or both instead;
+      - in class: the teacher presses 수업 중 겨루기 → everyone gets the very same 10 questions (one menu + seed, like the friend dare link),
+        live board by 모둠 on the teacher's screen (projector), result on each phone; the winning 모둠 gets +20 that day.
+   Where: 게임 tab › 03 우리 반 (game.js draws window.JC_CLASS.html()). Link #class/KOR-472 opens it with the code filled in.
+   Server: Code.gs GET ?cls=1&a=… (see cls_ there; sheets class, classmem, classlive). The student's player key = 기기 연결 code or device id
+   (same as 오늘의 도전); the teacher never sees it. The teacher's 4-digit PIN goes to Code.gs, which keeps only a hash; this device keeps
+   it in localStorage so the teacher screen opens again (another device: 내 반 열기 with code + PIN).
+   Texts: student screens Korean title + explanation language (CLASS_TX in src/class-tx.js from tools/class-tx.txt); teacher screens Korean only.
+   Spliced after game.js by build.js. */
 (() => {
+const CK = "kolearn-en-class";
+const CX = Object.assign({}, (window.GAME_TX || {})[LG] || {}, (window.CLASS_TX || {})[LG] || {});   // words the 게임 page already has come from GAME_TX
+const U = (s, o) => { let v = CX[s] || s; if (o) for (const k in o) v = v.split("{" + k + "}").join(o[k]); return v; };
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const NF = n => Number(n || 0).toLocaleString("en-US");
+const st = {get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
 const head = (ko, sm, side) => `<div class="gmh"><div class="tt"><span class="mgl ko">${esc(ko)}</span><span class="mgk">${sm}</span></div>${side ? `<span class="side">${side}</span>` : ""}</div>`;
-const flag = l => `<img class="gfl" src="img/flag/${esc(l)}.svg" alt="" loading="lazy">`;
-const CK = "kolearn-en-class";
-let V = "room"; try { V = sessionStorage.getItem(CK + "-v") || "room"; } catch (e) {}
-const setV = v => { V = v; try { sessionStorage.setItem(CK + "-v", v); } catch (e) {} };
+const flag = l => l ? `<img class="gfl" src="img/flag/${esc(l)}.svg" alt="" loading="lazy">` : `<span class="gfl nof"></span>`;
+const URL0 = () => window.__CLASS_URL || (typeof STATS_URL !== "undefined" && STATS_URL) || "";
+const TCOL = ["#E8833A", "#2F8FD8", "#C8553D", "#5B7F3A", "#B8860B", "#C2185B", "#6D4C41", "#455A64"];
+const tcol = id => TCOL[(id - 1) % TCOL.length];
+const codeOk = c => /^[A-Z]{3}-\d{3}$/.test(c || "");
+const normCode = v => { const c = String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); return /^[A-Z]{3}\d{3}$/.test(c) ? c.slice(0, 3) + "-" + c.slice(3) : ""; };
 
-/* ---- demo class ---- */
-const TEAMS = [{id: 1, em: "🐯", ko: "호랑이", c: "#E8833A"}, {id: 2, em: "🐬", ko: "돌고래", c: "#2F8FD8"}, {id: 3, em: "🦊", ko: "여우", c: "#C8553D"}, {id: 4, em: "🐼", ko: "판다", c: "#5B7F3A"}];
-/* [name, lang, team, today's first challenge score (null = not yet), minutes this week, bundles this week, days in a row, last seen] */
-const ST = [
-  ["Minh", "vi", 1, 128, 96, 14, 9, "방금"], ["Aziz", "uz", 1, 141, 74, 11, 5, "12분 전"], ["Rina", "en", 1, null, 22, 3, 0, "2일 전"], ["Wei", "zh", 1, 117, 61, 9, 3, "1시간 전"], ["나", "en", 1, 132, 58, 8, 4, "지금", 1],
-  ["Lan", "vi", 2, 136, 88, 12, 7, "5분 전"], ["Bat", "mn", 2, 122, 70, 10, 6, "30분 전"], ["Hao", "zh", 2, 109, 51, 7, 2, "어제"], ["Sita", "ne", 2, 131, 66, 9, 4, "20분 전"], ["Joy", "en", 2, 119, 43, 6, 3, "1시간 전"],
-  ["Nodir", "uz", 3, 144, 102, 16, 12, "방금"], ["Thu", "vi", 3, 126, 57, 8, 4, "40분 전"], ["Ko Ko", "my", 3, null, 12, 1, 0, "5일 전"], ["Li", "zh", 3, 121, 48, 7, 2, "어제"], ["Arif", "bn", 3, 113, 39, 5, 1, "2시간 전"],
-  ["Tuya", "mn", 4, 138, 81, 12, 8, "10분 전"], ["Priya", "hi", 4, 124, 62, 9, 5, "1시간 전"], ["Anh", "vi", 4, 130, 70, 10, 6, "25분 전"], ["Zaw", "my", 4, 115, 44, 6, 2, "어제"], ["Mei", "zh", 4, null, 30, 4, 1, "3일 전"]];
-const WEEK = {1: [118, 126, 121, 131, 104], 2: [124, 119, 130, 127, 123], 3: [112, 129, 118, 120, 90], 4: [121, 117, 125, 129, 101]};   // Mon–Fri 모둠 점수 (today = last)
-const DAYS = ["월", "화", "수", "목", "금"];
-const CLS = {code: "KOR-472", name: "한국어 초급 1반", by: "한국어교육원", rule: "도전 점수", week: "12/15 – 12/21"};
-const teamOf = id => TEAMS.find(t => t.id === id);
-const members = id => ST.filter(s => s[2] === id);
-const todayScore = id => { const m = members(id); return m.reduce((a, s) => a + (s[3] || 0), 0) / m.length; };
-const weekOf = id => WEEK[id].reduce((a, b) => a + b, 0);
-const ranked = () => TEAMS.slice().sort((a, b) => weekOf(b.id) - weekOf(a.id));
-const tbadge = t => `<span class="clt" style="--tc:${t.c}"><span aria-hidden="true">${t.em}</span><b class="ko">${t.ko}</b></span>`;
-const ME = ST.find(s => s[8]);
+/* C = {s: {code, nm} student membership, tc: [{code, pin, nm}] teacher classes on this device, v: "s"|"t" which side is shown, tci: chosen teacher class} */
+let C = Object.assign({s: null, tc: [], v: "s", tci: 0}, st.get(CK, {}));
+const save = () => st.set(CK, C);
+let D = st.get(CK + "-me", null), T = null, BUSY = 0, ERR = "", MODE = "", SORT = 3, LEAVE = 0, POLL = 0, MK = {n: 4, tn: "an", rule: "ch", pick: "self"}, PEND = "", PEEK = null;
+if (D && (!C.s || !D.c || D.c.code !== C.s.code)) D = null;
 
-/* ---- mockup switch (RYU sees every screen) ---- */
-const VIEWS = [["join", "학생 · 반 들어가기"], ["room", "학생 · 우리 반"], ["live", "학생 · 수업 중 겨루기"], ["make", "선생님 · 반 만들기"], ["teach", "선생님 · 반 현황"], ["board", "선생님 · 겨루기 화면"]];
-const bar = () => `<div class="clmock"><span class="lb">시안</span>${VIEWS.map(([k, n]) => `<button type="button" data-clv="${k}" aria-pressed="${V === k}">${n}</button>`).join("")}</div>`;
+/* ---- server ---- */
+async function call(a, o){ const u = URL0(); if (!u || !navigator.onLine){ const e = new Error("offline"); e.code = "offline"; throw e; }
+  const q = Object.entries(Object.assign({cls: 1, a}, o)).filter(([, v]) => v != null && v !== "").map(([k, v]) => k + "=" + encodeURIComponent(typeof v === "object" ? JSON.stringify(v) : v)).join("&");
+  const r = await fetch(u + (u.includes("?") ? "&" : "?") + q, {cache: "no-store"}); const j = await r.json(); if (!j || !j.ok){ const e = new Error((j && j.err) || "bad"); e.code = (j && j.err) || "bad"; throw e; } return j; }
+const pk = () => window.JC_GAME && JC_GAME.pkey ? JC_GAME.pkey() : (ST.meta().id || "");
+/* my own numbers for the class (last 14 days): [study seconds, bundles first opened that day, first 오늘의 도전 score or -1] + days in a row */
+function stats(){ let days = {}; try { days = window.SIDEP ? (SIDEP.days ? SIDEP.days() : SIDEP.time().d) || {} : {}; } catch (e) {}
+  const seen = S.seen || {}, G = st.get("kolearn-en-game", {}) || {}, ch = G.ch || {}, d = {};
+  for (let i = 13; i >= 0; i--){ const x = new Date(); x.setDate(x.getDate() - i); const k = MINE.day(x); let b = 0; for (const c in seen) if (seen[c] === k) b++;
+    const sec = Math.round(days[k] || 0), s = ch[k] ? Math.round(ch[k].s || 0) : -1; if (sec || b || s >= 0) d[k] = [sec, b, s]; }
+  let s = 0; try { s = MINE.streak(S.days) || 0; } catch (e) {}
+  return {d, s}; }
+const errTx = e => { const c = e && (e.code || e.message); return c === "offline" ? U("You are offline. Try again when you are online.") : c === "nocls" || c === "code" ? U("No class with this code. Check the code with your teacher.") : c === "pin" ? "PIN이 맞지 않아요." : U("Could not connect. Try again in a moment."); };
 
-/* 학생: 반 들어가기 */
-function join(){ return `<div class="gcard2 cljoin">${head("우리 반", "Join your class")}<div class="clbd">
-  <img class="clpic" src="img/jey/friends.webp" alt="">
-  <div class="clf"><p class="cllead"><b>Type the class code your teacher gave you.</b><br>Your class sees your study time and your team's score. You can leave the class any time.</p>
-   <label class="clin"><span>Class code</span><input type="text" value="KOR-472" maxlength="7" inputmode="latin" autocapitalize="characters" spellcheck="false"></label>
-   <label class="clin"><span>Your name in class</span><input type="text" value="Daniel" maxlength="16"></label>
-   <div class="clin"><span>My team (모둠)</span><div class="cltp">${TEAMS.map(t => `<button type="button" aria-pressed="${t.id === 1}" style="--tc:${t.c}"><span aria-hidden="true">${t.em}</span><b class="ko">${t.ko}</b><small>${members(t.id).length - (t.id === 1 ? 1 : 0)}명</small></button>`).join("")}</div></div>
-   <button type="button" class="gmgo big gdy" data-clv="room">✓ Join 한국어 초급 1반</button>
-   <p class="gmnote">Or scan the teacher's QR code. Your teacher can also move you to another team.</p></div></div></div>`; }
+/* ---- student ---- */
+async function meLoad(force){ if (!C.s || BUSY) return; if (!force && D && D.at && Date.now() - D.at < 20e3) return;
+  BUSY = 1; try { const j = await call("me", {c: C.s.code, k: pk(), st: stats()}); D = Object.assign(j, {at: Date.now()}); st.set(CK + "-me", D); ERR = ""; }
+  catch (e) { if (e.code === "notin" || e.code === "nocls"){ C.s = null; save(); D = null; } ERR = errTx(e); if (D) D.at = Date.now(); }
+  BUSY = 0; redraw(); }
+/* sent after today's first 오늘의 도전 and ~10 s after the app opens (at most every 10 min), so the class sees today's numbers */
+let pingAt = 0;
+function ping(now){ if (!C.s || !URL0()) return; if (!now && Date.now() - pingAt < 10 * 60e3) return; pingAt = Date.now();
+  call("me", {c: C.s.code, k: pk(), st: stats()}).then(j => { D = Object.assign(j, {at: Date.now()}); st.set(CK + "-me", D); if (onPage()) redraw(); }).catch(() => {}); }
+async function join(f){ const code = normCode(f.code), nm = String(f.nm || "").replace(/[<>]/g, "").trim().slice(0, 16);
+  if (!code){ ERR = U("Type the class code, like KOR-472."); return redraw(); } if (!nm){ ERR = U("Type your name for the class."); return redraw(); }
+  BUSY = 1; ERR = ""; redraw();
+  try { const j = await call("join", {c: code, k: pk(), nm, t: f.t || 0, el: LG, st: stats()}); C.s = {code, nm}; C.v = "s"; MODE = ""; save(); D = Object.assign(j, {at: Date.now()}); st.set(CK + "-me", D); PEND = ""; try { ST.log("class", "join", 1); } catch (e) {} }
+  catch (e) { ERR = errTx(e); }
+  BUSY = 0; redraw(); }
+/* the join form shows the class's name and teams as soon as a full code is typed (a=me with a key that is not a member answers "notin"; a=lboard tells if the class exists) */
+async function peek(code){ code = normCode(code); if (!code || (PEEK && PEEK.code === code)) return; PEEK = {code};
+  try { const j = await call("lboard", {c: code, info: 1}); PEEK = {code, c: j.c || null}; } catch (e) { PEEK = {code, err: e.code}; if (e.code === "nocls") ERR = errTx(e); }
+  redraw(); }
 
-/* 학생: 우리 반 (this week's 모둠 대항 + my team) */
-function room(){ const R = ranked(), mx = Math.max(...R.map(t => weekOf(t.id))), my = teamOf(ME[2]), mm = members(my.id), done = mm.filter(s => s[3] != null).length;
-  return `<div class="gcard2 clhead"><div class="clrow"><span class="clic" aria-hidden="true">🏫</span><span class="clnm"><b class="ko">${CLS.name}</b><small>${CLS.by} · <span class="mono">${CLS.code}</span> · ${ST.length}명</small></span>${tbadge(my)}<button type="button" class="gmgo ghost sm">Leave</button></div></div>
-  <div class="cllive" data-clv="live"><span class="dot" aria-hidden="true"></span><span class="t"><b class="ko">수업 중 겨루기가 열렸어요!</b><small>Your teacher started a contest: the same 10 questions for the whole class.</small></span><span class="gmgo gdy">▶ 참가</span></div>
-  <div class="g2c"><div class="gcard2">${head("모둠 대항", "This week · " + CLS.week, "Mon–Sun")}<ol class="clrank">${R.map((t, i) => `<li class="${t.id === my.id ? "me" : ""}"><span class="rk">${["🥇", "🥈", "🥉"][i] || i + 1}</span>${tbadge(t)}<span class="clwk">${WEEK[t.id].map((v, j) => `<i style="height:${Math.round(v / 150 * 100)}%" title="${DAYS[j]} ${v}"></i>`).join("")}</span><span class="pt"><b>${NF(weekOf(t.id))}</b><small>+${Math.round(todayScore(t.id))} today</small></span></li>`).join("")}</ol>
-   <p class="gmnote">Team score each day = everyone's first 오늘의 도전 score ÷ team size. A member who doesn't play counts 0, so play every day!</p></div>
-  <div class="gcard2">${head("우리 모둠", my.em + " " + my.ko + " · today", `${done}/${mm.length} played`)}<ol class="clmem">${mm.map(s => `<li class="${s[8] ? "me" : ""}">${flag(s[1])}<span class="nm"><b>${esc(s[8] ? "Daniel (나)" : s[0])}</b><small>${s[6] ? "🔥 " + s[6] + " days" : "—"} · ${s[4]} min this week</small></span>${s[3] == null ? `<span class="clno">not yet</span>` : `<span class="pt"><b>${s[3]}</b></span>`}</li>`).join("")}</ol>
-   <div class="clnudge"><span aria-hidden="true">📣</span><span><b>Rina</b> hasn't played today. Your team gets ${Math.round(todayScore(my.id))} now, about ${Math.round((todayScore(my.id) * mm.length + 120) / mm.length)} if Rina plays.</span><button type="button" class="gmgo sm">📨 Remind</button></div></div></div>`; }
+/* ---- teacher ---- */
+const TC = () => C.tc[C.tci] || C.tc[0] || null;
+async function tLoad(op, o){ const t = TC(); if (!t || BUSY) return; BUSY = 1;
+  try { const j = await call(op || "teach", Object.assign({c: t.code, pin: t.pin}, o || {})); T = Object.assign(j, {at: Date.now()}); t.nm = j.c.name; save(); ERR = ""; }
+  catch (e) { ERR = errTx(e); if (e.code === "nocls"){ C.tc.splice(C.tci, 1); C.tci = 0; save(); T = null; } }
+  BUSY = 0; redraw(); }
+async function make(f){ const pin = String(f.pin || ""); if (!/^\d{4}$/.test(pin)){ ERR = "PIN은 숫자 4자리로 정해 주세요."; return redraw(); }
+  BUSY = 1; ERR = ""; redraw(); const nm = String(f.nm || "").trim() || "우리 반";
+  try { const j = await call("make", {nm, n: MK.n, tn: MK.tn, rule: MK.rule, pick: MK.pick, pin, id: ST.meta().id || ""}); C.tc.unshift({code: j.code, pin, nm}); C.tci = 0; C.v = "t"; save(); try { ST.log("class", "make", 1); } catch (e) {} BUSY = 0; await tLoad(); return true; }
+  catch (e) { ERR = errTx(e); }
+  BUSY = 0; redraw(); return false; }
+async function openT(f){ const code = normCode(f.code), pin = String(f.pin || ""); if (!code || !/^\d{4}$/.test(pin)){ ERR = "반 코드와 PIN 4자리를 넣어 주세요."; redraw(); return false; }
+  const old = C.tc.slice(), i = C.tc.findIndex(x => x.code === code); if (i >= 0) C.tc.splice(i, 1); C.tc.unshift({code, pin, nm: ""}); C.tci = 0; C.v = "t"; T = null; await tLoad();
+  if (!T){ C.tc = old; C.tci = 0; save(); redraw(); return false; } save(); return true; }
 
-/* 학생: 수업 중 겨루기 result (after the 10 questions) */
-function live(){ const L = [[2, 5, 5, 128.4], [1, 4, 5, 124.0], [4, 5, 5, 121.8], [3, 3, 5, 117.3]], mx = 150;
-  return `<div class="gcard2 clcon">${head("수업 중 겨루기", "Class contest · 3rd period · same 10 questions", "⏱ 2:41 left")}
-   <div class="clme"><img src="img/jey/jey.webp" alt=""><div><div class="gmsc"><b>132</b><span>/ 150 points</span></div><p class="gmst">9 of 10 right · 71 s</p><p class="gmmsg">✓ Your score went to team ${tbadge(teamOf(1))}</p></div></div>
-   <ol class="clrank big">${L.map(([id, n, of, av], i) => { const t = teamOf(id); return `<li class="${id === 1 ? "me" : ""}"><span class="rk">${["🥇", "🥈", "🥉"][i] || i + 1}</span>${tbadge(t)}<span class="gbar"><i style="width:${Math.round(av / mx * 100)}%;background:${t.c}"></i></span><span class="pt"><b>${av.toFixed(1)}</b><small>${n}/${of} done</small></span></li>`; }).join("")}</ol>
-   <p class="gmnote">Team score = average of the members who finished. The board changes until the teacher closes the contest. Does not count for 나라별 대항.</p></div>`; }
+/* ---- live contest: poll while it runs (teacher board every 4 s, student every 6 s) ---- */
+const onPage = () => location.hash === "#game" && window.JC_GAME && JC_GAME.psub && JC_GAME.psub() === 2;
+function livePoll(){ clearTimeout(POLL); if (!onPage() || document.hidden) return;
+  const teacher = C.v === "t", lv = teacher ? T && T.live : D && D.live, board = teacher && MODE === "board";
+  if (teacher ? !(board && lv && !lv.done) : !(C.s && lv && !lv.done)) return;
+  POLL = setTimeout(async () => { if (!onPage()) return;
+    if (teacher){ await tLoad(); livePoll(); return; }
+    try { const j = await call("lboard", {c: C.s.code, k: pk()}); if (D) D.live = j.live; } catch (e) {}
+    redraw(); }, teacher ? 4000 : 6000); }
+const mmss = s => Math.floor(s / 60) + ":" + String(Math.max(0, s % 60)).padStart(2, "0");
+let TICK = 0;
+const tick = () => { clearInterval(TICK); if (!document.querySelector("#gmp [data-clend]")) return; TICK = setInterval(() => { const L = document.querySelectorAll("#gmp [data-clend]"); if (!L.length) return clearInterval(TICK);
+  L.forEach(el => { const s = Math.max(0, Math.round((+el.dataset.clend - Date.now()) / 1000)); el.textContent = mmss(s); }); }, 1000); };
 
-/* 선생님: 반 만들기 → code */
-function make(){ return `<div class="g2c clmk"><div class="gcard2">${head("반 만들기", "Make a class")}<div class="clf pad">
-   <label class="clin"><span>반 이름</span><input type="text" value="${CLS.name}"></label>
-   <div class="clin"><span>모둠 수</span><div class="clseg">${[2, 3, 4, 5, 6].map(n => `<button type="button" aria-pressed="${n === 4}">${n}</button>`).join("")}</div></div>
-   <div class="clin"><span>모둠 이름</span><div class="clseg">${["동물 🐯🐬", "색 🔴🔵", "숫자 1·2", "직접 입력"].map((n, i) => `<button type="button" aria-pressed="${i === 0}">${n}</button>`).join("")}</div></div>
-   <div class="clin"><span>모둠 대항 기준</span><div class="clseg col">${[["도전 점수", "매일 오늘의 도전 첫 점수 (모둠원 수로 나눔)"], ["공부 시간", "이번 주 공부한 시간 (한 사람 하루 60분까지)"], ["둘 다", "도전 점수 + 공부 시간 1분당 1점"]].map(([n, d], i) => `<button type="button" aria-pressed="${i === 0}"><b>${n}</b><small>${d}</small></button>`).join("")}</div></div>
-   <div class="clin"><span>학생 모둠 정하기</span><div class="clseg">${["학생이 고름", "자동으로 고르게", "선생님이 정함"].map((n, i) => `<button type="button" aria-pressed="${i === 0}">${n}</button>`).join("")}</div></div></div></div>
-  <div class="gcard2 clcode">${head("반 코드", "Share with your students")}<div class="clcbd"><div class="clbig mono">${CLS.code}</div>
-   <div class="clqr" aria-label="QR">${qr()}</div><div class="cllnk">🔗 <b>jeycampus.pages.dev/#class/${CLS.code}</b></div>
-   <div class="gmeb"><button type="button" class="gmgo gdy">📋 링크 복사</button><button type="button" class="gmgo ghost">🖥 크게 보기 (프로젝터)</button></div>
-   <p class="gmnote">학생은 앱의 게임 › 우리 반에서 코드를 넣거나 QR을 찍어요. 로그인은 필요 없어요. 선생님 화면은 이 기기에만 열려요 (선생님 비밀번호 4자리).</p></div></div></div>`; }
-/* a fake QR picture (mockup only; the real one would use lib/qrcode.js like 기기 연결) */
-function qr(){ let a = 7, s = ""; const N = 25, r = () => (a = (a * 1103515245 + 12345) & 0x7fffffff) % 100;
-  const fin = (x, y) => [[0, 0], [N - 7, 0], [0, N - 7]].some(([X, Y]) => x >= X && x < X + 7 && y >= Y && y < Y + 7);
-  const fon = (x, y) => { for (const [X, Y] of [[0, 0], [N - 7, 0], [0, N - 7]]){ const i = x - X, j = y - Y; if (i >= 0 && i < 7 && j >= 0 && j < 7) return i === 0 || i === 6 || j === 0 || j === 6 || (i > 1 && i < 5 && j > 1 && j < 5); } return false; };
-  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++){ const on = fin(x, y) ? fon(x, y) : r() < 47; if (on) s += `<rect x="${x}" y="${y}" width="1" height="1"/>`; }
-  return `<svg viewBox="-2 -2 ${N + 4} ${N + 4}" shape-rendering="crispEdges"><rect x="-2" y="-2" width="${N + 4}" height="${N + 4}" fill="#fff"/><g fill="#1b1b1b">${s}</g></svg>`; }
+/* ---- drawing ---- */
+function redraw(){ if (onPage() && window.JC_GAME) JC_GAME.page(); }
+const teamOf = (c, id) => (c && c.teams || []).find(t => t[0] === id) || [id, "", String(id)];
+const tbadge = (c, id) => { const t = teamOf(c, id); return `<span class="clt" style="--tc:${tcol(id)}"><span aria-hidden="true">${esc(t[1])}</span><b class="ko">${esc(t[2])}</b></span>`; };
+const medal = i => ["🥇", "🥈", "🥉"][i] || String(i + 1);
+const ago = t => { if (!t) return "—"; const s = (Date.now() - t) / 1000; if (s < 120) return "방금"; if (s < 3600) return Math.round(s / 60) + "분 전"; if (s < 86400) return Math.round(s / 3600) + "시간 전"; return Math.floor(s / 86400) + "일 전"; };
+const md = k => k.slice(5).replace("-", "/");
+const wdN = ["월", "화", "수", "목", "금", "토", "일"];
+const RULE = {ch: ["도전 점수", "매일 오늘의 도전 첫 점수 (모둠원 수로 나눔)"], tm: ["공부 시간", "공부한 분 (한 사람 하루 60분까지, 모둠원 수로 나눔)"], both: ["둘 다", "도전 점수 + 공부 시간 1분당 1점"]};
+const RULE_U = {ch: "Team score each day = everyone's first 오늘의 도전 score ÷ team size. A member who doesn't play counts 0, so play every day!",
+  tm: "Team score each day = minutes studied (up to 60 each) ÷ team size. Study a little every day!", both: "Team score each day = 오늘의 도전 score + minutes studied, ÷ team size."};
+const PICK = [["self", "학생이 고름"], ["auto", "자동으로 고르게"], ["teacher", "선생님이 정함"]];
+function weekBars(t, wk, td){ return `<span class="clwk">${t.days.map((v, j) => `<i class="${wk[j] === td ? "td" : ""}${v == null ? " fu" : ""}" style="height:${v == null ? 4 : Math.max(6, Math.round(Math.min(1, v / 150) * 100))}%" title="${wdN[j]} ${v == null ? "" : v}"></i>`).join("")}</span>`; }
+function rankList(c, teams, wk, td, my, ko){ const R = teams.slice().sort((a, b) => b.wk - a.wk || a.id - b.id);
+  return `<ol class="clrank">${R.map((t, i) => `<li class="${t.id === my ? "me" : ""}"><span class="rk">${t.wk ? medal(i) : "–"}</span>${tbadge(c, t.id)}${weekBars(t, wk, td)}<span class="pt"><b>${NF(Math.round(t.wk))}</b><small>${ko ? `오늘 ${t.played}/${t.n}명` : esc(U("{a}/{b} played today", {a: t.played, b: t.n}))}</small></span></li>`).join("")}</ol>`; }
+const liveTeams = (c, lv, my) => { const L = (lv.teams || []).slice().sort((a, b) => b[3] - a[3]), have = new Set(L.map(x => x[0]));
+  (c.teams || []).forEach(t => { if (!have.has(t[0])) L.push([t[0], 0, 0, 0]); });
+  return `<ol class="clrank big">${L.map((x, i) => `<li class="${x[0] === my ? "me" : ""}"><span class="rk">${x[1] ? medal(i) : "–"}</span>${tbadge(c, x[0])}<span class="gbar"><i style="width:${Math.round(x[3] / 150 * 100)}%;background:${tcol(x[0])}"></i></span><span class="pt"><b>${x[1] ? x[3].toFixed(1) : "–"}</b><small>${esc(U("{n} finished", {n: x[1]}))}</small></span></li>`).join("")}</ol>`; };
 
-/* 선생님: 반 현황 */
-let SORT = 4;
-function teach(){ const today = ST.filter(s => s[3] != null).length, mins = Math.round(ST.reduce((a, s) => a + s[4], 0) / ST.length), quiet = ST.filter(s => /일 전/.test(s[7]));
-  const rows = ST.slice().sort((a, b) => SORT === 2 ? a[2] - b[2] || b[4] - a[4] : (b[SORT] == null ? -1 : b[SORT]) - (a[SORT] == null ? -1 : a[SORT]));
-  const th = (i, n) => `<button type="button" data-cls="${i}" aria-pressed="${SORT === i}">${n}${SORT === i ? " ▾" : ""}</button>`;
-  return `<div class="gcard2 clhead"><div class="clrow"><span class="clic" aria-hidden="true">🏫</span><span class="clnm"><b class="ko">${CLS.name}</b><small>선생님 화면 · <span class="mono">${CLS.code}</span> · 이번 주 ${CLS.week}</small></span><button type="button" class="gmgo gdy" data-clv="board">🏁 수업 중 겨루기 시작</button><button type="button" class="gmgo ghost sm" data-clv="make">⚙ 반 설정</button></div></div>
-  <div class="clsum"><div><b>${ST.length}</b><small>학생</small></div><div><b>${today}<span>/${ST.length}</span></b><small>오늘 도전한 학생</small></div><div><b>${mins}<span>분</span></b><small>이번 주 평균 공부</small></div><div class="warn"><b>${quiet.length}</b><small>2일 넘게 안 들어옴</small></div></div>
-  <div class="gcard2">${head("학생별 공부", "Students · this week")}<div class="cltbl"><div class="clth"><span>이름</span>${th(2, "모둠")}${th(3, "오늘 도전")}${th(4, "공부 시간")}${th(5, "묶음")}${th(6, "연속")}<span>마지막</span></div>
-   ${rows.map(s => `<div class="cltr${/일 전/.test(s[7]) ? " quiet" : ""}"><span class="clwho">${flag(s[1])}<b>${esc(s[8] ? "Daniel" : s[0])}</b></span><span>${tbadge(teamOf(s[2]))}</span><span class="n">${s[3] == null ? `<em>—</em>` : s[3]}</span><span class="n"><i class="clmb"><i style="width:${Math.min(100, s[4])}%"></i></i>${s[4]}분</span><span class="n">${s[5]}</span><span class="n">${s[6] ? "🔥" + s[6] : "—"}</span><span class="ls">${s[7]}</span></div>`).join("")}</div>
-   <p class="gmnote">학생이 반에서 쓰는 이름만 보여요 (기록 코드·기기 정보는 안 보여요). 줄을 누르면 그 학생이 이번 주 공부한 묶음이 보여요. CSV로 내려받기.</p></div>
-  <div class="gcard2">${head("모둠 대항", "이번 주 · 도전 점수 기준")}<ol class="clrank">${ranked().map((t, i) => `<li><span class="rk">${["🥇", "🥈", "🥉"][i] || i + 1}</span>${tbadge(t)}<span class="clwk">${WEEK[t.id].map((v, j) => `<i style="height:${Math.round(v / 150 * 100)}%"></i>`).join("")}</span><span class="pt"><b>${NF(weekOf(t.id))}</b><small>오늘 ${members(t.id).filter(s => s[3] != null).length}/${members(t.id).length}명</small></span></li>`).join("")}</ol></div>`; }
+/* 학생 · 반 들어가기 */
+function joinCard(){ const pre = PEND || (PEEK && PEEK.code) || "", c = PEEK && PEEK.code === pre ? PEEK.c : null, nm = st.get(CK + "-nm", "") || st.get("kolearn-en-game-dname", "") || "";
+  return `<div class="gcard2 cljoin">${head("우리 반", esc(U("Join your class")))}<div class="clbd">
+   <img class="clpic" src="img/jey/friends.webp" alt="">
+   <form class="clf" data-clform="join" autocomplete="off"><p class="cllead"><b>${esc(U("Type the class code your teacher gave you."))}</b><br>${esc(U("Your class sees your study time and your team's score. You can leave the class any time."))}</p>
+    <label class="clin"><span>${esc(U("Class code"))}</span><input name="code" class="clcodein" type="text" value="${esc(pre)}" maxlength="7" placeholder="KOR-472" autocapitalize="characters" spellcheck="false" data-clpeek="1"></label>
+    ${c ? `<p class="clfound">🏫 <b class="ko">${esc(c.name)}</b></p>` : ""}
+    <label class="clin"><span>${esc(U("Your name in class"))}</span><input name="nm" type="text" value="${esc(nm)}" maxlength="16" placeholder="${esc(U("e.g. Minh"))}"></label>
+    ${c && c.pick === "self" ? `<div class="clin"><span>${esc(U("My team (모둠)"))}</span><div class="cltp" data-clpick="1">${c.teams.map((t, i) => `<button type="button" data-clt="${t[0]}" aria-pressed="${i === 0}" style="--tc:${tcol(t[0])}"><span aria-hidden="true">${esc(t[1])}</span><b class="ko">${esc(t[2])}</b></button>`).join("")}</div></div>`
+      : c ? `<p class="gmnote">${esc(U("Your teacher will put you in a team."))}</p>` : ""}
+    ${ERR ? `<p class="clerr">${esc(ERR)}</p>` : ""}
+    <button type="submit" class="gmgo big gdy"${BUSY ? " disabled" : ""}>${BUSY ? "…" : "✓ " + esc(c ? U("Join {name}", {name: c.name}) : U("Join the class"))}</button>
+    <p class="gmnote">${esc(U("No sign-in. Only your name in class and your study numbers go to the class."))}</p></form></div></div>
+  <button type="button" class="clteach" data-clv="t"><span aria-hidden="true">🧑‍🏫</span><span class="t"><b class="ko">선생님이세요?</b> <small>반 만들기 · 내 반 열기</small></span><span class="go">→</span></button>`; }
 
-/* 선생님: 수업 중 겨루기 live board (projector) */
-function board(){ const L = [[2, 5, 5, 128.4], [1, 4, 5, 124.0], [4, 5, 5, 121.8], [3, 3, 5, 117.3]];
-  return `<div class="gcard2 clboard">${head("수업 중 겨루기", "한국어 초급 1반 · 같은 10문제 · 오늘의 도전 메뉴: 기초회화", "⏱ 2:41")}
-   <div class="clbq"><span class="mono">${CLS.code}</span><span>코드로 들어와서 <b>게임 › 우리 반 › ▶ 참가</b></span><span class="cnt"><b>17</b>/20명 끝남</span></div>
-   <div class="clcols">${L.map(([id, n, of, av], i) => { const t = teamOf(id); return `<div class="clcol" style="--tc:${t.c}"><span class="rk">${["🥇", "🥈", "🥉", "4"][i]}</span><div class="clpole"><i style="height:${Math.round((av - 80) / 70 * 100)}%"></i></div><b class="av">${av.toFixed(1)}</b><span class="tn">${t.em} <b class="ko">${t.ko}</b></span><span class="dn">${members(id).map((s, j) => `<i class="${j < n ? "on" : ""}" title="${esc(s[0])}"></i>`).join("")} ${n}/${of}</span></div>`; }).join("")}</div>
-   <div class="gmeb"><button type="button" class="gmgo gdy">⏹ 겨루기 끝내기</button><button type="button" class="gmgo ghost">+1분</button><button type="button" class="gmgo ghost">문제 다시 보기</button></div>
-   <p class="gmnote">모둠 점수 = 끝낸 모둠원 점수의 평균. 끝내면 결과가 학생 폰에 뜨고, 이 겨루기는 이번 주 모둠 대항에 보너스 +20 (1등 모둠).</p></div>`; }
+/* 학생 · 우리 반 */
+function roomCard(){ if (!D || !D.c) return `<div class="gcard2"><p class="gmempty">${esc(ERR || U("Loading…"))}</p></div>`;
+  const c = D.c, my = D.me.t, mates = D.mates || [], lv = D.live, notYet = mates.filter(m => m[2] == null && !m[5]), mine = (D.teams || []).find(t => t.id === my) || {played: 0, n: mates.length}, tm = teamOf(c, my);
+  const liveB = !lv ? "" : lv.done ? `<button type="button" class="cllive done" data-clgo="lres"><span aria-hidden="true">🏁</span><span class="t"><b class="ko">수업 중 겨루기 결과</b><small>${esc(U("The class contest has ended. See the result."))}</small></span><span class="gmgo">→</span></button>`
+    : lv.mine != null ? `<button type="button" class="cllive" data-clgo="lres"><span class="dot" aria-hidden="true"></span><span class="t"><b class="ko">수업 중 겨루기</b><small>${esc(U("Your score: {s}. See how the teams are doing.", {s: lv.mine}))}</small></span><span class="gmgo">→</span></button>`
+    : `<button type="button" class="cllive" data-clgo="play"><span class="dot" aria-hidden="true"></span><span class="t"><b class="ko">수업 중 겨루기가 열렸어요!</b><small>${esc(U("Your teacher started a contest: the same 10 questions for the whole class."))} ⏱ <span data-clend="${lv.t1}">${mmss(lv.left)}</span></small></span><span class="gmgo gdy">▶ ${esc(U("Join"))}</span></button>`;
+  return `<div class="gcard2 clhead"><div class="clrow"><span class="clic" aria-hidden="true">🏫</span><span class="clnm"><b class="ko">${esc(c.name)}</b><small><span class="mono">${esc(c.code)}</span> · ${esc(U("{n} students", {n: D.n}))} · ${esc(D.me.nm)}</small></span>${tbadge(c, my)}
+    <button type="button" class="gmgo ghost sm" data-clgo="leave">${LEAVE ? esc(U("Press again to leave")) : esc(U("Leave"))}</button></div></div>
+  ${liveB}
+  <div class="g2c"><div class="gcard2">${head("모둠 대항", esc(U("This week")) + " · " + esc(md(D.wk[0])) + "–" + esc(md(D.wk[6])), `<button type="button" class="clref" data-clgo="ref" aria-label="${esc(U("Refresh"))}">↻</button>`)}${rankList(c, D.teams, D.wk, D.td, my)}
+   <p class="gmnote">${esc(U(RULE_U[c.rule] || RULE_U.ch))}</p></div>
+  <div class="gcard2">${head("우리 모둠", esc(tm[1] + " " + tm[2]) + " · " + esc(U("today")), esc(U("{a}/{b} played", {a: mine.played, b: mine.n})))}<ol class="clmem">${mates.map(m => `<li class="${m[5] ? "me" : ""}">${flag(m[1])}<span class="nm"><b>${esc(m[0])}${m[5] ? ` <small class="ko">(나)</small>` : ""}</b><small>${m[4] ? "🔥 " + esc(U("{n} days", {n: m[4]})) + " · " : ""}${esc(U("{n} min this week", {n: m[3]}))}</small></span>${m[2] == null ? `<span class="clno">${esc(U("not yet"))}</span>` : `<span class="pt"><b>${m[2]}</b></span>`}</li>`).join("")}</ol>
+   ${mates.some(m => m[5] && m[2] == null) ? `<button type="button" class="clnudge go" data-clgo="day"><span aria-hidden="true">🏁</span><span>${esc(U("Play today's challenge for your team!"))}</span><span class="gmgo sm gdy">▶</span></button>`
+     : notYet.length ? `<div class="clnudge"><span aria-hidden="true">📣</span><span>${esc(U("{names} hasn't played today's challenge yet.", {names: notYet.slice(0, 3).map(m => m[0]).join(", ") + (notYet.length > 3 ? " …" : "")}))}</span><button type="button" class="gmgo sm" data-clgo="remind">📨 ${esc(U("Remind"))}</button></div>` : ""}</div></div>
+  ${ERR ? `<p class="clerr">${esc(ERR)}</p>` : ""}
+  <button type="button" class="clteach sm" data-clv="t"><span aria-hidden="true">🧑‍🏫</span><span class="t"><b class="ko">선생님이세요?</b> <small>반 만들기 · 내 반 열기</small></span><span class="go">→</span></button>`; }
 
-window.JC_CLASS = {html: () => `<div class="cl">${bar()}${({join, room, live, make, teach, board}[V] || room)()}</div>`, view: v => { setV(v); }};
-document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("#gmp [data-clv],#gmp [data-cls],#gmp .cltp button,#gmp .clseg button"); if (!t) return;
-  e.preventDefault(); e.stopPropagation();
-  if (t.dataset.clv) setV(t.dataset.clv);
-  else if (t.dataset.cls) SORT = +t.dataset.cls;
-  else { const p = t.parentElement; p.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === t))); return; }
-  if (window.JC_GAME && JC_GAME.page) JC_GAME.page(); }, true);
+/* 학생 · 수업 중 겨루기 result (after the 10 questions, or from the banner) */
+function liveCard(R){ const c = D && D.c, lv = D && D.live; if (!c || !lv) return `<div class="gcard2"><p class="gmempty">${esc(U("Loading…"))}</p><div class="gmeb"><button type="button" class="gmgo" data-clgo="back">← ${esc(U("Back to my class"))}</button></div></div>`;
+  const s = R ? R.sc : lv.mine;
+  return `<div class="gcard2 clcon">${head("수업 중 겨루기", esc(U("Class contest")) + " · " + esc(c.name), lv.done ? esc(U("ended")) : `⏱ <span data-clend="${lv.t1}">${mmss(lv.left)}</span>`)}
+   ${s != null ? `<div class="clme"><img src="img/jey/${s >= 100 ? "jey" : "byeori"}.webp" alt=""><div><div class="gmsc"><b>${NF(s)}</b><span>${esc(U("/ {m} points", {m: 150}))}</span></div>${R ? `<p class="gmst">${esc(U("{r} of {n} right", {r: R.right, n: R.qs.length}))} · ${esc(U("{s} s", {s: R.sec || 0}))}</p>` : ""}<p class="gmmsg">✓ ${esc(U("Your score went to your team"))} ${tbadge(c, D.me.t)}</p></div></div>` : ""}
+   ${lv.done && lv.win ? `<p class="clwin">🏆 ${tbadge(c, lv.win)} +20</p>` : ""}
+   ${liveTeams(c, lv, D.me.t)}
+   <p class="gmnote">${esc(U(lv.done ? "The winning team gets +20 points in this week's 모둠 대항." : "Team score = average of the members who finished. The board changes until the teacher ends the contest."))} ${esc(U("Does not count for 나라별 대항."))}</p>
+   <div class="gmeb"><button type="button" class="gmgo" data-clgo="back">← ${esc(U("Back to my class"))}</button></div></div>`; }
+
+/* 선생님 · 반 만들기 / 내 반 열기 */
+function makeCard(){ const seg = (k, opts) => `<div class="clseg${k === "rule" ? " col" : ""}" data-clmk="${k}">${opts.map(([v, n, d]) => `<button type="button" data-v="${v}" aria-pressed="${String(MK[k]) === String(v)}">${d ? `<b>${n}</b><small>${d}</small>` : n}</button>`).join("")}</div>`;
+  return `<div class="g2c clmk"><div class="gcard2">${head("반 만들기", "선생님")}<form class="clf pad" data-clform="make" autocomplete="off">
+   <label class="clin"><span>반 이름</span><input name="nm" type="text" maxlength="30" placeholder="예) 한국어 초급 1반"></label>
+   <div class="clin"><span>모둠 수</span>${seg("n", [2, 3, 4, 5, 6, 7, 8].map(n => [n, n]))}</div>
+   <div class="clin"><span>모둠 이름</span>${seg("tn", [["an", "동물 🐯🐬"], ["co", "색 🔴🔵"], ["nu", "숫자 1·2"]])}</div>
+   <div class="clin"><span>모둠 대항 기준</span>${seg("rule", Object.entries(RULE).map(([k, [n, d]]) => [k, n, d]))}</div>
+   <div class="clin"><span>학생 모둠 정하기</span>${seg("pick", PICK)}</div>
+   <label class="clin"><span>선생님 PIN (숫자 4자리)</span><input name="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••"><small class="clhint">다른 기기에서 선생님 화면을 열 때 반 코드와 함께 넣어요.</small></label>
+   ${ERR && MODE === "make" ? `<p class="clerr">${esc(ERR)}</p>` : ""}
+   <button type="submit" class="gmgo big gdy"${BUSY ? " disabled" : ""}>${BUSY ? "…" : "✓ 반 만들기"}</button></form></div>
+  <div class="gcard2">${head("내 반 열기", "다른 기기에서 만든 반")}<form class="clf pad" data-clform="open" autocomplete="off">
+   <label class="clin"><span>반 코드</span><input name="code" class="clcodein" type="text" maxlength="7" placeholder="KOR-472" autocapitalize="characters" spellcheck="false"></label>
+   <label class="clin"><span>PIN</span><input name="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••"></label>
+   ${ERR && MODE === "open" ? `<p class="clerr">${esc(ERR)}</p>` : ""}
+   <button type="submit" class="gmgo"${BUSY ? " disabled" : ""}>선생님 화면 열기</button>
+   <p class="gmnote">선생님 화면에는 학생이 반에서 쓰는 이름과 공부 숫자만 보여요. 기록 코드나 기기 정보는 보이지 않아요.</p></form>
+   ${C.tc.length ? `<div class="gmeb pad"><button type="button" class="gmgo ghost" data-clgo="dash">← 반 현황</button></div>` : ""}</div></div>`; }
+
+/* 선생님 · 반 코드 (QR) + 반 설정 */
+const clLink = code => location.origin + location.pathname + "#class/" + code;
+const QRS = {};
+function qr(code){ if (QRS[code]) return QRS[code];
+  const go = () => { try { const q = qrcode(0, "M"); q.addData(clLink(code)); q.make(); const n = q.getModuleCount(); let p = ""; for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) p += `M${c} ${r}h1v1h-1z`;
+    QRS[code] = `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges" aria-label="QR"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${p}" fill="#111"/></svg>`; redraw(); } catch (e) {} };
+  if (window.qrcode) setTimeout(go, 0); else if (!qr.ld){ qr.ld = 1; const s = document.createElement("script"); s.src = "lib/qrcode.js?v=2.0.4"; s.onload = go; s.onerror = () => { qr.ld = 0; }; document.head.appendChild(s); }
+  return ""; }
+function codeCard(){ const t = TC(), c = T && T.c; if (!t) return makeCard();
+  return `<div class="g2c clmk"><div class="gcard2 clcode">${head("반 코드", esc(c ? c.name : t.nm || ""))}<div class="clcbd"><div class="clbig mono">${esc(t.code)}</div>
+   <div class="clqr">${qr(t.code)}</div><div class="cllnk">🔗 <b>${esc(clLink(t.code).replace(/^https?:\/\//, ""))}</b></div>
+   <div class="gmeb"><button type="button" class="gmgo gdy" data-clgo="copy">📋 링크 복사</button><button type="button" class="gmgo ghost" data-clgo="big">🖥 크게 보기</button></div>
+   <p class="gmnote">학생은 JeyCampus › 게임 › 우리 반에서 코드를 넣거나, QR을 찍어 들어와요. 로그인은 필요 없어요. PIN은 이 기기에 저장돼 있어요.</p></div></div>
+  <div class="gcard2">${head("반 설정", "선생님")}${c ? `<div class="clf pad" data-clset="1">
+   <label class="clin"><span>반 이름</span><input name="nm" type="text" maxlength="30" value="${esc(c.name)}"></label>
+   <div class="clin"><span>모둠 대항 기준</span><div class="clseg col" data-clsv="rule">${Object.entries(RULE).map(([k, [n, d]]) => `<button type="button" data-v="${k}" aria-pressed="${c.rule === k}"><b>${n}</b><small>${d}</small></button>`).join("")}</div></div>
+   <div class="clin"><span>학생 모둠 정하기</span><div class="clseg" data-clsv="pick">${PICK.map(([k, n]) => `<button type="button" data-v="${k}" aria-pressed="${c.pick === k}">${n}</button>`).join("")}</div></div>
+   <div class="clin"><span>모둠</span><div class="cltms">${c.teams.map(x => tbadge(c, x[0])).join("")}</div></div>
+   <div class="gmeb"><button type="button" class="gmgo gdy" data-clgo="setsave">저장</button><button type="button" class="gmgo ghost" data-clgo="dash">← 반 현황</button><button type="button" class="gmgo ghost" data-clgo="new">+ 새 반</button></div></div>` : `<p class="gmempty">불러오는 중…</p>`}</div></div>`; }
+
+/* 선생님 · 반 현황 */
+function teachCard(){ if (!T || !T.c) return `<div class="gcard2"><p class="gmempty">${esc(ERR || "불러오는 중…")}</p>${ERR ? `<div class="gmeb pad"><button type="button" class="gmgo" data-clgo="new">반 만들기 · 내 반 열기</button></div>` : ""}</div>`;
+  const c = T.c, rows = T.rows || [], n = rows.length, played = rows.filter(r => r[2] != null).length, avg = n ? Math.round(rows.reduce((a, r) => a + r[3], 0) / n) : 0, isQ = r => !r[6] || Date.now() - r[6] > 2 * 864e5, quiet = rows.filter(isQ).length;
+  const key = [0, 7, 2, 3, 4, 5, 6][SORT], srt = rows.slice().sort((a, b) => key === 0 ? String(a[0]).localeCompare(b[0]) : key === 7 ? a[7] - b[7] || b[3] - a[3] : ((b[key] == null ? -1 : b[key]) - (a[key] == null ? -1 : a[key])));
+  const th = (i, nm) => `<button type="button" data-cls="${i}" aria-pressed="${SORT === i}">${nm}${SORT === i ? " ▾" : ""}</button>`, lv = T.live;
+  const many = C.tc.length > 1 ? `<select class="clpickc" data-clpickc="1" aria-label="반 고르기">${C.tc.map((x, i) => `<option value="${i}"${i === C.tci ? " selected" : ""}>${esc(x.nm || x.code)} · ${esc(x.code)}</option>`).join("")}</select>` : "";
+  return `<div class="gcard2 clhead"><div class="clrow"><span class="clic" aria-hidden="true">🏫</span><span class="clnm"><b class="ko">${esc(c.name)}</b><small>선생님 화면 · <span class="mono">${esc(c.code)}</span> · 이번 주 ${esc(md(T.wk[0]))}–${esc(md(T.wk[6]))}</small>${many}</span>
+    ${lv && !lv.done ? `<button type="button" class="gmgo gdy" data-clgo="board">🏁 겨루기 진행 중 · <span data-clend="${lv.t1}">${mmss(lv.left)}</span></button>` : `<button type="button" class="gmgo gdy" data-clgo="startq">🏁 수업 중 겨루기</button>`}
+    <button type="button" class="gmgo ghost sm" data-clgo="code">⚙ 코드·설정</button><button type="button" class="gmgo ghost sm" data-clgo="tref" aria-label="새로고침">↻</button></div>
+    ${MODE === "startq" ? `<div class="clstart"><span>몇 분 동안 할까요?</span>${[3, 5, 10].map(m => `<button type="button" class="gmgo${m === 5 ? " gdy" : ""}" data-clstart="${m}">${m}분</button>`).join("")}<button type="button" class="gmgo ghost sm" data-clgo="dash">취소</button><small>모두 같은 10문제 · 끝내면 1등 모둠 +20점</small></div>` : ""}</div>
+  <div class="clsum"><div><b>${n}</b><small>학생</small></div><div><b>${played}<span>/${n}</span></b><small>오늘 도전한 학생</small></div><div><b>${avg}<span>분</span></b><small>이번 주 평균 공부</small></div><div class="${quiet ? "warn" : ""}"><b>${quiet}</b><small>2일 넘게 안 들어옴</small></div></div>
+  <div class="gcard2">${head("학생별 공부", "이번 주", n ? `<button type="button" class="clref" data-clgo="csv">CSV</button>` : "")}${n ? `<div class="cltbl"><div class="clth">${th(0, "이름")}${th(1, "모둠")}${th(2, "오늘 도전")}${th(3, "공부 시간")}${th(4, "묶음")}${th(5, "연속")}${th(6, "마지막")}</div>
+   ${srt.map(r => `<div class="cltr${isQ(r) ? " quiet" : ""}"><span class="clwho">${flag(r[1])}<b>${esc(r[0])}</b></span><span><select class="cltsel" data-clmove="${esc(r[8])}" aria-label="모둠 바꾸기" style="--tc:${tcol(r[7])}">${c.teams.map(x => `<option value="${x[0]}"${x[0] === r[7] ? " selected" : ""}>${esc(x[1] + " " + x[2])}</option>`).join("")}</select></span><span class="n">${r[2] == null ? `<em>—</em>` : r[2]}</span><span class="n"><i class="clmb"><i style="width:${Math.min(100, Math.round(r[3] / 1.5))}%"></i></i>${r[3]}분</span><span class="n">${r[4]}</span><span class="n">${r[5] ? "🔥" + r[5] : "—"}</span><span class="ls">${ago(r[6])}</span></div>`).join("")}</div>`
+    : `<p class="gmempty">아직 들어온 학생이 없어요. 반 코드 <b class="mono">${esc(c.code)}</b>를 알려 주세요.</p>`}
+   <p class="gmnote">학생이 반에서 쓰는 이름만 보여요 (기록 코드·기기 정보는 안 보여요). 모둠 칸을 눌러 학생의 모둠을 바꿀 수 있어요. 숫자는 학생 앱이 열릴 때 바뀌어요.</p></div>
+  <div class="gcard2">${head("모둠 대항", "이번 주 · " + esc((RULE[c.rule] || RULE.ch)[0]) + " 기준")}${rankList(c, T.teams, T.wk, T.td, 0, 1)}</div>
+  ${ERR ? `<p class="clerr">${esc(ERR)}</p>` : ""}`; }
+
+/* 선생님 · 수업 중 겨루기 board (projector) */
+function boardCard(){ if (!T || !T.c) return teachCard(); const c = T.c, lv = T.live;
+  if (!lv) return `<div class="gcard2 clboard">${head("수업 중 겨루기", esc(c.name))}<p class="gmempty">진행 중인 겨루기가 없어요.</p><div class="gmeb"><button type="button" class="gmgo gdy" data-clgo="startq">🏁 새 겨루기</button><button type="button" class="gmgo ghost" data-clgo="dash">← 반 현황</button></div></div>`;
+  const L = (lv.teams || []).slice(), have = new Set(L.map(x => x[0])); c.teams.forEach(t => { if (!have.has(t[0])) L.push([t[0], 0, (T.teams.find(x => x.id === t[0]) || {n: 0}).n, 0]); });
+  L.sort((a, b) => b[3] - a[3]); const sc = L.filter(x => x[1]).map(x => x[3]), hi = Math.max(1, ...sc), lo = Math.min(hi, ...sc), ht = v => Math.round(hi === lo ? 85 : 30 + 70 * (v - lo) / (hi - lo));   /* the bars spread from the lowest to the best 모둠, so small gaps show */
+  return `<div class="gcard2 clboard">${head("수업 중 겨루기", esc(c.name) + " · 같은 10문제", lv.done ? "끝" : `⏱ <span data-clend="${lv.t1}">${mmss(lv.left)}</span>`)}
+   <div class="clbq"><span class="mono">${esc(c.code)}</span><span>JeyCampus › <b>게임 › 우리 반 › ▶ 참가</b></span><span class="cnt"><b>${lv.fin || 0}</b>/${T.n}명 끝남</span></div>
+   ${lv.done && lv.win ? `<p class="clwin">🏆 ${tbadge(c, lv.win)} 모둠 1등! 이번 주 모둠 대항에 +20점</p>` : ""}
+   <div class="clcols" style="--cols:${Math.min(L.length, 8)}">${L.map((x, i) => `<div class="clcol${lv.done && x[0] === lv.win ? " win" : ""}" style="--tc:${tcol(x[0])}"><span class="rk">${x[1] ? medal(i) : "–"}</span><div class="clpole"><i style="height:${x[1] ? ht(x[3]) : 0}%"></i></div><b class="av">${x[1] ? x[3].toFixed(1) : "–"}</b><span class="tn">${esc(teamOf(c, x[0])[1])} <b class="ko">${esc(teamOf(c, x[0])[2])}</b></span><span class="dn">${x[1]}/${x[2]}명</span></div>`).join("")}</div>
+   <div class="gmeb">${lv.done ? `<button type="button" class="gmgo gdy" data-clgo="startq">🏁 새 겨루기</button>` : `<button type="button" class="gmgo gdy" data-clgo="lend">⏹ 겨루기 끝내기</button><button type="button" class="gmgo ghost" data-clgo="ladd">+1분</button>`}<button type="button" class="gmgo ghost" data-clgo="dash">← 반 현황</button></div>
+   <p class="gmnote">모둠 점수 = 끝낸 모둠원 점수의 평균. 끝내기를 누르면 1등 모둠에 이번 주 모둠 대항 +20점이 들어가요. 시간이 지나면 학생은 더 낼 수 없어요.</p></div>`; }
+
+/* which screen */
+function html(){ const sw = C.tc.length ? `<div class="clside" role="tablist"><button type="button" data-clv="s" aria-pressed="${C.v !== "t"}">🎒 ${esc(U("Student"))}${C.s ? " · " + esc(C.s.code) : ""}</button><button type="button" data-clv="t" aria-pressed="${C.v === "t"}">🧑‍🏫 선생님${TC() ? " · " + esc(TC().code) : ""}</button></div>` : "";
+  let body;
+  if (C.v === "t"){ if (!TC() || MODE === "make" || MODE === "open") body = makeCard(); else if (MODE === "code") body = codeCard(); else if (MODE === "board") body = boardCard(); else body = teachCard();
+    if (TC() && !T && !BUSY && MODE !== "make" && MODE !== "open") setTimeout(() => tLoad(), 0); }
+  else if (!C.s) body = joinCard();
+  else if (MODE === "lres") body = liveCard(null);
+  else { body = roomCard(); setTimeout(() => meLoad(), 0); }
+  setTimeout(() => { tick(); livePoll(); }, 0);
+  return `<div class="cl">${sw}${body}</div>`; }
+
+/* ---- clicks / forms ---- */
+function remind(){ const c = D && D.c; if (!c) return; const url = location.origin + location.pathname + "#game", txt = `🏁 JeyCampus · ${c.name}\n${U("Let's play today's challenge for our team! It takes 3 minutes.")}\n오늘의 도전 → ${url}`;
+  if (navigator.share) navigator.share({title: "JeyCampus", text: txt}).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => { ERR = U("Copied. Paste it in your class chat."); redraw(); }).catch(() => {});
+  try { ST.log("class", "remind", 1); } catch (e) {} }
+function csv(){ if (!T) return; const c = T.c, L = [["이름", "모둠", "오늘 도전", "이번 주 공부(분)", "이번 주 묶음", "연속", "마지막"]].concat((T.rows || []).map(r => [r[0], teamOf(c, r[7])[2], r[2] == null ? "" : r[2], r[3], r[4], r[5], r[6] ? new Date(r[6]).toLocaleString("ko-KR") : ""]));
+  const s = "\uFEFF" + L.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n"), a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([s], {type: "text/csv"})); a.download = `${c.name}-${T.td}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("#gmp [data-clv],#gmp [data-cls],#gmp [data-clgo],#gmp [data-clstart],#gmp [data-clpick] button,#gmp [data-clmk] button,#gmp [data-clsv] button"); if (!t) return;
+  e.preventDefault(); e.stopPropagation(); const d = t.dataset;
+  const p = t.parentElement; if (p && (p.dataset.clpick || p.dataset.clmk || p.dataset.clsv)){ p.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === t))); if (p.dataset.clmk) MK[p.dataset.clmk] = /^\d+$/.test(d.v) ? +d.v : d.v; return; }
+  ERR = "";
+  if (d.clv){ C.v = d.clv; MODE = ""; LEAVE = 0; save(); if (window.JC_GAME) JC_GAME.clear(); return redraw(); }
+  if (d.cls != null){ SORT = +d.cls; return redraw(); }
+  if (d.clstart){ MODE = "board"; return tLoad("live", {op: "start", min: d.clstart}); }
+  const g = d.clgo;
+  if (g === "leave"){ if (!LEAVE){ LEAVE = 1; redraw(); setTimeout(() => { LEAVE = 0; if (onPage()) redraw(); }, 4000); return; } call("leave", {c: C.s.code, k: pk()}).catch(() => {}); try { ST.log("class", "leave", 1); } catch (e) {} C.s = null; D = null; LEAVE = 0; PEEK = null; PEND = ""; save(); st.set(CK + "-me", null); return redraw(); }
+  if (g === "ref") return meLoad(true);
+  if (g === "remind") return remind();
+  if (g === "day"){ if (window.JC_GAME) JC_GAME.sub(0); return; }
+  if (g === "play"){ const lv = D && D.live; if (!lv) return; MODE = ""; JC_GAME.cls({a: lv.a, s: lv.s, cls: {c: D.c.code, r: lv.r, name: D.c.name}}); return; }
+  if (g === "lres"){ MODE = "lres"; return redraw(); }
+  if (g === "back"){ MODE = ""; if (window.JC_GAME) JC_GAME.clear(); meLoad(true); return redraw(); }
+  if (g === "startq"){ MODE = T && T.live && !T.live.done ? "board" : "startq"; if (MODE === "startq" && document.querySelector("#gmp .clboard")){ MODE = "startq"; } return redraw(); }
+  if (g === "board"){ MODE = "board"; return tLoad(); }
+  if (g === "lend") return tLoad("live", {op: "end"});
+  if (g === "ladd") return tLoad("live", {op: "add"});
+  if (g === "dash"){ MODE = ""; return tLoad(); }
+  if (g === "new"){ MODE = "make"; return redraw(); }
+  if (g === "code"){ MODE = "code"; return redraw(); }
+  if (g === "tref") return tLoad();
+  if (g === "csv") return csv();
+  if (g === "copy"){ const tc = TC(); if (tc && navigator.clipboard) navigator.clipboard.writeText(clLink(tc.code)).then(() => { t.textContent = "✓ 복사했어요"; }).catch(() => {}); return; }
+  if (g === "big"){ const el = document.querySelector("#gmp .clcode"); if (el) el.classList.toggle("huge"); return; }
+  if (g === "setsave"){ const box = document.querySelector("#gmp [data-clset]"); if (!box) return; const v = k => { const b = box.querySelector(`[data-clsv="${k}"] [aria-pressed="true"]`); return b ? b.dataset.v : ""; };
+    MODE = ""; return tLoad("set", {nm: box.querySelector('input[name="nm"]').value.trim(), rule: v("rule"), pick: v("pick")}); }
+}, true);
+document.addEventListener("submit", e => { const f = e.target.closest && e.target.closest("#gmp [data-clform]"); if (!f) return; e.preventDefault(); const fd = Object.fromEntries(new FormData(f)); ERR = "";
+  if (f.dataset.clform === "join"){ const tb = f.querySelector("[data-clpick] [aria-pressed='true']"); st.set(CK + "-nm", fd.nm || ""); return join({code: fd.code, nm: fd.nm, t: tb ? +tb.dataset.clt : 0}); }
+  if (f.dataset.clform === "make"){ MODE = "make"; return make(fd).then(ok => { if (ok){ MODE = "code"; redraw(); } }); }
+  if (f.dataset.clform === "open"){ MODE = "open"; return openT(fd).then(ok => { if (ok){ MODE = ""; redraw(); } }); } }, true);
+document.addEventListener("input", e => { const t = e.target; if (!t.closest || !t.closest("#gmp")) return;
+  if (t.classList.contains("clcodein")){ const raw = t.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6), v = raw.length > 3 ? raw.slice(0, 3) + "-" + raw.slice(3) : raw; if (t.value !== v) t.value = v;
+    if (t.dataset.clpeek && codeOk(v)){ PEND = v; ERR = ""; if (t.form && t.form.nm) st.set(CK + "-nm", t.form.nm.value); peek(v); } } }, true);
+document.addEventListener("change", e => { const t = e.target; if (!t.closest || !t.closest("#gmp")) return;
+  if (t.dataset.clmove){ tLoad("move", {m: t.dataset.clmove, t: t.value}); return; }
+  if (t.dataset.clpickc){ C.tci = +t.value; MODE = ""; T = null; save(); tLoad(); } }, true);
+
+/* ---- link #class/KOR-472 → 게임 › 우리 반 with the code filled in ---- */
+function linkRead(){ const m = /^#class\/([A-Za-z]{3}-?\d{3})$/.exec(location.hash); if (!m) return false; PEND = normCode(m[1]); MODE = "";
+  C.v = C.v === "t" && TC() && TC().code === PEND ? "t" : "s"; save();
+  try { history.replaceState(null, "", "#game"); } catch (e) {}
+  if (!C.s) peek(PEND); try { ST.log("class", "link", 1); } catch (e) {} return true; }
+const firstLink = /^#class\//.test(location.hash) && linkRead();
+addEventListener("hashchange", () => { if (linkRead()){ if (window.JC_GAME) JC_GAME.sub(2); try { drawAll(); drawMine(); } catch (e) {} } }, true);
+if (firstLink && window.JC_GAME) JC_GAME.sub(2);
+
+/* the game round of 수업 중 겨루기 has ended (game.js dailyDone) */
+function liveDone(R){ const x = R.dare.cls; if (!C.s || !x) return; if (D && D.live) D.live.mine = R.sc;
+  call("lsend", {c: x.c, k: pk(), r: x.r, s: R.sc, rt: R.right, sec: R.sec || 0, st: stats()}).then(j => { D = Object.assign(j, {at: Date.now()}); st.set(CK + "-me", D); redraw(); }).catch(() => {}); }
+
+setTimeout(() => ping(), 10e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden){ ping(); livePoll(); } else clearTimeout(POLL); });
+window.JC_CLASS = {html, liveCard: R => { setTimeout(() => { tick(); livePoll(); }, 0); return `<div class="cl">${liveCard(R)}</div>`; }, liveDone, ping, state: () => ({C, D, T})};
 })();
