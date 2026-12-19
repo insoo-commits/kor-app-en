@@ -256,7 +256,7 @@ html.gdshon{overflow:hidden}
 .gm .xwchip{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:8px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lc) 30%,var(--line));background:var(--sheet);cursor:pointer;text-align:left}
 .gm .xwchip small{font-size:.78em;opacity:.7}.gm .xwchip span{font-size:.76em;opacity:.65;margin-top:2px}
 .gm .xwchip.lv{flex:1 1 170px}
-.gm .xwchip.on{background:var(--lc);border-color:var(--lc);color:#fff}.gm .xwchip.on small,.gm .xwchip.on span{opacity:.9}
+.gm .xwchip.xon{background:var(--lc);border-color:var(--lc);color:#fff}.gm .xwchip.xon small,.gm .xwchip.xon span{opacity:.9}
 .gm .xwsay{margin-left:auto;display:inline-flex;align-items:center;gap:3px;border:0;border-radius:999px;background:var(--lc);color:#fff;padding:5px 10px;cursor:pointer}
 .gm .xwsay svg{width:18px;height:18px}.gm .xwsay small{font-size:.75em}
 .gm .xc.gv{background:color-mix(in srgb,var(--no) 13%,var(--sheet));border-color:color-mix(in srgb,var(--no) 60%,transparent);color:var(--no)}
@@ -267,3 +267,11 @@ html.gdshon{overflow:hidden}
 .gm .xwchip.lv{flex:1 1 0;min-width:0}
 @media (max-width:759px){.gm .xwchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.gm .xwchip{padding:7px 10px}.gm .xwchip small{font-size:.72em}}
 .gm .xc.cur{box-shadow:0 0 0 3px color-mix(in srgb,var(--lc) 45%,transparent);background:var(--sheet)}
+/* v1.196.2 (RYU 2026-12-20 "선택된 옵션 버튼의 글자색이 흰색으로 남아 있음. 버튼색 원칙으로"): chosen chip and 🔊 = the chosen main tab's fill (--selg) and text colour, light and dark (fam.css v1.156.2) */
+.gm .xwchip.xon,.gm .xwsay{background:var(--selg,var(--lc));border-color:transparent;color:#fff}
+.gm :is(.xwchip.xon *,.xwsay *){color:#fff!important;opacity:1}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .gm :is(.xwchip.xon,.xwchip.xon *,.xwsay,.xwsay *){color:var(--sheet)!important}}
+html[data-theme="dark"] .gm :is(.xwchip.xon,.xwchip.xon *,.xwsay,.xwsay *){color:var(--sheet)!important}
+@media (hover:hover){.gm .xwchip:not(.xon):hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}}
+/* phone: the clue box keeps two lines' height so the tiles do not move when the clue changes */
+@media (max-width:759px){.gm .xwclue{min-height:5.4em;align-content:start}}
