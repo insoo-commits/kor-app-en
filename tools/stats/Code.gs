@@ -667,10 +667,11 @@ function game_(p) {
 }
 
 /* ===== 우리 반 (반 코드) + 모둠 대항 + 수업 중 겨루기 (app v1.192.0, RYU 2026-12-19 "반코드는 모둠간 경쟁에서도 필요" → "좋아 진행해") =====
-   GET ?cls=1&a=<action>&… (one endpoint; every answer is {ok, …} or {ok:false, err})
+   GET ?cls=1&a=<action>&… (one endpoint; every answer is {ok, …} or {ok:false, err}). The class code param is cd, NOT c:
+   Apps Script reserves the names c and sid (a request with c=… gets Google's 400 page before doGet runs; app v1.192.1).
    Sheets: "class" (one row per class), "classmem" (one row per student in a class), "classlive" (first score of each student in each 수업 중 겨루기).
    Class code = 3 letters + 3 digits (KOR-472; no I, O, Q so nothing looks like 1/0). The teacher's 4-digit PIN is kept only as a hash.
-   Students: a=join (c, k, nm, t, el) · a=me (c, k[, st]) · a=leave (c, k) · a=lsend (c, k, r, s, rt, sec) · a=lboard (c[, k])
+   Students (c below = the cd param): a=join (c, k, nm, t, el) · a=me (c, k[, st]) · a=leave (c, k) · a=lsend (c, k, r, s, rt, sec) · a=lboard (c[, k])
    Teacher (needs pin): a=make (nm, n, tn, rule, pick, pin, id) · a=teach (c, pin) · a=move (c, pin, m, t) · a=set (c, pin[, nm, rule, pick])
                         a=live (c, pin, op=start|end|add[, min]) · a=kick (c, pin, m)
    k = the student's player key (기기 연결 code, else device id). The teacher never gets k: members are named by m = a short hash of k.
@@ -754,7 +755,7 @@ function clEnd_(f, code, mem, td) {   // ends a contest (teacher's 끝내기, or
   return clFind_(code);
 }
 function cls_(p) {
-  var a = String(p.a || ''), code = clCode_(p.c), k = syCode_(p.k) || clean_(p.k, 40), lock;
+  var a = String(p.a || ''), code = clCode_(p.cd || p.c), k = syCode_(p.k) || clean_(p.k, 40), lock;
   if (a === 'make') {
     var pin = String(p.pin || ''); if (!/^\d{4}$/.test(pin)) return {ok: false, err: 'pin'};
     var nT = Math.max(2, Math.min(8, Math.round(Number(p.n) || 4))), style = CL_TEAMS[p.tn] ? p.tn : 'an';
@@ -765,7 +766,7 @@ function cls_(p) {
       if (n >= 2) sh.getRange(2, 1, n - 1, 1).getValues().forEach(function (r) { used[r[0]] = 1; });
       for (var i = 0; i < 50 && (!c || used[c]); i++) { c = ''; for (var j = 0; j < 3; j++) c += L.charAt(Math.floor(Math.random() * L.length)); c += '-' + String(Math.floor(Math.random() * 900) + 100); }
       sh.appendRow([c, clean_(p.nm, 30) || '우리 반', JSON.stringify(teams), ['ch', 'tm', 'both'].indexOf(p.rule) >= 0 ? p.rule : 'ch', ['self', 'auto', 'teacher'].indexOf(p.pick) >= 0 ? p.pick : 'self',
-        clHash_(c + '|' + pin), new Date(), clean_(p.id, 40), '', '', '']);
+        "'" + clHash_(c + '|' + pin), new Date(), clean_(p.id, 40), '', '', '']);
       return {ok: true, code: c};
     } finally { lock.releaseLock(); }
   }
@@ -784,7 +785,7 @@ function cls_(p) {
         if (c0.pick !== 'self' || ids.indexOf(t) < 0) {   // auto / teacher: the smallest team (the teacher can move the student later)
           t = ids.slice().sort(function (x, y) { return mem.filter(function (m) { return m.t === x; }).length - mem.filter(function (m) { return m.t === y; }).length || x - y; })[0];
         }
-        msh.appendRow([code, k, clean_(p.nm, 16) || 'Student', t, LANGS.indexOf(p.el) >= 0 ? p.el : '', new Date(), new Date(), '', '']);
+        msh.appendRow([code, "'" + k, clean_(p.nm, 16) || 'Student', t, LANGS.indexOf(p.el) >= 0 ? p.el : '', new Date(), new Date(), '', '']);
         mem = clMembers_(code); me = mem.filter(function (m) { return m.k === k; })[0];
       } else if (a === 'join' && me && p.nm) { msh.getRange(me.row, 3).setValue(clean_(p.nm, 16)); me.nm = clean_(p.nm, 16); }
       if (!me) return {ok: false, err: 'notin'};
@@ -795,7 +796,7 @@ function cls_(p) {
       var lv = clLive_(f, k);
       if (a === 'lsend' && lv && String(p.r) === String(lv.r) && Date.now() < lv.t1 + 60000) {
         var lsh = clSheet_(CLL, CLLHEAD), bd = clBoard_(code, lv, mem);
-        if (bd.mine[k] == null) lsh.appendRow([code, lv.r, k, me.t, Math.max(0, Math.min(200, Math.round(Number(p.s) || 0))), Math.max(0, Math.min(10, Math.round(Number(p.rt) || 0))), Math.max(0, Math.min(3600, Math.round(Number(p.sec) || 0))), new Date()]);
+        if (bd.mine[k] == null) lsh.appendRow([code, "'" + lv.r, "'" + k, me.t, Math.max(0, Math.min(200, Math.round(Number(p.s) || 0))), Math.max(0, Math.min(10, Math.round(Number(p.rt) || 0))), Math.max(0, Math.min(3600, Math.round(Number(p.sec) || 0))), new Date()]);
       }
       if (lv) { var b2 = clBoard_(code, lv, mem); lv.mine = b2.mine[k] == null ? null : b2.mine[k]; lv.teams = b2.teams; }
       var mates = mem.filter(function (m) { return m.t === me.t; }).map(function (m) { var r = clRow_(m, td, wk); return [r[0], r[1], r[2], r[3], r[5], m.k === k ? 1 : 0]; });
