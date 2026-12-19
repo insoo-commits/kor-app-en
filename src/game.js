@@ -393,16 +393,17 @@ function xwTap(ti){ const t = XW.tiles[ti]; if (!t) return; const ks = xwKeys(XW
   if (ks.every(k => XW.fill[k] || xwLocked(k))){ const w = XW.W[XW.cur];
     if (ks.every((k, j) => (XW.fill[k] ? XW.fill[k].s : XW.cells[k].s) === [...w.ko][j])){ XW.ok.add(XW.cur); ks.forEach(k => { XW.fill[k] = {s: XW.cells[k].s, lock: 1}; }); stopPlay(); say(++P.tok, w.ko);
       return xwNext(); }
-    else { XW.bad = 1; ks.forEach(k => { if (XW.fill[k] && !XW.fill[k].lock) delete XW.fill[k]; }); } }
+    else return xwGive(); }   /* RYU 2026-12-19: one marking per word. Wrong = the answer opens in red and the word is over (no second try) */
   XW.tiles = xwTiles(); page(); }
 /* RYU 2026-12-19 "풀지 못하는 문제는 답을 요구하면 색을 달리해서 틀린 문제 표시를 하면서 펼쳐져서 다음 문제를": 정답 보기 = the word opens in red, counts 0, on to the next */
-function xwNext(){ if (XW.ok.size === XW.W.length){ XW.done = 1; XW.sec = Math.round((Date.now() - XW.t0) / 1000); return page(); }
+function xwNext(){ XW.W.forEach((_, i) => { if (!XW.ok.has(i) && xwKeys(i).every(xwLocked)) XW.ok.add(i); });   // a word whose boxes were all opened by crossing words is done
+  if (XW.ok.size === XW.W.length){ XW.done = 1; XW.sec = Math.round((Date.now() - XW.t0) / 1000); return page(); }
   const nx = XW.W.findIndex((_, i) => i > XW.cur && !XW.ok.has(i)); XW.cur = nx >= 0 ? nx : XW.W.findIndex((_, i) => !XW.ok.has(i)); XW.tiles = xwTiles(); XW.bad = 0; page(); }
 function xwGive(){ const w = XW.W[XW.cur]; XW.ok.add(XW.cur); XW.gv.add(XW.cur); xwKeys(XW.cur).forEach(k => { XW.fill[k] = {s: XW.cells[k].s, lock: 1}; }); stopPlay(); say(++P.tok, w.ko); xwNext(); }
 function xwBack(){ const ks = xwKeys(XW.cur).filter(k => XW.fill[k] && !XW.fill[k].lock); const k = ks.pop(); if (!k) return; delete XW.fill[k]; XW.tiles = xwTiles(); page(); }
 function xwHint(){ const k = xwAt(); if (!k) return; XW.fill[k] = {s: XW.cells[k].s, lock: 1, h: 1}; XW.hint++; const ks = xwKeys(XW.cur), w = XW.W[XW.cur];
   if (ks.every(k => XW.fill[k] || xwLocked(k))){ if (ks.every((k, j) => (XW.fill[k] ? XW.fill[k].s : XW.cells[k].s) === [...w.ko][j])){ XW.ok.add(XW.cur); ks.forEach(k => { XW.fill[k] = {s: XW.cells[k].s, lock: 1}; }); stopPlay(); say(++P.tok, w.ko); return xwNext(); }
-    XW.bad = 1; ks.forEach(k => { if (XW.fill[k] && !XW.fill[k].lock) delete XW.fill[k]; }); }
+    return xwGive(); }
   XW.tiles = xwTiles(); page(); }
 function xwCard(){ const d = today();
   if (!XW) return `<div class="gcard2">${head("낱말 퍼즐", esc(U("Crossword")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
