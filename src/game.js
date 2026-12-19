@@ -250,7 +250,7 @@ function page(){ const v = $("view"); if (!v || !GMq()) return;
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
-  if (!g.querySelector(".gmtab")){ const t = `<button class="group gmtab" type="button" data-gmtab="1" aria-pressed="false"><span class="gn ko">게임</span></button>`, a = g.querySelector(".gdtab") || g.querySelector('[data-g="TP"]'); if (a) a.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("beforeend", t); }
+  if (!g.querySelector(".gmtab")){ const t = `<button class="group gmtab" type="button" data-gmtab="1" aria-pressed="false"><span class="gn ko">게임마당</span></button>`, a = g.querySelector(".gdtab") || g.querySelector('[data-g="TP"]'); if (a) a.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("beforeend", t); }
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
