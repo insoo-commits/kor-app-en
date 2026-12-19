@@ -6871,6 +6871,50 @@ html.gdshon{overflow:hidden}
 @media (max-width:600px){#gdsh{align-items:flex-end}#gdsh .cd{width:100%;border-radius:20px 20px 0 0}#gdsh .gmh .mgk{display:none}}
 #gdsh .gmgo{font-weight:700;font-size:15.5px;padding:10px 20px;border-radius:999px;border:1px solid color-mix(in srgb,var(--lc) 55%,var(--line));background:var(--sheet);color:var(--lc);cursor:pointer}
 #gdsh .gmgo:hover,#gdsh .gdx:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+/* 낱말 퍼즐 (crossword) 시안, RYU 2026-12-19 */
+.gm .xwbody{container-type:inline-size;display:grid;grid-template-columns:auto 1fr;gap:20px;padding:16px 18px 18px;align-items:start}
+.gm .xwg{display:grid;grid-template-columns:repeat(var(--cw),var(--xs,46px));grid-auto-rows:var(--xs,46px);gap:3px;justify-content:center}
+.gm .xwg>i{display:block}
+.gm .xc{position:relative;border:1.5px solid color-mix(in srgb,var(--lc) 35%,transparent);border-radius:8px;background:var(--sheet);padding:0;display:grid;place-items:center;cursor:pointer;font-size:calc(var(--xs,46px)*.46);font-weight:700}
+.gm .xc em{position:absolute;left:3px;top:1px;font-size:10px;font-style:normal;font-weight:700;opacity:.6;line-height:1}
+.gm .xc.on{background:color-mix(in srgb,var(--lc) 14%,var(--sheet));border-color:var(--lc)}
+.gm .xc.ok{background:color-mix(in srgb,var(--ok) 14%,var(--sheet));border-color:color-mix(in srgb,var(--ok) 60%,transparent);color:var(--ok)}
+.gm .xc.hint span{color:#C98A00}
+.gm .xwside{display:flex;flex-direction:column;gap:12px;min-width:0}
+.gm .xwclue{border-radius:12px;background:color-mix(in srgb,var(--lc) 8%,var(--sheet));border:1px solid var(--gl);padding:10px 14px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.gm .xwclue.shake{animation:gmshake .35s}
+.gm .xwn{font-weight:800;color:var(--lc)}.gm .xwm{font-size:1.08em;font-weight:600;flex:1 1 60%}.gm .xwlen{font-size:.82em;opacity:.65}
+.gm .xwtiles{display:flex;flex-wrap:wrap;gap:8px}
+.gm .xwtiles .gblk{min-width:48px;font-size:1.25em;justify-content:center}
+.gm .xwact{display:flex;gap:8px;align-items:center}.gm .xwact .gmx{margin-left:auto}
+.gm .xwcl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;font-size:.9em}
+.gm .xwcl h4{margin:0 0 4px;font-size:.92em;opacity:.8}
+.gm .xwcl ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.gm .xwcl li{display:flex;gap:8px;padding:4px 8px;border-radius:8px;cursor:pointer;line-height:1.35}
+.gm .xwcl li b{min-width:1.2em;color:var(--lc)}
+.gm .xwcl li.on{background:color-mix(in srgb,var(--lc) 12%,transparent)}
+.gm .xwcl li.ok{opacity:.55}.gm .xwcl li.ok .ko{color:var(--ok);font-weight:700}
+.gm .xwlist{display:flex;flex-wrap:wrap;gap:6px 12px;margin:4px 0 10px}.gm .xwlist span{cursor:pointer;font-weight:600}
+.gm .gmend+.xwg{padding:0 18px 18px;--xs:34px}
+@media (max-width:759px){.gm .xwbody{grid-template-columns:1fr;padding:12px 10px 14px;gap:12px}.gm .xwg{--xs:min(40px,calc(100cqw / var(--cw) - 4px))}.gm .xwcl{grid-template-columns:1fr}}
+.gm .xwopt{padding:4px 18px 6px;display:flex;flex-direction:column;gap:8px}
+.gm .xwopt h4{margin:6px 0 0;font-size:.92em;opacity:.8}
+.gm .xwopt>.gmgo.big{align-self:flex-start;margin:8px 0 4px}
+.gm .xwchips{display:flex;flex-wrap:wrap;gap:8px}
+.gm .xwchip{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:8px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lc) 30%,var(--line));background:var(--sheet);cursor:pointer;text-align:left}
+.gm .xwchip small{font-size:.78em;opacity:.7}.gm .xwchip span{font-size:.76em;opacity:.65;margin-top:2px}
+.gm .xwchip.lv{flex:1 1 170px}
+.gm .xwchip.on{background:var(--lc);border-color:var(--lc);color:#fff}.gm .xwchip.on small,.gm .xwchip.on span{opacity:.9}
+.gm .xwsay{margin-left:auto;display:inline-flex;align-items:center;gap:3px;border:0;border-radius:999px;background:var(--lc);color:#fff;padding:5px 10px;cursor:pointer}
+.gm .xwsay svg{width:18px;height:18px}.gm .xwsay small{font-size:.75em}
+.gm .xc.gv{background:color-mix(in srgb,var(--no) 13%,var(--sheet));border-color:color-mix(in srgb,var(--no) 60%,transparent);color:var(--no)}
+.gm .xwcl li.gv{opacity:.75}.gm .xwcl li.gv .ko{color:var(--no);font-weight:700}
+.gm .xwlist .gv{color:var(--no)}
+.gm .xwact{flex-wrap:wrap}
+.gm .xwlvd{margin:0;font-size:.85em;opacity:.7}
+.gm .xwchip.lv{flex:1 1 0;min-width:0}
+@media (max-width:759px){.gm .xwchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.gm .xwchip{padding:7px 10px}.gm .xwchip small{font-size:.72em}}
+.gm .xc.cur{box-shadow:0 0 0 3px color-mix(in srgb,var(--lc) 45%,transparent);background:var(--sheet)}
 
 /* 우리 반 (반 코드 + 모둠 대항 + 수업 중 겨루기), RYU 2026-12-19 — src/class.js. Same card family as 게임 (.gm .gcard2). Filled colour = selected only. */
 .cl{display:flex;flex-direction:column;gap:16px}
@@ -7669,8 +7713,8 @@ if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S
 /* v1.164.1 (RYU 2026-12-15): the hero map (= app.js) now, so the restored lesson card's map shade (fam.css #band::after, masked by --hmap) is not a plain blue box until app.js runs */
 r.style.setProperty("--hmap","url(img/hero/map-"+L+".svg)");r.style.setProperty("--hmapp","url(img/hero/mapp-"+L+".svg)");
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-19 v1.195.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-19%20v1.195.1","audio/index-"+L+".js?v=2026-12-19%20v1.195.1","app.js?v=2026-12-19%20v1.195.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-19 v1.196.1",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-19%20v1.196.1","audio/index-"+L+".js?v=2026-12-19%20v1.196.1","app.js?v=2026-12-19%20v1.196.1"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>
