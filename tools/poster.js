@@ -8,7 +8,7 @@ const {chromium} = require("playwright"), fs = require("fs"), path = require("pa
 const ROOT = path.join(__dirname, ".."), img = f => "data:image/" + (f.endsWith(".png") ? "png" : f.endsWith(".jpg") ? "jpeg" : "webp") + ";base64," + fs.readFileSync(path.join(ROOT, f)).toString("base64");
 const LANGS = [["en", "English", "영어"], ["zh", "中文", "중국어"], ["vi", "Tiếng Việt", "베트남어"], ["my", "မြန်မာ", "미얀마어"], ["uz", "Oʻzbekcha", "우즈베크어"], ["bn", "বাংলা", "벵골어"], ["ne", "नेपाली", "네팔어"], ["mn", "Монгол", "몽골어"], ["hi", "हिन्दी", "힌디어"], ["lo", "ລາວ", "라오스어"]];
 const GD = {"en": "Study guide", "zh": "学习指南", "vi": "Hướng dẫn học", "my": "လေ့လာရေး လမ်းညွှန်", "uz": "Oʻqish yoʻriqnomasi", "bn": "পড়ার নির্দেশিকা", "ne": "अध्ययन निर्देशिका", "mn": "Сурах заавар", "hi": "पढ़ाई की गाइड", "lo": "ຄູ່ມືການຮຽນ"};
-const TABS = [["K2", "기초회화"], ["K1", "한글발음"], ["K6", "문장규칙"], ["K7", "단어공부"], ["LS", "듣기연습"], ["TP", "TOPIK"], ["GD", "학습안내"], ["GM", "게임"], ["K4", "대학생활"], ["K5", "아르바이트"], ["JB", "전북생활"], ["KR", "대한민국"], ["HP", "도움말"]];
+const TABS = [["K2", "기초회화"], ["K1", "한글발음"], ["K6", "문장규칙"], ["K7", "단어공부"], ["LS", "듣기연습"], ["TP", "TOPIK"], ["GD", "학습안내"], ["GM", "게임마당"], ["K4", "대학생활"], ["K5", "아르바이트"], ["JB", "전북생활"], ["KR", "대한민국"], ["HP", "도움말"]];
 /* menu names = intro.js MENUS */
 const MENU = {};
 { const s = fs.readFileSync(path.join(ROOT, "src/intro.js"), "utf8"), all = [...s.matchAll(/\{K2:"[^}]*\}/g)].map(m => Function("return " + m[0])()), order = ["en", "zh", "uz", "bn", "vi", "ne", "mn", "hi", "my", "lo"]; order.forEach((l, i) => MENU[l] = all[i]); }
@@ -131,8 +131,8 @@ body.tight2 .hd{min-height:226px;padding:18px 32px 18px}body.tight2 h1{font-size
 <div class="card"><div class="h"><span class="n">5</span><h2>${t.s5}</h2><small>${KO.s5}</small></div><div class="t3">
  <div>${crop("sentences", n.sh)}<b>${t.t1} 문장</b><p>${t.t1d}</p></div><div>${crop("cards", n.sh)}<b>${t.t2} 단어</b><p>${t.t2d}</p></div><div>${crop("quiz", n.sh)}<b>${t.t3} 퀴즈</b><p>${t.t3d}</p></div></div></div>
 <div class="c67"><div class="card" style="--c:#E0A21B"><div class="h"><span class="n">6</span><h2>${t.s6}</h2><small>${KO.s6}</small></div><div class="dockrow"><img src="${img("img/help/dock.jpg")}"><ul><li>${t.b1}</li><li>${t.b2}</li><li>${t.b3}</li><li>${t.b4}</li></ul></div></div>
-<div class="card" style="--c:#1F8A5B"><div class="h"><span class="n">7</span><h2>${NEW[l].s7}</h2><small>매일 조금씩</small></div><div class="g4">${[["📅", "HP-B-07", "오늘 할 일", "d1"], ["🏆", "HP-B-08", "게임", "d2"], ["🎙", "HP-B-09", "녹음 비교", "d3"], ["✨", "HP-B-10", "AI에게 묻기", "d4"]].map(([e, c, k, d]) => `<div class="box"><b class="t">${e} ${NEW[l].t[c]}<small>${k}</small></b>${NEW[l][d]}</div>`).join("")}</div></div></div>
-<div class="ft"><img src="${img("img/jju/logo_en_t.png")}"><span>JeyCampus v1.193.0 · 한국어 배우기 · jeycampus.pages.dev</span></div>`; }
+<div class="card" style="--c:#1F8A5B"><div class="h"><span class="n">7</span><h2>${NEW[l].s7}</h2><small>매일 조금씩</small></div><div class="g4">${[["📅", "HP-B-07", "오늘 할 일", "d1"], ["🏆", "HP-B-08", "게임마당", "d2"], ["🎙", "HP-B-09", "녹음 비교", "d3"], ["✨", "HP-B-10", "AI에게 묻기", "d4"]].map(([e, c, k, d]) => `<div class="box"><b class="t">${e} ${NEW[l].t[c]}<small>${k}</small></b>${NEW[l][d]}</div>`).join("")}</div></div></div>
+<div class="ft"><img src="${img("img/jju/logo_en_t.png")}"><span>JeyCampus v1.194.0 · 한국어 배우기 · jeycampus.pages.dev</span></div>`; }
 (async () => {
   const want = process.argv.slice(2), n = {lessons: process.env.LESSONS || "532"};
   const b = await chromium.launch(), p = await b.newPage({viewport: {width: 1240, height: 1754}});
