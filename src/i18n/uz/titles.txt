@@ -668,3 +668,7 @@ JB-E-02 | Turmush xarajatlari va xarid
 JB-E-03 | Chonbuk shevasi
 HP-A-04 | Yo‘riqnoma poster
 HP-A-05 | Ilova tuzilishi va ishlash tartibi
+HP-B-07 | Bugungi reja
+HP-B-08 | O‘yin
+HP-B-09 | Yozib solishtirish
+HP-B-10 | AI’dan so‘rash
