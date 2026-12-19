@@ -6866,6 +6866,165 @@ html.gdshon{overflow:hidden}
 #gdsh .gmgo{font-weight:700;font-size:15.5px;padding:10px 20px;border-radius:999px;border:1px solid color-mix(in srgb,var(--lc) 55%,var(--line));background:var(--sheet);color:var(--lc);cursor:pointer}
 #gdsh .gmgo:hover,#gdsh .gdx:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
 
+/* 우리 반 (반 코드 + 모둠 대항 + 수업 중 겨루기), RYU 2026-12-19 — src/class.js. Same card family as 게임 (.gm .gcard2). Filled colour = selected only. */
+.cl{display:flex;flex-direction:column;gap:16px}
+.cl .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.04em}
+/* team badge: pale, never filled */
+.cl .clt{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 7px;border-radius:999px;border:1px solid color-mix(in srgb,var(--tc) 50%,var(--line));background:color-mix(in srgb,var(--tc) 9%,var(--sheet));font-size:14px;white-space:nowrap;flex:none}
+.cl .clt b{color:color-mix(in srgb,var(--tc) 80%,var(--ink));font-weight:700}
+.cl .gmgo.sm{font-size:13.5px;padding:6px 12px}
+/* join */
+.cl .clbd{display:flex;gap:22px;padding:18px 22px;align-items:flex-start}
+.cl .clpic{width:170px;height:auto;flex:none;margin-top:6px}
+.cl .clf{display:flex;flex-direction:column;gap:14px;flex:1;min-width:0}
+.cl .clf.pad{padding:16px 18px 18px}
+.cl .cllead{margin:0;line-height:1.55;font-size:15px}
+.cl .clin{display:flex;flex-direction:column;gap:6px}
+.cl .clin>span{font-size:13.5px;font-weight:700;color:var(--muted)}
+.cl .clin input{font:inherit;font-size:18px;padding:10px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));background:var(--sheet);color:var(--ink)}
+.cl .cljoin .clin:first-of-type input{font-family:ui-monospace,Menlo,monospace;letter-spacing:.12em;font-size:22px;font-weight:700;max-width:220px;text-transform:uppercase}
+.cl .cltp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cl .cltp button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:14px;border:1px solid color-mix(in srgb,var(--tc) 45%,var(--line));background:var(--sheet);cursor:pointer;font-size:24px}
+.cl .cltp button b{font-size:15px}.cl .cltp button small{font-size:12px;color:var(--muted)}
+.cl .cltp button[aria-pressed="true"]{background:var(--tc);border-color:var(--tc);color:#fff}
+.cl .cltp button[aria-pressed="true"] small{color:#fffd}
+.cl .cljoin .gmgo.big{align-self:flex-start}
+.cl .cljoin .gmnote,.cl .clf .gmnote{padding:0}
+/* class head line */
+.cl .clhead .clrow{display:flex;align-items:center;gap:12px;padding:12px 16px;flex-wrap:wrap}
+.cl .clic{font-size:26px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--lc) 8%,var(--sheet));border:1px solid var(--gl);flex:none}
+.cl .clnm{flex:1;min-width:160px}.cl .clnm b{display:block;font-size:19px;color:var(--gac)}.cl .clnm small{color:var(--muted);font-size:13.5px;font-weight:600}
+/* live banner */
+.cl .cllive{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;border:1px solid color-mix(in srgb,#E8833A 55%,var(--line));background:linear-gradient(90deg,color-mix(in srgb,#E8833A 12%,var(--sheet)),var(--sheet));cursor:pointer}
+.cl .cllive .dot{width:12px;height:12px;border-radius:50%;background:#E5484D;box-shadow:0 0 0 4px color-mix(in srgb,#E5484D 25%,transparent);flex:none;animation:clp 1.4s infinite}
+@keyframes clp{50%{box-shadow:0 0 0 8px color-mix(in srgb,#E5484D 0%,transparent)}}
+.cl .cllive .t{flex:1}.cl .cllive b{display:block;font-size:17px;color:#C8641C}.cl .cllive small{color:var(--muted);font-size:13.5px}
+/* team ranking */
+.cl .clrank{list-style:none;margin:0;padding:6px 14px 10px}
+.cl .clrank li{display:flex;align-items:center;gap:12px;padding:10px 6px;border-bottom:1px solid var(--line2,var(--line))}
+.cl .clrank li:last-child{border-bottom:0}
+.cl .clrank li.me{background:color-mix(in srgb,var(--lc) 6%,transparent);border-radius:10px}
+.cl .clrank .rk{width:28px;text-align:center;font-size:19px;font-weight:800;color:var(--muted);flex:none}
+.cl .clrank .clt{min-width:98px}
+.cl .clwk{flex:1;display:flex;align-items:flex-end;gap:4px;height:34px;min-width:60px}
+.cl .clwk i{flex:1;max-width:22px;border-radius:4px 4px 2px 2px;background:color-mix(in srgb,var(--lc) 35%,var(--sheet))}
+.cl .clrank .gbar{flex:1}
+.cl .clrank .pt{text-align:right;min-width:76px}.cl .clrank .pt b{display:block;font-size:19px;font-variant-numeric:tabular-nums}.cl .clrank .pt small{font-size:12.5px;color:var(--muted);font-weight:600}
+.cl .clrank.big li{padding:12px 6px}
+/* my team */
+.cl .clmem{list-style:none;margin:0;padding:6px 14px 6px}
+.cl .clmem li{display:flex;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px solid var(--line2,var(--line))}
+.cl .clmem li:last-child{border-bottom:0}
+.cl .clmem li.me{background:color-mix(in srgb,var(--lc) 6%,transparent);border-radius:10px}
+.cl .gfl{width:26px;height:auto;border-radius:3px;flex:none;box-shadow:0 0 0 1px var(--line)}
+.cl .clmem .nm{flex:1;min-width:0}.cl .clmem .nm b{display:block;font-size:15px}.cl .clmem .nm small{font-size:12.5px;color:var(--muted)}
+.cl .clmem .pt b{font-size:18px;font-variant-numeric:tabular-nums}
+.cl .clno{font-size:13px;color:var(--no);font-weight:700;border:1px dashed color-mix(in srgb,var(--no) 55%,var(--line));border-radius:999px;padding:2px 10px}
+.cl .clnudge{display:flex;align-items:center;gap:10px;margin:4px 14px 14px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--lc) 6%,var(--sheet));font-size:13.5px;line-height:1.45}
+.cl .clnudge>span:first-child{font-size:20px}.cl .clnudge>span:nth-child(2){flex:1}
+/* contest result */
+.cl .clme{display:flex;align-items:center;gap:20px;padding:16px 22px 6px}
+.cl .clme img{width:96px;height:auto}
+.cl .clme .gmst,.cl .clme .gmmsg{margin:4px 0}
+.cl .clme .gmmsg{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+/* teacher: make + code */
+.cl .clseg{display:flex;flex-wrap:wrap;gap:6px}
+.cl .clseg button{border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));background:var(--sheet);border-radius:12px;padding:8px 14px;cursor:pointer;font-size:15px;font-weight:600;color:var(--ink);text-align:left}
+.cl .clseg.col{flex-direction:column}.cl .clseg.col button{display:flex;flex-direction:column;gap:2px}.cl .clseg.col small{font-size:12.5px;color:var(--muted);font-weight:500}
+.cl .clseg button[aria-pressed="true"]{background:var(--lc);border-color:var(--lc);color:#fff}
+.cl .clseg button[aria-pressed="true"] small{color:#fffd}
+.cl :is(.clseg,.cltp) button:not([aria-pressed="true"]):hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+.cl .clcbd{display:flex;flex-direction:column;align-items:center;gap:14px;padding:22px 18px 18px;text-align:center}
+.cl .clbig{font-size:54px;font-weight:800;color:var(--gac);line-height:1}
+.cl .clqr{width:190px;height:190px;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}.cl .clqr svg{width:100%;height:100%;display:block}
+.cl .cllnk{font-size:14px;color:var(--muted);word-break:break-all}
+.cl .clcbd .gmnote{padding:0;text-align:left}
+/* teacher: dashboard */
+.cl .clsum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cl .clsum>div{background:var(--sheet);border:1px solid var(--gl);border-radius:14px;padding:12px 16px;box-shadow:var(--lit),var(--cs)}
+.cl .clsum b{display:block;font-size:30px;font-weight:800;color:var(--gac);font-variant-numeric:tabular-nums;line-height:1.1}.cl .clsum b span{font-size:16px;color:var(--muted);font-weight:600;margin-left:2px}
+.cl .clsum small{font-size:13px;color:var(--muted);font-weight:600}
+.cl .clsum .warn b{color:var(--no)}
+.cl .cltbl{padding:6px 14px 8px;font-size:14.5px}
+.cl .clth,.cl .cltr{display:grid;grid-template-columns:minmax(120px,1.4fr) 118px 78px minmax(120px,1.2fr) 56px 60px 80px;gap:8px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line2,var(--line))}
+.cl .clth{font-size:13px;font-weight:700;color:var(--muted)}
+.cl .clth button{border:0;background:none;padding:0;font:inherit;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer;text-align:left}
+.cl .clth button[aria-pressed="true"]{color:var(--gac)}.cl .clth button:hover{color:var(--hvt);text-decoration:underline}
+.cl .cltr:last-child{border-bottom:0}
+.cl .cltr .clwho{display:flex;align-items:center;gap:8px;min-width:0}.cl .cltr .clwho b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cl .cltr .n{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:6px}.cl .cltr em{color:var(--no);font-style:normal;font-weight:700}
+.cl .cltr .ls{color:var(--muted);font-size:13px}
+.cl .cltr.quiet{background:color-mix(in srgb,var(--no) 6%,transparent);border-radius:8px}.cl .cltr.quiet .ls{color:var(--no);font-weight:700}
+.cl .clmb{flex:1;max-width:80px;height:8px;border-radius:5px;background:color-mix(in srgb,var(--lc) 10%,var(--sheet));overflow:hidden;display:inline-block}.cl .clmb i{display:block;height:100%;background:color-mix(in srgb,var(--lc) 65%,var(--sheet));border-radius:5px}
+.cl .cltbl+.gmnote{padding-top:4px}
+/* teacher: live board */
+.cl .clbq{display:flex;align-items:center;gap:14px;margin:14px 18px 0;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--lc) 6%,var(--sheet));font-size:15px;flex-wrap:wrap}
+.cl .clbq .mono{font-size:26px;font-weight:800;color:var(--gac)}.cl .clbq .cnt{margin-left:auto}.cl .clbq .cnt b{font-size:22px}
+.cl .clcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:18px 22px 8px;align-items:end}
+.cl .clcol{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.cl .clcol .rk{font-size:26px;font-weight:800;color:var(--muted)}
+.cl .clpole{width:100%;max-width:120px;height:130px;border-radius:14px 14px 6px 6px;background:color-mix(in srgb,var(--tc) 8%,var(--sheet));border:1px solid color-mix(in srgb,var(--tc) 30%,var(--line));display:flex;align-items:flex-end;overflow:hidden}
+.cl .clpole i{display:block;width:100%;background:linear-gradient(180deg,color-mix(in srgb,var(--tc) 70%,#fff),var(--tc));border-radius:10px 10px 0 0}
+.cl .clcol .av{font-size:30px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.cl .clcol .tn{font-size:17px}.cl .clcol .tn b{color:color-mix(in srgb,var(--tc) 80%,var(--ink))}
+.cl .clcol .dn{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:3px}.cl .clcol .dn i{width:9px;height:9px;border-radius:50%;border:1px solid color-mix(in srgb,var(--tc) 60%,var(--line))}.cl .clcol .dn i.on{background:var(--tc)}
+.cl .clboard .gmeb{justify-content:center;margin:6px 18px 10px;display:flex;gap:10px;flex-wrap:wrap}
+.cl .clcode .gmeb{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+/* student / teacher switch: filled = the side shown (selected) */
+.cl .clside{display:flex;gap:6px;flex-wrap:wrap}
+.cl .clside button{border:1px solid color-mix(in srgb,var(--lc) 40%,var(--line));background:var(--sheet);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px;font-weight:700;color:var(--muted)}
+.cl .clside button[aria-pressed="true"]{background:var(--lc);border-color:var(--lc);color:#fff}
+.cl .clside button:not([aria-pressed="true"]):hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+.cl .clteach{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;border:1px dashed color-mix(in srgb,var(--lc) 45%,var(--line));background:none;font:inherit;color:inherit;cursor:pointer;text-align:left;width:100%}
+.cl .clteach>span:first-child{font-size:24px}.cl .clteach .t{flex:1}.cl .clteach b{color:var(--gac);font-size:17px;margin-right:6px}.cl .clteach small{color:var(--muted);font-size:14px}.cl .clteach .go{color:var(--gac);font-weight:700}
+.cl .clteach:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve)}
+.cl .clerr{margin:0;color:var(--no);font-weight:700;font-size:14px}
+.cl .clfound{margin:-6px 0 0;font-size:15px}.cl .clfound b{color:var(--gac)}
+.cl .clhint{font-size:12.5px;color:var(--muted)}
+.cl .clref{border:1px solid var(--line);background:var(--sheet);border-radius:999px;min-width:32px;height:30px;padding:0 10px;cursor:pointer;color:var(--muted);font-weight:700;font-size:14px}
+.cl .clref:hover{background:var(--hvb);box-shadow:inset 0 0 0 1px var(--hve);color:var(--hvt)}
+.cl .clstart{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px 14px;border-top:1px dashed var(--line);font-weight:700}
+.cl .clstart small{color:var(--muted);font-weight:500;flex-basis:100%}
+.cl .clwin{margin:12px 18px 0;padding:10px 14px;border-radius:12px;background:#FFF8DC;color:#7A5A00;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cl .cltsel{font:inherit;font-size:14px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid color-mix(in srgb,var(--tc) 50%,var(--line));background:color-mix(in srgb,var(--tc) 9%,var(--sheet));color:color-mix(in srgb,var(--tc) 80%,var(--ink));cursor:pointer;max-width:100%}
+.cl .cltsel:hover{box-shadow:inset 0 0 0 1px var(--tc)}
+.cl .clpickc{display:block;margin-top:4px;font:inherit;font-size:13px;padding:2px 6px;border-radius:8px;border:1px solid var(--line);background:var(--sheet);color:var(--ink)}
+.cl .clnudge.go{border:0;font:inherit;color:inherit;cursor:pointer;width:calc(100% - 28px);text-align:left}
+.cl .clnudge.go:hover{box-shadow:inset 0 0 0 1px var(--hve)}
+.cl .clwk i.fu{background:color-mix(in srgb,var(--lc) 10%,var(--sheet))}
+.cl .clwk i.td{background:color-mix(in srgb,var(--lc) 75%,var(--sheet))}
+.cl .cltms{display:flex;flex-wrap:wrap;gap:6px}
+.cl .gmeb{display:flex;gap:10px;flex-wrap:wrap}.cl .gmeb.pad{padding:0 18px 16px}
+.cl .clcon .gmeb{justify-content:center;margin:0 18px 16px}
+.cl .gfl.nof{display:inline-block;height:18px;background:var(--line)}
+.cl .clcols{grid-template-columns:repeat(var(--cols,4),minmax(0,1fr))}
+.cl .clcol.win .av{color:#B8860B}
+.cl .clcode.huge{position:fixed;inset:4vh 4vw;z-index:9999;display:flex;flex-direction:column}
+.cl .clcode.huge .clcbd{flex:1;justify-content:center}.cl .clcode.huge .clbig{font-size:min(16vw,150px)}.cl .clcode.huge .clqr{width:min(42vh,420px);height:min(42vh,420px)}
+.cl .cllive{width:100%;font:inherit;color:inherit;text-align:left}
+.cl .cllive.done{border-color:var(--line);background:var(--sheet)}.cl .cllive.done b{color:var(--gac)}
+/* phone */
+@media (max-width:760px){
+ .cl .clmock{font-size:12px}.cl .clmock button{font-size:12px;padding:4px 9px}
+ .cl .clbd{flex-direction:column;align-items:stretch;padding:14px 16px}.cl .clpic{width:110px;align-self:center;margin:0}
+ .cl .cljoin .gmgo.big{align-self:stretch;justify-content:center}
+ .cl .clhead .clrow{padding:10px 12px;gap:10px}.cl .clhead .gmgo{flex:1;justify-content:center}
+ .cl .clnm b{font-size:17px}
+ .cl .clrank{padding:4px 8px 8px}.cl .clrank li{gap:8px}.cl .clrank .clt{min-width:0;font-size:13px}.cl .clwk{height:28px;gap:3px}.cl .clrank .pt{min-width:60px}.cl .clrank .pt b{font-size:17px}
+ .cl .clnudge{flex-wrap:wrap}.cl .clnudge .gmgo{margin-left:auto}
+ .cl .clme{padding:14px 16px 4px;gap:14px}.cl .clme img{width:70px}
+ .cl .clsum{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cl .clsum b{font-size:24px}
+ .cl .cltbl{padding:4px 10px 6px}
+ .cl .clth{display:none}
+ .cl .cltr{grid-template-columns:1fr auto auto;grid-template-areas:"nm tm sc" "tt tt tt";row-gap:4px;padding:10px 4px}
+ .cl .cltr>:nth-child(1){grid-area:nm}.cl .cltr>:nth-child(2){grid-area:tm}.cl .cltr>:nth-child(3){grid-area:sc}.cl .cltr>:nth-child(3):before{content:"도전 ";font-size:12px;color:var(--muted)}
+ .cl .cltr>:nth-child(4){grid-area:tt}.cl .cltr>:nth-child(5),.cl .cltr>:nth-child(6),.cl .cltr>:nth-child(7){display:none}
+ .cl .cltr .clmb{max-width:none}
+ .cl .clcols{gap:8px;padding:14px 12px 6px}.cl .clpole{height:130px}.cl .clcol .av{font-size:20px}.cl .clcol .tn{font-size:14px}.cl .clcol .rk{font-size:20px}
+ .cl .clbig{font-size:42px}
+}
+.cl .clteach.sm{border-style:dotted;padding:8px 14px;opacity:.85}.cl .clteach.sm>span:first-child{font-size:18px}.cl .clteach.sm b{font-size:14.5px}
+
 /* v1.166.0 AI에게 묻기 (= SpeakWorld v1.181.0–v1.182.0, RYU 2026-12-15 "이기능을 그대로 Jey에 이식"): card on the 찾기 · 번역 page + word-card AI button + sheet. Code: src/ai.js */
 .aish{--lc:var(--accent)}
 .aic .sxh .aib{margin-left:auto;font-size:13px;font-weight:600;line-height:1;color:var(--lc);border:1.5px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:999px;padding:6px 11px;background:var(--sheet)}
@@ -7473,8 +7632,8 @@ if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S
 /* v1.164.1 (RYU 2026-12-15): the hero map (= app.js) now, so the restored lesson card's map shade (fam.css #band::after, masked by --hmap) is not a plain blue box until app.js runs */
 r.style.setProperty("--hmap","url(img/hero/map-"+L+".svg)");r.style.setProperty("--hmapp","url(img/hero/mapp-"+L+".svg)");
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-19 v1.191.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-19%20v1.191.0","audio/index-"+L+".js?v=2026-12-19%20v1.191.0","app.js?v=2026-12-19%20v1.191.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-19 v1.192.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-19%20v1.192.0","audio/index-"+L+".js?v=2026-12-19%20v1.192.0","app.js?v=2026-12-19%20v1.192.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

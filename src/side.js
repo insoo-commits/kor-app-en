@@ -216,7 +216,7 @@ addEventListener("scroll", () => { if (!pq){ pq = 1; requestAnimationFrame(pos);
 place(); pos(); addEventListener("resize", () => { place(); key = ""; draw(); pos(); }); mq.addEventListener && mq.addEventListener("change", place); mqT.addEventListener && mqT.addEventListener("change", () => { place(); key = ""; draw(); pos(); });
 new MutationObserver(place).observe(H, {attributes: true, attributeFilter: ["class"]});
 let s5 = 0; setInterval(() => { tick(); if (s5++ % 5 === 0) draw(); }, 1000); draw();
-const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []})};
+const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []}), days: () => allDays()};   // v1.192.0: days = study seconds per day incl. linked devices (우리 반)
 
 /* ===== 기기 연결 (connect devices): one learner's PC, tablet and phone share one record (SpeakWorld v1.122.0–v1.124.0, 시안 B: QR + code).
    A device makes a record code (e.g. sagwa-gorae-482: two Korean words in Latin letters, so every keyboard can type it) under

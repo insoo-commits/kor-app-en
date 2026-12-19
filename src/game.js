@@ -204,9 +204,9 @@ async function dailyStart(dare){ stopPlay(); clearInterval(tick); const d = toda
   R = {gid: "day", daily: d, code: "#game", qs, at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0, kr: {}, fix: dailyQs.last, dare: dare || null}; page(); hear(); }
 let PERR = 0;
 function dailyDone(){ const d = R.daily, c = G.cl[CK(d)], sec = Math.round((Date.now() - R.t0) / 1000); R.sec = sec;
-  if (R.dare){ R.first = false; G.n++; gsave(); return; }
+  if (R.dare){ R.first = false; G.n++; gsave(); if (R.dare.cls && window.JC_CLASS) JC_CLASS.liveDone(R); return; }
   R.first = !c; if (!c){ G.cl[CK(d)] = {s: R.sc, r: R.right, n: R.qs.length, sec, sent: 0, fx: R.fix, kr: R.kr}; if (!G.ch[d]) G.ch[d] = {s: R.sc, r: R.right, n: R.qs.length, sec, el: LG}; } else { c.p = Math.max(c.p || 0, R.sc); }
-  G.n++; gsave(); send(); }
+  G.n++; gsave(); send(); if (window.JC_CLASS) JC_CLASS.ping(1); }   /* v1.192.0: 우리 반 gets today's first score */
 const streak = () => { let n = 0; const x = new Date(); if (!G.ch[MINE.day(x)]) x.setDate(x.getDate() - 1); while (G.ch[MINE.day(x)]){ n++; x.setDate(x.getDate() - 1); } return n; };
 /* Code.gs ?game=1: sends today's first score once (s=), and reads the boards (today by language, top 10) */
 /* the player: 기기 연결 code (linked devices = one player, same key as 나의 순위), else this device */
@@ -221,9 +221,9 @@ function send(force){ if (!STATS_URL || !navigator.onLine || bBusy || window.__G
 const LNAME = {en: ["영어", "English"], zh: ["중국", "中国"], vi: ["베트남", "Việt Nam"], my: ["미얀마", "Myanmar"], uz: ["우즈베키스탄", "Oʻzbekiston"], bn: ["방글라데시", "Bangladesh"], ne: ["네팔", "Nepal"], mn: ["몽골", "Монгол"], hi: ["인도", "India"], lo: ["라오스", "Laos"]};
 const flag = l => `<img class="gfl" src="img/flag/${esc(l)}.svg" alt="" loading="lazy">`;
 function dayCard(){ const d = today(), c = G.cl[CK(d)], s = streak();
-  if (R && R.dare && R.done) return vsCard();
+  if (R && R.dare && R.done) return R.dare.cls && window.JC_CLASS ? JC_CLASS.liveCard(R) : vsCard();
   const dc = DARE && !(R && R.daily === d && !R.done) ? dareCard() : "";
-  if (R && R.daily === d && !R.done) return `<div class="gcard2 gmrun g-day">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmin">${barHTML()}${qHTML()}</div></div>`;
+  if (R && R.daily === d && !R.done) return `<div class="gcard2 gmrun g-day">${R.dare && R.dare.cls ? head("수업 중 겨루기", esc(U("Class contest")) + " · " + esc(R.dare.cls.name || "")) : head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmin">${barHTML()}${qHTML()}</div></div>`;
   if (R && R.daily === d && R.done){ const N = R.qs.length;
     return `<div class="gcard2">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")))}<div class="gmend"><img src="img/jey/${R.right >= N * .7 ? "jey" : "byeori"}.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(R.sc)}</b><span>${R.gid === "ls" && !R.daily ? esc(U("points")) : esc(U("/ {m} points", {m: NF(R.qs.length * 15)}))}</span></div>
       <p class="gmst">${esc(U("{r} of {n} right", {r: R.right, n: N}))} · ${esc(U("{s} s", {s: Math.round((Date.now() - R.t0) / 1000)}))}</p>${brk()}
@@ -246,7 +246,7 @@ function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), 
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
     <div class="gcard2">${head("묶음 게임 최고 점수", esc(U("Best scores in lessons")))}<ol class="gmtop">${bests.map(([k, o]) => { const g = GAMES.find(x => x.id === k.split(":")[0]); return `<li><span class="rk sm" aria-hidden="true">${g ? g.em : ""}</span><span class="nm"><b class="ko">${esc(lessonName(k))}</b><small class="ko">${esc(g ? g.ko : "")}</small></span><span class="pt"><b>${NF(o.s)}</b></span></li>`; }).join("") || `<li class="none">${esc(U("Open a lesson and press 게임 next to 퀴즈."))}</li>`}</ol></div></div>`; }
 function page(){ const v = $("view"); if (!v || !GMq()) return;
-  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? mineCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
+  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
@@ -254,7 +254,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
-  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "내 기록"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
@@ -354,6 +354,6 @@ document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altK
   e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
   if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
   const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
-window.JC_GAME = {open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
+window.JC_GAME = {page: () => page(), pkey: () => pkey(), sub: n => { PSUB = n; if (GMq()){ drawSubs(); page(); } }, psub: () => PSUB, clear: () => { if (R && R.dare && R.dare.cls){ clearInterval(tick); R = null; } }, cls: fix => { PERR = 0; R = null; return dailyStart(fix).then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); }, open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
 if (GMq()){ drawAll(); drawMine(); } else drawGroups();
 })();
