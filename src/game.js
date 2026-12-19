@@ -369,10 +369,15 @@ function xwBuild(pool, r, maxW, mxs){ const cand = mix(pool.filter(w => new RegE
   const cells = {}; W.forEach((w, i) => [...w.ko].forEach((s, j) => { const k = (w.x + (w.d ? 0 : j)) + "," + (w.y + (w.d ? j : 0)); (cells[k] = cells[k] || {s, w: []}).w.push(i); }));
   const decoy = mix([...new Set(pool.flatMap(w => [...w.ko.replace(/[^가-힣]/g, "")]))], r);
   return {W, cells, cw: Math.max(...xs) - x0 + 1, ch: Math.max(...ys) - y0 + 1, decoy}; }
+let XERR = 0;
+const xwTerms = b => { const o = [], re = /<span class="ko">([^<]+)<\/span>\s*(?:<span class="r">([^<]*)<\/span>)?\s*<span class="m">([^<]+)<\/span>/g, un = t => t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'"); let m;
+  while ((m = re.exec(b.info || ""))) o.push({ko: m[1].trim(), pr: m[2] || "", lo: un(m[3].trim())}); return o; };
 async function xwStart(){ const lv = XLV[XO.lv], a = XO.a === "all" ? XAREAS[Math.floor(Math.random() * XAREAS.length)] : XO.a;
-  await loadArea(a); const L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code)), pool = L.flatMap(words), nW = Math.min(lv.n, innerWidth <= 759 ? 9 : 10); let pz = null;
+  XERR = 0; try { await loadArea(a); } catch (e) { XERR = 1; return page(); }
+  /* RYU 2026-12-20 "TOPIK을 선택하면 start가 안 됨": TOPIK lessons are pages (b.info) with no word list, so the pool was empty. Their Words boxes (.terms: Korean + meaning) are the words. */
+  const L = (cache.get(a) || []).filter(b => !isRv(b) && !/-99$/.test(b.code)), pool = L.flatMap(b => b.info ? xwTerms(b) : words(b)), nW = Math.min(lv.n, innerWidth <= 759 ? 9 : 10); let pz = null;
   for (let t = 0; t < 6 && !(pz && pz.W.length >= nW); t++){ const z = xwBuild(pool, Math.random, nW, t < 4 ? lv.mx : 4); if (z && (!pz || z.W.length > pz.W.length)) pz = z; }   // a few tries, the fullest grid wins; never a dead Start button
-  if (!pz) return; XW = Object.assign(pz, {a, lv, ts: {}, fill: {}, ok: new Set(), gv: new Set(), hint: 0, cur: 0, t0: Date.now(), done: 0}); XW.tiles = xwTiles(); page(); }
+  if (!pz){ XERR = 1; return page(); } XW = Object.assign(pz, {a, lv, ts: {}, fill: {}, ok: new Set(), gv: new Set(), hint: 0, cur: 0, t0: Date.now(), done: 0}); XW.tiles = xwTiles(); page(); }
 const aName = a => (AREAS.find(x => x[0] === a) || [a, a, a]);
 /* RYU 2026-12-19 "글자 타일이 몇 개 안 되면 너무 힌트가 큰 것이 아닌가": a fixed number of tiles per level (8 / 10 / 12) and decoys that look or sound like
    the answer's own syllables (ㄱ·ㅋ·ㄲ, ㅏ·ㅓ, ㅗ·ㅜ, ㅐ·ㅔ …, with or without the final consonant), so the spelling has to be known; the rest from the menu's words. */
@@ -418,7 +423,7 @@ function xwCard(){ const d = today();
     <p class="gmlead"><b>${esc(U("Fill the grid with Korean words. A new puzzle every time."))}</b><br>${esc(U("Each box gets its own tiles: tap the right syllable, box by box. No Korean keyboard needed."))}</p></div></div>
     <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4><div class="xwchips">${XLV.map((l, i) => `<button type="button" class="xwchip lv${i === XO.lv ? " xon" : ""}" data-xwlv="${i}"${i === XO.lv ? ' aria-current="true"' : ""}><b class="ko">${l.ko}</b><small>${esc(U(l.en))}</small></button>`).join("")}</div><p class="xwlvd">${esc(U("{n} words · {t} tiles per box", {n: XLV[XO.lv].n, t: XLV[XO.lv].tiles}))} · ${XLV[XO.lv].sm}</p>
     <h4><span class="ko">문제 영역</span> ${esc(U("Words from"))}</h4><div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === XO.a ? " xon" : ""}" data-xwa="${a}"${a === XO.a ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>
-    <button type="button" class="gmgo big" data-xw="new">▶ ${esc(U("Start a puzzle"))}</button></div>
+    ${XERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-xw="new">▶ ${esc(U("Start a puzzle"))}</button></div>
     <ul class="gmrule"><li><span>🧩</span>${esc(U("One box = one syllable"))}</li><li><span>🔊</span>${esc(U("Hear the word when you get it right"))}</li><li><span>💡</span>${esc(U("Stuck? A hint shows one syllable"))}</li></ul></div>`;
   const N = XW.W.length, R1 = XW.ok.size - XW.gv.size, sc = Math.max(0, R1 * 10 - XW.hint * 3 - (XW.said || 0) * XW.lv.say);
   if (XW.done) return `<div class="gcard2">${head("낱말 퍼즐", esc(U("Crossword")))}<div class="gmend"><img src="img/jey/jey.webp" alt=""><div class="gme"><div class="gmsc"><b>${NF(sc)}</b><span>${esc(U("/ {m} points", {m: NF(N * 10)}))}</span></div>
