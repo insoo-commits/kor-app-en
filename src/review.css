@@ -296,3 +296,6 @@ html body #app#app #controls .rvseg .re,html body #app#app #controls .rvctl .dua
 /* v1.188.0 (RYU: "제목 글자 크기도 스피크월드와 비슷하게"): pad head titles at SW's rendered size (낱말·핵심 문장 16.5, 번호 16, 아는 낱말 15; English small) */
 html.tab body #app#app#app#app#app .rvw .rr.rh .dk{font-size:16.5px}html.tab body #app#app#app#app#app .rvw .rr.rh>.no{font-size:16px}
 html.tab body #app#app#app#app#app .rvw .rr.rh>.sr .dk{font-size:15px}html.tab body #app#app#app#app#app .rvw .rr.rh .de{font-size:12.5px}
+/* v1.191.0 (RYU 2026-12-19): 종합정리 rows always open on phone, no ▾ / row-tap fold; 설명 숨기기/보이기 is the only switch */
+html body #view .rvw .rr .cv{display:none!important}
+html body #view .rvw .rr:not(.rh){cursor:default}
