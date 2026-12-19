@@ -4392,7 +4392,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape" && $("gdsh"))
    syllables (+ 4 decoys) come up as tiles to tap. Right word → green + its sound. 💡 shows one syllable (−3 points). */
 const XN = 9;
 let XW = null, XO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-xw", {}));
-const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, dec: 2, say: 0, d: "5 words · 2–3 syllables · free 🔊"}, {ko: "보통", en: "Normal", n: 7, mx: 4, dec: 4, say: 2, d: "7 words · 🔊 costs 2 points"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, dec: 6, say: -1, d: "10 words · more decoy tiles · no 🔊"}];
+const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, tiles: 8, say: 0, d: "5 words · 2–3 syllables · 8 tiles · free 🔊"}, {ko: "보통", en: "Normal", n: 7, mx: 4, tiles: 10, say: 2, d: "7 words · 10 tiles · 🔊 costs 2 points"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, tiles: 12, say: -1, d: "10 words · 12 tiles · no 🔊"}];
 const XAREAS = ["K2", "K7", "K4", "K5", "K6", "TP"];
 function xwBuild(pool, r, maxW, mxs){ const cand = mix(pool.filter(w => new RegExp("^[가-힣]{2," + (mxs || 4) + "}$").test(w.ko) && hasK(w.ko) && w.lo.length <= 46), r);
   let best = null;
@@ -4425,8 +4425,15 @@ async function xwStart(){ const lv = XLV[XO.lv], a = XO.a === "all" ? XAREAS[Mat
   await loadArea(a); const L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code)), pz = xwBuild(L.flatMap(words), Math.random, Math.min(lv.n, innerWidth <= 759 ? 9 : 10), lv.mx);
   if (!pz) return; XW = Object.assign(pz, {a, lv, fill: {}, ok: new Set(), gv: new Set(), hint: 0, cur: 0, t0: Date.now(), done: 0}); XW.tiles = xwTiles(); page(); }
 const aName = a => (AREAS.find(x => x[0] === a) || [a, a, a]);
-function xwTiles(){ const w = XW.W[XW.cur], own = [...w.ko], ks = xwKeys(XW.cur), dec = XW.decoy.filter(s => !own.includes(s)), out = own.filter((_, j) => !xwLocked(ks[j]) && !(XW.fill[ks[j]] && XW.fill[ks[j]].lock));   // syllables already open (crossing words, hints) get no tile
-  const want = out.length + XW.lv.dec; for (let i = 0; out.length < want && i < dec.length; i++){ const s = dec[(i * 7 + XW.cur * 13) % dec.length]; if (!out.includes(s)) out.push(s); }
+/* RYU 2026-12-19 "글자 타일이 몇 개 안 되면 너무 힌트가 큰 것이 아닌가": a fixed number of tiles per level (8 / 10 / 12) and decoys that look or sound like
+   the answer's own syllables (ㄱ·ㅋ·ㄲ, ㅏ·ㅓ, ㅗ·ㅜ, ㅐ·ㅔ …, with or without the final consonant), so the spelling has to be known; the rest from the menu's words. */
+const XCH = [[0, 15, 1], [3, 16, 4], [7, 17, 8], [12, 14, 13], [9, 10], [2, 5], [6, 11], [11, 18]], XJU = [[0, 4], [8, 13], [1, 5], [2, 6], [12, 17], [18, 20], [9, 10, 15], [3, 7], [0, 2], [4, 6], [8, 12], [13, 17]], XJO = [0, 4, 8, 21, 1, 16];
+function xwLike(ch){ const c = ch.charCodeAt(0) - 0xAC00; if (c < 0 || c > 11171) return []; const a = Math.floor(c / 588), b = Math.floor(c % 588 / 28), z = c % 28, o = [], mk = (x, y, w) => { const t = String.fromCharCode(0xAC00 + x * 588 + y * 28 + w); if (t !== ch && !o.includes(t)) o.push(t); };
+  XCH.forEach(g => { if (g.includes(a)) g.forEach(x => mk(x, b, z)); }); XJU.forEach(g => { if (g.includes(b)) g.forEach(y => mk(a, y, z)); }); XJO.forEach(w => { if (w !== z && (z === 0 || w === 0 || XJO.indexOf(z) > 0)) mk(a, b, w); }); return o; }
+function xwTiles(){ const w = XW.W[XW.cur], own = [...w.ko], ks = xwKeys(XW.cur), out = own.filter((_, j) => !xwLocked(ks[j]) && !(XW.fill[ks[j]] && XW.fill[ks[j]].lock));   // syllables already open (crossing words, hints) get no tile
+  const like = mix(own.flatMap(xwLike), Math.random).filter(s => !own.includes(s)), dec = mix(XW.decoy.filter(s => !own.includes(s)), Math.random), want = XW.lv.tiles, nl = Math.ceil((want - out.length) * .7);
+  for (const s of like){ if (out.length >= want || nl <= out.filter(x => like.includes(x)).length) break; if (!out.includes(s)) out.push(s); }
+  for (const s of dec){ if (out.length >= want) break; if (!out.includes(s)) out.push(s); }
   return mix(out, Math.random).map(s => ({s, u: 0})); }
 const xwKeys = i => { const w = XW.W[i]; return [...w.ko].map((_, j) => (w.x + (w.d ? 0 : j)) + "," + (w.y + (w.d ? j : 0))); };
 const xwLocked = k => XW.cells[k].w.some(i => XW.ok.has(i));
