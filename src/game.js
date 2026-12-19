@@ -246,7 +246,7 @@ function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), 
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
     <div class="gcard2">${head("묶음 게임 최고 점수", esc(U("Best scores in lessons")))}<ol class="gmtop">${bests.map(([k, o]) => { const g = GAMES.find(x => x.id === k.split(":")[0]); return `<li><span class="rk sm" aria-hidden="true">${g ? g.em : ""}</span><span class="nm"><b class="ko">${esc(lessonName(k))}</b><small class="ko">${esc(g ? g.ko : "")}</small></span><span class="pt"><b>${NF(o.s)}</b></span></li>`; }).join("") || `<li class="none">${esc(U("Open a lesson and press 게임 next to 퀴즈."))}</li>`}</ol></div></div>`; }
 function page(){ const v = $("view"); if (!v || !GMq()) return;
-  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? mineCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
+  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
@@ -254,7 +254,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
-  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "내 기록"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = [["01", "오늘의 도전"], ["02", "나라별 대항"], ["03", "우리 반"], ["04", "내 기록"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 function closeNow(){ if (!GMq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gmon"); clearInterval(tick); if (R && R.daily) R = null; drawAll(); drawMine(); }
 
@@ -354,6 +354,6 @@ document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altK
   e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
   if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
   const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
-window.JC_GAME = {open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
+window.JC_GAME = {page: () => page(), open: () => { location.hash = "game"; }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
 if (GMq()){ drawAll(); drawMine(); } else drawGroups();
 })();
