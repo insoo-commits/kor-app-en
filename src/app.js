@@ -1066,8 +1066,19 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
    for a moment (that resets it to 1) and any sideways scroll goes back to 0. Pinch zoom works again right after */
 (function(){var m=document.querySelector('meta[name="viewport"]');if(!m)return;var c=m.content,w=innerWidth,tm=0;
   function reset(){m.content=c.replace(/,?\s*maximum-scale=[^,]*/,"")+",maximum-scale=1";clearTimeout(tm);tm=setTimeout(function(){m.content=c;if(window.scrollX)window.scrollTo(0,window.scrollY)},400)}
-  function fix(){if(Math.abs(innerWidth-w)<60)return;w=innerWidth;reset()}
-  addEventListener("orientationchange",function(){setTimeout(function(){w=-999;fix()},250)});addEventListener("resize",fix);
+  /* v1.193.2 (RYU 2026-12-19, photo: after closing split view the page stayed half wide, fixed dock centred on the half): iPadOS can keep the old
+     layout width when the window grows back, so the width check never saw a change. Now the window's own width (outerWidth, visualViewport) is
+     compared too, and the check runs again 120/400/900/1500 ms after any resize, turn, return to the app or focus */
+  var IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+  function cur(){var o=IOS&&window.outerWidth||0,v=window.visualViewport?visualViewport.width*(visualViewport.scale||1):0;return Math.max(innerWidth,o,v)}
+  var ow=cur(),rt=[],gap0=0,kick=0;
+  function fix(){var c2=cur(),gap=IOS&&window.outerWidth>0&&!(window.visualViewport&&visualViewport.scale>1.05)?window.outerWidth-innerWidth:0,stale=gap>=60&&Math.abs(gap-gap0)>=60;
+    if(Math.abs(innerWidth-w)<60&&Math.abs(c2-ow)<60&&!stale)return;w=innerWidth;ow=c2;gap0=gap;reset();
+    if(stale&&!kick){kick=1;setTimeout(function(){dispatchEvent(new Event("resize"));kick=0},450)}}
+  function soon(){fix();rt.forEach(clearTimeout);rt=[120,400,900,1500].map(function(t){return setTimeout(fix,t)})}
+  addEventListener("orientationchange",function(){setTimeout(function(){w=-999;soon()},250)});addEventListener("resize",soon);
+  if(window.visualViewport)visualViewport.addEventListener("resize",soon);addEventListener("focus",soon);
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)soon()});
   addEventListener("pageshow",function(e){if(e.persisted)reset()});reset()})();
 $("pstop").addEventListener("click", stopPlay);
 $("ppause").addEventListener("click", togglePause);
