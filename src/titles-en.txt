@@ -669,3 +669,7 @@ JB-E-02 | Living Costs and Shopping
 JB-E-03 | Jeonbuk Dialect
 HP-A-04 | Guide Poster
 HP-A-05 | How This App Works
+HP-B-07 | Today's Plan
+HP-B-08 | Game
+HP-B-09 | Record and Compare
+HP-B-10 | Ask AI
