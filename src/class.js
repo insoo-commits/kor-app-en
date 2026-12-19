@@ -189,7 +189,7 @@ function codeCard(){ const t = TC(), c = T && T.c; if (!t) return makeCard();
   return `<div class="g2c clmk"><div class="gcard2 clcode">${head("반 코드", esc(c ? c.name : t.nm || ""))}<div class="clcbd"><div class="clbig mono">${esc(t.code)}</div>
    <div class="clqr">${qr(t.code)}</div><div class="cllnk">🔗 <b>${esc(clLink(t.code).replace(/^https?:\/\//, ""))}</b></div>
    <div class="gmeb"><button type="button" class="gmgo gdy" data-clgo="copy">📋 링크 복사</button><button type="button" class="gmgo ghost" data-clgo="big">🖥 크게 보기</button></div>
-   <p class="gmnote">학생은 JeyCampus › 게임 › 우리 반에서 코드를 넣거나, QR을 찍어 들어와요. 로그인은 필요 없어요. PIN은 이 기기에 저장돼 있어요.</p></div></div>
+   <p class="gmnote">학생은 JeyCampus › 게임마당 › 우리 반에서 코드를 넣거나, QR을 찍어 들어와요. 로그인은 필요 없어요. PIN은 이 기기에 저장돼 있어요.</p></div></div>
   <div class="gcard2">${head("반 설정", "선생님")}${c ? `<div class="clf pad" data-clset="1">
    <label class="clin"><span>반 이름</span><input name="nm" type="text" maxlength="30" value="${esc(c.name)}"></label>
    <div class="clin"><span>모둠 대항 기준</span><div class="clseg col" data-clsv="rule">${Object.entries(RULE).map(([k, [n, d]]) => `<button type="button" data-v="${k}" aria-pressed="${c.rule === k}"><b>${n}</b><small>${d}</small></button>`).join("")}</div></div>
@@ -221,7 +221,7 @@ function boardCard(){ if (!T || !T.c) return teachCard(); const c = T.c, lv = T.
   const L = (lv.teams || []).slice(), have = new Set(L.map(x => x[0])); c.teams.forEach(t => { if (!have.has(t[0])) L.push([t[0], 0, (T.teams.find(x => x.id === t[0]) || {n: 0}).n, 0]); });
   L.sort((a, b) => b[3] - a[3]); const sc = L.filter(x => x[1]).map(x => x[3]), hi = Math.max(1, ...sc), lo = Math.min(hi, ...sc), ht = v => Math.round(hi === lo ? 85 : 30 + 70 * (v - lo) / (hi - lo));   /* the bars spread from the lowest to the best 모둠, so small gaps show */
   return `<div class="gcard2 clboard">${head("수업 중 겨루기", esc(c.name) + " · 같은 10문제", lv.done ? "끝" : `⏱ <span data-clend="${lv.t1}">${mmss(lv.left)}</span>`)}
-   <div class="clbq"><span class="mono">${esc(c.code)}</span><span>JeyCampus › <b>게임 › 우리 반 › ▶ 참가</b></span><span class="cnt"><b>${lv.fin || 0}</b>/${T.n}명 끝남</span></div>
+   <div class="clbq"><span class="mono">${esc(c.code)}</span><span>JeyCampus › <b>게임마당 › 우리 반 › ▶ 참가</b></span><span class="cnt"><b>${lv.fin || 0}</b>/${T.n}명 끝남</span></div>
    ${lv.done && lv.win ? `<p class="clwin">🏆 ${tbadge(c, lv.win)} 모둠 1등! 이번 주 모둠 대항에 +20점</p>` : ""}
    <div class="clcols" style="--cols:${Math.min(L.length, 8)}">${L.map((x, i) => `<div class="clcol${lv.done && x[0] === lv.win ? " win" : ""}" style="--tc:${tcol(x[0])}"><span class="rk">${x[1] ? medal(i) : "–"}</span><div class="clpole"><i style="height:${x[1] ? ht(x[3]) : 0}%"></i></div><b class="av">${x[1] ? x[3].toFixed(1) : "–"}</b><span class="tn">${esc(teamOf(c, x[0])[1])} <b class="ko">${esc(teamOf(c, x[0])[2])}</b></span><span class="dn">${x[1]}/${x[2]}명</span></div>`).join("")}</div>
    <div class="gmeb">${lv.done ? `<button type="button" class="gmgo gdy" data-clgo="startq">🏁 새 겨루기</button>` : `<button type="button" class="gmgo gdy" data-clgo="lend">⏹ 겨루기 끝내기</button><button type="button" class="gmgo ghost" data-clgo="ladd">+1분</button>`}<button type="button" class="gmgo ghost" data-clgo="dash">← 반 현황</button></div>
@@ -284,7 +284,7 @@ document.addEventListener("change", e => { const t = e.target; if (!t.closest ||
   if (t.dataset.clmove){ tLoad("move", {m: t.dataset.clmove, t: t.value}); return; }
   if (t.dataset.clpickc){ C.tci = +t.value; MODE = ""; T = null; save(); tLoad(); } }, true);
 
-/* ---- link #class/KOR-472 → 게임 › 우리 반 with the code filled in ---- */
+/* ---- link #class/KOR-472 → 게임마당 › 우리 반 with the code filled in ---- */
 function linkRead(){ const m = /^#class\/([A-Za-z]{3}-?\d{3})$/.exec(location.hash); if (!m) return false; PEND = normCode(m[1]); MODE = "";
   C.v = C.v === "t" && TC() && TC().code === PEND ? "t" : "s"; save();
   try { history.replaceState(null, "", "#game"); } catch (e) {}
