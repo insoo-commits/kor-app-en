@@ -365,3 +365,11 @@ html[data-theme="dark"] .gm .mmc:not(.up){background:linear-gradient(135deg,#2f6
 .gm .gkm>span{display:flex;flex-direction:column;text-align:left}.gm .gkm b{font-size:1.8em}.gm .gkm small{opacity:.7}
 .gm .gkm u{text-decoration:none;background:color-mix(in srgb,#f59f00 30%,transparent);border-radius:4px;padding:0 2px}
 .gm .gmplay.sm{width:48px;height:48px}.gm .gmplay.sm svg{width:26px;height:26px}
+/* v1.199.1 끝말잇기: 보기는 뜻만, 고르면 뒤집혀 한국어 */
+.gm .kmo .gmo .ot{flex:1;min-width:0}.gm .kmo .gmo .kml{font-size:17px;line-height:1.3}
+.gm .kmo .gmo .ot b.ko{font-size:21px;font-weight:800;line-height:1.2}
+.gm .kmo .gmo.flip .kml{font-size:.82em;opacity:.75}
+.gm .kmo .gmo.flip{animation:kmflip .38s ease both}
+@keyframes kmflip{0%{transform:perspective(600px) rotateX(0)}50%{transform:perspective(600px) rotateX(90deg)}100%{transform:perspective(600px) rotateX(0)}}
+.gm .kmo .kcho{flex:none;margin-left:auto;font-size:15px;font-weight:700;color:var(--muted);border:1px dashed var(--line);border-radius:8px;padding:2px 7px}
+@media (prefers-reduced-motion:reduce){.gm .kmo .gmo.flip{animation:none}}

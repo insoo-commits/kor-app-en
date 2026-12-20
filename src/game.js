@@ -97,11 +97,13 @@ function wbQs(all, n, r){ const syls = [...new Set(all.flatMap(w => [...w.ko.rep
     let sh = mix(t.concat(dec), r), k = 0; while (sh.slice(0, t.length).join("") === w.ko && k++ < 5) sh = mix(sh, r);
     out.push({k: "wb", toks: t, sh, lo: w.lo, say: w.ko, pr: w.pr, ko: w.ko}); }
   return out; }
+const kmLo = t => String(t || "").toLowerCase().replace(/\s+/g, " ").trim();
 function kmQs(all, n, r){ const by = new Map(), ws = [], seen = new Set(); all.forEach(w => { if (!/^[가-힣]{2,4}$/.test(w.ko) || /다$/.test(w.ko) || seen.has(w.ko) || !hasK(w.ko)) return; seen.add(w.ko); ws.push(w); if (!by.has(w.ko[0])) by.set(w.ko[0], []); by.get(w.ko[0]).push(w); });
   const out = [];
   for (const a of mix(ws, r)){ if (out.length >= n) break; const last = a.ko[a.ko.length - 1], nx = (by.get(last) || []).filter(x => x.ko !== a.ko); if (!nx.length) continue; const b = mix(nx, r)[0];
-    const wrong = mix(ws.filter(x => x.ko[0] !== last && x.ko !== a.ko), r).sort((x, y) => (xwLike(last).includes(y.ko[0]) || y.ko.endsWith(last)) - (xwLike(last).includes(x.ko[0]) || x.ko.endsWith(last))).slice(0, 3).map(x => x.ko);
-    if (wrong.length < 3) continue; out.push({k: "km", prev: a, a: b.ko, lo: b.lo, say: b.ko, opts: mix([b.ko].concat(wrong), r)}); }
+    const bad = new Set((by.get(last) || []).map(x => kmLo(x.lo))), wrong = [];
+    for (const x of mix(ws.filter(x => x.ko[0] !== last && x.ko !== a.ko && x.lo && !bad.has(kmLo(x.lo))), r).sort((x, y) => (xwLike(last).includes(y.ko[0]) || y.ko.endsWith(last)) - (xwLike(last).includes(x.ko[0]) || x.ko.endsWith(last)))){ if (wrong.length >= 3) break; if (!wrong.some(y => kmLo(y.lo) === kmLo(x.lo))){ wrong.push(x); bad.add(kmLo(x.lo)); } }
+    if (wrong.length < 3 || !b.lo) continue; const ol = {}; [b].concat(wrong).forEach(x => ol[x.ko] = x.lo); out.push({k: "km", prev: a, a: b.ko, lo: b.lo, say: b.ko, ol, opts: mix([b.ko].concat(wrong.map(x => x.ko)), r)}); }
   return out; }
 
 /* ---- games ---- */
@@ -164,7 +166,7 @@ function qHTML(){ const q = R.qs[R.at], done = R.pick != null;
   if (q.k === "pt") return `<div class="gmq pt"><span class="gask">${esc(U("Pick the particle for the blank"))}</span><div class="gms ko">${esc(q.pre)}<span class="gbk${done ? " fill" : ""}">${done ? esc(q.a) : "?"}</span>${esc(q.post)}</div><div class="gmm">${esc(q.lo)}</div></div>
     <div class="gmos ko">${q.opts.map((o, j) => opt(o, j, " ko")).join("")}</div>${done ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(q.a)}</span></b><span class="gfm"><span class="ko">${esc(FAM[q.f].join("/"))}</span> = ${esc(U(FMEAN[q.f]))}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`;
   if (q.k === "km"){ const L = q.prev.ko.slice(-1); return `<div class="gmq km"><span class="gask">🔗 ${esc(U("Word chain"))} · ${esc(U("Which word starts with {s}?", {s: L}))}</span><div class="gkm"><button type="button" class="gmplay sm" data-gmkm="1" aria-label="Listen">${spkSvg}</button><span><b class="ko">${esc(q.prev.ko.slice(0, -1))}<u>${esc(L)}</u></b><small>${esc(q.prev.lo)}</small></span></div></div>
-    <div class="gmos ko">${q.opts.map((o, j) => opt(o, j, " ko")).join("")}</div>${done ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(q.a)}</span></b><span class="gfm"><span class="ko">${esc(q.prev.ko)} → ${esc(q.a)}</span> · ${esc(q.lo)}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`; }
+    <div class="gmos kmo">${q.opts.map((o, j) => { const c = done ? (o === q.a ? " right" : o === R.pick ? " wrong" : " dim") : ""; return `<button type="button" class="gmo${c}${done ? " flip" : ""}" data-gmo="${j}"${done ? " disabled" : ""}><span class="on">${j + 1}</span><span class="ot">${done ? `<b class="ko">${esc(o)}</b>` : ""}<span class="kml">${esc(q.ol ? q.ol[o] : o)}</span></span></button>`; }).join("")}</div>${done ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(q.a)}</span></b><span class="gfm"><span class="ko">${esc(q.prev.ko)} → ${esc(q.a)}</span> · ${esc(q.lo)}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`; }
   /* od (and 단어 조립 wb: the same blocks, syllables of one word) */
   const shown = R.pick === "no", wb = q.k === "wb";
   return `<div class="gmq od${wb ? " wb" : ""}"><span class="gask">${wb ? "🔤 " + esc(U("Build the word")) : esc(U("Put the blocks in order"))}</span><div class="gmm big">${esc(q.lo)}</div>
@@ -733,7 +735,8 @@ function bgCard(){
     <div class="bgtop"><button type="button" class="gmplay" data-bg="say" aria-label="Listen">${spkSvg}</button><span class="bgw">${BG.lv.ko1 ? `<b class="ko">${esc(cur.ko)}</b>` : `<span>${esc(U("Which box is it?"))}</span>`}<small>${esc(U("Word {i}", {i: BG.at + 1}))}</small></span>${BG.flash ? `<b class="bgyay">BINGO!</b>` : ""}<button type="button" class="gmx" data-bg="quit" aria-label="Stop">✕</button></div>${board}</div>`; }
 /* 끝말잇기: the next word starts with the last syllable of this one. Nouns from all menus (verbs ending in 다 left out, as in the real game) */
 let KM = null, KERR = 0, KO = Object.assign({lv: 0}, st.get(GMK + "-km", {}));
-const KLV = [{ko: "쉬움", en: "Easy", n: 8, mean: 1}, {ko: "보통", en: "Normal", n: 10, mean: 0}, {ko: "어려움", en: "Hard", n: 12, mean: 0, sec: 8}];
+const KLV = [{ko: "쉬움", en: "Easy", n: 8, cho: 1}, {ko: "보통", en: "Normal", n: 10}, {ko: "어려움", en: "Hard", n: 12, sec: 8}];
+const cho = c => { const n = c.charCodeAt(0) - 0xAC00; return n >= 0 && n < 11172 ? CHO[Math.floor(n / 588)] : ""; };
 async function kmStart(){ const lv = KLV[KO.lv]; KERR = 0; let pool = [];
   try { for (const a of XAREAS) pool = pool.concat(await areaPool(a)); } catch (e) { KERR = 1; return page(); }
   const by = new Map(), seen = new Set(); pool.forEach(w => { const k = w.ko; if (!/^[가-힣]{2,4}$/.test(k) || /다$/.test(k) || seen.has(k) || !hasK(k)) return; seen.add(k); const f = k[0]; if (!by.has(f)) by.set(f, []); by.get(f).push(w); });
@@ -743,9 +746,11 @@ async function kmStart(){ const lv = KLV[KO.lv]; KERR = 0; let pool = [];
     if (ch.length > best.length) best = ch; }
   if (best.length < 5){ KERR = 1; return page(); }
   KM = {lv, C: best, at: 1, res: [], all, t0: Date.now()}; kmOpts(); page(); kmSay(); }
-function kmOpts(){ const w = KM.C[KM.at], prev = KM.C[KM.at - 1], last = prev.ko[prev.ko.length - 1], o = [w];
-  for (const x of mix(KM.all, Math.random)){ if (o.length >= 4) break; if (x.ko[0] !== last && !o.some(y => y.ko === x.ko) && x.ko !== prev.ko && (o.length < 3 ? xwLike(last).includes(x.ko[0]) || x.ko[x.ko.length - 1] === last : 1)) o.push(x); }
-  for (const x of mix(KM.all, Math.random)){ if (o.length >= 4) break; if (x.ko[0] !== last && !o.includes(x)) o.push(x); }
+function kmOpts(){ const w = KM.C[KM.at], prev = KM.C[KM.at - 1], last = prev.ko[prev.ko.length - 1], o = [w], c0 = cho(last);
+  const bad = new Set(KM.all.filter(x => x.ko[0] === last).map(x => kmLo(x.lo))), fit = x => x.ko[0] !== last && x.ko !== prev.ko && x.lo && !bad.has(kmLo(x.lo)) && !o.some(y => y.ko === x.ko || kmLo(y.lo) === kmLo(x.lo));
+  for (const x of mix(KM.all, Math.random)){ if (o.length >= (KM.lv.cho ? 2 : 3)) break; if (fit(x) && (KM.lv.cho ? cho(x.ko[0]) === c0 : xwLike(last).includes(x.ko[0]) || x.ko[x.ko.length - 1] === last)) o.push(x); }
+  for (const x of mix(KM.all, Math.random)){ if (o.length >= 4) break; if (fit(x) && (!KM.lv.cho || cho(x.ko[0]) !== c0) && (xwLike(last).includes(x.ko[0]) || x.ko[x.ko.length - 1] === last)) o.push(x); }
+  for (const x of mix(KM.all, Math.random)){ if (o.length >= 4) break; if (fit(x)) o.push(x); }
   KM.opts = mix(o, Math.random); KM.pick = null; KM.qt = Date.now(); clearInterval(KM.tk); if (KM.lv.sec) KM.tk = setInterval(() => { if (!KM || KM.pick != null){ return; } if (!document.querySelector("#gmp .km")){ clearInterval(KM.tk); return; } const left = KM.lv.sec - (Date.now() - KM.qt) / 1000; if (left <= 0) kmAns(-1); else { const e = document.querySelector("#gmp .km .kmt b"); if (e) e.textContent = Math.ceil(left); } }, 200); }
 function kmSay(){ stopPlay(); say(++P.tok, KM.C[KM.at - 1].ko); }
 function kmAns(j){ if (KM.pick != null) return; clearInterval(KM.tk); const w = KM.C[KM.at], ok = j >= 0 && KM.opts[j] === w; KM.pick = j; KM.res.push({w, ok}); stopPlay(); say(++P.tok, w.ko); redraw("km", kmCard); }
@@ -753,7 +758,7 @@ function kmNext(){ KM.at++; if (KM.at >= KM.C.length){ KM.done = 1; KM.sec = Mat
 function kmCard(){
   if (!KM) return `<div class="gcard2 km">${head("끝말잇기", esc(U("Word chain")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
     <p class="gmlead"><b>${esc(U("A Korean word game: the next word starts with the last syllable of the word before."))}</b><br>${esc(U("학교 → 교실 → 실수 … Pick the word that keeps the chain going."))}</p></div></div>
-    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4>${pickChips(KLV, KO.lv, "kmlv")}<p class="xwlvd">${esc(U("{n} links", {n: KLV[KO.lv].n}))} · ${esc(U(["Meanings shown", "Korean only", "Korean only · 8 seconds"][KO.lv]))}</p><p class="xwlvd">${esc(U("Words from all menus"))}</p>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4>${pickChips(KLV, KO.lv, "kmlv")}<p class="xwlvd">${esc(U("{n} links", {n: KLV[KO.lv].n}))} · ${esc(U(["Meanings + first sound", "Meanings only", "Meanings only · 8 seconds"][KO.lv]))}</p><p class="xwlvd">${esc(U("Words from all menus"))}</p>
     ${KERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-km="new">▶ ${esc(U("Start"))}</button></div>
     <ul class="gmrule"><li><span>🔗</span>${esc(U("Each right link: 10 points"))}</li><li><span>🔊</span>${esc(U("You hear each word"))}</li><li><span>🇰🇷</span>${esc(U("Koreans play this with friends"))}</li></ul></div>`;
   const chain = KM.C.slice(0, KM.at + (KM.pick != null ? 1 : 0)).map((w, i) => { const r = i ? KM.res[i - 1] : null; return `<span class="kmc${r ? (r.ok ? " ok" : " no") : ""}" data-mmsay="${esc(w.ko)}" role="button"><b class="ko">${esc(w.ko)}</b></span>`; }).join(`<i class="kma">→</i>`);
@@ -767,7 +772,7 @@ function kmCard(){
     <div class="kmbody"><div class="kmch">${chain}${done ? "" : `<i class="kma">→</i><span class="kmc q"><b class="ko"><u>${esc(last)}</u>…</b></span>`}</div>
     <div class="kmnow"><button type="button" class="gmplay" data-km="say" aria-label="Listen">${spkSvg}</button><div><b class="ko kmw">${esc(prev.ko.slice(0, -1))}<u>${esc(last)}</u></b><small>${esc(prev.lo)}</small></div>${KM.lv.sec && !done ? `<span class="kmt">⏱ <b>${KM.lv.sec}</b></span>` : ""}</div>
     <p class="hgask">${esc(U("Which word starts with {s}?", {s: last}))}</p>
-    <div class="gmos">${KM.opts.map((o, j) => { const c = done ? (o === w ? " right" : j === KM.pick ? " wrong" : " dim") : ""; return `<button type="button" class="gmo${c}" data-kmo="${j}"${done ? " disabled" : ""}><span class="on">${j + 1}</span><span class="ot"><b class="ko">${esc(o.ko)}</b>${KM.lv.mean || done ? `<small>${esc(o.lo)}</small>` : ""}</span></button>`; }).join("")}</div>
+    <div class="gmos kmo">${KM.opts.map((o, j) => { const c = done ? (o === w ? " right" : j === KM.pick ? " wrong" : " dim") : ""; return `<button type="button" class="gmo${c}${done ? " flip" : ""}" data-kmo="${j}"${done ? " disabled" : ""}><span class="on">${j + 1}</span><span class="ot">${done ? `<b class="ko">${esc(o.ko)}</b>` : ""}<span class="kml">${esc(o.lo)}</span></span>${KM.lv.cho && !done ? `<span class="kcho ko">${esc(cho(o.ko[0]))}…</span>` : ""}</button>`; }).join("")}</div>
     ${done ? `<div class="gmfb ${KM.opts[KM.pick] === w ? "ok" : "no"}"><b>${KM.opts[KM.pick] === w ? "✓ " + esc(U("Correct!")) : (KM.pick < 0 ? "⏱ " + esc(U("Time's up!")) + " " : "✕ ") + esc(U("The answer is"))} <span class="ko">${esc(w.ko)}</span></b><button type="button" class="gmnext" data-km="next">${esc(U("Next"))} →</button></div>` : `<div class="spft"><span></span><button type="button" class="gmx" data-km="quit" aria-label="Stop">✕</button></div>`}</div></div>`; }
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-wblv],[data-wba],[data-wb],[data-wbt],[data-bglv],[data-bga],[data-bg],[data-bgc],[data-kmlv],[data-km],[data-kmo]"); if (!t || !GMq()) return;
   e.preventDefault(); e.stopPropagation(); const d = t.dataset, keep = () => { const y = scrollY; page(); if (scrollY !== y) scrollTo(0, y); };
