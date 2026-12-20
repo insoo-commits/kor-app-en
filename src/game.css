@@ -359,3 +359,9 @@ html[data-theme="dark"] .gm .mmc:not(.up){background:linear-gradient(135deg,#2f6
 .gm .kmt{font-weight:800;font-size:1.2em;color:#e8590c}
 .gm .gmo .ot{display:flex;flex-direction:column}.gm .gmo .ot small{font-size:.78em;opacity:.7;font-weight:400}.gm .km .gmo .ot b{font-size:1.2em}
 @media (max-width:759px){.gm .bgb{gap:5px;padding:8px 10px 14px}.gm .bgc{aspect-ratio:1/1;font-size:12px;border-radius:9px}.gm .bgtop{padding:10px 10px 2px}.gm .kmbody{padding:10px 10px 14px}.gm .kmw{font-size:1.7em}}
+/* v1.199.0 오늘의 도전: 단어 조립 · 끝말잇기 questions */
+.gm .gmq.wb .gans,.gm .gmq.wb .gpool{gap:6px}.gm .gmq.wb .gblk{min-width:52px;text-align:center}
+.gm .gkm{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:6px}
+.gm .gkm>span{display:flex;flex-direction:column;text-align:left}.gm .gkm b{font-size:1.8em}.gm .gkm small{opacity:.7}
+.gm .gkm u{text-decoration:none;background:color-mix(in srgb,#f59f00 30%,transparent);border-radius:4px;padding:0 2px}
+.gm .gmplay.sm{width:48px;height:48px}.gm .gmplay.sm svg{width:26px;height:26px}

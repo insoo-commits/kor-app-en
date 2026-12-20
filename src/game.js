@@ -88,6 +88,22 @@ function odQs(b, n, r){ const out = [];
     out.push({k: "od", toks: t, sh, lo: s[1], say: s[0]}); }
   return out; }
 
+/* 4) 단어 조립 · 5) 끝말잇기, one question each, for 오늘의 도전 (v1.199.0, RYU 2026-12-20 "종합겨루기를 따로 할 필요는 없고, 오늘의 도전에 앞에서 했던 것 중 필요한 것을 더 넣자").
+   단어 조립 = 문장 조립's blocks, but syllables of one word (+ look-alike syllables), the meaning shown. 끝말잇기 = which word starts with the last syllable of this one (4 Korean words). */
+function wbQs(all, n, r){ const syls = [...new Set(all.flatMap(w => [...w.ko.replace(/[^가-힣]/g, "")]))], out = [], seen = new Set();
+  for (const w of mix(all, r)){ if (out.length >= n) break; const t = [...w.ko]; if (!/^[가-힣]{2,4}$/.test(w.ko) || !hasK(w.ko) || seen.has(w.ko) || w.lo.length > 60) continue; seen.add(w.ko);
+    const own = new Set(t), dec = [], like = mix(t.flatMap(xwLike).filter(x => syls.includes(x)), r).concat(mix(syls, r));
+    for (const x of like){ if (dec.length >= Math.max(3, 7 - t.length)) break; if (!own.has(x) && !dec.includes(x)) dec.push(x); }
+    let sh = mix(t.concat(dec), r), k = 0; while (sh.slice(0, t.length).join("") === w.ko && k++ < 5) sh = mix(sh, r);
+    out.push({k: "wb", toks: t, sh, lo: w.lo, say: w.ko, pr: w.pr, ko: w.ko}); }
+  return out; }
+function kmQs(all, n, r){ const by = new Map(), ws = [], seen = new Set(); all.forEach(w => { if (!/^[가-힣]{2,4}$/.test(w.ko) || /다$/.test(w.ko) || seen.has(w.ko) || !hasK(w.ko)) return; seen.add(w.ko); ws.push(w); if (!by.has(w.ko[0])) by.set(w.ko[0], []); by.get(w.ko[0]).push(w); });
+  const out = [];
+  for (const a of mix(ws, r)){ if (out.length >= n) break; const last = a.ko[a.ko.length - 1], nx = (by.get(last) || []).filter(x => x.ko !== a.ko); if (!nx.length) continue; const b = mix(nx, r)[0];
+    const wrong = mix(ws.filter(x => x.ko[0] !== last && x.ko !== a.ko), r).sort((x, y) => (xwLike(last).includes(y.ko[0]) || y.ko.endsWith(last)) - (xwLike(last).includes(x.ko[0]) || x.ko.endsWith(last))).slice(0, 3).map(x => x.ko);
+    if (wrong.length < 3) continue; out.push({k: "km", prev: a, a: b.ko, lo: b.lo, say: b.ko, opts: mix([b.ko].concat(wrong), r)}); }
+  return out; }
+
 /* ---- games ---- */
 const GAMES = [
   {id: "ls", em: "🎧", ko: "듣고 고르기", en: "Listen & pick", d: "Hear a word and pick its meaning. 60 seconds! Right answers in a row give ×2, ×3.", mk: (b, pool) => lsMk(b, pool)},
@@ -107,7 +123,7 @@ function start(gid, b){ const g = GAMES.find(x => x.id === gid); stopPlay(); cle
   R = {gid, code: b.code, qs: g.mk(b, pool(b)), at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0};
   if (gid === "ls") R.end = Date.now() + TIME * 1000;
   draw(); hear(); if (R.end) tick = setInterval(() => { if (!R || !R.end){ clearInterval(tick); return; } if (Date.now() >= R.end){ clearInterval(tick); finish(); } else { const t = document.querySelector("#gm .gtime b"); if (t) t.textContent = Math.max(0, Math.ceil((R.end - Date.now()) / 1000)); } }, 250); }
-function hear(){ const q = R && R.qs[R.at]; if (q && q.k === "ls"){ stopPlay(); const tok = ++P.tok; setTimeout(() => { if (R && R.qs[R.at] === q) say(tok, q.say); }, 120); } }
+function hear(){ const q = R && R.qs[R.at]; if (q && q.k === "km"){ stopPlay(); const tok = ++P.tok; setTimeout(() => { if (R && R.qs[R.at] === q) say(tok, q.prev.ko); }, 120); return; } if (q && q.k === "ls"){ stopPlay(); const tok = ++P.tok; setTimeout(() => { if (R && R.qs[R.at] === q) say(tok, q.say); }, 120); } }
 /* RYU 2026-12-17 "점수 계산 맞니? 만점도 보여줘": 10 a right answer + speed bonus (+5 under 5 s, +2 under 10 s), max = questions × 15 */
 const brk = () => `<p class="gmst gmbk">${esc(U("Answers {a}/{am} + speed {b}/{bm}", {a: NF(R.sc - (R.bon || 0)), am: NF(R.qs.length * 10), b: NF(R.bon || 0), bm: NF(R.qs.length * 5)}))}</p>`;
 const mult = () => R.combo >= 6 ? 3 : R.combo >= 3 ? 2 : 1;
@@ -147,9 +163,11 @@ function qHTML(){ const q = R.qs[R.at], done = R.pick != null;
   if (q.k === "ls") return `<div class="gmq ls"><span class="gask">${esc(U("Listen and pick the meaning"))}</span><button type="button" class="gmplay" data-gmsay="1" aria-label="Listen">${spkSvg}</button>${done ? `<div class="gmw1 ko">${esc(q.ko)}${q.pr ? `<small>${esc(q.pr)}</small>` : ""}</div>` : `<div class="gmw1 hid">?</div>`}</div><div class="gmos">${q.opts.map((o, j) => opt(o, j)).join("")}</div>${done && R.daily ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is")) + " " + esc(q.a)}</b><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`;
   if (q.k === "pt") return `<div class="gmq pt"><span class="gask">${esc(U("Pick the particle for the blank"))}</span><div class="gms ko">${esc(q.pre)}<span class="gbk${done ? " fill" : ""}">${done ? esc(q.a) : "?"}</span>${esc(q.post)}</div><div class="gmm">${esc(q.lo)}</div></div>
     <div class="gmos ko">${q.opts.map((o, j) => opt(o, j, " ko")).join("")}</div>${done ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(q.a)}</span></b><span class="gfm"><span class="ko">${esc(FAM[q.f].join("/"))}</span> = ${esc(U(FMEAN[q.f]))}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`;
-  /* od */
-  const shown = R.pick === "no";
-  return `<div class="gmq od"><span class="gask">${esc(U("Put the blocks in order"))}</span><div class="gmm big">${esc(q.lo)}</div>
+  if (q.k === "km"){ const L = q.prev.ko.slice(-1); return `<div class="gmq km"><span class="gask">🔗 ${esc(U("Word chain"))} · ${esc(U("Which word starts with {s}?", {s: L}))}</span><div class="gkm"><button type="button" class="gmplay sm" data-gmkm="1" aria-label="Listen">${spkSvg}</button><span><b class="ko">${esc(q.prev.ko.slice(0, -1))}<u>${esc(L)}</u></b><small>${esc(q.prev.lo)}</small></span></div></div>
+    <div class="gmos ko">${q.opts.map((o, j) => opt(o, j, " ko")).join("")}</div>${done ? `<div class="gmfb ${R.pick === q.a ? "ok" : "no"}"><b>${R.pick === q.a ? "✓ " + esc(U("Correct!")) : "✕ " + esc(U("The answer is"))} <span class="ko">${esc(q.a)}</span></b><span class="gfm"><span class="ko">${esc(q.prev.ko)} → ${esc(q.a)}</span> · ${esc(q.lo)}</span><button type="button" class="gmnext" data-gmn="1">${esc(U("Next"))} →</button></div>` : ""}`; }
+  /* od (and 단어 조립 wb: the same blocks, syllables of one word) */
+  const shown = R.pick === "no", wb = q.k === "wb";
+  return `<div class="gmq od${wb ? " wb" : ""}"><span class="gask">${wb ? "🔤 " + esc(U("Build the word")) : esc(U("Put the blocks in order"))}</span><div class="gmm big">${esc(q.lo)}</div>
     <div class="gans${R.wrong && R.pick == null ? " shake" : ""}${R.pick === "ok" ? " ok" : ""}">${shown ? q.toks.map(t => `<span class="gblk ko put">${esc(t)}</span>`).join("") : R.ans.length ? R.ans.map((j, x) => `<button type="button" class="gblk ko put" data-gmb="${x}"${R.pick != null ? " disabled" : ""}>${esc(q.sh[j])}</button>`).join("") : `<span class="gph">${esc(U("Tap the blocks below"))}</span>`}</div>
     <div class="gpool">${q.sh.map((t, j) => `<button type="button" class="gblk ko${R.ans.includes(j) || shown ? " used" : ""}" data-gmp="${j}"${R.ans.includes(j) || R.pick != null ? " disabled" : ""}>${esc(t)}</button>`).join("")}</div></div>
     ${R.wrong && R.pick == null ? `<p class="gmhint">${esc(U("Not quite. Tap a block above to take it back."))}</p>` : ""}
@@ -195,11 +213,16 @@ const dayArea = d => DAREAS[Math.floor(Date.UTC(+d.slice(0, 4), +d.slice(5, 7) -
 const hk = x => { let h = 0x811c9dc5; for (const c of String(x)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return h.toString(36); };
 async function dailyQs(d, prac, fix){ const a = fix ? fix.a : prac ? DAREAS[Math.floor(Math.random() * DAREAS.length)] : dayArea(d); await loadArea(a); const ss = fix ? fix.s : prac ? "jcprac|" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) : "jcgame|" + d + "|" + hk(pkey()); dailyQs.last = {a, s: ss}; const r = seeded(ss)   /* RYU 2026-12-17: each player gets their own 10 questions (same menu and mix), so watching someone else does not help */, L = (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code));
   if (fix && ((fix.q && fix.q !== "mix") || fix.g)){ const Lg = fix.g ? L.filter(b => subOf(b.code) === fix.g) : L; return clsQs(Lg.length ? Lg : L, L.flatMap(words), fix.q || "mix", r); }
-  const pick = mix(L, r), qs = [], all = L.flatMap(words);
-  for (const b of pick){ if (qs.filter(q => q.k === "ls").length >= 4) break; const x = lsQs(b, all, 1, r)[0]; if (x) qs.push(x); }
-  for (const b of pick.slice(4)){ if (qs.filter(q => q.k === "pt").length >= 4) break; const x = ptQs(b, 1, r)[0]; if (x) qs.push(x); }
+  const pick = mix(L, r), qs = [], all = L.flatMap(words), v2 = !fix || fix.v >= 2, NL = v2 ? 3 : 4, NP = v2 ? 2 : 4;
+  dailyQs.last.v = v2 ? 2 : 1;
+  for (const b of pick){ if (qs.filter(q => q.k === "ls").length >= NL) break; const x = lsQs(b, all, 1, r)[0]; if (x) qs.push(x); }
+  for (const b of pick.slice(4)){ if (qs.filter(q => q.k === "pt").length >= NP) break; const x = ptQs(b, 1, r)[0]; if (x) qs.push(x); }
   for (const b of pick.slice(9)){ if (qs.filter(q => q.k === "od").length >= 2) break; const x = odQs(b, 1, r)[0]; if (x) qs.push(x); }
-  return qs; }
+  if (!v2) return qs;
+  /* v1.199.0: + 단어 조립 2 · 끝말잇기 1 (a kind that runs short is filled with 듣고 고르기, so it stays 10) */
+  wbQs(all, 2, r).forEach(x => qs.push(x)); kmQs(all, 1, r).forEach(x => qs.push(x));
+  const used = new Set(qs.map(q => q.say)); for (const b of mix(L, r)){ if (qs.length >= 10) break; const x = lsQs(b, all, 1, r)[0]; if (x && !used.has(x.say)){ used.add(x.say); qs.push(x); } }
+  const ord = {ls: 0, wb: 1, pt: 2, km: 3, od: 4}; return qs.slice(0, 10).sort((a, b) => ord[a.k] - ord[b.k]); }
 /* v1.194.0 수업 중 겨루기 설정 (RYU 2026-12-19 "1,3,5 해줘"): one kind only (ls 듣고 고르기 · pt 조사 빈칸 · od 문장 조립) or the usual 4/4/2 mix, from one 단원 when the teacher picks one.
    A 단원 has only a few 묶음, so each 묶음 may give more than one question (never the same one twice); a kind that runs short is filled from the other kinds. */
 function clsQs(L, all, q, r){ const want = q === "mix" ? [["ls", 4], ["pt", 4], ["od", 2]] : [[q, 10]], gen = {ls: (b, n) => lsQs(b, all, n, r), pt: (b, n) => ptQs(b, n, r), od: (b, n) => odQs(b, n, r)};
@@ -209,7 +232,7 @@ function clsQs(L, all, q, r){ const want = q === "mix" ? [["ls", 4], ["pt", 4], 
   let short = 0; for (const [k, n] of want) short += n - fill(k, n);
   for (const k of ["ls", "pt", "od"]){ if (short <= 0) break; short -= fill(k, short); }
   return qs.slice(0, 10); }
-async function dailyStart(dare){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d, !!G.cl[CK(d)], dare ? {a: dare.a, s: dare.s, q: dare.q, g: dare.g} : null); } catch (e) { qs = []; }
+async function dailyStart(dare){ stopPlay(); clearInterval(tick); const d = today(); let qs; try { qs = await dailyQs(d, !!G.cl[CK(d)], dare ? {a: dare.a, s: dare.s, q: dare.q, g: dare.g, v: dare.v || 1} : null); } catch (e) { qs = []; }
   if (!qs.length){ PERR = 1; page(); return; }
   R = {gid: "day", daily: d, code: "#game", qs, at: 0, sc: 0, right: 0, combo: 0, t0: Date.now(), qt: Date.now(), ans: [], pick: null, tries: 0, kr: {}, fix: dailyQs.last, dare: dare || null}; page(); hear(); }
 let PERR = 0;
@@ -240,10 +263,10 @@ function dayCard(){ const d = today(), c = G.cl[CK(d)], s = streak();
       <p class="gmmsg">${R.first ? `✓ ${esc(U("This score counts for today's ranking."))}` : esc(U("Practice round: only your first try of the day counts."))}</p>
       <div class="gmeb"><button type="button" class="gmgo" data-gpsub="1">🏆 ${esc(U("See the ranking"))}</button><button type="button" class="gmgo ghost" data-gday="1">↻ ${esc(U("Practice again"))}</button></div>${sendBtn()}</div></div></div>`; }
   return dc + `<div class="gcard2 gdayc">${head("오늘의 도전", esc(U("Today's challenge")) + " · " + esc(d.slice(5).replace("-", "/")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
-    <p class="gmlead">${c ? `<b>${esc(U("Done today: {s} points", {s: NF(c.s)}))}</b><br>${esc(U("Come back tomorrow for new questions. You can still practise."))}` : `<b>${esc(U("10 questions from today's menu, picked just for you."))}</b><br>${esc(U("Listening 4 · particles 4 · sentence building 2. Faster answers get bonus points. Your first try counts for your country."))}`}</p>
+    <p class="gmlead">${c ? `<b>${esc(U("Done today: {s} points", {s: NF(c.s)}))}</b><br>${esc(U("Come back tomorrow for new questions. You can still practise."))}` : `<b>${esc(U("10 questions from today's menu, picked just for you."))}</b><br>${esc(U("Listening 3 · word building 2 · particles 2 · word chain 1 · sentence building 2. Faster answers get bonus points. Your first try counts for your country."))}`}</p>
     ${PERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}
     <button type="button" class="gmgo big" data-gday="1">▶ ${esc(U(c ? "Practice" : "Start the challenge"))}</button>${c && c.fx ? `<button type="button" class="gmgo gdsend" data-gdare="send">📨 ${esc(U("Challenge a friend"))}</button>` : ""}</div></div>
-    <ul class="gmrule"><li><span>🎧</span>${esc(U("Listen and pick the meaning"))}</li><li><span>🧩</span>${esc(U("Pick the particle for the blank"))}</li><li><span>🧱</span>${esc(U("Put the blocks in order"))}</li></ul></div>`; }
+    <ul class="gmrule"><li><span>🎧</span>${esc(U("Listen and pick the meaning"))}</li><li><span>🧩</span>${esc(U("Pick the particle for the blank"))}</li><li><span>🔤</span>${esc(U("Build the word"))}</li><li><span>🔗</span>${esc(U("Word chain"))}</li><li><span>🧱</span>${esc(U("Put the blocks in order"))}</li></ul></div>`; }
 function boardCard(){ const B = window.__GAME_DEMO || BOARD, ok = B && B.dk === today();
   if (!ok) return `<div class="gcard2">${head("나라별 대항", esc(U("Countries")) + " · " + esc(U("today")))}<p class="gmempty">${esc(STATS_URL && navigator.onLine ? U("Loading…") : U("Shown when you are online."))}</p></div>`;
   const L = (B.langs || []).slice().sort((a, b) => b[2] - a[2] || b[1] - a[1]), mx = Math.max(1, ...L.map(x => x[2]));
@@ -287,7 +310,7 @@ const b64d = t => JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g, "+")
 let DARE = null; try { DARE = JSON.parse(sessionStorage.getItem(DSK) || "null"); } catch (e) {}
 function dareRead(){ const m = /^#dare\/([A-Za-z0-9_-]{8,900})$/.exec(location.hash); if (!m) return false; let D = null;
   try { const x = b64d(m[1]); if (Array.isArray(x) && x[0] === 1 && DAREAS.includes(x[1]) && /^jc(game|prac)\|[\w|.-]{1,60}$/.test(x[2]))
-    D = {a: x[1], s: x[2], sc: Math.max(0, +x[3] || 0), sec: Math.max(0, +x[4] || 0), n: Math.max(1, +x[5] || 10), k: [+x[6] || 0, +x[7] || 0, +x[8] || 0], nm: String(x[9] || "").replace(/[<>]/g, "").slice(0, 16), el: /^[a-z]{2}$/.test(x[10]) ? x[10] : "en", d: /^\d{4}-\d\d-\d\d$/.test(x[11]) ? x[11] : ""}; } catch (e) {}
+    D = {a: x[1], s: x[2], sc: Math.max(0, +x[3] || 0), sec: Math.max(0, +x[4] || 0), n: Math.max(1, +x[5] || 10), k: [+x[6] || 0, +x[7] || 0, +x[8] || 0, +x[12] || 0, +x[13] || 0], v: +x[14] || 1, nm: String(x[9] || "").replace(/[<>]/g, "").slice(0, 16), el: /^[a-z]{2}$/.test(x[10]) ? x[10] : "en", d: /^\d{4}-\d\d-\d\d$/.test(x[11]) ? x[11] : ""}; } catch (e) {}
   if (D){ DARE = D; try { sessionStorage.setItem(DSK, JSON.stringify(D)); } catch (e) {} if (R && R.dare) R = null; PSUB = 0; }
   try { ST.log("dare", "open", D ? 1 : 0); } catch (e) {}
   return true; }
@@ -304,14 +327,14 @@ function vsCard(){ const D = R.dare, me = R.sc, th = D.sc, nm = D.nm || U("A fri
   const row = (i, k, em, ko) => n(k) ? `<li><span${cl(kr[k] || 0, D.k[i])}>${kr[k] || 0}/${n(k)}</span><span class="ko">${em} ${ko}</span><span${cl(D.k[i], kr[k] || 0)}>${D.k[i]}/${n(k)}</span></li>` : "";
   return `<div class="gcard2 gdare">${head("도전 결과", esc(U("{name} vs me · same {n} questions", {name: nm, n: R.qs.length})))}
     <div class="gvs"><div class="gvp${win ? " win" : ""}"><span class="gdav">🙂</span><b class="ko">나</b><span class="s">${NF(me)}</span></div><span class="x">VS</span><div class="gvp${!win && !tie ? " win" : ""}"><span class="gdav">${flag(D.el)}</span><b>${esc(nm)}</b><span class="s">${NF(th)}</span></div></div>
-    <ul class="gvcmp">${row(0, "ls", "🎧", "듣고 고르기")}${row(1, "pt", "🧩", "조사 빈칸")}${row(2, "od", "🧱", "문장 조립")}${D.sec ? `<li><span${cl(D.sec, R.sec)}>${esc(U("{s} s", {s: R.sec}))}</span><span class="ko">⏱ 걸린 시간</span><span${cl(R.sec, D.sec)}>${esc(U("{s} s", {s: D.sec}))}</span></li>` : ""}</ul>
+    <ul class="gvcmp">${row(0, "ls", "🎧", "듣고 고르기")}${row(1, "pt", "🧩", "조사 빈칸")}${row(2, "od", "🧱", "문장 조립")}${row(3, "wb", "🔤", "단어 조립")}${row(4, "km", "🔗", "끝말잇기")}${D.sec ? `<li><span${cl(D.sec, R.sec)}>${esc(U("{s} s", {s: R.sec}))}</span><span class="ko">⏱ 걸린 시간</span><span${cl(R.sec, D.sec)}>${esc(U("{s} s", {s: D.sec}))}</span></li>` : ""}</ul>
     <p class="gvmsg"><b class="ko">${win ? "이겼어요! 🎉" : tie ? "비겼어요!" : "아쉬워요!"}</b><small>${esc(win ? U("{p} points ahead of {name}", {p: me - th, name: nm}) : tie ? U("The same score as {name}", {name: nm}) : U("{p} points behind {name}. Try again!", {p: th - me, name: nm}))}</small></p>
     <div class="gmeb"><button type="button" class="gmgo gdy" data-gdare="send">↩ ${esc(U("Send my result to {name}", {name: nm}))}</button><button type="button" class="gmgo ghost" data-gdare="go">↻ ${esc(U("Try again"))}</button></div></div>`; }
 const sendBtn = () => R && R.fix && !R.dare ? `<button type="button" class="gmgo gdsend" data-gdare="send">📨 ${esc(U("Challenge a friend"))}</button>` : "";
 /* what goes in the link: the round on screen, else today's first try */
 function dareData(){ if (R && R.done && R.fix) return {fx: R.fix, s: R.sc, sec: R.sec || 0, n: R.qs.length, kr: R.kr || {}};
   const c = G.cl[CK(today())]; return c && c.fx ? {fx: c.fx, s: c.s, sec: c.sec || 0, n: c.n, kr: c.kr || {}} : null; }
-const dareUrl = (o, nm) => location.origin + location.pathname + "#dare/" + b64e([1, o.fx.a, o.fx.s, o.s, o.sec, o.n, o.kr.ls || 0, o.kr.pt || 0, o.kr.od || 0, nm, LG, today()]);
+const dareUrl = (o, nm) => location.origin + location.pathname + "#dare/" + b64e([1, o.fx.a, o.fx.s, o.s, o.sec, o.n, o.kr.ls || 0, o.kr.pt || 0, o.kr.od || 0, nm, LG, today(), o.kr.wb || 0, o.kr.km || 0, o.fx.v || 1]);
 const dareText = (o, nm) => `📨 JeyCampus 오늘의 도전\n${nm ? nm + " 님 " : ""}${o.s}점! 같은 ${o.n}문제로 이겨 보세요.\n${U("Can you beat my score in today's Korean challenge?")}`;
 function dareSheet(){ const o = dareData(); if (!o) return; const nm = dname(); let ov = $("gdsh"); if (ov) ov.remove();
   ov = document.createElement("div"); ov.id = "gdsh"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); H.classList.add("gdshon");
@@ -766,7 +789,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 }, true);
 window.__MG2 = () => ({WB, BG, KM});   // used by test scripts
 /* ---- clicks ---- */
-document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmkm],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
   if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gmtab){ if (GMq()) { PSUB = 0; drawSubs(); page(); return; } if (P.mode) stopPlay(); location.hash = "game"; return; }
@@ -776,6 +799,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.gmgo){ const b = bundle(S.code); if (b){ start(d.gmgo, b); if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); } return; }
   if (d.gmx){ clearInterval(tick); stopPlay(); R = null; draw(); return; }
   if (d.gmsay){ const q = R && R.qs[R.at]; if (q){ stopPlay(); say(++P.tok, q.say); } return; }
+  if (d.gmkm){ const q = R && R.qs[R.at]; if (q && q.prev){ stopPlay(); say(++P.tok, q.prev.ko); } return; }
   if (d.gmo != null){ const q = R && R.qs[R.at]; if (q && q.opts) answer(q.opts[+d.gmo]); return; }
   if (d.gmn){ next(); return; }
   if (d.gmp != null){ odTap(+d.gmp, false); return; }
@@ -796,6 +820,7 @@ document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altK
   e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
   if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
   const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
+window.__GR = () => R;   // test scripts
 window.JC_GAME = {page: () => page(), pkey: () => pkey(), sub: n => { PSUB = n; if (GMq()){ drawSubs(); page(); } }, psub: () => PSUB, clear: () => { if (R && R.dare && R.dare.cls){ clearInterval(tick); R = null; } }, cls: fix => { PERR = 0; R = null; return dailyStart(fix).then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); }, open: () => { location.hash = "game"; },
   /* v1.194.0: the 단원 of a challenge menu for the teacher's 겨루기 설정: [[sub code, Korean name, 묶음]] */
   groups: async a => { await loadArea(a); const n = {}; (cache.get(a) || []).filter(b => !b.info && !isRv(b) && !/-99$/.test(b.code)).forEach(b => { const g = subOf(b.code); n[g] = (n[g] || 0) + 1; }); return Object.keys(n).map(g => [g, (SUBS[g] || [g])[0], n[g]]); }, qs: dailyQs, pt: ptOf, start: (g) => { const b = bundle(S.code); if (b) start(g, b); }, state: () => R, draw: () => draw()};
