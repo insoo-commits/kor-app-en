@@ -263,8 +263,8 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   if (!g.querySelector(".gmtab")){ const t = `<button class="group gmtab" type="button" data-gmtab="1" aria-pressed="false"><span class="gn ko">게임마당</span></button>`, a = g.querySelector(".gdtab") || g.querySelector('[data-g="TP"]'); if (a) a.insertAdjacentHTML("afterend", t); else g.insertAdjacentHTML("beforeend", t); }
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
-/* PSUB ids stay the same (links, 우리 반 code use them); v1.197.0 (RYU 2026-12-20 "소메뉴 순서도 생각해 줘"): shown as 겨루기 → games from easy to hard → 내 기록 last */
-const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전"], GMORD = [0, 1, 2, 6, 5, 7, 4, 3];
+/* PSUB ids stay the same (links, 우리 반 code use them); v1.197.0 (RYU 2026-12-20 "소메뉴 순서도 생각해 줘"): shown as 겨루기 → games from easy to hard → 내 기록 last; v1.197.1 (RYU "게임 456을 앞으로"): the four games first (easy → hard), then 겨루기, 내 기록 last. Entering 게임마당 still opens 오늘의 도전 */
+const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전"], GMORD = [6, 5, 7, 4, 0, 1, 2, 3];
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
   $("subs").innerHTML = GMORD.map((i, n) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${String(n + 1).padStart(2, "0")}</span><span class="name ko">${GMSUB[i]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
