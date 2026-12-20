@@ -4688,7 +4688,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 }, true);
 document.addEventListener("keydown", e => { if (!SP || SP.done || !GMq() || PSUB !== 7 || e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || "") || !/^[1-4]$/.test(e.key)) return; e.preventDefault(); spAns(+e.key - 1); });
 window.__SP = () => SP;   // used by tools/smoke-style checks
-/* ---- v1.198.0 시안 (RYU 2026-12-20 "흥미로운 게임 더 있을까? 단어조립도 추가 가능"): 단어 조립 · 듣고 빙고 · 끝말잇기. Words, meanings and sound: the lessons' own. */
+/* ---- v1.198.0 (RYU 2026-12-20 "흥미로운 게임 더 있을까? 단어조립도 추가 가능" → 시안 → "진행"): 단어 조립 · 듣고 빙고 · 끝말잇기. Words, meanings and sound: the lessons' own. */
 const areaChips = (cur, key) => `<div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === cur ? " xon" : ""}" data-${key}="${a}"${a === cur ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>`;
 const areaPool = async a => { await loadArea(a); const L = (cache.get(a) || []).filter(b => !isRv(b) && !/-99$/.test(b.code)); return L.flatMap(b => b.info ? xwTerms(b) : words(b)); };
 const redraw = (cls, card) => { const old = document.querySelector("#gmp ." + cls); if (!old) return page(); const t = document.createElement("div"); t.innerHTML = card(); old.replaceWith(t.firstElementChild); };
@@ -4745,7 +4745,7 @@ function bgTap(k){ if (BG.done || BG.hit.has(k)) return; const want = BG.calls[B
   if (k !== want){ BG.miss++; BG.bad = k; redraw("bg", bgCard); setTimeout(() => { if (BG){ BG.bad = -1; redraw("bg", bgCard); } }, 600); return; }
   BG.hit.add(k); const L = bgLines().length, nb = L > BG.lines; BG.lines = L; BG.flash = nb ? 1 : 0; BG.at++;
   if (L >= 3 || BG.at >= BG.calls.length){ BG.done = 1; BG.sec = Math.round((Date.now() - BG.t0) / 1000); stopPlay(); say(++P.tok, BG.W[k].ko); return page(); }
-  redraw("bg", bgCard); setTimeout(() => { if (BG && !BG.done) bgCall(); }, nb ? 900 : 350); }
+  redraw("bg", bgCard); setTimeout(() => { if (BG && !BG.done && document.querySelector("#gmp .bg")) bgCall(); }, nb ? 900 : 350); }
 const bgScore = () => Math.max(0, BG.hit.size * 10 + BG.lines * 20 - BG.miss * 3);
 function bgCard(){
   if (!BG) return `<div class="gcard2 bg">${head("듣고 빙고", esc(U("Listening bingo")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
@@ -4817,7 +4817,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (BG){ if (d.bgc != null) return bgTap(+d.bgc); if (d.bg === "say") return bgCall(); }
   if (KM){ if (d.kmo != null) return kmAns(+d.kmo); if (d.km === "say") return kmSay(); if (d.km === "next") return kmNext(); }
 }, true);
-window.__MG2 = () => ({WB, BG, KM});
+window.__MG2 = () => ({WB, BG, KM});   // used by test scripts
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
   if (!t){ if (GMq() && dockLeaves(e.target)) closeNow(); return; }
