@@ -672,3 +672,13 @@ HP-B-07 | Kế hoạch hôm nay
 HP-B-08 | Trò chơi
 HP-B-09 | Ghi âm và so sánh
 HP-B-10 | Hỏi AI
+K2-D-10 | Món tôi không ăn được
+K2-H-06 | Sức khỏe tinh thần
+K2-H-07 | Chọn chuyên khoa
+K2-O-01 | Nhắn tin và nhóm chat
+K2-O-02 | Kiểu nhắn tin và viết tắt
+K2-O-03 | Mạng xã hội và video
+K2-O-04 | Mua sắm trực tuyến và đồ cũ
+K2-Q-01 | Lừa đảo qua điện thoại
+K2-Q-02 | Cảnh báo thiên tai và sơ tán
+K2-Q-03 | Gọi 119 và 112

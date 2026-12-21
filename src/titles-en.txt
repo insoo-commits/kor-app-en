@@ -673,3 +673,13 @@ HP-B-07 | Today's Plan
 HP-B-08 | Game
 HP-B-09 | Record and Compare
 HP-B-10 | Ask AI
+K2-D-10 | Foods I Can't Eat
+K2-H-06 | Mental Health
+K2-H-07 | Choosing a Clinic
+K2-O-01 | Messaging and Group Chats
+K2-O-02 | Chat Style and Abbreviations
+K2-O-03 | Social Media and Videos
+K2-O-04 | Online Shopping and Secondhand Deals
+K2-Q-01 | Phone Scams and Fraud
+K2-Q-02 | Emergency Alerts and Evacuation
+K2-Q-03 | Calling 119 and 112
