@@ -662,7 +662,7 @@ function tqView(b, bare){ TQB[b.code] = b;
   const upd = () => { sc.textContent = tqScore(b); again.hidden = !sc.textContent; }; upd();
   return h("section", {class: "tq"}, bare ? null : h("h3", null, MOCK[b.code] ? "Test sheet " : "Practice questions ", h("span", {class: "ko"}, MOCK[b.code] ? "시험지" : "연습 문제"),
       MOCK[b.code] ? h("button", {class: "btn tqnew", type: "button", onclick: () => newMock(b.code)}, "New test ", h("span", {class: "ko"}, "새 시험지"))
-        : isPage(b.code) ? h("button", {class: "btn tqnew", type: "button", onclick: () => newPage(b.code)}, "New questions ", h("span", {class: "ko"}, "새 문제")) : null), b.tq.map((q, i) => tqItem(b, q, i, upd)), sc, again);
+        : isPage(b.code) && tqList(bundle(b.code)).length > PAGE_N ? h("button", {class: "btn tqnew", type: "button", onclick: () => newPage(b.code)}, "New questions ", h("span", {class: "ko"}, "새 문제")) : null), b.tq.map((q, i) => tqItem(b, q, i, upd)), sc, again);
 }
 const tqScript = au => h("div", {class: "tqs ko"}, au.map(l => h("div", null, WHO[l[0]] ? h("b", null, WHO[l[0]]) : null, l[1])));
 /* picture questions (v1.18.11, RYU): the four pictures themselves are the answer buttons */
@@ -799,7 +799,8 @@ function mockRefs(code){ S.mock = S.mock || {};
 function mockBundle(b){ const refs = mockRefs(b.code); TPREF[b.code] = refs; return {...b, tq: refs.map(tpQ).filter(Boolean)}; }
 function newMock(code){ delete S.mock[code]; tpClear(code); save(); render(); }
 /* lesson pages (RYU 2026-11-25, v1.18): 5 questions at a time from the page's own bank, no repeats until all were shown */
-const PAGE_N = 5, isPage = code => /^TP-[BCDFG]-/.test(code);
+/* v1.205.2 (RYU): writing, speaking, test guide and H-04 pages too; a page whose bank fits on one sheet shows no "New questions" button */
+const PAGE_N = 5, isPage = code => /^TP-([A-GI]-|H-04)/.test(code);
 function pageRefs(code){ S.tpPage = S.tpPage || {}; S.tpSeen = S.tpSeen || {};
   if (!S.tpPage[code]){ const b = bundle(code), units = b.tq.map((q, i) => [code, i]), size = r => b.tq[r[1]].qs ? b.tq[r[1]].qs.length : 1;
     let seen = new Set(S.tpSeen[code] || []), fresh = units.filter(r => !seen.has(r[1]));

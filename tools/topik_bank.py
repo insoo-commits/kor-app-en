@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools", "topik_bank"))
 import b, c, d, f, g
 import importlib
-MORE = [importlib.import_module(m) for m in ("b2", "c2", "d2", "f2", "g2", "e3", "i3", "d3", "f3", "g3", "h3") if os.path.exists(os.path.join(ROOT, "tools", "topik_bank", m + ".py"))]
+MORE = [importlib.import_module(m) for m in ("b2", "c2", "d2", "f2", "g2", "e3", "i3", "d3", "f3", "g3", "h3", "u4") if os.path.exists(os.path.join(ROOT, "tools", "topik_bank", m + ".py"))]
 
 def shuffle(q):
     if q["o"] in (["①", "②", "③", "④"], ["㉠", "㉡", "㉢", "㉣"]): return   # picture choices and places in a text keep their order
