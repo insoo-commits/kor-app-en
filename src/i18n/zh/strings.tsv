@@ -19608,7 +19608,6 @@ upstairs	楼上
 will (formal)	会，将（正式）
 without permission	未经许可
 yeah (casual)	嗯（非正式）
-# v1.70.2: 2–3 line lesson intros (v1.68.0) in this language
 These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	这是韩文的六个基本元音。单独写元音时，前面要加一个不发音的 ㅇ。请多听几遍录音，并跟着发音人大声读出每个单词。
 These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	这是 ㅐ 和 ㅔ。现在韩国人发这两个音几乎一样。请多听几遍录音，并跟着发音人大声读出每个单词。
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	在基本元音上再加一笔，前面就多了一个 [y] 音 (像拼音 "ya" 里的 y)。请多听几遍录音，并跟着发音人大声读出每个单词。
@@ -19904,7 +19903,6 @@ These endings go on places that do the work of the country or the local area. Kn
 "전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" 的意思是电，就是中文的 "电"。用在靠电运行的东西的名称里。掌握这一部分，可以帮助你猜出很多新词的意思。
 Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	有些带 "하다" 的词表示状态，而不是动作。就像中文的形容词 (干净、安静)。掌握这一部分，可以帮助你猜出很多新词的意思。
 We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	我们把K8中容易混淆的词对放在了一起。看看表格，试着说说你为什么这样选。请比较例句，看看每个词在什么时候使用。
-# v1.70.2: pair labels, tables and quiz texts that still showed English
 너 you	너 你
 you	你
 자 ruler	자 尺子
@@ -19967,7 +19965,6 @@ borrowing	借
 반납 returning	반납 还
 returning	还
 위층 upstairs	위층 楼上
-upstairs	楼上
 아래층 downstairs	아래층 楼下
 downstairs	楼下
 합격 passing	합격 合格
@@ -20992,3 +20989,585 @@ Yes, great. Thanks for being thoughtful.	好的。谢谢你这么细心。
 to care about	在意，费心
 Not at all. We should respect each other's cultures. If you need a prayer room, I'll show you.	哪里。应该互相尊重文化嘛。需要祈祷室的话我告诉你。
 Thank you. See you later then.	谢谢。那待会儿见。
+Course registration starts at 10 a.m.	选课上午10点开始。
+I asked the professor about the consultation schedule.	我问了教授咨询的时间安排。
+When is the report deadline?	报告的截止日期是什么时候？
+You can see the timetable on the school website.	课表可以在学校网站上查看。
+If there's a problem, contact the department office.	如果有问题，请联系系办公室。
+Dorm residents get a discount at the dorm cafeteria.	住宿生在宿舍食堂可以享受折扣。
+If there's no hot water, tell the management office.	如果没有热水，请告诉管理室。
+The internet doesn't work during the inspection.	检修期间网络不能用。
+to work, to be possible	可以，行（能用）
+During the drill, be sure to check where the emergency exits are.	演习时一定要确认紧急出口的位置。
+The stairs are slippery, so go down slowly.	楼梯很滑，请慢慢下去。
+This festival starts next Wednesday.	这次庆典从下周三开始。
+Minha invited me to her housewarming party.	敏夏邀请我去她的乔迁宴。
+We sell food from our country at the international students' booth.	我们在留学生摊位卖我们国家的食物。
+The performance is at the main sports field at 7 p.m.	演出晚上7点在大操场举行。
+I couldn't go to class for three days because of a cold.	因为感冒，我三天没能去上课。
+You can see the cafeteria menu in the app.	食堂菜单可以在应用程序里查看。
+The vegetarian menu is in line number two.	素食菜单在二号窗口那一排。
+About how much is a studio apartment around here?	这附近的单间大概多少钱？
+The school shuttle bus doesn't run on weekends.	学校班车周末不运行。
+They give you a discount if you show your student ID.	出示学生证就可以打折。
+You take the shuttle bus in front of the main gate.	班车在正门前面坐。
+The shuttle bus departs every 15 minutes.	班车每15分钟发一班。
+The school gym is free for students.	学校体育馆对学生免费。
+You can get off at the Jeonju University stop.	在全州大学站下车就行。
+Is the library open on public holidays, too?	公休日图书馆也开门吗？
+I handed in the scholarship application to the department office.	我把奖学金申请材料交到了系办公室。
+What does my grade average need to be to get a scholarship?	要拿奖学金，平均成绩需要多少分？
+You need 130 credits to graduate.	毕业需要130个学分。
+If you miss class four or more times, you get an F.	缺课四次以上就会得F。
+Check the course registration date in the notices.	请在公告里确认选课日期。
+The health center is on the first floor of the student center.	保健室在学生会馆一楼。
+student center	学生会馆
+International students can also get a free check-up at school.	外国学生也可以在学校免费体检。
+The day before the presentation, I practiced with my friends.	发表的前一天，我和朋友们一起练习了。
+Don't eat anything before the check-up.	体检前什么都不要吃。
+The scholarship results come out next week.	奖学金结果下周公布。
+New students must attend the orientation.	新生必须参加新生说明会。
+A notice was posted in the group chat.	群聊里发了公告。
+KakaoTalk chat room	KakaoTalk聊天室
+I prepared a self-introduction before the interview.	面试前我准备了自我介绍。
+The international office is in the Star Center.	国际交流处办公室在Star Center。
+office of international affairs	国际交流处
+Sorry I couldn't keep in touch all this time.	这段时间没能联系你，对不起。
+The library is recruiting student workers.	图书馆正在招募学生助理。
+Participants, please write your name and student number.	参加者请写上姓名和学号。
+student number	学号
+We teach each other Korean and English.	我们互相教韩语和英语。
+I do a language exchange to improve my Korean.	为了提高韩语水平，我参加语言交换。
+You can make Korean friends at the language exchange.	在语言交换活动中可以交到韩国朋友。
+The graduation ceremony is in February in the gym.	毕业典礼二月在体育馆举行。
+If you're sick and can't attend class, send the professor an email.	如果生病不能上课，请给教授发邮件。
+You can rent a graduation gown at the department office.	毕业服可以在系办公室租借。
+You can print a certificate of enrollment at the self-service kiosk.	在校证明可以在自助打印机上打印。
+enrollment	在校
+self-service kiosk	自助证明打印机
+to get (a document issued)	开具（证明）
+Congratulations on getting the scholarship!	恭喜你拿到奖学金！
+I saw a caterpillar on the tree in front of the dorm.	我在宿舍前的树上看到了毛毛虫。
+Myeongnan is made from fish eggs.	明太子是用鱼卵做的。
+salted pollock roe	腌明太鱼子
+Class ended late, so I'm really hungry.	下课晚了，我饿死了。
+Korean food is so good that I've gotten a little fat.	韩国菜太好吃了，我有点胖了。
+In spring, I often see butterflies on campus.	春天我经常在校园里看到蝴蝶。
+You can't keep a rabbit in the dorm.	宿舍里不能养兔子。
+My roommate keeps a small turtle.	我的室友养了一只小乌龟。
+I bought an umbrella at the convenience store.	我在便利店买了一把雨伞。
+It takes five minutes to walk from the main gate to the library.	从正门走到图书馆要五分钟。
+I was nervous before the presentation, so I ate a candy.	发表前我很紧张，就吃了一颗糖。
+Don't feed the ducks in the park in Jeonju.	请不要在全州的公园里喂鸭子。
+I'm meeting my friend at the bench next to the pond.	我和朋友约在池塘边的长椅见面。
+bench	长椅
+I missed the last bus, so I took a taxi.	我错过了末班车，所以打了出租车。
+last bus	末班车
+When I first came to Korea, I was lonely and cried.	刚来韩国的时候，我很孤单，哭了。
+to be lonely	孤单
+Take a number ticket and wait for your turn.	请取号等着轮到你。
+to draw, to take out	抽，取出
+turn	顺序，轮次
+Please be quiet in the dorm after 11 p.m.	晚上11点以后请在宿舍保持安静。
+I got out of the rain at a bus stop with a roof.	我在有顶棚的公交站避了雨。
+to avoid	躲避
+The lecture room is on the fourth floor, so take the elevator up.	教室在四楼，请坐电梯上去。
+I'm looking for a studio apartment not far from school.	我在找离学校不远的单间。
+I fell asleep while doing my assignment and didn't hear the alarm.	我做作业时睡着了，没听到闹钟。
+I tried pork-bone soup at a restaurant.	我在饭店尝了猪骨汤。
+hangover soup	解酒汤
+If you cross the bridge over the Jeonju Stream, you'll reach Hanok Village.	过了全州川上的桥就是韩屋村。
+Jeonju Stream	全州川
+Only cross the street when the light is green.	只在绿灯时过马路。
+green light	绿灯
+The neighbor's dog barked, so I couldn't sleep.	隔壁的狗一直叫，我没睡好。
+next door	隔壁
+If your phone falls into water, turn it off right away.	手机掉进水里的话，请马上关机。
+I planted flower seeds during volunteer work.	我在志愿活动中种了花籽。
+volunteer work	志愿活动
+On Arbor Day, I planted trees with friends from my department.	植树节那天，我和系里的朋友们一起种了树。
+Arbor Day	植树节
+Don't eat potatoes that have sprouted.	发了芽的土豆不要吃。
+to come out, to grow	长出，冒出
+On graduation day, I bought flowers and gave them to a senior.	毕业典礼那天，我买了花送给学长学姐。
+When the cherry blossoms bloom, the campus is really pretty.	樱花开的时候，校园特别漂亮。
+My friends made me seaweed soup on my birthday.	我生日那天，朋友们给我煮了海带汤。
+Order a birthday cake from the bakery in advance.	生日蛋糕请提前在面包店预订。
+bakery	面包店
+Strawberries are delicious from winter to spring.	草莓从冬天到春天最好吃。
+If you go to Moaksan Mountain, you can see squirrels.	去母岳山的话，可以看到松鼠。
+Moaksan Mountain	母岳山
+After the exam, I rested by walking on a forest path.	考完试后，我在林间小路上散步休息。
+forest path	林间小路
+If you go to Jeonju Zoo, you can see lions.	去全州动物园可以看到狮子。
+Jeonju Zoo	全州动物园
+If you see a mouse, tell the management office.	如果看到老鼠，请告诉管理事务所。
+At first, giving presentations in Korean was scary.	一开始用韩语做发表很可怕。
+On my friend's birthday, we hid in the room and threw a surprise party.	朋友生日那天，我们躲在房间里，给他办了惊喜派对。
+surprise party	惊喜派对
+If it snows a lot, the shuttle bus may be late.	雪下得大的话，班车可能会晚到。
+The first snow came, so there are lots of snowmen on campus.	下了初雪，校园里有很多雪人。
+first snow	初雪
+Please give me bibimbap without carrots.	请给我不放胡萝卜的拌饭。
+During exam period, I'm in the library all day.	考试期间我整天都在图书馆。
+In winter, you really need a thick padded jacket.	冬天一定需要厚羽绒服。
+padded jacket	羽绒服
+You can see monkeys only at the zoo.	猴子只能在动物园里看到。
+I'm tall, so my friends call me a giraffe.	我个子高，所以朋友们叫我长颈鹿。
+My throat hurt, so I bought throat lozenges at the pharmacy.	嗓子疼，我在药店买了润喉糖。
+throat lozenge	润喉糖
+In autumn, I went apple picking with friends.	秋天我和朋友们去摘了苹果。
+For group assignments, we divide the work equally.	小组作业我们把工作平均分配。
+I have many siblings, so we shared a room as kids.	我兄弟姐妹多，小时候大家一起住一个房间。
+to be young	年纪小
+My roommate is kind and often does the cleaning.	我的室友很善良，经常帮忙打扫。
+There's a swallow's nest under the eaves in Hanok Village.	韩屋村的屋檐下有燕子窝。
+eaves	屋檐
+In Hanok Village, I bought a dipper made from a gourd.	我在韩屋村买了一个用葫芦做的瓢。
+gourd dipper	葫芦瓢
+I learned Korean by watching goblin stories in Korean dramas.	我通过看韩剧里的鬼怪故事学了韩语。
+That brother and sister go to the same school.	那对兄妹在同一所学校上学。
+I handed out rice cakes to my friends on my birthday.	生日那天我给朋友们分了年糕。
+folktale	民间故事
+The mosquito was so fast that it got away.	蚊子太快了，跑掉了。
+mosquito	蚊子
+The sky is cloudy. Take an umbrella.	天阴了，带上伞吧。
+to be cloudy	阴天
+If the Wi-Fi is slow, try turning the router off and on.	如果Wi-Fi很慢，请把路由器关掉再打开试试。
+router	路由器
+I'm playing in the inter-department soccer match.	我要参加系际足球比赛。
+against	对抗
+I was late for class, so I ran to the lecture room.	上课迟到了，我跑到了教室。
+to run (to)	跑（去）
+The break is 10 minutes.	休息时间是10分钟。
+If you memorize words steadily every day, the exam gets easier.	每天坚持背单词，考试就会变简单。
+At a show in Hanok Village, I watched the woodcutter story as a play.	在韩屋村的演出中，我看了樵夫故事的话剧。
+play	话剧
+The campsite lends you an axe.	露营地会借给你斧头。
+campsite	露营地
+Gold prices have gone up a lot these days.	最近金价涨了很多。
+price of gold	金价
+When you've made a mistake, it's best to be honest about it.	犯了错的时候，最好诚实地说出来。
+to do wrong	做错
+If you lose your student ID, go to the student support team.	学生证丢了的话，请去学生支援组。
+student support team	学生支援组
+The person on the 1,000-won bill is a famous scholar.	1000韩元纸币上的人是一位有名的学者。
+bill (money)	纸币
+When hiking, there may be snakes, so stay on the trail.	爬山时可能有蛇，请只走登山道。
+In Korea, the magpie is a welcome bird.	在韩国，喜鹊是受欢迎的鸟。
+to be glad, welcome	高兴，欢迎
+Calling 119 can save someone's life.	打119可以救人一命。
+When the bell rings at the end of class, you can leave right away.	下课铃一响，就可以马上离开。
+In winter, I put on lotion so my cheeks don't get chapped.	冬天我擦乳液，免得脸颊皴裂。
+to get chapped	皴裂
+lotion	乳液
+I fell and got a bump on my forehead.	我摔倒了，额头上起了个包。
+forehead	额头
+During vacation, the dorm is as quiet as an empty house.	放假期间，宿舍安静得像空房子一样。
+At the festival, international students sang on stage.	庆典上，留学生们在舞台上唱了歌。
+stage	舞台
+The four of us split the meal cost equally.	饭钱我们四个人平分付了。
+If you go to the countryside near Jeonju, you can see cows.	去全州附近的农村可以看到牛。
+In Korea, people give money gifts at weddings.	在韩国，参加婚礼时要送礼金。
+wedding money gift	婚礼礼金
+In the city, there are too many lights to see the Milky Way well.	城市里灯光太多，看不清银河。
+Lots of crows fly onto campus these days.	最近有很多乌鸦飞进校园。
+My eyes water when I chop onions.	切洋葱的时候我会流眼泪。
+The Fairy and the Woodcutter is a famous Korean folktale.	《仙女与樵夫》是有名的韩国民间故事。
+Deer are scared of noise, so approach them quietly.	鹿害怕声音，请安静地靠近。
+to be scared of	害怕
+to approach	靠近
+Hide your password so others can't see it.	请把密码藏好，不要让别人看到。
+At a chicken place, you can order just the wings.	在炸鸡店可以只点鸡翅。
+chicken restaurant	炸鸡店
+I miss food from home, so I often go to the Asian market.	我想念家乡菜，所以常去亚洲超市。
+In Hanok Village, you can see a terrace of sauce jars.	在韩屋村可以看到酱缸台。
+terrace for sauce jars	酱缸台
+If you make a hole in the wall, money is taken out of your deposit.	如果在墙上打洞，会从押金里扣钱。
+to make (a hole)	弄出（洞）
+After the rain, I saw a toad near the campus pond.	下雨后，我在校园池塘附近看到了一只蟾蜍。
+The department held a welcome party for new students.	系里举办了新生欢迎会。
+It's a pair activity, so do it with the person next to you.	这是两人一组的活动，请和旁边的人一起做。
+Korean dramas have many stories about daughters-in-law and mothers-in-law.	韩剧里有很多关于儿媳和婆婆的故事。
+I felt like I was going to fart in class, so I went to the restroom.	上课时我觉得要放屁，就去了洗手间。
+Jinha's older sister goes to her father-in-law's house for the holidays.	珍夏的姐姐节日时去公公家。
+home (polite)	家（敬语）
+If the building shakes in an earthquake, get under a desk.	如果地震时建筑物摇晃，请躲到桌子底下。
+Even after marriage, Korean women visit their parents' home on holidays.	韩国女性结婚后，节日时也会回娘家。
+To see the sea from Jeonju, people go to Gunsan or Buan.	从全州想去看海的话，人们会去群山或扶安。
+Gunsan	群山
+Buan	扶安
+If you get sick, don't just put up with it; go to the hospital.	生病了不要硬撑，请去医院。
+to get (sick)	得（病）
+to endure	忍耐
+The day after drinking, give your liver a rest.	喝酒后的第二天，让肝休息一下吧。
+You can see soft-shelled turtles in ponds, but don't touch them.	在池塘里可以看到鳖，但不要摸它。
+To go from Jeju Island to the mainland, people take a plane.	从济州岛去陆地要坐飞机。
+Jeju Island	济州岛
+I'm a first-year student in the Business Administration department.	我是经营学系一年级的学生。
+When a parcel arrives, you get a text message.	快递到了会收到短信。
+How often does the school shuttle bus come?	学校班车多久来一趟？
+My phone bill comes to about 30,000 won a month.	我的手机费一个月大约三万韩元。
+I'm learning taekwondo at the gym in front of the school.	我在学校前面的道馆学跆拳道。
+Could I get the receipt, please?	请给我收据。
+Please make it not spicy.	请做成不辣的。
+Is it OK if I open the window?	我可以开一下窗户吗？
+At restaurants, water is self-service.	在饭店里，水是自助的。
+I'm looking for the exchange student office. Where is it?	我在找交换学生办公室，在哪里？
+exchange student	交换学生
+Does this T-shirt come in other colors?	这件T恤有别的颜色吗？
+If you take the blue bus, it goes to Jeonju University.	坐蓝色公交车可以到全州大学。
+Can I try these clothes on?	这件衣服可以试穿吗？
+If the size doesn't fit, can I exchange it?	尺码不合适的话可以换吗？
+In Seoul, I top up my transit card at the subway station.	在首尔，我在地铁站给交通卡充值。
+Come in through the main gate and go straight, and you'll see the Star Center.	从正门进来一直走，就能看到Star Center。
+It takes about a month to get your alien registration card.	拿到外国人登录证大约需要一个月。
+Stand on the right when getting on the subway.	乘地铁时请站在右边。
+On the escalator, the left side is for people walking.	扶梯上，左边是给走路的人的。
+escalator	自动扶梯
+You can book the hospital in the app.	医院可以用应用程序预约。
+If anything is inconvenient, tell me anytime.	有不方便的地方随时告诉我。
+anytime	随时
+to cover	遮住
+Morning classes start at nine.	上午的课九点开始。
+The student cafeteria is closed on weekends.	学生食堂周末不开门。
+International students need permission from the immigration office to work part-time.	留学生打工需要出入境管理事务所的许可。
+You can get a student discount at the movie theater.	在电影院可以享受学生折扣。
+I'm meeting my language exchange partner at a café.	我和语言交换的朋友约在咖啡厅见面。
+On holidays, you have to book train tickets early.	节假日要早点预订火车票。
+Pick up parcels from the parcel lockers on the dorm's first floor.	快递请到宿舍一楼的快递柜取。
+parcel locker	快递柜
+I sent money to the wrong account by mistake.	我把钱错转到了别的账户。
+When I moved, I got empty boxes from the supermarket.	搬家时，我从超市要了空箱子。
+If your luggage is heavy, send it by courier.	行李重的话，请用快递寄。
+Be careful when you go out alone at night.	晚上一个人出门时要小心。
+Order at the kiosk and wait.	请在自助点餐机点餐后等候。
+One iced Americano, please.	请给我一杯冰美式。
+iced Americano	冰美式
+Rooms in the exchange student dorm are a bit bigger.	交换学生宿舍的房间稍微大一点。
+It's best to boil tap water before drinking it.	自来水最好烧开再喝。
+tap water	自来水
+You can buy a transit card at a convenience store.	交通卡可以在便利店买到。
+With your residence card, you can open a phone plan.	有外国人登录证就可以办手机卡。
+to activate (a phone)	开通（手机）
+My phone screen cracked, so I went to the repair center.	手机屏幕碎了，我去了维修中心。
+repair center	维修中心
+If you suddenly get sick, call 119.	如果突然生病，请打119。
+My room light broke, so I asked the management office to fix it.	房间的灯坏了，我请管理室来修。
+If something is worrying you, try the school counseling center.	如果有烦恼，可以去学校的心理咨询中心看看。
+When you move, you have to report your change of address.	搬家后必须申报地址变更。
+Are there cheap studio apartments near the school?	学校附近有便宜的单间吗？
+During vacation, you can leave your things in the dorm storage room.	放假期间可以把行李寄存在宿舍仓库。
+storage room	仓库
+My living expenses weren't enough, so I started a part-time job.	生活费不够，我开始打工了。
+People often buy toilet paper or detergent as housewarming gifts.	乔迁礼物人们常买卫生纸或洗衣液。
+Everyone, the midterm exam is next week.	各位，下周有期中考试。
+If you're late for class, come in quietly through the back door.	上课迟到的话，请从后门安静地进来。
+back door	后门
+Being late three times counts as one absence.	迟到三次算一次缺勤。
+After class, I went to the professor's office and asked a question.	下课后，我去教授的研究室问了问题。
+I introduced myself in Korean at the part-time job interview.	在打工面试时，我用韩语做了自我介绍。
+Please open the textbook to page 20.	请把教材翻到第20页。
+Open your laptops and check attendance.	请打开笔记本电脑确认出勤。
+Listen to the professor's pronunciation and repeat it.	请听教授的发音并跟着说。
+Before the interview, I practiced speaking with a friend.	面试前，我和朋友一起练习了口语。
+Upload your homework to the e-learning site.	作业请上传到网络学习平台。
+e-learning	网络学习（e-learning）
+Always double-check sentences translated by a translation app.	用翻译软件翻译的句子一定要再检查一遍。
+translator (app)	翻译软件
+The assignment must be handed in by midnight Friday.	作业必须在周五午夜前提交。
+midnight	午夜
+If you have a TOPIK score, you can get a scholarship.	有TOPIK成绩就可以申请奖学金。
+We decided to finish the group assignment by this week.	我们决定这周内完成小组作业。
+Put your phone in your bag during the exam.	考试时请把手机放进包里。
+In the TOPIK listening section, you have to focus from the start.	TOPIK听力从一开始就要集中注意力。
+to focus	集中
+There isn't enough time for the reading test.	阅读考试时间不够。
+On the TOPIK answer sheet, write with a computer-marking pen, not a pencil.	TOPIK答题卡不能用铅笔，要用机读专用签字笔写。
+felt-tip pen	签字笔
+Bring an eraser to the exam room.	请带橡皮去考场。
+exam room	考场
+If your fever goes over 38 degrees, go to the hospital.	发烧超过38度的话，请去医院。
+If you're sick and can't go to class, hand in a medical certificate.	生病不能去上课的话，请提交诊断书。
+With a residence card, you can use health insurance at the hospital.	有外国人登录证，在医院就可以用健康保险。
+If you hand in a medical certificate when absent, it counts as attendance.	缺课时提交诊断书，就可以算作出勤。
+to be recognized	被认可
+Exams are over, so I'll sleep in this weekend.	考完试了，这个周末我要好好睡一觉。
+You reserve a reading room seat in the library through the app.	图书馆阅览室的座位用应用程序预约。
+Students can borrow up to ten books from the library.	学生在图书馆最多可以借十本书。
+You can borrow a laptop charger at the library.	在图书馆可以借笔记本电脑充电器。
+You have to return borrowed books within two weeks.	借的书要在两周内归还。
+You tap your student ID when you enter the library.	进图书馆时要刷学生证。
+In March, you can choose a club at the club fair.	三月可以在社团博览会上选择社团。
+fair	博览会
+The student cafeteria closes after 6 p.m.	学生食堂晚上6点以后关门。
+You must apply for a residence card within 90 days of coming to Korea.	来韩国后90天内必须申请外国人登录证。
+To stay in the dorm during vacation, you have to apply separately.	放假期间想住宿舍，需要另外申请。
+Anyone interested, please apply by this week.	有兴趣的人请在这周内申请。
+Please upload your presentation materials by the day before class.	发表资料请在上课前一天上传。
+Decide your report topic after consulting with the professor.	请和教授商量后决定报告题目。
+We decided the order of the group presentations.	我们定好了小组发表的顺序。
+You need a passport photo to make a residence card.	办外国人登录证需要护照照片。
+One semester is usually 16 weeks.	一个学期通常是16周。
+You apply for the dorm before the semester starts.	宿舍申请在学期开始前进行。
+You can apply for a leave of absence on the school website.	休学可以在学校网站上申请。
+You can check your grades on the school portal.	成绩可以在学校门户网站上查询。
+I spent the Chuseok holiday at a Korean friend's house.	中秋假期我是在韩国朋友家过的。
+In group work, each person takes on a role.	做小组活动时，每个人承担一个角色。
+to take on	承担
+Volunteer hours help when applying for scholarships.	有志愿服务时间对申请奖学金有帮助。
+volunteer service	志愿服务
+I talked with my professor about my plans after graduation.	我和教授谈了毕业后的计划。
+International students should always carry their residence card when traveling.	外国学生旅行时一定要随身携带外国人登录证。
+If you have a problem with your roommate, talk to the dorm office.	和室友有问题的话，请告诉宿舍办公室。
+From Jeonju Station to Seoul takes about an hour and a half by KTX.	从全州站坐KTX到首尔大约需要一个半小时。
+Tap your card once more when you get off.	下车时请再刷一次卡。
+If you transfer within 30 minutes, it's free.	30分钟内换乘免费。
+When the train comes in, stand behind the safety line on the platform.	火车进站时，请站在站台安全线后面。
+safety line	安全线
+Check your seat number before boarding the train.	上火车前请确认座位号。
+If you're going to miss class, tell the professor in advance.	如果要缺课，请提前告诉教授。
+To get off the bus, press the stop bell.	要下公交车请按下车铃。
+stop bell	下车铃
+Stand up after the bus has come to a complete stop.	请等公交车完全停稳后再起身。
+We give up the pink seats on the bus to pregnant women.	公交车上的粉色座位我们让给孕妇。
+pink	粉色
+Passengers, the next station is Jeonju Station.	各位乘客，下一站是全州站。
+Go to the boarding gate 30 minutes before boarding.	请在登机前30分钟到登机口。
+The gate number is on your boarding pass.	登机口号码在登机牌上。
+Bring your passport and residence card when extending your visa.	延长签证时请带上护照和外国人登录证。
+To change the departure time, change your ticket in the app.	想改出发时间，请在应用程序里改签。
+Sir/Ma'am, do you have a points card?	顾客，您有积分卡吗？
+dear customer	顾客（敬称）
+points card	积分卡
+A bag is 100 won. Do you need one?	袋子100韩元，您需要吗？
+Is there pork in these dumplings?	这个饺子里有猪肉吗？
+Discounted items can't be exchanged or refunded.	打折商品不能退换。
+The management office closes at 6 p.m.	管理事务所晚上6点关门。
+You have to clean thoroughly when moving out to get your deposit back.	退房时要打扫干净才能拿回押金。
+Recyclables are thrown out on Thursdays.	可回收垃圾在周四扔。
+In Korea, you throw out trash in official pay-per-bag trash bags.	在韩国，垃圾要装在计量收费垃圾袋里扔。
+official trash bag	计量收费垃圾袋
+Construction is in progress; thank you for your cooperation.	正在施工，感谢您的配合。
+construction	施工
+If the train is late, you can get a refund on your ticket.	火车晚点的话，可以退票款。
+We'll text you when your parcel arrives.	快递到了我们会给您发短信。
+This bus doesn't stop at the next bus stop.	这辆公交车下一站不停。
+Please step back until the screen doors open.	屏蔽门打开之前，请后退一步。
+platform screen door	站台屏蔽门
+When taking the KTX, check your car number first.	坐KTX时请先确认车厢号。
+If you see a lost child at the festival, take them to the information center.	在庆典上看到走失儿童，请带到服务中心。
+information center	服务中心
+Children's transit cards have cheaper fares.	儿童交通卡车费更便宜。
+Even when it's hot, you can't wear shorts in the lab.	即使天热，在实验室里也不能穿短裤。
+laboratory	实验室
+I sent my nephew a toy as a Children's Day gift.	儿童节我给侄子寄了玩具当礼物。
+If we get separated in a crowd, let's meet at the main gate.	在人多的地方走散的话，我们在正门见。
+The course change period begins after the semester starts.	课程调整期在开学后开始。
+course change	课程调整
+Please turn off your phone's sound in the lecture room.	在教室里请关掉手机铃声。
+You can't take photos inside the art museum.	美术馆里面不能拍照。
+You can choose your express bus seat in the app.	高速巴士的座位可以在应用程序里选。
+If you sit near the emergency exit, you have to help the crew.	坐在紧急出口附近的座位，就要协助机组人员。
+flight attendant, crew	乘务员，机组人员
+At the immigration office, you take a number ticket and wait.	在出入境管理事务所要取号等候。
+For foreigner registration, go to window 3.	外国人登录请到3号窗口。
+On your first hospital visit, show your residence card at registration.	第一次去医院时，挂号时请出示外国人登录证。
+I'm looking for a hospital that's open on Sundays.	我在找周日也看诊的医院。
+When there's an earthquake, you get an emergency alert text.	发生地震时会收到灾难预警短信。
+Don't use the elevator during evacuation drills.	疏散演习时不要乘电梯。
+To protect your personal information, change your password often.	为了保护个人信息，请经常更换密码。
+You can use the sports field until 10 p.m.	运动场晚上10点前可以使用。
+I check the fine dust in the weather app before going out.	我先在天气应用里查看雾霾情况再出门。
+When it drops below zero, the water pipes can freeze.	气温降到零下时，水管可能会冻住。
+water pipe	水管
+The weather was clear, so the laundry dried quickly.	天气晴朗，衣服很快就干了。
+The temperature changes a lot between morning and evening, so bring a jacket.	早晚温差大，请带上外套。
+morning and evening	早晚
+difference	差异
+outer jacket	外套
+to take, to pack	带上，准备
+Don't ride a bike on days when the wind is strong.	风大的日子不要骑自行车。
+It's hard to catch a taxi during rush hour.	下班高峰时很难打到出租车。
+The highways are very jammed on holidays, so take the train.	节假日高速公路很堵，请坐火车。
+If there's a traffic accident, call 112 or 119.	发生交通事故时，请打112或119。
+I went to the restroom at the highway rest stop.	我在高速公路服务区上了厕所。
+You need an international driver's license to drive in Korea.	在韩国开车需要国际驾照。
+international	国际
+driver's license	驾照
+During exam period, I often eat ramyeon in the dorm.	考试期间我经常在宿舍吃方便面。
+You're not allowed to cook food in your dorm room.	宿舍房间里不能煮东西。
+I bought a small pot cheaply at Daiso.	我在大创便宜买了一个小锅。
+Daiso	大创（Daiso）
+Naengmyeon noodles are long, so they cut them with scissors.	冷面的面条很长，所以会用剪刀剪开。
+cold noodles	冷面
+scissors	剪刀
+Please put an egg in the ramyeon.	请在拉面里加一个鸡蛋。
+If you catch a cold, you can buy cold medicine at the pharmacy.	感冒的话，可以在药店买感冒药。
+Washing your hands often can prevent colds.	经常洗手可以预防感冒。
+Wash fruit well before eating it.	水果请洗干净再吃。
+Wear a mask on days with a lot of fine dust.	雾霾严重的日子请戴口罩。
+to wear (a mask, a hat)	戴（口罩、帽子）
+In summer, you need to drink enough water.	夏天要喝足够的水。
+I sent a birthday message for my friend to the campus radio station.	我给学校广播站投稿，祝朋友生日快乐。
+broadcasting station	广播站
+If life away from home is hard, visit the international student counseling center.	在外地生活很辛苦的话，请去留学生咨询中心看看。
+a place away from home	离家的外地
+Add me as a friend with my KakaoTalk ID.	请用KakaoTalk ID加我好友。
+adding	添加
+In the language exchange, I teach English and learn Korean.	在语言交换中，我教英语，学韩语。
+I gave my professor a thank-you card.	我送了教授一张感谢卡。
+thanks	感谢
+Food waste must be thrown out separately.	厨余垃圾必须分开扔。
+Official trash bags are sold at convenience stores and supermarkets.	计量收费垃圾袋在便利店和超市有卖。
+Drain the water from food waste before throwing it out.	厨余垃圾请沥干水分再扔。
+moisture	水分
+Wash plastic containers and put them in the recycling.	塑料容器洗干净后放进可回收垃圾。
+container	容器
+If you dump trash just anywhere, you have to pay a fine.	乱扔垃圾的话要交罚款。
+anywhere	随便哪里
+When you call customer service, you can get help in English too.	打客服中心电话也可以得到英语服务。
+If there's a problem with the product, you can exchange it within a week.	产品有问题的话，一周内可以换货。
+You can track your delivery in the app.	可以在应用程序里查询物流。
+lookup	查询
+Book career counseling at the student counseling center.	职业咨询请在学生咨询中心预约。
+If your Wi-Fi connection drops, log in again.	Wi-Fi断开的话，请重新登录。
+to be cut off	被切断
+Convenience store lunch boxes are cheap and filling.	便利店盒饭便宜量又多。
+amount	分量
+If you ask for more side dishes, they give them for free.	想多要小菜的话，免费给。
+You can use campus Wi-Fi for free with your student ID number.	校内Wi-Fi用学号就可以免费使用。
+You can send parcels at a convenience store.	在便利店可以寄快递。
+International students must take a law education session at the start of the semester.	外国学生在学期初必须参加法律教育。
+beginning	初，开头
+If you can't reach me, please leave a text.	联系不上的话请留言。
+If the lecture room changes, check the e-learning notice.	教室变更的话，请查看网络学习平台的公告。
+Scholarship documents have to be submitted as PDF files.	奖学金材料必须以PDF文件提交。
+Many restaurants are closed during the Seollal holiday.	春节假期很多饭店关门。
+Book holiday train tickets a month in advance.	节日的火车票请提前一个月预订。
+To send a package home, go to the post office.	往家乡寄包裹请去邮局。
+package	包裹
+If the visa extension documents are complicated, ask the international office.	签证延期材料复杂的话，请问国际交流处。
+With a Hi-pass, you pay tolls automatically.	有Hi-pass的话，过路费会自动支付。
+Hi-pass (toll card)	Hi-pass（高速公路电子收费卡）
+International students must sign up for health insurance.	留学生必须加入健康保险。
+compulsorily	义务地，必须
+The Jeonju International Film Festival is held every May.	全州国际电影节每年五月举行。
+Jeonju International Film Festival	全州国际电影节
+If you take part in the Korean speech contest, you can get a prize.	参加韩语演讲比赛可以获得奖品。
+Which restaurant is popular with students these days?	最近学生们喜欢哪家饭店？
+If mail piles up, the management office throws it out.	邮件堆积的话，管理事务所会扔掉。
+mail	邮件
+It snowed, so the roads are slippery.	下雪了，路很滑。
+During exam period, the shuttle bus runs late into the night.	考试期间，班车运行到深夜。
+Watch out for voice phishing calls.	请小心电话诈骗。
+voice phishing	电话诈骗
+You can find bus routes in KakaoMap.	可以在KakaoMap上查公交线路。
+I connected my phone to the school Wi-Fi.	我把手机连上了学校的Wi-Fi。
+My part-time hours decreased, so my pay went down too.	打工时间减少了，工资也少了。
+Jeonju city bus fares are cheaper if you pay by card.	全州市内公交用卡付车费更便宜。
+I'm really looking forward to this semester's classes.	我非常期待这学期的课。
+I handed in an application for the Korean speech contest.	我交了韩语演讲比赛的报名表。
+If you win the grand prize in the speech contest, you get a scholarship.	演讲比赛得了大奖可以拿奖学金。
+University students can get movie discounts in this app.	大学生用这个应用程序看电影可以打折。
+to get a discount	得到折扣
+When you send an email, write your name and student number in the subject line.	发邮件时，请在标题里写上姓名和学号。
+I got a culture gift certificate at the contest and bought books with it.	我在比赛中得到了文化商品券，用它买了书。
+At the end of October, we go to Naejangsan to see the autumn leaves.	十月底我们去内藏山看红叶。
+Naejangsan Mountain	内藏山
+The southern regions are less cold even in winter.	南部地区冬天也没那么冷。
+Final exams are in mid-June.	期末考试在六月中旬。
+Moaksan Mountain has a lot of hikers on weekends, so go early.	母岳山周末登山的人多，请早点去。
+You can send money overseas with your bank app.	用银行应用程序可以往国外汇款。
+I sent the assignment file by email.	我用邮件发了作业文件。
+I had my battery replaced at the phone service center.	我在手机售后服务中心换了电池。
+Are meals included in the dorm fee?	宿舍费包含伙食费吗？
+food expenses	伙食费
+During a heat wave, I escape the heat at the library or a café.	热浪来袭时，我在图书馆或咖啡厅避暑。
+When a heavy rain warning is issued, don't go outside.	发布暴雨警报时请不要外出。
+heavy rain	暴雨
+Government scholarship students don't pay tuition.	政府奖学金学生不用交学费。
+In summer, rest in the shade and drink water.	夏天请在阴凉处休息并喝水。
+If you feel dizzy, go to the health center right away.	头晕的话请马上去保健室。
+Foreigners can also get a membership card at the city library.	外国人也可以在市立图书馆办会员卡。
+The beginner class meets on Mondays and Wednesdays.	初级班周一和周三上课。
+to have class	上课
+If you get TOPIK level 3, you can enter the intermediate class.	考到TOPIK三级就可以进中级班。
+Class materials were posted in our class group chat.	班级群里发了上课资料。
+Applications are first-come, first-served, so hurry.	报名先到先得，请抓紧。
+first-come, first-served	先到先得
+If you take part in the event, you can earn volunteer hours.	参加活动可以获得志愿服务时间。
+to participate	参加
+In Jeonju, you can try making traditional hanji paper.	在全州可以体验制作传统韩纸。
+traditional Korean paper	韩国传统纸（韩纸）
+Don't take photos during the performance.	演出时请不要拍照。
+Graduation works are displayed in the school gallery.	毕业作品在学校画廊展出。
+gallery	画廊
+National museums have free admission.	国立博物馆免门票。
+national	国立
+You can't use disposable cups inside a café.	在咖啡厅里面不能使用一次性杯子。
+When signing a studio lease, be sure to check the deposit and monthly rent.	签单间合同时，一定要确认押金和月租。
+The school has a mentoring system where seniors help new students.	学校有学长学姐帮助新生的导师制度。
+mentoring	导师制（mentoring）
+If you bring your own cup, they give you a discount on coffee.	自带杯子的话，咖啡可以打折。
+price of coffee	咖啡钱
+I use the air conditioner less to cut down on the electricity bill.	为了减少电费，我少开空调。
+Minha learned how to register for courses from an older male member of her club.	敏夏从社团的学长那里学会了选课方法。
+I want to join a K-pop dance club.	我想加入K-pop舞蹈社团。
+K-pop	K-pop
+It's hot during the day but chilly at night.	白天热，晚上凉。
+to be chilly	凉飕飕
+In an apartment, don't run the washing machine at night.	在公寓里晚上不要用洗衣机。
+I played games with friends at a PC café.	我和朋友们在网吧打了游戏。
+PC café	网吧
+Always wash your hands after using the restroom.	上完厕所一定要洗手。
+I built up work experience with an internship during vacation.	放假时我通过实习积累了工作经验。
+It's festival day, so the school mood is exciting.	今天是庆典日，学校的气氛很热闹。
+A famous singer came to the festival, so it was really crowded.	有名的歌手来了庆典，人特别多。
+At the karaoke, I sang while looking at the lyrics.	在KTV我看着歌词唱了歌。
+When things are hard, my friends' support gives me strength.	辛苦的时候，朋友们的鼓励给了我力量。
+cheering, support	加油，支持
+At night, walk on well-lit streets.	晚上请走明亮的路。
+I'm a Jeonbuk Hyundai fan, so I go to see their games.	我是全北现代的球迷，所以去看比赛。
+Jeonbuk Hyundai (soccer team)	全北现代（足球队）
+In spring, there's a lot of fine dust, so I wear a mask.	春天雾霾多，所以我戴口罩。
+When I miss my family, I make a video call.	想家人的时候，我就打视频电话。
+My close friend graduated, so I'm a little sad.	我的好朋友毕业了，我有点难过。
+I tried shooting a gun for the first time at a shooting range.	我在射击场第一次试着开了枪。
+shooting range	射击场
+Please keep your phone on silent in the library.	在图书馆请把手机调成静音。
+I practice pronunciation by imitating the way drama actors talk.	我模仿电视剧演员的说话方式练习发音。
+way of speaking	说话方式，语气
+Bungeoppang is shaped like a fish.	鲫鱼饼是鱼的形状。
+fish-shaped bread	鲫鱼饼
+Jeonju is especially famous for bibimbap.	全州尤其以拌饭出名。
+This medicine is strong, so take it after eating.	这个药很强，请饭后服用。
+Pick the classes you like and apply.	请选择你喜欢的课并申请。
+When I have a morning class, I get up at seven.	有早课的时候，我七点起床。
+If you wear hanbok, you can enter Gyeonggijeon for free.	穿韩服可以免费进入庆基殿。
+Gyeonggijeon Shrine	庆基殿
+I'm looking for study group members.	我在找学习小组的成员。
+study group	学习小组
+Jeonju University has international students from many countries around the world.	全州大学有来自世界各国的留学生。
+I did my assignment at a café with a nice atmosphere.	我在一家气氛很好的咖啡厅做了作业。
+My password changed, so I logged in again.	密码改了，所以我重新登录了。
+Visa applications require different documents at each stage.	签证申请每个阶段需要的材料不一样。
+I was shy at first, but now I order well in Korean.	一开始我很害羞，但现在我能用韩语点餐了。
+I asked my roommate what food they like.	我问了室友喜欢吃什么。
+To get to school, a bike is faster than the bus.	去学校的话，骑自行车比坐公交车快。
+When you go on a trip, pack your bag light.	去旅行时请轻装出行。
+In summer, I keep the dorm air conditioner on all day.	夏天我整天开着宿舍的空调。
+I texted my parents that I love them.	我给父母发短信说我爱他们。
+Follow the arrows on the floor and you'll reach the exit.	跟着地上的箭头走就能找到出口。
+To celebrate getting the scholarship, dinner's on me.	为了庆祝拿到奖学金，今天晚饭我请客。
+commemoration	纪念
+In group study, we learn a lot from each other.	一起学习的话，我们能互相学到很多。
+In an interview, answer in a gentle tone.	面试时请用温和的语气回答。
+I bought a cheap plane ticket to Japan for the vacation.	我为假期买了一张便宜的去日本的机票。
+I worked up the courage to talk to a Korean friend first.	我鼓起勇气先和一位韩国朋友搭话了。
+to work up (courage)	鼓起（勇气）
+to start a conversation	搭话
+Whoever comes first saves the seats.	先来的人占座。
+The festival fireworks were really spectacular.	庆典的烟花非常华丽。
+fireworks	烟花
+I learn Korean songs by watching music videos.	我通过看音乐视频学韩语歌。

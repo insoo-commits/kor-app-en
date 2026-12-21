@@ -19607,7 +19607,6 @@ upstairs	উপরতলা
 will (formal)	করব (আনুষ্ঠানিক)
 without permission	অনুমতি ছাড়া
 yeah (casual)	হ্যাঁ (ঘরোয়া)
-# v1.70.2: 2–3 line lesson intros (v1.68.0) in this language
 These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	এগুলো হান্‌গুলের ছয়টি মৌলিক স্বরবর্ণ। শুধু স্বরবর্ণ লিখলে সামনে একটা নীরব ㅇ বসান। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
 These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	এগুলো ㅐ আর ㅔ। আজকাল কোরিয়ানরা এই দুটো ধ্বনি প্রায় একইভাবে উচ্চারণ করে। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	মৌলিক স্বরবর্ণে আরেকটা দাগ যোগ করলে সামনে [y] (য়/ইয়) ধ্বনি যুক্ত হয়। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
@@ -19903,7 +19902,6 @@ These endings go on places that do the work of the country or the local area. Kn
 "전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" মানে বিদ্যুৎ, বাংলার "বৈদ্যুতিক"-এর মতো। বিদ্যুতে চলে এমন জিনিসের নামে এটি থাকে। এই অংশটি জানলে অনেক নতুন শব্দের অর্থ আন্দাজ করতে পারবেন।
 Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	"하다" যুক্ত কিছু শব্দ কাজ নয়, অবস্থা বোঝায়। এগুলো বাংলার বিশেষণের মতো (পরিষ্কার, শান্ত)। এই অংশটি জানলে অনেক নতুন শব্দের অর্থ আন্দাজ করতে পারবেন।
 We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	K8-এ শেখা বিভ্রান্তিকর জোড়াগুলো এক জায়গায় রাখা হলো। তালিকা দেখে প্রতিটি কেন বেছে নিলেন তা বলার চেষ্টা করুন। উদাহরণ বাক্যগুলো তুলনা করে দেখুন কোন শব্দ কখন ব্যবহার হয়।
-# v1.70.2: pair labels, tables and quiz texts that still showed English
 너 you	너 তুমি
 you	তুমি
 자 ruler	자 রুলার
@@ -19966,7 +19964,6 @@ borrowing	ধার নেওয়া
 반납 returning	반납 ফেরত দেওয়া
 returning	ফেরত দেওয়া
 위층 upstairs	위층 উপরতলা
-upstairs	উপরতলা
 아래층 downstairs	아래층 নিচতলা
 downstairs	নিচতলা
 합격 passing	합격 পাস
@@ -20993,3 +20990,585 @@ Yes, great. Thanks for being thoughtful.	হ্যাঁ, ভালো। খে
 to care about	খেয়াল রাখা, মনোযোগ দেওয়া
 Not at all. We should respect each other's cultures. If you need a prayer room, I'll show you.	কিছু না। একে অপরের সংস্কৃতিকে সম্মান করা উচিত। নামাজের ঘর লাগলে আমি দেখিয়ে দেব।
 Thank you. See you later then.	ধন্যবাদ। তাহলে পরে দেখা হবে।
+Course registration starts at 10 a.m.	কোর্স নিবন্ধন সকাল ১০টায় শুরু হয়।
+I asked the professor about the consultation schedule.	আমি অধ্যাপকের কাছে পরামর্শের সময়সূচি জিজ্ঞেস করেছি।
+When is the report deadline?	রিপোর্ট জমা দেওয়ার শেষ তারিখ কবে?
+You can see the timetable on the school website.	ক্লাসের রুটিন বিশ্ববিদ্যালয়ের ওয়েবসাইটে দেখা যায়।
+If there's a problem, contact the department office.	কোনো সমস্যা হলে বিভাগের অফিসে যোগাযোগ করুন।
+Dorm residents get a discount at the dorm cafeteria.	হোস্টেলের ছাত্রছাত্রীরা হোস্টেলের ক্যান্টিনে ছাড় পায়।
+If there's no hot water, tell the management office.	গরম পানি না এলে ব্যবস্থাপনা অফিসে জানান।
+The internet doesn't work during the inspection.	পরিদর্শনের সময় ইন্টারনেট চলে না।
+to work, to be possible	চলা, সম্ভব হওয়া
+During the drill, be sure to check where the emergency exits are.	মহড়ার সময় জরুরি বহির্গমন পথ কোথায় তা অবশ্যই দেখে নিন।
+The stairs are slippery, so go down slowly.	সিঁড়ি পিচ্ছিল, ধীরে নামুন।
+This festival starts next Wednesday.	এবারের উৎসব আগামী সপ্তাহের বুধবার থেকে শুরু।
+Minha invited me to her housewarming party.	মিনহা আমাকে তার গৃহপ্রবেশের দাওয়াতে ডেকেছে।
+We sell food from our country at the international students' booth.	বিদেশি শিক্ষার্থীদের স্টলে আমরা নিজের দেশের খাবার বিক্রি করি।
+The performance is at the main sports field at 7 p.m.	অনুষ্ঠান সন্ধ্যা ৭টায় বড় খেলার মাঠে হবে।
+I couldn't go to class for three days because of a cold.	সর্দির কারণে আমি তিন দিন ক্লাসে যেতে পারিনি।
+You can see the cafeteria menu in the app.	ক্যান্টিনের মেনু অ্যাপে দেখা যায়।
+The vegetarian menu is in line number two.	নিরামিষ মেনু দুই নম্বর লাইনে।
+About how much is a studio apartment around here?	এখানে আশেপাশে এক রুমের বাসার ভাড়া মোটামুটি কত?
+The school shuttle bus doesn't run on weekends.	বিশ্ববিদ্যালয়ের শাটল বাস সপ্তাহান্তে চলে না।
+They give you a discount if you show your student ID.	ছাত্র পরিচয়পত্র দেখালে ছাড় দেয়।
+You take the shuttle bus in front of the main gate.	শাটল বাস মূল ফটকের সামনে থেকে উঠতে হয়।
+The shuttle bus departs every 15 minutes.	শাটল বাস প্রতি ১৫ মিনিটে ছাড়ে।
+The school gym is free for students.	বিশ্ববিদ্যালয়ের জিম শিক্ষার্থীদের জন্য বিনামূল্যে।
+You can get off at the Jeonju University stop.	জনজু বিশ্ববিদ্যালয় স্টপে নামলেই হবে।
+Is the library open on public holidays, too?	সরকারি ছুটির দিনেও কি লাইব্রেরি খোলা থাকে?
+I handed in the scholarship application to the department office.	আমি বৃত্তির আবেদন বিভাগের অফিসে জমা দিয়েছি।
+What does my grade average need to be to get a scholarship?	বৃত্তি পেতে গড় নম্বর কত হতে হবে?
+You need 130 credits to graduate.	স্নাতক হতে ১৩০ ক্রেডিট লাগে।
+If you miss class four or more times, you get an F.	চার বা তার বেশি বার ক্লাসে অনুপস্থিত থাকলে F পাবেন।
+Check the course registration date in the notices.	কোর্স নিবন্ধনের তারিখ নোটিশে দেখে নিন।
+The health center is on the first floor of the student center.	স্বাস্থ্যকক্ষ ছাত্র কেন্দ্রের প্রথম তলায়।
+student center	ছাত্র কেন্দ্র
+International students can also get a free check-up at school.	বিদেশি শিক্ষার্থীরাও বিশ্ববিদ্যালয়ে বিনামূল্যে স্বাস্থ্য পরীক্ষা করাতে পারে।
+The day before the presentation, I practiced with my friends.	উপস্থাপনার আগের দিন আমি বন্ধুদের সঙ্গে অনুশীলন করেছি।
+Don't eat anything before the check-up.	স্বাস্থ্য পরীক্ষার আগে কিছুই খাবেন না।
+The scholarship results come out next week.	বৃত্তির ফল আগামী সপ্তাহে বের হবে।
+New students must attend the orientation.	নতুন শিক্ষার্থীদের ওরিয়েন্টেশনে অবশ্যই যোগ দিতে হবে।
+A notice was posted in the group chat.	গ্রুপ চ্যাটে নোটিশ দেওয়া হয়েছে।
+KakaoTalk chat room	KakaoTalk চ্যাট রুম
+I prepared a self-introduction before the interview.	সাক্ষাৎকারের আগে আমি আত্মপরিচয় তৈরি করেছি।
+The international office is in the Star Center.	আন্তর্জাতিক অফিস Star Center-এ।
+office of international affairs	আন্তর্জাতিক বিষয়ক অফিস
+Sorry I couldn't keep in touch all this time.	এতদিন যোগাযোগ করতে পারিনি, দুঃখিত।
+The library is recruiting student workers.	লাইব্রেরি ছাত্র কর্মী নিয়োগ দিচ্ছে।
+Participants, please write your name and student number.	অংশগ্রহণকারীরা নাম ও ছাত্র নম্বর লিখুন।
+student number	ছাত্র নম্বর
+We teach each other Korean and English.	আমরা একে অপরকে কোরিয়ান আর ইংরেজি শেখাই।
+I do a language exchange to improve my Korean.	কোরিয়ান ভালো করতে আমি ভাষা বিনিময়ে যাই।
+You can make Korean friends at the language exchange.	ভাষা বিনিময়ে কোরিয়ান বন্ধু বানানো যায়।
+The graduation ceremony is in February in the gym.	সমাবর্তন ফেব্রুয়ারিতে জিমে হয়।
+If you're sick and can't attend class, send the professor an email.	অসুস্থ হয়ে ক্লাসে আসতে না পারলে অধ্যাপককে ইমেইল পাঠান।
+You can rent a graduation gown at the department office.	সমাবর্তনের গাউন বিভাগের অফিস থেকে ভাড়া নেওয়া যায়।
+You can print a certificate of enrollment at the self-service kiosk.	অধ্যয়নরত সনদ স্বয়ংক্রিয় মেশিন থেকে প্রিন্ট করা যায়।
+enrollment	অধ্যয়নরত থাকা
+self-service kiosk	স্বয়ংক্রিয় সনদ মেশিন
+to get (a document issued)	(কাগজপত্র) তোলা
+Congratulations on getting the scholarship!	বৃত্তি পাওয়ার জন্য অভিনন্দন!
+I saw a caterpillar on the tree in front of the dorm.	হোস্টেলের সামনের গাছে আমি একটা শুঁয়োপোকা দেখেছি।
+Myeongnan is made from fish eggs.	মিয়ংনান মাছের ডিম দিয়ে তৈরি।
+salted pollock roe	লবণে জারানো পোলক মাছের ডিম
+Class ended late, so I'm really hungry.	ক্লাস দেরিতে শেষ হয়েছে, তাই খুব খিদে পেয়েছে।
+Korean food is so good that I've gotten a little fat.	কোরিয়ান খাবার এত মজার যে আমি একটু মোটা হয়ে গেছি।
+In spring, I often see butterflies on campus.	বসন্তে আমি ক্যাম্পাসে প্রায়ই প্রজাপতি দেখি।
+You can't keep a rabbit in the dorm.	হোস্টেলে খরগোশ পোষা যায় না।
+My roommate keeps a small turtle.	আমার রুমমেট একটা ছোট কচ্ছপ পোষে।
+I bought an umbrella at the convenience store.	আমি সুবিধার দোকান থেকে একটা ছাতা কিনেছি।
+It takes five minutes to walk from the main gate to the library.	মূল ফটক থেকে লাইব্রেরি হেঁটে পাঁচ মিনিট।
+I was nervous before the presentation, so I ate a candy.	উপস্থাপনার আগে ঘাবড়ে গিয়ে একটা লজেন্স খেয়েছি।
+Don't feed the ducks in the park in Jeonju.	জনজুর পার্কে হাঁসদের খাবার দেবেন না।
+I'm meeting my friend at the bench next to the pond.	পুকুরের পাশের বেঞ্চে বন্ধুর সঙ্গে দেখা করব।
+bench	বেঞ্চ
+I missed the last bus, so I took a taxi.	শেষ বাস মিস করে ট্যাক্সি নিয়েছি।
+last bus	শেষ বাস
+When I first came to Korea, I was lonely and cried.	প্রথম কোরিয়ায় এসে একা লাগায় কেঁদেছিলাম।
+to be lonely	একা লাগা
+Take a number ticket and wait for your turn.	টোকেন নম্বর নিয়ে নিজের পালার জন্য অপেক্ষা করুন।
+to draw, to take out	টেনে তোলা, বের করা
+turn	পালা
+Please be quiet in the dorm after 11 p.m.	রাত ১১টার পর হোস্টেলে চুপচাপ থাকুন।
+I got out of the rain at a bus stop with a roof.	ছাউনিওয়ালা বাসস্টপে আমি বৃষ্টি থেকে বাঁচলাম।
+to avoid	এড়ানো, বাঁচা
+The lecture room is on the fourth floor, so take the elevator up.	ক্লাসরুম চার তলায়, লিফটে উঠুন।
+I'm looking for a studio apartment not far from school.	আমি বিশ্ববিদ্যালয় থেকে বেশি দূরে নয় এমন একটা রুম খুঁজছি।
+I fell asleep while doing my assignment and didn't hear the alarm.	বাড়ির কাজ করতে করতে ঘুমিয়ে পড়েছিলাম, অ্যালার্ম শুনিনি।
+I tried pork-bone soup at a restaurant.	রেস্তোরাঁয় শূকরের হাড়ের স্যুপ খেয়ে দেখেছি।
+hangover soup	হ্যাংওভার স্যুপ
+If you cross the bridge over the Jeonju Stream, you'll reach Hanok Village.	জনজু খালের সেতু পার হলেই হানক ভিলেজ।
+Jeonju Stream	জনজু খাল
+Only cross the street when the light is green.	শুধু সবুজ বাতিতে রাস্তা পার হোন।
+green light	সবুজ বাতি
+The neighbor's dog barked, so I couldn't sleep.	পাশের বাড়ির কুকুর ঘেউ ঘেউ করায় ঘুমাতে পারিনি।
+next door	পাশের বাড়ি
+If your phone falls into water, turn it off right away.	ফোন পানিতে পড়লে সঙ্গে সঙ্গে বন্ধ করুন।
+I planted flower seeds during volunteer work.	স্বেচ্ছাসেবার সময় ফুলের বীজ বুনেছি।
+volunteer work	স্বেচ্ছাসেবা কাজ
+On Arbor Day, I planted trees with friends from my department.	বৃক্ষরোপণ দিবসে বিভাগের বন্ধুদের সঙ্গে গাছ লাগিয়েছি।
+Arbor Day	বৃক্ষরোপণ দিবস
+Don't eat potatoes that have sprouted.	অঙ্কুর গজানো আলু খাবেন না।
+to come out, to grow	বের হওয়া, গজানো
+On graduation day, I bought flowers and gave them to a senior.	সমাবর্তনের দিন ফুল কিনে সিনিয়রকে দিয়েছি।
+When the cherry blossoms bloom, the campus is really pretty.	চেরি ফুল ফুটলে ক্যাম্পাস খুব সুন্দর লাগে।
+My friends made me seaweed soup on my birthday.	আমার জন্মদিনে বন্ধুরা সামুদ্রিক শৈবালের স্যুপ রেঁধে দিয়েছে।
+Order a birthday cake from the bakery in advance.	জন্মদিনের কেক বেকারিতে আগে থেকে অর্ডার দিন।
+bakery	বেকারি
+Strawberries are delicious from winter to spring.	স্ট্রবেরি শীত থেকে বসন্ত পর্যন্ত মজার।
+If you go to Moaksan Mountain, you can see squirrels.	মোআক পাহাড়ে গেলে কাঠবিড়ালি দেখা যায়।
+Moaksan Mountain	মোআক পাহাড়
+After the exam, I rested by walking on a forest path.	পরীক্ষার পর বনপথে হেঁটে বিশ্রাম নিয়েছি।
+forest path	বনপথ
+If you go to Jeonju Zoo, you can see lions.	জনজু চিড়িয়াখানায় গেলে সিংহ দেখা যায়।
+Jeonju Zoo	জনজু চিড়িয়াখানা
+If you see a mouse, tell the management office.	ইঁদুর দেখলে ব্যবস্থাপনা অফিসে জানান।
+At first, giving presentations in Korean was scary.	প্রথমে কোরিয়ানে উপস্থাপনা দেওয়া ভয়ের ছিল।
+On my friend's birthday, we hid in the room and threw a surprise party.	বন্ধুর জন্মদিনে আমরা রুমে লুকিয়ে থেকে সারপ্রাইজ পার্টি দিয়েছি।
+surprise party	সারপ্রাইজ পার্টি
+If it snows a lot, the shuttle bus may be late.	বেশি তুষার পড়লে শাটল বাস দেরিতে আসতে পারে।
+The first snow came, so there are lots of snowmen on campus.	প্রথম তুষার পড়েছে, ক্যাম্পাসে অনেক তুষারমানব।
+first snow	প্রথম তুষার
+Please give me bibimbap without carrots.	গাজর ছাড়া বিবিমবাপ দিন।
+During exam period, I'm in the library all day.	পরীক্ষার সময় আমি সারাদিন লাইব্রেরিতে থাকি।
+In winter, you really need a thick padded jacket.	শীতে মোটা প্যাডেড জ্যাকেট অবশ্যই লাগে।
+padded jacket	প্যাডেড জ্যাকেট
+You can see monkeys only at the zoo.	বানর শুধু চিড়িয়াখানায় দেখা যায়।
+I'm tall, so my friends call me a giraffe.	আমি লম্বা, তাই বন্ধুরা আমাকে জিরাফ ডাকে।
+My throat hurt, so I bought throat lozenges at the pharmacy.	গলা ব্যথা করায় ফার্মেসি থেকে গলার লজেন্স কিনেছি।
+throat lozenge	গলার লজেন্স
+In autumn, I went apple picking with friends.	শরতে বন্ধুদের সঙ্গে আপেল তুলতে গিয়েছিলাম।
+For group assignments, we divide the work equally.	গ্রুপ অ্যাসাইনমেন্টে আমরা কাজ সমান ভাগ করি।
+I have many siblings, so we shared a room as kids.	আমার অনেক ভাইবোন, তাই ছোটবেলায় এক রুমে থাকতাম।
+to be young	ছোট হওয়া (বয়সে)
+My roommate is kind and often does the cleaning.	আমার রুমমেট ভালো মানুষ, প্রায়ই পরিষ্কার করে দেয়।
+There's a swallow's nest under the eaves in Hanok Village.	হানক ভিলেজে ছাদের কার্নিশের নিচে আবাবিল পাখির বাসা আছে।
+eaves	কার্নিশ
+In Hanok Village, I bought a dipper made from a gourd.	হানক ভিলেজে লাউয়ের খোল দিয়ে বানানো একটা হাতা কিনেছি।
+gourd dipper	লাউয়ের হাতা
+I learned Korean by watching goblin stories in Korean dramas.	কোরিয়ান নাটকের দোক্কেবি (ভূত) গল্প দেখে কোরিয়ান শিখেছি।
+That brother and sister go to the same school.	ওই ভাইবোন একই স্কুলে পড়ে।
+I handed out rice cakes to my friends on my birthday.	জন্মদিনে বন্ধুদের চালের পিঠা (তক) বিলিয়েছি।
+folktale	লোককথা
+The mosquito was so fast that it got away.	মশাটা এত দ্রুত ছিল যে পালিয়ে গেল।
+mosquito	মশা
+The sky is cloudy. Take an umbrella.	আকাশ মেঘলা। ছাতা নিয়ে যান।
+to be cloudy	মেঘলা হওয়া
+If the Wi-Fi is slow, try turning the router off and on.	ওয়াই-ফাই ধীর হলে রাউটার বন্ধ করে আবার চালু করে দেখুন।
+router	রাউটার
+I'm playing in the inter-department soccer match.	আমি বিভাগগুলোর মধ্যে ফুটবল ম্যাচে খেলছি।
+against	বিরুদ্ধে
+I was late for class, so I ran to the lecture room.	ক্লাসে দেরি হওয়ায় দৌড়ে ক্লাসরুমে গেলাম।
+to run (to)	দৌড়ে যাওয়া
+The break is 10 minutes.	বিরতি ১০ মিনিট।
+If you memorize words steadily every day, the exam gets easier.	প্রতিদিন নিয়মিত শব্দ মুখস্থ করলে পরীক্ষা সহজ হয়।
+At a show in Hanok Village, I watched the woodcutter story as a play.	হানক ভিলেজের এক অনুষ্ঠানে কাঠুরের গল্প নাটক হিসেবে দেখেছি।
+play	নাটক
+The campsite lends you an axe.	ক্যাম্পিং সাইটে কুড়াল ধার দেয়।
+campsite	ক্যাম্পিং সাইট
+Gold prices have gone up a lot these days.	ইদানীং সোনার দাম অনেক বেড়েছে।
+price of gold	সোনার দাম
+When you've made a mistake, it's best to be honest about it.	ভুল করলে সত্যি বলাই সবচেয়ে ভালো।
+to do wrong	ভুল করা
+If you lose your student ID, go to the student support team.	ছাত্র পরিচয়পত্র হারালে ছাত্র সহায়তা দলে যান।
+student support team	ছাত্র সহায়তা দল
+The person on the 1,000-won bill is a famous scholar.	১,০০০ উওনের নোটের মানুষটি একজন বিখ্যাত পণ্ডিত।
+bill (money)	নোট (কাগজের টাকা)
+When hiking, there may be snakes, so stay on the trail.	পাহাড়ে ওঠার সময় সাপ থাকতে পারে, তাই শুধু পথে হাঁটুন।
+In Korea, the magpie is a welcome bird.	কোরিয়ায় ম্যাগপাই একটি স্বাগত পাখি।
+to be glad, welcome	খুশি হওয়া, স্বাগত
+Calling 119 can save someone's life.	১১৯-এ ফোন করে কারও প্রাণ বাঁচানো যায়।
+When the bell rings at the end of class, you can leave right away.	ক্লাস শেষের ঘণ্টা বাজলেই চলে যেতে পারেন।
+In winter, I put on lotion so my cheeks don't get chapped.	শীতে গাল যেন না ফাটে, তাই লোশন মাখি।
+to get chapped	(ত্বক) ফাটা
+lotion	লোশন
+I fell and got a bump on my forehead.	পড়ে গিয়ে কপালে ফোলা উঠেছে।
+forehead	কপাল
+During vacation, the dorm is as quiet as an empty house.	ছুটিতে হোস্টেল খালি বাড়ির মতো চুপচাপ।
+At the festival, international students sang on stage.	উৎসবে বিদেশি শিক্ষার্থীরা মঞ্চে গান গেয়েছে।
+stage	মঞ্চ
+The four of us split the meal cost equally.	খাবারের বিল আমরা চারজন সমান ভাগ করে দিয়েছি।
+If you go to the countryside near Jeonju, you can see cows.	জনজুর কাছের গ্রামে গেলে গরু দেখা যায়।
+In Korea, people give money gifts at weddings.	কোরিয়ায় বিয়েতে গেলে টাকা উপহার দেয়।
+wedding money gift	বিয়ের উপহারের টাকা
+In the city, there are too many lights to see the Milky Way well.	শহরে আলো বেশি বলে ছায়াপথ ভালো দেখা যায় না।
+Lots of crows fly onto campus these days.	ইদানীং ক্যাম্পাসে অনেক কাক উড়ে আসে।
+My eyes water when I chop onions.	পেঁয়াজ কাটার সময় আমার চোখে পানি আসে।
+The Fairy and the Woodcutter is a famous Korean folktale.	"পরী আর কাঠুরে" একটি বিখ্যাত কোরিয়ান লোককথা।
+Deer are scared of noise, so approach them quietly.	হরিণ শব্দে ভয় পায়, তাই আস্তে কাছে যান।
+to be scared of	ভয় পাওয়া
+to approach	কাছে যাওয়া
+Hide your password so others can't see it.	পাসওয়ার্ড লুকিয়ে রাখুন যাতে অন্যরা না দেখে।
+At a chicken place, you can order just the wings.	চিকেনের দোকানে শুধু উইংসও অর্ডার করা যায়।
+chicken restaurant	ফ্রাইড চিকেনের দোকান
+I miss food from home, so I often go to the Asian market.	দেশের খাবার মনে পড়ে, তাই প্রায়ই এশিয়ান দোকানে যাই।
+In Hanok Village, you can see a terrace of sauce jars.	হানক ভিলেজে সস রাখার মাটির জালার চাতাল দেখা যায়।
+terrace for sauce jars	সসের জালা রাখার চাতাল
+If you make a hole in the wall, money is taken out of your deposit.	দেয়ালে ফুটো করলে জামানত থেকে টাকা কাটা হয়।
+to make (a hole)	(ফুটো) করা
+After the rain, I saw a toad near the campus pond.	বৃষ্টির পর ক্যাম্পাসের পুকুরের কাছে একটা কুনো ব্যাঙ দেখেছি।
+The department held a welcome party for new students.	বিভাগ নতুন শিক্ষার্থীদের জন্য স্বাগত অনুষ্ঠান করেছে।
+It's a pair activity, so do it with the person next to you.	এটা জোড়ায় করার কাজ, পাশের জনের সঙ্গে করুন।
+Korean dramas have many stories about daughters-in-law and mothers-in-law.	কোরিয়ান নাটকে পুত্রবধূ আর শাশুড়ির অনেক গল্প থাকে।
+I felt like I was going to fart in class, so I went to the restroom.	ক্লাসে বায়ু ত্যাগ হয়ে যাবে মনে হওয়ায় টয়লেটে গেলাম।
+Jinha's older sister goes to her father-in-law's house for the holidays.	জিনহার বড় বোন উৎসবে শ্বশুরবাড়ি যান।
+home (polite)	বাড়ি (সম্মানসূচক)
+If the building shakes in an earthquake, get under a desk.	ভূমিকম্পে ভবন কাঁপলে টেবিলের নিচে ঢুকুন।
+Even after marriage, Korean women visit their parents' home on holidays.	কোরিয়ান নারীরা বিয়ের পরও উৎসবে বাবার বাড়ি যান।
+To see the sea from Jeonju, people go to Gunsan or Buan.	জনজু থেকে সমুদ্র দেখতে লোকে গুনসান বা বুয়ান যায়।
+Gunsan	গুনসান
+Buan	বুয়ান
+If you get sick, don't just put up with it; go to the hospital.	অসুস্থ হলে সহ্য করে থাকবেন না; হাসপাতালে যান।
+to get (sick)	(অসুখে) পড়া
+to endure	সহ্য করা
+The day after drinking, give your liver a rest.	মদ খাওয়ার পরদিন লিভারকে বিশ্রাম দিন।
+You can see soft-shelled turtles in ponds, but don't touch them.	পুকুরে নরম খোলের কচ্ছপ দেখা যায়, তবে ছোঁবেন না।
+To go from Jeju Island to the mainland, people take a plane.	জেজু দ্বীপ থেকে মূল ভূখণ্ডে যেতে লোকে বিমানে যায়।
+Jeju Island	জেজু দ্বীপ
+I'm a first-year student in the Business Administration department.	আমি ব্যবসায় প্রশাসন বিভাগের প্রথম বর্ষের শিক্ষার্থী।
+When a parcel arrives, you get a text message.	পার্সেল এলে মেসেজ আসে।
+How often does the school shuttle bus come?	বিশ্ববিদ্যালয়ের শাটল বাস কতক্ষণ পরপর আসে?
+My phone bill comes to about 30,000 won a month.	আমার ফোনের বিল মাসে প্রায় ৩০,০০০ উওন আসে।
+I'm learning taekwondo at the gym in front of the school.	আমি বিশ্ববিদ্যালয়ের সামনের জিমে তায়কোয়ান্দো শিখছি।
+Could I get the receipt, please?	রসিদটা দিন।
+Please make it not spicy.	ঝাল কম করে দিন।
+Is it OK if I open the window?	জানালাটা খুলতে পারি?
+At restaurants, water is self-service.	রেস্তোরাঁয় পানি নিজে নিতে হয়।
+I'm looking for the exchange student office. Where is it?	আমি বিনিময় শিক্ষার্থী অফিস খুঁজছি। কোথায়?
+exchange student	বিনিময় শিক্ষার্থী
+Does this T-shirt come in other colors?	এই টি-শার্টের অন্য রং আছে?
+If you take the blue bus, it goes to Jeonju University.	নীল বাসে উঠলে জনজু বিশ্ববিদ্যালয়ে যাওয়া যায়।
+Can I try these clothes on?	এই পোশাকটা পরে দেখতে পারি?
+If the size doesn't fit, can I exchange it?	মাপ না মিললে বদলানো যাবে?
+In Seoul, I top up my transit card at the subway station.	সিউলে আমি পাতাল রেল স্টেশনে যাতায়াত কার্ড রিচার্জ করি।
+Come in through the main gate and go straight, and you'll see the Star Center.	মূল ফটক দিয়ে ঢুকে সোজা গেলে Star Center দেখবেন।
+It takes about a month to get your alien registration card.	বিদেশি নিবন্ধন কার্ড পেতে প্রায় এক মাস লাগে।
+Stand on the right when getting on the subway.	পাতাল রেলে ডান দিকে দাঁড়ান।
+On the escalator, the left side is for people walking.	চলন্ত সিঁড়িতে বাঁ দিক হাঁটা মানুষের জন্য।
+escalator	চলন্ত সিঁড়ি
+You can book the hospital in the app.	হাসপাতালের অ্যাপয়েন্টমেন্ট অ্যাপে নেওয়া যায়।
+If anything is inconvenient, tell me anytime.	কোনো অসুবিধা হলে যখন খুশি বলবেন।
+anytime	যখন খুশি
+to cover	ঢাকা
+Morning classes start at nine.	সকালের ক্লাস নয়টায় শুরু হয়।
+The student cafeteria is closed on weekends.	ছাত্র ক্যান্টিন সপ্তাহান্তে বন্ধ থাকে।
+International students need permission from the immigration office to work part-time.	বিদেশি শিক্ষার্থীদের খণ্ডকালীন কাজের জন্য ইমিগ্রেশন অফিসের অনুমতি লাগে।
+You can get a student discount at the movie theater.	সিনেমা হলে ছাত্র ছাড় পাওয়া যায়।
+I'm meeting my language exchange partner at a café.	ভাষা বিনিময়ের বন্ধুর সঙ্গে ক্যাফেতে দেখা করব।
+On holidays, you have to book train tickets early.	উৎসবে ট্রেনের টিকিট আগেভাগে বুক করতে হয়।
+Pick up parcels from the parcel lockers on the dorm's first floor.	পার্সেল হোস্টেলের প্রথম তলার পার্সেল লকার থেকে নিন।
+parcel locker	পার্সেল লকার
+I sent money to the wrong account by mistake.	ভুল করে অন্য অ্যাকাউন্টে টাকা পাঠিয়ে ফেলেছি।
+When I moved, I got empty boxes from the supermarket.	বাসা বদলানোর সময় সুপারমার্কেট থেকে খালি বাক্স নিয়েছি।
+If your luggage is heavy, send it by courier.	মালপত্র ভারী হলে কুরিয়ারে পাঠান।
+Be careful when you go out alone at night.	রাতে একা বের হলে সাবধানে থাকুন।
+Order at the kiosk and wait.	কিয়স্কে অর্ডার দিয়ে অপেক্ষা করুন।
+One iced Americano, please.	একটা আইসড আমেরিকানো দিন।
+iced Americano	আইসড আমেরিকানো
+Rooms in the exchange student dorm are a bit bigger.	বিনিময় শিক্ষার্থীদের হোস্টেলের রুম একটু বড়।
+It's best to boil tap water before drinking it.	কলের পানি ফুটিয়ে খাওয়াই ভালো।
+tap water	কলের পানি
+You can buy a transit card at a convenience store.	যাতায়াত কার্ড সুবিধার দোকানে কেনা যায়।
+With your residence card, you can open a phone plan.	রেসিডেন্স কার্ড থাকলে মোবাইল সংযোগ নেওয়া যায়।
+to activate (a phone)	(ফোন) চালু করা
+My phone screen cracked, so I went to the repair center.	ফোনের স্ক্রিন ভেঙে যাওয়ায় মেরামত কেন্দ্রে গেলাম।
+repair center	মেরামত কেন্দ্র
+If you suddenly get sick, call 119.	হঠাৎ অসুস্থ হলে ১১৯-এ ফোন করুন।
+My room light broke, so I asked the management office to fix it.	রুমের বাতি নষ্ট হওয়ায় ব্যবস্থাপনা অফিসকে ঠিক করে দিতে বললাম।
+If something is worrying you, try the school counseling center.	দুশ্চিন্তা থাকলে বিশ্ববিদ্যালয়ের পরামর্শ কেন্দ্রে গিয়ে দেখুন।
+When you move, you have to report your change of address.	বাসা বদলালে ঠিকানা পরিবর্তনের খবর দিতে হয়।
+Are there cheap studio apartments near the school?	বিশ্ববিদ্যালয়ের কাছে সস্তা রুম আছে?
+During vacation, you can leave your things in the dorm storage room.	ছুটিতে জিনিসপত্র হোস্টেলের গুদামে রাখা যায়।
+storage room	গুদামঘর
+My living expenses weren't enough, so I started a part-time job.	থাকার খরচ কুলাচ্ছিল না, তাই খণ্ডকালীন কাজ শুরু করেছি।
+People often buy toilet paper or detergent as housewarming gifts.	গৃহপ্রবেশের উপহার হিসেবে লোকে প্রায়ই টয়লেট পেপার বা ডিটারজেন্ট কেনে।
+Everyone, the midterm exam is next week.	সবাই শুনুন, আগামী সপ্তাহে মধ্যবর্তী পরীক্ষা।
+If you're late for class, come in quietly through the back door.	ক্লাসে দেরি হলে পেছনের দরজা দিয়ে চুপচাপ ঢুকুন।
+back door	পেছনের দরজা
+Being late three times counts as one absence.	তিনবার দেরি করলে একবার অনুপস্থিত ধরা হয়।
+After class, I went to the professor's office and asked a question.	ক্লাসের পর অধ্যাপকের রুমে গিয়ে প্রশ্ন করেছি।
+I introduced myself in Korean at the part-time job interview.	খণ্ডকালীন চাকরির সাক্ষাৎকারে কোরিয়ানে নিজের পরিচয় দিয়েছি।
+Please open the textbook to page 20.	পাঠ্যবইয়ের ২০ পৃষ্ঠা খুলুন।
+Open your laptops and check attendance.	ল্যাপটপ খুলে হাজিরা দেখে নিন।
+Listen to the professor's pronunciation and repeat it.	অধ্যাপকের উচ্চারণ শুনে আবার বলুন।
+Before the interview, I practiced speaking with a friend.	সাক্ষাৎকারের আগে এক বন্ধুর সঙ্গে কথা বলার অনুশীলন করেছি।
+Upload your homework to the e-learning site.	বাড়ির কাজ ই-লার্নিং সাইটে আপলোড করুন।
+e-learning	ই-লার্নিং
+Always double-check sentences translated by a translation app.	অনুবাদ অ্যাপে অনুবাদ করা বাক্য অবশ্যই আবার যাচাই করুন।
+translator (app)	অনুবাদ অ্যাপ
+The assignment must be handed in by midnight Friday.	অ্যাসাইনমেন্ট শুক্রবার মধ্যরাতের মধ্যে জমা দিতে হবে।
+midnight	মধ্যরাত
+If you have a TOPIK score, you can get a scholarship.	TOPIK নম্বর থাকলে বৃত্তি পাওয়া যায়।
+We decided to finish the group assignment by this week.	আমরা গ্রুপ অ্যাসাইনমেন্ট এই সপ্তাহেই শেষ করার সিদ্ধান্ত নিয়েছি।
+Put your phone in your bag during the exam.	পরীক্ষার সময় ফোন ব্যাগে রাখুন।
+In the TOPIK listening section, you have to focus from the start.	TOPIK শ্রবণে শুরু থেকেই মনোযোগ দিতে হয়।
+to focus	মনোযোগ দেওয়া
+There isn't enough time for the reading test.	পঠন পরীক্ষায় সময় কম পড়ে।
+On the TOPIK answer sheet, write with a computer-marking pen, not a pencil.	TOPIK উত্তরপত্রে পেন্সিল নয়, কম্পিউটারের জন্য বিশেষ মার্কার কলমে লিখতে হয়।
+felt-tip pen	মার্কার কলম
+Bring an eraser to the exam room.	পরীক্ষার কক্ষে রাবার নিয়ে যান।
+exam room	পরীক্ষার কক্ষ
+If your fever goes over 38 degrees, go to the hospital.	জ্বর ৩৮ ডিগ্রির বেশি হলে হাসপাতালে যান।
+If you're sick and can't go to class, hand in a medical certificate.	অসুস্থ হয়ে ক্লাসে যেতে না পারলে মেডিকেল সনদ জমা দিন।
+With a residence card, you can use health insurance at the hospital.	রেসিডেন্স কার্ড থাকলে হাসপাতালে স্বাস্থ্য বিমা ব্যবহার করা যায়।
+If you hand in a medical certificate when absent, it counts as attendance.	অনুপস্থিত থাকলে মেডিকেল সনদ জমা দিলে উপস্থিত ধরা হয়।
+to be recognized	স্বীকৃত হওয়া
+Exams are over, so I'll sleep in this weekend.	পরীক্ষা শেষ, এই সপ্তাহান্তে আমি মন ভরে ঘুমাব।
+You reserve a reading room seat in the library through the app.	লাইব্রেরির পাঠকক্ষের আসন অ্যাপে বুক করা হয়।
+Students can borrow up to ten books from the library.	শিক্ষার্থীরা লাইব্রেরি থেকে সর্বোচ্চ দশটি বই নিতে পারে।
+You can borrow a laptop charger at the library.	লাইব্রেরিতে ল্যাপটপের চার্জার ধার পাওয়া যায়।
+You have to return borrowed books within two weeks.	ধার নেওয়া বই দুই সপ্তাহের মধ্যে ফেরত দিতে হয়।
+You tap your student ID when you enter the library.	লাইব্রেরিতে ঢোকার সময় ছাত্র পরিচয়পত্র ছোঁয়াতে হয়।
+In March, you can choose a club at the club fair.	মার্চে ক্লাব মেলায় ক্লাব বেছে নেওয়া যায়।
+fair	মেলা
+The student cafeteria closes after 6 p.m.	ছাত্র ক্যান্টিন সন্ধ্যা ৬টার পর বন্ধ হয়।
+You must apply for a residence card within 90 days of coming to Korea.	কোরিয়ায় আসার ৯০ দিনের মধ্যে রেসিডেন্স কার্ডের আবেদন করতে হয়।
+To stay in the dorm during vacation, you have to apply separately.	ছুটিতে হোস্টেলে থাকতে চাইলে আলাদা আবেদন করতে হয়।
+Anyone interested, please apply by this week.	আগ্রহীরা এই সপ্তাহের মধ্যে আবেদন করুন।
+Please upload your presentation materials by the day before class.	উপস্থাপনার উপকরণ ক্লাসের আগের দিনের মধ্যে আপলোড করুন।
+Decide your report topic after consulting with the professor.	অধ্যাপকের সঙ্গে পরামর্শ করে রিপোর্টের বিষয় ঠিক করুন।
+We decided the order of the group presentations.	আমরা গ্রুপ উপস্থাপনার ক্রম ঠিক করেছি।
+You need a passport photo to make a residence card.	রেসিডেন্স কার্ড বানাতে পাসপোর্ট ছবি লাগে।
+One semester is usually 16 weeks.	এক সেমিস্টার সাধারণত ১৬ সপ্তাহ।
+You apply for the dorm before the semester starts.	হোস্টেলের আবেদন সেমিস্টার শুরুর আগে করতে হয়।
+You can apply for a leave of absence on the school website.	পড়াশোনা থেকে বিরতির আবেদন বিশ্ববিদ্যালয়ের ওয়েবসাইটে করা যায়।
+You can check your grades on the school portal.	নম্বর বিশ্ববিদ্যালয়ের পোর্টালে দেখা যায়।
+I spent the Chuseok holiday at a Korean friend's house.	চুসক ছুটি আমি এক কোরিয়ান বন্ধুর বাসায় কাটিয়েছি।
+In group work, each person takes on a role.	দলগত কাজে প্রত্যেকে একটা করে দায়িত্ব নেয়।
+to take on	দায়িত্ব নেওয়া
+Volunteer hours help when applying for scholarships.	স্বেচ্ছাসেবার ঘণ্টা বৃত্তির আবেদনে কাজে আসে।
+volunteer service	স্বেচ্ছাসেবা
+I talked with my professor about my plans after graduation.	অধ্যাপকের সঙ্গে স্নাতকের পরের পরিকল্পনা নিয়ে কথা বলেছি।
+International students should always carry their residence card when traveling.	বিদেশি শিক্ষার্থীরা ভ্রমণে রেসিডেন্স কার্ড সবসময় সঙ্গে রাখবেন।
+If you have a problem with your roommate, talk to the dorm office.	রুমমেটের সঙ্গে সমস্যা হলে হোস্টেল অফিসে জানান।
+From Jeonju Station to Seoul takes about an hour and a half by KTX.	জনজু স্টেশন থেকে সিউল KTX-এ প্রায় দেড় ঘণ্টা।
+Tap your card once more when you get off.	নামার সময় কার্ড আরেকবার ছোঁয়ান।
+If you transfer within 30 minutes, it's free.	৩০ মিনিটের মধ্যে গাড়ি বদলালে বিনামূল্যে।
+When the train comes in, stand behind the safety line on the platform.	ট্রেন এলে প্ল্যাটফর্মের নিরাপত্তা রেখার পেছনে দাঁড়ান।
+safety line	নিরাপত্তা রেখা
+Check your seat number before boarding the train.	ট্রেনে ওঠার আগে আসন নম্বর দেখে নিন।
+If you're going to miss class, tell the professor in advance.	ক্লাসে না আসলে অধ্যাপককে আগে থেকে জানান।
+To get off the bus, press the stop bell.	বাস থেকে নামতে স্টপ বোতাম চাপুন।
+stop bell	স্টপ বোতাম (ঘণ্টি)
+Stand up after the bus has come to a complete stop.	বাস পুরোপুরি থামার পর উঠে দাঁড়ান।
+We give up the pink seats on the bus to pregnant women.	বাসের গোলাপি আসন আমরা গর্ভবতী নারীদের ছেড়ে দিই।
+pink	গোলাপি
+Passengers, the next station is Jeonju Station.	যাত্রীগণ, পরবর্তী স্টেশন জনজু স্টেশন।
+Go to the boarding gate 30 minutes before boarding.	বোর্ডিংয়ের ৩০ মিনিট আগে বোর্ডিং গেটে যান।
+The gate number is on your boarding pass.	গেট নম্বর বোর্ডিং পাসে লেখা থাকে।
+Bring your passport and residence card when extending your visa.	ভিসা বাড়ানোর সময় পাসপোর্ট আর রেসিডেন্স কার্ড নিয়ে যান।
+To change the departure time, change your ticket in the app.	ছাড়ার সময় বদলাতে চাইলে অ্যাপে টিকিট বদলান।
+Sir/Ma'am, do you have a points card?	স্যার/ম্যাডাম, পয়েন্ট কার্ড আছে?
+dear customer	সম্মানিত গ্রাহক
+points card	পয়েন্ট কার্ড
+A bag is 100 won. Do you need one?	ব্যাগ ১০০ উওন। লাগবে?
+Is there pork in these dumplings?	এই ডাম্পলিংয়ে কি শূকরের মাংস আছে?
+Discounted items can't be exchanged or refunded.	ছাড়ের পণ্য বদল বা ফেরত হয় না।
+The management office closes at 6 p.m.	ব্যবস্থাপনা অফিস সন্ধ্যা ৬টায় বন্ধ হয়।
+You have to clean thoroughly when moving out to get your deposit back.	রুম ছাড়ার সময় ভালো করে পরিষ্কার করলেই জামানত ফেরত পাবেন।
+Recyclables are thrown out on Thursdays.	পুনর্ব্যবহারযোগ্য ময়লা বৃহস্পতিবার ফেলা হয়।
+In Korea, you throw out trash in official pay-per-bag trash bags.	কোরিয়ায় ময়লা নির্ধারিত দামের ময়লার ব্যাগে ফেলতে হয়।
+official trash bag	নির্ধারিত ময়লার ব্যাগ
+Construction is in progress; thank you for your cooperation.	নির্মাণকাজ চলছে, সহযোগিতার জন্য ধন্যবাদ।
+construction	নির্মাণকাজ
+If the train is late, you can get a refund on your ticket.	ট্রেন দেরি করলে টিকিটের টাকা ফেরত পাওয়া যায়।
+We'll text you when your parcel arrives.	পার্সেল পৌঁছালে আমরা আপনাকে মেসেজ পাঠাব।
+This bus doesn't stop at the next bus stop.	এই বাস পরের স্টপে থামে না।
+Please step back until the screen doors open.	স্ক্রিন দরজা না খোলা পর্যন্ত এক পা পিছিয়ে দাঁড়ান।
+platform screen door	প্ল্যাটফর্ম স্ক্রিন দরজা
+When taking the KTX, check your car number first.	KTX-এ ওঠার সময় আগে বগির নম্বর দেখুন।
+If you see a lost child at the festival, take them to the information center.	উৎসবে হারানো শিশু দেখলে তথ্য কেন্দ্রে নিয়ে যান।
+information center	তথ্য কেন্দ্র
+Children's transit cards have cheaper fares.	শিশুদের যাতায়াত কার্ডে ভাড়া কম।
+Even when it's hot, you can't wear shorts in the lab.	গরম হলেও ল্যাবে হাফপ্যান্ট পরা যায় না।
+laboratory	গবেষণাগার (ল্যাব)
+I sent my nephew a toy as a Children's Day gift.	শিশু দিবসে ভাগ্নেকে খেলনা পাঠিয়েছি।
+If we get separated in a crowd, let's meet at the main gate.	ভিড়ে আলাদা হয়ে গেলে মূল ফটকে দেখা করব।
+The course change period begins after the semester starts.	কোর্স পরিবর্তনের সময় সেমিস্টার শুরুর পর শুরু হয়।
+course change	কোর্স পরিবর্তন
+Please turn off your phone's sound in the lecture room.	ক্লাসরুমে ফোনের শব্দ বন্ধ রাখুন।
+You can't take photos inside the art museum.	শিল্প জাদুঘরের ভেতরে ছবি তোলা যায় না।
+You can choose your express bus seat in the app.	এক্সপ্রেস বাসের আসন অ্যাপে বাছাই করা যায়।
+If you sit near the emergency exit, you have to help the crew.	জরুরি বহির্গমনের পাশে বসলে ক্রুকে সাহায্য করতে হয়।
+flight attendant, crew	বিমানবালা, ক্রু
+At the immigration office, you take a number ticket and wait.	ইমিগ্রেশন অফিসে টোকেন নিয়ে অপেক্ষা করতে হয়।
+For foreigner registration, go to window 3.	বিদেশি নিবন্ধনের জন্য ৩ নম্বর কাউন্টারে যান।
+On your first hospital visit, show your residence card at registration.	প্রথমবার হাসপাতালে গেলে নিবন্ধনের সময় রেসিডেন্স কার্ড দেখান।
+I'm looking for a hospital that's open on Sundays.	রবিবারেও খোলা থাকে এমন হাসপাতাল খুঁজছি।
+When there's an earthquake, you get an emergency alert text.	ভূমিকম্প হলে দুর্যোগ সতর্কতার মেসেজ আসে।
+Don't use the elevator during evacuation drills.	উদ্ধার মহড়ার সময় লিফট ব্যবহার করবেন না।
+To protect your personal information, change your password often.	ব্যক্তিগত তথ্য রক্ষায় পাসওয়ার্ড প্রায়ই বদলান।
+You can use the sports field until 10 p.m.	খেলার মাঠ রাত ১০টা পর্যন্ত ব্যবহার করা যায়।
+I check the fine dust in the weather app before going out.	বের হওয়ার আগে আবহাওয়া অ্যাপে ধুলিকণা দেখে নিই।
+When it drops below zero, the water pipes can freeze.	তাপমাত্রা শূন্যের নিচে নামলে পানির পাইপ জমে যেতে পারে।
+water pipe	পানির পাইপ
+The weather was clear, so the laundry dried quickly.	আকাশ পরিষ্কার ছিল, তাই কাপড় তাড়াতাড়ি শুকিয়েছে।
+The temperature changes a lot between morning and evening, so bring a jacket.	সকাল-সন্ধ্যার তাপমাত্রায় অনেক পার্থক্য, জ্যাকেট সঙ্গে নিন।
+morning and evening	সকাল-সন্ধ্যা
+difference	পার্থক্য
+outer jacket	বাইরের জ্যাকেট
+to take, to pack	সঙ্গে নেওয়া, গুছিয়ে নেওয়া
+Don't ride a bike on days when the wind is strong.	জোরে বাতাস বইলে সাইকেল চালাবেন না।
+It's hard to catch a taxi during rush hour.	অফিস ছুটির সময় ট্যাক্সি পাওয়া কঠিন।
+The highways are very jammed on holidays, so take the train.	উৎসবে মহাসড়কে খুব জ্যাম, ট্রেনে যান।
+If there's a traffic accident, call 112 or 119.	সড়ক দুর্ঘটনা হলে ১১২ বা ১১৯-এ ফোন করুন।
+I went to the restroom at the highway rest stop.	মহাসড়কের বিশ্রামাগারে টয়লেট ঘুরে এলাম।
+You need an international driver's license to drive in Korea.	কোরিয়ায় গাড়ি চালাতে আন্তর্জাতিক ড্রাইভিং লাইসেন্স লাগে।
+international	আন্তর্জাতিক
+driver's license	ড্রাইভিং লাইসেন্স
+During exam period, I often eat ramyeon in the dorm.	পরীক্ষার সময় হোস্টেলে প্রায়ই রামিয়ন খাই।
+You're not allowed to cook food in your dorm room.	হোস্টেলের রুমে রান্না করা যায় না।
+I bought a small pot cheaply at Daiso.	Daiso থেকে একটা ছোট হাঁড়ি সস্তায় কিনেছি।
+Daiso	Daiso (সস্তা জিনিসের দোকান)
+Naengmyeon noodles are long, so they cut them with scissors.	নেংমিয়নের নুডলস লম্বা, তাই কাঁচি দিয়ে কেটে দেয়।
+cold noodles	ঠান্ডা নুডলস
+scissors	কাঁচি
+Please put an egg in the ramyeon.	রামিয়নে একটা ডিম দিয়ে দিন।
+If you catch a cold, you can buy cold medicine at the pharmacy.	সর্দি লাগলে ফার্মেসি থেকে সর্দির ওষুধ কেনা যায়।
+Washing your hands often can prevent colds.	ঘনঘন হাত ধুলে সর্দি প্রতিরোধ করা যায়।
+Wash fruit well before eating it.	ফল ভালো করে ধুয়ে খান।
+Wear a mask on days with a lot of fine dust.	ধুলিকণা বেশি থাকলে মাস্ক পরুন।
+to wear (a mask, a hat)	পরা (মাস্ক, টুপি)
+In summer, you need to drink enough water.	গরমে যথেষ্ট পানি খেতে হয়।
+I sent a birthday message for my friend to the campus radio station.	বিশ্ববিদ্যালয়ের রেডিওতে বন্ধুর জন্মদিনের শুভেচ্ছা পাঠিয়েছি।
+broadcasting station	সম্প্রচার কেন্দ্র
+If life away from home is hard, visit the international student counseling center.	বাড়ি থেকে দূরে থাকা কষ্টের হলে বিদেশি শিক্ষার্থী পরামর্শ কেন্দ্রে যান।
+a place away from home	বাড়ি থেকে দূরের জায়গা (প্রবাস)
+Add me as a friend with my KakaoTalk ID.	আমার KakaoTalk ID দিয়ে আমাকে বন্ধু হিসেবে যোগ করুন।
+adding	যোগ করা
+In the language exchange, I teach English and learn Korean.	ভাষা বিনিময়ে আমি ইংরেজি শেখাই আর কোরিয়ান শিখি।
+I gave my professor a thank-you card.	আমি অধ্যাপককে একটা ধন্যবাদ কার্ড দিয়েছি।
+thanks	কৃতজ্ঞতা
+Food waste must be thrown out separately.	খাবারের বর্জ্য আলাদা করে ফেলতে হয়।
+Official trash bags are sold at convenience stores and supermarkets.	নির্ধারিত ময়লার ব্যাগ সুবিধার দোকান আর সুপারমার্কেটে বিক্রি হয়।
+Drain the water from food waste before throwing it out.	খাবারের বর্জ্যের পানি ঝরিয়ে তারপর ফেলুন।
+moisture	আর্দ্রতা, পানি
+Wash plastic containers and put them in the recycling.	প্লাস্টিকের পাত্র ধুয়ে পুনর্ব্যবহারে দিন।
+container	পাত্র
+If you dump trash just anywhere, you have to pay a fine.	যেখানে-সেখানে ময়লা ফেললে জরিমানা দিতে হয়।
+anywhere	যেখানে-সেখানে
+When you call customer service, you can get help in English too.	গ্রাহকসেবা কেন্দ্রে ফোন করলে ইংরেজিতেও সাহায্য পাওয়া যায়।
+If there's a problem with the product, you can exchange it within a week.	পণ্যে সমস্যা থাকলে এক সপ্তাহের মধ্যে বদলানো যায়।
+You can track your delivery in the app.	ডেলিভারি অ্যাপে ট্র্যাক করা যায়।
+lookup	খোঁজ, যাচাই
+Book career counseling at the student counseling center.	ক্যারিয়ার পরামর্শের জন্য ছাত্র পরামর্শ কেন্দ্রে বুক করুন।
+If your Wi-Fi connection drops, log in again.	ওয়াই-ফাই সংযোগ কেটে গেলে আবার লগ ইন করুন।
+to be cut off	কেটে যাওয়া
+Convenience store lunch boxes are cheap and filling.	সুবিধার দোকানের লাঞ্চবক্স সস্তা আর পেট ভরে।
+amount	পরিমাণ
+If you ask for more side dishes, they give them for free.	আরও সাইড ডিশ চাইলে বিনামূল্যে দেয়।
+You can use campus Wi-Fi for free with your student ID number.	ক্যাম্পাসের ওয়াই-ফাই ছাত্র নম্বর দিয়ে বিনামূল্যে চলে।
+You can send parcels at a convenience store.	সুবিধার দোকান থেকে পার্সেল পাঠানো যায়।
+International students must take a law education session at the start of the semester.	বিদেশি শিক্ষার্থীদের সেমিস্টারের শুরুতে আইন বিষয়ক শিক্ষা নিতেই হয়।
+beginning	শুরু
+If you can't reach me, please leave a text.	যোগাযোগ করতে না পারলে মেসেজ রেখে দিন।
+If the lecture room changes, check the e-learning notice.	ক্লাসরুম বদলালে ই-লার্নিংয়ের নোটিশ দেখুন।
+Scholarship documents have to be submitted as PDF files.	বৃত্তির কাগজপত্র PDF ফাইলে জমা দিতে হয়।
+Many restaurants are closed during the Seollal holiday.	সল্লাল (কোরিয়ান নববর্ষ) ছুটিতে অনেক রেস্তোরাঁ বন্ধ থাকে।
+Book holiday train tickets a month in advance.	উৎসবের ট্রেনের টিকিট এক মাস আগে বুক করুন।
+To send a package home, go to the post office.	দেশে পার্সেল পাঠাতে ডাকঘরে যান।
+package	পার্সেল (প্যাকেট)
+If the visa extension documents are complicated, ask the international office.	ভিসা বাড়ানোর কাগজপত্র জটিল হলে আন্তর্জাতিক অফিসে জিজ্ঞেস করুন।
+With a Hi-pass, you pay tolls automatically.	Hi-pass থাকলে টোল নিজে থেকেই কেটে যায়।
+Hi-pass (toll card)	Hi-pass (স্বয়ংক্রিয় টোল কার্ড)
+International students must sign up for health insurance.	বিদেশি শিক্ষার্থীদের স্বাস্থ্য বিমা করা বাধ্যতামূলক।
+compulsorily	বাধ্যতামূলকভাবে
+The Jeonju International Film Festival is held every May.	জনজু আন্তর্জাতিক চলচ্চিত্র উৎসব প্রতি বছর মে মাসে হয়।
+Jeonju International Film Festival	জনজু আন্তর্জাতিক চলচ্চিত্র উৎসব
+If you take part in the Korean speech contest, you can get a prize.	কোরিয়ান বক্তৃতা প্রতিযোগিতায় অংশ নিলে পুরস্কার পাওয়া যায়।
+Which restaurant is popular with students these days?	ইদানীং শিক্ষার্থীদের মধ্যে কোন রেস্তোরাঁ জনপ্রিয়?
+If mail piles up, the management office throws it out.	চিঠিপত্র জমে গেলে ব্যবস্থাপনা অফিস ফেলে দেয়।
+mail	চিঠিপত্র, ডাক
+It snowed, so the roads are slippery.	তুষার পড়েছে, রাস্তা পিচ্ছিল।
+During exam period, the shuttle bus runs late into the night.	পরীক্ষার সময় শাটল বাস গভীর রাত পর্যন্ত চলে।
+Watch out for voice phishing calls.	ফোন প্রতারণা (ভয়েস ফিশিং) থেকে সাবধান।
+voice phishing	ফোন প্রতারণা (ভয়েস ফিশিং)
+You can find bus routes in KakaoMap.	বাসের রুট KakaoMap-এ খুঁজে পাওয়া যায়।
+I connected my phone to the school Wi-Fi.	আমি ফোনটা বিশ্ববিদ্যালয়ের ওয়াই-ফাইয়ে যুক্ত করেছি।
+My part-time hours decreased, so my pay went down too.	খণ্ডকালীন কাজের ঘণ্টা কমায় বেতনও কমেছে।
+Jeonju city bus fares are cheaper if you pay by card.	জনজু শহরের বাসভাড়া কার্ডে দিলে সস্তা।
+I'm really looking forward to this semester's classes.	এই সেমিস্টারের ক্লাসগুলোর জন্য আমি সত্যিই অপেক্ষা করছি।
+I handed in an application for the Korean speech contest.	কোরিয়ান বক্তৃতা প্রতিযোগিতার আবেদন জমা দিয়েছি।
+If you win the grand prize in the speech contest, you get a scholarship.	বক্তৃতা প্রতিযোগিতায় সেরা পুরস্কার পেলে বৃত্তি দেয়।
+University students can get movie discounts in this app.	বিশ্ববিদ্যালয়ের শিক্ষার্থীরা এই অ্যাপে সিনেমায় ছাড় পায়।
+to get a discount	ছাড় পাওয়া
+When you send an email, write your name and student number in the subject line.	ইমেইল পাঠানোর সময় বিষয়ে নাম আর ছাত্র নম্বর লিখুন।
+I got a culture gift certificate at the contest and bought books with it.	প্রতিযোগিতায় সংস্কৃতি উপহার ভাউচার পেয়ে তা দিয়ে বই কিনেছি।
+At the end of October, we go to Naejangsan to see the autumn leaves.	অক্টোবরের শেষে আমরা শরতের পাতা দেখতে নেজাং পাহাড়ে যাই।
+Naejangsan Mountain	নেজাং পাহাড়
+The southern regions are less cold even in winter.	দক্ষিণাঞ্চলে শীতেও তেমন ঠান্ডা নয়।
+Final exams are in mid-June.	চূড়ান্ত পরীক্ষা জুনের মাঝামাঝি।
+Moaksan Mountain has a lot of hikers on weekends, so go early.	মোআক পাহাড়ে সপ্তাহান্তে অনেক পর্বতারোহী থাকে, আগে যান।
+You can send money overseas with your bank app.	ব্যাংকের অ্যাপ দিয়ে বিদেশে টাকা পাঠানো যায়।
+I sent the assignment file by email.	অ্যাসাইনমেন্টের ফাইল ইমেইলে পাঠিয়েছি।
+I had my battery replaced at the phone service center.	ফোনের সার্ভিস সেন্টারে ব্যাটারি বদলেছি।
+Are meals included in the dorm fee?	হোস্টেলের খরচে কি খাবারের খরচ ধরা আছে?
+food expenses	খাবারের খরচ
+During a heat wave, I escape the heat at the library or a café.	দাবদাহে আমি লাইব্রেরি বা ক্যাফেতে গরম থেকে বাঁচি।
+When a heavy rain warning is issued, don't go outside.	ভারী বৃষ্টির সতর্কতা থাকলে বাইরে যাবেন না।
+heavy rain	ভারী বৃষ্টি
+Government scholarship students don't pay tuition.	সরকারি বৃত্তির শিক্ষার্থীরা টিউশন ফি দেয় না।
+In summer, rest in the shade and drink water.	গরমে ছায়ায় বিশ্রাম নিন আর পানি খান।
+If you feel dizzy, go to the health center right away.	মাথা ঘুরলে সঙ্গে সঙ্গে স্বাস্থ্যকক্ষে যান।
+Foreigners can also get a membership card at the city library.	বিদেশিরাও নগর গ্রন্থাগারে সদস্য কার্ড করতে পারে।
+The beginner class meets on Mondays and Wednesdays.	প্রাথমিক স্তরের ক্লাস সোম আর বুধবার হয়।
+to have class	ক্লাস হওয়া
+If you get TOPIK level 3, you can enter the intermediate class.	TOPIK ৩ স্তর পেলে মাধ্যমিক স্তরের ক্লাসে যাওয়া যায়।
+Class materials were posted in our class group chat.	ক্লাসের গ্রুপ চ্যাটে পড়ার উপকরণ দেওয়া হয়েছে।
+Applications are first-come, first-served, so hurry.	আবেদন আগে এলে আগে পাবেন ভিত্তিতে, তাড়াতাড়ি করুন।
+first-come, first-served	আগে এলে আগে পাবেন
+If you take part in the event, you can earn volunteer hours.	অনুষ্ঠানে অংশ নিলে স্বেচ্ছাসেবার ঘণ্টা পাওয়া যায়।
+to participate	অংশ নেওয়া
+In Jeonju, you can try making traditional hanji paper.	জনজুতে ঐতিহ্যবাহী হানজি কাগজ বানানোর অভিজ্ঞতা নেওয়া যায়।
+traditional Korean paper	ঐতিহ্যবাহী কোরিয়ান কাগজ (হানজি)
+Don't take photos during the performance.	অনুষ্ঠানের সময় ছবি তুলবেন না।
+Graduation works are displayed in the school gallery.	স্নাতকের শিল্পকর্ম বিশ্ববিদ্যালয়ের গ্যালারিতে প্রদর্শিত হয়।
+gallery	গ্যালারি
+National museums have free admission.	জাতীয় জাদুঘরে প্রবেশ বিনামূল্যে।
+national	জাতীয়
+You can't use disposable cups inside a café.	ক্যাফের ভেতরে একবার ব্যবহারের কাপ ব্যবহার করা যায় না।
+When signing a studio lease, be sure to check the deposit and monthly rent.	রুম ভাড়ার চুক্তি করার সময় জামানত আর মাসিক ভাড়া অবশ্যই দেখে নিন।
+The school has a mentoring system where seniors help new students.	বিশ্ববিদ্যালয়ে সিনিয়ররা নতুনদের সাহায্য করে এমন মেন্টরিং ব্যবস্থা আছে।
+mentoring	মেন্টরিং
+If you bring your own cup, they give you a discount on coffee.	নিজের কাপ আনলে কফিতে ছাড় দেয়।
+price of coffee	কফির দাম
+I use the air conditioner less to cut down on the electricity bill.	বিদ্যুৎ বিল কমাতে আমি এসি কম চালাই।
+Minha learned how to register for courses from an older male member of her club.	মিনহা ক্লাবের এক সিনিয়র ভাইয়ের কাছ থেকে কোর্স নিবন্ধনের নিয়ম শিখেছে।
+I want to join a K-pop dance club.	আমি K-pop নাচের ক্লাবে যোগ দিতে চাই।
+K-pop	K-pop
+It's hot during the day but chilly at night.	দিনে গরম, কিন্তু রাতে শীত শীত।
+to be chilly	শীত শীত লাগা
+In an apartment, don't run the washing machine at night.	অ্যাপার্টমেন্টে রাতে ওয়াশিং মেশিন চালাবেন না।
+I played games with friends at a PC café.	বন্ধুদের সঙ্গে পিসি ক্যাফেতে গেম খেলেছি।
+PC café	পিসি ক্যাফে (PC bang)
+Always wash your hands after using the restroom.	টয়লেট ব্যবহারের পর অবশ্যই হাত ধুবেন।
+I built up work experience with an internship during vacation.	ছুটিতে ইন্টার্নশিপ করে কাজের অভিজ্ঞতা জমিয়েছি।
+It's festival day, so the school mood is exciting.	আজ উৎসবের দিন, বিশ্ববিদ্যালয়ের পরিবেশ খুব প্রাণবন্ত।
+A famous singer came to the festival, so it was really crowded.	উৎসবে বিখ্যাত গায়ক এসেছিলেন, তাই প্রচুর ভিড় ছিল।
+At the karaoke, I sang while looking at the lyrics.	কারাওকেতে গানের কথা দেখে দেখে গেয়েছি।
+When things are hard, my friends' support gives me strength.	কঠিন সময়ে বন্ধুদের উৎসাহ আমাকে শক্তি দেয়।
+cheering, support	উৎসাহ, সমর্থন
+At night, walk on well-lit streets.	রাতে আলোকিত রাস্তায় হাঁটুন।
+I'm a Jeonbuk Hyundai fan, so I go to see their games.	আমি জনবুক হুন্দাইয়ের ভক্ত, তাই খেলা দেখতে যাই।
+Jeonbuk Hyundai (soccer team)	জনবুক হুন্দাই (ফুটবল দল)
+In spring, there's a lot of fine dust, so I wear a mask.	বসন্তে ধুলিকণা বেশি, তাই মাস্ক পরি।
+When I miss my family, I make a video call.	পরিবারের কথা মনে পড়লে ভিডিও কল করি।
+My close friend graduated, so I'm a little sad.	আমার কাছের বন্ধু স্নাতক হয়ে চলে গেছে, তাই একটু মন খারাপ।
+I tried shooting a gun for the first time at a shooting range.	শুটিং রেঞ্জে প্রথমবার বন্দুক চালিয়ে দেখেছি।
+shooting range	শুটিং রেঞ্জ
+Please keep your phone on silent in the library.	লাইব্রেরিতে ফোন সাইলেন্ট রাখুন।
+I practice pronunciation by imitating the way drama actors talk.	নাটকের অভিনেতাদের কথা বলার ধরন নকল করে উচ্চারণ অনুশীলন করি।
+way of speaking	কথা বলার ধরন
+Bungeoppang is shaped like a fish.	বুংওপ্পাং মাছের আকৃতির।
+fish-shaped bread	মাছের আকৃতির পিঠা
+Jeonju is especially famous for bibimbap.	জনজু বিশেষ করে বিবিমবাপের জন্য বিখ্যাত।
+This medicine is strong, so take it after eating.	এই ওষুধ কড়া, খাবারের পরে খান।
+Pick the classes you like and apply.	পছন্দের ক্লাস বেছে আবেদন করুন।
+When I have a morning class, I get up at seven.	সকালে ক্লাস থাকলে আমি সাতটায় উঠি।
+If you wear hanbok, you can enter Gyeonggijeon for free.	হানবক পরলে গিয়ংগিজনে বিনামূল্যে ঢোকা যায়।
+Gyeonggijeon Shrine	গিয়ংগিজন মন্দির
+I'm looking for study group members.	আমি স্টাডি গ্রুপের সদস্য খুঁজছি।
+study group	স্টাডি গ্রুপ
+Jeonju University has international students from many countries around the world.	জনজু বিশ্ববিদ্যালয়ে বিশ্বের নানা দেশ থেকে আসা বিদেশি শিক্ষার্থী আছে।
+I did my assignment at a café with a nice atmosphere.	ভালো পরিবেশের এক ক্যাফেতে অ্যাসাইনমেন্ট করেছি।
+My password changed, so I logged in again.	পাসওয়ার্ড বদলেছে, তাই আবার লগ ইন করেছি।
+Visa applications require different documents at each stage.	ভিসার আবেদনে প্রতিটি ধাপে আলাদা কাগজপত্র লাগে।
+I was shy at first, but now I order well in Korean.	প্রথমে লজ্জা লাগত, কিন্তু এখন কোরিয়ানে ভালোভাবে অর্ডার দিই।
+I asked my roommate what food they like.	রুমমেটকে জিজ্ঞেস করেছি কী খাবার পছন্দ।
+To get to school, a bike is faster than the bus.	বিশ্ববিদ্যালয়ে যেতে সাইকেল বাসের চেয়ে দ্রুত।
+When you go on a trip, pack your bag light.	ভ্রমণে গেলে ব্যাগ হালকা করে গোছান।
+In summer, I keep the dorm air conditioner on all day.	গরমে আমি হোস্টেলের এসি সারাদিন চালাই।
+I texted my parents that I love them.	বাবা-মাকে মেসেজে লিখেছি যে তাঁদের ভালোবাসি।
+Follow the arrows on the floor and you'll reach the exit.	মেঝের তীরচিহ্ন ধরে এগোলে বের হওয়ার পথ পাবেন।
+To celebrate getting the scholarship, dinner's on me.	বৃত্তি পাওয়ার খুশিতে আজ রাতের খাবার আমার পক্ষ থেকে।
+commemoration	স্মরণ, উদযাপন
+In group study, we learn a lot from each other.	দল বেঁধে পড়লে আমরা একে অপরের কাছ থেকে অনেক শিখি।
+In an interview, answer in a gentle tone.	সাক্ষাৎকারে নরম সুরে উত্তর দিন।
+I bought a cheap plane ticket to Japan for the vacation.	ছুটির জন্য জাপানের সস্তা বিমান টিকিট কিনেছি।
+I worked up the courage to talk to a Korean friend first.	সাহস করে এক কোরিয়ান বন্ধুর সঙ্গে আগে কথা শুরু করেছি।
+to work up (courage)	(সাহস) করা
+to start a conversation	কথা শুরু করা
+Whoever comes first saves the seats.	যে আগে আসে, সে আসন রেখে দেয়।
+The festival fireworks were really spectacular.	উৎসবের আতশবাজি সত্যিই চমৎকার ছিল।
+fireworks	আতশবাজি
+I learn Korean songs by watching music videos.	মিউজিক ভিডিও দেখে কোরিয়ান গান শিখি।

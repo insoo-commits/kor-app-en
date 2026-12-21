@@ -19607,7 +19607,6 @@ upstairs	yuqori qavat
 will (formal)	qilaman (rasmiy)
 without permission	ruxsatsiz
 yeah (casual)	ha (norasmiy)
-# v1.70.2: 2–3 line lesson intros (v1.68.0) in this language
 These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	Bular hangulning oltita asosiy unlisi. Unlini yolgʻiz yozganda oldiga talaffuz qilinmaydigan ㅇ qoʻying. Audioni bir necha marta tinglang va har bir soʻzni soʻzlovchidan keyin ovoz chiqarib ayting.
 These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	Bular ㅐ va ㅔ. Hozir koreyslar bu ikki tovushni deyarli bir xil aytishadi. Audioni bir necha marta tinglang va har bir soʻzni soʻzlovchidan keyin ovoz chiqarib ayting.
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	Asosiy unliga yana bitta chiziq qoʻshsangiz, oldiga [y] tovushi qoʻshiladi (oʻzbekcha "yaxshi" dagi kabi). Audioni bir necha marta tinglang va har bir soʻzni soʻzlovchidan keyin ovoz chiqarib ayting.
@@ -19903,7 +19902,6 @@ These endings go on places that do the work of the country or the local area. Kn
 "전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" elektr degani, oʻzbekchadagi "elektr" kabi. U elektr bilan ishlaydigan narsalar nomlarida bor. Bu qismni bilsangiz, koʻplab yangi soʻzlarning ma'nosini taxmin qila olasiz.
 Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	"하다" li baʼzi soʻzlar harakatni emas, holatni bildiradi. Ular oʻzbekchadagi sifatlarga (toza, tinch) oʻxshaydi. Bu qismni bilsangiz, koʻplab yangi soʻzlarning ma'nosini taxmin qila olasiz.
 We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	K8 dagi adashtiriladigan juftliklarni bir joyga yigʻdik. Jadvalga qarab, har birini nima uchun tanlaganingizni aytib koʻring. Misol gaplarni solishtirib, har bir soʻz qachon ishlatilishini koʻring.
-# v1.70.2: pair labels, tables and quiz texts that still showed English
 너 you	너 sen
 you	sen
 자 ruler	자 chizgʻich
@@ -19966,7 +19964,6 @@ borrowing	olish (qarzga)
 반납 returning	반납 qaytarish
 returning	qaytarish
 위층 upstairs	위층 yuqori qavat
-upstairs	yuqori qavat
 아래층 downstairs	아래층 pastki qavat
 downstairs	pastki qavat
 합격 passing	합격 oʻtish
@@ -20991,3 +20988,585 @@ Yes, great. Thanks for being thoughtful.	Ha, juda yaxshi. E'tiboringiz uchun rah
 to care about	e'tibor bermoq, qayg'urmoq
 Not at all. We should respect each other's cultures. If you need a prayer room, I'll show you.	Arzimaydi. Bir-birimizning madaniyatimizni hurmat qilishimiz kerak-da. Namozxona kerak bo'lsa, ko'rsatib qo'yaman.
 Thank you. See you later then.	Rahmat. Unda keyinroq ko'rishamiz.
+Course registration starts at 10 a.m.	Fanlarga roʻyxatdan oʻtish ertalab soat 10 da boshlanadi.
+I asked the professor about the consultation schedule.	Professordan maslahat jadvali haqida soʻradim.
+When is the report deadline?	Hisobotni topshirish muddati qachongacha?
+You can see the timetable on the school website.	Dars jadvalini maktab saytida koʻrishingiz mumkin.
+If there's a problem, contact the department office.	Muammo boʻlsa, kafedra ofisiga murojaat qiling.
+Dorm residents get a discount at the dorm cafeteria.	Yotoqxonada yashovchilar yotoqxona oshxonasida chegirma oladi.
+If there's no hot water, tell the management office.	Issiq suv kelmasa, boshqaruv xonasiga ayting.
+The internet doesn't work during the inspection.	Tekshiruv vaqtida internet ishlamaydi.
+to work, to be possible	ishlamoq, mumkin boʻlmoq
+During the drill, be sure to check where the emergency exits are.	Mashgʻulot paytida favqulodda chiqish joyini albatta tekshiring.
+The stairs are slippery, so go down slowly.	Zinapoya sirpanchiq, sekin tushing.
+This festival starts next Wednesday.	Bu festival keyingi chorshanbadan boshlanadi.
+Minha invited me to her housewarming party.	Minha meni uy toʻyiga taklif qildi.
+We sell food from our country at the international students' booth.	Xorijiy talabalar stendida oʻz mamlakatimiz taomlarini sotamiz.
+The performance is at the main sports field at 7 p.m.	Konsert katta stadionda kechki soat 7 da boʻladi.
+I couldn't go to class for three days because of a cold.	Shamollab qolganim uchun uch kun darsga bora olmadim.
+You can see the cafeteria menu in the app.	Oshxona menyusini ilovada koʻrishingiz mumkin.
+The vegetarian menu is in line number two.	Vegetarian menyu ikkinchi qatorda.
+About how much is a studio apartment around here?	Bu atrofdagi bir xonali ijara uy taxminan qancha turadi?
+The school shuttle bus doesn't run on weekends.	Maktab avtobusi dam olish kunlari qatnamaydi.
+They give you a discount if you show your student ID.	Talaba guvohnomasini koʻrsatsangiz, chegirma qilib berishadi.
+You take the shuttle bus in front of the main gate.	Maktab avtobusiga asosiy darvoza oldidan chiqasiz.
+The shuttle bus departs every 15 minutes.	Maktab avtobusi har 15 daqiqada joʻnaydi.
+The school gym is free for students.	Maktab sport zali talabalar uchun bepul.
+You can get off at the Jeonju University stop.	Jeonju universiteti bekatida tushsangiz boʻladi.
+Is the library open on public holidays, too?	Bayram kunlari kutubxona ham ochiqmi?
+I handed in the scholarship application to the department office.	Stipendiya arizasini kafedra ofisiga topshirdim.
+What does my grade average need to be to get a scholarship?	Stipendiya olish uchun oʻrtacha baho qancha boʻlishi kerak?
+You need 130 credits to graduate.	Bitirish uchun 130 kredit kerak.
+If you miss class four or more times, you get an F.	Darsga toʻrt martadan koʻp kelmasangiz, F olasiz.
+Check the course registration date in the notices.	Fanlarga yozilish sanasini eʼlonlardan tekshiring.
+The health center is on the first floor of the student center.	Tibbiyot xonasi talabalar markazining birinchi qavatida.
+student center	talabalar markazi
+International students can also get a free check-up at school.	Xorijiy talabalar ham maktabda bepul tibbiy koʻrikdan oʻtishi mumkin.
+The day before the presentation, I practiced with my friends.	Taqdimotdan bir kun oldin doʻstlarim bilan mashq qildim.
+Don't eat anything before the check-up.	Tibbiy koʻrikdan oldin hech narsa yemang.
+The scholarship results come out next week.	Stipendiya natijalari keyingi hafta chiqadi.
+New students must attend the orientation.	Yangi talabalar tanishtiruv tadbirida albatta qatnashishi kerak.
+A notice was posted in the group chat.	Guruh chatiga eʼlon qoʻyildi.
+KakaoTalk chat room	KakaoTalk chat xonasi
+I prepared a self-introduction before the interview.	Suhbatdan oldin oʻzimni tanishtirishga tayyorlandim.
+The international office is in the Star Center.	Xalqaro aloqalar ofisi Star Center binosida.
+office of international affairs	xalqaro aloqalar boʻlimi
+Sorry I couldn't keep in touch all this time.	Shu vaqtgacha bogʻlana olmaganim uchun kechirasiz.
+The library is recruiting student workers.	Kutubxona talaba-xodimlarni ishga olmoqda.
+Participants, please write your name and student number.	Ishtirokchilar, ismingiz va talaba raqamingizni yozing.
+student number	talaba raqami
+We teach each other Korean and English.	Biz bir-birimizga koreys va ingliz tilini oʻrgatamiz.
+I do a language exchange to improve my Korean.	Koreys tilimni yaxshilash uchun til almashinuvida qatnashaman.
+You can make Korean friends at the language exchange.	Til almashinuvida koreys doʻstlar orttirishingiz mumkin.
+The graduation ceremony is in February in the gym.	Bitiruv marosimi fevral oyida sport zalida boʻladi.
+If you're sick and can't attend class, send the professor an email.	Kasal boʻlib darsga qatnasha olmasangiz, professorga xat yuboring.
+You can rent a graduation gown at the department office.	Bitiruv libosini kafedra ofisidan ijaraga olish mumkin.
+You can print a certificate of enrollment at the self-service kiosk.	Oʻqish haqidagi maʼlumotnomani avtomat terminaldan chiqarib olish mumkin.
+enrollment	oʻqishda boʻlish
+self-service kiosk	hujjat beruvchi avtomat terminal
+to get (a document issued)	(hujjat) olmoq
+Congratulations on getting the scholarship!	Stipendiya olganingiz bilan tabriklayman!
+I saw a caterpillar on the tree in front of the dorm.	Yotoqxona oldidagi daraxtda qurtni koʻrdim.
+Myeongnan is made from fish eggs.	Myeongnan baliq uvildirigʻidan tayyorlanadi.
+salted pollock roe	tuzlangan mintay uvildirigʻi
+Class ended late, so I'm really hungry.	Dars kech tugadi, juda qornim och.
+Korean food is so good that I've gotten a little fat.	Koreys taomlari shunchalik mazaliki, biroz semirib qoldim.
+In spring, I often see butterflies on campus.	Bahorda kampusda tez-tez kapalaklarni koʻraman.
+You can't keep a rabbit in the dorm.	Yotoqxonada quyon boqish mumkin emas.
+My roommate keeps a small turtle.	Xonadoshim kichkina toshbaqa boqadi.
+I bought an umbrella at the convenience store.	Doʻkondan bitta soyabon sotib oldim.
+It takes five minutes to walk from the main gate to the library.	Asosiy darvozadan kutubxonagacha piyoda besh daqiqa ketadi.
+I was nervous before the presentation, so I ate a candy.	Taqdimotdan oldin hayajonlanib, bitta konfet yedim.
+Don't feed the ducks in the park in Jeonju.	Jeonjudagi bogʻda oʻrdaklarga ovqat bermang.
+I'm meeting my friend at the bench next to the pond.	Doʻstim bilan hovuz yonidagi oʻrindiqda uchrashamiz.
+bench	oʻrindiq (skameyka)
+I missed the last bus, so I took a taxi.	Oxirgi avtobusga ulgurmay, taksiga chiqdim.
+last bus	oxirgi avtobus
+When I first came to Korea, I was lonely and cried.	Koreyaga birinchi kelganimda yolgʻiz qolib yigʻladim.
+to be lonely	yolgʻiz boʻlmoq
+Take a number ticket and wait for your turn.	Navbat raqamini olib, navbatingizni kuting.
+to draw, to take out	tortib olmoq, chiqarmoq
+turn	navbat
+Please be quiet in the dorm after 11 p.m.	Kechki soat 11 dan keyin yotoqxonada jim boʻling.
+I got out of the rain at a bus stop with a roof.	Tomi bor bekatda yomgʻirdan panalandim.
+to avoid	qochmoq, panalanmoq
+The lecture room is on the fourth floor, so take the elevator up.	Auditoriya toʻrtinchi qavatda, liftda chiqing.
+I'm looking for a studio apartment not far from school.	Maktabdan uzoq boʻlmagan ijara xona qidiryapman.
+I fell asleep while doing my assignment and didn't hear the alarm.	Uy vazifasini qilayotib uxlab qolibman, budilnikni eshitmadim.
+I tried pork-bone soup at a restaurant.	Restoranda choʻchqa suyagidan qilingan shoʻrvani tatib koʻrdim.
+hangover soup	xumordan chiqaradigan shoʻrva
+If you cross the bridge over the Jeonju Stream, you'll reach Hanok Village.	Jeonju soyi ustidagi koʻprikdan oʻtsangiz, Hanok qishlogʻiga yetasiz.
+Jeonju Stream	Jeonju soyi
+Only cross the street when the light is green.	Faqat yashil chiroqda koʻchadan oʻting.
+green light	yashil chiroq
+The neighbor's dog barked, so I couldn't sleep.	Qoʻshnining iti hurgani uchun uxlay olmadim.
+next door	qoʻshni uy
+If your phone falls into water, turn it off right away.	Telefoningiz suvga tushib ketsa, darhol oʻchiring.
+I planted flower seeds during volunteer work.	Volontyorlik paytida gul urugʻlarini ekdim.
+volunteer work	volontyorlik faoliyati
+On Arbor Day, I planted trees with friends from my department.	Daraxt ekish kunida kafedradagi doʻstlarim bilan daraxt ekdim.
+Arbor Day	Daraxt ekish kuni
+Don't eat potatoes that have sprouted.	Unib chiqqan kartoshkani yemang.
+to come out, to grow	chiqmoq, unmoq
+On graduation day, I bought flowers and gave them to a senior.	Bitiruv kuni gul sotib olib, yuqori kurs talabasiga berdim.
+When the cherry blossoms bloom, the campus is really pretty.	Gilos (sakura) gullaganda kampus juda chiroyli boʻladi.
+My friends made me seaweed soup on my birthday.	Tugʻilgan kunimda doʻstlarim menga dengiz karami shoʻrvasini pishirishdi.
+Order a birthday cake from the bakery in advance.	Tugʻilgan kun tortini novvoyxonadan oldindan buyurtma qiling.
+bakery	novvoyxona
+Strawberries are delicious from winter to spring.	Qulupnay qishdan bahorgacha mazali boʻladi.
+If you go to Moaksan Mountain, you can see squirrels.	Moak togʻiga borsangiz, olmaxonlarni koʻrishingiz mumkin.
+Moaksan Mountain	Moak togʻi
+After the exam, I rested by walking on a forest path.	Imtihondan keyin oʻrmon yoʻlagida sayr qilib dam oldim.
+forest path	oʻrmon yoʻlagi
+If you go to Jeonju Zoo, you can see lions.	Jeonju hayvonot bogʻiga borsangiz, sherlarni koʻrishingiz mumkin.
+Jeonju Zoo	Jeonju hayvonot bogʻi
+If you see a mouse, tell the management office.	Sichqon koʻrsangiz, boshqaruv ofisiga ayting.
+At first, giving presentations in Korean was scary.	Avvaliga koreys tilida taqdimot qilish qoʻrqinchli edi.
+On my friend's birthday, we hid in the room and threw a surprise party.	Doʻstimning tugʻilgan kunida xonada yashirinib, kutilmagan bazm uyushtirdik.
+surprise party	kutilmagan bazm (syurpriz)
+If it snows a lot, the shuttle bus may be late.	Qor koʻp yogʻsa, maktab avtobusi kechikishi mumkin.
+The first snow came, so there are lots of snowmen on campus.	Birinchi qor yogʻdi, kampusda qorboboylar koʻp.
+first snow	birinchi qor
+Please give me bibimbap without carrots.	Menga sabzisiz bibimbap bering.
+During exam period, I'm in the library all day.	Imtihon davrida kun boʻyi kutubxonadaman.
+In winter, you really need a thick padded jacket.	Qishda qalin kurtka albatta kerak.
+padded jacket	qalin kurtka (paxtali kurtka)
+You can see monkeys only at the zoo.	Maymunlarni faqat hayvonot bogʻida koʻrish mumkin.
+I'm tall, so my friends call me a giraffe.	Men baland boʻyliman, shuning uchun doʻstlarim meni jirafa deyishadi.
+My throat hurt, so I bought throat lozenges at the pharmacy.	Tomogʻim ogʻrib, dorixonadan tomoq uchun pastilka oldim.
+throat lozenge	tomoq uchun pastilka
+In autumn, I went apple picking with friends.	Kuzda doʻstlarim bilan olma terishga bordik.
+For group assignments, we divide the work equally.	Guruh topshiriqlarida ishni teng boʻlamiz.
+I have many siblings, so we shared a room as kids.	Aka-uka, opa-singillarim koʻp, bolaligimizda bitta xonada yashaganmiz.
+to be young	yosh boʻlmoq
+My roommate is kind and often does the cleaning.	Xonadoshim mehribon, tez-tez xonani tozalab qoʻyadi.
+There's a swallow's nest under the eaves in Hanok Village.	Hanok qishlogʻida tom ostida qaldirgʻoch uyasi bor.
+eaves	tom chetidagi ayvon (bostirma)
+In Hanok Village, I bought a dipper made from a gourd.	Hanok qishlogʻida qovoqdan yasalgan choʻmich sotib oldim.
+gourd dipper	qovoq choʻmich
+I learned Korean by watching goblin stories in Korean dramas.	Koreys seriallaridagi dokkebi hikoyalarini koʻrib koreys tilini oʻrgandim.
+That brother and sister go to the same school.	U aka-singil bitta maktabda oʻqiydi.
+I handed out rice cakes to my friends on my birthday.	Tugʻilgan kunimda doʻstlarimga guruch keki (tteok) tarqatdim.
+folktale	xalq ertagi
+The mosquito was so fast that it got away.	Chivin shunchalik tez ediki, qochib ketdi.
+mosquito	chivin
+The sky is cloudy. Take an umbrella.	Osmon bulutli. Soyabon oling.
+to be cloudy	bulutli boʻlmoq
+If the Wi-Fi is slow, try turning the router off and on.	Wi-Fi sekin boʻlsa, routerni oʻchirib yoqib koʻring.
+router	router
+I'm playing in the inter-department soccer match.	Kafedralararo futbol oʻyinida qatnashaman.
+against	-ga qarshi
+I was late for class, so I ran to the lecture room.	Darsga kechikib, auditoriyaga yugurib bordim.
+to run (to)	yugurib bormoq
+The break is 10 minutes.	Tanaffus 10 daqiqa.
+If you memorize words steadily every day, the exam gets easier.	Har kuni muntazam soʻz yodlasangiz, imtihon osonlashadi.
+At a show in Hanok Village, I watched the woodcutter story as a play.	Hanok qishlogʻidagi tomoshada oʻtinchi haqidagi hikoyani spektakl sifatida koʻrdim.
+play	spektakl
+The campsite lends you an axe.	Lagerda bolta qarzga berishadi.
+campsite	lager (kemping joyi)
+Gold prices have gone up a lot these days.	Soʻnggi paytlarda oltin narxi ancha oshdi.
+price of gold	oltin narxi
+When you've made a mistake, it's best to be honest about it.	Xato qilganingizda, rostini aytgan maʼqul.
+to do wrong	xato qilmoq
+If you lose your student ID, go to the student support team.	Talaba guvohnomasini yoʻqotsangiz, talabalarni qoʻllab-quvvatlash boʻlimiga boring.
+student support team	talabalarni qoʻllab-quvvatlash boʻlimi
+The person on the 1,000-won bill is a famous scholar.	1000 vonlik pul qogʻozidagi odam mashhur olim.
+bill (money)	qogʻoz pul
+When hiking, there may be snakes, so stay on the trail.	Togʻga chiqqanda ilon boʻlishi mumkin, faqat soʻqmoqdan yuring.
+In Korea, the magpie is a welcome bird.	Koreyada zagʻizgʻon xush koʻriladigan qush.
+to be glad, welcome	xursand boʻlmoq, xush
+Calling 119 can save someone's life.	119 ga qoʻngʻiroq qilish odam hayotini saqlab qolishi mumkin.
+When the bell rings at the end of class, you can leave right away.	Dars tugash qoʻngʻirogʻi chalinsa, darhol chiqib ketishingiz mumkin.
+In winter, I put on lotion so my cheeks don't get chapped.	Qishda yuzim yorilmasligi uchun losyon surtaman.
+to get chapped	yorilmoq (teri)
+lotion	losyon
+I fell and got a bump on my forehead.	Yiqilib, peshonam gʻurra boʻldi.
+forehead	peshona
+During vacation, the dorm is as quiet as an empty house.	Taʼtilda yotoqxona boʻsh uydek jim.
+At the festival, international students sang on stage.	Festivalda xorijiy talabalar sahnada qoʻshiq aytdi.
+stage	sahna
+The four of us split the meal cost equally.	Ovqat pulini toʻrttamiz teng boʻlib toʻladik.
+If you go to the countryside near Jeonju, you can see cows.	Jeonju yaqinidagi qishloqqa borsangiz, sigirlarni koʻrasiz.
+In Korea, people give money gifts at weddings.	Koreyada toʻyga borganda pul sovgʻa qilishadi.
+wedding money gift	toʻy pul sovgʻasi
+In the city, there are too many lights to see the Milky Way well.	Shaharda chiroqlar koʻp, shuning uchun Somon yoʻli yaxshi koʻrinmaydi.
+Lots of crows fly onto campus these days.	Soʻnggi paytlarda kampusga koʻp qargʻalar uchib kelyapti.
+My eyes water when I chop onions.	Piyoz toʻgʻraganda koʻzimdan yosh chiqadi.
+The Fairy and the Woodcutter is a famous Korean folktale.	"Pari va oʻtinchi" mashhur koreys xalq ertagi.
+Deer are scared of noise, so approach them quietly.	Bugʻular shovqindan qoʻrqadi, sekin yaqinlashing.
+to be scared of	qoʻrqmoq
+to approach	yaqinlashmoq
+Hide your password so others can't see it.	Parolingizni boshqalar koʻrmasligi uchun yashiring.
+At a chicken place, you can order just the wings.	Tovuq restoranida faqat qanotlarni buyurtma qilish mumkin.
+chicken restaurant	qovurilgan tovuq restorani
+I miss food from home, so I often go to the Asian market.	Vatanimning taomlarini sogʻinganim uchun tez-tez Osiyo doʻkoniga boraman.
+In Hanok Village, you can see a terrace of sauce jars.	Hanok qishlogʻida sous xumlari turadigan joyni koʻrishingiz mumkin.
+terrace for sauce jars	sous xumlari turadigan supa
+If you make a hole in the wall, money is taken out of your deposit.	Devorni teshsangiz, garov pulidan pul ushlab qolinadi.
+to make (a hole)	(teshik) ochmoq
+After the rain, I saw a toad near the campus pond.	Yomgʻirdan keyin kampus hovuzi yonida qurbaqa koʻrdim.
+The department held a welcome party for new students.	Kafedra yangi talabalar uchun kutib olish bazmini oʻtkazdi.
+It's a pair activity, so do it with the person next to you.	Bu juftlik mashgʻuloti, yoningizdagi odam bilan bajaring.
+Korean dramas have many stories about daughters-in-law and mothers-in-law.	Koreys seriallarida kelin va qaynona haqida hikoyalar koʻp.
+I felt like I was going to fart in class, so I went to the restroom.	Darsda yel chiqarib yuboradigandek boʻlib, hojatxonaga bordim.
+Jinha's older sister goes to her father-in-law's house for the holidays.	Jinhaning opasi bayramlarda qaynotasinikiga boradi.
+home (polite)	uy (hurmat shakli)
+If the building shakes in an earthquake, get under a desk.	Zilzilada bino silkinsa, stol tagiga kiring.
+Even after marriage, Korean women visit their parents' home on holidays.	Koreys ayollari turmush qurgandan keyin ham bayramlarda ota-onasinikiga boradi.
+To see the sea from Jeonju, people go to Gunsan or Buan.	Jeonjudan dengizni koʻrish uchun Gunsan yoki Buanga borishadi.
+Gunsan	Gunsan
+Buan	Buan
+If you get sick, don't just put up with it; go to the hospital.	Kasal boʻlsangiz, chidab yurmang; kasalxonaga boring.
+to get (sick)	(kasal) boʻlmoq
+to endure	chidamoq
+The day after drinking, give your liver a rest.	Ichkilik ichgan kunning ertasi jigaringizga dam bering.
+You can see soft-shelled turtles in ponds, but don't touch them.	Hovuzlarda yumshoq toshbaqalarni koʻrish mumkin, lekin ularga tegmang.
+To go from Jeju Island to the mainland, people take a plane.	Jeju orolidan materikka samolyotda borishadi.
+Jeju Island	Jeju oroli
+I'm a first-year student in the Business Administration department.	Men biznes boshqaruvi kafedrasining birinchi kurs talabasiman.
+When a parcel arrives, you get a text message.	Posilka kelsa, SMS keladi.
+How often does the school shuttle bus come?	Maktab avtobusi qanchalik tez-tez keladi?
+My phone bill comes to about 30,000 won a month.	Telefon toʻlovim oyiga taxminan 30 000 von.
+I'm learning taekwondo at the gym in front of the school.	Maktab oldidagi zalda taekvondo oʻrganyapman.
+Could I get the receipt, please?	Chekni bering, iltimos.
+Please make it not spicy.	Achchiq qilmang, iltimos.
+Is it OK if I open the window?	Derazani ochsam boʻladimi?
+At restaurants, water is self-service.	Restoranlarda suv oʻz-oʻziga xizmat.
+I'm looking for the exchange student office. Where is it?	Almashinuv talabalari ofisini qidiryapman. U qayerda?
+exchange student	almashinuv talabasi
+Does this T-shirt come in other colors?	Bu futbolkaning boshqa rangi bormi?
+If you take the blue bus, it goes to Jeonju University.	Koʻk avtobusga chiqsangiz, Jeonju universitetiga boradi.
+Can I try these clothes on?	Bu kiyimni kiyib koʻrsam boʻladimi?
+If the size doesn't fit, can I exchange it?	Oʻlcham toʻgʻri kelmasa, almashtirsa boʻladimi?
+In Seoul, I top up my transit card at the subway station.	Seulda transport kartamni metro bekatida toʻldiraman.
+Come in through the main gate and go straight, and you'll see the Star Center.	Asosiy darvozadan kirib toʻgʻri yursangiz, Star Center koʻrinadi.
+It takes about a month to get your alien registration card.	Xorijiy fuqaro roʻyxat kartasini olish uchun taxminan bir oy ketadi.
+Stand on the right when getting on the subway.	Metroda oʻng tomonda turing.
+On the escalator, the left side is for people walking.	Eskalatorda chap tomon yurib ketayotganlar uchun.
+escalator	eskalator
+You can book the hospital in the app.	Kasalxonaga ilova orqali yozilishingiz mumkin.
+If anything is inconvenient, tell me anytime.	Noqulay narsa boʻlsa, istalgan vaqt ayting.
+anytime	istalgan vaqt
+to cover	yopmoq, toʻsmoq
+Morning classes start at nine.	Ertalabki darslar soat toʻqqizda boshlanadi.
+The student cafeteria is closed on weekends.	Talabalar oshxonasi dam olish kunlari yopiq.
+International students need permission from the immigration office to work part-time.	Xorijiy talabalar ishlashi uchun immigratsiya idorasining ruxsati kerak.
+You can get a student discount at the movie theater.	Kinoteatrda talabalar chegirmasini olishingiz mumkin.
+I'm meeting my language exchange partner at a café.	Til almashinuvi sherigim bilan kafeda uchrashaman.
+On holidays, you have to book train tickets early.	Bayramlarda poyezd chiptasini erta band qilish kerak.
+Pick up parcels from the parcel lockers on the dorm's first floor.	Posilkalarni yotoqxonaning birinchi qavatidagi posilka shkafidan oling.
+parcel locker	posilka shkafi
+I sent money to the wrong account by mistake.	Pulni adashib boshqa hisobga yuborib qoʻydim.
+When I moved, I got empty boxes from the supermarket.	Koʻchganimda supermarketdan boʻsh qutilar oldim.
+If your luggage is heavy, send it by courier.	Yukingiz ogʻir boʻlsa, kuryer orqali yuboring.
+Be careful when you go out alone at night.	Kechasi yolgʻiz yurganda ehtiyot boʻling.
+Order at the kiosk and wait.	Kioskda buyurtma berib, kuting.
+One iced Americano, please.	Bitta muzli amerikano, iltimos.
+iced Americano	muzli amerikano
+Rooms in the exchange student dorm are a bit bigger.	Almashinuv talabalari yotoqxonasida xonalar biroz kattaroq.
+It's best to boil tap water before drinking it.	Vodoprovod suvini qaynatib ichgan maʼqul.
+tap water	vodoprovod suvi
+You can buy a transit card at a convenience store.	Transport kartasini doʻkondan sotib olishingiz mumkin.
+With your residence card, you can open a phone plan.	Roʻyxat kartangiz boʻlsa, telefon raqami ochishingiz mumkin.
+to activate (a phone)	(telefon raqamini) faollashtirmoq
+My phone screen cracked, so I went to the repair center.	Telefon ekranim sinib, taʼmirlash markaziga bordim.
+repair center	taʼmirlash markazi
+If you suddenly get sick, call 119.	Toʻsatdan kasal boʻlib qolsangiz, 119 ga qoʻngʻiroq qiling.
+My room light broke, so I asked the management office to fix it.	Xonamdagi chiroq buzilib, boshqaruv xonasidan tuzatib berishni soʻradim.
+If something is worrying you, try the school counseling center.	Tashvishingiz boʻlsa, maktabning maslahat markaziga boring.
+When you move, you have to report your change of address.	Koʻchsangiz, manzil oʻzgarganini bildirishingiz kerak.
+Are there cheap studio apartments near the school?	Maktab yaqinida arzon ijara xona bormi?
+During vacation, you can leave your things in the dorm storage room.	Taʼtilda narsalaringizni yotoqxona omboriga qoldirishingiz mumkin.
+storage room	ombor
+My living expenses weren't enough, so I started a part-time job.	Yashash xarajatlarim yetmay, ishlashni boshladim.
+People often buy toilet paper or detergent as housewarming gifts.	Uy toʻyiga sovgʻa sifatida koʻpincha tualet qogʻozi yoki kir yuvish vositasi olishadi.
+Everyone, the midterm exam is next week.	Hammaga, keyingi hafta oraliq imtihon bor.
+If you're late for class, come in quietly through the back door.	Darsga kechiksangiz, orqa eshikdan jimgina kiring.
+back door	orqa eshik
+Being late three times counts as one absence.	Uch marta kechikish bir marta qoldirish hisoblanadi.
+After class, I went to the professor's office and asked a question.	Darsdan keyin professorning xonasiga borib savol berdim.
+I introduced myself in Korean at the part-time job interview.	Ish suhbatida oʻzimni koreys tilida tanishtirdim.
+Please open the textbook to page 20.	Darslikning 20-sahifasini oching.
+Open your laptops and check attendance.	Noutbuklaringizni ochib, davomatni tekshiring.
+Listen to the professor's pronunciation and repeat it.	Professorning talaffuzini tinglab, takrorlang.
+Before the interview, I practiced speaking with a friend.	Suhbatdan oldin doʻstim bilan gapirishni mashq qildim.
+Upload your homework to the e-learning site.	Uy vazifasini e-learning saytiga yuklang.
+e-learning	masofaviy taʼlim (e-learning)
+Always double-check sentences translated by a translation app.	Tarjima ilovasida tarjima qilingan gaplarni albatta qayta tekshiring.
+translator (app)	tarjima ilovasi
+The assignment must be handed in by midnight Friday.	Topshiriq juma kuni yarim tungacha topshirilishi kerak.
+midnight	yarim tun
+If you have a TOPIK score, you can get a scholarship.	TOPIK balingiz boʻlsa, stipendiya olishingiz mumkin.
+We decided to finish the group assignment by this week.	Guruh topshirigʻini shu haftada tugatishga kelishdik.
+Put your phone in your bag during the exam.	Imtihon paytida telefoningizni sumkaga soling.
+In the TOPIK listening section, you have to focus from the start.	TOPIK tinglashda boshidan diqqatni jamlash kerak.
+to focus	diqqatni jamlamoq
+There isn't enough time for the reading test.	Oʻqish imtihoniga vaqt yetmaydi.
+On the TOPIK answer sheet, write with a computer-marking pen, not a pencil.	TOPIK javoblar varaqasiga qalam bilan emas, kompyuter uchun maxsus flomaster bilan yoziladi.
+felt-tip pen	flomaster
+Bring an eraser to the exam room.	Imtihon xonasiga oʻchirgʻich olib boring.
+exam room	imtihon xonasi
+If your fever goes over 38 degrees, go to the hospital.	Haroratingiz 38 darajadan oshsa, kasalxonaga boring.
+If you're sick and can't go to class, hand in a medical certificate.	Kasal boʻlib darsga bora olmasangiz, tibbiy maʼlumotnoma topshiring.
+With a residence card, you can use health insurance at the hospital.	Roʻyxat kartangiz boʻlsa, kasalxonada tibbiy sugʻurtadan foydalana olasiz.
+If you hand in a medical certificate when absent, it counts as attendance.	Darsni qoldirganda tibbiy maʼlumotnoma topshirsangiz, qatnashgan deb hisoblanadi.
+to be recognized	tan olinmoq
+Exams are over, so I'll sleep in this weekend.	Imtihonlar tugadi, shu dam olish kunlari maza qilib uxlayman.
+You reserve a reading room seat in the library through the app.	Kutubxona oʻquv zalidagi joyni ilova orqali band qilasiz.
+Students can borrow up to ten books from the library.	Talabalar kutubxonadan oʻntagacha kitob olishi mumkin.
+You can borrow a laptop charger at the library.	Kutubxonadan noutbuk zaryadlovchisini olib turish mumkin.
+You have to return borrowed books within two weeks.	Olingan kitoblarni ikki hafta ichida qaytarish kerak.
+You tap your student ID when you enter the library.	Kutubxonaga kirganda talaba guvohnomasini tekkizasiz.
+In March, you can choose a club at the club fair.	Mart oyida toʻgaraklar yarmarkasida toʻgarak tanlashingiz mumkin.
+fair	yarmarka
+The student cafeteria closes after 6 p.m.	Talabalar oshxonasi kechki soat 6 dan keyin yopiladi.
+You must apply for a residence card within 90 days of coming to Korea.	Koreyaga kelganingizdan keyin 90 kun ichida roʻyxat kartasiga ariza berishingiz kerak.
+To stay in the dorm during vacation, you have to apply separately.	Taʼtilda yotoqxonada qolish uchun alohida ariza berish kerak.
+Anyone interested, please apply by this week.	Qiziqqanlar shu hafta ichida ariza bersin.
+Please upload your presentation materials by the day before class.	Taqdimot materiallarini darsdan bir kun oldin yuklang.
+Decide your report topic after consulting with the professor.	Hisobot mavzusini professor bilan maslahatlashib tanlang.
+We decided the order of the group presentations.	Guruh taqdimotlarining tartibini belgiladik.
+You need a passport photo to make a residence card.	Roʻyxat kartasini olish uchun pasport rasmi kerak.
+One semester is usually 16 weeks.	Bir semestr odatda 16 hafta.
+You apply for the dorm before the semester starts.	Yotoqxonaga ariza semestr boshlanishidan oldin beriladi.
+You can apply for a leave of absence on the school website.	Akademik taʼtilga maktab saytida ariza berish mumkin.
+You can check your grades on the school portal.	Baholaringizni maktab portalida tekshirishingiz mumkin.
+I spent the Chuseok holiday at a Korean friend's house.	Chuseok bayramini koreys doʻstimning uyida oʻtkazdim.
+In group work, each person takes on a role.	Guruh ishida har kim bitta vazifani oʻz zimmasiga oladi.
+to take on	zimmasiga olmoq
+Volunteer hours help when applying for scholarships.	Volontyorlik soatlari stipendiya olishda yordam beradi.
+volunteer service	volontyorlik xizmati
+I talked with my professor about my plans after graduation.	Professorim bilan bitirgandan keyingi rejalarim haqida gaplashdim.
+International students should always carry their residence card when traveling.	Xorijiy talabalar sayohatda roʻyxat kartasini doim yonida olib yursin.
+If you have a problem with your roommate, talk to the dorm office.	Xonadoshingiz bilan muammo boʻlsa, yotoqxona ofisiga ayting.
+From Jeonju Station to Seoul takes about an hour and a half by KTX.	Jeonju bekatidan Seulgacha KTX bilan taxminan bir yarim soat.
+Tap your card once more when you get off.	Tushayotganda kartangizni yana bir marta tekkizing.
+If you transfer within 30 minutes, it's free.	30 daqiqa ichida boshqa transportga oʻtsangiz, bepul.
+When the train comes in, stand behind the safety line on the platform.	Poyezd kirib kelganda, platformadagi xavfsizlik chizigʻi orqasida turing.
+safety line	xavfsizlik chizigʻi
+Check your seat number before boarding the train.	Poyezdga chiqishdan oldin oʻrindiq raqamingizni tekshiring.
+If you're going to miss class, tell the professor in advance.	Darsga kelmasangiz, professorga oldindan ayting.
+To get off the bus, press the stop bell.	Avtobusdan tushish uchun tushish tugmasini bosing.
+stop bell	tushish tugmasi (qoʻngʻirogʻi)
+Stand up after the bus has come to a complete stop.	Avtobus toʻliq toʻxtagandan keyin oʻrningizdan turing.
+We give up the pink seats on the bus to pregnant women.	Avtobusdagi pushti oʻrindiqlarni homilador ayollarga boʻshatib beramiz.
+pink	pushti
+Passengers, the next station is Jeonju Station.	Hurmatli yoʻlovchilar, keyingi bekat Jeonju bekati.
+Go to the boarding gate 30 minutes before boarding.	Samolyotga chiqishdan 30 daqiqa oldin chiqish eshigiga boring.
+The gate number is on your boarding pass.	Chiqish eshigi raqami bortga chiqish talonida yozilgan.
+Bring your passport and residence card when extending your visa.	Vizani uzaytirganda pasport va roʻyxat kartasini olib boring.
+To change the departure time, change your ticket in the app.	Joʻnash vaqtini oʻzgartirish uchun ilovada chiptani almashtiring.
+Sir/Ma'am, do you have a points card?	Hurmatli mijoz, ball kartangiz bormi?
+dear customer	hurmatli mijoz
+points card	ball kartasi
+A bag is 100 won. Do you need one?	Paket 100 von. Kerakmi?
+Is there pork in these dumplings?	Bu chuchvarada choʻchqa goʻshti bormi?
+Discounted items can't be exchanged or refunded.	Chegirmadagi mahsulotlarni almashtirib yoki qaytarib boʻlmaydi.
+The management office closes at 6 p.m.	Boshqaruv ofisi kechki soat 6 da yopiladi.
+You have to clean thoroughly when moving out to get your deposit back.	Chiqib ketayotganda yaxshilab tozalasangizgina garov pulini qaytarib olasiz.
+Recyclables are thrown out on Thursdays.	Qayta ishlanadigan chiqindilar payshanba kuni tashlanadi.
+In Korea, you throw out trash in official pay-per-bag trash bags.	Koreyada chiqindini maxsus pullik chiqindi paketiga solib tashlaysiz.
+official trash bag	rasmiy chiqindi paketi
+Construction is in progress; thank you for your cooperation.	Qurilish ishlari olib borilmoqda, hamkorligingiz uchun rahmat.
+construction	qurilish
+If the train is late, you can get a refund on your ticket.	Poyezd kechiksa, chipta pulini qaytarib olishingiz mumkin.
+We'll text you when your parcel arrives.	Posilkangiz kelganda sizga SMS yuboramiz.
+This bus doesn't stop at the next bus stop.	Bu avtobus keyingi bekatda toʻxtamaydi.
+Please step back until the screen doors open.	Himoya eshiklari ochilguncha bir qadam orqaga turing.
+platform screen door	platforma himoya eshigi
+When taking the KTX, check your car number first.	KTXga chiqayotganda avval vagon raqamini tekshiring.
+If you see a lost child at the festival, take them to the information center.	Festivalda adashgan bolani koʻrsangiz, maʼlumot markaziga olib boring.
+information center	maʼlumot markazi
+Children's transit cards have cheaper fares.	Bolalar transport kartasida yoʻl haqi arzonroq.
+Even when it's hot, you can't wear shorts in the lab.	Issiq boʻlsa ham laboratoriyada shorti kiyish mumkin emas.
+laboratory	laboratoriya
+I sent my nephew a toy as a Children's Day gift.	Bolalar kuni munosabati bilan jiyanimga oʻyinchoq yubordim.
+If we get separated in a crowd, let's meet at the main gate.	Odam koʻp joyda adashib qolsak, asosiy darvoza oldida uchrashamiz.
+The course change period begins after the semester starts.	Fanlarni oʻzgartirish davri semestr boshlangandan keyin boshlanadi.
+course change	fanlarni oʻzgartirish
+Please turn off your phone's sound in the lecture room.	Auditoriyada telefoningiz ovozini oʻchiring.
+You can't take photos inside the art museum.	Sanʼat muzeyi ichida suratga olish mumkin emas.
+You can choose your express bus seat in the app.	Tezyurar avtobusdagi oʻrindiqni ilovada tanlashingiz mumkin.
+If you sit near the emergency exit, you have to help the crew.	Favqulodda chiqish yonida oʻtirsangiz, ekipajga yordam berishingiz kerak.
+flight attendant, crew	styuardessa, ekipaj
+At the immigration office, you take a number ticket and wait.	Immigratsiya idorasida navbat raqamini olib kutasiz.
+For foreigner registration, go to window 3.	Xorijiy fuqarolarni roʻyxatga olish uchun 3-oynaga boring.
+On your first hospital visit, show your residence card at registration.	Kasalxonaga birinchi borganda roʻyxatdan oʻtishda roʻyxat kartasini koʻrsating.
+I'm looking for a hospital that's open on Sundays.	Yakshanba kuni ham ishlaydigan kasalxona qidiryapman.
+When there's an earthquake, you get an emergency alert text.	Zilzila boʻlsa, favqulodda ogohlantirish SMS keladi.
+Don't use the elevator during evacuation drills.	Evakuatsiya mashqida liftdan foydalanmang.
+To protect your personal information, change your password often.	Shaxsiy maʼlumotlaringizni himoya qilish uchun parolni tez-tez almashtiring.
+You can use the sports field until 10 p.m.	Stadiondan kechki soat 10 gacha foydalanish mumkin.
+I check the fine dust in the weather app before going out.	Tashqariga chiqishdan oldin ob-havo ilovasida mayda changni tekshiraman.
+When it drops below zero, the water pipes can freeze.	Harorat noldan pastga tushsa, suv quvurlari muzlab qolishi mumkin.
+water pipe	suv quvuri
+The weather was clear, so the laundry dried quickly.	Havo ochiq edi, kirlar tez qurib qoldi.
+The temperature changes a lot between morning and evening, so bring a jacket.	Ertalab va kechqurun harorat farqi katta, ustki kiyim oling.
+morning and evening	ertalab va kechqurun
+difference	farq
+outer jacket	ustki kiyim
+to take, to pack	olib olmoq, tayyorlamoq
+Don't ride a bike on days when the wind is strong.	Shamol kuchli kunlarda velosipedda yurmang.
+It's hard to catch a taxi during rush hour.	Ishdan qaytish vaqtida taksi topish qiyin.
+The highways are very jammed on holidays, so take the train.	Bayramlarda avtomagistrallar juda tirband, poyezdda boring.
+If there's a traffic accident, call 112 or 119.	Yoʻl-transport hodisasi boʻlsa, 112 yoki 119 ga qoʻngʻiroq qiling.
+I went to the restroom at the highway rest stop.	Avtomagistral dam olish joyida hojatxonaga kirib chiqdim.
+You need an international driver's license to drive in Korea.	Koreyada mashina haydash uchun xalqaro haydovchilik guvohnomasi kerak.
+international	xalqaro
+driver's license	haydovchilik guvohnomasi
+During exam period, I often eat ramyeon in the dorm.	Imtihon davrida yotoqxonada tez-tez ramyon yeyman.
+You're not allowed to cook food in your dorm room.	Yotoqxona xonasida ovqat pishirish mumkin emas.
+I bought a small pot cheaply at Daiso.	Daisodan kichkina kastryulkani arzonga oldim.
+Daiso	Daiso
+Naengmyeon noodles are long, so they cut them with scissors.	Nengmyon ugrasi uzun, shuning uchun qaychi bilan kesib berishadi.
+cold noodles	sovuq ugra
+scissors	qaychi
+Please put an egg in the ramyeon.	Ramyonga bitta tuxum soling, iltimos.
+If you catch a cold, you can buy cold medicine at the pharmacy.	Shamollasangiz, dorixonadan shamollash dorisini olishingiz mumkin.
+Washing your hands often can prevent colds.	Qoʻlni tez-tez yuvish shamollashning oldini oladi.
+Wash fruit well before eating it.	Mevalarni yaxshilab yuvib yeng.
+Wear a mask on days with a lot of fine dust.	Mayda chang koʻp kunlarda niqob taqing.
+to wear (a mask, a hat)	taqmoq, kiymoq (niqob, shapka)
+In summer, you need to drink enough water.	Yozda yetarlicha suv ichish kerak.
+I sent a birthday message for my friend to the campus radio station.	Maktab radiosiga doʻstimni tugʻilgan kuni bilan tabriklab xat yubordim.
+broadcasting station	radiostansiya
+If life away from home is hard, visit the international student counseling center.	Uydan uzoqda yashash qiyin boʻlsa, xorijiy talabalar maslahat markaziga boring.
+a place away from home	uydan uzoq joy (gʻurbat)
+Add me as a friend with my KakaoTalk ID.	KakaoTalk ID orqali meni doʻst qilib qoʻshing.
+adding	qoʻshish
+In the language exchange, I teach English and learn Korean.	Til almashinuvida men ingliz tilini oʻrgataman va koreys tilini oʻrganaman.
+I gave my professor a thank-you card.	Professorimga minnatdorchilik kartasi sovgʻa qildim.
+thanks	minnatdorchilik
+Food waste must be thrown out separately.	Oziq-ovqat chiqindilarini alohida tashlash kerak.
+Official trash bags are sold at convenience stores and supermarkets.	Rasmiy chiqindi paketlari doʻkon va supermarketlarda sotiladi.
+Drain the water from food waste before throwing it out.	Oziq-ovqat chiqindisining suvini toʻkib, keyin tashlang.
+moisture	namlik, suv
+Wash plastic containers and put them in the recycling.	Plastik idishlarni yuvib, qayta ishlanadiganlarga tashlang.
+container	idish
+If you dump trash just anywhere, you have to pay a fine.	Chiqindini istalgan joyga tashlasangiz, jarima toʻlaysiz.
+anywhere	istalgan joy
+When you call customer service, you can get help in English too.	Mijozlarga xizmat markaziga qoʻngʻiroq qilsangiz, ingliz tilida ham yordam olasiz.
+If there's a problem with the product, you can exchange it within a week.	Mahsulotda muammo boʻlsa, bir hafta ichida almashtirish mumkin.
+You can track your delivery in the app.	Yetkazib berishni ilovada kuzatishingiz mumkin.
+lookup	qidirish, tekshirish
+Book career counseling at the student counseling center.	Kasbiy maslahatga talabalar maslahat markazida yoziling.
+If your Wi-Fi connection drops, log in again.	Wi-Fi ulanishi uzilsa, qayta kiring.
+to be cut off	uzilmoq
+Convenience store lunch boxes are cheap and filling.	Doʻkon tushlik qutilari arzon va toʻyimli.
+amount	miqdor
+If you ask for more side dishes, they give them for free.	Qoʻshimcha gazak soʻrasangiz, bepul berishadi.
+You can use campus Wi-Fi for free with your student ID number.	Kampus Wi-Fi'sidan talaba raqamingiz bilan bepul foydalanishingiz mumkin.
+You can send parcels at a convenience store.	Doʻkondan posilka yuborish mumkin.
+International students must take a law education session at the start of the semester.	Xorijiy talabalar semestr boshida qonunchilik boʻyicha taʼlim olishi shart.
+beginning	boshlanish
+If you can't reach me, please leave a text.	Bogʻlana olmasangiz, xabar qoldiring.
+If the lecture room changes, check the e-learning notice.	Auditoriya oʻzgarsa, e-learning eʼlonini tekshiring.
+Scholarship documents have to be submitted as PDF files.	Stipendiya hujjatlari PDF fayl shaklida topshirilishi kerak.
+Many restaurants are closed during the Seollal holiday.	Seollal bayramida koʻp restoranlar yopiq.
+Book holiday train tickets a month in advance.	Bayram poyezd chiptalarini bir oy oldin band qiling.
+To send a package home, go to the post office.	Vatanga posilka yuborish uchun pochtaga boring.
+package	posilka
+If the visa extension documents are complicated, ask the international office.	Vizani uzaytirish hujjatlari murakkab boʻlsa, xalqaro aloqalar boʻlimidan soʻrang.
+With a Hi-pass, you pay tolls automatically.	Hi-pass boʻlsa, yoʻl haqi avtomatik toʻlanadi.
+Hi-pass (toll card)	Hi-pass (avtomatik yoʻl haqi kartasi)
+International students must sign up for health insurance.	Xorijiy talabalar tibbiy sugʻurtaga majburiy aʼzo boʻlishi kerak.
+compulsorily	majburiy ravishda
+The Jeonju International Film Festival is held every May.	Jeonju xalqaro kinofestivali har yili may oyida oʻtkaziladi.
+Jeonju International Film Festival	Jeonju xalqaro kinofestivali
+If you take part in the Korean speech contest, you can get a prize.	Koreys tilida nutq tanlovida qatnashsangiz, sovgʻa olishingiz mumkin.
+Which restaurant is popular with students these days?	Hozir talabalar orasida qaysi restoran mashhur?
+If mail piles up, the management office throws it out.	Xatlar toʻplanib qolsa, boshqaruv ofisi ularni tashlab yuboradi.
+mail	pochta, xatlar
+It snowed, so the roads are slippery.	Qor yogʻdi, yoʻllar sirpanchiq.
+During exam period, the shuttle bus runs late into the night.	Imtihon davrida maktab avtobusi kechgacha qatnaydi.
+Watch out for voice phishing calls.	Telefon firibgarligidan ehtiyot boʻling.
+voice phishing	telefon firibgarligi (voice phishing)
+You can find bus routes in KakaoMap.	Avtobus yoʻnalishlarini KakaoMap'da topishingiz mumkin.
+I connected my phone to the school Wi-Fi.	Telefonimni maktab Wi-Fi'siga uladim.
+My part-time hours decreased, so my pay went down too.	Ish soatlarim kamaygani uchun maoshim ham kamaydi.
+Jeonju city bus fares are cheaper if you pay by card.	Jeonju shahar avtobusida karta bilan toʻlasangiz arzonroq.
+I'm really looking forward to this semester's classes.	Bu semestr darslarini juda intiqlik bilan kutyapman.
+I handed in an application for the Korean speech contest.	Koreys tilida nutq tanloviga ariza topshirdim.
+If you win the grand prize in the speech contest, you get a scholarship.	Nutq tanlovida bosh sovrinni olsangiz, stipendiya berishadi.
+University students can get movie discounts in this app.	Universitet talabalari bu ilovada kinoga chegirma olishi mumkin.
+to get a discount	chegirma olmoq
+When you send an email, write your name and student number in the subject line.	Elektron xat yuborganda mavzu qatoriga ismingiz va talaba raqamingizni yozing.
+I got a culture gift certificate at the contest and bought books with it.	Tanlovda madaniyat sovgʻa sertifikati olib, unga kitob sotib oldim.
+At the end of October, we go to Naejangsan to see the autumn leaves.	Oktyabr oxirida Nejang togʻiga kuzgi barglarni koʻrgani boramiz.
+Naejangsan Mountain	Nejang togʻi
+The southern regions are less cold even in winter.	Janubiy hududlarda qishda ham unchalik sovuq emas.
+Final exams are in mid-June.	Yakuniy imtihonlar iyun oʻrtalarida.
+Moaksan Mountain has a lot of hikers on weekends, so go early.	Moak togʻida dam olish kunlari sayyohlar koʻp, erta boring.
+You can send money overseas with your bank app.	Bank ilovasi orqali chet elga pul yuborishingiz mumkin.
+I sent the assignment file by email.	Topshiriq faylini elektron pochta orqali yubordim.
+I had my battery replaced at the phone service center.	Telefon xizmat markazida batareyani almashtirdim.
+Are meals included in the dorm fee?	Yotoqxona toʻloviga ovqat kiradimi?
+food expenses	ovqat xarajati
+During a heat wave, I escape the heat at the library or a café.	Jazirama paytida kutubxona yoki kafeda issiqdan qochaman.
+When a heavy rain warning is issued, don't go outside.	Kuchli yomgʻir haqida ogohlantirish berilsa, tashqariga chiqmang.
+heavy rain	kuchli yomgʻir (jala)
+Government scholarship students don't pay tuition.	Hukumat stipendiyasi talabalari kontrakt pulini toʻlamaydi.
+In summer, rest in the shade and drink water.	Yozda soyada dam olib, suv iching.
+If you feel dizzy, go to the health center right away.	Boshingiz aylansa, darhol tibbiyot xonasiga boring.
+Foreigners can also get a membership card at the city library.	Xorijliklar ham shahar kutubxonasida aʼzolik kartasi olishi mumkin.
+The beginner class meets on Mondays and Wednesdays.	Boshlangʻich guruh dushanba va chorshanba kunlari oʻqiydi.
+to have class	dars oʻtmoq
+If you get TOPIK level 3, you can enter the intermediate class.	TOPIK 3-darajani olsangiz, oʻrta guruhga kira olasiz.
+Class materials were posted in our class group chat.	Dars materiallari guruh chatiga joylandi.
+Applications are first-come, first-served, so hurry.	Ariza navbat boʻyicha qabul qilinadi, shoshiling.
+first-come, first-served	birinchi kelgan birinchi oladi
+If you take part in the event, you can earn volunteer hours.	Tadbirda qatnashsangiz, volontyorlik soatlari olasiz.
+to participate	qatnashmoq
+In Jeonju, you can try making traditional hanji paper.	Jeonjuda anʼanaviy hanji qogʻozi yasashni sinab koʻrishingiz mumkin.
+traditional Korean paper	anʼanaviy koreys qogʻozi (hanji)
+Don't take photos during the performance.	Tomosha vaqtida suratga olmang.
+Graduation works are displayed in the school gallery.	Bitiruv ishlari maktab galereyasida koʻrgazmaga qoʻyiladi.
+gallery	galereya
+National museums have free admission.	Milliy muzeylarga kirish bepul.
+national	milliy
+You can't use disposable cups inside a café.	Kafe ichida bir martalik stakandan foydalanib boʻlmaydi.
+When signing a studio lease, be sure to check the deposit and monthly rent.	Ijara shartnomasi tuzayotganda garov puli va oylik ijara haqini albatta tekshiring.
+The school has a mentoring system where seniors help new students.	Maktabda yuqori kurs talabalari yangi talabalarga yordam beradigan murabbiylik tizimi bor.
+mentoring	murabbiylik (mentoring)
+If you bring your own cup, they give you a discount on coffee.	Oʻz stakaningizni olib kelsangiz, qahvaga chegirma qilishadi.
+price of coffee	qahva narxi
+I use the air conditioner less to cut down on the electricity bill.	Elektr toʻlovini kamaytirish uchun konditsionerni kamroq yoqaman.
+Minha learned how to register for courses from an older male member of her club.	Minha toʻgarakdagi yuqori kurs yigitdan fanlarga yozilish usulini oʻrgandi.
+I want to join a K-pop dance club.	K-pop raqs toʻgaragiga qoʻshilmoqchiman.
+K-pop	K-pop
+It's hot during the day but chilly at night.	Kunduzi issiq, lekin kechasi salqin.
+to be chilly	salqin boʻlmoq
+In an apartment, don't run the washing machine at night.	Kvartirada kechasi kir yuvish mashinasini ishlatmang.
+I played games with friends at a PC café.	Doʻstlarim bilan kompyuter klubida oʻyin oʻynadim.
+PC café	kompyuter klubi (PC bang)
+Always wash your hands after using the restroom.	Hojatxonadan foydalangandan keyin qoʻlingizni albatta yuving.
+I built up work experience with an internship during vacation.	Taʼtilda amaliyot oʻtab, ish tajribasi toʻpladim.
+It's festival day, so the school mood is exciting.	Bugun festival kuni, maktabda kayfiyat juda shoʻx.
+A famous singer came to the festival, so it was really crowded.	Festivalga mashhur xonanda kelgani uchun odam juda koʻp edi.
+At the karaoke, I sang while looking at the lyrics.	Karaokeda qoʻshiq soʻzlariga qarab kuyladim.
+When things are hard, my friends' support gives me strength.	Qiyin paytlarda doʻstlarimning qoʻllab-quvvatlashi menga kuch beradi.
+cheering, support	qoʻllab-quvvatlash
+At night, walk on well-lit streets.	Kechasi yorugʻ koʻchalardan yuring.
+I'm a Jeonbuk Hyundai fan, so I go to see their games.	Men Jeonbuk Hyundai muxlisiman, shuning uchun oʻyinlarini koʻrgani boraman.
+Jeonbuk Hyundai (soccer team)	Jeonbuk Hyundai (futbol jamoasi)
+In spring, there's a lot of fine dust, so I wear a mask.	Bahorda mayda chang koʻp boʻlgani uchun niqob taqaman.
+When I miss my family, I make a video call.	Oilamni sogʻinganimda video qoʻngʻiroq qilaman.
+My close friend graduated, so I'm a little sad.	Yaqin doʻstim bitirib ketdi, biroz xafaman.
+I tried shooting a gun for the first time at a shooting range.	Otish maydonida birinchi marta qurol otib koʻrdim.
+shooting range	otish maydoni
+Please keep your phone on silent in the library.	Kutubxonada telefoningizni ovozsiz rejimga qoʻying.
+I practice pronunciation by imitating the way drama actors talk.	Serial aktyorlarining gapirish uslubiga taqlid qilib, talaffuzni mashq qilaman.
+way of speaking	gapirish uslubi
+Bungeoppang is shaped like a fish.	Bungeoppang baliq shaklida.
+fish-shaped bread	baliq shaklidagi pishiriq
+Jeonju is especially famous for bibimbap.	Jeonju ayniqsa bibimbapi bilan mashhur.
+This medicine is strong, so take it after eating.	Bu dori kuchli, ovqatdan keyin iching.
+Pick the classes you like and apply.	Yoqqan darslaringizni tanlab, ariza bering.
+When I have a morning class, I get up at seven.	Ertalabki darsim boʻlsa, yettida turaman.
+If you wear hanbok, you can enter Gyeonggijeon for free.	Hanbok kiysangiz, Gyonggijonga bepul kira olasiz.
+Gyeonggijeon Shrine	Gyonggijon saroyi
+I'm looking for study group members.	Oʻquv guruhiga aʼzolar qidiryapman.
+study group	oʻquv guruhi
+Jeonju University has international students from many countries around the world.	Jeonju universitetida dunyoning koʻp mamlakatlaridan kelgan xorijiy talabalar bor.
+I did my assignment at a café with a nice atmosphere.	Muhiti yoqimli kafeda topshiriq qildim.
+My password changed, so I logged in again.	Parolim oʻzgargani uchun qayta kirdim.
+Visa applications require different documents at each stage.	Viza arizasida har bosqichda turli hujjatlar kerak.
+I was shy at first, but now I order well in Korean.	Avvaliga uyalardim, lekin hozir koreys tilida yaxshi buyurtma beraman.
+I asked my roommate what food they like.	Xonadoshimdan qanday taomni yoqtirishini soʻradim.
+To get to school, a bike is faster than the bus.	Maktabga borish uchun velosiped avtobusdan tezroq.
+When you go on a trip, pack your bag light.	Sayohatga chiqqanda sumkangizni yengil yigʻing.
+In summer, I keep the dorm air conditioner on all day.	Yozda yotoqxona konditsionerini kun boʻyi yoqib qoʻyaman.
+I texted my parents that I love them.	Ota-onamga ularni sevishimni yozib xabar yubordim.
+Follow the arrows on the floor and you'll reach the exit.	Poldagi strelkalar boʻylab yursangiz, chiqishga yetasiz.
+To celebrate getting the scholarship, dinner's on me.	Stipendiya olganimni nishonlab, kechki ovqatni men mehmon qilaman.
+commemoration	nishonlash, xotira
+In group study, we learn a lot from each other.	Guruh boʻlib oʻqisak, bir-birimizdan koʻp narsa oʻrganamiz.
+In an interview, answer in a gentle tone.	Suhbatda yumshoq ohangda javob bering.
+I bought a cheap plane ticket to Japan for the vacation.	Taʼtil uchun Yaponiyaga arzon aviachipta oldim.
+I worked up the courage to talk to a Korean friend first.	Jasorat qilib, koreys doʻstimga birinchi boʻlib gap qotdim.
+to work up (courage)	(jasorat) qilmoq
+to start a conversation	gap boshlamoq
+Whoever comes first saves the seats.	Birinchi kelgan odam joyni egallab turadi.
+The festival fireworks were really spectacular.	Festival mushakbozligi juda ajoyib edi.
+fireworks	mushakbozlik
+I learn Korean songs by watching music videos.	Musiqiy kliplarni koʻrib koreys qoʻshiqlarini oʻrganaman.

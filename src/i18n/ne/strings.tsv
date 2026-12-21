@@ -19761,7 +19761,6 @@ upset stomach	पेट खराब
 will (formal)	गर्नेछु (औपचारिक)
 without permission	अनुमतिबिना
 yeah (casual)	अँ (अनौपचारिक)
-# v1.70.2: 2–3 line lesson intros (v1.68.0) in this language
 These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	यी हान्गुलका छवटा आधारभूत स्वर हुन्। स्वर एक्लै लेख्दा अगाडि आवाज नआउने ㅇ राख्नुहोस्। अडियो धेरै पटक सुन्नुहोस् र बोल्नेसँगै हरेक शब्द ठूलो स्वरमा भन्नुहोस्।
 These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	यी ㅐ र ㅔ हुन्। आजकल कोरियालीहरू यी दुई आवाज लगभग उस्तै गरी उच्चारण गर्छन्। अडियो धेरै पटक सुन्नुहोस् र बोल्नेसँगै हरेक शब्द ठूलो स्वरमा भन्नुहोस्।
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	आधारभूत स्वरमा अर्को एउटा धर्का थप्नुभयो भने अगाडि [य] को आवाज आउँछ (नेपालीको "य" जस्तै)। अडियो धेरै पटक सुन्नुहोस् र बोल्नेसँगै हरेक शब्द ठूलो स्वरमा भन्नुहोस्।
@@ -20057,7 +20056,6 @@ These endings go on places that do the work of the country or the local area. Kn
 "전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" को अर्थ बिजुली हो, नेपालीको "विद्युत्/बिजुली" जस्तै। यो बिजुलीबाट चल्ने चीजका नाममा हुन्छ। यो भाग थाहा भए धेरै नयाँ शब्दहरूको अर्थ अनुमान गर्न सजिलो हुन्छ।
 Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	"하다" भएका केही शब्दले काम होइन, अवस्था देखाउँछन्। यी नेपालीका विशेषण (सफा, शान्त) जस्तै हुन्। यो भाग थाहा भए धेरै नयाँ शब्दहरूको अर्थ अनुमान गर्न सजिलो हुन्छ।
 We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	K8 का अलमल पार्ने जोडीहरू एकै ठाउँमा राखिएका छन्। तालिका हेरेर हरेकलाई किन छान्नुभयो भनेर भन्ने प्रयास गर्नुहोस्। उदाहरण वाक्यहरू तुलना गरेर हरेक शब्द कहिले प्रयोग हुन्छ हेर्नुहोस्।
-# v1.70.2: pair labels, tables and quiz texts that still showed English
 You can read ㅊ like English "s". True → O, false → X	ㅊ लाई नेपाली "स" जस्तै पढ्न सकिन्छ। ठीक → O, गलत → X
 어디 가요? ↗ Are you going somewhere?	어디 가요? ↗ तपाईं कतै जाँदै हुनुहुन्छ?
 하세요 (polite)	하세요 (विनम्र)
@@ -20999,3 +20997,585 @@ Yes, great. Thanks for being thoughtful.	हुन्छ, राम्रो। 
 to care about	ख्याल गर्नु, ध्यान दिनु
 Not at all. We should respect each other's cultures. If you need a prayer room, I'll show you.	केही छैन। एकअर्काको संस्कृतिको सम्मान गर्नुपर्छ। प्रार्थना कोठा चाहिए म देखाइदिन्छु।
 Thank you. See you later then.	धन्यवाद। त्यसो भए पछि भेटौँ।
+Course registration starts at 10 a.m.	विषय दर्ता बिहान १० बजे सुरु हुन्छ।
+I asked the professor about the consultation schedule.	मैले प्राध्यापकसँग परामर्शको समय सोधेँ।
+When is the report deadline?	रिपोर्ट बुझाउने अन्तिम मिति कहिलेसम्म हो?
+You can see the timetable on the school website.	कक्षा तालिका विद्यालयको वेबसाइटमा हेर्न सकिन्छ।
+If there's a problem, contact the department office.	समस्या भए विभागको कार्यालयमा सम्पर्क गर्नुहोस्।
+Dorm residents get a discount at the dorm cafeteria.	छात्रावासमा बस्ने विद्यार्थीले छात्रावासको भोजनालयमा छुट पाउँछन्।
+If there's no hot water, tell the management office.	तातो पानी आएन भने व्यवस्थापन कार्यालयलाई भन्नुहोस्।
+The internet doesn't work during the inspection.	निरीक्षणको बेला इन्टरनेट चल्दैन।
+to work, to be possible	चल्नु, सम्भव हुनु
+During the drill, be sure to check where the emergency exits are.	अभ्यासको बेला आपतकालीन निकास कहाँ छ भनेर पक्का हेर्नुहोस्।
+The stairs are slippery, so go down slowly.	भर्याङ चिप्लो छ, बिस्तारै झर्नुहोस्।
+This festival starts next Wednesday.	यसपालिको उत्सव अर्को हप्ताको बुधबारदेखि सुरु हुन्छ।
+Minha invited me to her housewarming party.	मिन्हाले मलाई गृहप्रवेशको भोजमा बोलाइन्।
+We sell food from our country at the international students' booth.	विदेशी विद्यार्थीको स्टलमा हामी आफ्नो देशको खाना बेच्छौँ।
+The performance is at the main sports field at 7 p.m.	कार्यक्रम बेलुका ७ बजे ठूलो खेलमैदानमा हुन्छ।
+I couldn't go to class for three days because of a cold.	रुघाखोकीले गर्दा म तीन दिन कक्षा जान सकिनँ।
+You can see the cafeteria menu in the app.	भोजनालयको मेनु एपमा हेर्न सकिन्छ।
+The vegetarian menu is in line number two.	शाकाहारी मेनु दोस्रो लाइनमा छ।
+About how much is a studio apartment around here?	यहाँ वरपर एक कोठाको डेरा कति जति पर्छ?
+The school shuttle bus doesn't run on weekends.	विद्यालयको सटल बस सप्ताहन्तमा चल्दैन।
+They give you a discount if you show your student ID.	विद्यार्थी परिचयपत्र देखाए छुट दिन्छन्।
+You take the shuttle bus in front of the main gate.	सटल बस मूल गेटअगाडिबाट चढ्नुहोस्।
+The shuttle bus departs every 15 minutes.	सटल बस हरेक १५ मिनेटमा छुट्छ।
+The school gym is free for students.	विद्यालयको जिम विद्यार्थीका लागि निःशुल्क छ।
+You can get off at the Jeonju University stop.	जोन्जु विश्वविद्यालय बिसौनीमा ओर्लिए हुन्छ।
+Is the library open on public holidays, too?	सार्वजनिक बिदामा पनि पुस्तकालय खुल्छ?
+I handed in the scholarship application to the department office.	मैले छात्रवृत्तिको आवेदन विभागको कार्यालयमा बुझाएँ।
+What does my grade average need to be to get a scholarship?	छात्रवृत्ति पाउन औसत अंक कति हुनुपर्छ?
+You need 130 credits to graduate.	स्नातक हुन १३० क्रेडिट चाहिन्छ।
+If you miss class four or more times, you get an F.	चार पटक वा सोभन्दा बढी कक्षा छुटाए F आउँछ।
+Check the course registration date in the notices.	विषय दर्ताको मिति सूचनामा हेर्नुहोस्।
+The health center is on the first floor of the student center.	स्वास्थ्य कक्ष विद्यार्थी केन्द्रको पहिलो तल्लामा छ।
+student center	विद्यार्थी केन्द्र
+International students can also get a free check-up at school.	विदेशी विद्यार्थीले पनि विद्यालयमा निःशुल्क स्वास्थ्य जाँच गराउन सक्छन्।
+The day before the presentation, I practiced with my friends.	प्रस्तुतिको अघिल्लो दिन मैले साथीहरूसँग अभ्यास गरेँ।
+Don't eat anything before the check-up.	स्वास्थ्य जाँचअघि केही नखानुहोस्।
+The scholarship results come out next week.	छात्रवृत्तिको नतिजा अर्को हप्ता आउँछ।
+New students must attend the orientation.	नयाँ विद्यार्थी अभिमुखीकरणमा अनिवार्य सहभागी हुनुपर्छ।
+A notice was posted in the group chat.	समूह च्याटमा सूचना राखियो।
+KakaoTalk chat room	KakaoTalk च्याट कोठा
+I prepared a self-introduction before the interview.	अन्तर्वार्ताअघि मैले आफ्नो परिचय तयार पारेँ।
+The international office is in the Star Center.	अन्तर्राष्ट्रिय कार्यालय स्टार सेन्टरमा छ।
+office of international affairs	अन्तर्राष्ट्रिय मामिला कार्यालय
+Sorry I couldn't keep in touch all this time.	यतिका दिन सम्पर्क गर्न नसकेकोमा माफ गर।
+The library is recruiting student workers.	पुस्तकालयले विद्यार्थी कर्मचारी भर्ना गर्दैछ।
+Participants, please write your name and student number.	सहभागीहरू आफ्नो नाम र विद्यार्थी नम्बर लेख्नुहोस्।
+student number	विद्यार्थी नम्बर
+We teach each other Korean and English.	हामी एकअर्कालाई कोरियाली र अंग्रेजी सिकाउँछौँ।
+I do a language exchange to improve my Korean.	कोरियाली भाषा सुधार्न म भाषा आदानप्रदान गर्छु।
+You can make Korean friends at the language exchange.	भाषा आदानप्रदानमा कोरियाली साथी बनाउन सकिन्छ।
+The graduation ceremony is in February in the gym.	दीक्षान्त समारोह फेब्रुअरीमा जिममा हुन्छ।
+If you're sick and can't attend class, send the professor an email.	बिरामी भएर कक्षामा आउन नसके प्राध्यापकलाई इमेल पठाउनुहोस्।
+You can rent a graduation gown at the department office.	दीक्षान्त गाउन विभागको कार्यालयबाट भाडामा लिन सकिन्छ।
+You can print a certificate of enrollment at the self-service kiosk.	अध्ययनरत प्रमाणपत्र स्वचालित मेसिनबाट निकाल्न सकिन्छ।
+enrollment	अध्ययनरत
+self-service kiosk	स्वचालित प्रमाणपत्र मेसिन
+to get (a document issued)	(कागजात) निकाल्नु
+Congratulations on getting the scholarship!	छात्रवृत्ति पाएकोमा बधाई छ!
+I saw a caterpillar on the tree in front of the dorm.	मैले छात्रावास अगाडिको रुखमा झुसिलकिरा देखेँ।
+Myeongnan is made from fish eggs.	म्योङनान माछाको अण्डाबाट बनिन्छ।
+salted pollock roe	नुनिलो पोलक माछाको अण्डा
+Class ended late, so I'm really hungry.	कक्षा ढिलो सकियो, त्यसैले धेरै भोक लाग्यो।
+Korean food is so good that I've gotten a little fat.	कोरियाली खाना यति मीठो छ कि म अलिकति मोटाएँ।
+In spring, I often see butterflies on campus.	वसन्तमा म क्याम्पसमा बारम्बार पुतली देख्छु।
+You can't keep a rabbit in the dorm.	छात्रावासमा खरायो पाल्न पाइँदैन।
+My roommate keeps a small turtle.	मेरो रुममेटले सानो कछुवा पाल्छ।
+I bought an umbrella at the convenience store.	मैले सुविधा पसलबाट एउटा छाता किनेँ।
+It takes five minutes to walk from the main gate to the library.	मूल गेटबाट पुस्तकालयसम्म हिँडेर पाँच मिनेट लाग्छ।
+I was nervous before the presentation, so I ate a candy.	प्रस्तुतिअघि आत्तिएर मैले एउटा चक्लेट खाएँ।
+Don't feed the ducks in the park in Jeonju.	जोन्जुको पार्कमा हाँसलाई दाना नदिनुहोस्।
+I'm meeting my friend at the bench next to the pond.	म साथीलाई पोखरीछेउको बेन्चमा भेट्दैछु।
+bench	बेन्च
+I missed the last bus, so I took a taxi.	अन्तिम बस छुट्यो, त्यसैले ट्याक्सी चढेँ।
+last bus	अन्तिम बस
+When I first came to Korea, I was lonely and cried.	पहिलो पटक कोरिया आउँदा एक्लो भएर म रोएँ।
+to be lonely	एक्लो महसुस गर्नु
+Take a number ticket and wait for your turn.	टोकन नम्बर लिएर आफ्नो पालो कुर्नुहोस्।
+to draw, to take out	तान्नु, निकाल्नु
+turn	पालो
+Please be quiet in the dorm after 11 p.m.	राति ११ बजेपछि छात्रावासमा शान्त रहनुहोस्।
+I got out of the rain at a bus stop with a roof.	मैले छाना भएको बस बिसौनीमा पानी छेलेँ।
+to avoid	छल्नु, बच्नु
+The lecture room is on the fourth floor, so take the elevator up.	कक्षाकोठा चौथो तल्लामा छ, लिफ्टबाट माथि जानुहोस्।
+I'm looking for a studio apartment not far from school.	म विद्यालयबाट टाढा नभएको कोठा खोज्दैछु।
+I fell asleep while doing my assignment and didn't hear the alarm.	गृहकार्य गर्दागर्दै निदाएँ र अलार्म सुनिनँ।
+I tried pork-bone soup at a restaurant.	मैले रेस्टुरेन्टमा सुँगुरको हड्डीको सुप चाखेँ।
+hangover soup	ह्याङओभर सुप
+If you cross the bridge over the Jeonju Stream, you'll reach Hanok Village.	जोन्जु खोलाको पुल पार गरेपछि हानोक गाउँ आउँछ।
+Jeonju Stream	जोन्जु खोला
+Only cross the street when the light is green.	हरियो बत्ती बलेको बेला मात्र बाटो काट्नुहोस्।
+green light	हरियो बत्ती
+The neighbor's dog barked, so I couldn't sleep.	छिमेकीको कुकुर भुकेकाले म सुत्न सकिनँ।
+next door	छिमेकीको घर
+If your phone falls into water, turn it off right away.	फोन पानीमा खसे तुरुन्तै बन्द गर्नुहोस्।
+I planted flower seeds during volunteer work.	स्वयंसेवाको बेला मैले फूलको बिउ रोपेँ।
+volunteer work	स्वयंसेवा कार्य
+On Arbor Day, I planted trees with friends from my department.	वृक्षरोपण दिवसमा मैले विभागका साथीहरूसँग रुख रोपेँ।
+Arbor Day	वृक्षरोपण दिवस
+Don't eat potatoes that have sprouted.	टुसा पलाएको आलु नखानुहोस्।
+to come out, to grow	निस्कनु, पलाउनु
+On graduation day, I bought flowers and gave them to a senior.	दीक्षान्तको दिन मैले फूल किनेर सिनियरलाई दिएँ।
+When the cherry blossoms bloom, the campus is really pretty.	चेरी फूल फुल्दा क्याम्पस निकै राम्रो हुन्छ।
+My friends made me seaweed soup on my birthday.	मेरो जन्मदिनमा साथीहरूले समुद्री सागको सुप पकाइदिए।
+Order a birthday cake from the bakery in advance.	जन्मदिनको केक बेकरीमा पहिल्यै अर्डर गर्नुहोस्।
+bakery	बेकरी
+Strawberries are delicious from winter to spring.	स्ट्रबेरी जाडोदेखि वसन्तसम्म मीठो हुन्छ।
+If you go to Moaksan Mountain, you can see squirrels.	मोआक पहाड गए लोखर्के देख्न सकिन्छ।
+Moaksan Mountain	मोआक पहाड
+After the exam, I rested by walking on a forest path.	परीक्षापछि मैले जङ्गलको बाटोमा हिँडेर आराम गरेँ।
+forest path	जङ्गलको बाटो
+If you go to Jeonju Zoo, you can see lions.	जोन्जु चिडियाखाना गए सिंह देख्न सकिन्छ।
+Jeonju Zoo	जोन्जु चिडियाखाना
+If you see a mouse, tell the management office.	मुसा देखे व्यवस्थापन कार्यालयलाई भन्नुहोस्।
+At first, giving presentations in Korean was scary.	सुरुमा कोरियालीमा प्रस्तुति दिन डरलाग्दो थियो।
+On my friend's birthday, we hid in the room and threw a surprise party.	साथीको जन्मदिनमा हामी कोठामा लुकेर सरप्राइज पार्टी दियौँ।
+surprise party	सरप्राइज पार्टी
+If it snows a lot, the shuttle bus may be late.	धेरै हिउँ परे सटल बस ढिला आउन सक्छ।
+The first snow came, so there are lots of snowmen on campus.	पहिलो हिउँ पर्‍यो, क्याम्पसमा धेरै हिउँमानव छन्।
+first snow	पहिलो हिउँ
+Please give me bibimbap without carrots.	गाजर नहालेको बिबिम्बाप दिनुहोस्।
+During exam period, I'm in the library all day.	परीक्षाको बेला म दिनभर पुस्तकालयमै हुन्छु।
+In winter, you really need a thick padded jacket.	जाडोमा बाक्लो ज्याकेट अनिवार्य चाहिन्छ।
+padded jacket	प्याडेड ज्याकेट
+You can see monkeys only at the zoo.	बाँदर चिडियाखानामा मात्र देख्न सकिन्छ।
+I'm tall, so my friends call me a giraffe.	म अग्लो भएकाले साथीहरू मलाई जिराफ भन्छन्।
+My throat hurt, so I bought throat lozenges at the pharmacy.	घाँटी दुखेकाले मैले औषधि पसलबाट घाँटीको चक्की किनेँ।
+throat lozenge	घाँटीको चक्की
+In autumn, I went apple picking with friends.	शरद ऋतुमा म साथीहरूसँग स्याउ टिप्न गएँ।
+For group assignments, we divide the work equally.	समूह कार्यमा हामी काम बराबर बाँड्छौँ।
+I have many siblings, so we shared a room as kids.	मेरा धेरै दाजुभाइ-दिदीबहिनी छन्, त्यसैले सानोमा एउटै कोठामा बस्थ्यौँ।
+to be young	सानो हुनु (उमेरमा)
+My roommate is kind and often does the cleaning.	मेरो रुममेट दयालु छ, प्रायः सरसफाइ गरिदिन्छ।
+There's a swallow's nest under the eaves in Hanok Village.	हानोक गाउँमा छानामुनि गौँथलीको गुँड छ।
+eaves	छानाको छेउ (दलान)
+In Hanok Village, I bought a dipper made from a gourd.	हानोक गाउँमा मैले लौकाबाट बनेको डाडु किनेँ।
+gourd dipper	लौकाको डाडु
+I learned Korean by watching goblin stories in Korean dramas.	मैले कोरियाली ड्रामाका दोक्केबी (भूत) कथा हेरेर कोरियाली सिकेँ।
+That brother and sister go to the same school.	ती दाजु-बहिनी एउटै विद्यालयमा पढ्छन्।
+I handed out rice cakes to my friends on my birthday.	जन्मदिनमा मैले साथीहरूलाई चामलको केक (तोक) बाँडेँ।
+folktale	लोककथा
+The mosquito was so fast that it got away.	लामखुट्टे यति छिटो थियो कि भाग्यो।
+mosquito	लामखुट्टे
+The sky is cloudy. Take an umbrella.	आकाश बादलले ढाकेको छ। छाता लैजानुहोस्।
+to be cloudy	बादल लाग्नु
+If the Wi-Fi is slow, try turning the router off and on.	वाइफाइ ढिलो भए राउटर बन्द गरेर फेरि खोलेर हेर्नुहोस्।
+router	राउटर
+I'm playing in the inter-department soccer match.	म विभागहरूबीचको फुटबल खेलमा खेल्दैछु।
+against	विरुद्ध
+I was late for class, so I ran to the lecture room.	कक्षामा ढिलो भएर म दौडेर कक्षाकोठा पुगेँ।
+to run (to)	दौडेर जानु
+The break is 10 minutes.	विश्राम १० मिनेटको हुन्छ।
+If you memorize words steadily every day, the exam gets easier.	हरेक दिन नियमित शब्द कण्ठ गरे परीक्षा सजिलो हुन्छ।
+At a show in Hanok Village, I watched the woodcutter story as a play.	हानोक गाउँको एउटा कार्यक्रममा मैले दाउरेको कथा नाटकको रूपमा हेरेँ।
+play	नाटक
+The campsite lends you an axe.	क्याम्पिङ स्थलमा बञ्चरो सापटी दिन्छन्।
+campsite	क्याम्पिङ स्थल
+Gold prices have gone up a lot these days.	आजकल सुनको भाउ धेरै बढेको छ।
+price of gold	सुनको भाउ
+When you've made a mistake, it's best to be honest about it.	गल्ती गर्दा सत्य बोल्नु नै राम्रो हुन्छ।
+to do wrong	गल्ती गर्नु
+If you lose your student ID, go to the student support team.	विद्यार्थी परिचयपत्र हरायो भने विद्यार्थी सहायता टोलीमा जानुहोस्।
+student support team	विद्यार्थी सहायता टोली
+The person on the 1,000-won bill is a famous scholar.	१,००० वोनको नोटमा भएको व्यक्ति एक प्रसिद्ध विद्वान् हुन्।
+bill (money)	नोट (कागजी मुद्रा)
+When hiking, there may be snakes, so stay on the trail.	पहाड चढ्दा सर्प हुन सक्छ, त्यसैले बाटोमा मात्र हिँड्नुहोस्।
+In Korea, the magpie is a welcome bird.	कोरियामा म्याग्पाई स्वागतयोग्य चरा हो।
+to be glad, welcome	खुसी हुनु, स्वागतयोग्य
+Calling 119 can save someone's life.	११९ मा फोन गरेर कसैको ज्यान बचाउन सकिन्छ।
+When the bell rings at the end of class, you can leave right away.	कक्षा सकिने घण्टी बज्नेबित्तिकै तुरुन्तै जान सकिन्छ।
+In winter, I put on lotion so my cheeks don't get chapped.	जाडोमा गाला नफाटून् भनेर म लोसन लगाउँछु।
+to get chapped	(छाला) फाट्नु
+lotion	लोसन
+I fell and got a bump on my forehead.	म लडेँ र निधारमा टुटुल्को आयो।
+forehead	निधार
+During vacation, the dorm is as quiet as an empty house.	बिदामा छात्रावास खाली घरजस्तै शान्त हुन्छ।
+At the festival, international students sang on stage.	उत्सवमा विदेशी विद्यार्थीहरूले मञ्चमा गीत गाए।
+stage	मञ्च
+The four of us split the meal cost equally.	खानाको बिल हामी चार जनाले बराबर बाँडेर तिर्‍यौँ।
+If you go to the countryside near Jeonju, you can see cows.	जोन्जु नजिकको गाउँमा गए गाई देख्न सकिन्छ।
+In Korea, people give money gifts at weddings.	कोरियामा बिहेमा जाँदा पैसा उपहार दिन्छन्।
+wedding money gift	बिहेको उपहार रकम
+In the city, there are too many lights to see the Milky Way well.	सहरमा बत्ती धेरै भएकाले आकाशगंगा राम्रोसँग देखिँदैन।
+Lots of crows fly onto campus these days.	आजकल क्याम्पसमा धेरै काग उडेर आउँछन्।
+My eyes water when I chop onions.	प्याज काट्दा मेरो आँखाबाट आँसु आउँछ।
+The Fairy and the Woodcutter is a famous Korean folktale.	"परी र दाउरे" प्रसिद्ध कोरियाली लोककथा हो।
+Deer are scared of noise, so approach them quietly.	मृग आवाजसँग डराउँछ, त्यसैले बिस्तारै नजिक जानुहोस्।
+to be scared of	डराउनु
+to approach	नजिक जानु
+Hide your password so others can't see it.	अरूले नदेखून् भनेर पासवर्ड लुकाउनुहोस्।
+At a chicken place, you can order just the wings.	चिकन पसलमा पखेटा मात्र पनि अर्डर गर्न सकिन्छ।
+chicken restaurant	फ्राइड चिकन पसल
+I miss food from home, so I often go to the Asian market.	घरको खाना सम्झेर म बारम्बार एसियाली पसल जान्छु।
+In Hanok Village, you can see a terrace of sauce jars.	हानोक गाउँमा चटनीका माटाका भाँडा राख्ने ठाउँ देख्न सकिन्छ।
+terrace for sauce jars	चटनीका भाँडा राख्ने चौतारी
+If you make a hole in the wall, money is taken out of your deposit.	भित्तामा प्वाल पारे धरौटी रकमबाट पैसा काटिन्छ।
+to make (a hole)	(प्वाल) पार्नु
+After the rain, I saw a toad near the campus pond.	पानी परेपछि मैले क्याम्पसको पोखरी नजिक एउटा भ्यागुतो देखेँ।
+The department held a welcome party for new students.	विभागले नयाँ विद्यार्थीका लागि स्वागत भोज गर्‍यो।
+It's a pair activity, so do it with the person next to you.	यो जोडीमा गर्ने क्रियाकलाप हो, छेउको मान्छेसँग गर्नुहोस्।
+Korean dramas have many stories about daughters-in-law and mothers-in-law.	कोरियाली ड्रामामा बुहारी र सासूका धेरै कथा हुन्छन्।
+I felt like I was going to fart in class, so I went to the restroom.	कक्षामा पाद आउला जस्तो भएकाले म शौचालय गएँ।
+Jinha's older sister goes to her father-in-law's house for the holidays.	जिन्हाकी दिदी चाडपर्वमा ससुराको घर जान्छिन्।
+home (polite)	घर (आदरार्थी)
+If the building shakes in an earthquake, get under a desk.	भूकम्पले भवन हल्लियो भने टेबलमुनि पस्नुहोस्।
+Even after marriage, Korean women visit their parents' home on holidays.	कोरियाली महिला बिहेपछि पनि चाडपर्वमा माइत जान्छन्।
+To see the sea from Jeonju, people go to Gunsan or Buan.	जोन्जुबाट समुद्र हेर्न मान्छेहरू गुन्सान वा बुआन जान्छन्।
+Gunsan	गुन्सान
+Buan	बुआन
+If you get sick, don't just put up with it; go to the hospital.	बिरामी हुँदा सहेर नबस्नुहोस्; अस्पताल जानुहोस्।
+to get (sick)	(बिरामी) पर्नु
+to endure	सहनु
+The day after drinking, give your liver a rest.	रक्सी पिएको भोलिपल्ट कलेजोलाई आराम दिनुहोस्।
+You can see soft-shelled turtles in ponds, but don't touch them.	पोखरीमा नरम खोल भएको कछुवा देख्न सकिन्छ, तर नछुनुहोस्।
+To go from Jeju Island to the mainland, people take a plane.	जेजु टापुबाट मुख्य भूमि जान मान्छेहरू हवाईजहाज चढ्छन्।
+Jeju Island	जेजु टापु
+I'm a first-year student in the Business Administration department.	म व्यवसाय प्रशासन विभागको पहिलो वर्षको विद्यार्थी हुँ।
+When a parcel arrives, you get a text message.	पार्सल आएपछि सन्देश आउँछ।
+How often does the school shuttle bus come?	विद्यालयको सटल बस कति-कति बेरमा आउँछ?
+My phone bill comes to about 30,000 won a month.	मेरो फोनको बिल महिनामा करिब ३०,००० वोन आउँछ।
+I'm learning taekwondo at the gym in front of the school.	म विद्यालय अगाडिको जिममा तेक्वान्दो सिक्दैछु।
+Could I get the receipt, please?	बिल दिनुहोस् न।
+Please make it not spicy.	पिरो नबनाइदिनुहोस्।
+Is it OK if I open the window?	झ्याल खोले हुन्छ?
+At restaurants, water is self-service.	रेस्टुरेन्टमा पानी आफैँ लिनुपर्छ।
+I'm looking for the exchange student office. Where is it?	म आदानप्रदान विद्यार्थी कार्यालय खोज्दैछु। कहाँ छ?
+exchange student	आदानप्रदान विद्यार्थी
+Does this T-shirt come in other colors?	यो टिसर्टको अरू रङ छ?
+If you take the blue bus, it goes to Jeonju University.	नीलो बस चढे जोन्जु विश्वविद्यालय पुगिन्छ।
+Can I try these clothes on?	यो लुगा लगाएर हेर्न मिल्छ?
+If the size doesn't fit, can I exchange it?	साइज नमिले साट्न मिल्छ?
+In Seoul, I top up my transit card at the subway station.	सोलमा म सबवे स्टेसनमा यातायात कार्ड रिचार्ज गर्छु।
+Come in through the main gate and go straight, and you'll see the Star Center.	मूल गेटबाट भित्र पसेर सिधा आए स्टार सेन्टर देखिन्छ।
+It takes about a month to get your alien registration card.	विदेशी दर्ता कार्ड बन्न करिब एक महिना लाग्छ।
+Stand on the right when getting on the subway.	सबवेमा दायाँतिर उभिनुहोस्।
+On the escalator, the left side is for people walking.	एस्केलेटरमा बायाँ भाग हिँड्नेहरूका लागि हो।
+escalator	एस्केलेटर
+You can book the hospital in the app.	अस्पतालको समय एपबाट बुक गर्न सकिन्छ।
+If anything is inconvenient, tell me anytime.	केही असुविधा भए जुनसुकै बेला भन्नुहोस्।
+anytime	जुनसुकै बेला
+to cover	छोप्नु
+Morning classes start at nine.	बिहानको कक्षा नौ बजे सुरु हुन्छ।
+The student cafeteria is closed on weekends.	विद्यार्थी भोजनालय सप्ताहन्तमा बन्द हुन्छ।
+International students need permission from the immigration office to work part-time.	विदेशी विद्यार्थीलाई पार्टटाइम काम गर्न अध्यागमन कार्यालयको अनुमति चाहिन्छ।
+You can get a student discount at the movie theater.	सिनेमा हलमा विद्यार्थी छुट पाइन्छ।
+I'm meeting my language exchange partner at a café.	म भाषा आदानप्रदानको साथीलाई क्याफेमा भेट्दैछु।
+On holidays, you have to book train tickets early.	चाडपर्वमा रेल टिकट छिटै बुक गर्नुपर्छ।
+Pick up parcels from the parcel lockers on the dorm's first floor.	पार्सल छात्रावासको पहिलो तल्लाको पार्सल लकरबाट लिनुहोस्।
+parcel locker	पार्सल लकर
+I sent money to the wrong account by mistake.	मैले गल्तीले पैसा अर्कै खातामा पठाएँ।
+When I moved, I got empty boxes from the supermarket.	सर्दा मैले सुपरमार्केटबाट खाली बाकस मागेँ।
+If your luggage is heavy, send it by courier.	सामान गह्रौँ भए कुरियरबाट पठाउनुहोस्।
+Be careful when you go out alone at night.	राति एक्लै बाहिर निस्कँदा होसियार हुनुहोस्।
+Order at the kiosk and wait.	किओस्कमा अर्डर गरेर पर्खनुहोस्।
+One iced Americano, please.	एउटा आइस्ड अमेरिकानो दिनुहोस्।
+iced Americano	आइस्ड अमेरिकानो
+Rooms in the exchange student dorm are a bit bigger.	आदानप्रदान विद्यार्थीको छात्रावासका कोठा अलि ठूला छन्।
+It's best to boil tap water before drinking it.	धाराको पानी उमालेर पिउनु राम्रो।
+tap water	धाराको पानी
+You can buy a transit card at a convenience store.	यातायात कार्ड सुविधा पसलमा किन्न सकिन्छ।
+With your residence card, you can open a phone plan.	निवास कार्ड भए फोन नम्बर खोल्न सकिन्छ।
+to activate (a phone)	(फोन) सक्रिय गराउनु
+My phone screen cracked, so I went to the repair center.	फोनको स्क्रिन फुट्यो, त्यसैले म मर्मत केन्द्र गएँ।
+repair center	मर्मत केन्द्र
+If you suddenly get sick, call 119.	अचानक बिरामी भए ११९ मा फोन गर्नुहोस्।
+My room light broke, so I asked the management office to fix it.	कोठाको बत्ती बिग्रियो, त्यसैले मैले व्यवस्थापन कार्यालयलाई बनाइदिन भनेँ।
+If something is worrying you, try the school counseling center.	चिन्ता भए विद्यालयको परामर्श केन्द्रमा गएर हेर्नुहोस्।
+When you move, you have to report your change of address.	सरेपछि ठेगाना परिवर्तनको सूचना दिनुपर्छ।
+Are there cheap studio apartments near the school?	विद्यालय नजिक सस्तो कोठा पाइन्छ?
+During vacation, you can leave your things in the dorm storage room.	बिदामा सामान छात्रावासको भण्डारमा राख्न सकिन्छ।
+storage room	भण्डार कोठा
+My living expenses weren't enough, so I started a part-time job.	बस्ने खर्च नपुगेर मैले पार्टटाइम काम सुरु गरेँ।
+People often buy toilet paper or detergent as housewarming gifts.	गृहप्रवेशको उपहारमा मान्छेहरू प्रायः ट्वाइलेट पेपर वा डिटर्जेन्ट किन्छन्।
+Everyone, the midterm exam is next week.	सबैजना, अर्को हप्ता मध्यावधि परीक्षा छ।
+If you're late for class, come in quietly through the back door.	कक्षामा ढिलो भए पछाडिको ढोकाबाट चुपचाप आउनुहोस्।
+back door	पछाडिको ढोका
+Being late three times counts as one absence.	तीन पटक ढिलो आउनु एक पटक अनुपस्थित मानिन्छ।
+After class, I went to the professor's office and asked a question.	कक्षापछि म प्राध्यापकको कोठामा गएर प्रश्न सोधेँ।
+I introduced myself in Korean at the part-time job interview.	पार्टटाइम कामको अन्तर्वार्तामा मैले कोरियालीमा आफ्नो परिचय दिएँ।
+Please open the textbook to page 20.	पाठ्यपुस्तकको पृष्ठ २० खोल्नुहोस्।
+Open your laptops and check attendance.	ल्यापटप खोलेर हाजिरी जाँच गर्नुहोस्।
+Listen to the professor's pronunciation and repeat it.	प्राध्यापकको उच्चारण सुनेर दोहोर्‍याउनुहोस्।
+Before the interview, I practiced speaking with a friend.	अन्तर्वार्ताअघि मैले साथीसँग बोल्ने अभ्यास गरेँ।
+Upload your homework to the e-learning site.	गृहकार्य ई-लर्निङ साइटमा अपलोड गर्नुहोस्।
+e-learning	ई-लर्निङ
+Always double-check sentences translated by a translation app.	अनुवाद एपले अनुवाद गरेका वाक्य पक्कै फेरि जाँच्नुहोस्।
+translator (app)	अनुवाद एप
+The assignment must be handed in by midnight Friday.	असाइनमेन्ट शुक्रबार मध्यरातसम्म बुझाउनुपर्छ।
+midnight	मध्यरात
+If you have a TOPIK score, you can get a scholarship.	TOPIK अंक भए छात्रवृत्ति पाउन सकिन्छ।
+We decided to finish the group assignment by this week.	हामीले समूह कार्य यही हप्ता सक्ने निर्णय गर्‍यौँ।
+Put your phone in your bag during the exam.	परीक्षाको बेला फोन झोलाभित्र राख्नुहोस्।
+In the TOPIK listening section, you have to focus from the start.	TOPIK सुनाइमा सुरुदेखि नै ध्यान दिनुपर्छ।
+to focus	ध्यान केन्द्रित गर्नु
+There isn't enough time for the reading test.	पढाइ परीक्षामा समय पुग्दैन।
+On the TOPIK answer sheet, write with a computer-marking pen, not a pencil.	TOPIK उत्तरपुस्तिकामा पेन्सिल होइन, कम्प्युटरका लागि विशेष मार्कर कलमले लेखिन्छ।
+felt-tip pen	मार्कर कलम
+Bring an eraser to the exam room.	परीक्षा कोठामा इरेजर लिएर जानुहोस्।
+exam room	परीक्षा कोठा
+If your fever goes over 38 degrees, go to the hospital.	ज्वरो ३८ डिग्रीभन्दा बढी भए अस्पताल जानुहोस्।
+If you're sick and can't go to class, hand in a medical certificate.	बिरामी भएर कक्षा जान नसके मेडिकल प्रमाणपत्र बुझाउनुहोस्।
+With a residence card, you can use health insurance at the hospital.	निवास कार्ड भए अस्पतालमा स्वास्थ्य बिमा प्रयोग गर्न सकिन्छ।
+If you hand in a medical certificate when absent, it counts as attendance.	अनुपस्थित हुँदा मेडिकल प्रमाणपत्र बुझाए हाजिरी मानिन्छ।
+to be recognized	मान्यता पाउनु
+Exams are over, so I'll sleep in this weekend.	परीक्षा सकियो, यो सप्ताहन्त म मज्जाले सुत्छु।
+You reserve a reading room seat in the library through the app.	पुस्तकालयको पठन कक्षको सिट एपबाट बुक गरिन्छ।
+Students can borrow up to ten books from the library.	विद्यार्थीले पुस्तकालयबाट बढीमा दस वटा किताब लिन सक्छन्।
+You can borrow a laptop charger at the library.	पुस्तकालयमा ल्यापटपको चार्जर सापटी पाइन्छ।
+You have to return borrowed books within two weeks.	सापटी लिएका किताब दुई हप्ताभित्र फिर्ता गर्नुपर्छ।
+You tap your student ID when you enter the library.	पुस्तकालयमा पस्दा विद्यार्थी परिचयपत्र छुवाउनुपर्छ।
+In March, you can choose a club at the club fair.	मार्चमा क्लब मेलामा क्लब छान्न सकिन्छ।
+fair	मेला
+The student cafeteria closes after 6 p.m.	विद्यार्थी भोजनालय बेलुका ६ बजेपछि बन्द हुन्छ।
+You must apply for a residence card within 90 days of coming to Korea.	कोरिया आएको ९० दिनभित्र निवास कार्डका लागि आवेदन दिनुपर्छ।
+To stay in the dorm during vacation, you have to apply separately.	बिदामा छात्रावासमा बस्न छुट्टै आवेदन दिनुपर्छ।
+Anyone interested, please apply by this week.	इच्छुकहरूले यही हप्ताभित्र आवेदन दिनुहोस्।
+Please upload your presentation materials by the day before class.	प्रस्तुति सामग्री कक्षाको अघिल्लो दिनसम्म अपलोड गर्नुहोस्।
+Decide your report topic after consulting with the professor.	रिपोर्टको विषय प्राध्यापकसँग सल्लाह गरेर तय गर्नुहोस्।
+We decided the order of the group presentations.	हामीले समूह प्रस्तुतिको क्रम तय गर्‍यौँ।
+You need a passport photo to make a residence card.	निवास कार्ड बनाउन राहदानी फोटो चाहिन्छ।
+One semester is usually 16 weeks.	एक सेमेस्टर प्रायः १६ हप्ताको हुन्छ।
+You apply for the dorm before the semester starts.	छात्रावासको आवेदन सेमेस्टर सुरु हुनुअघि दिइन्छ।
+You can apply for a leave of absence on the school website.	अध्ययन बिदाका लागि विद्यालयको वेबसाइटमा आवेदन दिन सकिन्छ।
+You can check your grades on the school portal.	अंक विद्यालयको पोर्टलमा हेर्न सकिन्छ।
+I spent the Chuseok holiday at a Korean friend's house.	मैले चुसोक बिदा एक कोरियाली साथीको घरमा बिताएँ।
+In group work, each person takes on a role.	समूह कार्यमा हरेक व्यक्तिले एउटा भूमिका लिन्छ।
+to take on	जिम्मा लिनु
+Volunteer hours help when applying for scholarships.	स्वयंसेवाको घण्टाले छात्रवृत्तिको आवेदनमा मद्दत गर्छ।
+volunteer service	स्वयंसेवा
+I talked with my professor about my plans after graduation.	मैले प्राध्यापकसँग स्नातकपछिको योजनाबारे कुरा गरेँ।
+International students should always carry their residence card when traveling.	विदेशी विद्यार्थीले यात्रा गर्दा निवास कार्ड सधैँ साथमा राख्नुपर्छ।
+If you have a problem with your roommate, talk to the dorm office.	रुममेटसँग समस्या भए छात्रावास कार्यालयलाई भन्नुहोस्।
+From Jeonju Station to Seoul takes about an hour and a half by KTX.	जोन्जु स्टेसनबाट सोलसम्म KTX मा करिब डेढ घण्टा लाग्छ।
+Tap your card once more when you get off.	ओर्लँदा कार्ड फेरि एक पटक छुवाउनुहोस्।
+If you transfer within 30 minutes, it's free.	३० मिनेटभित्र गाडी फेरे निःशुल्क हुन्छ।
+When the train comes in, stand behind the safety line on the platform.	रेल आउँदा प्लेटफर्मको सुरक्षा रेखापछाडि उभिनुहोस्।
+safety line	सुरक्षा रेखा
+Check your seat number before boarding the train.	रेल चढ्नुअघि सिट नम्बर जाँच्नुहोस्।
+If you're going to miss class, tell the professor in advance.	कक्षा छुटाउनु पर्ने भए प्राध्यापकलाई पहिल्यै भन्नुहोस्।
+To get off the bus, press the stop bell.	बसबाट ओर्लन रोक्ने घण्टी थिच्नुहोस्।
+stop bell	रोक्ने घण्टी
+Stand up after the bus has come to a complete stop.	बस पूर्ण रूपमा रोकिएपछि मात्र उठ्नुहोस्।
+We give up the pink seats on the bus to pregnant women.	बसका गुलाबी सिट हामी गर्भवती महिलालाई छोडिदिन्छौँ।
+pink	गुलाबी
+Passengers, the next station is Jeonju Station.	यात्रुहरू, अर्को स्टेसन जोन्जु स्टेसन हो।
+Go to the boarding gate 30 minutes before boarding.	बोर्डिङभन्दा ३० मिनेटअघि बोर्डिङ गेटमा पुग्नुहोस्।
+The gate number is on your boarding pass.	गेट नम्बर बोर्डिङ पासमा लेखिएको हुन्छ।
+Bring your passport and residence card when extending your visa.	भिसा थप्दा राहदानी र निवास कार्ड लिएर जानुहोस्।
+To change the departure time, change your ticket in the app.	प्रस्थान समय फेर्न एपमा टिकट फेर्नुहोस्।
+Sir/Ma'am, do you have a points card?	ग्राहकज्यू, पोइन्ट कार्ड छ?
+dear customer	ग्राहक (आदरार्थी)
+points card	पोइन्ट कार्ड
+A bag is 100 won. Do you need one?	झोला १०० वोनको हो। चाहिन्छ?
+Is there pork in these dumplings?	यो मःममा सुँगुरको मासु छ?
+Discounted items can't be exchanged or refunded.	छुटका सामान साट्न वा फिर्ता गर्न मिल्दैन।
+The management office closes at 6 p.m.	व्यवस्थापन कार्यालय बेलुका ६ बजे बन्द हुन्छ।
+You have to clean thoroughly when moving out to get your deposit back.	कोठा छोड्दा राम्रोसँग सफा गरे मात्र धरौटी फिर्ता पाइन्छ।
+Recyclables are thrown out on Thursdays.	पुनःप्रयोग हुने फोहोर बिहीबार फाल्छन्।
+In Korea, you throw out trash in official pay-per-bag trash bags.	कोरियामा फोहोर तोकिएको शुल्क लाग्ने फोहोर झोलामा फालिन्छ।
+official trash bag	तोकिएको फोहोर झोला
+Construction is in progress; thank you for your cooperation.	निर्माण कार्य हुँदैछ, सहयोगका लागि धन्यवाद।
+construction	निर्माण कार्य
+If the train is late, you can get a refund on your ticket.	रेल ढिला भए टिकटको पैसा फिर्ता पाउन सकिन्छ।
+We'll text you when your parcel arrives.	पार्सल आइपुगेपछि हामी तपाईंलाई सन्देश पठाउँछौँ।
+This bus doesn't stop at the next bus stop.	यो बस अर्को बिसौनीमा रोकिँदैन।
+Please step back until the screen doors open.	स्क्रिन ढोका नखुलेसम्म एक पाइला पछाडि सर्नुहोस्।
+platform screen door	प्लेटफर्म स्क्रिन ढोका
+When taking the KTX, check your car number first.	KTX चढ्दा पहिले डिब्बा नम्बर जाँच्नुहोस्।
+If you see a lost child at the festival, take them to the information center.	उत्सवमा हराएको बच्चा देखे सूचना केन्द्रमा पुर्‍याउनुहोस्।
+information center	सूचना केन्द्र
+Children's transit cards have cheaper fares.	बालबालिकाको यातायात कार्डको भाडा सस्तो हुन्छ।
+Even when it's hot, you can't wear shorts in the lab.	गर्मी भए पनि प्रयोगशालामा हाफपाइन्ट लगाउन पाइँदैन।
+laboratory	प्रयोगशाला
+I sent my nephew a toy as a Children's Day gift.	बाल दिवसमा मैले भान्जालाई खेलौना पठाएँ।
+If we get separated in a crowd, let's meet at the main gate.	भीडमा छुट्टियौँ भने मूल गेटमा भेटौँला।
+The course change period begins after the semester starts.	विषय परिवर्तनको अवधि सेमेस्टर सुरु भएपछि सुरु हुन्छ।
+course change	विषय परिवर्तन
+Please turn off your phone's sound in the lecture room.	कक्षाकोठामा फोनको आवाज बन्द गर्नुहोस्।
+You can't take photos inside the art museum.	कला सङ्ग्रहालयभित्र फोटो खिच्न पाइँदैन।
+You can choose your express bus seat in the app.	एक्सप्रेस बसको सिट एपमा छान्न सकिन्छ।
+If you sit near the emergency exit, you have to help the crew.	आपतकालीन निकास नजिक बसे चालक दललाई सहयोग गर्नुपर्छ।
+flight attendant, crew	हवाई परिचारिका, चालक दल
+At the immigration office, you take a number ticket and wait.	अध्यागमन कार्यालयमा टोकन लिएर पर्खिन्छन्।
+For foreigner registration, go to window 3.	विदेशी दर्ताका लागि ३ नम्बर काउन्टरमा जानुहोस्।
+On your first hospital visit, show your residence card at registration.	अस्पताल पहिलो पटक जाँदा दर्तामा निवास कार्ड देखाउनुहोस्।
+I'm looking for a hospital that's open on Sundays.	म आइतबार पनि खुल्ने अस्पताल खोज्दैछु।
+When there's an earthquake, you get an emergency alert text.	भूकम्प गएमा विपद् चेतावनीको सन्देश आउँछ।
+Don't use the elevator during evacuation drills.	निकासी अभ्यासको बेला लिफ्ट प्रयोग नगर्नुहोस्।
+To protect your personal information, change your password often.	व्यक्तिगत जानकारी जोगाउन पासवर्ड बारम्बार फेर्नुहोस्।
+You can use the sports field until 10 p.m.	खेलमैदान राति १० बजेसम्म प्रयोग गर्न सकिन्छ।
+I check the fine dust in the weather app before going out.	बाहिर निस्कनुअघि म मौसम एपमा धुलोको मात्रा हेर्छु।
+When it drops below zero, the water pipes can freeze.	तापक्रम शून्यभन्दा तल गए पानीको पाइप जम्न सक्छ।
+water pipe	पानीको पाइप
+The weather was clear, so the laundry dried quickly.	मौसम सफा थियो, त्यसैले लुगा छिटो सुक्यो।
+The temperature changes a lot between morning and evening, so bring a jacket.	बिहान-बेलुकाको तापक्रममा धेरै फरक हुन्छ, ज्याकेट लिएर जानुहोस्।
+morning and evening	बिहान-बेलुका
+difference	फरक
+outer jacket	बाहिरी ज्याकेट
+to take, to pack	साथमा लिनु, तयार पार्नु
+Don't ride a bike on days when the wind is strong.	हावा चर्को चल्ने दिन साइकल नचलाउनुहोस्।
+It's hard to catch a taxi during rush hour.	अफिस छुट्ने बेला ट्याक्सी पाउन गाह्रो हुन्छ।
+The highways are very jammed on holidays, so take the train.	चाडपर्वमा राजमार्गमा धेरै जाम हुन्छ, रेल चढ्नुहोस्।
+If there's a traffic accident, call 112 or 119.	सडक दुर्घटना भए ११२ वा ११९ मा फोन गर्नुहोस्।
+I went to the restroom at the highway rest stop.	म राजमार्गको विश्राम स्थलमा शौचालय गएर आएँ।
+You need an international driver's license to drive in Korea.	कोरियामा गाडी चलाउन अन्तर्राष्ट्रिय ड्राइभिङ लाइसेन्स चाहिन्छ।
+international	अन्तर्राष्ट्रिय
+driver's license	ड्राइभिङ लाइसेन्स
+During exam period, I often eat ramyeon in the dorm.	परीक्षाको बेला म छात्रावासमा प्रायः राम्योन खान्छु।
+You're not allowed to cook food in your dorm room.	छात्रावासको कोठामा खाना पकाउन पाइँदैन।
+I bought a small pot cheaply at Daiso.	मैले Daiso बाट सानो भाँडो सस्तोमा किनेँ।
+Daiso	Daiso (सस्तो सामानको पसल)
+Naengmyeon noodles are long, so they cut them with scissors.	नेङम्योनको चाउचाउ लामो हुन्छ, त्यसैले कैँचीले काटिदिन्छन्।
+cold noodles	चिसो चाउचाउ
+scissors	कैँची
+Please put an egg in the ramyeon.	राम्योनमा एउटा अण्डा हालिदिनुहोस्।
+If you catch a cold, you can buy cold medicine at the pharmacy.	रुघाखोकी लागे औषधि पसलबाट रुघाको औषधि किन्न सकिन्छ।
+Washing your hands often can prevent colds.	बारम्बार हात धुँदा रुघाखोकीबाट बच्न सकिन्छ।
+Wash fruit well before eating it.	फलफूल राम्रोसँग धोएर खानुहोस्।
+Wear a mask on days with a lot of fine dust.	धुलो धेरै भएको दिन मास्क लगाउनुहोस्।
+to wear (a mask, a hat)	लगाउनु (मास्क, टोपी)
+In summer, you need to drink enough water.	गर्मीमा पर्याप्त पानी पिउनुपर्छ।
+I sent a birthday message for my friend to the campus radio station.	मैले विद्यालयको रेडियोमा साथीको जन्मदिनको शुभकामना पठाएँ।
+broadcasting station	प्रसारण केन्द्र
+If life away from home is hard, visit the international student counseling center.	घरदेखि टाढाको जीवन गाह्रो भए विदेशी विद्यार्थी परामर्श केन्द्रमा जानुहोस्।
+a place away from home	घरदेखि टाढाको ठाउँ (परदेश)
+Add me as a friend with my KakaoTalk ID.	मेरो KakaoTalk ID बाट मलाई साथी थप्नुहोस्।
+adding	थप्ने काम
+In the language exchange, I teach English and learn Korean.	भाषा आदानप्रदानमा म अंग्रेजी सिकाउँछु र कोरियाली सिक्छु।
+I gave my professor a thank-you card.	मैले प्राध्यापकलाई धन्यवाद कार्ड दिएँ।
+thanks	धन्यवाद, कृतज्ञता
+Food waste must be thrown out separately.	खानेकुराको फोहोर छुट्टै फाल्नुपर्छ।
+Official trash bags are sold at convenience stores and supermarkets.	तोकिएको फोहोर झोला सुविधा पसल र सुपरमार्केटमा बिक्छ।
+Drain the water from food waste before throwing it out.	खानेकुराको फोहोरको पानी निथारेर फाल्नुहोस्।
+moisture	ओस, पानी
+Wash plastic containers and put them in the recycling.	प्लास्टिकका भाँडा धोएर पुनःप्रयोगमा राख्नुहोस्।
+container	भाँडो
+If you dump trash just anywhere, you have to pay a fine.	जथाभावी फोहोर फाले जरिवाना तिर्नुपर्छ।
+anywhere	जहाँसुकै
+When you call customer service, you can get help in English too.	ग्राहक सेवा केन्द्रमा फोन गरे अंग्रेजीमा पनि सहयोग पाइन्छ।
+If there's a problem with the product, you can exchange it within a week.	सामानमा समस्या भए एक हप्ताभित्र साट्न सकिन्छ।
+You can track your delivery in the app.	डेलिभरी एपमा ट्र्याक गर्न सकिन्छ।
+lookup	खोजी, हेराइ
+Book career counseling at the student counseling center.	करियर परामर्शका लागि विद्यार्थी परामर्श केन्द्रमा बुक गर्नुहोस्।
+If your Wi-Fi connection drops, log in again.	वाइफाइ जडान टुट्यो भने फेरि लगइन गर्नुहोस्।
+to be cut off	टुट्नु, काटिनु
+Convenience store lunch boxes are cheap and filling.	सुविधा पसलको लन्चबक्स सस्तो र पेटभरि हुन्छ।
+amount	मात्रा
+If you ask for more side dishes, they give them for free.	थप साइड डिस मागे निःशुल्क दिन्छन्।
+You can use campus Wi-Fi for free with your student ID number.	क्याम्पसको वाइफाइ विद्यार्थी नम्बरले निःशुल्क चलाउन सकिन्छ।
+You can send parcels at a convenience store.	सुविधा पसलबाट पार्सल पठाउन सकिन्छ।
+International students must take a law education session at the start of the semester.	विदेशी विद्यार्थीले सेमेस्टरको सुरुमा कानुनी शिक्षा लिनैपर्छ।
+beginning	सुरुवात
+If you can't reach me, please leave a text.	सम्पर्क हुन सकेन भने सन्देश छोड्नुहोस्।
+If the lecture room changes, check the e-learning notice.	कक्षाकोठा फेरियो भने ई-लर्निङको सूचना हेर्नुहोस्।
+Scholarship documents have to be submitted as PDF files.	छात्रवृत्तिका कागजात PDF फाइलमा बुझाउनुपर्छ।
+Many restaurants are closed during the Seollal holiday.	सोल्लाल (कोरियाली नयाँ वर्ष) बिदामा धेरै रेस्टुरेन्ट बन्द हुन्छन्।
+Book holiday train tickets a month in advance.	चाडपर्वको रेल टिकट एक महिनाअघि बुक गर्नुहोस्।
+To send a package home, go to the post office.	घरमा पार्सल पठाउन हुलाक कार्यालय जानुहोस्।
+package	पार्सल (पोको)
+If the visa extension documents are complicated, ask the international office.	भिसा थप्ने कागजात झन्झटिलो भए अन्तर्राष्ट्रिय कार्यालयमा सोध्नुहोस्।
+With a Hi-pass, you pay tolls automatically.	Hi-pass भए टोल शुल्क आफैँ तिरिन्छ।
+Hi-pass (toll card)	Hi-pass (स्वचालित टोल कार्ड)
+International students must sign up for health insurance.	विदेशी विद्यार्थीले स्वास्थ्य बिमा अनिवार्य रूपमा गर्नुपर्छ।
+compulsorily	अनिवार्य रूपमा
+The Jeonju International Film Festival is held every May.	जोन्जु अन्तर्राष्ट्रिय चलचित्र महोत्सव हरेक वर्ष मेमा हुन्छ।
+Jeonju International Film Festival	जोन्जु अन्तर्राष्ट्रिय चलचित्र महोत्सव
+If you take part in the Korean speech contest, you can get a prize.	कोरियाली वक्तृत्व प्रतियोगितामा भाग लिए पुरस्कार पाउन सकिन्छ।
+Which restaurant is popular with students these days?	आजकल विद्यार्थीमाझ कुन रेस्टुरेन्ट लोकप्रिय छ?
+If mail piles up, the management office throws it out.	चिठीपत्र थुप्रिए व्यवस्थापन कार्यालयले फालिदिन्छ।
+mail	चिठीपत्र, हुलाक
+It snowed, so the roads are slippery.	हिउँ पर्‍यो, बाटो चिप्लो छ।
+During exam period, the shuttle bus runs late into the night.	परीक्षाको बेला सटल बस राति अबेरसम्म चल्छ।
+Watch out for voice phishing calls.	फोन ठगी (भ्वाइस फिसिङ) बाट होसियार हुनुहोस्।
+voice phishing	फोन ठगी (भ्वाइस फिसिङ)
+You can find bus routes in KakaoMap.	बसको रुट KakaoMap मा भेट्टाउन सकिन्छ।
+I connected my phone to the school Wi-Fi.	मैले फोनलाई विद्यालयको वाइफाइमा जोडेँ।
+My part-time hours decreased, so my pay went down too.	पार्टटाइमको घण्टा घट्यो, त्यसैले तलब पनि घट्यो।
+Jeonju city bus fares are cheaper if you pay by card.	जोन्जु सहरी बसको भाडा कार्डले तिरे सस्तो पर्छ।
+I'm really looking forward to this semester's classes.	म यो सेमेस्टरका कक्षाको साँच्चै पर्खाइमा छु।
+I handed in an application for the Korean speech contest.	मैले कोरियाली वक्तृत्व प्रतियोगिताको आवेदन बुझाएँ।
+If you win the grand prize in the speech contest, you get a scholarship.	वक्तृत्व प्रतियोगितामा सर्वोच्च पुरस्कार जिते छात्रवृत्ति पाइन्छ।
+University students can get movie discounts in this app.	विश्वविद्यालयका विद्यार्थीले यो एपमा चलचित्रमा छुट पाउँछन्।
+to get a discount	छुट पाउनु
+When you send an email, write your name and student number in the subject line.	इमेल पठाउँदा विषयमा आफ्नो नाम र विद्यार्थी नम्बर लेख्नुहोस्।
+I got a culture gift certificate at the contest and bought books with it.	प्रतियोगितामा मैले संस्कृति उपहार भौचर पाएँ र त्यसले किताब किनेँ।
+At the end of October, we go to Naejangsan to see the autumn leaves.	अक्टोबरको अन्त्यमा हामी शरद ऋतुका पात हेर्न नेजाङ पहाड जान्छौँ।
+Naejangsan Mountain	नेजाङ पहाड
+The southern regions are less cold even in winter.	दक्षिणी क्षेत्रमा जाडोमा पनि त्यति चिसो हुँदैन।
+Final exams are in mid-June.	अन्तिम परीक्षा जुनको मध्यमा हुन्छ।
+Moaksan Mountain has a lot of hikers on weekends, so go early.	मोआक पहाडमा सप्ताहन्तमा पदयात्री धेरै हुन्छन्, छिटो जानुहोस्।
+You can send money overseas with your bank app.	बैंकको एपबाट विदेशमा पैसा पठाउन सकिन्छ।
+I sent the assignment file by email.	मैले असाइनमेन्ट फाइल इमेलबाट पठाएँ।
+I had my battery replaced at the phone service center.	मैले फोन सर्भिस सेन्टरमा ब्याट्री फेरेँ।
+Are meals included in the dorm fee?	छात्रावास शुल्कमा खानाको खर्च समावेश छ?
+food expenses	खानाको खर्च
+During a heat wave, I escape the heat at the library or a café.	लु चल्दा म पुस्तकालय वा क्याफेमा गर्मी छल्छु।
+When a heavy rain warning is issued, don't go outside.	भारी वर्षाको चेतावनी आए बाहिर ननिस्कनुहोस्।
+heavy rain	भारी वर्षा
+Government scholarship students don't pay tuition.	सरकारी छात्रवृत्तिका विद्यार्थीले शिक्षण शुल्क तिर्दैनन्।
+In summer, rest in the shade and drink water.	गर्मीमा छहारीमा आराम गर्नुहोस् र पानी पिउनुहोस्।
+If you feel dizzy, go to the health center right away.	रिँगटा लागे तुरुन्तै स्वास्थ्य कक्षमा जानुहोस्।
+Foreigners can also get a membership card at the city library.	विदेशीले पनि नगर पुस्तकालयमा सदस्यता कार्ड बनाउन सक्छन्।
+The beginner class meets on Mondays and Wednesdays.	सुरुवाती तहको कक्षा सोमबार र बुधबार हुन्छ।
+to have class	कक्षा हुनु
+If you get TOPIK level 3, you can enter the intermediate class.	TOPIK तह ३ पाए मध्यम तहको कक्षामा जान सकिन्छ।
+Class materials were posted in our class group chat.	कक्षाको समूह च्याटमा पढाइ सामग्री राखियो।
+Applications are first-come, first-served, so hurry.	आवेदन पहिले आउनेलाई पहिले भन्ने आधारमा हुन्छ, छिटो गर्नुहोस्।
+first-come, first-served	पहिले आउनेलाई पहिले
+If you take part in the event, you can earn volunteer hours.	कार्यक्रममा भाग लिए स्वयंसेवाको घण्टा पाइन्छ।
+to participate	भाग लिनु
+In Jeonju, you can try making traditional hanji paper.	जोन्जुमा परम्परागत हान्जी कागज बनाउने अनुभव लिन सकिन्छ।
+traditional Korean paper	परम्परागत कोरियाली कागज (हान्जी)
+Don't take photos during the performance.	कार्यक्रमको बेला फोटो नखिच्नुहोस्।
+Graduation works are displayed in the school gallery.	स्नातकका कृतिहरू विद्यालयको ग्यालरीमा प्रदर्शन गरिन्छन्।
+gallery	ग्यालरी
+National museums have free admission.	राष्ट्रिय सङ्ग्रहालयमा प्रवेश निःशुल्क छ।
+national	राष्ट्रिय
+You can't use disposable cups inside a café.	क्याफेभित्र एकपटक प्रयोग हुने कप चलाउन पाइँदैन।
+When signing a studio lease, be sure to check the deposit and monthly rent.	कोठाको सम्झौता गर्दा धरौटी र मासिक भाडा पक्कै जाँच्नुहोस्।
+The school has a mentoring system where seniors help new students.	विद्यालयमा सिनियरले नयाँ विद्यार्थीलाई मद्दत गर्ने मेन्टरिङ प्रणाली छ।
+mentoring	मेन्टरिङ
+If you bring your own cup, they give you a discount on coffee.	आफ्नै कप ल्याए कफीमा छुट दिन्छन्।
+price of coffee	कफीको पैसा
+I use the air conditioner less to cut down on the electricity bill.	बिजुलीको बिल घटाउन म एसी कम चलाउँछु।
+Minha learned how to register for courses from an older male member of her club.	मिन्हाले क्लबका एक सिनियर दाइबाट विषय दर्ता गर्ने तरिका सिकिन्।
+I want to join a K-pop dance club.	म K-pop नृत्य क्लबमा सामेल हुन चाहन्छु।
+K-pop	K-pop
+It's hot during the day but chilly at night.	दिउँसो गर्मी हुन्छ तर राति सिरसिर चिसो हुन्छ।
+to be chilly	सिरसिर चिसो हुनु
+In an apartment, don't run the washing machine at night.	अपार्टमेन्टमा राति वासिङ मेसिन नचलाउनुहोस्।
+I played games with friends at a PC café.	मैले साथीहरूसँग पीसी क्याफेमा गेम खेलेँ।
+PC café	पीसी क्याफे (PC bang)
+Always wash your hands after using the restroom.	शौचालय प्रयोग गरेपछि हात पक्कै धुनुहोस्।
+I built up work experience with an internship during vacation.	बिदामा इन्टर्नसिप गरेर मैले कामको अनुभव बटुलेँ।
+It's festival day, so the school mood is exciting.	आज उत्सवको दिन हो, विद्यालयको माहोल रमाइलो छ।
+A famous singer came to the festival, so it was really crowded.	उत्सवमा प्रसिद्ध गायक आएकाले निकै भीड थियो।
+At the karaoke, I sang while looking at the lyrics.	कराओकेमा मैले गीतका शब्द हेर्दै गाएँ।
+When things are hard, my friends' support gives me strength.	गाह्रो बेला साथीहरूको हौसलाले मलाई बल दिन्छ।
+cheering, support	हौसला, समर्थन
+At night, walk on well-lit streets.	राति उज्यालो बाटोमा हिँड्नुहोस्।
+I'm a Jeonbuk Hyundai fan, so I go to see their games.	म जोन्बुक ह्युन्डाईको फ्यान हुँ, त्यसैले खेल हेर्न जान्छु।
+Jeonbuk Hyundai (soccer team)	जोन्बुक ह्युन्डाई (फुटबल टोली)
+In spring, there's a lot of fine dust, so I wear a mask.	वसन्तमा धुलो धेरै हुन्छ, त्यसैले म मास्क लगाउँछु।
+When I miss my family, I make a video call.	परिवारको याद आउँदा म भिडियो कल गर्छु।
+My close friend graduated, so I'm a little sad.	मेरो मिल्ने साथी स्नातक भएर गयो, त्यसैले अलि दुःखी छु।
+I tried shooting a gun for the first time at a shooting range.	मैले सुटिङ रेन्जमा पहिलो पटक बन्दुक चलाएर हेरेँ।
+shooting range	सुटिङ रेन्ज
+Please keep your phone on silent in the library.	पुस्तकालयमा फोन साइलेन्टमा राख्नुहोस्।
+I practice pronunciation by imitating the way drama actors talk.	म ड्रामाका कलाकारको बोल्ने शैलीको नक्कल गरेर उच्चारण अभ्यास गर्छु।
+way of speaking	बोल्ने शैली
+Bungeoppang is shaped like a fish.	बुङओप्पाङ माछाको आकारको हुन्छ।
+fish-shaped bread	माछाको आकारको रोटी
+Jeonju is especially famous for bibimbap.	जोन्जु विशेषगरी बिबिम्बापका लागि प्रसिद्ध छ।
+This medicine is strong, so take it after eating.	यो औषधि कडा छ, खाना खाएपछि खानुहोस्।
+Pick the classes you like and apply.	मन परेका कक्षा छानेर आवेदन दिनुहोस्।
+When I have a morning class, I get up at seven.	बिहान कक्षा हुँदा म सात बजे उठ्छु।
+If you wear hanbok, you can enter Gyeonggijeon for free.	हानबोक लगाए ग्योङगिजोनमा निःशुल्क प्रवेश पाइन्छ।
+Gyeonggijeon Shrine	ग्योङगिजोन मन्दिर
+I'm looking for study group members.	म अध्ययन समूहका लागि सदस्य खोज्दैछु।
+study group	अध्ययन समूह
+Jeonju University has international students from many countries around the world.	जोन्जु विश्वविद्यालयमा संसारका धेरै देशबाट आएका विदेशी विद्यार्थी छन्।
+I did my assignment at a café with a nice atmosphere.	मैले राम्रो माहोल भएको क्याफेमा असाइनमेन्ट गरेँ।
+My password changed, so I logged in again.	पासवर्ड फेरिएकाले मैले फेरि लगइन गरेँ।
+Visa applications require different documents at each stage.	भिसा आवेदनमा हरेक चरणमा फरक कागजात चाहिन्छ।
+I was shy at first, but now I order well in Korean.	सुरुमा लाज लाग्थ्यो, तर अहिले म कोरियालीमा राम्रोसँग अर्डर गर्छु।
+I asked my roommate what food they like.	मैले रुममेटलाई कस्तो खाना मन पर्छ भनेर सोधेँ।
+To get to school, a bike is faster than the bus.	विद्यालय जान साइकल बसभन्दा छिटो हुन्छ।
+When you go on a trip, pack your bag light.	यात्रामा जाँदा झोला हल्का बनाउनुहोस्।
+In summer, I keep the dorm air conditioner on all day.	गर्मीमा म छात्रावासको एसी दिनभर चलाउँछु।
+I texted my parents that I love them.	मैले आमाबुबालाई माया गर्छु भनेर सन्देश पठाएँ।
+Follow the arrows on the floor and you'll reach the exit.	भुइँमा भएको तीरको चिन्ह पछ्याए निकास आउँछ।
+To celebrate getting the scholarship, dinner's on me.	छात्रवृत्ति पाएको खुसीमा आजको बेलुकाको खाना मेरो तर्फबाट।
+commemoration	सम्झना, उत्सव
+In group study, we learn a lot from each other.	समूहमा पढ्दा हामी एकअर्काबाट धेरै सिक्छौँ।
+In an interview, answer in a gentle tone.	अन्तर्वार्तामा नरम स्वरमा जवाफ दिनुहोस्।
+I bought a cheap plane ticket to Japan for the vacation.	मैले बिदाका लागि जापानको सस्तो हवाई टिकट किनेँ।
+I worked up the courage to talk to a Korean friend first.	मैले हिम्मत गरेर एक कोरियाली साथीसँग पहिले कुरा सुरु गरेँ।
+to work up (courage)	(हिम्मत) गर्नु
+to start a conversation	कुरा सुरु गर्नु
+Whoever comes first saves the seats.	पहिले आउनेले सिट ओगट्छ।
+The festival fireworks were really spectacular.	उत्सवको आतिशबाजी साँच्चै भव्य थियो।
+fireworks	आतिशबाजी
+I learn Korean songs by watching music videos.	म म्युजिक भिडियो हेरेर कोरियाली गीत सिक्छु।
