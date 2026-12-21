@@ -1,4 +1,4 @@
-/* core play v1.16 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.17 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -30,6 +30,8 @@
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
    line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.17 (RYU 2026-12-22, = SpeakWorld v1.224.0): with APPCFG.play.top = true the TOP EDGE of the playing block always sits at the same
+   height (startY below), whatever the block's height; apps without it keep the "about 1/3" rule of v1.4.
    v1.16 (RYU 2026-12-17, = SpeakWorld v1.208.0): → on the last line goes back to the first (one-line repeat, and a held line in a list play)
    v1.15 (RYU 2026-12-17, JeyCampus 종합정리 = SpeakWorld v1.199.0/v1.201.0): optional A.chainNext(code) — when it gives a code, 연속 goes there next
    (JeyCampus: from a group review to the next group review, which the normal chain skips as "info"); ← → while one line repeats also step
@@ -146,13 +148,20 @@ window.makePlay = function(A){
      for each word; v1.5 (RYU 2026-12-03, as SpeakWorld v1.45.1): a longer list moves only when the playing / tapped word is
      (partly) off screen. (play v1.1 had it centred.) */
   let STH = 0;
+  /* v1.17: 15% from the top on phone and upright tablet, 18% on PC and sideways tablet, at least 28px under the sticky menu bar
+     (measured even while the bar is still hidden, so the first line lands at the same place too) */
+  function stickH(){ const k = $("stick"); if (!k) return 0; const hid = k.hidden; if (hid && STH) return STH; if (hid) k.hidden = false;
+    const b = Math.max(0, k.getBoundingClientRect().bottom); if (hid) k.hidden = true; if (b) STH = b; return STH; }
+  function startY(){ const vh = document.documentElement.clientHeight || innerHeight; return Math.round(Math.max(vh * (innerWidth > vh ? .18 : .15), stickH() + 28)); }
   function follow(el){
+    if (C.top && !(el.closest && el.closest(".wcards"))){ const b = el.closest(".rvw .rr") || el, d = b.getBoundingClientRect().top - startY();   // 종합정리: the whole tinted row
+      if (Math.abs(d) > 2) window.scrollBy({top: d, behavior: "smooth"}); return; }
     const r = el.getBoundingClientRect(), pl = $("player"), ph = pl && !pl.hidden ? pl.getBoundingClientRect().height + 16 : 0, H = innerHeight - ph;
     const sk = $("stick"); let t0 = 0; if (sk && !sk.hidden){ t0 = Math.max(0, sk.getBoundingClientRect().bottom); if (t0) STH = t0; }
     const go = d => { if (Math.abs(d) > 12) window.scrollBy({top: d, behavior: "smooth"}); };
     const wl = el.closest && el.closest(".wcards");
     if (wl){ const w = wl.getBoundingClientRect(), tw = t0 || STH; if (w.height <= H - tw - 16){ go(w.top < tw + 8 ? w.top - tw - 8 : w.bottom > H - 8 ? w.bottom - H + 8 : 0); return; }
-      if (r.top >= t0 + 4 && r.bottom <= H - 4) return; }   // v1.5: a longer word list moves only when the word is (partly) off screen
+      if (r.top >= t0 + 4 && r.bottom <= H - 4) return; if (C.top){ go(r.top - startY()); return; } }   // v1.5: a longer word list moves only when the word is (partly) off screen
     if (!t0 && STH && r.top + r.height / 2 > H / 3) t0 = STH;   // the menu bar shows once the page moves down: leave room for it
     let d = r.top + r.height / 2 - (t0 + (H - t0) / 3); if (r.top - d < t0 + 8) d = r.top - t0 - 8;
     go(d);
@@ -245,12 +254,12 @@ window.makePlay = function(A){
     /* v1.11: during a list play a tapped line of that list is held there (the list stays alive) */
     if (P.mode && P.mode !== "single" && P.q && P.q.some(x => (x.el || x) === el)){
       if (P.tap === el){ P.tap = null; P.skip = 1; } else { P.tap = el; P.jumpEl = el; P.skip = 1; }
-      markTap(); if (P.paused) togglePause(); quiet(); if (el.classList.contains("line")) ctrSoon(el); return; }
+      markTap(); if (P.paused) togglePause(); quiet(); if (el.classList.contains("line") || (C.top && el.classList.contains("rvs"))) ctrSoon(el); return; }
     if (P.mode === "single" && el.classList.contains("now")) return stopPlay();
     stopPlay();
     const tok = ++P.tok; P.mode = "single"; markMode(); P.paused = false;
     mark(el);
-    if (el.classList.contains("line")) ctrSoon(el);   // v1.3
+    if (el.classList.contains("line") || (C.top && el.classList.contains("rvs"))) ctrSoon(el);   // v1.3
     const ko = el.dataset.say, lo = el.dataset.lo || "", male = el.dataset.m === "1";
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
     for (let k = 1, n = repN(true); tok === P.tok && k <= (n = repN(true)); k++){   // v1.6: S.rep read again each time

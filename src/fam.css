@@ -663,3 +663,6 @@ html body #app#app#app#app#app#app#app#app#app#app#app#app#app #view .dlg.lis .l
 /* v1.203.0 (RYU 2026-12-21 "우측에 쓰는 종이테이프는 SW처럼 해당블록의 세로 가운데 정렬로", = SpeakWorld v1.181.3): PC / sideways iPad (≥900px) — the paper tape beside
    an example or dialogue sentence sits in the vertical middle of that sentence block (was: top level with the Korean sentence, side.js — now off) */
 @media (min-width:900px){html body #app#app#app#app#app#app#app#app#app#app#app#app#app #view :is(.word.wc,.dlg.dc) .line.cl>.gl.chips{align-self:center!important;margin-top:0!important;margin-bottom:0!important}}
+
+/* v1.207.0 (RYU 2026-12-22 "폰에서 설명을 자르지 말고 다 보여줘", = SpeakWorld v1.224.0): phones show every word note and 종합정리 related word in full (no 2-line … cut) */
+@media (max-width:600px),(max-height:500px) and (pointer:coarse){html:not(.tab) body #app#app#app#app#app#app#app#app#app #view .line .gl.chips .ni{display:block!important;-webkit-line-clamp:none;line-clamp:none;overflow:visible!important}html:not(.tab) body #app#app#app#app .rvw .ri{display:block;-webkit-line-clamp:none;line-clamp:none;overflow:visible}}
