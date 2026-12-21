@@ -683,3 +683,10 @@ K2-O-04 | Online Shopping and Secondhand Deals
 K2-Q-01 | Phone Scams and Fraud
 K2-Q-02 | Emergency Alerts and Evacuation
 K2-Q-03 | Calling 119 and 112
+K2-P-01 | At the Hair Salon
+K2-P-02 | Dry Cleaner, Repairs and Optician
+K2-D-11 | Popular Restaurants and Late-Night Food
+K2-I-06 | Ways to Pay
+K4-L-04 | Getting a Job in Korea
+K4-K-05 | After-Parties and Drinking
+K4-K-06 | Respecting Different Cultures

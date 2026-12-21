@@ -108,6 +108,10 @@ module.exports = {
    "인터넷·SNS",
    "Online Life"
   ],
+  "K2-P": [
+   "미용실·세탁소",
+   "Hair & Laundry"
+  ],
   "K2-Q": [
    "안전·사기 예방",
    "Safety"
