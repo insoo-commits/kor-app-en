@@ -2479,14 +2479,16 @@ function tqChoices(q, k, redo, pics){ const st = TQ[k];
 function tqItem(b, q, i, upd){
   const k = b.code + "#" + i, redo = () => { el.replaceWith(tqItem(b, q, i, upd)); upd(); };
   const pics = tqPics(q);
+  /* v1.204.2 (RYU): the all-new mock test counts by question like the real paper, so a 2-question set takes two numbers (1~45, not 1~34) */
+  const byQ = b.code === "TP-H-05", n0 = byQ ? b.tq.slice(0, i).reduce((n, x) => n + (x.qs ? x.qs.length : 1), 0) : i;
   const answered = q.qs ? q.qs.some((s, j) => TQ[k + "." + j] != null) : TQ[k] != null;
   const el = h("div", {class: "tqi" + (q.qs ? " set" : "")},
-    h("div", {class: "tqd"}, h("b", {class: "tqn"}, String(i + 1)),   // RYU v1.18.2: listen button on the right; the English line starts under the Korean
+    h("div", {class: "tqd"}, h("b", {class: "tqn"}, String(n0 + 1)),   // RYU v1.18.2: listen button on the right; the English line starts under the Korean
       h("div", {class: "tqdt"}, h("span", {class: "ko"}, q.d), q.dl ? h("div", {class: "tqdl"}, q.dl) : null),
       q.au ? h("button", {class: "wrep tbtn tqplay", type: "button", onclick: ev => tqPlay(q, ev.currentTarget)}, ico("spk"), "Listen ", h("span", {class: "ko"}, "듣기")) : null),
     q.p && !pics ? (() => { const d = h("div", {class: "tqp ko"}); d.innerHTML = q.p; return d; })() : null,
     q.au && answered ? h("details", {class: "tqsd"}, h("summary", null, "Script ", h("span", {class: "ko"}, "대본")), tqScript(q.au)) : null,
-    q.qs ? q.qs.map((s, j) => h("div", {class: "tqsub"}, h("div", {class: "tqq ko"}, h("b", {class: "tqn"}, "(" + (j + 1) + ")"), h("span", null, s.q)), ...tqChoices(s, k + "." + j, redo))) : tqChoices(q, k, redo, pics));
+    q.qs ? q.qs.map((s, j) => h("div", {class: "tqsub"}, h("div", {class: "tqq ko"}, h("b", {class: "tqn"}, byQ ? "(" + (n0 + j + 1) + ")" : "(" + (j + 1) + ")"), h("span", null, s.q)), ...tqChoices(s, k + "." + j, redo))) : tqChoices(q, k, redo, pics));
   return el;
 }
 /* the script once, line by line (남자 in a man's voice); the same button stops it */
