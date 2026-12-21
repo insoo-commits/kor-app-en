@@ -217,8 +217,25 @@ function howto(){ const T2 = [["🔁", "Sentences", "Tap a sentence to hear it a
   return `<div class="gcard wz"><div class="wzh"><img src="img/jey/jate.webp" alt=""><div class="bub2"><b>${esc(U("Study tips"))}</b><br>${esc(U("App features that help you learn Korean faster."))}</div></div></div><div class="gcs">${T2.map(t => `<div class="gcard gtip"><span class="em" aria-hidden="true">${t[0]}</span><b>${esc(U(t[1]))}</b><p>${esc(U(t[2]))}</p></div>`).join("")}</div>`; }
 /* v1.164.0 (RYU 2026-12-15, 개선 13): 학습안내 → 도움말 (HP-B-01 처음 시작하기); HP-B-01 has the line back to #guide */
 const HELPROW = () => `<a class="gdhelp" href="#HP-B-01"><span aria-hidden="true">📘</span><span class="gdt">${esc(U("How to use the app: buttons, playback, saving audio"))}</span><span class="gdgo">→ <span class="ko">도움말</span></span></a>`;
+/* v1.206.0 (RYU 2026-12-21 "Jey에도 반영해줘", = SpeakWorld v1.223.0 B안): 04 수강 현황 = every study menu (not the hidden help menu, not info-only groups) → its groups →
+   one small numbered square per lesson in one row per group. Studied = the path's own rule (pSeen: over 1 minute or ticked) → ✓; the group review -99 = dashed 🧾, not counted.
+   Top card: total + per-menu bars (tap = scroll to that menu's card) + Continue. A square tap goes straight to that lesson (data-sgo); its title shows on hover. */
+function status(){ const cur = S.code, pct = (a, b) => b ? Math.round(a * 100 / b) : 0, HID = META.hidden || [], pad = n => String(n).padStart(2, "0");
+  const ps = AREAS.filter(a => !HID.includes(a[0])).map(a => { const subs = [...new Set(IDX.filter(r => areaOf(r[0]) === a[0]).map(r => subOf(r[0])))];
+    const ss = subs.map((sb, k) => { const all = IDX.filter(r => subOf(r[0]) === sb && (isRv(r[0]) || r[3] !== "info")).map(r => r[0]), bs = all.filter(c => !isRv(c));
+      return {sb, k, all, n: bs.filter(pSeen).length, t: bs.length}; }).filter(x => x.t);
+    return {a, ss, n: ss.reduce((x, y) => x + y.n, 0), t: ss.reduce((x, y) => x + y.t, 0)}; }).filter(x => x.t);
+  const N = ps.reduce((a, x) => a + x.n, 0), T2 = ps.reduce((a, x) => a + x.t, 0), bar = (n, t) => `<span class="gpb" aria-hidden="true"><i style="width:${pct(n, t)}%"></i></span>`, no = a => pad(areaNo(a[0]));
+  const tip = c => { const o = ordParts(c), tr = btr(c); return `${o[0]}${o[1]} ${bko(c)}${tr ? " · " + tr : ""}`; };
+  const sq = c => `<button type="button" class="gpq${isRv(c) ? " rv" : pSeen(c) ? " dn" : ""}${c === cur ? " cur" : ""}" data-sgo="${esc(c)}" title="${esc(tip(c))}" aria-label="${esc(tip(c))}">${isRv(c) ? "🧾" : pSeen(c) ? "✓" : esc(ordParts(c)[1])}</button>`;
+  const subRow = x => `<div class="gps${x.n === x.t ? " fin" : ""}"><div class="gpsh"><span class="code">${pad(x.k + 1)}</span><b class="ko">${esc((SUBS[x.sb] || [x.sb])[0])}</b><small>${x.n}/${x.t}</small></div><div class="gpqs">${x.all.map(sq).join("")}</div></div>`;
+  const head = `<div class="gcard gpsum"><div class="gpsl"><div class="gpbig"><b>${N}</b><span>${esc(U("/ {t} lessons studied", {t: T2}))}</span><em>${pct(N, T2)}%</em></div>${bar(N, T2)}
+    <div class="gplg"><span><i class="lg dn">✓</i>${esc(U("Studied (over 1 minute, or ticked)"))}</span><span><i class="lg cur"></i>${esc(U("Lesson you were on"))}</span><span><i class="lg rv">🧾</i>${esc(U("Group review 99"))}</span></div></div>
+    <div class="gpmn">${ps.map(x => `<button type="button" class="gpmb" data-gpjump="${esc(x.a[0])}"><span class="no">${no(x.a)}</span><b class="ko">${esc(x.a[1])}</b>${bar(x.n, x.t)}<small>${pct(x.n, x.t)}%</small></button>`).join("")}</div>
+    ${row(cur) ? `<button type="button" class="gbtn gpgo" data-sgo="${esc(cur)}">${esc(U("Continue"))} · <span class="ko">${esc(bko(cur))}</span> →</button>` : ""}</div>`;
+  return head + ps.map(x => `<div class="gcard gpm" id="gpm-${esc(x.a[0])}"><div class="ghd"><div class="tt row"><b class="gct ko">${no(x.a)} ${esc(x.a[1])}</b><span class="mgk">${esc(U("{n} / {t} lessons", {n: x.n, t: x.t}))}</span></div><span class="side">${pct(x.n, x.t)}%</span></div><div class="gbody">${x.ss.map(subRow).join("")}</div></div>`).join(""); }
 function view(){ const v = $("view"); if (!v || !GOq()) return; const o = O(); let h2;
-  if (GSUB === 1) h2 = courses(); else if (GSUB === 2) h2 = howto() + HELPROW();
+  if (GSUB === 1) h2 = courses(); else if (GSUB === 2) h2 = howto() + HELPROW(); else if (GSUB === 3) h2 = status();
   else if (WZ) h2 = wizard();
   else { const R = GE.plan(o), q = seqOf(R); h2 = welcome(o, R, q) + `<div class="gcols">${todayCard(o, q)}${pathCard(o, R, q)}</div>` + tipsCard(o) + HELPROW(); }
   v.innerHTML = `<div id="guide" class="g2v">${h2}</div>`; if (POP) placePop(); }
@@ -234,7 +251,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gdtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gdtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GOq()) return _ds();
-  $("subs").innerHTML = [["01", "내 공부 길"], ["02", "추천 코스"], ["03", "공부 요령"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gsub="${i}" aria-selected="${i === GSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = [["01", "내 공부 길"], ["02", "추천 코스"], ["03", "공부 요령"], ["04", "수강 현황"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gsub="${i}" aria-selected="${i === GSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 const _sl = snapLater; snapLater = function(){ if (!GOq()) _sl(); };
 const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gdon", on); 
@@ -255,13 +272,14 @@ function finish(){ const o = Object.assign({}, O(), WA); if (o.how === "auto") o
 /* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
    ⚙ settings, the install button and the dock size buttons keep it. */
 const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
-document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol]");
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol],[data-gpjump]");
   if (!t){ if (GOq()){ if (dockLeaves(e.target)) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   if (d.gd){ if (GOq() && GSUB === 0 && !WZ) return; open(0); return; }
   if (d.gsub != null){ GSUB = +d.gsub; WZ = 0; POP = ""; drawSubs(); view(); return; }
   if (d.gck){ const b = d.gck; if (ck(b) === 2){ if (S.seen && S.seen[b]) GCK[b] = "x"; else delete GCK[b]; } else GCK[b] = MINE.day(new Date()); st.set(CK, GCK); { const tt = st.get(TK, {}); tt[b] = Date.now(); st.set(TK, tt); } if (!GD) saveGD(O(), false); view(); try { drawMine(); } catch (e2) {} try { SIDEP.redraw(); } catch (e2) {} return; }
   if (d.gdol){ TDO = !TDO; view(); return; }
+  if (d.gpjump){ const c = $("gpm-" + d.gpjump); if (c){ const sk = $("stick"), hh = sk && !sk.hidden ? sk.offsetHeight : 0; scrollTo({top: Math.max(0, c.getBoundingClientRect().top + scrollY - hh - 12), behavior: "smooth"}); } return; }
   if (d.gst){ start(d.gst); return; }
   if (d.sgo){ start(d.sgo); return; }
   if (d.gstg != null){ const i = +d.gstg, y0 = t.getBoundingClientRect().top; OPEN = new Set(OPEN.has(i) ? [] : [i]); view(); const hh = qs(`#guide [data-gstg="${i}"]`); if (hh){ const dy = hh.getBoundingClientRect().top - y0; if (Math.abs(dy) > 1) scrollBy(0, dy); } return; }
