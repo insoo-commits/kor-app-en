@@ -247,3 +247,49 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
 /* v1.178.0 (RYU 2026-12-17, = SW v1.206.0): auto tick = pale ✓ (studied over 1 minute), the learner's own tick keeps the dark filled ✓ */
 #guide .gck.auto[aria-pressed="true"] i{background:color-mix(in srgb,var(--lc) 14%,transparent);border-color:color-mix(in srgb,var(--lc) 38%,transparent);color:color-mix(in srgb,var(--lc) 75%,transparent);box-shadow:none}
 #guide .gck.auto:hover i{border-color:var(--gac)}
+
+/* v1.206.0 (RYU 2026-12-21, = SpeakWorld v1.223.0 B안): 학습안내 04 수강 현황 — every study menu → sub → one small square per bundle, a tap goes to the bundle */
+#guide{--ok:#1E9E57;--okb:color-mix(in srgb,#1E9E57 10%,var(--sheet))}
+:root[data-theme="dark"] #guide{--ok:#5FD08F;--okb:color-mix(in srgb,#5FD08F 14%,var(--sheet))}
+#guide .gpb{display:block;width:100%;height:6px;border-radius:6px;background:color-mix(in srgb,var(--lc) 12%,transparent);overflow:hidden;min-width:40px}
+#guide .gpb i{display:block;height:100%;border-radius:6px;background:var(--ok)}
+#guide .gpsum{padding:18px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:14px 26px;align-items:start}
+#guide .gpbig{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+#guide .gpbig b{font-size:40px;line-height:1;color:var(--ok);font-variant-numeric:tabular-nums}
+#guide .gpbig span{font-size:16px;color:var(--muted);font-weight:600}
+#guide .gpbig em{margin-left:auto;font-style:normal;font-weight:800;font-size:20px;color:var(--ok)}
+#guide .gpsl>.gpb{height:10px;width:100%}
+#guide .gplg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:13.5px;color:var(--muted)}
+#guide .gplg span{display:inline-flex;align-items:center;gap:6px}
+#guide .lg{width:18px;height:18px;border-radius:5px;display:inline-grid;place-items:center;font-style:normal;font-size:11px;font-weight:900;border:1.5px solid color-mix(in srgb,var(--lc) 30%,var(--line))}
+#guide .lg.dn{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+#guide .lg.cur{border:2px solid var(--gac);box-shadow:0 0 0 2px color-mix(in srgb,var(--lc) 25%,transparent)}
+#guide .lg.rv{border-style:dashed;font-size:10px}
+#guide .gpmn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 26px}
+#guide .gpmb{display:grid;grid-template-columns:22px max-content minmax(30px,1fr) 40px;min-width:0;align-items:center;gap:7px;border:0;background:none;padding:5px 2px;cursor:pointer;text-align:left;font-size:15px}
+#guide .gpmb b{white-space:nowrap;font-weight:600}#guide .gpmb .no{font-size:12px;font-weight:700;color:var(--muted)}
+#guide .gpmb small{font-size:13px;font-weight:700;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+#guide .gpmb:hover b{color:var(--hvt);text-decoration:underline;text-underline-offset:3px}
+#guide .gpgo{grid-column:1/-1;justify-self:start}
+#guide .gpm .gbody{padding:6px 18px 12px}
+#guide .gpm .ghd .side{color:var(--ok);font-weight:800}
+#guide .gps+.gps::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--lc) 16%,var(--line)),transparent)}
+#guide .gpsh{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;gap:12px}
+#guide .gpsh .code{font-size:12.5px;font-weight:700;color:var(--muted)}
+#guide .gpsh small{font-size:13px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+#guide .gps.fin .gpsh small{color:var(--ok)}
+#guide .gps{display:grid;grid-template-columns:minmax(180px,250px) minmax(0,1fr);gap:8px 14px;align-items:center;padding:7px 0;position:relative}
+#guide .gpsh b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#guide .gpqs{display:flex;flex-wrap:wrap;gap:4px}
+#guide .gpq{width:28px;height:28px;border-radius:7px;border:1.5px solid color-mix(in srgb,var(--lc) 22%,var(--line));background:var(--sheet);display:grid;place-items:center;font-size:10.5px;font-weight:700;color:var(--muted);cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+#guide .gpq.dn{background:var(--okb);border-color:var(--ok);color:var(--ok);font-size:13px;font-weight:900}
+#guide .gpq.rv{border-style:dashed;font-size:12px}
+#guide .gpq.cur{border:2px solid var(--gac);box-shadow:0 0 0 3px color-mix(in srgb,var(--lc) 18%,transparent)}
+#guide .gpq:hover{background:var(--hvb);border-color:var(--hve);color:var(--hvt)}
+@media (max-width:760px){
+ #guide .gpsum{grid-template-columns:1fr;padding:16px}
+ #guide .gpmn{grid-template-columns:1fr}#guide .gpmb{padding:3px 2px}
+ #guide .gpm .gbody{padding:4px 14px 10px}
+ #guide .gps{grid-template-columns:1fr;gap:6px}
+ #guide .gpqs{gap:3px}
+}
