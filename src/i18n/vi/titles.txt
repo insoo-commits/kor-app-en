@@ -328,11 +328,13 @@ TP-G-04 | Ngữ pháp TOPIK II cấp 4
 TP-G-05 | Từ Hán Hàn trong tin tức
 TP-G-06 | Trợ từ·đuôi câu dễ nhầm
 TP-G-07 | Tục ngữ·thành ngữ
+TP-G-08 | Ngữ pháp TOPIK II cấp 5~6
 TP-H-00 | Luyện tập ngẫu nhiên
 TP-H-01 | Đề thi thử TOPIK I
 TP-H-02 | Đề thi thử TOPIK II
 TP-H-03 | Luyện viết câu 53·54 + bài mẫu
 TP-H-04 | Phương án bẫy
+TP-H-05 | Đề thi thử TOPIK II (toàn câu hỏi mới)
 TP-I-01 | Giới thiệu kỳ thi nói TOPIK
 TP-I-02 | Trả lời câu hỏi·nói theo tranh
 K6-A-01 | Là... (đuôi lịch sự)

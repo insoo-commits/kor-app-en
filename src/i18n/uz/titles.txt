@@ -627,11 +627,13 @@ TP-G-04 | TOPIK II 4-daraja grammatikasi
 TP-G-05 | Yangilik · maqolalardagi xitoycha soʻzlar
 TP-G-06 | Chalkash qoʻshimchalar · gap oxirlari
 TP-G-07 | Maqollar · iboralar · toʻrt boʻgʻinli iboralar
+TP-G-08 | TOPIK II 5~6-daraja grammatikasi
 TP-H-00 | Tasodifiy savollar
 TP-H-01 | TOPIK I mini sinov imtihoni
 TP-H-02 | TOPIK II mini sinov imtihoni
 TP-H-03 | Yozish 53·54-savollar amaliyoti + namunaviy javob
 TP-H-04 | Tuzoq javoblarni tahlil qilish
+TP-H-05 | TOPIK II amaliy sinov testi (yangi savollar)
 TP-I-01 | TOPIK gapirish imtihoni bilan tanishuv
 TP-I-02 | Savollarga javob · rasmga qarab gapirish
 K4-D-05 | Fanlarni oʻzgartirish va bekor qilish

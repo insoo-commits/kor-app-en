@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools", "topik_bank"))
 import b, c, d, f, g
 import importlib
-MORE = [importlib.import_module(m) for m in ("b2", "c2", "d2", "f2", "g2") if os.path.exists(os.path.join(ROOT, "tools", "topik_bank", m + ".py"))]
+MORE = [importlib.import_module(m) for m in ("b2", "c2", "d2", "f2", "g2", "e3", "i3", "d3", "f3", "g3", "h3") if os.path.exists(os.path.join(ROOT, "tools", "topik_bank", m + ".py"))]
 
 def shuffle(q):
     if q["o"] in (["①", "②", "③", "④"], ["㉠", "㉡", "㉢", "㉣"]): return   # picture choices and places in a text keep their order
@@ -19,6 +19,14 @@ def shuffle(q):
 
 path = os.path.join(ROOT, "data", "TP.json")
 tp = json.load(open(path, encoding="utf-8"))
+# v1.203: parts may bring whole new bundles (NEW = [bundle, ...], marked "bk": 1 so a re-run takes them out first);
+# a new bundle goes right after the last bundle of its sub-group (e.g. TP-G-08 after TP-G-07)
+tp = [x for x in tp if not x.get("bk")]
+for part in MORE:
+    for nb in getattr(part, "NEW", []):
+        nb = {**nb, "tq": [], "bk": 1}
+        last = max(i for i, x in enumerate(tp) if x["code"][:4] == nb["code"][:4])
+        tp.insert(last + 1, nb)
 by = {x["code"]: x for x in tp}
 n = 0
 for x in tp:
@@ -26,7 +34,7 @@ for x in tp:
 for part in (b, c, d, f, g, *MORE):
     for code, qs in part.ADD.items():
         bd = by[code]
-        first = bd["tq"][0]
+        first = bd["tq"][0] if bd["tq"] else {"d": "", "dl": ""}
         for q in qs:
             q = json.loads(json.dumps(q))
             if "qs" in q:
