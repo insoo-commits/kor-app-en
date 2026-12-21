@@ -265,21 +265,40 @@ function follow(recs, devs){ let best = null; (recs || []).forEach(x => { if (!x
   PS = {b: best.p.b, at: +best.p.at}; lastB = best.p.b; store.set("sypos", PS); if (P.mode) stopPlay(); go(best.p.b);
   const d = (devs || []).find(v => v.id === best.id); tip(tx("Opened the lesson you were studying on {d}", {d: d ? dname(d.dev, d.os) : tx("another device")})); }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) fresh = 1; });
-function mine(){ stamp(); const r = SIDEP.rec(), sd = {}; for (const k in S.star || {}) sd[k] = S.star[k];
+/* v1.200.0 (= SpeakWorld v1.219.0, RYU 2026-12-21 "이 문제가 jey에도 있니?"): seen and ★ were never trimmed, and every ★ carried its whole word twice
+   (time + [ko, reading, meaning, lesson]), so ★ in 종합정리 pushed the row over Code.gs's 45,000 characters again and syncing stopped without a word.
+   Now packed (v:2): sn = {day: "code code …"}, sr = {time36: [[lesson, ko, ko…], …]}, sw = {ko: [reading, meaning]} once per word; join() reads both forms.
+   If still too big, sw goes first: the other device then fills the reading and meaning from the lesson's own data (fillStar). */
+const packSeen = () => { const o = {}; for (const k in S.seen || {}){ const v = S.seen[k]; if (!byCode.has(k) || /\s/.test(k) || !/^\d{4}-\d\d-\d\d$/.test(v)) continue; o[v] = o[v] ? o[v] + " " + k : k; } return o; };
+function packStar(m){ const g = {}, sw = {}, ST0 = S.star || {}; for (const k in m){ const v = +m[k], i = k.indexOf("::"); if (!v || i < 0) continue; const c = k.slice(0, i), w = k.slice(i + 2);
+    if (v > 0){ const a = ST0[k]; if (!Array.isArray(a)) continue; if (a[0] === w && a[3] === c){ if (!sw[w]) sw[w] = [a[1] || "", a[2] || ""]; } else continue; }
+    const t = (v < 0 ? "-" : "") + Math.abs(v).toString(36), x = g[t] || (g[t] = {}); (x[c] || (x[c] = [])).push(w); }
+  const sr = {}; for (const t in g) sr[t] = Object.keys(g[t]).map(c => [c].concat(g[t][c])); return {sr, sw}; }
+function unStar(d){ if (d.star) return {star: d.star, sd: d.sd || {}}; const star = {}, sd = {}, sw = d.sw || {};
+  for (const t in d.sr || {}){ const v = (t[0] === "-" ? -1 : 1) * parseInt(t.replace("-", ""), 36); if (!v || !Array.isArray(d.sr[t])) continue;
+    d.sr[t].forEach(a => { if (!Array.isArray(a)) return; for (let i = 1; i < a.length; i++){ const k = a[0] + "::" + a[i]; star[k] = v; if (v > 0) sd[k] = Array.isArray(sw[a[i]]) ? [a[i], sw[a[i]][0], sw[a[i]][1], a[0]] : [a[i], "", "", a[0]]; } }); }
+  return {star, sd}; }
+/* ★ that came without reading / meaning: take them from the lesson (its area file loads once) */
+function fillStar(){ const need = new Set(); for (const k in S.star || {}){ const a = S.star[k]; if (Array.isArray(a) && !a[2] && byCode.has(a[3])) need.add(areaOf(a[3])); }
+  need.forEach(ar => loadArea(ar).then(() => { let ch = 0; for (const k in S.star || {}){ const a = S.star[k]; if (!Array.isArray(a) || a[2] || areaOf(a[3]) !== ar) continue; const b = bundle(a[3]);
+      const w = b && [].concat(b.w || [], b.f || []).find(x => x[0] === a[0]); if (w){ a[1] = w[1] || ""; a[2] = w[2] || ""; ch = 1; } } if (ch){ save0(); try { drawMine(); } catch (e) {} } }).catch(() => {})); }
+function unSeen(d){ if (d.seen) return d.seen; const o = {}; for (const v in d.sn || {}) String(d.sn[v]).split(" ").forEach(k => { if (k) o[k] = v; }); return o; }
+function mine(){ stamp(); const r = SIDEP.rec();
   /* v1.188.0 (= SpeakWorld v1.216.0, RYU 2026-12-19): Code.gs refuses a row over 45,000 characters and the post is no-cors, so a big record
      silently stopped reaching the other devices. Minute ranges only for the last 8 days (older overlap stays in "syov"), removed ★ only for
      60 days, and if still too big: fewer ranges, then no removed ★ — study time (t, td) always goes. */
   const lo = Math.floor(Date.now() / 60e3) - 8 * 1440, rs = (r.r || []).filter(x => x[1] >= lo), old = Date.now() - 60 * 864e5, st = {}; for (const k in SS) if (SS[k] > 0 || -SS[k] > old) st[k] = SS[k];
-  const o = {v: 1, seen: S.seen || {}, days: S.days || [], star: st, sd, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: rs.slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})};   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  const ps = packStar(st), o = {v: 2, sn: packSeen(), days: S.days || [], sr: ps.sr, sw: ps.sw, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: rs.slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})};   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
   const big = () => JSON.stringify(o).length > 42000;
-  if (big()) o.r = rs.slice(-400); if (big()) o.r = rs.slice(-100); if (big()){ o.star = {}; for (const k in st) if (st[k] > 0) o.star[k] = st[k]; } if (big()) o.gt = {}; if (big()) o.r = []; return o; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  if (big()) o.sw = {}; if (big()) o.r = rs.slice(-400); if (big()) o.r = rs.slice(-100); if (big()){ const p = {}; for (const k in st) if (st[k] > 0) p[k] = st[k]; o.sr = packStar(p).sr; } if (big()) o.gt = {}; if (big()) o.r = []; return o; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
 /* join other devices' rows into this one; O = their own time / days / visits */
 function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
   (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
-    for (const k in d.seen || {}){ const v = String(d.seen[k]); if (!byCode.has(k) || !/^\d{4}-\d\d-\d\d$/.test(v)) continue; if (!S.seen[k] || v < S.seen[k]){ S.seen[k] = v; ch = 1; } }
+    const sn = unSeen(d), us = unStar(d);
+    for (const k in sn){ const v = String(sn[k]); if (!byCode.has(k) || !/^\d{4}-\d\d-\d\d$/.test(v)) continue; if (!S.seen[k] || v < S.seen[k]){ S.seen[k] = v; ch = 1; } }
     (d.days || []).forEach(v => { if (/^\d{4}-\d\d-\d\d$/.test(v) && !dd.has(v)){ dd.add(v); ch = 1; } });
-    for (const k in d.star || {}){ const v = +d.star[k]; if (v && Math.abs(v) > Math.abs(SS[k] || 0)){
-        if (v > 0){ const w = (d.sd || {})[k]; if (!Array.isArray(w)) continue; S.star[k] = w; } else delete S.star[k]; SS[k] = v; sc = 1; } }
+    for (const k in us.star){ const v = +us.star[k]; if (v && Math.abs(v) > Math.abs(SS[k] || 0)){
+        if (v > 0){ const w = us.sd[k]; if (!Array.isArray(w)) continue; S.star[k] = w; } else delete S.star[k]; SS[k] = v; sc = 1; } }
     O2.t += Math.max(0, +d.t || 0); O2.n += Math.max(0, +d.n || 0); for (const k in d.td || {}) if (/^\d{4}-\d\d-\d\d$/.test(k)) O2.d[k] = (O2.d[k] || 0) + Math.max(0, +d.td[k] || 0); });
   /* a minute that 2+ devices were studying in counts once; overlap per day is kept in kolearn-en-syov (it stays off after the ranges age out) */
   { const OV = Object.assign(store.get("syov", {}), overlap(recs, O2.d)); store.set("syov", OV); let tot = 0; for (const k in OV){ tot += OV[k]; if (O2.d[k]) O2.d[k] = Math.max(0, O2.d[k] - OV[k]); } O2.t = Math.max(0, O2.t - tot); }
@@ -290,7 +309,7 @@ function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = ne
       const rk = d.gk || {}, rt = d.gt || {}; new Set(Object.keys(rk).concat(Object.keys(rt))).forEach(b => { if (!byCode.has(b)) return; const r = +rt[b] || 0, l = +GT[b] || 0;
         if (r > l){ if (rk[b]) GK[b] = rk[b]; else delete GK[b]; GT[b] = r; gc = 1; } else if (!r && !l && rk[b] && !GK[b]){ GK[b] = rk[b]; gc = 1; } }); });
     if (gc){ store.set("guideck", GK); store.set("guidet", GT); try { window.GDSYNC && GDSYNC(); } catch (e) {} } }
-  if (ch) S.days = [...dd].sort().slice(-400); if (sc) store.set(SK, SS); if (ch || sc){ save0(); try { drawMine(); drawAll(); } catch (e) {} }
+  if (ch) S.days = [...dd].sort().slice(-400); if (sc) store.set(SK, SS); if (ch || sc){ save0(); try { drawMine(); drawAll(); } catch (e) {} } if (sc) fillStar();
   store.set(OK, O2); SIDEP.others(O2); return O2; }
 const save0 = () => { try { localStorage.setItem("kolearn-en-v1", JSON.stringify(S)); } catch (e) {} };
 /* seconds per day that 2+ devices were studying in the same minute (counted once): {day: seconds}, at most the others' time that day */
@@ -301,8 +320,10 @@ function overlap(recs, od){ const per = {}, self = SIDEP.rec().r, out = {}, add 
 const body = d => JSON.stringify({sync: d});
 function push(beacon){ if (!okCode(G.code) || !navigator.onLine) return; const b = body({code: G.code, id: G.id, tl: TL, dev: M.dev, os: M.os, d: mine()});
   if (beacon && navigator.sendBeacon){ navigator.sendBeacon(STATS_URL, new Blob([b], {type: "text/plain"})); return; }
-  return fetch(STATS_URL, {method: "POST", mode: "no-cors", body: b, keepalive: b.length < 60000}).then(() => 1, () => 0); }
-const get = c => fetch(STATS_URL + "?sync=1&code=" + encodeURIComponent(c) + "&tl=" + TL, {cache: "no-store"}).then(r => r.json()).then(o => { if (!o || !o.ok) throw 0; return o; });
+  return fetch(STATS_URL, {method: "POST", mode: "no-cors", body: b, keepalive: b.length < 60000, signal: tmo(30e3)}).then(() => 1, () => 0); }
+/* v1.200.0 (= SW v1.219.0): a request that never answers (phone asleep, network change) used to hold every later sync in line until the app reopened */
+const tmo = ms => { try { return AbortSignal.timeout(ms); } catch (e) { const a = new AbortController(); setTimeout(() => a.abort(), ms); return a.signal; } };
+const get = c => fetch(STATS_URL + "?sync=1&code=" + encodeURIComponent(c) + "&tl=" + TL, {cache: "no-store", signal: tmo(30e3)}).then(r => r.json()).then(o => { if (!o || !o.ok) throw 0; return o; });
 /* one at a time; a call while one runs waits for it and then runs again */
 let cur = null;
 function sync(){ if (cur) return cur.then(() => sync()); if (!okCode(G.code) || !navigator.onLine) return Promise.resolve();
@@ -329,7 +350,7 @@ const ago = t => { if (!t) return ""; const s = (Date.now() - t) / 1000; if (s <
   try { return a.toLocaleDateString(LOC, {month: "short", day: "numeric"}); } catch (e) { return a.toDateString(); } };
 function sums(extra){ /* lessons, time, days after joining (extra = rows not joined yet, for the "Connect this device?" preview) */
   const seen = new Set(Object.keys(S.seen || {})), dd = new Set(S.days || []); let t = SIDEP.rec().t + (extra ? 0 : ((store.get(OK, {}) || {}).t || 0));
-  (extra || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; Object.keys(x.d.seen || {}).forEach(k => { if (byCode.has(k)) seen.add(k); }); (x.d.days || []).forEach(v => dd.add(v)); t += Math.max(0, +x.d.t || 0); });
+  (extra || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; Object.keys(unSeen(x.d)).forEach(k => { if (byCode.has(k)) seen.add(k); }); (x.d.days || []).forEach(v => dd.add(v)); t += Math.max(0, +x.d.t || 0); });
   if (extra){ const od = {}; extra.forEach(x => { if (x && x.id !== G.id && x.d) for (const k in x.d.td || {}) od[k] = (od[k] || 0) + Math.max(0, +x.d.td[k] || 0); }); const ov = overlap(extra, od); for (const k in ov) t -= ov[k]; }
   const LL = new Set(lessons().map(r => r[0])); return {b: [...seen].filter(k => LL.has(k)).length, t, d: dd.size}; }
 const sumH = s => `<div class="sy-sum"><div><b>${NF(s.b)}</b><span>${esc(tx("lessons studied"))}</span></div><div><b>${esc(fmt(s.t))}</b><span>${esc(tx("study time"))}</span></div><div><b>${NF(s.d)}</b><span>${esc(tx("days studied"))}</span></div></div>`;
