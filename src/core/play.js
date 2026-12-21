@@ -1,4 +1,4 @@
-/* core play v1.18 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.19 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -30,6 +30,8 @@
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
    line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.19 (RYU 2026-12-22, with APPCFG.play.top only): the playing block also goes to its height on ▶ again after a pause, on coming back to the app,
+   and when a smooth scroll got lost (looked at again up to 1.8 s and at each new round of one line), never after the page was moved by hand.
    v1.18 (RYU 2026-12-22, = SpeakWorld v1.226.0): PL.here() = the block ▶ Lesson / ▶▶ All start from (playing now, played last, or on
    screen; see below). The app passes it: playBundle(chain, PL.here()). A dialogue line may be "from" too: the first round then goes
    through the rest of the dialogue; later rounds are the usual list. Apps that do not pass it start at the first line as before.
@@ -170,7 +172,16 @@ window.makePlay = function(A){
     go(d);
   }
   /* v1.3: the player bar shows a moment after the tap, so place the line once now and once more when the bar is there */
-  function ctrSoon(el){ requestAnimationFrame(() => { if (el.isConnected) follow(el); }); setTimeout(() => { if (el.isConnected && el.classList.contains("now")) follow(el); }, 400); }
+  /* v1.19: HAND = last time the reader moved the page by hand, PT0 = last time a playing block was placed */
+  let HAND = 0, PT0 = 0;
+  if (C.top){ ["touchmove", "wheel"].forEach(n => addEventListener(n, () => { HAND = Date.now(); }, {passive: true, capture: true}));
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) setTimeout(placeNow, 300); }); }
+  function placeNow(){ if (!C.top || !P.mode || P.paused) return; const el = document.querySelector("#view .now"); if (el) ctrSoon(el); }
+  function placeAgain(el){ if (C.top && PT0 && HAND < PT0 && el.isConnected && el.classList.contains("now")) follow(el); }
+  function ctrSoon(el){
+    if (C.top){ const t = PT0 = Date.now(); requestAnimationFrame(() => { if (el.isConnected) follow(el); });
+      [400, 1000, 1800].forEach(ms => setTimeout(() => { if (PT0 === t && HAND < t) placeAgain(el); }, ms)); return; }
+    requestAnimationFrame(() => { if (el.isConnected) follow(el); }); setTimeout(() => { if (el.isConnected && el.classList.contains("now")) follow(el); }, 400); }
   function mark(el){
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
     document.querySelectorAll(".kara").forEach(k => { if (!el || !el.contains(k)) karaOff(k); });
@@ -280,6 +291,7 @@ window.makePlay = function(A){
     const ko = el.dataset.say, lo = el.dataset.lo || "", male = el.dataset.m === "1";
     const withLo = S.sayLo !== false && lo && (loVoice || hasClip("lo", lo));   // word or sentence: Korean, Lao once, then Korean over and over (RYU 2026-11-16)   // a headword: Korean, Lao, then Korean over and over
     for (let k = 1, n = repN(true); tok === P.tok && k <= (n = repN(true)); k++){   // v1.6: S.rep read again each time
+      if (k > 1) placeAgain(el);
       showPlayer("🔊 " + cnt(k, n) + " · " + ko);
       if (!(await sayT(tok, ko, false, male))) return;
       if (withLo && k === 1){ await gap(150); if (!(await say(tok, lo, true))) return; }
@@ -379,7 +391,7 @@ window.makePlay = function(A){
   function togglePause(){
     if (!P.mode) return;
     P.paused = !P.paused;
-    if (P.paused) quiet();
+    if (P.paused) quiet(); else setTimeout(placeNow, 60);   // v1.19
     $("ppause").replaceChildren(ico(P.paused ? "play" : "pause"), h("span", {class: "bt"}, P.paused ? T.resume : T.pause));   // same kind of mark on all three (RYU 2026-11-16)
     try { if (navigator.mediaSession) navigator.mediaSession.playbackState = P.paused ? "paused" : "playing"; } catch (e) {}
   }
