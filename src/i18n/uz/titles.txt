@@ -672,3 +672,13 @@ HP-B-07 | Bugungi reja
 HP-B-08 | O‘yin
 HP-B-09 | Yozib solishtirish
 HP-B-10 | AI’dan so‘rash
+K2-D-10 | Men yeya olmaydigan taomlar
+K2-H-06 | Ruhiy salomatlik
+K2-H-07 | Shifokor bo'limini tanlash
+K2-O-01 | Xabar va guruh chatlari
+K2-O-02 | Chat uslubi va qisqartmalar
+K2-O-03 | Ijtimoiy tarmoq va videolar
+K2-O-04 | Onlayn xarid va ishlatilgan buyumlar
+K2-Q-01 | Telefon firibgarligi
+K2-Q-02 | Ofat ogohlantirishi va evakuatsiya
+K2-Q-03 | 119 va 112 ga qo'ng'iroq

@@ -104,6 +104,14 @@ module.exports = {
    "예절·명절",
    "Manners & Holidays"
   ],
+  "K2-O": [
+   "인터넷·SNS",
+   "Online Life"
+  ],
+  "K2-Q": [
+   "안전·사기 예방",
+   "Safety"
+  ],
   "K6-A": [
    "문장의 기본",
    "Sentence Basics"
