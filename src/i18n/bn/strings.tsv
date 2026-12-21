@@ -19607,7 +19607,6 @@ upstairs	উপরতলা
 will (formal)	করব (আনুষ্ঠানিক)
 without permission	অনুমতি ছাড়া
 yeah (casual)	হ্যাঁ (ঘরোয়া)
-# v1.70.2: 2–3 line lesson intros (v1.68.0) in this language
 These are the six basic vowels of Hangul. When you write a vowel alone, put a silent ㅇ in front of it. Listen to the audio several times and say each word out loud after the speaker.	এগুলো হান্‌গুলের ছয়টি মৌলিক স্বরবর্ণ। শুধু স্বরবর্ণ লিখলে সামনে একটা নীরব ㅇ বসান। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
 These are ㅐ and ㅔ. Today, Korean people say these two sounds almost the same way. Listen to the audio several times and say each word out loud after the speaker.	এগুলো ㅐ আর ㅔ। আজকাল কোরিয়ানরা এই দুটো ধ্বনি প্রায় একইভাবে উচ্চারণ করে। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front. Listen to the audio several times and say each word out loud after the speaker.	মৌলিক স্বরবর্ণে আরেকটা দাগ যোগ করলে সামনে [y] (য়/ইয়) ধ্বনি যুক্ত হয়। অডিওটি কয়েকবার শুনুন এবং বক্তার সাথে প্রতিটি শব্দ জোরে জোরে বলুন।
@@ -19903,7 +19902,6 @@ These endings go on places that do the work of the country or the local area. Kn
 "전(電)" means electricity, like "electric" in English. It is in the names of things that run on electricity. Knowing this part helps you guess the meaning of many new words.	"전(電)" মানে বিদ্যুৎ, বাংলার "বৈদ্যুতিক"-এর মতো। বিদ্যুতে চলে এমন জিনিসের নামে এটি থাকে। এই অংশটি জানলে অনেক নতুন শব্দের অর্থ আন্দাজ করতে পারবেন।
 Some words with "하다" show a state, not an action. They are like English adjectives (clean, quiet). Knowing this part helps you guess the meaning of many new words.	"하다" যুক্ত কিছু শব্দ কাজ নয়, অবস্থা বোঝায়। এগুলো বাংলার বিশেষণের মতো (পরিষ্কার, শান্ত)। এই অংশটি জানলে অনেক নতুন শব্দের অর্থ আন্দাজ করতে পারবেন।
 We put the confusing pairs from K8 in one place. Look at the table and try to say why you chose each one. Compare the example sentences to see when each word is used.	K8-এ শেখা বিভ্রান্তিকর জোড়াগুলো এক জায়গায় রাখা হলো। তালিকা দেখে প্রতিটি কেন বেছে নিলেন তা বলার চেষ্টা করুন। উদাহরণ বাক্যগুলো তুলনা করে দেখুন কোন শব্দ কখন ব্যবহার হয়।
-# v1.70.2: pair labels, tables and quiz texts that still showed English
 너 you	너 তুমি
 you	তুমি
 자 ruler	자 রুলার
@@ -19966,7 +19964,6 @@ borrowing	ধার নেওয়া
 반납 returning	반납 ফেরত দেওয়া
 returning	ফেরত দেওয়া
 위층 upstairs	위층 উপরতলা
-upstairs	উপরতলা
 아래층 downstairs	아래층 নিচতলা
 downstairs	নিচতলা
 합격 passing	합격 পাস
@@ -20993,3 +20990,273 @@ Yes, great. Thanks for being thoughtful.	হ্যাঁ, ভালো। খে
 to care about	খেয়াল রাখা, মনোযোগ দেওয়া
 Not at all. We should respect each other's cultures. If you need a prayer room, I'll show you.	কিছু না। একে অপরের সংস্কৃতিকে সম্মান করা উচিত। নামাজের ঘর লাগলে আমি দেখিয়ে দেব।
 Thank you. See you later then.	ধন্যবাদ। তাহলে পরে দেখা হবে।
+항상 태양 빛을 받을 수 있는 궤도 → it can get sunlight all the time.	항상 태양 빛을 받을 수 있는 궤도 → উপগ্রহটি সবসময় সূর্যের আলো পায়।
+왜 그 시간에 쏘는지 (궤도, 태양 빛) → explaining scientifically.	왜 그 시간에 쏘는지 (궤도, 태양 빛) → বৈজ্ঞানিকভাবে ব্যাখ্যা করছে।
+The point: city trees lower summer temperatures (도시 열섬 완화).	মূল কথা: শহরের গাছ গ্রীষ্মের তাপমাত্রা কমায় (도시 열섬 완화)।
+취지는 좋지만 … 지켜봐야 한다 → a careful (신중한) attitude.	취지는 좋지만 … 지켜봐야 한다 → সতর্ক (신중한) মনোভাব।
+ㄱ ㄴ ㅁ ㅅ ㅇ = shapes of the mouth and throat.	ㄱ ㄴ ㅁ ㅅ ㅇ = মুখ ও গলার আকৃতি থেকে তৈরি।
+ㄱ, ㄴ examples → explaining a principle with examples.	ㄱ, ㄴ উদাহরণ → উদাহরণ দিয়ে নীতি ব্যাখ্যা।
+꽃가루를 옮겨 열매가 열린다 → fewer bees, less fruit.	꽃가루를 옮겨 열매가 열린다 → মৌমাছি কমলে ফলও কমে।
+심각합니다 + 대책이 시급합니다 → warning and calling for action.	심각합니다 + 대책이 시급합니다 → সতর্ক করে ব্যবস্থা নেওয়ার আহ্বান।
+Not just shopping: a place where neighbours meet (공동체의 중심).	শুধু কেনাকাটা নয়: প্রতিবেশীদের দেখা হওয়ার জায়গা (공동체의 중심)।
+청년몰, 야시장 → changing with young merchants.	청년몰, 야시장 → তরুণ ব্যবসায়ীদের সাথে বদলাচ্ছে।
+많이 발전했지만 … 사람이 확인해야 → balanced view.	많이 발전했지만 … 사람이 확인해야 → ভারসাম্যপূর্ণ দৃষ্টিভঙ্গি।
+Sleep organizes what we learned into memory.	ঘুম শেখা বিষয়গুলোকে স্মৃতিতে গুছিয়ে রাখে।
+한 연구에 따르면 → supporting the claim with research.	한 연구에 따르면 → গবেষণা দিয়ে বক্তব্যকে সমর্থন।
+장터 = also a place for news and information.	장터 = খবর ও তথ্য বিনিময়ের জায়গাও।
+오일장 = a market every 5 days.	오일장 = প্রতি ৫ দিনে বসা বাজার।
+편리하지만 … 우려됩니다 → worried about side effects.	편리하지만 … 우려됩니다 → পার্শ্বপ্রতিক্রিয়া নিয়ে উদ্বেগ।
+Failure → a chance to learn (배움).	ব্যর্থতা → শেখার সুযোগ (배움)।
+The light-bulb inventor's story = a famous example.	বাল্বের আবিষ্কারকের গল্প = বিখ্যাত উদাহরণ।
+The main point: forests help body and mind.	মূল কথা: বন শরীর ও মন দুটোরই উপকার করে।
+필요하다고 봅니다 + 다만 … 보완 → agrees but asks for improvements.	필요하다고 봅니다 + 다만 … 보완 → একমত, তবে উন্নতি চায়।
+No air in space → sound cannot travel.	মহাকাশে বাতাস নেই → শব্দ ছড়ায় না।
+물속, 벽 너머 소리 = everyday comparison.	물속, 벽 너머 소리 = দৈনন্দিন অভিজ্ঞতার সাথে তুলনা।
+천 년을 간다 → used to restore cultural heritage.	천 년을 간다 → সাংস্কৃতিক ঐতিহ্য পুনরুদ্ধারে ব্যবহৃত।
+학교가 멀어서 → wants to buy a bike: 사려고 합니다. ㉡ model: 싸게 살 수 있는지	학교가 멀어서 → সাইকেল কিনতে চায়: 사려고 합니다। ㉡ নমুনা: 싸게 살 수 있는지
+어디에서 + -(으)ㄹ 수 있는지 모르겠다. Asking where to buy → 싸게 살 수 있는지.	어디에서 + -(으)ㄹ 수 있는지 모르겠다। কোথায় কিনবে জিজ্ঞেস করা → 싸게 살 수 있는지।
+Someone found a bag → it was left at the lost-and-found. ㉡ model: 찾아가시기 바랍니다.	কেউ ব্যাগ পেয়েছে → হারানো জিনিসের কেন্দ্রে রাখা হয়েছে। ㉡ নমুনা: 찾아가시기 바랍니다।
+A notice asks the owner to come and take it → 찾아가시기 바랍니다 (formal request).	নোটিশ মালিককে এসে নিয়ে যেতে বলে → 찾아가시기 바랍니다 (আনুষ্ঠানিক অনুরোধ)।
+감기 + 병원 → cannot attend. ㉡ model: 어떻게 하면 되는지 알려 주시면 감사하겠습니다.	감기 + 병원 → ক্লাসে আসতে পারবে না। ㉡ নমুনা: 어떻게 하면 되는지 알려 주시면 감사하겠습니다।
+Asking what to do about the homework → 어떻게 하면 되는지 알려 주시면 감사하겠습니다.	বাড়ির কাজ নিয়ে কী করবে জিজ্ঞেস করা → 어떻게 하면 되는지 알려 주시면 감사하겠습니다।
+참가하고 싶은 사람은… follows → recruiting members: 모집합니다.	পরে 참가하고 싶은 사람은… আসে → সদস্য নিয়োগ: 모집합니다।
+A deadline (금요일까지) + asking to apply → 메일을 보내 주세요 / 연락해 주세요.	শেষ সময় (금요일까지) + আবেদনের অনুরোধ → 메일을 보내 주세요 / 연락해 주세요।
+공사 때문에 → the gym cannot be used. ㉡ model: 이용하시기 바랍니다 (use the other place).	공사 때문에 → জিম ব্যবহার করা যাবে না। ㉡ নমুনা: 이용하시기 바랍니다 (অন্য জায়গা ব্যবহার করুন)।
+그런데 + 모든 → not every bird: 모든 새가 이동하는 것은 아니다. The next sentence gives the sparrow example.	그런데 + 모든 → সব পাখি পরিযায়ী নয়: 모든 새가 이동하는 것은 아니다। পরের বাক্যে চড়ুই পাখির উদাহরণ।
+왜냐하면 … -기 때문이다. Winter has little food, so birds go where food is easy to find.	왜냐하면 … -기 때문이다। শীতে খাবার কম, তাই পাখিরা সহজে খাবার মেলে এমন জায়গায় যায়।
+그러나 changes direction: too long a nap → you can get even more tired (오히려).	그러나 দিক বদলায়: খুব বেশি দুপুরের ঘুম → উল্টে আরও ক্লান্ত লাগতে পারে (오히려)।
+Cheap and easy to buy → many people throw clothes away quickly; 이 때문에 (environment problem) follows.	সস্তা ও সহজে কেনা যায় → অনেকে তাড়াতাড়ি কাপড় ফেলে দেয়; পরে 이 때문에 (পরিবেশ সমস্যা)।
+Reading once only → you forget fast. 반면에 (on the other hand) → reviewing helps you remember.	একবার মাত্র পড়লে → দ্রুত ভুলে যায়। 반면에 (অন্যদিকে) → রিভিশন মনে রাখতে সাহায্য করে।
+그러므로 (therefore) → the conclusion from the reason: review a little every day.	그러므로 (তাই) → কারণ থেকে সিদ্ধান্ত: প্রতিদিন একটু একটু রিভিশন করুন।
+급하게 먹으면 (eating fast) → bad for your health; 따라서 천천히 먹어야 한다.	급하게 먹으면 (তাড়াহুড়ো করে খাওয়া) → স্বাস্থ্যের জন্য খারাপ; 따라서 천천히 먹어야 한다।
+웃음 spreads (전염) → 주변 사람들에게 쉽게 전해진다. The example (다른 사람도 따라 웃는다) follows.	হাসি ছড়ায় (전염) → 주변 사람들에게 쉽게 전해진다। পরে উদাহরণ (다른 사람도 따라 웃는다)।
+Light disturbs the sleep hormone → turn off the light when you sleep.	আলো ঘুমের হরমোনে বাধা দেয় → ঘুমানোর সময় আলো নেভান।
+Which sentence describes the graph correctly?	কোন বাক্যটি গ্রাফটিকে সঠিকভাবে বর্ণনা করে?
+30만 → 75만 = 2.5배 증가. The 20~30s grew most (3배).	30만 → 75만 = 2.5배 বেড়েছে। ২০~৩০ বয়সীরা সবচেয়ে বেশি বেড়েছে (3배)।
+Which sentence explains the cause?	কোন বাক্যটি কারণ ব্যাখ্যা করে?
+원인 (cause) sentence: 이렇게 증가한 원인은 -기 때문이다.	কারণের (원인) বাক্য: 이렇게 증가한 원인은 -기 때문이다।
+연령별로 보면 = by age group. Put the bigger change first.	연령별로 보면 = বয়সভিত্তিক দল অনুযায়ী। বড় পরিবর্তন আগে বলুন।
+25% → 60% → 55%: a big rise, then a small fall (늘었다가 줄었다).	25% → 60% → 55%: বড় বৃদ্ধি, তারপর সামান্য হ্রাস (늘었다가 줄었다)।
+Choose the best word for the blank.	শূন্যস্থানের জন্য সবচেয়ে উপযুক্ত শব্দ বেছে নিন।
+Contrasting two results (increase vs decrease) → 반면 / 반면에.	দুটি ফলাফলের তুলনা (বৃদ্ধি বনাম হ্রাস) → 반면 / 반면에।
+Which sentence is best as the last sentence of Q53?	৫৩ নম্বর প্রশ্নের শেষ বাক্য হিসেবে কোনটি সবচেয়ে ভালো?
+The last sentence of 53 = the outlook (전망), no personal opinion: -(으)ㄹ 것으로 보인다/예상된다.	৫৩-এর শেষ বাক্য = ভবিষ্যতের পূর্বাভাস (전망), ব্যক্তিগত মত নয়: -(으)ㄹ 것으로 보인다/예상된다।
+Which order is best for a Q53 answer?	৫৩ নম্বরের উত্তরের জন্য কোন ক্রমটি সবচেয়ে ভালো?
+53: who surveyed → results (numbers) → causes → outlook. No title, no personal opinion.	৫৩: কে জরিপ করেছে → ফলাফল (সংখ্যা) → কারণ → পূর্বাভাস। কোনো শিরোনাম বা ব্যক্তিগত মত নয়।
+300만 → 500만 → 800만: a steady, big increase (크게 증가하였다).	300만 → 500만 → 800만: স্থির ও বড় বৃদ্ধি (크게 증가하였다)।
+가장 많았고, …(으)로 그 뒤를 이었다 = the 1st and the 2nd answers.	가장 많았고, …(으)로 그 뒤를 이었다 = প্রথম ও দ্বিতীয় উত্তর।
+A ranking change (순위 변화): -았/었으나 …(으)로 올라섰다 / 1위를 차지했다.	র‍্যাংকের পরিবর্তন (순위 변화): -았/었으나 …(으)로 올라섰다 / 1위를 차지했다।
+Which sentence best answers the question?	কোন বাক্যটি প্রশ্নের সবচেয়ে ভালো উত্তর দেয়?
+The first question asks for the merits (장점) → a sentence about what is good.	প্রথম প্রশ্ন সুবিধা (장점) জানতে চায় → ভালো দিক নিয়ে বাক্য।
+The second question asks for problems → conflict when someone does not do their part.	দ্বিতীয় প্রশ্ন সমস্যা জানতে চায় → কেউ নিজের অংশ না করলে বিরোধ হয়।
+The solution keeps the merits and solves the problem: clear roles + sharing progress.	সমাধান সুবিধা রেখে সমস্যা মেটায়: স্পষ্ট ভূমিকা + অগ্রগতি ভাগ করা।
+Which is the best first sentence of the introduction?	ভূমিকার প্রথম বাক্য হিসেবে কোনটি সবচেয়ে ভালো?
+A good introduction raises the topic in the -다 style, without copying the prompt and without -아요/-습니다.	ভালো ভূমিকা বিষয়টি -다 রীতিতে তোলে, প্রশ্ন নকল করে না এবং -아요/-습니다 ব্যবহার করে না।
+Which statement about Q54 is correct?	৫৪ নম্বর প্রশ্ন সম্পর্কে কোন কথাটি সঠিক?
+Copying the prompt sentences is not counted. Write in your own words, 600~700 characters, no title.	প্রশ্ন থেকে নকল করা বাক্য গণনা হয় না। নিজের ভাষায়, ৬০০~৭০০ অক্ষরে, শিরোনাম ছাড়া লিখুন।
+Which word is good for starting the conclusion?	উপসংহার শুরু করতে কোন শব্দটি ভালো?
+이처럼 / 이와 같이 (like this) starts a summary or conclusion.	이처럼 / 이와 같이 (এভাবে) সারাংশ বা উপসংহার শুরু করে।
+Which sentence ending should Q54 use?	৫৪ নম্বরে কোন বাক্যশেষ ব্যবহার করবেন?
+51·52 can use the style of the text, but 53·54 must use the written -는다/-ㄴ다 style.	৫১·৫২ লেখার রীতি মেনে চলতে পারে, কিন্তু ৫৩·৫৪-এ লিখিত -는다/-ㄴ다 রীতি বাধ্যতামূলক।
+Question: what is the value (가치) of learning a foreign language → a general merit, not a personal complaint.	প্রশ্ন: বিদেশি ভাষা শেখার মূল্য (가치) কী → সাধারণ সুবিধা, ব্যক্তিগত অভিযোগ নয়।
+The question asks for problems → a sentence about a problem (스스로 생각하는 힘이 약해진다).	প্রশ্ন সমস্যা জানতে চায় → সমস্যা নিয়ে বাক্য (스스로 생각하는 힘이 약해진다)।
+Where does the given sentence fit best?	প্রদত্ত বাক্যটি কোথায় সবচেয়ে ভালো বসে?
+㉡ says neighbours started meeting in the garden → then they greeted each other (㉢).	㉡ বলে প্রতিবেশীরা বাগানে দেখা করতে শুরু করল → তারপর তারা একে অপরকে শুভেচ্ছা জানাল (㉢)।
+그러나 … 단점 → then 그래서 a new method. It goes right after the old method (㉠).	그러나 … 단점 → তারপর 그래서 নতুন পদ্ধতি। এটি পুরনো পদ্ধতির ঠিক পরে আসে (㉠)।
+이는 … 때문이다 explains the cause of the back pain → right after it (㉠).	이는 … 때문이다 কোমর ব্যথার কারণ ব্যাখ্যা করে → ঠিক তার পরে (㉠)।
+Finding mother's note in the kimchi box → moved (뭉클하다).	কিমচির বাক্সে মায়ের চিরকুট পাওয়া → আবেগাপ্লুত (뭉클하다)।
+자취방, 서울 생활 → living alone in Seoul.	자취방, 서울 생활 → সিউলে একা থাকে।
+The grandson now fixes the bike himself → proud (대견하다).	নাতি এখন নিজেই সাইকেল সারায় → গর্ব (대견하다)।
+그럼에도 불구하고 + 도전 → the risk is big.	그럼에도 불구하고 + 도전 → ঝুঁকি বড়।
+The writer wants a system where people can try again.	লেখক এমন ব্যবস্থা চান যেখানে মানুষ আবার চেষ্টা করতে পারে।
+어디를 가도 비슷 … 아쉽다 → regret.	어디를 가도 비슷 … 아쉽다 → আক্ষেপ।
+대체 방법 개발에 힘써야 한다 → calling for alternatives.	대체 방법 개발에 힘써야 한다 → বিকল্পের আহ্বান।
+The alternative methods reduce animal sacrifice.	বিকল্প পদ্ধতি প্রাণীর আত্মত্যাগ কমায়।
+인공 피부, 세포 실험 = alternatives.	인공 피부, 세포 실험 = বিকল্প।
+기록 = the power to leave personal growth and history.	기록 = ব্যক্তিগত বিকাশ ও ইতিহাস রেখে যাওয়ার শক্তি।
+왕도 볼 수 없었다 → the king could not see it.	왕도 볼 수 없었다 → রাজাও দেখতে পারতেন না।
+누구도 소외되지 않도록 → stresses solving the digital gap.	누구도 소외되지 않도록 → ডিজিটাল ব্যবধান দূর করার ওপর জোর।
+Older people struggle to even order.	বয়স্কদের অর্ডার দিতেও কষ্ট হয়।
+디지털 기기에 익숙하지 않은 사람 → inconvenience.	디지털 기기에 익숙하지 않은 사람 → অসুবিধা।
+자동차, 사무실 → using together, not owning: 공유하는.	자동차, 사무실 → মালিকানা ছাড়া একসাথে ব্যবহার: 공유하는।
+The trend: sharing rather than owning.	প্রবণতা: মালিকানার বদলে ভাগাভাগি।
+쉬운 우리말이 있는데도 … 문제 → pointing out overuse.	쉬운 우리말이 있는데도 … 문제 → অতিরিক্ত ব্যবহার নির্দেশ করছে।
+체험 프로그램 → 그 결과 tourists come (㉢), then the village becomes lively again.	체험 프로그램 → 그 결과 পর্যটক আসে (㉢), তারপর গ্রাম আবার প্রাণবন্ত হয়।
+하지만 (too much → bad sleep) comes before the reason (카페인이 남아 있기 때문이다).	하지만 (বেশি পান → খারাপ ঘুম) কারণের (카페인이 남아 있기 때문이다) আগে আসে।
+Months of work, and the file is gone → empty, drained (허탈하다).	মাসের পর মাসের পরিশ্রম, ফাইল উধাও → শূন্যতা, হতাশা (허탈하다)।
+Text without tone or face → may be taken differently from what you meant.	স্বর বা মুখভঙ্গি ছাড়া লেখা → আপনার উদ্দেশ্য থেকে ভিন্নভাবে বোঝা যেতে পারে।
+The point: take more care to avoid misunderstanding in messages.	মূল কথা: মেসেজে ভুল বোঝাবুঝি এড়াতে বেশি সতর্ক হোন।
+신중하게 결정해야 → urging careful thought before adopting.	신중하게 결정해야 → দত্তক নেওয়ার আগে ভালোভাবে ভাবার আহ্বান।
+병원비, 산책 시간 → time and money.	병원비, 산책 시간 → সময় ও টাকা।
+보행자 중심으로 바꾸어야 한다 → argues for a walkable city.	보행자 중심으로 바꾸어야 한다 → হাঁটার উপযোগী শহরের পক্ষে।
+Choose the words closest in meaning to the underlined part.	নিচে দাগ দেওয়া অংশের অর্থের সবচেয়ে কাছের শব্দ বেছে নিন।
+내놓다 (a plan) = 발표하다 (to announce).	내놓다 (পরিকল্পনা) = 발표하다 (ঘোষণা করা)।
+타결되다 = 합의되다 (to be agreed).	타결되다 = 합의되다 (চুক্তি হওয়া)।
+규명하다 = to make clear (밝히다).	규명하다 = স্পষ্ট করা (밝히다)।
+반발을 사다 = to meet opposition.	반발을 사다 = বিরোধিতার মুখে পড়া।
+존폐의 기로 = at the crossroads of survival.	존폐의 기로 = টিকে থাকা বা বিলুপ্তির মোড়ে।
+극복하다 = 이겨 내다 (to overcome).	극복하다 = 이겨 내다 (কাটিয়ে ওঠা)।
+설득력이 떨어지다 = not convincing.	설득력이 떨어지다 = বিশ্বাসযোগ্য নয়।
+감축하다 = 줄이다 (to cut down).	감축하다 = 줄이다 (কমানো)।
+정착하다 = 자리를 잡다 (to settle in).	정착하다 = 자리를 잡다 (প্রতিষ্ঠিত হওয়া)।
+회복되다 = to recover (좋아지다). 내다보다 = 전망하다.	회복되다 = সেরে ওঠা (좋아지다)। 내다보다 = 전망하다।
+분분하다 = opinions are divided.	분분하다 = মত বিভক্ত।
+두각을 나타내다 = to stand out.	두각을 나타내다 = আলাদা করে নজর কাড়া।
+강행하다 = to push ahead despite difficulty.	강행하다 = কষ্ট সত্ত্বেও চালিয়ে যাওয়া।
+긴밀하다 = close, tight.	긴밀하다 = ঘনিষ্ঠ।
+대폭 = by a large amount.	대폭 = ব্যাপকভাবে।
+Choose the best words for the blank (  ).	শূন্যস্থানের (  ) জন্য সবচেয়ে উপযুক্ত শব্দ বেছে নিন।
+요구가 높아지자 → expanded investment: 확대하다.	요구가 높아지자 → বিনিয়োগ বাড়াল: 확대하다।
+엿보다 = to get a glimpse of.	엿보다 = এক ঝলক দেখা।
+통제하다 = to control, restrict traffic.	통제하다 = নিয়ন্ত্রণ করা, যান চলাচল সীমিত করা।
+제시하다 = to propose; 호응 = positive response.	제시하다 = প্রস্তাব করা; 호응 = ইতিবাচক সাড়া।
+주시하다 = to watch closely.	주시하다 = মনোযোগ দিয়ে লক্ষ রাখা।
+침해를 받다 = to be infringed upon.	침해를 받다 = অধিকার লঙ্ঘিত হওয়া।
+고려하다 = to take into account.	고려하다 = বিবেচনা করা।
+가파르게 오르다 = to rise steeply.	가파르게 오르다 = দ্রুত বেড়ে যাওয়া।
+정립하다 = to establish (a theory).	정립하다 = (তত্ত্ব) প্রতিষ্ঠা করা।
+평행선을 달리다 = to stay apart (no agreement).	평행선을 달리다 = মতৈক্যে না পৌঁছানো।
+자칫 = if you are not careful, (it may) …	자칫 = একটু অসাবধান হলে (হয়তো) …
+지원을 아끼지 않다 = to spare no support.	지원을 아끼지 않다 = সহায়তায় কার্পণ্য না করা।
+섬세하게 = delicately, in fine detail.	섬세하게 = সূক্ষ্মভাবে।
+화두 = a hot topic, an issue.	화두 = আলোচিত বিষয়, ইস্যু।
+폭발적인 인기 = explosive popularity.	폭발적인 인기 = বিপুল জনপ্রিয়তা।
+순순히 = readily, without resistance.	순순히 = বিনা বাধায়, সহজে।
+-기에 망정이지 = luckily I did…, otherwise…	-기에 망정이지 = ভাগ্যিস …, নইলে …
+-(으)ㄹ지언정 + negative will: even if…, I will not…	-(으)ㄹ지언정 + নেতিবাচক ইচ্ছা: … হলেও আমি … করব না।
+-는 한이 있더라도 + strong will: even if I have to…, I will…	-는 한이 있더라도 + দৃঢ় ইচ্ছা: … করতে হলেও আমি … করব।
+-(으)ㄴ들 + no use: even if you regret now, what's the use?	-(으)ㄴ들 + বৃথা: এখন আফসোস করে কী লাভ?
+-기 십상이다 = it's very likely (something bad).	-기 십상이다 = (খারাপ কিছু) হওয়ার খুব সম্ভাবনা।
+-(으)ㄴ 나머지 = so much that, as a result.	-(으)ㄴ 나머지 = এতটাই … যে, ফলে।
+-는 마당에 = in a situation like this.	-는 마당에 = এমন পরিস্থিতিতে।
+-기 나름이다 = it depends on (how much you try).	-기 나름이다 = (কতটা চেষ্টা করছ) তার ওপর নির্ভর করে।
+-(으)ㄹ 따름이다 = I only…, nothing more.	-(으)ㄹ 따름이다 = শুধু …, আর কিছু না।
+-(으)ㄹ 지경이다 = to the point of…	-(으)ㄹ 지경이다 = … পর্যায়ে পৌঁছানো।
+-기 일쑤이다 = often (does something bad).	-기 일쑤이다 = প্রায়ই (খারাপ কাজ) করে।
+-을/를 막론하고 = regardless of.	-을/를 막론하고 = … নির্বিশেষে।
+-에 불과하다 = it is only, nothing but.	-에 불과하다 = কেবল, মাত্র।
+-(으)ㄹ뿐더러 = not only… but also.	-(으)ㄹ뿐더러 = শুধু … নয়, … ও।
+-(으)ㄴ 이상 = since (you have done it), you must…	-(으)ㄴ 이상 = যেহেতু (করেই ফেলেছ), তাই … করতেই হবে।
+-고도 남다 = more than capable of (doing that).	-고도 남다 = (এমন কাজ) অনায়াসে করতে পারে।
+-(으)ㄹ세라 = for fear that…	-(으)ㄹ세라 = … হয় এই ভয়ে।
+-다(가) 보면 = if you keep doing… (you will see).	-다(가) 보면 = … করতে থাকলে (দেখবে)।
+-는 둥 마는 둥 = half-heartedly, barely.	-는 둥 마는 둥 = আধাআধি মন দিয়ে, কোনোরকমে।
+-(이)라 한들 = even if (someone) is…	-(이)라 한들 = (কেউ) … হলেও।
+-다손 치더라도 = even granting that…	-다손 치더라도 = ধরে নিলেও যে …
+-에 겹다 / 기쁨에 겨워 = overwhelmed with joy.	-에 겹다 / 기쁨에 겨워 = আনন্দে আত্মহারা।
+-고자 하다 = formal 'I intend to…'	-고자 하다 = আনুষ্ঠানিক 'আমি … করতে চাই'।
+-는데도 = even though (despite).	-는데도 = তা সত্ত্বেও।
+-(으)ㄹ지언정 ≈ -더라도 (even if).	-(으)ㄹ지언정 ≈ -더라도 (হলেও)।
+-기 마련이다 ≈ it is natural that.	-기 마련이다 ≈ স্বাভাবিকভাবেই।
+-기 십상이다 ≈ -기 쉽다 (likely to; bad result).	-기 십상이다 ≈ -기 쉽다 (সম্ভাবনা; খারাপ ফল)।
+-(으)ㄹ 따름이다 ≈ -(으)ㄹ 뿐이다 (only).	-(으)ㄹ 따름이다 ≈ -(으)ㄹ 뿐이다 (কেবল)।
+-는 탓에 ≈ -는 바람에 (because of; bad result).	-는 탓에 ≈ -는 바람에 (কারণে; খারাপ ফল)।
+-는 셈이다 ≈ it is practically the same as.	-는 셈이다 ≈ প্রায় একই ব্যাপার।
+-(으)ㄹ뿐더러 ≈ -는 데다가 (on top of that).	-(으)ㄹ뿐더러 ≈ -는 데다가 (তার ওপর)।
+-(으)ㄹ 지경이다 ≈ -(으)ㄹ 정도이다 (to the point of).	-(으)ㄹ 지경이다 ≈ -(으)ㄹ 정도이다 (… মাত্রায়)।
+Not enough seats → suggest another place to study.	আসন যথেষ্ট নেই → পড়ার জন্য অন্য জায়গার পরামর্শ।
+The file was recovered → 다행이네요 + advice.	ফাইল উদ্ধার হয়েছে → 다행이네요 + পরামর্শ।
+What will the man do next?	লোকটি এরপর কী করবে?
+싸다고 샀다가 한 번도 안 썼어요 → regretted.	싸다고 샀다가 한 번도 안 썼어요 → আফসোস করেছে।
+What is the man's main idea?	লোকটির মূল ভাবনা কী?
+조금 불편해도 텀블러 → main idea.	조금 불편해도 텀블러 → মূল ভাবনা।
+What is the woman's main idea?	মহিলার মূল ভাবনা কী?
+하루 10분이라도 매일 → consistency.	하루 10분이라도 매일 → ধারাবাহিকতা।
+설문에 참여해 주시겠어요? → doing a survey.	설문에 참여해 주시겠어요? → জরিপ করছে।
+이웃과의 관계 회복 → community.	이웃과의 관계 회복 → সম্প্রদায়।
+감정에 이름 붙이기 → helps control emotions.	감정에 이름 붙이기 → আবেগ নিয়ন্ত্রণে সাহায্য করে।
+한 실험에서 → based on an experiment.	한 실험에서 → পরীক্ষার ওপর ভিত্তি করে।
+형식적 … 바뀌어야 한다 → points out problems.	형식적 … 바뀌어야 한다 → সমস্যা তুলে ধরে।
+복사나 심부름만 → no real experience.	복사나 심부름만 → প্রকৃত অভিজ্ঞতা নেই।
+Why seawater is salty.	সমুদ্রের পানি কেন লবণাক্ত।
+-자 = as soon as (one thing happens, another follows).	-자 = … মাত্রই (একটা হলে সঙ্গে সঙ্গে আরেকটা)।
+-(으)ㄴ 탓에 = because of (bad result).	-(으)ㄴ 탓에 = … কারণে (খারাপ ফল)।
+-(으)ㄹ 수밖에 없다 = had no choice.	-(으)ㄹ 수밖에 없다 = আর কোনো উপায় ছিল না।
+얼룩, 맡기다, 깨끗하게 → dry cleaner.	얼룩, 맡기다, 깨끗하게 → ড্রাই ক্লিনার।
+쓰지 않는 플러그 뽑기 → saving electricity.	쓰지 않는 플러그 뽑기 → বিদ্যুৎ সাশ্রয়।
+Choose the one that matches the text or graph.	লেখা বা গ্রাফের সাথে মেলে এমনটি বেছে নিন।
+Choose the right order.	সঠিক ক্রম বেছে নিন।
+(나) topic → (라) 그런데 problem → (가) 그래서 solution → (다) 이렇게 하면 result.	(나) বিষয় → (라) 그런데 সমস্যা → (가) 그래서 সমাধান → (다) 이렇게 하면 ফলাফল।
+Which best explains the newspaper headline?	পত্রিকার শিরোনামটি কোনটি সবচেয়ে ভালো ব্যাখ্যা করে?
+잇따르자 → 확대: as fraud cases continue, support grows.	잇따르자 → 확대: প্রতারণা চলতে থাকায় সহায়তা বাড়ল।
+기대 못 미쳐, 썰렁 → disappointing reaction.	기대 못 미쳐, 썰렁 → হতাশাজনক সাড়া।
+고공 행진 = keeps rising; 지갑 닫는다 = spend less.	고공 행진 = বাড়তেই থাকছে; 지갑 닫는다 = কম খরচ করা।
+Choose the main topic of the text.	লেখার মূল বিষয় বেছে নিন।
+The point: admitting mistakes earns trust.	মূল কথা: ভুল স্বীকার করলে আস্থা অর্জন হয়।
+강좌, 공연, 모임 → wider role.	강좌, 공연, 모임 → বিস্তৃত ভূমিকা।
+Expected one way, result the opposite → 오히려.	প্রত্যাশা এক, ফল উল্টো → 오히려।
+창의성 = breaking the old frame.	창의성 = পুরনো কাঠামো ভাঙা।
+My proud bragging was wrong in front of everyone → embarrassed (머쓱하다).	সবার সামনে বড়াই করে ভুল হলো → অপ্রস্তুত (머쓱하다)।
+입을 모으다 = to say the same thing (agree).	입을 모으다 = এক সুরে বলা (একমত)।
+Morning sunlight → better sleep rhythm.	সকালের রোদ → ঘুমের ছন্দ ভালো হয়।
+되돌릴 수 없다 → worried.	되돌릴 수 없다 → উদ্বিগ্ন।
+일률적 금지가 아니라 … 대책 → balanced measures.	일률적 금지가 아니라 … 대책 → ভারসাম্যপূর্ণ ব্যবস্থা।
+Taking licences away → taking away their freedom to move (이동권).	লাইসেন্স কেড়ে নেওয়া → চলাচলের স্বাধীনতা কেড়ে নেওয়া (이동권)।
+대중교통이 부족한 농촌 → driving is needed.	대중교통이 부족한 농촌 → গাড়ি চালানো জরুরি।
+Listen and choose the best thing to say next.	শুনে পরের কথা হিসেবে সবচেয়ে উপযুক্তটি বেছে নিন।
+Q4 (대화 완성하기): agree, share your experience and give advice: 저도 … 그런데 … -아/어 보세요.	প্রশ্ন ৪ (대화 완성하기): সম্মতি, নিজের অভিজ্ঞতা ও পরামর্শ: 저도 … 그런데 … -아/어 보세요।
+Answer the worry and suggest a solution with a reason: -는 게 어때요? + reason.	দুশ্চিন্তার উত্তর দিন ও কারণসহ সমাধান দিন: -는 게 어때요? + কারণ।
+Agree, then add a caution (다만 …) with a reason. This shows a balanced opinion.	একমত হন, তারপর কারণসহ সতর্কতা যোগ করুন (다만 …)। এতে ভারসাম্যপূর্ণ মত বোঝায়।
+State your position (찬성/반대) first, then the reason with -거든요 / -기 때문이에요.	আগে অবস্থান বলুন (찬성/반대), তারপর -거든요 / -기 때문이에요 দিয়ে কারণ।
+React to the news (축하해요), then give useful advice. Short answers lose points.	খবরে প্রতিক্রিয়া দিন (축하해요), তারপর কাজের পরামর্শ। ছোট উত্তরে নম্বর কাটা যায়।
+Show empathy (그런 일이 있었군요), then suggest gently: -는 게 좋지 않을까요?	সহানুভূতি দেখান (그런 일이 있었군요), তারপর নরমভাবে পরামর্শ: -는 게 좋지 않을까요?
+Which is the best way to start explaining the data?	তথ্য ব্যাখ্যা শুরু করার সবচেয়ে ভালো উপায় কোনটি?
+Q5 (자료 해석하기): first say what the data shows, then the numbers and change.	প্রশ্ন ৫ (자료 해석하기): আগে বলুন তথ্য কী দেখায়, তারপর সংখ্যা ও পরিবর্তন।
+Which sentence best gives the cause?	কোন বাক্যটি কারণ সবচেয়ে ভালো বলে?
+Give the causes from the data: 원인으로는 …을/를 들 수 있습니다.	তথ্য থেকে কারণ বলুন: 원인으로는 …을/를 들 수 있습니다।
+Which is the best last sentence?	সবচেয়ে ভালো শেষ বাক্য কোনটি?
+Finish with the outlook (전망): -(으)ㄹ 것으로 예상됩니다/보입니다.	পূর্বাভাস (전망) দিয়ে শেষ করুন: -(으)ㄹ 것으로 예상됩니다/보입니다।
+Choose the right word for the blank.	শূন্যস্থানের জন্য সঠিক শব্দ বেছে নিন।
+20% → 35% = 증가했습니다 (it increased). 감소하다 = to decrease.	20% → 35% = 증가했습니다 (বেড়েছে)। 감소하다 = কমা।
+40% → 20% = half: 절반으로 줄었습니다.	40% → 20% = অর্ধেক: 절반으로 줄었습니다।
+Which is the best start for an opinion answer?	মতামতমূলক উত্তরের সবচেয়ে ভালো শুরু কোনটি?
+Q6 (의견 제시하기): state your side clearly at the start, then the reason.	প্রশ্ন ৬ (의견 제시하기): শুরুতেই অবস্থান স্পষ্ট বলুন, তারপর কারণ।
+Which sentence makes the opinion more convincing?	কোন বাক্যটি মতকে আরও জোরালো করে?
+A high-level answer mentions the other side (물론 … 의견도 있습니다) and answers it (하지만 …).	উচ্চ মানের উত্তর অন্য পক্ষের কথা বলে (물론 … 의견도 있습니다) এবং তার জবাব দেয় (하지만 …)।
+Which sentence best ends an opinion answer?	কোন বাক্যটি মতামতমূলক উত্তর সবচেয়ে ভালোভাবে শেষ করে?
+End by repeating your position: 따라서 … -다고 생각합니다.	অবস্থান আবার বলে শেষ করুন: 따라서 … -다고 생각합니다।
+Which words are good for giving two reasons?	দুটি কারণ বলার জন্য কোন শব্দগুলো ভালো?
+Listing two reasons clearly: 첫째 …, 둘째 … (or 우선 …, 또한 …).	দুটি কারণ স্পষ্টভাবে বলুন: 첫째 …, 둘째 … (অথবা 우선 …, 또한 …)।
+Which speaking style fits Q5 and Q6?	প্রশ্ন ৫ ও ৬-এ কোন বলার রীতি মানানসই?
+Q5·Q6 are formal speaking tasks → use -습니다 and accurate written-style words.	প্রশ্ন ৫·৬ আনুষ্ঠানিক বলার কাজ → -습니다 ও সঠিক লিখিত রীতির শব্দ ব্যবহার করুন।
+What is best when you can't think of a word?	শব্দ মনে না এলে কী করা সবচেয়ে ভালো?
+Silence gets no points. Keep talking with easier words you know.	চুপ থাকলে নম্বর নেই। জানা সহজ শব্দ দিয়ে বলতে থাকুন।
+Which statement about the speaking test is correct?	কথা বলার পরীক্ষা সম্পর্কে কোন কথাটি সঠিক?
+Recording stops when the answer time ends, so plan to finish your main point in time.	উত্তরের সময় শেষ হলে রেকর্ডিংও থেমে যায়, তাই মূল কথা সময়মতো শেষ করুন।
+What should you check first for a good answer?	ভালো উত্তরের জন্য প্রথমে কী যাচাই করবেন?
+Content (did you answer every part of the task?) matters most, then language and delivery.	বিষয়বস্তু (কাজের প্রতিটি অংশের উত্তর দিয়েছেন?) সবচেয়ে গুরুত্বপূর্ণ, তারপর ভাষা ও উপস্থাপন।
+Which question type is: listen to a dialogue and continue it with your view?	কথোপকথন শুনে নিজের মত দিয়ে চালিয়ে যাওয়া কোন ধরনের প্রশ্ন?
+Listening to a conversation and continuing it = 대화 완성하기 (question 4).	কথোপকথন শুনে চালিয়ে যাওয়া = 대화 완성하기 (প্রশ্ন ৪)।
+Q1: answer in full sentences and add one reason or detail.	প্রশ্ন ১: পূর্ণ বাক্যে উত্তর দিন এবং একটি কারণ বা বিবরণ যোগ করুন।
+Answer + reason + what you do next. One word is not enough.	উত্তর + কারণ + এরপর কী করেন। এক শব্দ যথেষ্ট নয়।
+Where + with whom + what you will do + why.	কোথায় + কার সাথে + কী করবেন + কেন।
+Name the hobby and say why you enjoy it.	শখের নাম বলুন এবং কেন ভালো লাগে বলুন।
+You want to exchange trousers. Which is the best answer?	আপনি প্যান্ট বদলাতে চান। সবচেয়ে ভালো উত্তর কোনটি?
+Q2 (role play): greet, explain the situation, then ask politely: -(으)ㄹ 수 있을까요?	প্রশ্ন ২ (ভূমিকাভিনয়): অভিবাদন, পরিস্থিতি ব্যাখ্যা, তারপর ভদ্রভাবে জিজ্ঞাসা: -(으)ㄹ 수 있을까요?
+You ask a passer-by where a pharmacy is. Which is the best answer?	আপনি পথচারীকে ফার্মেসি কোথায় জিজ্ঞেস করছেন। সবচেয়ে ভালো উত্তর কোনটি?
+Ask a stranger politely (실례지만 …) and say why.	অপরিচিতকে ভদ্রভাবে জিজ্ঞেস করুন (실례지만 …) এবং কারণ বলুন।
+You ask a professor for more time. Which is the best answer?	আপনি অধ্যাপকের কাছে আরও সময় চাইছেন। সবচেয়ে ভালো উত্তর কোনটি?
+To a professor: honorific + apology + reason + polite request (-아/어 주실 수 있을까요?).	অধ্যাপককে: সম্মানসূচক + ক্ষমা + কারণ + ভদ্র অনুরোধ (-아/어 주실 수 있을까요?)।
+You call a restaurant to book. Which is the best answer?	আপনি রেস্তোরাঁয় ফোন করে বুকিং দিচ্ছেন। সবচেয়ে ভালো উত্তর কোনটি?
+Phone booking: check the place, then the day, time, number of people and a request.	ফোনে বুকিং: জায়গা নিশ্চিত করুন, তারপর দিন, সময়, লোকসংখ্যা ও অনুরোধ।
+You ask the next-door student to turn the music down. Which is the best answer?	আপনি পাশের ঘরের ছাত্রকে গান আস্তে করতে বলছেন। সবচেয়ে ভালো উত্তর কোনটি?
+Complaining politely to a neighbour: 죄송한데 + reason + -아/어 주시겠어요?	প্রতিবেশীকে ভদ্র অভিযোগ: 죄송한데 + কারণ + -아/어 주시겠어요?
+You ask a repair shop when your laptop will be ready. Which is the best answer?	আপনি মেরামতের দোকানে জিজ্ঞেস করছেন ল্যাপটপ কবে তৈরি হবে। সবচেয়ে ভালো উত্তর কোনটি?
+Explain what happened before (-았/었는데) and ask when (언제쯤 …-(으)ㄹ 수 있을까요?).	আগে কী হয়েছিল বলুন (-았/었는데) এবং কবে জিজ্ঞেস করুন (언제쯤 …-(으)ㄹ 수 있을까요?)।
+Which word starts the first picture?	প্রথম ছবিটি কোন শব্দ দিয়ে শুরু হয়?
+Q3 (picture story): the first picture starts with 먼저/처음에/아침에.	প্রশ্ন ৩ (ছবি দেখে গল্প): প্রথম ছবি 먼저/처음에/아침에 দিয়ে শুরু হয়।
+Which word introduces a sudden problem in the story?	গল্পে হঠাৎ সমস্যা কোন শব্দ দিয়ে শুরু হয়?
+An unexpected problem in the story → 그런데 (but then).	গল্পে অপ্রত্যাশিত সমস্যা → 그런데 (কিন্তু তারপর)।
+Which best tells pictures ①~② as a story?	ছবি ①~② গল্প হিসেবে কোনটি সবচেয়ে ভালো বলে?
+Connect the pictures with full sentences in the past tense and a linking word.	ছবিগুলো অতীত কালের পূর্ণ বাক্য ও সংযোজক শব্দ দিয়ে জুড়ুন।
+Which best tells pictures ③~④?	ছবি ③~④ কোনটি সবচেয়ে ভালো বলে?
+The ending: 그때 … 결국 … (at that moment … in the end …).	শেষ: 그때 … 결국 … (ঠিক তখন … শেষে …)।
+Which tense do you mainly use in a picture story?	ছবি দেখে গল্পে প্রধানত কোন কাল ব্যবহার হয়?
+A picture story tells what happened → past tense, the same tense all the way.	ছবি দেখে গল্প ঘটে যাওয়া ঘটনা বলে → অতীত কাল, শুরু থেকে শেষ পর্যন্ত একই।
+What should you avoid in a picture story?	ছবি দেখে গল্পে কী এড়িয়ে চলবেন?
+Stay with the pictures. Adding many things that are not there can hurt the content score.	ছবির মধ্যেই থাকুন। ছবিতে নেই এমন অনেক কিছু যোগ করলে বিষয়বস্তুর নম্বর কমতে পারে।
+Name the place and give one or two features.	জায়গার নাম ও এক-দুটি বৈশিষ্ট্য বলুন।
+The place + why you like it (-기 때문입니다).	জায়গা + কেন ভালো লাগে (-기 때문입니다)।
+You ask the student centre how to get a new ID card. Which is the best answer?	আপনি ছাত্র কেন্দ্রে নতুন আইডি কার্ড করার উপায় জিজ্ঞেস করছেন। সবচেয়ে ভালো উত্তর কোনটি?
+Explain the situation (-았/었는데) + ask how: 어떻게 해야 하나요?	পরিস্থিতি বলুন (-았/었는데) + উপায় জিজ্ঞেস করুন: 어떻게 해야 하나요?
+Tell what you did, how it was, and what you want to do next.	কী করেছেন, কেমন লেগেছে এবং এরপর কী করতে চান বলুন।
