@@ -136,7 +136,7 @@ function auto(){ const seen = Object.keys(S.seen || {}).filter(c => !/^HP-/.test
 const isAuto = () => !(GD && GD.cust) && !!auto();
 const O = () => Object.assign({}, DEF, GD && GD.cust ? GD.o : (auto() || GD && GD.o || {}));
 const saveGD = (o, cust) => { GD = {o: Object.assign({}, DEF, o), cust: cust != null ? cust : !!(GD && GD.cust), at: Date.now()}; st.set(GK, GD); try { drawMine(); } catch (e) {} try { window.SIDEP && SIDEP.redraw(); } catch (e) {} };
-let GSUB = 0, WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
+let GSUB = Math.min(3, Math.max(0, +st.get(LK + "gsub", 0) || 0)), WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
 const GOq = () => location.hash === "#guide";
 const isNew = () => !Object.keys(S.seen || {}).length;
 let GCK = st.get(CK, {});
@@ -259,7 +259,7 @@ const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gd
   try { rvOff(); } catch (e) {} H.classList.remove("qon"); const cr = $("ctlrep"); if (cr) cr.hidden = true; view(); try { bootDone(); } catch (e) {} };
 /* a lesson does not count as opened (내 진도, 10 s) while the guide is on screen */
 if (window.ST && ST.lesson){ const _l = ST.lesson; ST.lesson = function(c, f){ if (GOq()) return; return _l.apply(this, arguments); }; }
-function open(sub){ if (P.mode) stopPlay(); if (sub != null) GSUB = sub; WZ = 0; POP = "";
+function open(sub){ if (P.mode) stopPlay(); if (sub != null){ GSUB = sub; st.set(LK + "gsub", GSUB); } WZ = 0; POP = "";
   if (!GOq()){ location.hash = "guide"; const mb = qs("#app .menubox"); if (mb){ const y = mb.getBoundingClientRect().top + scrollY - 8; if (scrollY > y + 40) scrollTo({top: Math.max(0, y)}); } }
   else { drawSubs(); view(); } }
 /* leave the page at once without a hashchange (so a play button pressed in the dock is not stopped by route()) */
@@ -275,8 +275,9 @@ const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); r
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol],[data-gpjump]");
   if (!t){ if (GOq()){ if (dockLeaves(e.target)) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
-  if (d.gd){ if (GOq() && GSUB === 0 && !WZ) return; open(0); return; }
-  if (d.gsub != null){ GSUB = +d.gsub; WZ = 0; POP = ""; drawSubs(); view(); return; }
+  /* v1.206.1 (RYU 2026-12-21 "학습안내 메뉴를 선택하면 … 기존에 선택했던 소분류로", = SW v1.223.1): the tab opens the sub last chosen (LK+"gsub"); on the page itself it does nothing */
+  if (d.gd){ if (GOq() && !WZ) return; open(); return; }
+  if (d.gsub != null){ GSUB = +d.gsub; st.set(LK + "gsub", GSUB); WZ = 0; POP = ""; drawSubs(); view(); return; }
   if (d.gck){ const b = d.gck; if (ck(b) === 2){ if (S.seen && S.seen[b]) GCK[b] = "x"; else delete GCK[b]; } else GCK[b] = MINE.day(new Date()); st.set(CK, GCK); { const tt = st.get(TK, {}); tt[b] = Date.now(); st.set(TK, tt); } if (!GD) saveGD(O(), false); view(); try { drawMine(); } catch (e2) {} try { SIDEP.redraw(); } catch (e2) {} return; }
   if (d.gdol){ TDO = !TDO; view(); return; }
   if (d.gpjump){ const c = $("gpm-" + d.gpjump); if (c){ const sk = $("stick"), hh = sk && !sk.hidden ? sk.offsetHeight : 0; scrollTo({top: Math.max(0, c.getBoundingClientRect().top + scrollY - hh - 12), behavior: "smooth"}); } return; }
@@ -293,7 +294,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (d.gset){ const s = SETS[O().how], rs = $("repSel"), ra = $("rateSel");
     if (rs){ rs.value = s[0]; rs.dispatchEvent(new Event("change", {bubbles: true})); } if (ra){ ra.value = String(s[1]); ra.dispatchEvent(new Event("change", {bubbles: true})); } view(); return; }
   if (d.gsets){ if (window.LSETS) LSETS.open(); return; }
-  if (d.gcourse != null){ GSUB = 0; drawSubs(); setTo(Object.assign({}, COURSE[+d.gcourse][3]), true); const mb = qs("#app .menubox"); scrollTo({top: Math.max(0, (mb || document.body).getBoundingClientRect().top + scrollY - 8)}); return; }
+  if (d.gcourse != null){ GSUB = 0; st.set(LK + "gsub", 0); drawSubs(); setTo(Object.assign({}, COURSE[+d.gcourse][3]), true); const mb = qs("#app .menubox"); scrollTo({top: Math.max(0, (mb || document.body).getBoundingClientRect().top + scrollY - 8)}); return; }
 }, true);
 document.addEventListener("keydown", e => { if (GOq() && e.key === "Escape" && POP){ POP = ""; view(); } });
 document.addEventListener("change", e => { if (GOq() && !GSUB && !WZ && e.target && /^(repSel|rateSel)$/.test(e.target.id)) setTimeout(view, 0); });
