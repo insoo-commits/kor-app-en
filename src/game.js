@@ -302,7 +302,7 @@ const fitRun = () => setTimeout(() => { if (innerWidth <= 759) return; const el 
   if (r.bottom <= bot) return; const y = r.top + scrollY - 76; if (y > scrollY + 20) scrollTo({top: y, behavior: "smooth"}); }, 120);
 /* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
    ⚙ settings, the install button and the dock size buttons keep it. */
-const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
+const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkkey,.dkinst,.dkmin,.dkmx"); };
 /* ---- 친구 도전 링크 (RYU 2026-12-18 "시안 만들어줘" → "진행해"): after 오늘의 도전 a learner sends a link; the friend plays the very same 10 questions
    (menu + seed in the link) and sees both scores side by side. No server, no sign-in: the link holds [1, menu, seed, score, seconds, questions,
    right per type ls/pt/od, name (optional, typed by the sender), explanation language, date]. A dare round is practice: never counts for the ranking. */

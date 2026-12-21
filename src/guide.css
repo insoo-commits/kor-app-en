@@ -293,3 +293,8 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
  #guide .gps{grid-template-columns:1fr;gap:6px}
  #guide .gpqs{gap:3px}
 }
+
+/* v1.208.0 RYU 2026-12-22 (= SpeakWorld v1.225.0): the current lesson's square blinks twice when 수강 현황 opens */
+#guide .gpq.here{animation:gphere .7s ease-in-out .35s 2}
+@keyframes gphere{50%{transform:scale(1.28);box-shadow:0 0 0 7px color-mix(in srgb,var(--lc) 34%,transparent)}}
+@media (prefers-reduced-motion:reduce){#guide .gpq.here{animation:none}}

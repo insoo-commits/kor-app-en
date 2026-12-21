@@ -6714,6 +6714,11 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
  #guide .gpqs{gap:3px}
 }
 
+/* v1.208.0 RYU 2026-12-22 (= SpeakWorld v1.225.0): the current lesson's square blinks twice when 수강 현황 opens */
+#guide .gpq.here{animation:gphere .7s ease-in-out .35s 2}
+@keyframes gphere{50%{transform:scale(1.28);box-shadow:0 0 0 7px color-mix(in srgb,var(--lc) 34%,transparent)}}
+@media (prefers-reduced-motion:reduce){#guide .gpq.here{animation:none}}
+
 /* 게임 (RYU 2026-12-17), JeyCampus: src/game.js draws #gm (lesson, 4th study mode) and #gmp (main tab 게임, #game) into #view.
    Same card family as 학습안내 (#guide): lit card, pale head band, one hover; filled colour only for a chosen item (RYU 2026-12-03). */
 html.gmon #lhead,html.gmon #player,html.gmon #sqhost{display:none!important}
@@ -7398,6 +7403,10 @@ html body #dock .dkbar>.dkinst .ico,html body #dock .dkbar>.dkinst .ico svg{widt
 #jcinst .jcift{display:flex;justify-content:flex-end;margin-top:14px}
 #jcinst .jciok{height:42px;padding:0 22px;border-radius:999px;border:1.5px solid var(--accent);background:var(--sheet,#fff);color:var(--accent);font:inherit;font-weight:700;cursor:pointer}
 @media (hover:hover){.jcinb:hover{filter:brightness(1.08)}#jcinst .jciok:hover{background:color-mix(in srgb,var(--accent) 14%,var(--sheet,#fff))}}
+/* v1.208.0 RYU 2026-12-22 (= SpeakWorld v1.225.0): ⌨ in the bottom dock (PC and pad only, same round button as ⚙) opens the key list (src/app.js) */
+#dock .dkbar>.dkkey{display:none}
+@media (min-width:601px){html body #dock#dock .dkbar>.dkkey{display:inline-flex;width:52px!important;min-width:52px!important;height:52px!important;padding:0!important;justify-content:center!important;border-radius:999px!important;margin:0!important}
+ html body #dock#dock .dkbar>.dkkey .ico,html body #dock#dock .dkbar>.dkkey .ico svg{width:22px!important;height:22px!important}}
 
 /* 오늘 할 일 (RYU 2026-12-18, 1단계 시안), JeyCampus only: src/today.js draws #today (above the main menu), #tdrv (3분 복습) and #tdtoast.
    Same card family as 학습안내 / 게임: lit card, pale head band, one hover; filled colour only for a chosen item (RYU 2026-12-03), so a done item
@@ -7887,8 +7896,8 @@ if(S.theme==="light"||S.theme==="dark")r.setAttribute("data-theme",S.theme);if(S
 /* v1.164.1 (RYU 2026-12-15): the hero map (= app.js) now, so the restored lesson card's map shade (fam.css #band::after, masked by --hmap) is not a plain blue box until app.js runs */
 r.style.setProperty("--hmap","url(img/hero/map-"+L+".svg)");r.style.setProperty("--hmapp","url(img/hero/mapp-"+L+".svg)");
 var h=decodeURIComponent(location.hash.replace(/^#/,""))||S.code,sn=JSON.parse(localStorage.getItem("jc-snap")||"null");
-if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-22 v1.207.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
-var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-22%20v1.207.0","audio/index-"+L+".js?v=2026-12-22%20v1.207.0","app.js?v=2026-12-22%20v1.207.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
+if(!r.classList.contains("introwait")&&sn&&sn.h&&sn.sig===["2026-12-22 v1.208.0",L,h,S.mode||"learn",innerWidth].join("|")){sn.h.forEach(function(x){var e=document.getElementById(x[0]);if(e){e.innerHTML=x[1];e.hidden=(sn.hid||[]).indexOf(x[0])>=0}});(sn.c||[]).forEach(function(x){var e=document.getElementById(x[0]);if(e)e.className=x[1]});(sn.rc||[]).forEach(function(k){r.classList.add(k)});if(sn.sp)r.style.setProperty("--sidepw",sn.sp);if(sn.hs){var tp=document.querySelector("#app header.top");if(tp)tp.setAttribute("style",sn.hs)}if(sn.pb){var ht=document.querySelector("#app header.top");if(ht&&!ht.querySelector(".pband")){var pd=document.createElement("div");pd.innerHTML=sn.pb;pd=pd.firstElementChild;if(pd){pd.classList.add("pbsnap");ht.insertBefore(pd,ht.firstChild)}}}document.getElementById("app").setAttribute("data-g",sn.g);r.classList.add("snap")}}catch(e){}
+var done=0;function go(){if(done)return;done=1;["audio/index.js?v=2026-12-22%20v1.208.0","audio/index-"+L+".js?v=2026-12-22%20v1.208.0","app.js?v=2026-12-22%20v1.208.0"].forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}
 requestAnimationFrame(function(){setTimeout(go,60)});setTimeout(go,400)})()</script>
 <script>/* v1.31.30: if the app has not started after 12 s (a file did not arrive), reload once by itself, then offer a button */(function(){setTimeout(function(){if(window.JC)return;var k="jc-reload",n=0;try{n=+sessionStorage.getItem(k)||0}catch(e){}if(n<1){try{sessionStorage.setItem(k,n+1)}catch(e){}location.reload();return}var bt=document.getElementById("boot");if(bt)bt.remove();document.documentElement.classList.remove("snap","introwait");var v=document.getElementById("view");if(v)v.innerHTML='<p class="empty">Could not load. Check the internet connection. · 불러오지 못했어요.<br><br><button type="button" onclick="try{sessionStorage.removeItem(&quot;jc-reload&quot;)}catch(e){}location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:0;background:#005595;color:#fff">Try again · 다시 시도</button></p>'},12000);window.addEventListener("load",function(){setTimeout(function(){if(window.JC)try{sessionStorage.removeItem("jc-reload")}catch(e){}},1000)})})()</script>
 </body></html>

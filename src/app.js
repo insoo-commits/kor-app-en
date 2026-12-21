@@ -1378,6 +1378,11 @@ if ("serviceWorker" in navigator && window.KO_SW){
   const kb = $("kbinfo"); if (kb){ kb.querySelectorAll(".kbbtn").forEach(x => x.remove());   // v1.34.4: the saved last screen (jc-snap) already holds one; F5 added one more each time
     const b = h("button", {type: "button", class: "kbbtn", title: "Keyboard shortcuts 키보드 단축키 (H)", "aria-label": "Keyboard shortcuts"}); b.innerHTML = '<span class="kbi">⌨</span><span class="kc">H</span>'; b.addEventListener("click", () => document.dispatchEvent(new KeyboardEvent("keydown", {key: "h", bubbles: true}))); kb.appendChild(b); }
 })();
+/* v1.208.0 (RYU 2026-12-22, = SpeakWorld v1.225.0): ⌨ after ⚙ in the bottom dock on PC and pad (src/ai.css) = the H key's list */
+(function dkKey(n){ const pr = document.querySelector("#dock .dkbar .dkpair"); if (!pr){ if (n < 60) setTimeout(() => dkKey(n + 1), 200); return; }
+  const b = h("button", {type: "button", class: "dkkey", title: "Keyboard shortcuts", "aria-label": "Keyboard shortcuts"});
+  b.innerHTML = '<span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12.5" rx="2.4"/><path d="M6.2 10h.01M10.1 10h.01M13.9 10h.01M17.8 10h.01M8.4 14.6h7.2"/></svg></span>';
+  b.addEventListener("click", () => { b.blur(); document.dispatchEvent(new KeyboardEvent("keydown", {key: "h", bubbles: true})); }); pr.before(b); })(0);
 // v2.54 RYU: design A — sticky menu bar, PC hover glide, arrow buttons (same code as the hotel English app v1.51–v1.57)
 // menu bar that stays at the top while reading down: now the shared part src/core/stick.js (2026-11-28)
 
