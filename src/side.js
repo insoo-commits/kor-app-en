@@ -498,8 +498,9 @@ window.JC_SYNC = {open: () => open(""), sync, state: () => G, join, mine};
 /* v1.137.0 (= SpeakWorld v1.135.2): when the tab row or the sub row changes size (side panels, zoom, fonts), the chosen one is brought into view again */
 (() => { if (!window.ResizeObserver) return; let t = 0; const again = () => { clearTimeout(t); t = setTimeout(() => { try { showIn(document.querySelector('#groups [aria-pressed="true"]')); showIn(document.querySelector('#subs [aria-selected="true"]')); } catch (e) {} }, 60); };
   const ro = new ResizeObserver(again); ["groups", "subs"].forEach(s => { const e = document.getElementById(s); if (e) ro.observe(e); }); if (document.fonts && document.fonts.ready) document.fonts.ready.then(again); })();
-/* v1.137.0 (= SpeakWorld v1.139.0): on PC the notes panel of an example / dialogue line starts level with the Korean sentence */
-(() => { let q = 0; function run(){ q = 0; const on = innerWidth >= 900; document.querySelectorAll("#view :is(.word.wc,.dlg.dc) .line.cl>.gl.chips").forEach(n => { n.style.removeProperty("margin-top"); if (!on) return;
+/* v1.137.0 (= SpeakWorld v1.139.0): on PC the notes panel of an example / dialogue line starts level with the Korean sentence.
+   v1.203.0 (RYU 2026-12-21 "우측에 쓰는 종이테이프는 SW처럼 해당블록의 세로 가운데 정렬", = SpeakWorld v1.181.3): off, fam.css centres the tape on the block (align-self:center); this only clears old marks */
+(() => { let q = 0; function run(){ q = 0; const on = false; document.querySelectorAll("#view :is(.word.wc,.dlg.dc) .line.cl>.gl.chips").forEach(n => { n.style.removeProperty("margin-top"); if (!on) return;
     const t = n.parentElement.querySelector(".lm>.k"); if (!t) return; const nr = n.getBoundingClientRect(), z = (nr.height / (n.offsetHeight || 1)) || 1, d = (t.getBoundingClientRect().top - nr.top) / z;
     if (Math.abs(d) > .5) n.style.setProperty("margin-top", (parseFloat(getComputedStyle(n).marginTop) + d).toFixed(1) + "px", "important"); }); }
   function sched(){ if (!q) q = requestAnimationFrame(() => setTimeout(run, 60)); }
