@@ -43,8 +43,8 @@ function rvRender(b){
   if (S.mode !== "learn"){ S.mode = "learn"; save(); }
   document.documentElement.classList.add("rvon");
   $("kbinfo").hidden = true; $("ctlrep").hidden = false;
-  $("ctlrep").replaceChildren(h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true)}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
-    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "M")));   // v1.170.0 (= SW v1.199.0): ▶▶ All too, on to the next 종합정리
+  $("ctlrep").replaceChildren(h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true, PL.here())}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
+    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false, PL.here())}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "M")));   // v1.170.0 (= SW v1.199.0): ▶▶ All too, on to the next 종합정리
   const cnt = l => l === 3 ? rows.length : rows.filter(r => r[3] === l).length, kn = l => rows.filter(r => (l === 3 || r[3] === l) && rvKnown(r)).length;
   const sum = h("div", {class: "rvsum", id: "rvsum"}, [0, 1, 2, 3].map(l => { const n = cnt(l), k = kn(l);
     return h("div", {class: "st"}, h("span", {class: "lb"}, h("span", {class: "ko"}, RVK[l]), l < 3 ? h("em", null, " · " + RVE[l]) : null), h("b", null, String(n), h("small", null, " ", h("span", {class: "ko"}, "낱말"))),

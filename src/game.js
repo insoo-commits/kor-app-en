@@ -824,7 +824,7 @@ document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altK
   const k = (e.key || "").toLowerCase(), g = e.code === "KeyG" || k === "g" || k === "ㅎ", m = e.code === "KeyM" || k === "m" || k === "ㅡ"; if (!g && !m) return;
   e.preventDefault(); e.stopImmediatePropagation(); const c = $("controls"); if (!c || c.hidden || GMq()) return;
   if (g){ const b = $("m-game"); if (b && S.mode !== "game") b.click(); return; }
-  const r = $("ctlrep"); if (r && !r.hidden) playBundle(false); }, true);
+  const r = $("ctlrep"); if (r && !r.hidden) playBundle(false, PL.here()); }, true);
 window.__GR = () => R;   // test scripts
 window.JC_GAME = {page: () => page(), pkey: () => pkey(), sub: n => { PSUB = n; if (GMq()){ drawSubs(); page(); } }, psub: () => PSUB, clear: () => { if (R && R.dare && R.dare.cls){ clearInterval(tick); R = null; } }, cls: fix => { PERR = 0; R = null; return dailyStart(fix).then(() => { if (window.JC_toBox) JC_toBox(".gmrun"); fitRun(); }); }, open: () => { location.hash = "game"; },
   /* v1.194.0: the 단원 of a challenge menu for the teacher's 겨루기 설정: [[sub code, Korean name, 묶음]] */

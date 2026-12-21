@@ -1,4 +1,4 @@
-/* core play v1.17 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.18 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -30,6 +30,9 @@
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
    line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.18 (RYU 2026-12-22, = SpeakWorld v1.226.0): PL.here() = the block ▶ Lesson / ▶▶ All start from (playing now, played last, or on
+   screen; see below). The app passes it: playBundle(chain, PL.here()). A dialogue line may be "from" too: the first round then goes
+   through the rest of the dialogue; later rounds are the usual list. Apps that do not pass it start at the first line as before.
    v1.17 (RYU 2026-12-22, = SpeakWorld v1.224.0): with APPCFG.play.top = true the TOP EDGE of the playing block always sits at the same
    height (startY below), whatever the block's height; apps without it keep the "about 1/3" rule of v1.4.
    v1.16 (RYU 2026-12-17, = SpeakWorld v1.208.0): → on the last line goes back to the first (one-line repeat, and a held line in a list play)
@@ -171,7 +174,7 @@ window.makePlay = function(A){
   function mark(el){
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
     document.querySelectorAll(".kara").forEach(k => { if (!el || !el.contains(k)) karaOff(k); });
-    if (el && el.isConnected){ el.classList.add("now"); if (P.mode !== "single") follow(el); }
+    if (el && el.isConnected){ P.last = el; el.classList.add("now"); if (P.mode !== "single") follow(el); }
   }
   function showPlayer(text){
     $("player").hidden = !P.mode;
@@ -250,6 +253,20 @@ window.makePlay = function(A){
   /* bundle / all-bundle repeat: everything above the dialogue (the dialogue has its own repeat button) */
   const queue = () => { const lis = document.querySelector("#view .dlg.lis");   // 듣기연습: the bundle button plays the text itself (v2.45)
     return [...document.querySelectorAll(lis ? "#view .dlg.lis [data-say]" : "#view [data-say]")].filter(el => lis || !el.closest(".dlg")).map(el => ({el, ko: el.dataset.say, lo: el.dataset.lo || "", head: el.dataset.head === "1", male: el.dataset.m === "1"})); };
+  const cardQ = () => [...document.querySelectorAll("#view .wcard")].map(c => ({el: c, card: c, ko: c.dataset.say, lo: c.dataset.lo || ""}));
+  /* the list with the dialogue's own lines after it (they are not part of 묶음 재생, but the reader may be there) */
+  const queueDlg = () => { const q = queue(); return document.querySelector("#view .dlg.lis") ? q : q.concat([...document.querySelectorAll("#view .dlg [data-say]")].map(el => ({el, ko: el.dataset.say, lo: b_lis(el), male: el.dataset.m === "1"}))); };
+  /* v1.18: 1) the block playing or paused now, while on screen, 2) the block played last, while it still sits where it was played (word
+     cards, page end: while in view), 3) the first block that starts on screen, else the one cut at the top, 4) between blocks: the next one
+     on screen, else the last one above; at the page top = the first block */
+  function here(){ const cards = S.mode === "cards", els = (cards ? cardQ() : queueDlg()).map(x => x.el), sk = $("stick"), T0 = sk && !sk.hidden ? Math.max(0, sk.getBoundingClientRect().bottom) : 0, H = innerHeight;
+    const rs = els.map(e => { const x = e.offsetParent ? e : e.closest(".rvw .rr"); return x && x.offsetParent ? x.getBoundingClientRect() : null; });
+    const at = f => rs.findIndex(r => r && f(r)), seen = r => r && r.bottom > T0 + 24 && r.top < H - 60;
+    let j = els.indexOf(P.mode ? document.querySelector("#view .now") : P.last); const r = rs[j];
+    if (j >= 0 && seen(r) && (P.mode || cards || (r.top >= T0 - 8 && r.top <= startY() + H * .1) || scrollY + H >= document.documentElement.scrollHeight - 4)) return els[j];
+    j = at(r => r.top >= T0 - 8 && r.top < H * .75); if (j < 0) j = at(r => r.bottom > T0 + 24 && r.top < H * .75); if (j < 0) j = at(r => r.top >= T0 && r.top < H - 60);
+    if (j < 0) rs.forEach((r, i) => { if (r && r.bottom <= T0 + 24) j = i; });
+    return els[Math.max(0, j)] || null; }
   async function playSingle(el){
     /* v1.11: during a list play a tapped line of that list is held there (the list stays alive) */
     if (P.mode && P.mode !== "single" && P.q && P.q.some(x => (x.el || x) === el)){
@@ -277,10 +294,10 @@ window.makePlay = function(A){
     /* in the word-card tab the same two buttons go card by card, showing each card with its meaning (RYU 2026-11-16, v1.67) */
     const cards = S.mode === "cards";
     for (;;){
-      const q = cards ? [...document.querySelectorAll("#view .wcard")].map(c => ({el: c, card: c, ko: c.dataset.say, lo: c.dataset.lo || ""})) : queue();
+      let q = cards ? cardQ() : queue(); if (from && !cards && !q.some(x => x.el === from)){ const d = queueDlg(); if (d.some(x => x.el === from)) q = d; }   // v1.18: from a dialogue line
       if (!q.length && !chain) return stopPlay();
       P.q = q;
-      let i0 = 0; if (from){ i0 = Math.max(0, q.findIndex(x => x.el === from)); from = null; }   // v1.12
+      let i0 = 0; if (from){ i0 = Math.max(0, q.findIndex(x => x.el === from)); if (C.top && i0 > 0) ctrSoon(from); from = null; }   // v1.12
       for (let i = i0; i < q.length; i++){
         const label = chain ? "🔁 " + (i + 1) + "/" + q.length : "🔁 " + (i + 1) + "/" + q.length + " · ↻" + P.round;
         if (!(await sayItem(tok, q[i], label))){
@@ -389,5 +406,5 @@ window.makePlay = function(A){
   function prime(){ if (P.mode) return; if (!AEL){ AEL = new Audio(); AEL.setAttribute("playsinline", ""); } if (AEL._u) return; AEL._u = 1;
     try { AEL.onended = AEL.onerror = null; AEL.src = SIL; const p = AEL.play(); if (p && p.catch) p.catch(() => { AEL._u = 0; }); } catch (e) { AEL._u = 0; } }
   return {P, synth, prime, aud: () => AEL, voices: () => ({ko: koVoice, lo: loVoice}), markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem,
-    playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause};
+    here, playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause};
 };

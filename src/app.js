@@ -637,8 +637,8 @@ function render(){
     view.replaceChildren(art, bq.tq ? tqView(bq) : "", pnRow(b.code)); return; }
   /* the two repeat buttons sit in the control bar above its bottom line, learn tab only (RYU 2026-11-16, v1.67) */
   $("ctlrep").replaceChildren(...(S.mode !== "quiz" ? [
-    h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true)}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
-    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false)}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "M"))] : []));   // key badges, PC and pad only (v2.25)
+    h("button", {class: "wrep tbtn", type: "button", onclick: () => playBundle(true, PL.here())}, ico("rep"), T.repAll, h("kbd", {class: "kc"}, "C")),
+    h("button", {class: "wrep wrepB tbtn", type: "button", onclick: () => playBundle(false, PL.here())}, ico("rep"), T.repBundle, h("kbd", {class: "kc"}, "M"))] : []));   // key badges, PC and pad only (v2.25)
   { const ph = matchMedia("(max-width:560px)").matches;   // phone: Lao-voice checkbox on the left of the two play buttons, one line (RYU 2026-11-22, v2.40)
     const lbl = loLbl || (loLbl = $("loLbl"));   // keep a reference: replaceChildren above detaches it, then $() finds nothing (v2.44 "null" fix)
     if (ph && S.mode !== "quiz") $("ctlrep").prepend(lbl); else $("kbinfo").append(lbl); }
@@ -926,7 +926,7 @@ function setSayLo(v){ S.sayLo = !!v; save(); const c = $("loChk"); if (c) c.chec
 /* the keys themselves: the shared part src/core/keys.js (2026-11-28); help-card words in src/app-config.js */
 KBD.init({busy: () => !!query, playing: () => !!P.mode, stop: stopPlay, voice: () => setSayLo(S.sayLo === false),
   lesson: d => { const i = byCode.get(S.code); goKeep(IDX[(i + d + IDX.length) % IDX.length][0]); window.scrollTo(0, 0); },
-  play: chain => playBundle(chain), pause: togglePause, hold: () => { if (P.mode === "single") return; P.hold = !P.hold; if (P.paused) togglePause(); }, skip: d => skipBy(d)});
+  play: chain => playBundle(chain, PL.here()), pause: togglePause, hold: () => { if (P.mode === "single") return; P.hold = !P.hold; if (P.paused) togglePause(); }, skip: d => skipBy(d)});
 /* phones show short Korean option text (2회, x 1.0) so tabs, count and speed fit on one line (RYU 2026-11-22, v2.31) */
   { const mq = matchMedia("(max-width:560px)"), lab = () => { for (const o of $("repSel").options) o.textContent = o.value === "0" ? "∞" : o.value + "×";   /* v1.98.2 RYU 2026-12-05: phones too (the ⇄ icon + 2×, like PC; 회 was Korean only) */
       for (const o of $("rateSel").options) o.textContent = (mq.matches ? "x " : "×") + (+o.value).toFixed(1); };
@@ -1026,11 +1026,11 @@ $("rateSel").addEventListener("change", ev => { S.rate = ev.target.value; save()
   const rep = B("dkrep", "Times 횟수", [ico("rep"), h("span")], ev => window.jcDial && window.jcDial($("repSel"), ev.currentTarget));
   const rate = B("dkrate", "Speed 속도", [h("span")], ev => window.jcDial && window.jcDial($("rateSel"), ev.currentTarget));
   const back = B("dkback", "Back 뒤로", [sv("back")], () => { if (stack.length > 1) history.back(); });
-  const go = B("dkgo", T.repBundle, [ico("play"), h("span", null, T.repBundle)], () => playBundle(false));
+  const go = B("dkgo", T.repBundle, [ico("play"), h("span", null, T.repBundle)], () => playBundle(false, PL.here()));
   const pa = B("dkpa", T.pause, [ico("pause"), h("span", null, T.pause)], () => togglePause());
   const sp = B("dkst", "Stop 정지", [ico("stop")], () => stopPlay());
   const tx = h("span", {class: "dkt ko"});
-  const mt = h("span", {class: "dkmt ko"}), mp = B("dkmp", T.pause, [ico("play")], () => P.mode ? togglePause() : playBundle(false));
+  const mt = h("span", {class: "dkmt ko"}), mp = B("dkmp", T.pause, [ico("play")], () => P.mode ? togglePause() : playBundle(false, PL.here()));
   const dock = h("div", {id: "dock", class: "dock", role: "toolbar", "aria-label": "Lesson controls"},
     h("div", {class: "dkbar"}, B("dkhome", "Home 홈", [sv("home")], () => { stopPlay(); window.JC && window.JC.intro && window.JC.intro(); }), back, h("span", {class: "dksep"}),
       rep, rate, tx, h("span", {class: "dksp"}), go, pa, sp, B("dkmin", "Make smaller 작게", [sv("min")], () => setMin(true))),
