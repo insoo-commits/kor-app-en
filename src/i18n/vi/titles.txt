@@ -682,3 +682,10 @@ K2-O-04 | Mua sắm trực tuyến và đồ cũ
 K2-Q-01 | Lừa đảo qua điện thoại
 K2-Q-02 | Cảnh báo thiên tai và sơ tán
 K2-Q-03 | Gọi 119 và 112
+K2-P-01 | Tiệm làm tóc
+K2-P-02 | Tiệm giặt, sửa đồ và tiệm kính
+K2-D-11 | Quán ngon và ăn đêm
+K2-I-06 | Cách thanh toán
+K4-L-04 | Tìm việc ở Hàn Quốc
+K4-K-05 | Liên hoan và tiệc rượu
+K4-K-06 | Tôn trọng văn hóa khác nhau
