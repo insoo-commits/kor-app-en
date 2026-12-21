@@ -317,7 +317,7 @@ function renderLearn(b){
   const dl = b.dl || [], lis = b.type === "듣기";
   const dlSec = sec("dl", dl.length ? [
       lis ? veilBar() : null,
-      lis ? h("div", {class: "rows dlg lis veil"}, dl.map((d, n) => h("div", {class: "line", "data-say": d[1], "data-lo": d[2], "data-m": (b.mv || []).includes(d[0]) ? "1" : null}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), spk(), h("div", null, h("div", {class: "k ko"}, d[0] ? h("span", {class: "who"}, d[0] + ": ") : null, d[1]), d[4] ? h("div", {class: "p"}, d[4]) : null, h("div", {class: "m"}, d[2]), gloss(d[3])))))
+      lis ? h("div", {class: "rows dlg lis veil"}, dl.map((d, n) => h("div", {class: "line", "data-say": d[1], "data-lo": d[2], "data-m": (b.mv || []).includes(d[0]) ? "1" : null}, h("div", {class: "exn", "aria-label": String(n + 1)}, String(n + 1)), spk(), h("div", null, h("div", {class: "k ko"}, d[0] ? h("span", {class: "who"}, d[0] + ": ") : null, d[1]), d[4] ? h("div", {class: "p"}, d[4]) : null, h("div", {class: "m"}, d[2])), glChips(d[3]))))
       /* dialogue = card lines with the speaker as a pill, the second speaker filled (SpeakWorld v1.9.0, RYU 2026-11-30) */
       : h("div", {class: "rows dlg dc"}, dl.map(d => cline(d[1], d[4], d[2], d[0] && d[0] !== (dl.find(x => x[0]) || [])[0] ? "s" : "g", d[0] || null, d[3], null, {"data-m": (b.mv || []).includes(d[0]) ? "1" : null})))] : null);   // d[4]: Lao-script reading, as in the example sentences (RYU 2026-11-14)
   return [
