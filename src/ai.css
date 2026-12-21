@@ -116,3 +116,7 @@ html body #dock .dkbar>.dkinst .ico,html body #dock .dkbar>.dkinst .ico svg{widt
 #jcinst .jcift{display:flex;justify-content:flex-end;margin-top:14px}
 #jcinst .jciok{height:42px;padding:0 22px;border-radius:999px;border:1.5px solid var(--accent);background:var(--sheet,#fff);color:var(--accent);font:inherit;font-weight:700;cursor:pointer}
 @media (hover:hover){.jcinb:hover{filter:brightness(1.08)}#jcinst .jciok:hover{background:color-mix(in srgb,var(--accent) 14%,var(--sheet,#fff))}}
+/* v1.208.0 RYU 2026-12-22 (= SpeakWorld v1.225.0): ⌨ in the bottom dock (PC and pad only, same round button as ⚙) opens the key list (src/app.js) */
+#dock .dkbar>.dkkey{display:none}
+@media (min-width:601px){html body #dock#dock .dkbar>.dkkey{display:inline-flex;width:52px!important;min-width:52px!important;height:52px!important;padding:0!important;justify-content:center!important;border-radius:999px!important;margin:0!important}
+ html body #dock#dock .dkbar>.dkkey .ico,html body #dock#dock .dkbar>.dkkey .ico svg{width:22px!important;height:22px!important}}

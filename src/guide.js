@@ -259,9 +259,15 @@ const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gd
   try { rvOff(); } catch (e) {} H.classList.remove("qon"); const cr = $("ctlrep"); if (cr) cr.hidden = true; view(); try { bootDone(); } catch (e) {} };
 /* a lesson does not count as opened (내 진도, 10 s) while the guide is on screen */
 if (window.ST && ST.lesson){ const _l = ST.lesson; ST.lesson = function(c, f){ if (GOq()) return; return _l.apply(this, arguments); }; }
+/* v1.208.0 (RYU 2026-12-22, = SpeakWorld v1.225.0): 수강 현황 opened by a tap (the 학습안내 tab or its 04 chip) scrolls to the square of the current lesson,
+   about 2/5 down the screen, and the square blinks twice. The page is drawn after the hash changes, so wait for the square (up to ~1 s). */
+function toCur(n){ if (GSUB !== 3) return; requestAnimationFrame(() => { const c = GOq() && qs("#guide .gpq.cur"); if (!c || (n || 0) < 3){ if ((n || 0) < 60) toCur((n || 0) + 1); return; }
+  const r = c.getBoundingClientRect(), still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  scrollTo({top: Math.max(0, r.top + r.height / 2 + scrollY - innerHeight * .4), behavior: still ? "auto" : "smooth"}); c.classList.add("here"); }); }
 function open(sub){ if (P.mode) stopPlay(); if (sub != null){ GSUB = sub; st.set(LK + "gsub", GSUB); } WZ = 0; POP = "";
   if (!GOq()){ location.hash = "guide"; const mb = qs("#app .menubox"); if (mb){ const y = mb.getBoundingClientRect().top + scrollY - 8; if (scrollY > y + 40) scrollTo({top: Math.max(0, y)}); } }
-  else { drawSubs(); view(); } }
+  else { drawSubs(); view(); }
+  toCur(); }
 /* leave the page at once without a hashchange (so a play button pressed in the dock is not stopped by route()) */
 function closeNow(){ if (!GOq()) return; try { history.replaceState(null, "", "#" + S.code); } catch (e) {} H.classList.remove("gdon"); drawAll(); drawMine(); }
 function start(id){ const o = O(); if (!GD) saveGD(o, false); const m = MODE[o.how], r = row(id);
@@ -271,13 +277,13 @@ function setTo(o, cust){ saveGD(o, cust); OPEN = new Set(innerWidth > 760 ? [0] 
 function finish(){ const o = Object.assign({}, O(), WA); if (o.how === "auto") o.how = "listen"; const any = Object.keys(WA).length; WZ = 0; WA = {}; if (any) setTo(o, true); else view(); }
 /* RYU 2026-12-18 "설정하기 버튼을 누르면 자동으로 오늘 묶음으로 이동": only dock buttons that need a lesson (⌂, 🔍, ▶ lesson, ▶▶ all, play/speed…) leave this page;
    ⚙ settings, the install button and the dock size buttons keep it. */
-const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkinst,.dkmin,.dkmx"); };
+const dockLeaves = el => { const b = el.closest && el.closest("#dock button"); return !!b && !b.closest(".dkset,.dkkey,.dkinst,.dkmin,.dkmx"); };
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gd],[data-gsub],[data-gst],[data-gstg],[data-gbl],[data-gpick],[data-gw],[data-gwn],[data-gwz],[data-gset],[data-gcourse],[data-sgo],[data-gck],[data-gsets],[data-gdol],[data-gpjump]");
   if (!t){ if (GOq()){ if (dockLeaves(e.target)) closeNow(); else if (POP && !(e.target.closest && e.target.closest(".gpop"))){ POP = ""; view(); } } return; }
   e.preventDefault(); e.stopPropagation(); const d = t.dataset;
   /* v1.206.1 (RYU 2026-12-21 "학습안내 메뉴를 선택하면 … 기존에 선택했던 소분류로", = SW v1.223.1): the tab opens the sub last chosen (LK+"gsub"); on the page itself it does nothing */
   if (d.gd){ if (GOq() && !WZ) return; open(); return; }
-  if (d.gsub != null){ GSUB = +d.gsub; st.set(LK + "gsub", GSUB); WZ = 0; POP = ""; drawSubs(); view(); return; }
+  if (d.gsub != null){ GSUB = +d.gsub; st.set(LK + "gsub", GSUB); WZ = 0; POP = ""; drawSubs(); view(); toCur(); return; }
   if (d.gck){ const b = d.gck; if (ck(b) === 2){ if (S.seen && S.seen[b]) GCK[b] = "x"; else delete GCK[b]; } else GCK[b] = MINE.day(new Date()); st.set(CK, GCK); { const tt = st.get(TK, {}); tt[b] = Date.now(); st.set(TK, tt); } if (!GD) saveGD(O(), false); view(); try { drawMine(); } catch (e2) {} try { SIDEP.redraw(); } catch (e2) {} return; }
   if (d.gdol){ TDO = !TDO; view(); return; }
   if (d.gpjump){ const c = $("gpm-" + d.gpjump); if (c){ const sk = $("stick"), hh = sk && !sk.hidden ? sk.offsetHeight : 0; scrollTo({top: Math.max(0, c.getBoundingClientRect().top + scrollY - hh - 12), behavior: "smooth"}); } return; }
