@@ -281,7 +281,7 @@ function mineCard(){ const ds = Object.keys(G.ch).sort().reverse().slice(0, 7), 
   return `<div class="g2c"><div class="gcard2">${head("오늘의 도전 기록", esc(U("My challenge days")), s ? `🔥 ${esc(U("{n} days in a row", {n: s}))}` : "")}<ol class="gmtop">${ds.map(d => `<li><span class="rk sm">${esc(d.slice(5).replace("-", "/"))}</span><span class="nm">${esc(U("{r} of {n} right", {r: G.ch[d].r, n: G.ch[d].n}))}</span><span class="pt"><b>${NF(G.ch[d].s)}</b></span></li>`).join("") || `<li class="none">${esc(U("Play today's challenge to start your record."))}</li>`}</ol></div>
     <div class="gcard2">${head("묶음 게임 최고 점수", esc(U("Best scores in lessons")))}<ol class="gmtop">${bests.map(([k, o]) => { const g = GAMES.find(x => x.id === k.split(":")[0]); return `<li><span class="rk sm" aria-hidden="true">${g ? g.em : ""}</span><span class="nm"><b class="ko">${esc(lessonName(k))}</b><small class="ko">${esc(g ? g.ko : "")}</small></span><span class="pt"><b>${NF(o.s)}</b></span></li>`; }).join("") || `<li class="none">${esc(U("Open a lesson and press 게임 next to 퀴즈."))}</li>`}</ol></div></div>`; }
 function page(){ const v = $("view"); if (!v || !GMq()) return;
-  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : PSUB === 4 ? xwCard() : PSUB === 5 ? mmCard() : PSUB === 6 ? hgCard() : PSUB === 7 ? spCard() : PSUB === 8 ? wbCard() : PSUB === 9 ? bgCard() : PSUB === 10 ? kmCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
+  v.innerHTML = `<div id="gmp" class="gm">${PSUB === 1 ? boardCard() : PSUB === 2 ? (R && R.dare && R.dare.cls ? dayCard() : window.JC_CLASS ? JC_CLASS.html() : "") : PSUB === 3 ? mineCard() : PSUB === 4 ? xwCard() : PSUB === 5 ? mmCard() : PSUB === 6 ? hgCard() : PSUB === 7 ? spCard() : PSUB === 8 ? wbCard() : PSUB === 9 ? bgCard() : PSUB === 10 ? kmCard() : PSUB === 11 ? rpCard() : dayCard() + (R && R.daily && !R.done ? "" : boardCard())}</div>`; }
 function pageRender(){ H.classList.add("gmon"); H.classList.remove("qon"); try { rvOff(); } catch (e) {} const cr = $("ctlrep"); if (cr) cr.hidden = true;
   if (R && !R.daily){ clearInterval(tick); R = null; } page(); send(); try { bootDone(); } catch (e) {} }
 const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); if (!g) return; const on = GMq();
@@ -289,7 +289,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gmtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gmtab")); };
 /* PSUB ids stay the same (links, 우리 반 code use them); v1.197.0 (RYU 2026-12-20 "소메뉴 순서도 생각해 줘"): shown as 겨루기 → games from easy to hard → 내 기록 last; v1.197.1 (RYU "게임 456을 앞으로"): the four games first (easy → hard), then 겨루기, 내 기록 last. Entering 게임마당 still opens 오늘의 도전 */
-const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전", "단어 조립", "듣고 빙고", "끝말잇기"], GMORD = [6, 8, 5, 9, 7, 10, 4, 0, 1, 2, 3];
+const GMSUB = ["오늘의 도전", "나라별 대항", "우리 반", "내 기록", "낱말 퍼즐", "짝 맞추기", "한글 조립", "속도전", "단어 조립", "듣고 빙고", "끝말잇기", "따라 말하기"], GMORD = [6, 8, 5, 9, 7, 10, 4, 11, 0, 1, 2, 3];
 const _ds = drawSubs; drawSubs = function(){ if (!GMq()) return _ds();
   $("subs").innerHTML = GMORD.map((i, n) => `<button class="sub" role="tab" type="button" data-gpsub="${i}" aria-selected="${i === PSUB}"><span class="code">${String(n + 1).padStart(2, "0")}</span><span class="name ko">${GMSUB[i]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
@@ -661,7 +661,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 document.addEventListener("keydown", e => { if (!SP || SP.done || !GMq() || PSUB !== 7 || e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || "") || !/^[1-4]$/.test(e.key)) return; e.preventDefault(); spAns(+e.key - 1); });
 window.__SP = () => SP;   // used by tools/smoke-style checks
 /* ---- v1.198.0 (RYU 2026-12-20 "흥미로운 게임 더 있을까? 단어조립도 추가 가능" → 시안 → "진행"): 단어 조립 · 듣고 빙고 · 끝말잇기. Words, meanings and sound: the lessons' own. */
-const areaChips = (cur, key) => `<div class="xwchips">${["all"].concat(XAREAS).map(a => `<button type="button" class="xwchip${a === cur ? " xon" : ""}" data-${key}="${a}"${a === cur ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>`;
+const areaChips = (cur, key, L) => `<div class="xwchips">${["all"].concat(L || XAREAS).map(a => `<button type="button" class="xwchip${a === cur ? " xon" : ""}" data-${key}="${a}"${a === cur ? ' aria-current="true"' : ""}><b class="ko">${a === "all" ? "전체" : esc(aName(a)[1])}</b><small>${esc(U(a === "all" ? "All menus" : aName(a)[2]))}</small></button>`).join("")}</div>`;
 const areaPool = async a => { await loadArea(a); const L = (cache.get(a) || []).filter(b => !isRv(b) && !/-99$/.test(b.code)); return L.flatMap(b => b.info ? xwTerms(b) : words(b)); };
 const redraw = (cls, card) => { const old = document.querySelector("#gmp ." + cls); if (!old) return page(); const t = document.createElement("div"); t.innerHTML = card(); old.replaceWith(t.firstElementChild); };
 /* 단어 조립: see the meaning, tap the syllables in order */
@@ -792,6 +792,80 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
   if (BG){ if (d.bgc != null) return bgTap(+d.bgc); if (d.bg === "say") return bgCall(); }
   if (KM){ if (d.kmo != null) return kmAns(+d.kmo); if (d.km === "say") return kmSay(); if (d.km === "next") return kmNext(); }
 }, true);
+/* ---- 따라 말하기 (RYU 2026-12-22 "영역과 난이도를 선택하면 랜덤으로 문장이 나와서 따라서 발음하면 점수를 주는 게임 … 교탁 앞에 나와서 한 명씩 돌아가면서, 문제 수는 정하지 말고 다음 문제 / 앞으로").
+   No fixed number of sentences: ← 이전 문장 / 다음 문장 → as long as you like. Sentences, meanings and sound: the lessons' own. The score = the recorder's (rec.js: speed, rhythm, intonation), made on the device. */
+let RP = null, RERR = 0, RO = Object.assign({lv: 0, a: "all"}, st.get(GMK + "-rp", {}));
+const RAREAS = ["K2", "K7", "K4", "K5", "K6", "LS"];   // TOPIK pages have no plain sentences: 듣기연습 instead
+const RLV = [{ko: "쉬움", en: "Easy", mn: 3, mx: 8}, {ko: "보통", en: "Normal", mn: 9, mx: 14}, {ko: "어려움", en: "Hard", mn: 15, mx: 24}];
+const rpMic = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+async function rpStart(){ const lv = RLV[RO.lv], as = RO.a === "all" ? RAREAS : [RO.a]; RERR = 0; const seen = new Set(), Q = [];
+  try { for (const a of as){ await loadArea(a); for (const b of cache.get(a) || []) if (!isRv(b)) for (const s of sents(b)){ const n = syl(s[0]); if (n < lv.mn || n > lv.mx || seen.has(s[0]) || !/^[가-힣0-9 ,.?!]+$/.test(s[0]) || !hasK(s[0])) continue; seen.add(s[0]); Q.push({ko: s[0], lo: s[1]}); } } } catch (e) { RERR = 1; return page(); }
+  if (Q.length < 5){ RERR = 1; return page(); }
+  RP = {a: RO.a, lv, Q: mix(Q, Math.random), at: 0, top: 0, st: ""}; page(); rpSay(); }
+const RW = () => JC_REC.W;   // word check, shared with the sentence recorder (src/rec.js)
+const rpQ = () => RP.Q[RP.at];
+function rpSay(){ rpHush(); stopPlay(); say(++P.tok, rpQ().ko); }
+let RPA = null; const rpHush = () => { if (RPA){ try { RPA.pause(); } catch (e) {} RPA = null; } };
+function rpGo(d){ const n = RP.at + d; if (n < 0) return; rpStop(1); rpHush(); stopPlay(); RP.st = ""; rpQ().roll = 0;
+  if (n >= RP.Q.length) RP.Q = RP.Q.concat(mix(RP.Q.map(q => ({ko: q.ko, lo: q.lo})), Math.random));
+  RP.at = n; RP.top = Math.max(RP.top, n); redraw("rp", rpCard); if (d > 0) rpSay(); }
+function rpStop(cancel){ const r = RP && RP.rec; if (!r) return; if (r.ls) cancel ? r.ls.kill() : r.ls.stop(); if (cancel){ r.cancel = 1; RP.rec = null; } clearTimeout(r.tk); try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac.close(); } catch (e) {} try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {} }
+async function rpRec(){ if (RP.rec) return rpStop(); if (RP.st === "wait") return; const G0 = RP, q = rpQ(), T = window.JC_REC && JC_REC._t; rpHush(); stopPlay(); q.roll = 0; RP.st = "wait"; redraw("rp", rpCard); let stream;
+  try { try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch (e) {} stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}}); } catch (e) { if (RP === G0){ RP.st = "deny"; redraw("rp", rpCard); } return; }
+  await new Promise(r => setTimeout(r, 200)); if (RP !== G0 || rpQ() !== q || RP.st !== "wait"){ stream.getTracks().forEach(t => t.stop()); return; }
+  const mt = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find(t => MediaRecorder.isTypeSupported(t)) || "", mr = new MediaRecorder(stream, mt ? {mimeType: mt} : undefined), parts = [], mp = T.model(q.ko);
+  const ac = new (window.AudioContext || window.webkitAudioContext)(), an = ac.createAnalyser(); an.fftSize = 512; ac.createMediaStreamSource(stream).connect(an);
+  const r = RP.rec = {mr, stream, ac, t0: Date.now()}, lim = Math.min(14, Math.max(4, Math.ceil(q.ko.length / 4) + 3)), lv = []; let top = 0; r.ls = RW().listen(stream.getAudioTracks()[0]); RP.st = "rec"; redraw("rp", rpCard);
+  const tk = () => { if (!RP || RP.rec !== r) return; const a = new Uint8Array(an.fftSize); let v = 0; an.getByteTimeDomainData(a); for (const x of a) v = Math.max(v, Math.abs(x - 128) / 128); top = Math.max(top, v); lv.push(Math.min(1, v * 1.6)); if (lv.length > 40) lv.shift();
+    document.querySelectorAll(".rp .rplive i").forEach((b, i) => b.style.height = Math.max(8, Math.round((lv[i - 40 + lv.length] || 0) * 100)) + "%"); if (Date.now() - r.t0 > lim * 1000) return rpStop(); r.tk = setTimeout(tk, 80); }; tk();
+  mr.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
+  mr.onstop = async () => { if (r.cancel) return; if (RP === G0){ RP.st = "calc"; if (rpQ() === q) redraw("rp", rpCard); } const bl = new Blob(parts, {type: mr.mimeType || mt}); let me = null, md = null, sc = null;
+    try { me = await T.peaksOf(await bl.arrayBuffer(), 40, 1); md = await mp; if (top < .01) me = null; if (me && md) sc = T.score(md, me); } catch (e) {}
+    let wd = null; if (r.ls){ const h = await r.ls.done(); if (h.length) wd = RW().words(q.ko, h); } sc = RW().total(sc, wd);
+    if (RP !== G0) return; RP.rec = null; if (q.url) URL.revokeObjectURL(q.url); q.prev = q.sc ? q.sc.tot : null; q.sc = sc; q.me = me; q.md = md; q.url = me ? URL.createObjectURL(me.wv || bl) : null; q.n = (q.n || 0) + 1; RP.st = sc ? "" : "none"; if (sc && !matchMedia("(prefers-reduced-motion:reduce)").matches){ const k = q.roll = Date.now(); setTimeout(() => { if (q.roll !== k) return; q.roll = 0; if (RP === G0 && rpQ() === q && !RP.st) redraw("rp", rpCard); }, RROLL(sc.tot) + 150); } if (rpQ() === q) redraw("rp", rpCard); };
+  mr.start(); }
+/* RYU 2026-12-22 "점수는 한번에 보여주지 말고 로터리처럼 돌아가다가": the digits spin like a slot machine and stop one by one from the left; stars, tip and the score list wait for the last one */
+const RROLL = n => 1500 + (String(n).length - 1) * 900;
+const rpReel = n => `<b class="rprl" aria-hidden="true">${[...String(n)].map((d, i) => { const L = 20 + i * 10 + +d; return `<span><i style="--n:${L};--t:${1500 + i * 900}ms">${Array.from({length: L + 1}, (_, k) => `<u>${k % 10}</u>`).join("")}</i></span>`; }).join("")}</b>`;
+const rpMe = () => new Promise(res => { const q = rpQ(); rpHush(); if (!q.url) return res(); RPA = new Audio(q.url); RPA.onended = RPA.onerror = () => res(); RPA.play().catch(() => res()); });
+async function rpBoth(){ rpHush(); stopPlay(); const tok = ++P.tok; await say(tok, rpQ().ko); if (tok !== P.tok || !RP) return; await new Promise(r => setTimeout(r, 350)); if (tok === P.tok) rpMe(); }
+function rpCard(){
+  if (!RP) return `<div class="gcard2 rp">${head("따라 말하기", esc(U("Say it after me")))}<div class="gmhero"><img src="img/jey/jey.webp" alt=""><div>
+    <p class="gmlead"><b>${esc(U("Listen to the sentence, say it into the microphone and get a score."))}</b><br>${esc(U("Take turns in class. Go on as long as you like."))}</p></div></div>
+    <div class="xwopt"><h4><span class="ko">난이도</span> ${esc(U("Level"))}</h4>${pickChips(RLV, RO.lv, "rplv")}<p class="xwlvd">${esc(U("Sentences of {a}–{b} syllables", {a: RLV[RO.lv].mn, b: RLV[RO.lv].mx}))}</p>
+    <h4><span class="ko">문제 영역</span> ${esc(U("Sentences from"))}</h4>${areaChips(RO.a, "rpa", RAREAS)}
+    ${RERR ? `<p class="gmhint">${esc(U("Could not load the questions. Check the internet and try again."))}</p>` : ""}<button type="button" class="gmgo big" data-rp="new">▶ ${esc(U("Start"))}</button></div>
+    <ul class="gmrule"><li><span>∞</span>${esc(U("No fixed number of sentences"))}</li><li><span>💯</span>${esc(U(RW().SR ? "100 points: right words, speed, rhythm, intonation" : "100 points: speed, rhythm, intonation"))}</li><li><span>🔒</span>${esc(U("The app keeps no recording"))}</li></ul><p class="gmnote rpnote">${esc(U(RW().SR ? "To check the words, your voice is sent to the browser maker (Chrome = Google)." : "Here only the sound is compared. For the word check, use Chrome or Edge on a computer or Android."))}</p></div>`;
+  const q = rpQ(), sc = q.sc, on = RP.st === "rec", bars = (pk, c) => `<span class="rpw ${c}">${Array.from({length: 40}, (_, i) => `<i style="height:${Math.max(8, Math.round((pk && pk[i] || 0) * 100))}%"></i>`).join("")}</span>`;
+  const done = RP.Q.slice(0, RP.top + 1).map((x, i) => [i, x]).filter(x => x[1].sc).slice(-12);
+  const msg = sc && (sc.tot >= 90 ? "완벽해요!" : sc.tot >= 75 ? "잘했어요!" : sc.tot >= 60 ? "좋아요!" : "한 번 더 해 봐요.");
+  const mid = on ? `<div class="rpmid"><b class="rpon"><i></i>듣고 있어요</b><span class="rpw rplive">${"<i></i>".repeat(40)}</span></div>`
+    : RP.st === "wait" ? `<div class="rpmid"><b>마이크를 준비하고 있어요…</b></div>` : RP.st === "calc" ? `<div class="rpmid"><b>점수를 매기고 있어요…</b></div>`
+    : RP.st === "deny" ? `<div class="rpmid"><b>마이크가 꺼져 있어요</b><span>${"이 사이트에 마이크를 허용한 뒤 다시 눌러 주세요."}</span></div>` : RP.st === "none" ? `<div class="rpmid"><b>소리가 안 들렸어요. 다시 말해 보세요.</b></div>`
+    : sc ? `<div class="rpres${q.roll ? " roll" : ""}">${sc.wd ? `<p class="rphd">${RW().html(sc.wd)}</p>` : RW().SR ? `<p class="rphd"><small>단어는 확인하지 못해서 소리만 비교했어요.</small></p>` : ""}<div class="rpsc">${q.roll ? rpReel(sc.tot) : `<b>${sc.tot}</b>`}<span>점</span></div><div class="rpin"><p><span class="rpst" aria-label="${sc.stars} / 5">${"★".repeat(sc.stars)}<i>${"★".repeat(5 - sc.stars)}</i></span><b class="ko">${msg}</b>${q.prev != null && q.prev !== sc.tot ? `<em class="${sc.tot > q.prev ? "up" : ""}">${sc.tot > q.prev ? "▲" : "▼"}${Math.abs(sc.tot - q.prev)}</em>` : ""}</p>
+      ${sc.snd ? `<p class="rpsub">속도 <b>${sc.sp}</b> · 리듬 <b>${sc.rh}</b>${sc.it != null ? ` · 억양 <b>${sc.it}</b>` : ""}</p>` : ""}<p class="rptip">💡 ${esc(sc.tip)}</p></div>
+      <div class="rpcmp"><button type="button" data-rp="say"><b>▶ 원음</b>${bars(q.md && q.md.pk, "m")}</button>${q.url ? `<button type="button" data-rp="me"><b>▶ 나</b>${bars(q.me && q.me.pk, "me")}</button>` : ""}</div></div>`
+    : `<div class="rpmid"><b>듣고, 마이크를 누르고 따라 말해 보세요</b></div>`;
+  return `<div class="gcard2 gmrun rp">${head("따라 말하기", esc(U("Say it after me")) + " · " + RP.lv.ko + " · " + esc(RP.a === "all" ? "전체" : aName(RP.a)[1]), `<b>${RP.at + 1}</b>번째 문장 <button type="button" class="gmx" data-rp="quit" aria-label="Stop">✕</button>`)}
+    <div class="rpbody"><div class="rpq${syl(q.ko) > 14 ? " l" : ""}"><b class="ko">${esc(q.ko)}</b><span>${esc(q.lo)}</span></div>
+    <div class="rpbt"><button type="button" class="rps" data-rp="say"><span class="gmplay">${spkSvg}</span><small>듣기</small></button><button type="button" class="rps mic${on ? " on" : ""}" data-rp="rec"><span class="gmplay">${on ? '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>' : rpMic}</span><small>${on ? "다 했어요" : sc ? "다시 말하기" : "말하기"}</small></button><button type="button" class="rps" data-rp="both"${sc && !on ? "" : " disabled"}><span class="gmplay">⇄</span><small>번갈아 듣기</small></button></div>
+    ${mid}
+    <div class="rpnav"><button type="button" class="gmgo big ghost" data-rp="prev"${RP.at ? "" : " disabled"}>← <span class="ko">이전 문장</span></button><button type="button" class="gmgo big rpnx" data-rp="next"><span class="ko">다음 문장</span> →</button></div>
+    ${done.length ? `<div class="rplog"><small>지금까지</small>${done.map(([i, x]) => `<button type="button" data-rpat="${i}"${i === RP.at ? ' aria-current="true"' : ""}>${i + 1}번 <b>${x.roll ? "…" : x.sc.tot}</b></button>`).join("")}</div>` : ""}</div></div>`; }
+document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-rplv],[data-rpa],[data-rp],[data-rpat],[data-gpsub],.group"); if (!t) return;
+  const d = t.dataset; if (d.gpsub != null || t.classList.contains("group")){ if (RP) { rpStop(1); rpHush(); RP.st = ""; } return; } if (!GMq()) return; e.preventDefault(); e.stopPropagation();
+  if (d.rplv != null || d.rpa){ if (d.rplv != null) RO.lv = +d.rplv; else RO.a = d.rpa; st.set(GMK + "-rp", RO); const y = scrollY; page(); if (scrollY !== y) scrollTo(0, y); return; }
+  if (d.rp === "new") return void rpStart().then(() => { if (window.JC_toBox) JC_toBox(".rp"); fitRun(); });
+  if (!RP) return; if (d.rpat != null) return rpGo(+d.rpat - RP.at);
+  if (d.rp === "quit"){ rpStop(1); rpHush(); stopPlay(); RP = null; return page(); }
+  if (d.rp === "rec") return void rpRec(); if (RP.rec) { if (d.rp === "next" || d.rp === "prev") rpGo(d.rp === "next" ? 1 : -1); return; }
+  if (d.rp === "say") return rpSay(); if (d.rp === "me"){ stopPlay(); return void rpMe(); } if (d.rp === "both") return void rpBoth();
+  if (d.rp === "next") return rpGo(1); if (d.rp === "prev") return rpGo(-1);
+}, true);
+/* lectern keys: ← → (and a presenter's PageUp / PageDown) = sentence, space = speak / stop */
+window.addEventListener("keydown", e => { if (!RP || !GMq() || PSUB !== 11 || e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test((e.target || {}).tagName || "")) return;
+  const k = {ArrowLeft: -1, PageUp: -1, ArrowRight: 1, PageDown: 1, " ": 0}[e.key]; if (k == null) return; e.preventDefault(); e.stopImmediatePropagation(); k ? rpGo(k) : rpRec(); }, true);
+window.__RP = () => RP;
 window.__MG2 = () => ({WB, BG, KM});   // used by test scripts
 /* ---- clicks ---- */
 document.addEventListener("click", e => { const t = e.target.closest && e.target.closest("[data-gmgo],[data-gmo],[data-gmn],[data-gmx],[data-gmsay],[data-gmkm],[data-gmp],[data-gmb],[data-gmtab],[data-gpsub],[data-gday],[data-gdare]");
