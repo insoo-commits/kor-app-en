@@ -27,6 +27,15 @@ const bars = (pk, n) => { const out = []; for (let i = 0; i < n; i++){ const v =
    Loudness = the loudest level held for 80 ms. Sounds less than .15 s apart make one group; the main group = the one with the most sound. From the outside in, a group before / after the main one is cut when it is
    a short tick (no sound of .1 s), or up to .5 s long, .3 s or more away from the next group, and either at the very edge of the recording (the click and the noise of the opening microphone) or much weaker than the voice.
    Noise at the very start goes first and the rest is measured again, so a noise louder than the voice does not set the level. */
+/* RYU 2026-12-22 "맨 앞쪽이 클릭인데 이런 패턴은 잘라주면 안되니?": the click and the soft noise after it (~.4 s at a tenth of the voice) ran into the first word without a gap, so it counted as part of the voice.
+   Speech has vowels, a click / rustle has none: voiced() = the frames where the vocal cords sound (a pitch of 75–400 Hz repeats). What comes more than .2 s before the first vowel goes, back to the last quiet moment;
+   the same after the last vowel (.35 s, room for a final s / ch / breath). Whispering (no vowel found) is left as it was. */
+function voiced(d, sr, r, mx, i0, i1){ const f = Math.max(1, Math.round(sr / 8000)), q = sr / f, hop = sr * .01, n = Math.round(q * .03), l0 = Math.floor(q / 400), l1 = Math.ceil(q / 75), V = [];
+  const at = i => { let s = 0; for (let k = 0; k < f; k++) s += d[i * f + k] || 0; return s / f; };
+  return i => { if (V[i] != null) return V[i]; if (r[i] < mx * .1) return V[i] = false; const o = Math.round(i * hop / f), x = new Float32Array(n + l1 + 1); let av = 0; for (let j = 0; j < x.length; j++){ x[j] = at(o + j); av += x[j]; } av /= x.length; for (let j = 0; j < x.length; j++) x[j] -= av;
+    let best = 0; for (let l = l0; l <= l1; l++){ let c = 0, a = 1e-9, b = 1e-9; for (let j = 0; j < n; j++){ c += x[j] * x[j + l]; a += x[j] * x[j]; b += x[j + l] * x[j + l]; } best = Math.max(best, c / Math.sqrt(a * b)); } return V[i] = best > .6; }; }
+function vowels(d, sr, r, mx, a, b){ const v = voiced(d, sr, r, mx), run = (i, st) => { let k = 0; while (k < 5 && i + k * st >= a && i + k * st <= b && v(i + k * st)) k++; return k >= 5; }; let s = -1, e = -1;
+  for (let i = a; i <= b; i++) if (run(i, 1)){ s = i; break; } if (s < 0) return null; for (let i = b; i >= s; i--) if (run(i, -1)){ e = i; break; } return [s, e]; }
 function edges(d, sr, at = 0){ const h = Math.max(1, Math.round(sr * .01)), r = [];
   for (let i = 0; i + h <= d.length; i += h){ let e = 0; for (let j = i; j < i + h; j += 2) e += d[j] * d[j]; r.push(Math.sqrt(e / (h / 2))); }
   const held = (a, b) => { let m = 0; for (let i = a; i + 8 <= b; i++) m = Math.max(m, Math.min(...r.slice(i, i + 8))); return m; }, mx = held(0, r.length); if (!mx) return [0, d.length];
@@ -37,6 +46,9 @@ function edges(d, sr, at = 0){ const h = Math.max(1, Math.round(sr * .01)), r = 
   const m = G.reduce((k, g, i) => g.n > G[k].n ? i : k, 0); let a = 0, b = G.length - 1;
   const cut = (g, gap, edge) => g.l < 10 || (g.b - g.a < 50 && gap >= 30 && (edge || held(g.a, g.b + 1) < mx * .4));
   while (a < m && cut(G[a], G[a + 1].a - G[a].b, G[a].a < 12)) a++; while (b > m && cut(G[b], G[b].a - G[b - 1].b, r.length - G[b].b < 12)) b--;
+  const vw = vowels(d, sr, r, mx, G[a].a, Math.min(r.length - 1, G[b].b)), low = i => r[i] < th * .8 && r[i + 1] < th * .8 && r[i + 2] < th * .8;
+  if (vw){ const [v0, v1] = vw; let s = G[a].a, e = G[b].b; if (v0 - s > 20){ s = v0 - 18; for (let i = v0 - 3; i > s; i--) if (low(i)){ s = i + 3; break; } } if (e - v1 > 35){ e = v1 + 35; for (let i = v1 + 1; i < e; i++) if (low(i)){ e = i; break; } }
+    if (s > G[a].a || e < G[b].b) return [Math.max(0, s > G[a].a ? s - 3 : s - 12) * h, Math.min(d.length, (e < G[b].b ? e + 8 : e + 26) * h)]; }
   const s = Math.max(0, G[a].a - 12, a ? G[a - 1].b + 3 : 0), e = Math.min(G[b].b + 26, b < G.length - 1 ? G[b + 1].a - 2 : 1e9);
   return [s * h, Math.min(d.length, e * h)]; }
 function wav(d, sr){ const n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
