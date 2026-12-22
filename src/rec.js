@@ -23,11 +23,17 @@ const bars = (pk, n) => { const out = []; for (let i = 0; i < n; i++){ const v =
 /* loudness per slice (0–1) of an audio file, for the wave bars */
 /* RYU 2026-12-18 "녹음을 1,2초 늦게 시작하면 앞쪽을 잘라 시작 포인트를 맞추기": cut = trim the silence before and after the voice
    (10 ms frames, voice = 3 frames in a row above 10% of the loudest), keep .12 s before / .25 s after; my voice is then replayed from the trimmed copy (WAV) */
-function edges(d, sr){ const h = Math.max(1, Math.round(sr * .01)), r = []; let mx = 0;
-  for (let i = 0; i + h <= d.length; i += h){ let e = 0; for (let j = i; j < i + h; j += 2) e += d[j] * d[j]; e = Math.sqrt(e / (h / 2)); r.push(e); mx = Math.max(mx, e); }
-  if (!mx) return [0, d.length]; const th = mx * .1, run = k => r[k] > th && r[k + 1] > th && r[k + 2] > th;
-  let a = 0; while (a < r.length - 3 && !run(a)) a++; let b = r.length - 1; while (b > a && r[b] <= th) b--;
-  return [Math.max(0, (a - 12) * h), Math.min(d.length, (b + 26) * h)]; }
+/* RYU 2026-12-22 "마우스 클릭소리가 녹음에 들어가서 늦게 나와": the click that starts / stops the recording was taken for the voice, so the silence next to it stayed.
+   Loudness = the loudest level held for 80 ms (a click is shorter); voice = from the first to the last sound of 100 ms or more, plus short sounds
+   closer than .12 s to it (a consonant burst). Lone short sounds before / after are cut, also from the .12 s / .25 s kept around the voice. */
+function edges(d, sr){ const h = Math.max(1, Math.round(sr * .01)), r = [];
+  for (let i = 0; i + h <= d.length; i += h){ let e = 0; for (let j = i; j < i + h; j += 2) e += d[j] * d[j]; r.push(Math.sqrt(e / (h / 2))); }
+  let mx = 0; for (let i = 0; i + 8 <= r.length; i++) mx = Math.max(mx, Math.min(...r.slice(i, i + 8))); if (!mx) return [0, d.length];
+  const th = mx * .12, R = []; for (let i = 0; i < r.length; i++) if (r[i] > th){ const l = R[R.length - 1]; if (l && i - l[1] <= 3) l[1] = i; else R.push([i, i]); }
+  if (!R.length) return [0, d.length]; const len = x => x[1] - x[0] + 1; let a = R.findIndex(x => len(x) >= 10), b = R.length - 1; if (a < 0) a = b = R.reduce((m, x, i) => len(x) > len(R[m]) ? i : m, 0); else while (len(R[b]) < 10) b--;
+  while (a > 0 && R[a][0] - R[a - 1][1] < 12) a--; while (b < R.length - 1 && R[b + 1][0] - R[b][1] < 12) b++;
+  const s = Math.max(0, R[a][0] - 12, a ? R[a - 1][1] + 3 : 0), e = Math.min(R[b][1] + 26, b < R.length - 1 ? R[b + 1][0] - 2 : 1e9);
+  return [s * h, Math.min(d.length, e * h)]; }
 function wav(d, sr){ const n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
   w(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); w(8, "WAVEfmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, n * 2, true);
   for (let i = 0; i < n; i++){ const x = Math.max(-1, Math.min(1, d[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7FFF, true); } return new Blob([v], {type: "audio/wav"}); }
@@ -90,17 +96,29 @@ function drop(){ stopRec(true); if (BOX){ try { URL.revokeObjectURL(BOX.url); } 
 function align(){ document.querySelectorAll("#view .rbox").forEach(b => { b.style.marginLeft = ""; if (innerWidth > 600) return; const ln = b.closest(".line"), g = ln && ln.querySelector(".gl.chips"); if (!g) return;
   const dx = g.getBoundingClientRect().left - b.getBoundingClientRect().left; if (dx < 0) b.style.marginLeft = Math.round(dx) + "px"; }); }
 function boxOf(ln){ let b = ln.querySelector(".rbox"); if (!b){ document.querySelectorAll(".rbox").forEach(x => x.remove()); b = document.createElement("div"); b.className = "rbox"; (innerWidth > 600 ? ln : ln.querySelector(".lm") || ln).appendChild(b); requestAnimationFrame(align); }   /* PC/pad: under the sentence and its notes, full width */ return b; }
+/* RYU 2026-12-22 "녹음 버튼을 누르면 화면이 올라가서 원래 문장이 안 보여": opening a box closes the one under an earlier sentence, which pulled the page up by its height.
+   keepAt = the sentence stays exactly where it was; fitBox = then move only as much as needed to show the box, never pushing the sentence's first line under the pinned menu bar.
+   Once the reader moves the page by hand (RH) it is left alone. */
+let RH = 0; ["touchmove", "wheel"].forEach(n => addEventListener(n, () => { RH = Date.now(); }, {passive: true, capture: true}));
+function keepAt(ln, y){ window.scrollTo({top: scrollY + ln.getBoundingClientRect().top - y, behavior: "instant"}); }   // always, so a smooth scroll still running stops too
+function barH(){ const k = $("stick"); if (!k) return 0; const h = k.hidden; if (h) k.hidden = false; const b = k.getBoundingClientRect().bottom; if (h) k.hidden = true; return Math.max(0, b); }
+function fitBox(ln, t0){ requestAnimationFrame(() => { const b = ln.querySelector(".rbox"); if (!b || !ln.isConnected || RH > t0) return; const k = $("dock"), kr = k && k.getBoundingClientRect(), H = kr && kr.height && kr.top > innerHeight / 2 ? Math.min(innerHeight, kr.top) : innerHeight;
+  const room = ln.getBoundingClientRect().top - barH() - 12, d = Math.min(room, Math.max(0, b.getBoundingClientRect().bottom - H + 12)); if (Math.abs(d) > 2) window.scrollTo({top: scrollY + d, behavior: "smooth"}); }); }   // absolute: scrollBy would add to a smooth scroll still running
+/* RYU 2026-12-22 "다음 문장 스피커를 클릭하는 등 녹음 문장을 지나면 녹음기를 닫기 → 닫고 다음 문장 위치 잡기": called by the player before another line plays.
+   The box under any other line closes and the new line stays where it is; true = the player then puts it at its height */
+function passed(el){ const b = document.querySelector("#view .rbox"); if (!b || !el || !el.isConnected) return false; const ln = b.closest(".line"); if (ln && (ln === el || ln.contains(el) || (el.classList.contains("line") && el.contains(ln)))) return false;
+  const y = el.getBoundingClientRect().top; drop(); keepAt(el, y); return true; }
 /* record */
-async function startRec(ln){ drop(); stopPlay(); const mic = ln.querySelector(".rmic"), box = boxOf(ln);
-  box.className = "rbox rwait"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Allow the microphone…"))}</b>`;
+async function startRec(ln){ const T0 = Date.now(), y0 = ln.getBoundingClientRect().top; drop(); stopPlay(); const mic = ln.querySelector(".rmic"), box = boxOf(ln);
+  box.className = "rbox rwait"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Allow the microphone…"))}</b>`; keepAt(ln, y0); fitBox(ln, T0);
   let stream; try { try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch (e) {} stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}}); }
-  catch (e) { box.className = "rbox rerr"; box.innerHTML = `<b>${esc(U("The microphone is not allowed."))}</b> <span>${esc(U("Allow the microphone for this site, then press 🎙 again."))}</span><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; restore(); return; }
+  catch (e) { box.className = "rbox rerr"; box.innerHTML = `<b>${esc(U("The microphone is not allowed."))}</b> <span>${esc(U("Allow the microphone for this site, then press 🎙 again."))}</span><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; fitBox(ln, T0); restore(); return; }
   const ko = ln.dataset.say, mt = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find(t => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) || "";
   const mr = new MediaRecorder(stream, mt ? {mimeType: mt} : undefined), parts = [], mp = model(ko);
   const C = window.AudioContext || window.webkitAudioContext; let ac = null, an = null, raf = 0; try { ac = new C(); an = ac.createAnalyser(); an.fftSize = 512; ac.createMediaStreamSource(stream).connect(an); } catch (e) {}
   REC = {ln, mr, stream, ac, t0: Date.now()}; mic.classList.add("on"); mic.setAttribute("aria-label", U("Stop recording"));
   const lim = Math.min(12, Math.max(4, Math.ceil(ko.length / 4) + 3));   // about 4 syllables a second, plus room
-  box.className = "rbox ron"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Recording"))} <span class="rt">0:00</span></b><small>${esc(U("When you finish, press 🎙 again (it stops by itself after {n} s)", {n: lim}))} · ${esc(U("Only on this device, never uploaded"))}</small><span class="rwv live">${"<i></i>".repeat(40)}</span>`;
+  box.className = "rbox ron"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Recording"))} <span class="rt">0:00</span></b><small>${esc(U("When you finish, press 🎙 again (it stops by itself after {n} s)", {n: lim}))} · ${esc(U("Only on this device, never uploaded"))}</small><span class="rwv live">${"<i></i>".repeat(40)}</span>`; fitBox(ln, T0);
   const lv = box.querySelector(".live"), lvl = []; const tickL = () => { if (!REC || REC.mr !== mr) return; let v = 0; if (an){ const a = new Uint8Array(an.fftSize); an.getByteTimeDomainData(a); for (const x of a) v = Math.max(v, Math.abs(x - 128) / 128); }
       lvl.push(Math.min(1, v * 1.6)); if (lvl.length > 40) lvl.shift(); /* RYU 2026-12-18 "녹음 중에 패드 화면이 조금씩 아래로": rebuilding the bars 12×/s fired every #view observer (notes re-align etc.) → only heights and the clock's text change now, no new elements */
       const ib = lv.children, o = 40 - lvl.length; for (let i = 0; i < 40; i++) ib[i].style.height = Math.max(8, Math.round((i < o ? 0 : lvl[i - o]) * 100)) + "%"; const s = Math.floor((Date.now() - REC.t0) / 1000), t = box.querySelector(".rt"), ts = "0:" + String(s).padStart(2, "0"); if (t && t.firstChild && t.firstChild.data !== ts) t.firstChild.data = ts;
@@ -110,7 +128,7 @@ async function startRec(ln){ drop(); stopPlay(); const mic = ln.querySelector(".
     const me = await peaksOf(await bl.arrayBuffer(), 40, 1), url = URL.createObjectURL(me && me.wv || bl), md = await mp; REC = null;
     let sc = null; try { if (md && me) sc = score(md, me); } catch (e) {}
     const tx = ln.dataset.say, prev = lastSc(tx); if (sc) keepSc(tx, sc.tot);
-    BOX = {line: ln, url, me, md, sc, prev}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); };
+    BOX = {line: ln, url, me, md, sc, prev}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); fitBox(ln, T0); };
   mr.start(); }
 function restore(){ try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {} }
 function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel = 1; REC = null; } try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac && r.ac.close(); } catch (e) {} restore();
@@ -140,5 +158,5 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 const mo = new MutationObserver(placeSoon); const v = $("view"); if (v) mo.observe(v, {childList: true, subtree: true});
 addEventListener("resize", placeSoon); document.addEventListener("visibilitychange", () => { if (document.hidden) stopRec(); });
 placeSoon();
-window.JC_REC = {place, drop, state: () => ({REC, BOX}), _t: {peaksOf, score, model, draw}};
+window.JC_REC = {place, drop, passed, state: () => ({REC, BOX}), _t: {peaksOf, score, model, draw}};
 })();

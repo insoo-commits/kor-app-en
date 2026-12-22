@@ -1,4 +1,4 @@
-/* core play v1.19 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
+/* core play v1.20 (from kor-app; copy, do not edit here). Shared by PhasaKAO and JeyCampus (PhasaLAO keeps its own player:
    it fills the pauses with silent clips so the lock screen keeps playing, and counts repeats in another way). Edit only this
    master, raise the version, then run  node tools/core-copy.js ../kor-app-en.
    Playback (RYU's rules; 2026-11-28 moved here unchanged from PhasaKAO app.js, JeyCampus had the same code):
@@ -30,6 +30,8 @@
    (the app no longer turns a head tap into 단어 반복).
    v1.12 (RYU 2026-12-09, JeyCampus voice commands "시작" = SpeakWorld v1.117.3): playBundle(chain, from) — the first round starts at the
    line / card "from" (an element of the list) instead of the first one; later rounds start at the top as before.
+   v1.20 (RYU 2026-12-22): optional A.onMark(el), called just before a line is marked as playing; when it says true (JeyCampus: the recorder box
+   above was closed, so the page changed) the line is put at its height again. Apps without it work as before.
    v1.19 (RYU 2026-12-22, with APPCFG.play.top only): the playing block also goes to its height on ▶ again after a pause, on coming back to the app,
    and when a smooth scroll got lost (looked at again up to 1.8 s and at each new round of one line), never after the page was moved by hand.
    v1.18 (RYU 2026-12-22, = SpeakWorld v1.226.0): PL.here() = the block ▶ Lesson / ▶▶ All start from (playing now, played last, or on
@@ -183,9 +185,10 @@ window.makePlay = function(A){
       [400, 1000, 1800].forEach(ms => setTimeout(() => { if (PT0 === t && HAND < t) placeAgain(el); }, ms)); return; }
     requestAnimationFrame(() => { if (el.isConnected) follow(el); }); setTimeout(() => { if (el.isConnected && el.classList.contains("now")) follow(el); }, 400); }
   function mark(el){
+    const moved = !!(el && A.onMark && A.onMark(el));
     document.querySelectorAll(".now").forEach(x => x.classList.remove("now"));
     document.querySelectorAll(".kara").forEach(k => { if (!el || !el.contains(k)) karaOff(k); });
-    if (el && el.isConnected){ P.last = el; el.classList.add("now"); if (P.mode !== "single") follow(el); }
+    if (el && el.isConnected){ P.last = el; el.classList.add("now"); if (P.mode !== "single") follow(el); if (moved) ctrSoon(el); }
   }
   function showPlayer(text){
     $("player").hidden = !P.mode;
