@@ -85,7 +85,8 @@ let TIPOPEN = false;   // v1.19.19: phone tips folded until opened
 let loLbl = document.getElementById("loLbl");   // taken at start: on a phone the restored last screen (v1.33) has it inside #ctlrep, which the first render empties ("null" fix)
 const AP = makeAudioPack({db: "koen-audio"});   // clips come in one pack per lesson (v0.5)
 /* playback = core play (src/core/play.js, 2026-11-28); this app keeps the audio pack (AP) and flipCard */
-const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a), chainNext: c => rvChainNext(c)});   // v1.170.0: 연속 from a 종합정리 → next 종합정리 (src/review.js)
+const PL = makePlay({$, h, ico, T, S, IDX, byCode, AP, lg: LG, ordParts, loadArea, areaOf, drawAll, save, snapLater, flipCard, log: (...a) => ST.log(...a), chainNext: c => rvChainNext(c),
+  onMark: el => !!(window.JC_REC && window.JC_REC.passed(el))});   // v1.211.0: the recorder box closes when another line plays (src/rec.js); chainNext = v1.170.0: 연속 from a 종합정리 → next 종합정리 (src/review.js)
 window.JC_PL = PL;   // v1.132.0: for the voice commands (src/vc.js)
 const {P, markMode, hasClip, speakOne, quiet, gap, mark, showPlayer, skipBy, say, sayItem, playSingle, playBundle, playWord, playDialogue, playSents, playCard, stopPlay, togglePause} = PL;
 /* pair box: data-say only for the moment playSingle reads it, so the pairs never join 묶음 재생 */
