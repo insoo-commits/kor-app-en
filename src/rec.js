@@ -23,16 +23,21 @@ const bars = (pk, n) => { const out = []; for (let i = 0; i < n; i++){ const v =
 /* loudness per slice (0–1) of an audio file, for the wave bars */
 /* RYU 2026-12-18 "녹음을 1,2초 늦게 시작하면 앞쪽을 잘라 시작 포인트를 맞추기": cut = trim the silence before and after the voice
    (10 ms frames, voice = 3 frames in a row above 10% of the loudest), keep .12 s before / .25 s after; my voice is then replayed from the trimmed copy (WAV) */
-/* RYU 2026-12-22 "마우스 클릭소리가 녹음에 들어가서 늦게 나와": the click that starts / stops the recording was taken for the voice, so the silence next to it stayed.
-   Loudness = the loudest level held for 80 ms (a click is shorter); voice = from the first to the last sound of 100 ms or more, plus short sounds
-   closer than .12 s to it (a consonant burst). Lone short sounds before / after are cut, also from the .12 s / .25 s kept around the voice. */
-function edges(d, sr){ const h = Math.max(1, Math.round(sr * .01)), r = [];
+/* RYU 2026-12-22 "클릭음을 잘라내고 실제 음부터 나와서 원음과 비교되도록": the click that starts / stops the recording was taken for the voice, so the silence next to it stayed.
+   Loudness = the loudest level held for 80 ms. Sounds less than .15 s apart make one group; the main group = the one with the most sound. From the outside in, a group before / after the main one is cut when it is
+   a short tick (no sound of .1 s), or up to .5 s long, .3 s or more away from the next group, and either at the very edge of the recording (the click and the noise of the opening microphone) or much weaker than the voice.
+   Noise at the very start goes first and the rest is measured again, so a noise louder than the voice does not set the level. */
+function edges(d, sr, at = 0){ const h = Math.max(1, Math.round(sr * .01)), r = [];
   for (let i = 0; i + h <= d.length; i += h){ let e = 0; for (let j = i; j < i + h; j += 2) e += d[j] * d[j]; r.push(Math.sqrt(e / (h / 2))); }
-  let mx = 0; for (let i = 0; i + 8 <= r.length; i++) mx = Math.max(mx, Math.min(...r.slice(i, i + 8))); if (!mx) return [0, d.length];
-  const th = mx * .12, R = []; for (let i = 0; i < r.length; i++) if (r[i] > th){ const l = R[R.length - 1]; if (l && i - l[1] <= 3) l[1] = i; else R.push([i, i]); }
-  if (!R.length) return [0, d.length]; const len = x => x[1] - x[0] + 1; let a = R.findIndex(x => len(x) >= 10), b = R.length - 1; if (a < 0) a = b = R.reduce((m, x, i) => len(x) > len(R[m]) ? i : m, 0); else while (len(R[b]) < 10) b--;
-  while (a > 0 && R[a][0] - R[a - 1][1] < 12) a--; while (b < R.length - 1 && R[b + 1][0] - R[b][1] < 12) b++;
-  const s = Math.max(0, R[a][0] - 12, a ? R[a - 1][1] + 3 : 0), e = Math.min(R[b][1] + 26, b < R.length - 1 ? R[b + 1][0] - 2 : 1e9);
+  const held = (a, b) => { let m = 0; for (let i = a; i + 8 <= b; i++) m = Math.max(m, Math.min(...r.slice(i, i + 8))); return m; }, mx = held(0, r.length); if (!mx) return [0, d.length];
+  const th = mx * .12, G = []; let run = null;   // G = groups {a, b, n: sound frames, l: longest sound}
+  for (let i = 0; i < r.length; i++) if (r[i] > th){ const g = G[G.length - 1]; if (g && i - g.b < 15){ run = i - g.b <= 4 ? run + i - g.b : 1; g.b = i; g.n++; g.l = Math.max(g.l, run); } else { run = 1; G.push({a: i, b: i, n: 1, l: 1}); } }
+  if (!G.length) return [0, d.length];
+  if (!at && G.length > 1 && G[0].a < 12 && G[0].b - G[0].a < 50 && G[1].a - G[0].b >= 30 && G.slice(1).some(g => g.l >= 10)){ const o = (G[0].b + 3) * h, x = edges(d.subarray(o), sr, 1); return [x[0] + o, x[1] + o]; }
+  const m = G.reduce((k, g, i) => g.n > G[k].n ? i : k, 0); let a = 0, b = G.length - 1;
+  const cut = (g, gap, edge) => g.l < 10 || (g.b - g.a < 50 && gap >= 30 && (edge || held(g.a, g.b + 1) < mx * .4));
+  while (a < m && cut(G[a], G[a + 1].a - G[a].b, G[a].a < 12)) a++; while (b > m && cut(G[b], G[b].a - G[b - 1].b, r.length - G[b].b < 12)) b--;
+  const s = Math.max(0, G[a].a - 12, a ? G[a - 1].b + 3 : 0), e = Math.min(G[b].b + 26, b < G.length - 1 ? G[b + 1].a - 2 : 1e9);
   return [s * h, Math.min(d.length, e * h)]; }
 function wav(d, sr){ const n = d.length, v = new DataView(new ArrayBuffer(44 + n * 2)), w = (o, t) => { for (let i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); };
   w(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); w(8, "WAVEfmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, n * 2, true);
@@ -113,6 +118,7 @@ async function startRec(ln){ const T0 = Date.now(), y0 = ln.getBoundingClientRec
   box.className = "rbox rwait"; box.innerHTML = `<span class="rdot"></span><b>${esc(U("Allow the microphone…"))}</b>`; keepAt(ln, y0); fitBox(ln, T0);
   let stream; try { try { if (navigator.audioSession) navigator.audioSession.type = "play-and-record"; } catch (e) {} stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}}); }
   catch (e) { box.className = "rbox rerr"; box.innerHTML = `<b>${esc(U("The microphone is not allowed."))}</b> <span>${esc(U("Allow the microphone for this site, then press 🎙 again."))}</span><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; fitBox(ln, T0); restore(); return; }
+  await new Promise(r => setTimeout(r, 200)); if (!box.isConnected || REC){ stream.getTracks().forEach(t => t.stop()); return; }   // the click and the noise of the opening microphone stay out
   const ko = ln.dataset.say, mt = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find(t => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) || "";
   const mr = new MediaRecorder(stream, mt ? {mimeType: mt} : undefined), parts = [], mp = model(ko);
   const C = window.AudioContext || window.webkitAudioContext; let ac = null, an = null, raf = 0; try { ac = new C(); an = ac.createAnalyser(); an.fftSize = 512; ac.createMediaStreamSource(stream).connect(an); } catch (e) {}
@@ -124,14 +130,14 @@ async function startRec(ln){ const T0 = Date.now(), y0 = ln.getBoundingClientRec
       const ib = lv.children, o = 40 - lvl.length; for (let i = 0; i < 40; i++) ib[i].style.height = Math.max(8, Math.round((i < o ? 0 : lvl[i - o]) * 100)) + "%"; const s = Math.floor((Date.now() - REC.t0) / 1000), t = box.querySelector(".rt"), ts = "0:" + String(s).padStart(2, "0"); if (t && t.firstChild && t.firstChild.data !== ts) t.firstChild.data = ts;
       if (s >= lim) return stopRec(); raf = setTimeout(tickL, 80); }; tickL();
   mr.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
-  mr.onstop = async () => { clearTimeout(raf); if (REC && REC.cancel) return; const bl = new Blob(parts, {type: mr.mimeType || mt || "audio/webm"}); if (!bl.size) return fail(ln);
-    const me = await peaksOf(await bl.arrayBuffer(), 40, 1), url = URL.createObjectURL(me && me.wv || bl), md = await mp; REC = null;
+  mr.onstop = async () => { clearTimeout(raf); const R0 = REC; if (!R0 || R0.mr !== mr || R0.cancel) return; const bl = new Blob(parts, {type: mr.mimeType || mt || "audio/webm"}); if (!bl.size) return fail(ln);
+    const me = await peaksOf(await bl.arrayBuffer(), 40, 1), url = URL.createObjectURL(me && me.wv || bl), md = await mp; if (R0.cancel){ URL.revokeObjectURL(url); return; } REC = null;   // closed meanwhile (another line plays): no box
     let sc = null; try { if (md && me) sc = score(md, me); } catch (e) {}
     const tx = ln.dataset.say, prev = lastSc(tx); if (sc) keepSc(tx, sc.tot);
     BOX = {line: ln, url, me, md, sc, prev}; try { ST.log("rec", S.code, sc ? sc.tot : 0); } catch (e) {} draw(); fitBox(ln, T0); };
   mr.start(); }
 function restore(){ try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {} }
-function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel = 1; REC = null; } try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac && r.ac.close(); } catch (e) {} restore();
+function stopRec(cancel){ if (!REC) return; const r = REC; if (cancel){ r.cancel = 1; REC = null; } try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} r.stream.getTracks().forEach(t => t.stop()); try { r.ac && r.ac.state !== "closed" && r.ac.close(); } catch (e) {} restore();
   const m = r.ln.querySelector(".rmic"); if (m){ m.classList.remove("on"); m.setAttribute("aria-label", U("Record my voice")); } }
 function fail(ln){ REC = null; const b = boxOf(ln); b.className = "rbox rerr"; b.innerHTML = `<b>${esc(U("Nothing was recorded. Try again."))}</b><button type="button" class="rx" data-rec="x" aria-label="${esc(U("Close"))}">✕</button>`; }
 const sec = d => d ? (Math.round(d * 10) / 10).toFixed(1) : "";
