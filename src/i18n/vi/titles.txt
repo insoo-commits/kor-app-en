@@ -691,3 +691,37 @@ K2-I-06 | Cách thanh toán
 K4-L-04 | Tìm việc ở Hàn Quốc
 K4-K-05 | Liên hoan và tiệc rượu
 K4-K-06 | Tôn trọng văn hóa khác nhau
+K3-C-01 | Tin tuyển dụng và ứng tuyển
+K3-C-02 | Câu hỏi phỏng vấn
+K3-C-03 | Câu trả lời phỏng vấn
+K3-C-05 | Trúng tuyển và ngày đầu đi làm
+K3-B-01 | Chức vụ
+K3-B-02 | Cách gọi đồng nghiệp
+K3-B-03 | Phòng ban
+K3-E-01 | Đi làm và tan làm
+K3-E-02 | Đi muộn, về sớm, nghỉ làm
+K3-E-03 | Xin nghỉ phép
+K3-F-01 | Chào hỏi ở công ty
+K3-F-03 | Quy định công ty
+K3-F-04 | Liên hoan công ty
+K3-F-05 | Danh thiếp và lần đầu gặp mặt
+K3-G-01 | Nhờ giúp đỡ
+K3-G-02 | Khen ngợi và động viên
+K3-G-03 | Hiểu lầm và làm lành
+K3-G-04 | Ứng phó với quấy rối
+K3-H-01 | Nghe hiểu chỉ thị
+K3-H-02 | Hỏi lại và xác nhận
+K3-H-03 | Báo cáo
+K3-H-05 | Mắc lỗi và xin lỗi
+K3-D-01 | Đọc hợp đồng
+K3-D-02 | Giờ làm việc và ngày nghỉ
+K3-I-01 | Đọc bảng lương
+K3-I-02 | Phụ cấp và trợ cấp thôi việc
+K3-I-03 | Bốn loại bảo hiểm
+K3-Q-01 | Đồ dùng và máy móc văn phòng
+K3-Q-02 | Nghe điện thoại
+K3-Q-03 | Tin nhắn và email
+K3-Q-04 | Lịch làm việc và cuộc họp
+K3-Q-05 | Giấy tờ và phê duyệt
+K3-Q-06 | Phát biểu trong cuộc họp
+K3-O-01 | Biển báo an toàn và sơ tán
