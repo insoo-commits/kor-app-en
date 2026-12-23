@@ -1,0 +1,412 @@
+@ K3-C-01 | 채용 공고와 지원 | Job Postings and Applying | 1 | 낱말
+i: 채용 공고를 읽고 회사에 지원할 때 쓰는 말입니다. || Words for reading job postings and applying to a company.
+w: 채용 공고 || job posting || 회사가 일할 사람을 찾는다고 알리는 글
+e: 채용 공고를 봤어요. || I saw the job posting. || 보다
+e: 채용 공고는 회사 홈페이지에 있어요. || The job posting is on the company website. || 회사, 홈페이지=website
+e: 채용 공고에서 마감 날짜를 꼭 확인하세요. || Be sure to check the deadline in the job posting. || 마감=deadline, 날짜, 꼭, 확인하다
+w: 지원하다 || to apply (for a job) || 회사에 들어가고 싶다고 신청하다
+e: 이 회사에 지원했어요. || I applied to this company. || 회사
+e: 온라인으로 지원할 수 있어요. || You can apply online. || 온라인=online
+e: 여러 회사에 지원했는데 아직 연락이 없어요. || I applied to several companies, but I haven't heard back yet. || 여러=several, 아직, 연락=contact
+w: 이력서 || résumé || 학력과 경력을 적은 서류
+e: 이력서를 썼어요. || I wrote my résumé. || 쓰다=to write
+e: 이력서를 이메일로 보냈어요. || I sent my résumé by email. || 이메일, 보내다
+e: 이력서에 한국어 시험 급수를 쓰면 좋아요. || It's good to put your Korean test level on your résumé. || 시험, 급수=level (of a test), 좋다
+w: 자기소개서 || cover letter || 나를 회사에 소개하는 글
+e: 자기소개서가 제일 어려워요. || The cover letter is the hardest part. || 제일, 어렵다
+e: 자기소개서를 한국어로 썼어요. || I wrote my cover letter in Korean. || 한국어, 쓰다=to write
+e: 친구가 제 자기소개서를 고쳐 줬어요. || A friend corrected my cover letter for me. || 친구, 고치다=to fix, to correct
+w: 신입 사원 || new employee || 회사에 새로 들어온 사람
+e: 신입 사원을 뽑고 있어요. || They are hiring new employees. || 뽑다=to select, to hire
+e: 저는 신입 사원으로 지원했어요. || I applied for an entry-level job. || 지원하다=to apply
+e: 이 회사는 봄에 신입 사원을 많이 뽑아요. || This company hires many new employees in spring. || 봄, 많이, 뽑다=to select, to hire
+w: 마감 || deadline || 받는 일이 끝나는 때
+e: 마감이 언제예요? || When is the deadline? || 언제
+e: 마감이 내일까지예요. || The deadline is tomorrow. || 내일, 까지=until, by
+e: 마감 날에는 신청하는 사람이 많으니까 미리 내세요. || Many people apply on the last day, so submit it early. || 신청하다, 미리, 내다=to hand in
+f: 아직 지원할 수 있을까요? || Can I still apply? || 지원 기간이 남았는지 물을 때
+e: 공고를 늦게 봤는데 아직 지원할 수 있을까요? || I saw the posting late. Can I still apply? || 공고=notice, posting, 늦게
+e: 졸업 전인데 지원할 수 있을까요? || I haven't graduated yet. Can I apply? || 졸업, 전=before
+e: 네, 금요일까지 지원하시면 됩니다. || Yes, you can apply until Friday. || 금요일, 까지=until, by
+tp: 공고에 나오는 "한국어 가능자 우대"는 한국어를 하는 사람을 더 좋게 본다는 뜻입니다. "필수"는 꼭 있어야 한다는 뜻입니다. || "한국어 가능자 우대" in a posting means Korean speakers are preferred. "필수" means it is required.
+tp: "상시 채용"은 정해진 마감 없이 늘 사람을 뽑는 것이고, "공개 채용(공채)"은 정해진 기간에 한꺼번에 뽑는 것입니다. || "상시 채용" means hiring all year with no fixed deadline; "공개 채용(공채)" means hiring many people in a set period.
+pr: 우대 preferred || 필수 required
+dl: 민하 || 마리아 씨, 요즘 뭐 해요? || Maria, what are you up to these days? || 요즘
+dl: 마리아 || 회사에 지원하고 있어요. 자기소개서를 쓰고 있어요. || I'm applying to companies. I'm writing a cover letter. || 회사, 자기소개서
+dl: 민하 || 마감이 언제예요? || When is the deadline? || 마감=deadline, 언제
+dl: 마리아 || 이번 주 금요일이에요. 시간이 없어요. || This Friday. I don't have much time. || 이번 주, 금요일, 시간
+dl: 민하 || 다 쓰면 보내 주세요. 제가 읽어 볼게요. || Send it to me when you finish. I'll read it. || 다, 보내다, 읽다
+sm: 채용 공고에서 마감과 조건을 확인하고, 이력서와 자기소개서를 내서 지원합니다. || Check the deadline and requirements in the job posting, then apply with a résumé and a cover letter.
+qz: "job posting"을 한국어로? || 채용 공고
+qz: 나를 회사에 소개하는 글은? 자기소개서 / 영수증 || 자기소개서
+qz: "마감이 언제예요?"의 뜻은? || When is the deadline?
+qz: 공고에서 꼭 있어야 한다는 뜻은? 우대 / 필수 || 필수
+
+@ K3-C-02 | 면접 질문 | Interview Questions | 2 | 표현
+i: 면접에서 자주 듣는 질문입니다. 질문은 "-습니까?"로 끝날 때가 많습니다. || Questions you often hear in a job interview. They usually end in "-습니까?".
+w: 면접 || interview || 만나서 묻고 대답하는 시험
+e: 내일 면접이 있어요. || I have an interview tomorrow. || 내일
+e: 면접을 잘 봤어요. || My interview went well. || 잘
+e: 이번 면접은 화상으로 본대요. || I heard this interview will be by video call. || 이번=this (time), 화상=video call
+w: 장점 || strength, strong point || 좋은 점
+e: 장점이 무엇입니까? || What are your strengths? || 무엇
+e: 제 장점은 책임감입니다. || My strength is my sense of responsibility. || 책임감=sense of responsibility
+e: 장점은 경험과 함께 말하면 더 좋아요. || It's better to talk about your strengths together with your experience. || 경험=experience, 함께, 더
+w: 단점 || weakness, weak point || 부족한 점
+e: 단점은 무엇입니까? || What is your weakness? || 무엇
+e: 제 단점은 걱정이 많은 것입니다. || My weakness is that I worry a lot. || 걱정, 많다
+e: 단점을 말할 때는 고치려는 노력도 말하세요. || When you talk about a weakness, also say how you are trying to improve it. || 고치다=to fix, to correct, 노력=effort
+w: 지원 동기 || reason for applying || 지원한 까닭
+e: 지원 동기를 말씀해 주세요. || Please tell us why you applied. || 말씀하다=to say (honorific)
+e: 지원 동기가 분명해야 해요. || Your reason for applying has to be clear. || 분명하다=to be clear
+e: 거의 모든 회사가 지원 동기를 물어봐요. || Almost every company asks why you applied. || 거의, 모든=every, 회사, 물어보다
+w: 경험 || experience || 직접 해 본 일
+e: 인턴 경험이 있습니까? || Do you have internship experience? || 인턴
+e: 동아리에서 행사를 준비한 경험이 있습니다. || I have experience organizing events in a student club. || 동아리, 행사, 준비하다
+e: 힘든 일을 해결한 경험을 이야기해 보세요. || Tell us about a time you solved a difficult problem. || 힘들다, 해결하다=to solve, 이야기하다
+f: 자기소개를 해 보세요 || Please introduce yourself || 면접 첫 질문
+e: 자, 먼저 자기소개를 해 보세요. || Now, please introduce yourself first. || 먼저, 자기소개
+e: 1분 동안 자기소개를 해 보세요. || Please introduce yourself for one minute. || 분, 동안
+e: 한국어로 자기소개를 해 보세요. || Please introduce yourself in Korean. || 한국어
+f: 언제부터 일할 수 있습니까? || When can you start working? || 일을 시작하는 날을 물을 때
+e: 합격하면 언제부터 일할 수 있습니까? || If you are hired, when can you start? || 합격하다=to pass, to be accepted
+e: 졸업 후 언제부터 일할 수 있습니까? || When can you start after graduation? || 졸업, 후=after
+e: 다음 달부터 일할 수 있습니다. || I can start next month. || 다음 달, 부터=from
+tp: 면접에서는 "-습니다/습니까"로 말합니다. "-아요/어요"보다 격식 있는 말입니다. || In an interview, use "-습니다/습니까". It is more formal than "-아요/어요".
+tp: 면접실에 들어가면 먼저 인사하고, 앉으라고 하면 앉습니다. 질문을 못 들었으면 "죄송하지만 다시 한번 말씀해 주시겠습니까?"라고 합니다. || Greet the interviewers when you enter and sit when invited. If you missed a question, say "죄송하지만 다시 한번 말씀해 주시겠습니까?" (Sorry, could you say that again?).
+pr: 장점 strength || 단점 weakness
+dl: 면접관 || 먼저 자기소개를 해 보세요. || Please introduce yourself first. || 먼저, 자기소개
+dl: 존 || 안녕하십니까? 전주대학교 호텔경영학과를 졸업한 존입니다. || Good morning. I'm John, a graduate of hotel management at Jeonju University. || 호텔경영학과, 졸업하다
+dl: 면접관 || 우리 회사에 왜 지원했습니까? || Why did you apply to our company? || 회사, 왜, 지원하다=to apply
+dl: 존 || 외국 손님을 돕는 일을 하고 싶어서 지원했습니다. || I applied because I want to help foreign guests. || 외국, 손님, 돕다
+dl: 면접관 || 존 씨의 장점은 무엇입니까? || What is your strength, John? || 장점, 무엇
+dl: 존 || 제 장점은 세 나라 말을 하는 것입니다. || My strength is that I speak three languages. || 장점, 나라, 말
+sm: 면접에서는 자기소개, 지원 동기, 장점과 단점, 경험을 자주 묻습니다. 대답은 "-습니다"로 합니다. || Interviews often cover your introduction, reason for applying, strengths and weaknesses, and experience. Answer with "-습니다".
+qz: "strength, strong point"를 한국어로? || 장점
+qz: 지원한 까닭을 뭐라고 해요? 지원 동기 / 마감 || 지원 동기
+qz: "언제부터 일할 수 있습니까?"의 뜻은? || When can you start working?
+qz: "장점"의 반대말은? || 단점
+
+@ K3-C-03 | 면접 대답 | Interview Answers | 2 | 표현
+i: 면접에서 바로 쓸 수 있는 대답입니다. 통째로 외워 두세요. || Answers you can use right away in an interview. Learn them as whole sentences.
+w: 성실하다 || to be hardworking and sincere || 맡은 일을 열심히 하다
+e: 저는 성실한 사람입니다. || I am a hardworking person. || 사람
+e: 성실하게 일하겠습니다. || I will work hard and sincerely. || 일하다
+e: 4년 동안 결석한 적이 없을 만큼 성실합니다. || I'm so diligent that I never missed a class in four years. || 동안, 결석하다=to be absent, 만큼=as much as
+w: 책임감 || sense of responsibility || 맡은 일을 끝까지 하려는 마음
+e: 저는 책임감이 강합니다. || I have a strong sense of responsibility. || 강하다=to be strong
+e: 책임감을 가지고 일하겠습니다. || I will work with a sense of responsibility. || 가지다=to have, 일하다
+e: 조장을 하면서 책임감을 배웠습니다. || I learned responsibility while being a team leader. || 조장=group leader, 배우다
+w: 자신 있다 || to be confident || 잘할 수 있다고 믿다
+e: 컴퓨터는 자신 있습니다. || I'm confident with computers. || 컴퓨터
+e: 외국어에 자신 있습니다. || I'm confident in foreign languages. || 외국어
+e: 사람들 앞에서 발표하는 것도 자신 있습니다. || I'm also confident presenting in front of people. || 앞, 발표하다
+w: 목표 || goal || 이루려고 하는 것
+e: 제 목표는 호텔 매니저입니다. || My goal is to be a hotel manager. || 호텔, 매니저=manager
+e: 올해 목표는 한국에서 취업하는 것입니다. || My goal this year is to get a job in Korea. || 올해, 취업하다=to get a job
+e: 5년 후 목표가 무엇인지 물어봤어요. || They asked me what my goal was for five years from now. || 후=after, 무엇, 물어보다
+f: 일한 적이 있습니다 || I have worked (before) || 일해 본 경험을 말할 때
+e: 카페에서 일한 적이 있습니다. || I have worked at a café. || 카페
+e: 방학 때 여행사에서 일한 적이 있습니다. || I worked at a travel agency during the vacation. || 방학, 때, 여행사=travel agency
+e: 학교 사무실에서 1년 동안 일한 적이 있습니다. || I worked in a school office for a year. || 학교, 사무실, 동안
+f: 아직 부족하지만 || I still have a lot to learn, but || 겸손하게 말할 때
+e: 아직 부족하지만 열심히 배우겠습니다. || I still have a lot to learn, but I will work hard at it. || 열심히, 배우다
+e: 한국어가 아직 부족하지만 매일 공부하고 있습니다. || My Korean isn't perfect yet, but I study every day. || 한국어, 매일, 공부하다
+e: 경험은 아직 부족하지만 빨리 배우는 편입니다. || I don't have much experience yet, but I learn fast. || 경험=experience, 빨리, 배우다
+f: 뽑아 주시면 열심히 하겠습니다 || If you hire me, I will work hard || 면접 끝에 하는 말
+e: 뽑아 주시면 열심히 하겠습니다. 감사합니다. || If you hire me, I will work hard. Thank you. || 뽑다=to select, to hire, 열심히
+e: 저를 뽑아 주시면 정말 열심히 하겠습니다. || If you hire me, I will work really hard. || 저, 정말
+e: 마지막으로, 뽑아 주시면 누구보다 열심히 하겠습니다. || Finally, if you hire me, I will work harder than anyone. || 마지막=last, 누구, 보다=than
+tp: "-겠습니다"는 꼭 하겠다는 마음을 보여 줍니다. 면접과 회사에서 아주 많이 씁니다. || "-겠습니다" shows that you are determined to do something. It is used all the time in interviews and at work.
+tp: "저는 다 잘합니다"보다 짧은 경험을 하나 말하는 것이 더 좋습니다. "카페에서 일한 적이 있습니다. 그때 손님을 대하는 법을 배웠습니다." || One short experience is better than "I'm good at everything". For example: "카페에서 일한 적이 있습니다. 그때 손님을 대하는 법을 배웠습니다." (I have worked at a café. I learned how to treat customers there.)
+pr: 할 수 있습니다 I can do it || 해 본 적이 있습니다 I have done it before
+dl: 면접관 || 일해 본 경험이 있습니까? || Do you have any work experience? || 경험=experience
+dl: 아이샤 || 네, 학교 국제교류처에서 일한 적이 있습니다. || Yes, I have worked at the university's international office. || 학교, 국제교류처=international office
+dl: 면접관 || 거기에서 무엇을 배웠습니까? || What did you learn there? || 거기, 무엇, 배우다
+dl: 아이샤 || 여러 나라 학생을 도우면서 책임감을 배웠습니다. || I learned responsibility while helping students from many countries. || 여러=several, 나라, 책임감
+dl: 면접관 || 마지막으로 하고 싶은 말이 있습니까? || Is there anything you'd like to say at the end? || 마지막=last, 말
+dl: 아이샤 || 아직 부족하지만 뽑아 주시면 열심히 하겠습니다. || I still have a lot to learn, but if you hire me, I will work hard. || 부족하다=to be lacking, 열심히
+sm: "성실하다, 책임감, 자신 있다"로 장점을 말하고, "일한 적이 있습니다"로 경험을 말합니다. || Use "성실하다, 책임감, 자신 있다" for your strengths and "일한 적이 있습니다" for your experience.
+qz: "goal"을 한국어로? || 목표
+qz: "카페에서 일한 적이 있습니다."의 뜻은? || I have worked at a café.
+qz: 겸손하게 말할 때 쓰는 말은? 아직 부족하지만 / 자신 있습니다 || 아직 부족하지만
+qz: 맡은 일을 끝까지 하려는 마음은? || 책임감
+
+@ K3-C-05 | 합격과 첫 출근 | Getting Hired and the First Day | 1 | 낱말
+i: 합격 연락을 받고 회사에 처음 나갈 때 쓰는 말입니다. || Words for getting the good news and going to work for the first time.
+w: 합격 || passing, being accepted || 시험이나 면접에 붙음
+e: 합격을 축하합니다! || Congratulations on being hired! || 축하하다
+e: 어제 합격 문자를 받았어요. || I got a text yesterday saying I was hired. || 어제, 문자, 받다
+e: 합격 소식을 듣고 부모님께 바로 전화했어요. || When I heard I was hired, I called my parents right away. || 소식=news, 부모님, 바로, 전화하다
+w: 불합격 || not passing, rejection || 시험이나 면접에 떨어짐
+e: 이번에는 불합격이에요. || I didn't get it this time. || 이번=this (time)
+e: 불합격 메일을 받아서 속상했어요. || I was upset to get a rejection email. || 메일=email, 받다, 속상하다=to be upset
+e: 불합격이어도 괜찮아요. 다음 기회가 있어요. || It's okay if you didn't get it. There will be another chance. || 괜찮다, 다음, 기회=chance
+w: 입사 || joining a company || 회사에 들어감
+e: 입사 날짜가 언제예요? || When is your start date? || 날짜, 언제
+e: 저는 올해 3월에 입사했어요. || I joined the company in March this year. || 올해, 월
+e: 입사 서류를 월요일까지 내야 해요. || I have to submit my employment documents by Monday. || 서류, 월요일, 내다=to hand in
+w: 첫 출근 || first day at work || 회사에 처음 나가는 일
+e: 내일이 첫 출근이에요. || Tomorrow is my first day at work. || 내일
+e: 첫 출근이라서 너무 떨려요. || It's my first day at work, so I'm very nervous. || 너무, 떨리다=to be nervous
+e: 첫 출근 날에는 10분쯤 일찍 가세요. || Go about 10 minutes early on your first day. || 분, 쯤, 일찍
+w: 수습 기간 || probation period || 일을 배우면서 시험해 보는 기간
+e: 수습 기간은 3개월이에요. || The probation period is three months. || 개월=months
+e: 수습 기간에도 월급을 받아요. || You get paid during the probation period too. || 월급, 받다
+e: 수습 기간이 끝나면 정규직이 돼요. || When the probation period ends, I become a permanent employee. || 끝나다, 정규직, 되다
+f: 오늘부터 같이 일하게 됐습니다 || I'm joining you from today || 첫날 인사할 때
+e: 안녕하십니까? 오늘부터 같이 일하게 됐습니다. || Hello, I'm joining you from today. || 오늘, 같이
+e: 오늘부터 같이 일하게 됐습니다. 마리아입니다. || I'm joining you from today. I'm Maria. || 오늘, 같이
+e: 오늘부터 같이 일하게 됐습니다. 많이 가르쳐 주세요. || I'm joining you from today. Please teach me a lot. || 많이, 가르치다
+tp: 첫날에는 "안녕하십니까? 오늘부터 같이 일하게 된 ○○입니다. 잘 부탁드립니다."라고 인사합니다. 이름은 천천히 말해 주세요. || On your first day say "안녕하십니까? 오늘부터 같이 일하게 된 ○○입니다. 잘 부탁드립니다." Say your name slowly.
+tp: 일을 시작하기 전에 근로계약서를 쓰고 한 부를 꼭 받으세요. 비자도 이 일을 할 수 있는 비자인지 확인하세요. || Before you start, sign a work contract and be sure to get a copy. Also check that your visa allows this job.
+pr: 합격 accepted || 불합격 rejected
+pr: 입사 joining a company || 퇴사 leaving a company
+dl: 마리아 || 안녕하십니까? 오늘부터 같이 일하게 된 마리아입니다. || Hello, I'm Maria. I'm joining you from today. || 오늘, 같이
+dl: 김 과장 || 반가워요, 마리아 씨. 자리는 저기 창문 옆이에요. || Nice to meet you, Maria. Your desk is over there by the window. || 반갑다, 자리, 창문, 옆
+dl: 마리아 || 감사합니다. 무엇부터 하면 될까요? || Thank you. What should I do first? || 무엇, 부터=from
+dl: 김 과장 || 먼저 입사 서류를 인사팀에 내세요. || First, hand in your employment documents to the HR team. || 먼저, 서류, 인사팀=HR team
+dl: 마리아 || 네, 알겠습니다. 잘 부탁드립니다. || Yes, I understand. I look forward to working with you. || 알다
+sm: 합격하면 입사 서류를 내고 첫 출근을 합니다. 처음 몇 달은 수습 기간일 수 있습니다. || After you are hired, you submit documents and start work. The first few months may be a probation period.
+qz: "probation period"를 한국어로? || 수습 기간
+qz: 회사에 들어가는 것은? 입사 / 퇴사 || 입사
+qz: "합격을 축하합니다!"의 뜻은? || Congratulations on being hired!
+qz: "합격"의 반대말은? || 불합격
+
+@ K3-B-01 | 직급 | Job Titles | 1 | 낱말
+i: 한국 회사의 직급입니다. 윗사람은 이름이 아니라 직급으로 부릅니다. || Job titles in a Korean company. You call your seniors by their title, not by their name.
+w: 사원 || staff member || 회사의 가장 아래 직급
+e: 저는 영업팀 사원입니다. || I'm a staff member on the sales team. || 영업팀=sales team
+e: 신입 사원이 세 명 왔어요. || Three new employees came. || 신입=new hire, 명
+e: 사원에서 대리가 되는 데 3년쯤 걸려요. || It takes about three years to go from staff to assistant manager. || 되다, 쯤, 걸리다=to take (time)
+w: 대리님 || assistant manager || 사원 바로 위 직급
+e: 박 대리님, 안녕하세요? || Hello, Assistant Manager Park. || 안녕하세요
+e: 모르는 것은 대리님께 여쭤보세요. || If there's something you don't know, ask the assistant manager. || 모르다, 여쭤보다=to ask (honorific)
+e: 대리님이 엑셀 쓰는 법을 가르쳐 주셨어요. || The assistant manager taught me how to use Excel. || 엑셀=Excel, 가르치다
+w: 과장님 || section manager || 대리 위 직급
+e: 김 과장님은 회의 중이세요. || Manager Kim is in a meeting. || 회의, 중=in the middle of
+e: 과장님, 서류 여기 있습니다. || Here are the documents, Manager. || 서류, 여기
+e: 과장님이 제 보고서를 칭찬해 주셨어요. || The manager praised my report. || 보고서=report, 칭찬하다=to praise
+w: 부장님 || department head || 부서에서 가장 높은 직급
+e: 부장님께 보고했어요. || I reported to the department head. || 보고하다=to report
+e: 부장님은 오늘 출장 가셨어요. || The department head is on a business trip today. || 오늘, 출장=business trip
+e: 이 일은 부장님 허락이 필요해요. || This needs the department head's permission. || 일, 허락=permission, 필요하다
+w: 팀장님 || team leader || 팀을 이끄는 사람
+e: 팀장님, 질문이 있습니다. || I have a question, Team Leader. || 질문
+e: 팀장님이 부르세요. || The team leader is calling you. || 부르다=to call
+e: 팀장님께 휴가를 써도 되는지 여쭤봤어요. || I asked the team leader if I could take leave. || 휴가=leave, vacation, 여쭤보다=to ask (honorific)
+w: 사장님 || company president || 회사의 주인이나 대표
+e: 사장님께서 오셨어요. || The president has arrived. || 오다
+e: 사장님은 사무실에 계세요. || The president is in the office. || 사무실, 계시다
+e: 사장님께서 새해 인사를 하셨어요. || The president gave a New Year's greeting. || 새해=New Year, 인사
+tp: 직급의 차례는 보통 사원, 대리, 과장, 차장, 부장, 사장입니다. 요즘은 모두 "○○ 님"이나 "매니저님"으로 부르는 회사도 많습니다. || The usual order is 사원, 대리, 과장, 차장, 부장, 사장. These days many companies call everyone "○○ 님" or "매니저님" instead.
+tp: 부를 때는 "성 + 직급 + 님"입니다. 김 과장님, 박 대리님. 자기를 말할 때는 "님"을 붙이지 않습니다. || To address someone, use family name + title + 님: 김 과장님, 박 대리님. Do not add 님 when you talk about yourself.
+pr: 사원 staff member || 사장님 company president
+dl: 샘 || 저분은 누구세요? || Who is that person? || 누구
+dl: 민하 || 우리 부서 김 과장님이세요. || That's Manager Kim from our department. || 우리, 부서=department
+dl: 샘 || 그럼 "김 과장님"이라고 부르면 돼요? || So should I call them "김 과장님"? || 그럼, 부르다=to call
+dl: 민하 || 네, 성하고 직급을 같이 말하세요. || Yes, say the family name and the title together. || 성=family name, 직급=job title, 같이
+sm: 직급은 사원, 대리, 과장, 부장, 사장 차례입니다. 부를 때는 직급 뒤에 "님"을 붙입니다. || Titles go 사원, 대리, 과장, 부장, 사장. Add 님 after the title when you address someone.
+qz: 팀을 이끄는 사람은? || 팀장님
+qz: 김 씨 성의 과장을 어떻게 불러요? 김 과장님 / 김 씨 || 김 과장님
+qz: "company president"를 한국어로? || 사장님
+qz: "팀장님, 질문이 있습니다."의 뜻은? || I have a question, Team Leader.
+
+@ K3-B-02 | 동료 부르기 | Talking to Coworkers | 1 | 낱말
+i: 같이 일하는 사람을 부르거나 말할 때 쓰는 말입니다. || Words for the people you work with and how to address them.
+w: 동료 || coworker || 같이 일하는 사람
+e: 동료들이 친절해요. || My coworkers are kind. || 친절하다
+e: 동료들과 점심을 먹었어요. || I had lunch with my coworkers. || 점심, 먹다
+e: 동료가 아파서 제가 대신 회의에 갔어요. || My coworker was sick, so I went to the meeting instead. || 아프다, 대신=instead of, 회의
+w: 상사 || boss, superior || 나보다 직급이 높은 사람
+e: 상사에게 먼저 인사해요. || I greet my boss first. || 먼저, 인사하다
+e: 제 상사는 이 팀장님이에요. || My boss is Team Leader Lee. || 팀장님
+e: 휴가를 쓰려면 상사에게 미리 말해야 해요. || To take leave, you have to tell your boss in advance. || 휴가=leave, vacation, 미리, 말하다
+w: 선배 || senior colleague || 회사에 먼저 들어온 사람
+e: 선배님, 이거 어떻게 해요? || How do I do this? (to a senior colleague) || 이거, 어떻게
+e: 선배가 일을 가르쳐 줬어요. || A senior colleague taught me the work. || 일, 가르치다
+e: 나이는 어리지만 회사에서는 선배예요. || They're younger than me, but they're my senior at work. || 나이, 어리다=to be young, 회사
+w: 후배 || junior colleague || 회사에 나중에 들어온 사람
+e: 후배가 새로 왔어요. || A new junior colleague came. || 새로=newly
+e: 후배에게 커피를 사 줬어요. || I bought a junior colleague a coffee. || 커피, 사다
+e: 후배가 물어보면 친절하게 알려 주세요. || If a junior colleague asks, please explain kindly. || 물어보다, 친절하다, 알리다=to let know
+w: 고객 || customer, client || 회사의 물건이나 서비스를 사는 사람
+e: 고객에게 전화가 왔어요. || A client called. || 전화
+e: 고객님, 이쪽으로 오세요. || This way please. (to a customer) || 이쪽=this way
+e: 오후에 중요한 고객을 만나요. || I'm meeting an important client in the afternoon. || 오후, 중요하다, 만나다
+f: 뭐라고 부르면 될까요? || What should I call you? || 부르는 말을 물을 때
+e: 제가 뭐라고 부르면 될까요? || What should I call you? || 제가
+e: 처음 뵙겠습니다. 뭐라고 부르면 될까요? || Nice to meet you. What should I call you? || 처음
+e: 직급이 없는 분은 뭐라고 부르면 될까요? || What should I call someone who has no title? || 직급=job title, 분
+tp: "○○ 씨"는 비슷한 사이나 아랫사람에게 씁니다. 윗사람에게 "김 씨"라고 하면 실례입니다. || Use "○○ 씨" for people at your level or below. Calling a senior "김 씨" is rude.
+tp: "선배"는 나이가 많은 사람이 아니라 회사에 먼저 들어온 사람입니다. 회사에서는 친해도 형, 언니보다 직급이나 이름으로 부르는 것이 안전합니다. || "선배" is someone who joined the company before you, not someone older. At work it is safer to use titles or names than 형 or 언니, even with friends.
+pr: 선배 senior colleague || 후배 junior colleague
+pr: 상사 boss || 부하 직원 subordinate
+dl: 아이샤 || 처음 뵙겠습니다. 뭐라고 부르면 될까요? || Nice to meet you. What should I call you? || 처음, 부르다=to call
+dl: 박 대리 || 박 대리라고 부르면 돼요. 저도 작년에 입사했어요. || You can call me 박 대리. I joined last year too. || 작년, 입사하다=to join a company
+dl: 아이샤 || 그럼 선배님이시네요. 잘 부탁드립니다. || Then you're my senior. I look forward to working with you. || 그럼, 선배
+dl: 박 대리 || 네, 모르는 게 있으면 편하게 물어보세요. || Yes, feel free to ask if there's anything you don't know. || 모르다, 편하다, 물어보다
+sm: 같이 일하는 사람은 동료, 윗사람은 상사, 먼저 들어온 사람은 선배입니다. || People you work with are 동료, people above you are 상사, and people who joined before you are 선배.
+qz: "coworker"를 한국어로? || 동료
+qz: 회사에 먼저 들어온 사람은? 선배 / 후배 || 선배
+qz: "뭐라고 부르면 될까요?"의 뜻은? || What should I call you?
+qz: 나보다 직급이 높은 사람은? 상사 / 고객 || 상사
+
+@ K3-B-03 | 부서 | Departments | 1 | 낱말
+i: 회사 안의 부서 이름입니다. 누구에게 무엇을 물어야 하는지 알 수 있습니다. || Names of departments. They tell you who to ask about what.
+w: 부서 || department || 회사에서 일을 나누어 맡는 곳
+e: 어느 부서에서 일해요? || Which department do you work in? || 어느, 일하다
+e: 우리 부서는 다섯 명이에요. || There are five people in our department. || 우리, 명
+e: 내년에 다른 부서로 옮기고 싶어요. || I'd like to move to another department next year. || 내년, 다르다, 옮기다=to move
+w: 인사팀 || HR team || 사람을 뽑고 관리하는 팀
+e: 인사팀에 서류를 내세요. || Hand in the documents to the HR team. || 서류, 내다=to hand in
+e: 휴가는 인사팀에 물어보세요. || Ask the HR team about leave. || 휴가=leave, vacation, 물어보다
+e: 비자 서류가 필요하면 인사팀에 말하세요. || If you need documents for your visa, tell the HR team. || 비자, 필요하다
+w: 총무팀 || general affairs team || 회사 살림을 맡는 팀
+e: 총무팀에서 명함을 만들어 줘요. || The general affairs team makes business cards. || 명함=business card, 만들다
+e: 의자가 고장 나면 총무팀에 말하세요. || If your chair breaks, tell the general affairs team. || 의자, 고장 나다
+e: 사무용품은 총무팀에 신청하면 돼요. || You can request office supplies from the general affairs team. || 사무용품=office supplies, 신청하다
+w: 영업팀 || sales team || 물건을 파는 일을 하는 팀
+e: 영업팀은 고객을 많이 만나요. || The sales team meets a lot of clients. || 고객, 많이, 만나다
+e: 영업팀은 출장이 많아요. || The sales team goes on many business trips. || 출장=business trip, 많다
+e: 외국어를 잘해서 해외 영업팀에 들어갔어요. || I got into the overseas sales team because I speak foreign languages well. || 외국어, 해외=overseas, 들어가다
+w: 회계팀 || accounting team || 회사 돈을 관리하는 팀
+e: 영수증은 회계팀에 내세요. || Hand in receipts to the accounting team. || 영수증, 내다=to hand in
+e: 월급은 회계팀에서 보내요. || The accounting team sends out the salaries. || 월급, 보내다
+e: 출장비가 안 들어와서 회계팀에 물어봤어요. || My travel expenses weren't paid, so I asked the accounting team. || 출장비=travel expenses, 들어오다
+w: 담당자 || person in charge || 그 일을 맡은 사람
+e: 담당자가 누구예요? || Who is the person in charge? || 누구
+e: 담당자에게 전화해 보세요. || Try calling the person in charge. || 전화하다
+e: 담당자가 자리에 없어서 메모를 남겼어요. || The person in charge wasn't there, so I left a note. || 자리, 메모=note, 남기다=to leave behind
+tp: 회사마다 이름이 다릅니다. "인사팀, 인사부, 경영지원팀"처럼 부르는 말이 달라도 하는 일은 비슷합니다. || Names differ by company: 인사팀, 인사부, 경영지원팀. The names are different, but the work is similar.
+tp: 어디에 물어야 할지 모르면 "담당자가 누구예요?"라고 먼저 물으세요. || If you don't know where to ask, start with "담당자가 누구예요?" (Who is in charge?).
+pr: 인사팀 people and leave || 회계팀 money and receipts
+dl: 존 || 비자 때문에 재직 증명서가 필요해요. 어디에 물어봐요? || I need a certificate of employment for my visa. Who do I ask? || 비자, 재직 증명서=certificate of employment, 필요하다
+dl: 민하 || 인사팀에 물어보세요. || Ask the HR team. || 인사팀, 물어보다
+dl: 존 || 담당자가 누구예요? || Who is the person in charge? || 담당자, 누구
+dl: 민하 || 이 대리님이에요. 3층에 계세요. || It's Assistant Manager Lee, on the third floor. || 층, 계시다
+sm: 휴가와 서류는 인사팀, 물건은 총무팀, 돈은 회계팀에 묻습니다. 모르면 담당자를 찾습니다. || Ask HR about leave and documents, general affairs about supplies, and accounting about money. If unsure, find the person in charge.
+qz: "person in charge"를 한국어로? || 담당자
+qz: 영수증은 어디에 내요? 회계팀 / 영업팀 || 회계팀
+qz: 사람을 뽑고 관리하는 팀은? || 인사팀
+qz: "어느 부서에서 일해요?"의 뜻은? || Which department do you work in?
+
+@ K3-E-01 | 출근과 퇴근 | Going to and Leaving Work | 1 | 낱말
+i: 일하러 가고 일을 마치는 것에 대한 말입니다. || Words about going to work and finishing work.
+w: 출근하다 || to go to work || 일하러 회사에 가다
+e: 아홉 시에 출근해요. || I start work at nine. || 시
+e: 저는 버스로 출근해요. || I go to work by bus. || 버스
+e: 월요일에는 길이 막혀서 일찍 출근해요. || Traffic is heavy on Mondays, so I go to work early. || 월요일, 길이 막히다=traffic is heavy, 일찍
+w: 퇴근하다 || to leave work || 일을 마치고 회사에서 나오다
+e: 몇 시에 퇴근해요? || What time do you leave work? || 시
+e: 퇴근하고 운동해요. || I work out after work. || 운동하다
+e: 오늘은 일이 많아서 늦게 퇴근할 것 같아요. || I have a lot of work today, so I think I'll leave late. || 일, 많다, 늦게
+w: 근무 시간 || working hours || 회사에서 일하는 시간
+e: 근무 시간이 어떻게 돼요? || What are the working hours? || 어떻게
+e: 근무 시간은 아홉 시부터 여섯 시까지예요. || Working hours are from nine to six. || 부터=from, 까지=until, by
+e: 근무 시간에는 개인 전화를 짧게 하세요. || Keep personal calls short during working hours. || 개인=personal, 전화, 짧다
+w: 야근 || working overtime at night || 퇴근 시간이 지나서까지 일함
+e: 오늘 야근해요. || I'm working late tonight. || 오늘
+e: 이번 주에 두 번 야근했어요. || I worked late twice this week. || 이번 주, 번
+e: 급한 일이 생겨서 야근해야 해요. || Something urgent came up, so I have to work late. || 급하다=to be urgent, 생기다=to come up
+w: 재택근무 || working from home || 집에서 일함
+e: 금요일은 재택근무예요. || I work from home on Fridays. || 금요일
+e: 재택근무를 할 수 있어요? || Can I work from home? || 하다
+e: 재택근무를 하는 날에도 아홉 시에 메신저를 켜요. || Even when I work from home, I log in to the messenger at nine. || 날, 메신저=messenger, 켜다
+w: 점심시간 || lunch break || 점심을 먹는 시간
+e: 점심시간은 열두 시부터예요. || Lunch break starts at twelve. || 부터=from
+e: 점심시간에 은행에 갔어요. || I went to the bank during my lunch break. || 은행, 가다
+e: 점심시간이 끝나기 전에 돌아와야 해요. || I have to be back before the lunch break ends. || 끝나다, 전=before, 돌아오다
+tp: 한국 회사에서는 정해진 시간보다 5~10분쯤 일찍 와서 준비하는 사람이 많습니다. || Many people in Korea arrive 5 to 10 minutes early to get ready.
+tp: "칼퇴(칼퇴근)"는 퇴근 시간에 딱 맞춰 나가는 것을 재미있게 말하는 말입니다. 친한 동료와만 쓰세요. || "칼퇴(칼퇴근)" is a playful word for leaving right on time. Use it only with coworkers you know well.
+pr: 출근하다 to go to work || 퇴근하다 to leave work
+dl: 샘 || 우리 회사는 근무 시간이 어떻게 돼요? || What are the working hours here? || 회사, 근무 시간
+dl: 박 대리 || 아홉 시 출근, 여섯 시 퇴근이에요. || We start at nine and finish at six. || 시
+dl: 샘 || 야근도 많아요? || Is there a lot of overtime? || 야근, 많다
+dl: 박 대리 || 월말에만 조금 있어요. 금요일은 재택근무예요. || Only a little at the end of the month. Fridays we work from home. || 월말=end of the month, 조금, 재택근무
+dl: 샘 || 와, 좋네요! || Wow, that's great! || 좋다
+sm: 출근하고 퇴근하는 시간이 근무 시간입니다. 늦게까지 일하면 야근, 집에서 일하면 재택근무입니다. || Working hours run from 출근 to 퇴근. Working late is 야근 and working from home is 재택근무.
+qz: "to leave work"를 한국어로? || 퇴근하다
+qz: 집에서 일하는 것은? 재택근무 / 야근 || 재택근무
+qz: "근무 시간이 어떻게 돼요?"의 뜻은? || What are the working hours?
+qz: "출근하다"의 반대말은? || 퇴근하다
+
+@ K3-E-02 | 지각·조퇴·결근 | Being Late or Absent | 2 | 낱말
+i: 늦거나 일찍 가거나 못 나올 때 쓰는 말입니다. 반드시 미리 알려야 합니다. || What to say when you are late, leave early or can't come. Always let people know in advance.
+w: 지각하다 || to be late || 정해진 시간보다 늦게 오다
+e: 지각해서 죄송합니다. || I'm sorry I'm late. || 죄송하다
+e: 버스를 놓쳐서 지각했어요. || I missed the bus, so I was late. || 버스, 놓치다=to miss
+e: 지각할 것 같으면 미리 연락하세요. || If you think you'll be late, let us know in advance. || 미리, 연락하다=to contact
+w: 조퇴하다 || to leave early || 끝나는 시간 전에 먼저 가다
+e: 오늘 조퇴해도 될까요? || May I leave early today? || 오늘
+e: 열이 나서 조퇴했어요. || I had a fever, so I left early. || 열이 나다
+e: 병원에 가야 해서 두 시간 일찍 조퇴했어요. || I had to go to the hospital, so I left two hours early. || 병원, 시간, 일찍
+w: 결근하다 || to be absent from work || 일하는 날에 회사에 안 나오다
+e: 어제 결근했어요. || I was absent from work yesterday. || 어제
+e: 샘 씨가 아파서 결근했어요. || Sam is off work because of illness. || 아프다
+e: 연락 없이 결근하면 안 돼요. || You must not miss work without letting anyone know. || 연락=contact, 없이=without
+w: 사유 || reason (formal) || 일이 그렇게 된 까닭
+e: 사유가 뭐예요? || What's the reason? || 뭐
+e: 여기에 사유를 써 주세요. || Please write the reason here. || 여기, 쓰다=to write
+e: 조퇴 사유에 '병원 진료'라고 썼어요. || I wrote "doctor's appointment" as my reason for leaving early. || 병원, 진료=medical treatment
+f: 몸이 안 좋습니다 || I'm not feeling well || 아프다고 말할 때
+e: 오늘 몸이 안 좋습니다. || I'm not feeling well today. || 오늘
+e: 몸이 안 좋아서 병원에 가려고 합니다. || I'm not feeling well, so I'm going to see a doctor. || 병원, 가다
+e: 팀장님, 몸이 안 좋습니다. 하루 쉬어도 될까요? || Team Leader, I'm not feeling well. May I take the day off? || 팀장님, 하루, 쉬다
+f: 조금 늦을 것 같습니다 || I think I'll be a little late || 늦는다고 알릴 때
+e: 죄송합니다. 조금 늦을 것 같습니다. || I'm sorry. I think I'll be a little late. || 죄송하다
+e: 길이 막혀서 조금 늦을 것 같습니다. || Traffic is heavy, so I think I'll be a little late. || 길이 막히다=traffic is heavy
+e: 지하철이 멈춰서 조금 늦을 것 같습니다. || The subway stopped, so I think I'll be a little late. || 지하철, 멈추다=to stop
+tp: 말없이 안 나오는 것(무단결근)은 회사에서 가장 나쁘게 봅니다. 전화나 메시지로 꼭 알리세요. || Not showing up without a word (무단결근) is seen as very serious. Always call or send a message.
+tp: 차례는 "까닭 + 알리는 말 + 사과"가 좋습니다. "길이 막혀서 10분쯤 늦을 것 같습니다. 죄송합니다." || A good order is reason + information + apology: "길이 막혀서 10분쯤 늦을 것 같습니다. 죄송합니다." (Traffic is heavy, so I'll be about 10 minutes late. I'm sorry.)
+pr: 지각하다 to come late || 조퇴하다 to leave early
+dl: 딜노자 || 팀장님, 몸이 안 좋습니다. 조퇴해도 될까요? || Team Leader, I'm not feeling well. May I leave early? || 몸, 조퇴하다
+dl: 이 팀장 || 어디가 아파요? || What's wrong? || 어디, 아프다
+dl: 딜노자 || 아침부터 열이 나고 머리가 아파요. || I've had a fever and a headache since morning. || 아침, 열이 나다, 머리
+dl: 이 팀장 || 그래요. 빨리 병원에 가 보세요. || All right. Go and see a doctor quickly. || 빨리, 병원
+dl: 딜노자 || 감사합니다. 남은 일은 민하 씨에게 부탁했습니다. || Thank you. I asked Minha to take care of the rest of my work. || 남다=to be left, 부탁하다
+sm: 늦으면 지각, 먼저 가면 조퇴, 안 나오면 결근입니다. 사유를 말하고 미리 알립니다. || Coming late is 지각, leaving early is 조퇴, not coming is 결근. Give the reason and tell people in advance.
+qz: 끝나는 시간 전에 먼저 가는 것은? 조퇴 / 지각 || 조퇴
+qz: "reason (formal)"을 한국어로? || 사유
+qz: "조금 늦을 것 같습니다."의 뜻은? || I think I'll be a little late.
+qz: "몸이 안 좋습니다."의 뜻은? || I'm not feeling well.
+
+@ K3-E-03 | 휴가 신청 | Asking for Time Off | 2 | 낱말
+i: 쉬는 날을 신청할 때 쓰는 말입니다. || Words for requesting days off.
+w: 휴가 || vacation, leave || 회사에서 쉬는 기간
+e: 다음 주에 휴가예요. || I'm on vacation next week. || 다음 주
+e: 휴가 때 고향에 가요. || I'm going home during my vacation. || 때, 고향
+e: 여름휴가를 언제 갈지 팀에서 같이 정해요. || The team decides together when everyone takes summer vacation. || 언제, 같이, 정하다=to decide
+w: 연차 || annual paid leave || 월급을 받으면서 쉬는 휴가
+e: 연차가 며칠 남았어요? || How many days of annual leave do you have left? || 며칠, 남다=to be left
+e: 금요일에 연차를 썼어요. || I took annual leave on Friday. || 금요일, 쓰다=to use
+e: 연차를 모아서 고향에 다녀왔어요. || I saved up my annual leave and visited home. || 모으다=to save up, 고향, 다녀오다=to go and come back
+w: 반차 || half-day leave || 하루의 반만 쉬는 휴가
+e: 오늘 오후 반차예요. || I'm off this afternoon. || 오늘, 오후
+e: 내일 오전 반차를 쓰고 싶어요. || I'd like to take tomorrow morning off. || 내일, 오전
+e: 출입국 사무소에 가야 해서 반차를 냈어요. || I took a half day because I had to go to the immigration office. || 출입국 사무소=immigration office, 내다=to hand in
+w: 병가 || sick leave || 아파서 쉬는 휴가
+e: 이틀 병가를 냈어요. || I took two days of sick leave. || 이틀=two days, 내다=to hand in
+e: 박 대리님은 병가 중이세요. || Assistant Manager Park is on sick leave. || 중=in the middle of
+e: 병가를 쓰려면 진단서가 필요할 수 있어요. || You may need a doctor's note for sick leave. || 진단서=doctor's note, 필요하다
+w: 신청서 || application form || 신청하려고 쓰는 서류
+e: 휴가 신청서를 썼어요. || I filled in the leave request form. || 휴가, 쓰다=to write
+e: 신청서는 어디에 내요? || Where do I hand in the form? || 어디, 내다=to hand in
+e: 요즘은 신청서를 온라인으로 내는 회사가 많아요. || These days many companies take request forms online. || 요즘, 온라인=online, 회사
+f: 휴가를 쓰고 싶습니다 || I'd like to take leave || 휴가를 부탁할 때
+e: 팀장님, 다음 주에 휴가를 쓰고 싶습니다. || Team Leader, I'd like to take leave next week. || 팀장님, 다음 주
+e: 3일부터 5일까지 휴가를 쓰고 싶습니다. || I'd like to take leave from the 3rd to the 5th. || 일, 부터=from, 까지=until, by
+e: 가족이 한국에 와서 휴가를 쓰고 싶습니다. || My family is visiting Korea, so I'd like to take leave. || 가족, 한국, 오다
+tp: 입사하고 첫해에는 한 달을 빠지지 않고 일하면 연차가 하루씩 생깁니다. 1년 동안 80% 이상 출근하면 15일이 생깁니다(직원 5명 이상 회사). || In your first year, you earn one day of annual leave for each month of full attendance. After a year with at least 80% attendance, you get 15 days (companies with five or more employees).
+tp: 휴가를 가기 전에는 하던 일을 동료에게 알리고, "휴가 다녀오겠습니다"라고 인사합니다. || Before you go, tell a coworker about your unfinished work and say "휴가 다녀오겠습니다" (I'm off on my vacation).
+pr: 연차 full day off || 반차 half day off
+dl: 바트 || 팀장님, 다음 달에 휴가를 쓰고 싶습니다. || Team Leader, I'd like to take leave next month. || 다음 달, 휴가
+dl: 이 팀장 || 며칠이에요? || For how many days? || 며칠
+dl: 바트 || 5일부터 9일까지입니다. 몽골에 다녀오려고 합니다. || From the 5th to the 9th. I'm planning to visit Mongolia. || 부터=from, 까지=until, by, 몽골=Mongolia
+dl: 이 팀장 || 좋아요. 신청서를 내고 하던 일은 박 대리에게 알려 주세요. || Fine. Hand in the form and tell Assistant Manager Park about your work. || 신청서, 일, 알리다=to let know
+dl: 바트 || 네, 감사합니다. || Yes, thank you. || 감사하다
+sm: 하루 쉬면 연차, 반나절 쉬면 반차, 아파서 쉬면 병가입니다. 신청서를 미리 냅니다. || A full day off is 연차, half a day is 반차, and time off for illness is 병가. Hand in the form in advance.
+qz: "half-day leave"를 한국어로? || 반차
+qz: 아파서 쉬는 휴가는? 병가 / 연차 || 병가
+qz: "연차가 며칠 남았어요?"의 뜻은? || How many days of annual leave do you have left?
+qz: 신청하려고 쓰는 서류는? || 신청서

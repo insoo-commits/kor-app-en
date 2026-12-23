@@ -692,3 +692,37 @@ K2-I-06 | Ways to Pay
 K4-L-04 | Getting a Job in Korea
 K4-K-05 | After-Parties and Drinking
 K4-K-06 | Respecting Different Cultures
+K3-C-01 | Job Postings and Applying
+K3-C-02 | Interview Questions
+K3-C-03 | Interview Answers
+K3-C-05 | Getting Hired and the First Day
+K3-B-01 | Job Titles
+K3-B-02 | Talking to Coworkers
+K3-B-03 | Departments
+K3-E-01 | Going to and Leaving Work
+K3-E-02 | Being Late or Absent
+K3-E-03 | Asking for Time Off
+K3-F-01 | Greetings at Work
+K3-F-03 | Office Rules
+K3-F-04 | Company Dinners
+K3-F-05 | Business Cards and First Meetings
+K3-G-01 | Asking for Help
+K3-G-02 | Praise and Encouragement
+K3-G-03 | Misunderstandings and Making Up
+K3-G-04 | Dealing with Harassment
+K3-H-01 | Understanding Instructions
+K3-H-02 | Checking What You Heard
+K3-H-03 | Reporting
+K3-H-05 | Mistakes and Apologies
+K3-D-01 | Reading Your Contract
+K3-D-02 | Working Hours and Days Off
+K3-I-01 | Reading Your Payslip
+K3-I-02 | Extra Pay and Severance
+K3-I-03 | The Four Insurances
+K3-Q-01 | Office Supplies and Machines
+K3-Q-02 | Answering the Phone
+K3-Q-03 | Messenger and Email
+K3-Q-04 | Schedules and Meetings
+K3-Q-05 | Documents and Approval
+K3-Q-06 | Speaking in Meetings
+K3-O-01 | Safety Signs and Evacuation

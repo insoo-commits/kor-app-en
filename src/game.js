@@ -368,7 +368,7 @@ const XN = 9;
 let XW = null, XO = Object.assign({lv: 1, a: "all"}, st.get(GMK + "-xw", {}));
 /* chosen chip = class xon + aria-current (not .on / aria-pressed: fam.css gives those a light text in the dark theme, unreadable on the light chosen fill) */
 const XLV = [{ko: "쉬움", en: "Easy", n: 5, mx: 3, tiles: 8, say: 0, sm: "🔊 ✓"}, {ko: "보통", en: "Normal", n: 7, mx: 4, tiles: 10, say: 2, sm: "🔊 −2"}, {ko: "어려움", en: "Hard", n: 10, mx: 4, tiles: 12, say: -1, sm: "🔊 ✕"}];
-const XAREAS = ["K2", "K7", "K4", "K5", "K6", "TP"];
+const XAREAS = ["K2", "K7", "K4", "K5", "K3", "K6", "TP"];
 function xwBuild(pool, r, maxW, mxs){ const cand = mix(pool.filter(w => new RegExp("^[가-힣]{2," + (mxs || 4) + "}$").test(w.ko) && hasK(w.ko) && w.lo.length <= 46), r);
   let best = null;
   for (let t = 0; t < 14; t++){ const g = {}, P = [], used = new Set(), at = (x, y) => g[x + "," + y];
@@ -795,7 +795,7 @@ document.addEventListener("click", e => { const t = e.target.closest && e.target
 /* ---- 따라 말하기 (RYU 2026-12-22 "영역과 난이도를 선택하면 랜덤으로 문장이 나와서 따라서 발음하면 점수를 주는 게임 … 교탁 앞에 나와서 한 명씩 돌아가면서, 문제 수는 정하지 말고 다음 문제 / 앞으로").
    No fixed number of sentences: ← 이전 문장 / 다음 문장 → as long as you like. Sentences, meanings and sound: the lessons' own. The score = the recorder's (rec.js: speed, rhythm, intonation), made on the device. */
 let RP = null, RERR = 0, RO = Object.assign({lv: 0, a: "all"}, st.get(GMK + "-rp", {}));
-const RAREAS = ["K2", "K7", "K4", "K5", "K6", "LS"];   // TOPIK pages have no plain sentences: 듣기연습 instead
+const RAREAS = ["K2", "K7", "K4", "K5", "K3", "K6", "LS"];   // TOPIK pages have no plain sentences: 듣기연습 instead
 const RLV = [{ko: "쉬움", en: "Easy", mn: 3, mx: 8}, {ko: "보통", en: "Normal", mn: 9, mx: 14}, {ko: "어려움", en: "Hard", mn: 15, mx: 24}];
 const rpMic = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 async function rpStart(){ const lv = RLV[RO.lv], as = RO.a === "all" ? RAREAS : [RO.a]; RERR = 0; const seen = new Set(), Q = [];

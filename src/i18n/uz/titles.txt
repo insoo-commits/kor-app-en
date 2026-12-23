@@ -691,3 +691,37 @@ K2-I-06 | To'lov usullari
 K4-L-04 | Koreyada ishga kirish
 K4-K-05 | Yig'ilish va ichimlik davrasi
 K4-K-06 | Turli madaniyatlarni hurmat qilish
+K3-C-01 | Ish eʼlonlari va hujjat topshirish
+K3-C-02 | Suhbat savollari
+K3-C-03 | Suhbat javoblari
+K3-C-05 | Ishga qabul va birinchi ish kuni
+K3-B-01 | Lavozimlar
+K3-B-02 | Hamkasblarga murojaat
+K3-B-03 | Boʻlimlar
+K3-E-01 | Ishga kelish va ketish
+K3-E-02 | Kechikish · erta ketish · ishga chiqmaslik
+K3-E-03 | Taʼtil soʻrash
+K3-F-01 | Ishdagi salomlashuv
+K3-F-03 | Kompaniya qoidalari
+K3-F-04 | Kompaniya ziyofati
+K3-F-05 | Tashrif qogʻozi va birinchi uchrashuv
+K3-G-01 | Yordam soʻrash
+K3-G-02 | Maqtov va dalda
+K3-G-03 | Tushunmovchilik va yarashish
+K3-G-04 | Tazyiq va shilqimlikka qarshi turish
+K3-H-01 | Topshiriqni tushunish
+K3-H-02 | Qayta soʻrash va aniqlash
+K3-H-03 | Hisobot berish
+K3-H-05 | Xato va uzr
+K3-D-01 | Shartnomani oʻqish
+K3-D-02 | Ish vaqti va dam olish kunlari
+K3-I-01 | Maosh varaqasini oʻqish
+K3-I-02 | Ustamalar va ishdan boʻshash nafaqasi
+K3-I-03 | Toʻrt sugʻurta
+K3-Q-01 | Idora buyumlari va qurilmalar
+K3-Q-02 | Telefonga javob berish
+K3-Q-03 | Messenjer va elektron pochta
+K3-Q-04 | Jadval va majlislar
+K3-Q-05 | Hujjatlar va tasdiq
+K3-Q-06 | Majlisda gapirish
+K3-O-01 | Xavfsizlik belgilari va evakuatsiya

@@ -206,6 +206,18 @@ for k in list(SP):
         x, y = JEYAT.get(k, (338, 6))
         SP[k] = SP[k].replace("</svg>", f'<image href="img/jey/jey_side.webp" x="{x}" y="{y}" width="56" height="87"/></svg>', 1)
 
+# 직장생활 K3 (RYU 2026-12-23): pictures from PhasaKAO; 안전 = office exit sign
+SP["K3-B"] = svg(IN() + r(150, 30, 210, 120, "#ffffff", 4, f'stroke="{INK}" stroke-width="1.5"') + r(230, 40, 50, 24, "#1a3f86", 3) + kt(255, 57, "사장", 12, "#ffffff") + r(170, 90, 50, 24, "#2e6bc4", 3) + kt(195, 107, "부장", 12, "#ffffff") + r(290, 90, 50, 24, "#2e6bc4", 3) + kt(315, 107, "과장", 12, "#ffffff") + ln([(255, 64), (255, 78), (195, 78), (195, 90)], INK, 1.5) + ln([(255, 78), (315, 78), (315, 90)], INK, 1.5) + P(5, False, 80, 246))
+SP["K3-C"] = talk("자기소개 해 보세요", "네, 저는…", IN(), ia=5, ib=0, fa=False, fb=True, size=14)
+SP["K3-D"] = svg(r(0, 0, W, H, "#eef3f6") + doc(150, 40, "근로계약서") + ln([(165, 110), (200, 116)], "#1a3f86", 2) + P(2, False, 70, 250, arms=[[(0, 0), (30, -10), (60, -20)]]) + P(5, True, 330, 250), "#eef3f6")
+SP["K3-E"] = svg(BG() + city() + clock(300, 70, 34) + P(1, False, 170, 250, scale=.9) + r(200, 190, 30, 40, "#3d4a55", 4) + kt(200, 30, "출근 9시 · 퇴근 6시", 15, "#1a3f86"))
+SP["K3-F"] = svg(room("#f6e6cc", "#b98d5e", 196) + table(70, 168, 260) + "".join(glass(110 + i * 60, 166) for i in range(4)) + P(5, False, 80, 250, scale=.85) + P(1, True, 200, 250, scale=.85) + P(2, False, 320, 250, scale=.85) + kb(140, 30, "건배!", None, 18))
+SP["K3-G"] = talk("괜찮아요?", "좀 힘들어요", IN(), ia=4, ib=2, fa=True, fb=False)
+SP["K3-H"] = svg(office() + P(5, False, 90, 246, arms=[[(0, 0), (30, 10), (60, 6)]]) + doc(300, 70, "보고서") + kb(130, 30, "다 했어요", None, 15))
+SP["K3-I"] = svg(r(0, 0, W, H, "#eef3f6") + doc(40, 50, "급여명세서") + money(150, 80) + money(170, 110) + r(270, 60, 100, 130, "#ffffff", 10, 'stroke="#2e6bc4" stroke-width="3"') + r(306, 80, 28, 60, "#2e6bc4", 3) + r(290, 96, 60, 28, "#2e6bc4", 3) + kt(320, 170, "보험", 15, "#1a3f86"), "#eef3f6")
+SP["K3-Q"] = svg(office() + P(3, True, 100, 246, arms=[[(0, 0), (30, 10), (60, 8)]]) + r(300, 120, 50, 40, "#ffffff", 3, f'stroke="{INK}"') + phone(320, 80, .8))
+SP["K3-O"] = svg(r(0, 0, W, H, "#eef3f6") + r(120, 40, 160, 70, "#2f8a5a", 8) + kt(200, 86, "비상구", 30, "#ffffff") + ln([(200, 120), (200, 150)], "#2f8a5a", 6) + r(60, 120, 30, 80, "#c8372d", 8) + r(68, 104, 14, 18, "#3d4a55", 3) + kt(75, 226, "소화기", 14, INK) + P(1, False, 300, 250, scale=.85) + kt(200, 240, "계단으로 대피", 16, "#1a3f86"), "#eef3f6")
+
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
     out = os.path.join(here, "..", "..", "data", "subpics.json")

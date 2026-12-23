@@ -1,0 +1,241 @@
+@ K3-D-01 | 계약서 읽기 | Reading Your Contract | 2 | 낱말
+i: 회사와 근로계약서를 쓸 때 확인하는 말입니다. 서명하기 전에 꼭 읽고 이해해야 합니다. || Words to check when you sign a work contract with a company. Read and understand it before you sign.
+w: 근로 조건 || working conditions || 일하는 시간, 돈, 휴일 같은 약속
+e: 근로 조건을 확인했어요. || I checked the working conditions. || 확인하다
+e: 근로 조건이 좋아요. || The working conditions are good. || 좋다
+e: 근로 조건이 공고와 다르면 꼭 물어보세요. || If the conditions differ from the posting, be sure to ask. || 공고=notice, posting, 다르다, 꼭, 물어보다
+w: 업무 || duties, work || 회사에서 맡은 일
+e: 제 업무는 번역이에요. || My job is translation. || 번역=translation
+e: 업무가 많아요. || I have a lot of work. || 많다
+e: 계약서에 쓰여 있는 업무와 실제 업무가 같아야 해요. || The duties in the contract and your actual duties should match. || 계약서=contract, 실제=actual, 같다
+w: 근무지 || place of work || 일하는 곳
+e: 근무지가 어디예요? || Where is the workplace? || 어디
+e: 근무지는 전주 사무실이에요. || The workplace is the Jeonju office. || 전주, 사무실
+e: 근무지가 바뀌면 출입국 사무소에 신고해야 할 수 있어요. || If your workplace changes, you may have to report it to the immigration office. || 바뀌다, 출입국 사무소=immigration office, 신고하다
+w: 서명하다 || to sign || 자기 이름을 손으로 쓰다
+e: 여기에 서명하세요. || Please sign here. || 여기
+e: 다 읽고 나서 서명했어요. || I signed after reading everything. || 다, 읽다
+e: 이해하지 못한 계약서에는 서명하지 마세요. || Don't sign a contract you don't understand. || 이해하다, 못, 계약서=contract
+w: 사본 || copy (of a document) || 똑같이 만든 서류
+e: 계약서 사본을 받았어요. || I got a copy of the contract. || 계약서=contract, 받다
+e: 사본 한 부 주시겠어요? || Could I have a copy? || 부=copy (counter), 주다
+e: 계약서 사본은 회사를 그만둘 때까지 잘 두세요. || Keep your copy of the contract safe until you leave the company. || 그만두다, 때, 까지=until, by, 두다=to put, to leave
+w: 재계약 || contract renewal || 계약을 다시 함
+e: 내년에 재계약을 해요. || I'm renewing my contract next year. || 내년
+e: 재계약이 될지 걱정이에요. || I'm worried about whether my contract will be renewed. || 되다, 걱정
+e: 계약 기간이 끝나기 한 달 전에 재계약을 이야기해요. || We discuss renewal a month before the contract ends. || 계약, 기간=period, 끝나다, 달=month, 전=before, 이야기하다
+f: 이 부분은 무슨 뜻입니까? || What does this part mean? || 모르는 내용을 물을 때
+e: 죄송하지만 이 부분은 무슨 뜻입니까? || Excuse me, what does this part mean? || 죄송하다
+e: 계약서의 이 부분은 무슨 뜻입니까? || What does this part of the contract mean? || 계약서=contract
+e: 이 부분은 무슨 뜻입니까? 쉬운 말로 설명해 주시겠어요? || What does this part mean? Could you explain it in simple words? || 쉽다, 말, 설명하다=to explain
+tp: 계약서에는 임금, 근로 시간, 휴일, 연차, 근무지, 업무가 꼭 들어 있어야 합니다. 회사는 계약서 한 부를 근로자에게 줘야 합니다. || A contract must state pay, working hours, days off, annual leave, workplace and duties. The company must give the worker a copy.
+tp: 일할 수 있는 비자인지, 계약서의 업무가 비자와 맞는지도 확인하세요. 모르면 외국인종합안내센터 1345에 물어보세요. || Check that your visa allows you to work and that the duties in the contract match your visa. If unsure, call the Immigration Contact Center at 1345.
+pr: 계약 contract || 재계약 contract renewal
+dl: 인사팀 직원 || 계약서를 읽어 보시고 여기에 서명해 주세요. || Please read the contract and sign here. || 계약서=contract, 읽다, 여기
+dl: 아나 || 죄송하지만 이 부분은 무슨 뜻입니까? || Excuse me, what does this part mean? || 부분=part, 무슨, 뜻
+dl: 인사팀 직원 || 처음 3개월은 수습 기간이라는 뜻이에요. || It means the first three months are a probation period. || 처음, 개월=months, 수습 기간
+dl: 아나 || 알겠습니다. 근무지는 전주 사무실이 맞습니까? || I see. Is the workplace the Jeonju office? || 근무지, 사무실, 맞다
+dl: 인사팀 직원 || 네, 맞습니다. 사본 한 부는 가져가세요. || Yes, that's right. Please take a copy with you. || 사본, 부=copy (counter), 가져가다
+sm: 서명하기 전에 근로 조건, 업무, 근무지를 확인하고 모르는 것은 묻습니다. 계약서 사본을 받아 둡니다. || Before you sign, check the conditions, duties and workplace, and ask about anything unclear. Keep a copy of the contract.
+qz: "to sign"을 한국어로? || 서명하다
+qz: 일하는 곳을 뭐라고 해요? 근무지 / 업무 || 근무지
+qz: "이 부분은 무슨 뜻입니까?"의 뜻은? || What does this part mean?
+qz: 계약을 다시 하는 것은? || 재계약
+
+@ K3-D-02 | 근로 시간과 휴일 | Working Hours and Days Off | 2 | 낱말
+i: 계약서에 나오는 일하는 시간과 쉬는 날에 대한 말입니다. || Words in a contract about working hours and days off.
+w: 주 5일 || five days a week || 일주일에 닷새 일함
+e: 우리 회사는 주 5일 근무예요. || Our company has a five-day work week. || 회사, 근무=work, duty
+e: 주 5일, 하루 여덟 시간 일해요. || I work five days a week, eight hours a day. || 하루, 시간, 일하다
+e: 주 5일 근무라서 주말에는 쉬어요. || It's a five-day week, so I'm off on weekends. || 근무=work, duty, 주말, 쉬다
+w: 휴일 || day off, holiday || 일하지 않고 쉬는 날
+e: 휴일에 뭐 해요? || What do you do on your days off? || 뭐
+e: 휴일은 토요일과 일요일이에요. || My days off are Saturday and Sunday. || 토요일, 일요일
+e: 휴일에 일하면 수당을 더 받아요. || If you work on a day off, you get extra pay. || 일하다, 수당=allowance, extra pay, 더, 받다
+w: 공휴일 || public holiday || 나라에서 정한 쉬는 날
+e: 내일은 공휴일이에요. || Tomorrow is a public holiday. || 내일
+e: 공휴일에는 은행도 쉬어요. || Banks are closed on public holidays too. || 은행, 쉬다
+e: 설날과 추석은 사흘 동안 공휴일이에요. || Seollal and Chuseok are three-day public holidays. || 설날, 추석, 사흘=three days, 동안
+w: 연장 근무 || overtime || 정해진 시간보다 더 일함
+e: 오늘 연장 근무가 있어요. || There's overtime today. || 오늘
+e: 연장 근무는 일주일에 열두 시간까지예요. || Overtime is limited to twelve hours a week. || 일주일, 시간, 까지=until, by
+e: 연장 근무를 하면 수당을 받아야 해요. || If you work overtime, you should get overtime pay. || 수당=allowance, extra pay, 받다
+w: 휴게 시간 || break time || 일하는 중간에 쉬는 시간
+e: 휴게 시간은 한 시간이에요. || The break is one hour. || 시간
+e: 휴게 시간에 산책을 해요. || I take a walk during my break. || 산책
+e: 여덟 시간 일하면 휴게 시간을 한 시간 넘게 줘야 해요. || For eight hours of work, you must get at least an hour's break. || 일하다, 넘다=to exceed, 주다
+w: 유연 근무 || flexible working || 일하는 시간을 내가 고르는 제도
+e: 우리 팀은 유연 근무를 해요. || Our team works flexible hours. || 우리, 팀=team
+e: 유연 근무라서 열 시에 출근해요. || We have flexible hours, so I start at ten. || 시, 출근하다
+e: 유연 근무를 하면 아침 수업을 듣고 출근할 수 있어요. || With flexible hours, you can take a morning class before work. || 아침, 수업, 듣다, 출근하다
+tp: 한국의 기본 근로 시간은 하루 8시간, 일주일 40시간입니다. 연장 근무는 일주일에 12시간까지 할 수 있습니다. || Standard working hours in Korea are 8 a day and 40 a week. Overtime is allowed up to 12 hours a week.
+tp: 4시간 일하면 30분, 8시간 일하면 1시간 넘게 쉬어야 합니다. 휴게 시간은 보통 임금에 들어가지 않습니다. || You get at least 30 minutes of break for 4 hours of work and an hour for 8. Break time is usually unpaid.
+pr: 평일 weekday || 휴일 day off
+dl: 바트 || 근무 시간이 어떻게 됩니까? || What are the working hours? || 근무 시간
+dl: 인사팀 직원 || 주 5일, 아홉 시부터 여섯 시까지입니다. 점심시간은 한 시간이에요. || Five days a week, nine to six. Lunch is one hour. || 부터=from, 까지=until, by, 점심시간
+dl: 바트 || 공휴일에도 쉽니까? || Are public holidays days off too? || 공휴일, 쉬다
+dl: 인사팀 직원 || 네, 쉽니다. 연장 근무를 하면 수당이 나와요. || Yes. And if you work overtime, you get overtime pay. || 연장 근무, 수당=allowance, extra pay, 나오다
+sm: 보통 주 5일, 하루 8시간 일합니다. 공휴일과 휴일에 쉬고, 더 일하면 연장 근무입니다. || People usually work five days a week, eight hours a day. Holidays and days off are free, and extra work is overtime.
+qz: "public holiday"를 한국어로? || 공휴일
+qz: 정해진 시간보다 더 일하는 것은? 연장 근무 / 유연 근무 || 연장 근무
+qz: "휴일에 뭐 해요?"의 뜻은? || What do you do on your days off?
+qz: 일하는 중간에 쉬는 시간은? || 휴게 시간
+
+@ K3-I-01 | 급여 명세서 읽기 | Reading Your Payslip | 2 | 낱말
+i: 월급을 받을 때 함께 받는 급여 명세서에 나오는 말입니다. || Words on the payslip you get with your salary.
+w: 월급 || monthly salary || 한 달에 한 번 받는 돈
+e: 월급을 받았어요. || I got paid. || 받다
+e: 월급은 매달 25일에 들어와요. || My salary comes in on the 25th of every month. || 매달, 일, 들어오다
+e: 첫 월급으로 부모님께 선물을 보냈어요. || I sent my parents a gift with my first salary. || 첫, 부모님, 선물, 보내다
+w: 기본급 || base pay || 수당을 빼고 받는 기본 월급
+e: 기본급이 얼마예요? || How much is the base pay? || 얼마
+e: 기본급이 올랐어요. || My base pay went up. || 오르다=to go up
+e: 기본급에 수당을 더한 것이 월급이에요. || Your salary is the base pay plus allowances. || 수당=allowance, extra pay, 더하다=to add
+w: 수당 || allowance, extra pay || 기본급 말고 더 받는 돈
+e: 야근 수당이 나왔어요. || I got my overtime pay. || 야근
+e: 이 회사는 교통비 수당이 있어요. || This company has a transportation allowance. || 회사, 교통비=transportation cost
+e: 외국어를 잘하면 수당을 더 주는 회사도 있어요. || Some companies pay extra if you speak foreign languages well. || 외국어, 잘하다, 더, 주다
+w: 공제 || deduction || 월급에서 미리 빼는 돈
+e: 공제가 뭐예요? || What is a deduction? || 뭐
+e: 세금과 보험료가 공제돼요. || Taxes and insurance are deducted. || 세금, 보험료=insurance premium
+e: 공제가 생각보다 많아서 놀랐어요. || I was surprised that the deductions were bigger than I expected. || 생각, 보다=than, 많다, 놀라다=to be surprised
+w: 실수령액 || take-home pay || 공제하고 실제로 받는 돈
+e: 실수령액이 얼마예요? || How much is the take-home pay? || 얼마
+e: 실수령액은 250만 원이에요. || My take-home pay is 2.5 million won. || 만, 원
+e: 연봉을 열둘로 나눈 것보다 실수령액이 적어요. || Take-home pay is less than your annual salary divided by twelve. || 연봉, 나누다=to divide, 보다=than, 적다=to be few, little
+w: 상여금 || bonus || 월급 말고 따로 받는 돈
+e: 설날에 상여금이 나와요. || We get a bonus at Seollal. || 설날, 나오다
+e: 상여금을 받아서 기분이 좋아요. || I'm happy because I got a bonus. || 받다, 기분
+e: 상여금이 연봉에 들어 있는지 확인하세요. || Check whether bonuses are included in your annual salary. || 연봉, 들다=to be included, 확인하다
+tp: 명세서는 "받는 돈(지급)"과 "빼는 돈(공제)"으로 나뉩니다. 지급에서 공제를 뺀 것이 실수령액입니다. || A payslip has two parts: pay (지급) and deductions (공제). Pay minus deductions is your take-home pay.
+tp: 공제에는 소득세, 지방소득세, 국민연금, 건강보험, 고용보험이 들어갑니다. 명세서를 매달 사진으로 찍어 두면 좋습니다. || Deductions include income tax, local income tax, national pension, health insurance and employment insurance. It's a good idea to keep a photo of each payslip.
+pr: 지급 pay || 공제 deduction
+pr: 연봉 annual salary || 월급 monthly salary
+dl: 샘 || 대리님, 급여 명세서에 있는 공제가 뭐예요? || What does 공제 on the payslip mean? || 대리님, 급여 명세서, 공제
+dl: 박 대리 || 세금하고 보험료예요. 월급에서 미리 빼는 돈이에요. || Taxes and insurance. It's money taken out of your salary in advance. || 세금, 보험료=insurance premium, 미리, 빼다
+dl: 샘 || 그럼 제 통장에 들어오는 돈은 실수령액이에요? || So the money that comes into my account is the take-home pay? || 통장, 들어오다, 돈
+dl: 박 대리 || 네, 맞아요. 모르는 게 있으면 회계팀에 물어보세요. || Yes, that's right. If there's anything you don't understand, ask the accounting team. || 맞다, 모르다, 회계팀=accounting team
+sm: 월급은 기본급과 수당이고, 세금과 보험료를 공제한 돈이 실수령액입니다. || Your salary is base pay plus allowances, and what remains after taxes and insurance are deducted is your take-home pay.
+qz: "take-home pay"를 한국어로? || 실수령액
+qz: 월급에서 미리 빼는 돈은? 공제 / 상여금 || 공제
+qz: "월급을 받았어요."의 뜻은? || I got paid.
+qz: 수당을 빼고 받는 기본 월급은? || 기본급
+
+@ K3-I-02 | 수당과 퇴직금 | Extra Pay and Severance | 2 | 낱말
+i: 더 일했을 때 받는 돈과 회사를 그만둘 때 받는 돈에 대한 말입니다. || Words about pay for extra work and money you get when you leave a company.
+w: 연장 수당 || overtime pay || 정해진 시간보다 더 일하고 받는 돈
+e: 연장 수당을 받았어요. || I got overtime pay. || 받다
+e: 연장 수당이 안 들어왔어요. || My overtime pay didn't come in. || 안, 들어오다
+e: 연장 수당은 보통 시급의 1.5배예요. || Overtime pay is usually 1.5 times the hourly wage. || 보통, 시급, 배=times
+w: 야간 수당 || night work pay || 밤에 일하고 받는 돈
+e: 야간 수당이 나와요. || We get night work pay. || 나오다
+e: 밤 열 시부터 야간 수당이 붙어요. || Night pay is added from 10 p.m. || 밤, 부터=from, 붙다=to be added
+e: 야간 수당이 맞는지 근무 시간을 적어 두세요. || Keep a record of your hours to check your night pay. || 맞다, 근무 시간, 적다=to write down
+w: 휴일 수당 || holiday work pay || 쉬는 날에 일하고 받는 돈
+e: 휴일 수당을 받아요. || I get holiday work pay. || 받다
+e: 일요일에 일해서 휴일 수당이 나왔어요. || I worked on Sunday, so I got holiday pay. || 일요일, 일하다, 나오다
+e: 휴일 수당 대신 다른 날에 쉴 수도 있어요. || Instead of holiday pay, you may get another day off. || 대신=instead of, 다르다, 날, 쉬다
+w: 퇴직금 || severance pay || 회사를 그만둘 때 받는 돈
+e: 퇴직금은 언제 받아요? || When do I get my severance pay? || 언제
+e: 1년 넘게 일하면 퇴직금을 받아요. || If you work for more than a year, you get severance pay. || 년, 넘다=to exceed, 일하다
+e: 퇴직금은 그만두고 14일 안에 받아야 해요. || You should receive severance pay within 14 days of leaving. || 그만두다, 일, 안=within
+w: 연말정산 || year-end tax settlement || 한 해의 세금을 다시 계산하는 일
+e: 1월에 연말정산을 해요. || We do the year-end tax settlement in January. || 월
+e: 연말정산 서류를 냈어요. || I submitted my year-end tax documents. || 서류, 내다=to hand in
+e: 연말정산을 하면 세금을 돌려받을 수도 있어요. || After the year-end settlement, you may get some tax back. || 세금, 돌려받다=to get back
+f: 수당이 빠진 것 같습니다 || I think some pay is missing || 돈이 덜 들어왔을 때
+e: 이번 달 수당이 빠진 것 같습니다. || I think some pay is missing this month. || 이번 달=this month
+e: 연장 수당이 빠진 것 같습니다. 확인해 주시겠어요? || I think my overtime pay is missing. Could you check? || 확인하다
+e: 명세서를 봤는데 휴일 수당이 빠진 것 같습니다. || I looked at my payslip, and I think my holiday pay is missing. || 명세서=statement, payslip, 보다
+tp: 연장, 야간(밤 10시~아침 6시), 휴일에 일하면 보통 임금의 50%를 더 받습니다. 직원이 5명보다 적은 곳은 이 규칙이 다릅니다. || For overtime, night work (10 p.m. to 6 a.m.) and holiday work you usually get 50% extra. The rule is different in workplaces with fewer than five employees.
+tp: 퇴직금은 1년 이상 일하면 받습니다. 1년에 약 한 달 치 임금입니다. || You get severance pay if you work for a year or more: about one month's pay per year worked.
+tp: 돈이 덜 들어왔으면 먼저 회계팀이나 인사팀에 묻고, 해결이 안 되면 고용노동부 1350에 상담합니다. || If your pay is short, first ask accounting or HR. If that doesn't solve it, call the Ministry of Employment and Labor at 1350.
+pr: 연장 수당 for extra hours || 야간 수당 for night hours
+dl: 아웅 || 대리님, 이번 달 연장 수당이 빠진 것 같습니다. || I think my overtime pay is missing this month. || 대리님, 이번 달=this month
+dl: 이 대리 || 그래요? 연장 근무를 몇 시간 했어요? || Really? How many hours of overtime did you do? || 연장 근무, 몇, 시간
+dl: 아웅 || 열 시간 했습니다. 여기 적어 두었습니다. || Ten hours. I wrote them down here. || 여기, 적다=to write down
+dl: 이 대리 || 확인해 볼게요. 빠졌으면 다음 달 월급에 같이 넣을게요. || I'll check. If it's missing, I'll add it to next month's salary. || 확인하다, 다음 달, 월급, 넣다
+sm: 더 일하면 연장·야간·휴일 수당을 받고, 1년 넘게 일하고 그만두면 퇴직금을 받습니다. || Extra work brings overtime, night or holiday pay, and leaving after more than a year brings severance pay.
+qz: "severance pay"를 한국어로? || 퇴직금
+qz: 밤에 일하고 받는 돈은? 야간 수당 / 휴일 수당 || 야간 수당
+qz: 한 해의 세금을 다시 계산하는 일은? || 연말정산
+qz: "수당이 빠진 것 같습니다."의 뜻은? || I think some pay is missing
+
+@ K3-I-03 | 4대 보험 | The Four Insurances | 2 | 낱말
+i: 한국에서 회사에 다니면 드는 네 가지 보험입니다. || The four kinds of insurance you join when you work for a company in Korea.
+w: 4대 보험 || the four major insurances || 회사원이 드는 네 가지 보험
+e: 4대 보험에 가입했어요. || I'm enrolled in the four major insurances. || 가입하다=to join, to sign up
+e: 4대 보험이 되는 회사예요? || Does the company provide the four insurances? || 되다, 회사
+e: 채용 공고에서 4대 보험이 되는지 확인하세요. || Check in the job posting whether the four insurances are provided. || 채용 공고, 확인하다
+w: 국민연금 || national pension || 나이가 들었을 때를 위해 내는 돈
+e: 국민연금은 매달 내요. || I pay into the national pension every month. || 매달, 내다=to pay
+e: 국민연금이 월급에서 빠져요. || The national pension is taken out of my salary. || 월급, 빠지다=to be taken out
+e: 나라에 따라 귀국할 때 국민연금을 돌려받을 수 있어요. || Depending on your country, you may get your pension payments back when you go home. || 나라, 에 따라=depending on, 귀국하다=to return to one's country, 돌려받다=to get back
+w: 건강보험 || health insurance || 병원비를 줄여 주는 보험
+e: 건강보험이 있어요. || I have health insurance. || 있다
+e: 건강보험이 있으면 병원비가 싸요. || With health insurance, hospital bills are cheaper. || 병원비=hospital bill, 싸다
+e: 취업하면 건강보험료를 회사와 반씩 내요. || Once you have a job, you and the company each pay half of the health insurance. || 취업하다=to get a job, 회사, 반
+w: 고용보험 || employment insurance || 일자리를 잃었을 때 돕는 보험
+e: 고용보험에 가입했어요. || I'm enrolled in employment insurance. || 가입하다=to join, to sign up
+e: 고용보험료는 얼마 안 돼요. || The employment insurance premium isn't much. || 얼마
+e: 비자 종류에 따라 고용보험 가입이 다를 수 있어요. || Whether you join employment insurance can depend on your visa type. || 비자, 종류=type, 에 따라=depending on, 다르다
+w: 산재보험 || industrial accident insurance || 일하다가 다쳤을 때 돕는 보험
+e: 산재보험으로 치료받았어요. || I was treated under industrial accident insurance. || 치료받다=to get treatment
+e: 산재보험료는 회사가 다 내요. || The company pays all of the industrial accident insurance. || 회사, 다, 내다=to pay
+e: 출근하다가 다쳐도 산재보험이 돼요. || You're covered by industrial accident insurance even if you get hurt on your way to work. || 출근하다, 다치다, 되다
+w: 보험료 || insurance premium || 보험에 내는 돈
+e: 보험료가 얼마예요? || How much is the premium? || 얼마
+e: 보험료는 월급에서 자동으로 빠져요. || The premium is taken out of your salary automatically. || 월급, 자동=automatic, 빠지다=to be taken out
+e: 월급이 오르면 보험료도 같이 올라요. || When your salary goes up, your premiums go up too. || 오르다=to go up, 같이
+tp: 국민연금, 건강보험, 고용보험, 산재보험을 "4대 보험"이라고 합니다. 앞의 세 가지는 회사와 근로자가 나누어 내고, 산재보험은 회사가 다 냅니다. || The national pension, health insurance, employment insurance and industrial accident insurance are called "4대 보험". You and the company share the first three; the company pays all of the fourth.
+tp: 외국인은 비자와 나라에 따라 가입하는 보험이 다를 수 있습니다. 인사팀이나 국민연금공단(1355), 건강보험공단(1577-1000)에 확인하세요. || For foreigners, which insurances apply can depend on your visa and country. Check with HR, the National Pension Service (1355) or the National Health Insurance Service (1577-1000).
+pr: 건강보험 when you are sick || 산재보험 when you are hurt at work
+dl: 라히마 || 월급에서 보험료가 많이 빠졌어요. || A lot was taken out of my salary for insurance. || 월급, 보험료, 많이, 빠지다=to be taken out
+dl: 박 대리 || 국민연금하고 건강보험이에요. 회사도 같은 돈을 내요. || That's the national pension and health insurance. The company pays the same amount. || 국민연금, 건강보험, 같다, 돈, 내다=to pay
+dl: 라히마 || 그럼 병원에 가면 싸게 치료받을 수 있어요? || So I can get cheaper treatment at the hospital? || 병원, 싸다, 치료받다=to get treatment
+dl: 박 대리 || 네. 그리고 일하다가 다치면 산재보험이 있어요. || Yes. And if you get hurt at work, there's industrial accident insurance. || 일하다, 다치다, 산재보험
+sm: 회사에 다니면 국민연금, 건강보험, 고용보험, 산재보험에 가입하고, 보험료는 월급에서 빠집니다. || When you work for a company, you join the national pension, health, employment and industrial accident insurance, and the premiums come out of your salary.
+qz: "health insurance"를 한국어로? || 건강보험
+qz: 일하다가 다쳤을 때 돕는 보험은? 산재보험 / 국민연금 || 산재보험
+qz: 회사가 보험료를 다 내는 보험은? 산재보험 / 건강보험 || 산재보험
+qz: "보험료가 얼마예요?"의 뜻은? || How much is the premium?
+
+@ K3-Q-01 | 사무용품과 기기 | Office Supplies and Machines | 1 | 낱말
+i: 사무실에서 날마다 쓰는 물건과 기계의 이름입니다. || Names of the things and machines you use every day in the office.
+w: 복사기 || photocopier || 서류를 똑같이 찍어 내는 기계
+e: 복사기가 어디에 있어요? || Where is the photocopier? || 어디
+e: 복사기에 종이가 없어요. || The photocopier is out of paper. || 종이
+e: 복사기가 고장 나서 총무팀에 말했어요. || The photocopier broke down, so I told the general affairs team. || 고장 나다, 총무팀=general affairs team
+w: 프린터 || printer || 파일을 종이에 찍는 기계
+e: 프린터가 안 돼요. || The printer isn't working. || 안
+e: 프린터를 껐다가 다시 켜 보세요. || Try turning the printer off and on again. || 끄다, 다시, 켜다
+e: 프린터에 종이가 걸려서 뺐어요. || Paper got jammed in the printer, so I pulled it out. || 종이, 걸리다=to get stuck, 빼다
+w: 출력하다 || to print out || 파일을 종이로 뽑다
+e: 두 장 출력해 주세요. || Please print two pages. || 장
+e: 회의 자료를 출력했어요. || I printed the meeting materials. || 회의, 자료=materials, data
+e: 컬러로 출력할까요, 흑백으로 출력할까요? || Shall I print it in color or black and white? || 컬러=color, 흑백=black and white
+w: 복사하다 || to copy || 똑같이 하나 더 만들다
+e: 세 부 복사해 주세요. || Please make three copies. || 부=copy (counter)
+e: 여권을 복사했어요. || I photocopied my passport. || 여권
+e: 신분증은 앞뒤를 다 복사해야 해요. || You need to copy both sides of your ID. || 신분증, 앞뒤=front and back, 다
+w: 회의실 || meeting room || 회의하는 방
+e: 회의실은 3층에 있어요. || The meeting room is on the third floor. || 층
+e: 회의실을 예약했어요. || I booked the meeting room. || 예약하다
+e: 회의실을 쓰고 나서 불과 에어컨을 꺼 주세요. || Please turn off the lights and air conditioner after using the meeting room. || 쓰다=to use, 불, 에어컨, 끄다
+w: 서랍 || drawer || 책상에서 물건을 넣는 칸
+e: 서랍에 넣었어요. || I put it in the drawer. || 넣다
+e: 펜은 서랍 안에 있어요. || The pens are in the drawer. || 펜=pen, 안
+e: 중요한 서류는 서랍에 넣고 잠그세요. || Put important documents in a drawer and lock it. || 중요하다, 서류, 잠그다=to lock
+tp: 종이는 "장", 서류 묶음은 "부"로 셉니다. "세 장 출력해 주세요", "서류 세 부를 복사해 주세요". || Count sheets with "장" and sets of documents with "부": "세 장 출력해 주세요" (three pages), "서류 세 부를 복사해 주세요" (three copies of the document).
+tp: 기계가 안 되면 "○○이/가 안 돼요"라고 말합니다. 프린터가 안 돼요. 와이파이가 안 돼요. || When something isn't working, say "○○이/가 안 돼요": 프린터가 안 돼요. 와이파이가 안 돼요.
+pr: 출력하다 to print from a file || 복사하다 to copy a paper
+pr: 장 sheets || 부 copies of a document
+dl: 김 과장 || 아나 씨, 이 서류 다섯 부 복사해 주세요. || Ana, please make five copies of this document. || 서류, 부=copy (counter), 복사하다
+dl: 아나 || 네, 알겠습니다. 그런데 복사기에 종이가 없습니다. || Yes, I understand. But the photocopier is out of paper. || 그런데, 복사기, 종이
+dl: 김 과장 || 종이는 복사기 옆 서랍에 있어요. || The paper is in the drawer next to the photocopier. || 옆, 서랍
+dl: 아나 || 찾았습니다. 다 하면 회의실로 가져가겠습니다. || I found it. I'll take the copies to the meeting room when I'm done. || 찾다, 다, 회의실, 가져가다
+sm: 파일은 프린터로 출력하고 종이는 복사기로 복사합니다. 종이는 "장", 서류는 "부"로 셉니다. || Print files on the printer and copy papers on the photocopier. Count sheets with "장" and documents with "부".
+qz: "meeting room"을 한국어로? || 회의실
+qz: 파일을 종이로 뽑는 것은? 출력하다 / 예약하다 || 출력하다
+qz: 서류 묶음을 세는 말은? 부 / 명 || 부
+qz: "프린터가 안 돼요."의 뜻은? || The printer isn't working.

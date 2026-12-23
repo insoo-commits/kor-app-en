@@ -1,10 +1,10 @@
 // Areas and sub-groups: [code, Korean name, English name]. KOR4ET (English-track version, 2026-11-24).
 module.exports = {
- "areas": [["K2", "기초회화", "Basic Conversation"], ["K1", "한글발음", "Hangeul"], ["K6", "문장규칙", "Grammar"], ["K7", "단어공부", "Vocabulary"], ["LS", "듣기연습", "Listening Practice"], ["TP", "TOPIK", "TOPIK"], ["K4", "대학 생활", "University Life"], ["K5", "아르바이트", "Part-time Jobs"], ["JB", "전북생활", "Life in Jeonbuk"], ["KR", "대한민국", "About Korea"], ["HP", "도움말", "Help"]],
+ "areas": [["K2", "기초회화", "Basic Conversation"], ["K1", "한글발음", "Hangeul"], ["K6", "문장규칙", "Grammar"], ["K7", "단어공부", "Vocabulary"], ["LS", "듣기연습", "Listening Practice"], ["TP", "TOPIK", "TOPIK"], ["K4", "대학 생활", "University Life"], ["K5", "아르바이트", "Part-time Jobs"], ["K3", "직장생활", "Working Life"], ["JB", "전북생활", "Life in Jeonbuk"], ["KR", "대한민국", "About Korea"], ["HP", "도움말", "Help"]],
  "alias": {"K8": "K7", "K9": "K7"},   // 짝말비교 K7 · 비슷한말 K8 · 단어가족 K9 are one menu 어휘 (RYU 2026-11-25, v1.8); codes kept
  "seps": ["K4", "KR", "HP"],   // 2026-12-01 RYU: 전주생활 moved after 아르바이트, before 대한민국; a | before these menus (RYU 2026-11-25; v1.19.25 TOPIK moved after 듣기연습)
  "hidden": [],
- "hiddenSubs": [],   // RYU 2026-12-11 "9-02를 일단 빼 놓자" hid JB-B; RYU 2026-12-18: back as 전주대캠퍼스 with JB-B-02 only
+ "hiddenSubs": ["JB-A", "JB-B", "JB-C", "JB-D", "JB-E"],   // RYU 2026-12-11 "9-02를 일단 빼 놓자" hid JB-B; RYU 2026-12-18: back as 전주대캠퍼스 with JB-B-02 only
  "hiddenLessons": ["JB-B-01", "JB-B-03"],   // RYU 2026-12-18 "전북대/군산간호대는 살리지 않음": out of menu, lists and search; data, codes and progress kept; old links open JB-B-02
  "linkTo": {"JB-B-01": "JB-B-02", "JB-B-03": "JB-B-02"},   // an old shared link to a hidden lesson opens this one instead of the last lesson (점검 8번)
  "subAlias": {"K7-B": "K7-A", "K7-C": "K7-A", "K7-E": "K7-D", "K8-D": "K8-C", "K8-H": "K8-G", "K9-B": "K9-A", "K9-D": "K9-C", "K9-E": "K9-C", "K9-G": "K9-F", "K9-H": "K9-F", "K8-Z": "K9-Z", "K8-B": "K8-A", "K7-G": "K7-F", "K5-B": "K5-A", "K5-C": "K5-A", "K5-E": "K5-D", "K5-G": "K5-F", "K5-I": "K5-H", "K5-K": "K5-J", "K4-M": "K4-N", "K4-G": "K4-F"},   // lessons of these subs show under the first sub of their group (v1.10; 2026-12-06 RYU 재배치: K8-F/G, K7-H/I split, 총정리 own sub, K5 11→5, K4 14→12)
@@ -114,6 +114,46 @@ module.exports = {
   ],
   "K2-Q": [
    "안전·사기 예방",
+   "Safety"
+  ],
+  "K3-C": [
+   "취업 준비·면접",
+   "Job Hunting"
+  ],
+  "K3-B": [
+   "직급·호칭·부서",
+   "Titles & Teams"
+  ],
+  "K3-E": [
+   "출퇴근·휴가",
+   "Hours & Leave"
+  ],
+  "K3-F": [
+   "인사·예절·회식",
+   "Office Manners"
+  ],
+  "K3-G": [
+   "동료 관계",
+   "Coworkers"
+  ],
+  "K3-H": [
+   "지시·보고",
+   "Instructions & Reports"
+  ],
+  "K3-D": [
+   "근로 계약",
+   "Contracts"
+  ],
+  "K3-I": [
+   "급여·보험",
+   "Pay & Insurance"
+  ],
+  "K3-Q": [
+   "사무실 업무",
+   "Office Work"
+  ],
+  "K3-O": [
+   "안전",
    "Safety"
   ],
   "K6-A": [
