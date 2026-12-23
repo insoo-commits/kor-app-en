@@ -672,7 +672,7 @@ const tqScript = au => h("div", {class: "tqs ko"}, au.map(l => h("div", null, WH
    (the · and | of the menu), each with its colour, lesson count and a tap to open it; other pages: one box per h3 section,
    and the table or pictures before the first h3 in a box of their own */
 const HPI = {K2: "💬", K1: "ㄱ", K6: "🧩", K7: "📖", LS: "🎧", TP: "📝", K4: "🎓", K5: "🛍️", K3: "💼", KR: "🇰🇷", JB: "🏯", HP: "❓"};
-const HPG = ["한국어 공부 · TOPIK", "대학생활 · 아르바이트 · 전북생활", "대한민국", "도움말"];   // v1.150.0: group names follow the menu (전북생활 joined campus life)
+const HPG = ["한국어 공부 · TOPIK", "대학생활 · 아르바이트 · 직장생활", "대한민국", "도움말"];   // v1.150.0: group names follow the menu (전북생활 joined campus life)
 function hpBoxes(art, code){
   const tb = art.querySelector("table.facts");
   if (code === "HP-A-02" && tb){

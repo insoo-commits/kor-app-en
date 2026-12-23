@@ -59,8 +59,8 @@ const GE = (function(){
     tp1m: [L("TP-H", [0, 1])],
     tp2: [L("TP-G", [3, 4]), L("TP-D", [1, 2, 3, 4]), L("TP-F", [1, 2, 3, 4]), L("TP-E", [1, 3]), L("TP-H", [2, 3])],
     kclass: [L("K4-A", [1, 2, 3, 4])], dorm2: [L("K4-I", [1, 2])], campus2: [L("K4-K", [1, 2, 3])],
-    jeonju: [L("JB-E", [1, 2, 3]), L("JB-A", [2])], career: [L("K4-L", [2])],
-    meet: [L("K2-A", [3, 4]), L("K5-B", [3])], office: [L("K2-I", [5]), L("K5-J", [3]), L("K2-L", [1, 3])], worktalk: [L("K5-J", [1]), L("K5-K", [1]), L("K8-I", [1])], when: [L("K2-C", [3, 4, 5])], tpbasic: [L("TP-A", [1, 6])],
+    career: [L("K4-L", [2])],
+    meet: [L("K2-A", [3, 4]), L("K3-C", [1, 2, 3, 5])], office: [L("K2-I", [5]), L("K3-Q", [2, 4]), L("K2-L", [1, 3])], worktalk: [L("K3-F", [1]), L("K3-H", [1, 2, 3, 5]), L("K3-B", [1, 2])], when: [L("K2-C", [3, 4, 5])], tpbasic: [L("TP-A", [1, 6])],
     trip: [L("K2-J", [1]), L("K2-K", [4]), L("K2-G", [6])], Lf: [L("LS-F", [1, 2, 3, 6])],
     Ld: [L("LS-D", [1, 2, 3, 4, 5])], Ldw: [L("LS-D", [2, 8])], Le: [L("LS-E", [1, 2, 3, 4]), L("LS-A", [1, 5])], Lb: [L("LS-B", [1, 2, 3, 4])], Lk: [L("LS-I", [1, 2, 3])], Lh: [L("LS-H", [1, 2, 3, 4, 5])]};
   const ST = (t, keys, note) => ({t, keys, note});
@@ -70,7 +70,7 @@ const GE = (function(){
     const W = {
       study: () => { first(["intro"]); S.push(ST("입학과 등록", ["arrive"])); S.push(ST("강의실에서", ["klass"])); S.push(ST("수강 신청과 출석", ["sched"])); S.push(ST("과제와 시험", ["tasks"])); S.push(ST("교수님과 선배", ["prof"]));
         S.push(ST("학교 듣기", ["Le"], "Listen to the whole talk once, then replay only the sentences you missed.")); S.push(ST("문장의 뼈대", ["gram"], "Before adding more words, sort out word order and sentence endings once.")); },
-      life: () => { first(["intro"]); S.push(ST("도착과 정착", ["settle"])); S.push(ST("기숙사와 집", ["dorm"])); S.push(ST("먹고·사고·타기", ["eat", "move"])); S.push(ST("은행·병원", ["bank", "sick"])); S.push(ST("친구와 약속", ["friends"])); S.push(ST("전주에서 살기", ["jeonju"])); S.push(ST("귀 열기", ["Ld"], "Listen to the short dialogues to the end, then replay only the sentences you missed.")); },
+      life: () => { first(["intro"]); S.push(ST("도착과 정착", ["settle"])); S.push(ST("기숙사와 집", ["dorm"])); S.push(ST("먹고·사고·타기", ["eat", "move"])); S.push(ST("은행·병원", ["bank", "sick"])); S.push(ST("친구와 약속", ["friends"])); S.push(ST("귀 열기", ["Ld"], "Listen to the short dialogues to the end, then replay only the sentences you missed.")); },
       lang: () => { first(["intro"]); S.push(ST("한국어 수업", ["kclass"])); S.push(ST("입학과 등록", ["arrive"])); S.push(ST("기숙사", ["dorm2"])); S.push(ST("먹고·사고·타기", ["eat", "move"])); S.push(ST("문장의 뼈대", ["gram"], "Before adding more words, sort out word order and sentence endings once.")); S.push(ST("귀 열기", ["Le"])); S.push(ST("캠퍼스 생활", ["campus2"])); },
       kjob: () => { first(); S.push(ST("자기소개와 면접", ["meet"])); S.push(ST("회사 높임말", ["polite"], "At a Korean company, use polite speech with everyone older or above you.")); S.push(ST("숫자·날짜·시간", ["when"])); S.push(ST("전화와 약속", ["office"])); S.push(ST("일할 때 쓰는 말", ["worktalk", "career"])); S.push(ST("TOPIK 알아보기", ["tpbasic"], "Many Korean companies ask for a TOPIK level.")); S.push(ST("귀 열기", ["Ld"])); },
       travel: () => { first(); S.push(ST("먹고·사고·타기", ["eat", "move"])); S.push(ST("날씨와 여행", ["trip"])); S.push(ST("아플 때", ["sick"])); S.push(ST("안내 방송 듣기", ["Lf"], "Station and airport announcements: catch the place names and numbers first.")); },
@@ -105,14 +105,14 @@ const GE = (function(){
       subs.forEach(sb => { const r = sb + "-99"; if (!byCode.has(r) || inP.has(r)) return; const all = IDX.filter(x => subOf(x[0]) === sb && ok(x[0]) && x[3] !== "info").map(x => x[0]);
         if (!all.length || !all.every(x => inP.has(x))) return; const at = Math.max(...all.map(x => inP.get(x))); S[at].b.push(r); inP.set(r, at); }); }
     let c = 0; S.forEach(s => { s.in = c < budget; c += s.b.length + (s.rv ? 1 : 0); });
-    const prep = (o.who === "travel" ? ["KR-I-01", "KR-I-02", "JB-C-01"] : o.who === "kjob" ? ["KR-G-01", "KR-D-02", "KR-G-02"] : o.time === "here" ? ["JB-E-01", "JB-E-02", "KR-G-04"] : ["KR-G-01", "KR-G-04", "KR-F-03"]).filter(x => byCode.has(x));
+    const prep = (o.who === "travel" ? ["KR-I-01", "KR-I-02"] : o.who === "kjob" ? ["KR-G-01", "KR-D-02", "KR-G-02"] : o.time === "here" ? ["KR-G-04", "KR-G-01", "KR-F-03"] : ["KR-G-01", "KR-G-04", "KR-F-03"]).filter(x => byCode.has(x));
     return {S, prep, n: c, budget}; }
   return {plan};
 })();
 
 /* ---- choices: [key, emoji, label, small, Korean label (side panel)] ---- */
 /* RYU 2026-12-11: "Jey는 외국인을 위한 것이라서 목적이 많이 다를 수 있어", "현지 한국인 회사 취업도 있을 수 있어" → 8 purposes of Jey's own */
-const WHO = [["study", "🎓", "University study", "Classes, assignments, professors", "유학·대학 생활"], ["lang", "🏫", "Korean language course", "Language school, exchange", "어학연수"], ["life", "🏠", "Living in Jeonju and Korea", "Dorm, bank, hospital, friends", "전주·한국 생활"], ["work", "💼", "Part-time job", "Find a job and work in Korean", "아르바이트"],
+const WHO = [["study", "🎓", "University study", "Classes, assignments, professors", "유학·대학 생활"], ["lang", "🏫", "Korean language course", "Language school, exchange", "어학연수"], ["life", "🏠", "Living in Korea", "Dorm, bank, hospital, friends", "한국 생활"], ["work", "💼", "Part-time job", "Find a job and work in Korean", "아르바이트"],
   ["kjob", "🏢", "Job at a Korean company", "In Korea or in my country", "한국 회사 취업"], ["topik", "📝", "TOPIK exam", "Get a TOPIK level", "TOPIK 시험"], ["travel", "✈️", "Travel in Korea", "Food, transport, places to see", "한국 여행"], ["free", "🌱", "Just for fun", "K-pop, dramas, culture", "그냥 재미로"]];
 const LVL = [[0, "🐣", "Total beginner", "I can't read Hangeul yet", "처음이에요"], [1, "👋", "A few words", "Hello, thank you", "몇 마디 알아요"], [2, "📖", "I can read Hangeul", "Even if slowly", "한글을 읽어요"], [3, "💬", "Simple conversation", "About TOPIK 1–2", "간단한 대화"], [4, "🎧", "Intermediate or higher", "TOPIK 3 or higher", "중급 이상"]];
 const HOWS = [["listen", "🔁", "Listen and repeat", "Ears first", "듣고 따라 하기"], ["words", "🃏", "Words first", "See the words first", "단어부터"], ["quiz", "✅", "With quizzes", "Learn by solving", "문제 풀면서"], ["read", "📝", "Reading", "See and read aloud", "읽으며"], ["story", "📻", "Listening to stories", "Whole dialogues", "이야기 듣기"], ["auto", "✨", "Not sure", "Jey will choose", "제이가 정해요"]];
@@ -121,14 +121,14 @@ const DAILY = [[10, "{n} min", "10분"], [20, "{n} min", "20분"], [30, "{n} min
 const dl = r => U(r[1], {n: r[0]});
 const lab = (A, k) => { const r = A.find(x => x[0] === k); return r ? (A === DAILY ? dl(r) : U(A === TIME ? r[1] : r[2])) : ""; };
 const kol = (A, k) => { const r = A.find(x => x[0] === k); return r ? r[r.length - 1] : ""; };
-const WHOS = {study: "university study", lang: "a Korean language course", life: "life in Jeonju and Korea", work: "a part-time job", kjob: "a job at a Korean company", topik: "the TOPIK exam", travel: "travel in Korea", free: "fun"};
+const WHOS = {study: "university study", lang: "a Korean language course", life: "life in Korea", work: "a part-time job", kjob: "a job at a Korean company", topik: "the TOPIK exam", travel: "travel in Korea", free: "fun"};
 const HOWW = {listen: "listening and repeating", words: "starting with words", quiz: "solving quizzes", read: "reading aloud", story: "listening to stories", auto: "listening and repeating"};
 let GD = st.get(GK, null); if (GD && GD.o && GD.o.daily === 40) GD.o.daily = 60;
 /* RYU 2026-12-18 "학습안내를 선택하지 않은 경우, 기존에 수강했던 묶음들을 보고 내 공부길을 자동으로 설정, 본인이 설정하면 그것이 우선":
    until the learner picks anything (GD.cust), purpose / level / minutes a day come from the lessons studied (S.seen) and the last 7 days' study time. */
 function auto(){ const seen = Object.keys(S.seen || {}).filter(c => !/^HP-/.test(c)), n = seen.length; if (!n) return null;
   const by = {}; seen.forEach(c => { const a = c.split("-")[0]; by[a] = (by[a] || 0) + 1; }); const sh = a => (by[a] || 0) / n;
-  const who = sh("TP") >= .25 ? "topik" : sh("K5") >= .2 ? "work" : sh("K4") >= .2 ? "study" : sh("JB") >= .2 ? "life" : sh("KR") >= .3 ? "travel" : DEF.who;
+  const who = sh("TP") >= .25 ? "topik" : sh("K3") >= .2 ? "kjob" : sh("K5") >= .2 ? "work" : sh("K4") >= .2 ? "study" : sh("JB") >= .2 ? "life" : sh("KR") >= .3 ? "travel" : DEF.who;
   const lv = n <= 3 || sh("K1") >= .4 ? 1 : n < 25 ? 2 : n < 80 ? 3 : 4;
   let daily = DEF.daily; try { const T = (st.get(LK + "time", {}) || {}).d || {}, ds = Object.keys(T).sort().slice(-7).map(k => T[k] / 60).filter(m => m >= 1);
     if (ds.length){ const m = ds.reduce((a, b) => a + b, 0) / ds.length; daily = m <= 15 ? 10 : m <= 25 ? 20 : m <= 45 ? 30 : 60; } } catch (e) {}
