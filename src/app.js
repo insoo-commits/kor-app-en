@@ -1,7 +1,7 @@
 /* Korean for English-track students (JeyCampus, from the Lao-speaker app PhasaKAO). Data: META (areas, sub-groups, bundle index) is inlined; bundle bodies load per area from data/K?.json. */
 (function(){
 "use strict";
-const META = window.KO_META, AREAS = META.areas, SUBS = META.subs, IDX = META.idx;
+const META = window.KO_META, IDX = META.idx, AREAS = META.areas.filter(a => IDX.some(r => r[0].slice(0, 2) === a[0])), SUBS = META.subs;   // v1.213.0 (RYU 2026-12-23 "전북생활을 숨기고 그 자리에 직장생활"): a menu whose groups are all hidden (meta.js hiddenSubs) is not shown; its data and codes stay
 const byCode = new Map(IDX.map((r, i) => [r[0], i]));
 const $ = id => document.getElementById(id);
 const AL = META.alias || {}, SAL = META.subAlias || {}, SAR = META.subArea || {}, LSUB = META.lessonSub || {}, subOf = c => LSUB[c] || SAL[c.slice(0, 4)] || c.slice(0, 4),
@@ -671,7 +671,7 @@ const tqScript = au => h("div", {class: "tqs ko"}, au.map(l => h("div", null, WH
 /* v1.21.13 (RYU): help pages grouped like the info pages. The menu overview table becomes area cards in the menu's groups
    (the · and | of the menu), each with its colour, lesson count and a tap to open it; other pages: one box per h3 section,
    and the table or pictures before the first h3 in a box of their own */
-const HPI = {K2: "💬", K1: "ㄱ", K6: "🧩", K7: "📖", LS: "🎧", TP: "📝", K4: "🎓", K5: "💼", KR: "🇰🇷", JB: "🏯", HP: "❓"};
+const HPI = {K2: "💬", K1: "ㄱ", K6: "🧩", K7: "📖", LS: "🎧", TP: "📝", K4: "🎓", K5: "🛍️", K3: "💼", KR: "🇰🇷", JB: "🏯", HP: "❓"};
 const HPG = ["한국어 공부 · TOPIK", "대학생활 · 아르바이트 · 전북생활", "대한민국", "도움말"];   // v1.150.0: group names follow the menu (전북생활 joined campus life)
 function hpBoxes(art, code){
   const tb = art.querySelector("table.facts");

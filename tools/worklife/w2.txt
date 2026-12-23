@@ -1,0 +1,512 @@
+@ K3-F-01 | 직장 인사 | Greetings at Work | 1 | 표현
+i: 회사에서 날마다 쓰는 인사입니다. 생활 인사보다 격식 있는 모양입니다. || Greetings you use every day at work. They are more formal than everyday greetings.
+f: 안녕하십니까? || Hello (formal) || 격식 있는 첫인사
+e: 부장님, 안녕하십니까? || Hello, sir. (to the department head) || 부장님
+e: 안녕하십니까? 영업팀 샘입니다. || Hello, I'm Sam from the sales team. || 영업팀
+e: 안녕하십니까? 오늘 회의에 참석하러 왔습니다. || Hello, I'm here for today's meeting. || 오늘, 회의, 참석하다=to attend
+f: 좋은 아침입니다 || Good morning || 아침에 만났을 때
+e: 팀장님, 좋은 아침입니다. || Good morning, Team Leader. || 팀장님
+e: 좋은 아침입니다. 주말 잘 보내셨어요? || Good morning. Did you have a good weekend? || 주말, 보내다=to spend (time)
+e: 좋은 아침입니다. 오늘 날씨가 참 좋네요. || Good morning. The weather is really nice today. || 오늘, 날씨, 참=really
+f: 먼저 가 보겠습니다 || I'll be leaving now (before you) || 먼저 퇴근할 때
+e: 저 먼저 가 보겠습니다. || I'll be leaving now. || 저, 먼저
+e: 일이 끝나서 먼저 가 보겠습니다. || I've finished my work, so I'll be leaving now. || 일, 끝나다
+e: 약속이 있어서 오늘은 먼저 가 보겠습니다. || I have plans, so I'll be leaving first today. || 약속, 오늘
+f: 수고하셨습니다 || Thank you for your hard work || 일을 마친 사람에게
+e: 오늘도 수고하셨습니다. || Thank you for your hard work today. || 오늘
+e: 발표 준비하시느라 수고하셨습니다. || Thank you for all your work preparing the presentation. || 발표, 준비하다
+e: 다들 수고하셨습니다. 주말 잘 보내세요. || Good work, everyone. Have a nice weekend. || 다들=everyone, 주말, 보내다=to spend (time)
+f: 내일 뵙겠습니다 || See you tomorrow (formal) || 헤어질 때
+e: 그럼 내일 뵙겠습니다. || Then I'll see you tomorrow. || 그럼, 내일
+e: 수고하셨습니다. 내일 뵙겠습니다. || Thank you for your work. See you tomorrow. || 내일
+e: 오늘 감사했습니다. 내일 회의에서 뵙겠습니다. || Thank you for today. I'll see you at the meeting tomorrow. || 감사하다, 회의
+f: 다녀오겠습니다 || I'll be back (I'm going out) || 잠깐 나갈 때
+e: 은행에 다녀오겠습니다. || I'm going to the bank and will be back. || 은행
+e: 점심 먹고 다녀오겠습니다. || I'm going for lunch and will be back. || 점심, 먹다
+e: 고객 회사에 다녀오겠습니다. 세 시쯤 돌아옵니다. || I'm going to the client's office. I'll be back around three. || 고객, 회사, 쯤, 돌아오다
+tp: 먼저 퇴근하는 사람은 "먼저 가 보겠습니다", 남은 사람은 "수고하셨습니다"나 "들어가세요"라고 합니다. || The person leaving first says "먼저 가 보겠습니다"; those staying say "수고하셨습니다" or "들어가세요".
+tp: "수고하셨습니다"는 영어에 꼭 맞는 말이 없습니다. 일을 마친 사람에게 하는 인사입니다. 아주 높은 분께는 "고생 많으셨습니다"라고도 합니다. || "수고하셨습니다" has no exact English match. It is what you say to someone who has finished work. To someone very senior, people also say "고생 많으셨습니다".
+tp: 잠깐 나갈 때는 "다녀오겠습니다", 돌아와서는 "다녀왔습니다"라고 합니다. || When you step out, say "다녀오겠습니다"; when you return, say "다녀왔습니다".
+pr: 다녀오겠습니다 I'm going out || 다녀왔습니다 I'm back
+dl: 샘 || 팀장님, 저 먼저 가 보겠습니다. || Team Leader, I'll be leaving now. || 팀장님, 먼저
+dl: 이 팀장 || 네, 오늘 수고했어요. || OK, good work today. || 오늘
+dl: 샘 || 팀장님도 수고하셨습니다. 내일 뵙겠습니다. || Thank you for your work too. See you tomorrow. || 내일
+dl: 이 팀장 || 조심해서 들어가요. || Get home safely. || 조심하다, 들어가다=to go in, to go home
+sm: 회사에서는 "안녕하십니까?", "수고하셨습니다", "먼저 가 보겠습니다", "내일 뵙겠습니다"처럼 "-습니다"로 인사합니다. || At work, greet people with "-습니다" forms: "안녕하십니까?", "수고하셨습니다", "먼저 가 보겠습니다", "내일 뵙겠습니다".
+qz: 먼저 퇴근할 때 하는 인사는? 먼저 가 보겠습니다 / 다녀왔습니다 || 먼저 가 보겠습니다
+qz: "수고하셨습니다"는 언제 써요? 일을 마친 사람에게 / 처음 만난 사람에게 || 일을 마친 사람에게
+qz: "내일 뵙겠습니다."의 뜻은? || See you tomorrow (formal)
+qz: 잠깐 나갔다가 돌아와서 하는 말은? || 다녀왔습니다
+
+@ K3-F-03 | 사내 규칙 | Office Rules | 2 | 낱말
+i: 회사 안에서 지켜야 하는 것들입니다. 안내문과 메일에 자주 나옵니다. || Things you must follow inside the company. They appear often in notices and emails.
+w: 규칙 || rule || 지키기로 정한 것
+e: 회사 규칙을 읽어 보세요. || Please read the company rules. || 회사, 읽다
+e: 규칙을 어기면 안 돼요. || You must not break the rules. || 어기다=to break (a rule)
+e: 회사마다 규칙이 조금씩 달라요. || The rules differ a little from company to company. || -마다=each, 조금, 다르다
+w: 지키다 || to keep, to follow || 정한 대로 하다
+e: 시간을 꼭 지키세요. || Be sure to be on time. || 시간, 꼭
+e: 약속을 잘 지켜요. || I keep my promises. || 약속, 잘
+e: 마감을 지키는 사람이 믿음을 얻어요. || People who meet deadlines earn trust. || 마감=deadline, 믿음=trust, 얻다=to gain
+w: 사원증 || employee ID card || 회사 직원이라는 것을 보여 주는 카드
+e: 사원증을 찍고 들어가세요. || Tap your ID card to go in. || 찍다=to tap, to stamp, 들어가다=to go in, to go home
+e: 사원증을 집에 두고 왔어요. || I left my ID card at home. || 집, 두다=to put, to leave
+e: 사원증을 잃어버리면 총무팀에 바로 말하세요. || If you lose your ID card, tell the general affairs team right away. || 잃어버리다, 총무팀=general affairs team, 바로
+w: 보안 || security || 정보를 밖으로 새지 않게 지킴
+e: 보안이 중요해요. || Security is important. || 중요하다
+e: 보안 교육을 받았어요. || I had security training. || 교육=training, 받다
+e: 보안 때문에 회사 파일을 집에 가져가면 안 돼요. || For security reasons, you must not take company files home. || 때문에=because of, 파일=file, 가져가다
+w: 비밀번호 || password || 나만 아는 번호나 글자
+e: 비밀번호를 잊어버렸어요. || I forgot my password. || 잊어버리다=to forget
+e: 비밀번호를 바꾸세요. || Please change your password. || 바꾸다
+e: 비밀번호는 다른 사람에게 알려 주면 안 돼요. || You must not tell your password to anyone else. || 다르다, 사람, 알리다=to let know
+w: 복장 || dress, attire || 옷차림
+e: 복장은 자유예요. || There's no dress code. || 자유=freedom
+e: 면접에는 단정한 복장으로 가요. || Wear neat clothes to an interview. || 면접, 단정하다=to be neat
+e: 고객을 만나는 날에는 복장에 신경을 써요. || I pay attention to what I wear on days I meet clients. || 고객, 만나다, 신경을 쓰다=to pay attention
+tp: 안내문은 "-(으)십시오", "-(으)ㅂ시다", "~ 금지"로 끝날 때가 많습니다. 문을 닫으십시오. 자리를 정리합시다. 촬영 금지. || Notices often end in "-(으)십시오", "-(으)ㅂ시다" or "~ 금지": 문을 닫으십시오 (Close the door). 자리를 정리합시다 (Let's keep our desks tidy). 촬영 금지 (No photos).
+tp: 회사 안의 문서나 화면을 사진으로 찍어 SNS에 올리면 큰 문제가 될 수 있습니다. || Posting photos of company documents or screens on social media can cause serious trouble.
+pr: 규칙을 지키다 to follow a rule || 규칙을 어기다 to break a rule
+dl: 아웅 || 선배님, 사원증을 집에 두고 왔어요. || I left my ID card at home. || 선배, 사원증, 집
+dl: 박 대리 || 1층 안내 데스크에서 방문증을 받으세요. || Get a visitor pass at the front desk on the first floor. || 층, 안내 데스크=front desk, 방문증=visitor pass
+dl: 아웅 || 네. 그리고 컴퓨터 비밀번호는 얼마나 자주 바꿔요? || OK. And how often do we change our computer passwords? || 컴퓨터, 비밀번호, 자주, 바꾸다
+dl: 박 대리 || 석 달에 한 번 바꿔요. 보안 규칙이에요. || Once every three months. It's a security rule. || 달=month, 번, 보안, 규칙
+sm: 회사에는 지켜야 하는 규칙이 있습니다. 사원증, 비밀번호, 보안에 특히 주의합니다. || Companies have rules to follow. Take special care with your ID card, passwords and security.
+qz: "password"를 한국어로? || 비밀번호
+qz: 회사 직원이라는 것을 보여 주는 카드는? || 사원증
+qz: "규칙을 지키다"의 반대말은? 규칙을 어기다 / 규칙을 읽다 || 규칙을 어기다
+qz: "시간을 꼭 지키세요."의 뜻은? || Be sure to be on time.
+
+@ K3-F-04 | 회식 | Company Dinners | 1 | 낱말
+i: 회사 사람들이 함께 밥을 먹는 자리인 회식에 대한 말입니다. || Words about 회식, a meal that people from work have together.
+w: 회식 || company dinner || 회사 사람들이 함께 먹는 식사
+e: 금요일에 회식이 있어요. || There's a company dinner on Friday. || 금요일
+e: 회식 장소가 어디예요? || Where is the company dinner? || 장소, 어디
+e: 요즘은 점심에 회식을 하는 팀도 많아요. || These days many teams have their team meal at lunchtime. || 요즘, 점심, 팀=team
+w: 참석하다 || to attend || 모임에 가다
+e: 회식에 참석할 수 있어요? || Can you come to the dinner? || 회식
+e: 저도 참석하겠습니다. || I'll attend too. || 저
+e: 수업이 있어서 이번에는 참석하기 어려워요. || I have a class, so it's hard for me to attend this time. || 수업, 이번=this (time), 어렵다
+w: 환영회 || welcome party || 새로 온 사람을 반기는 모임
+e: 신입 사원 환영회를 해요. || We're having a welcome party for the new employees. || 신입 사원
+e: 환영회에서 자기소개를 했어요. || I introduced myself at the welcome party. || 자기소개
+e: 제 환영회를 준비해 주셔서 감사합니다. || Thank you for organizing a welcome party for me. || 준비하다, 감사하다
+w: 송별회 || farewell party || 떠나는 사람을 보내는 모임
+e: 김 과장님 송별회를 해요. || We're having a farewell party for Manager Kim. || 과장님
+e: 송별회에서 선물을 받았어요. || I got a gift at my farewell party. || 선물, 받다
+e: 송별회 때 모두 아쉬워서 울었어요. || At the farewell party, everyone was sad to say goodbye and cried. || 때, 모두, 아쉽다=to be sad to part, 울다
+w: 건배 || cheers, a toast || 잔을 들고 함께 마시는 일
+e: 자, 건배합시다! || Let's make a toast! || 자=well, now
+e: 다 같이 건배! || Cheers, everyone! || 다, 같이
+e: 저는 물로 건배할게요. || I'll make the toast with water. || 물
+f: 잘 먹었습니다 || Thank you for the meal || 식사 뒤에 하는 인사
+e: 팀장님, 잘 먹었습니다. || Thank you for the meal, Team Leader. || 팀장님
+e: 오늘 정말 잘 먹었습니다. || Thank you, that was a great meal today. || 오늘, 정말
+e: 맛있는 저녁 잘 먹었습니다. 다음에는 제가 사겠습니다. || Thank you for the delicious dinner. Next time it's on me. || 맛있다, 저녁, 다음, 사다
+f: 저는 술을 못 마십니다 || I can't drink alcohol || 술을 거절할 때
+e: 죄송하지만 저는 술을 못 마십니다. || I'm sorry, but I can't drink alcohol. || 죄송하다
+e: 저는 술을 못 마십니다. 음료수로 하겠습니다. || I can't drink alcohol. I'll have a soft drink. || 음료수
+e: 종교 때문에 저는 술을 못 마십니다. || I can't drink alcohol for religious reasons. || 종교=religion, 때문에=because of
+tp: 회식 값은 보통 회사나 윗사람이 냅니다. 끝나면 "잘 먹었습니다"라고 인사합니다. || The company or a senior person usually pays for 회식. When it ends, say "잘 먹었습니다".
+tp: 술을 못 마시면 음료수나 물로 건배해도 됩니다. 억지로 마시게 하는 것은 잘못이고, 직장 내 괴롭힘이 될 수 있습니다. || If you can't drink, you can toast with a soft drink or water. Forcing someone to drink is wrong and can count as workplace harassment.
+tp: 먼저 가야 하면 "죄송하지만 먼저 일어나 보겠습니다"라고 말합니다. || If you have to leave early, say "죄송하지만 먼저 일어나 보겠습니다" (Sorry, I'll be going now).
+pr: 환영회 welcome party || 송별회 farewell party
+dl: 이 팀장 || 금요일 저녁에 아흐마드 씨 환영회를 합니다. 다들 참석할 수 있어요? || We're having a welcome party for Ahmad on Friday evening. Can everyone come? || 금요일, 저녁, 환영회, 참석하다
+dl: 아흐마드 || 감사합니다. 그런데 저는 술을 못 마십니다. || Thank you. But I can't drink alcohol. || 술, 못
+dl: 이 팀장 || 괜찮아요. 음료수 마셔요. 못 먹는 음식도 있어요? || That's fine. Have a soft drink. Is there any food you can't eat? || 음료수, 음식
+dl: 아흐마드 || 돼지고기를 안 먹습니다. || I don't eat pork. || 돼지고기, 안
+dl: 이 팀장 || 그럼 닭갈비 집으로 예약할게요. || Then I'll book a dak-galbi restaurant. || 닭갈비=dak-galbi (spicy chicken), 예약하다
+sm: 회식은 회사 사람들이 함께 먹는 자리입니다. 술은 안 마셔도 되고, 끝나면 "잘 먹었습니다"라고 합니다. || 회식 is a meal with people from work. You don't have to drink, and afterwards you say "잘 먹었습니다".
+qz: "company dinner"를 한국어로? || 회식
+qz: 떠나는 사람을 위한 모임은? 송별회 / 환영회 || 송별회
+qz: "저는 술을 못 마십니다."의 뜻은? || I can't drink alcohol.
+qz: 식사가 끝나고 하는 인사는? || 잘 먹었습니다
+
+@ K3-F-05 | 명함과 첫인사 | Business Cards and First Meetings | 2 | 표현
+i: 다른 회사 사람을 처음 만나 인사하고 명함을 주고받을 때 쓰는 말입니다. || What to say when you first meet someone from another company and exchange business cards.
+w: 명함 || business card || 이름, 회사, 연락처를 적은 작은 종이
+e: 명함 한 장 주시겠어요? || Could I have your business card? || 장, 주다
+e: 제 명함입니다. || Here is my business card. || 제
+e: 죄송합니다. 오늘 명함을 안 가져왔습니다. || I'm sorry. I didn't bring my business cards today. || 죄송하다, 오늘, 가져오다
+w: 거래처 || business partner, client company || 우리 회사와 일을 주고받는 회사
+e: 거래처에 다녀왔어요. || I went to see a client company. || 다녀오다=to go and come back
+e: 거래처에서 전화가 왔어요. || There was a call from a business partner. || 전화
+e: 오후에 거래처 사람들과 회의가 있어요. || I have a meeting with people from a partner company this afternoon. || 오후, 회의
+w: 소개하다 || to introduce || 서로 모르는 사람을 알게 해 주다
+e: 제 동료를 소개하겠습니다. || Let me introduce my coworker. || 동료
+e: 김 과장님을 소개해 드릴게요. || Let me introduce Manager Kim to you. || 과장님
+e: 먼저 우리 회사를 짧게 소개하겠습니다. || First, let me briefly introduce our company. || 먼저, 회사, 짧다
+w: 연락처 || contact information || 전화번호나 이메일 주소
+e: 연락처를 알려 주시겠어요? || Could you give me your contact information? || 알리다=to let know
+e: 명함에 연락처가 있습니다. || My contact information is on the card. || 명함
+e: 연락처가 바뀌면 바로 알려 드리겠습니다. || If my contact information changes, I'll let you know right away. || 바뀌다, 바로
+f: 처음 뵙겠습니다 || Nice to meet you (formal) || 처음 만났을 때
+e: 처음 뵙겠습니다. 마리아입니다. || Nice to meet you. I'm Maria. || 처음
+e: 처음 뵙겠습니다. 한국무역 영업팀 샘입니다. || Nice to meet you. I'm Sam from the sales team at Hanguk Trading. || 영업팀
+e: 처음 뵙겠습니다. 말씀 많이 들었습니다. || Nice to meet you. I've heard a lot about you. || 말씀, 많이, 듣다
+f: 앞으로 잘 부탁드립니다 || I look forward to working with you || 첫인사 끝에
+e: 앞으로 잘 부탁드립니다. || I look forward to working with you. || 앞으로
+e: 이번 일을 함께하게 됐습니다. 앞으로 잘 부탁드립니다. || We'll be working together on this project. I look forward to it. || 이번=this (time), 일, 함께하다=to do together
+e: 아직 한국어가 서툽니다. 앞으로 잘 부탁드립니다. || My Korean is still not good. Thank you for your patience. || 아직, 한국어, 서투르다=to be unskilled
+tp: 명함은 두 손으로 주고받습니다. 상대가 읽을 수 있는 방향으로 건네고, 받으면 바로 넣지 말고 한 번 읽어 보세요. || Give and receive business cards with both hands. Hand yours over so the other person can read it, and look at the card you receive before putting it away.
+tp: 소개할 때는 "회사 이름 + 부서 + 이름" 차례로 말합니다. "한국무역 영업팀 샘입니다." || Introduce yourself as company + department + name: "한국무역 영업팀 샘입니다."
+pr: 명함을 드리다 to give a card || 명함을 받다 to receive a card
+dl: 샘 || 처음 뵙겠습니다. 한국무역 영업팀 샘입니다. || Nice to meet you. I'm Sam from the sales team at Hanguk Trading. || 처음, 영업팀
+dl: 최 부장 || 반갑습니다. 한라상사 최민수입니다. || Pleased to meet you. I'm Choi Minsu from Halla Corporation. || 반갑다
+dl: 샘 || 제 명함입니다. 앞으로 잘 부탁드립니다. || Here is my card. I look forward to working with you. || 명함, 앞으로
+dl: 최 부장 || 한국어를 아주 잘하시네요. || Your Korean is very good. || 한국어, 아주, 잘하다
+dl: 샘 || 감사합니다. 아직 배우고 있습니다. || Thank you. I'm still learning. || 아직, 배우다
+sm: 처음 만나면 "처음 뵙겠습니다"라고 하고 명함을 두 손으로 주고받습니다. 끝에 "잘 부탁드립니다"라고 합니다. || When you first meet, say "처음 뵙겠습니다" and exchange cards with both hands. End with "잘 부탁드립니다".
+qz: "business card"를 한국어로? || 명함
+qz: 우리 회사와 일을 주고받는 회사는? 거래처 / 부서 || 거래처
+qz: "처음 뵙겠습니다."의 뜻은? || Nice to meet you (formal)
+qz: 명함은 어떻게 드려요? 두 손으로 / 한 손으로 || 두 손으로
+
+@ K3-G-01 | 도움 청하기 | Asking for Help | 1 | 표현
+i: 일을 모를 때 도움을 청하는 말입니다. 모르는 채로 하는 것보다 묻는 것이 좋습니다. || How to ask for help when you don't know how to do something. Asking is better than guessing.
+w: 부탁 || request, favor || 해 달라고 하는 일
+e: 부탁이 하나 있어요. || I have a favor to ask. || 하나
+e: 동료의 부탁을 들어줬어요. || I did my coworker a favor. || 동료, 들어주다=to grant (a request)
+e: 어려운 부탁인 줄 알지만 도와주시면 좋겠습니다. || I know it's a lot to ask, but I'd appreciate your help. || 어렵다, 알다, 도와주다
+w: 방법 || way, method || 일을 하는 길
+e: 방법을 모르겠어요. || I don't know how. || 모르다
+e: 더 좋은 방법이 있어요? || Is there a better way? || 더, 좋다
+e: 이 프로그램을 쓰는 방법을 알려 주세요. || Please show me how to use this program. || 프로그램=program, 쓰다=to use, 알리다=to let know
+w: 설명하다 || to explain || 알기 쉽게 말해 주다
+e: 다시 설명해 주세요. || Please explain it again. || 다시
+e: 선배가 천천히 설명해 줬어요. || A senior colleague explained it to me slowly. || 선배, 천천히
+e: 제가 이해한 것을 설명해 볼게요. 맞는지 봐 주세요. || Let me explain what I understood. Please check if it's right. || 이해하다, 맞다, 보다
+f: 지금 시간 괜찮으세요? || Do you have a moment? || 바쁜 사람에게 말을 걸 때
+e: 선배님, 지금 시간 괜찮으세요? || Do you have a moment? (to a senior colleague) || 선배
+e: 지금 시간 괜찮으세요? 여쭤볼 게 있어요. || Do you have a moment? I have something to ask. || 여쭤보다=to ask (honorific)
+e: 바쁘신데 죄송합니다. 지금 시간 괜찮으세요? || Sorry to bother you when you're busy. Do you have a moment? || 바쁘다, 죄송하다
+f: 좀 도와주시겠어요? || Could you help me? || 공손하게 도움을 청할 때
+e: 이것 좀 도와주시겠어요? || Could you help me with this? || 이것
+e: 번역 좀 도와주시겠어요? || Could you help me with the translation? || 번역=translation
+e: 처음 해 보는 일이라서요. 좀 도와주시겠어요? || It's my first time doing this. Could you help me? || 처음, 일
+f: 잘 모르겠습니다 || I'm not sure, I don't know || 모른다고 말할 때
+e: 죄송하지만 잘 모르겠습니다. || I'm sorry, but I'm not sure. || 죄송하다
+e: 이 말은 잘 모르겠습니다. || I don't know this word. || 말
+e: 그 부분은 잘 모르겠습니다. 확인하고 말씀드리겠습니다. || I'm not sure about that part. I'll check and get back to you. || 부분=part, 확인하다, 말씀드리다=to tell (humble)
+f: 덕분에 잘 끝났습니다 || Thanks to you, it went well || 도움에 고마워할 때
+e: 선배님 덕분에 잘 끝났습니다. || Thanks to you, it went well. (to a senior colleague) || 선배
+e: 도와주신 덕분에 잘 끝났습니다. 감사합니다. || It went well thanks to your help. Thank you. || 도와주다, 감사하다
+e: 덕분에 발표가 잘 끝났습니다. 커피 한 잔 사겠습니다. || Thanks to you, the presentation went well. Let me buy you a coffee. || 발표, 커피, 잔, 사다
+tp: "-아/어 주시겠어요?"는 "-아/어 주세요"보다 더 공손한 부탁입니다. 윗사람이나 다른 부서 사람에게 쓰세요. || "-아/어 주시겠어요?" is more polite than "-아/어 주세요". Use it with seniors and people in other departments.
+tp: 모를 때 "네"라고만 하면 나중에 더 큰 문제가 됩니다. "잘 모르겠습니다. 다시 설명해 주시겠어요?"라고 말하세요. || Just saying "네" when you don't understand causes bigger problems later. Say "잘 모르겠습니다. 다시 설명해 주시겠어요?".
+pr: 도와주세요 please help me || 도와주시겠어요? could you help me?
+dl: 딜노자 || 대리님, 지금 시간 괜찮으세요? || Do you have a moment? (to an assistant manager) || 대리님, 지금, 시간
+dl: 박 대리 || 네, 무슨 일이에요? || Sure, what is it? || 무슨, 일
+dl: 딜노자 || 출장비를 신청하는 방법을 잘 모르겠습니다. || I'm not sure how to claim travel expenses. || 출장비=travel expenses, 신청하다, 방법
+dl: 박 대리 || 이리 와 보세요. 같이 해 봐요. || Come here. Let's do it together. || 이리=this way, 같이
+dl: 딜노자 || 감사합니다. 덕분에 빨리 배웠습니다. || Thank you. I learned quickly thanks to you. || 덕분에, 빨리, 배우다
+sm: 먼저 "지금 시간 괜찮으세요?"라고 묻고 "좀 도와주시겠어요?"라고 부탁합니다. 모르면 "잘 모르겠습니다"라고 합니다. || First ask "지금 시간 괜찮으세요?", then request help with "좀 도와주시겠어요?". If you don't know, say "잘 모르겠습니다".
+qz: "Could you help me?"를 한국어로? || 좀 도와주시겠어요?
+qz: 바쁜 사람에게 먼저 묻는 말은? 지금 시간 괜찮으세요? / 수고하셨습니다 || 지금 시간 괜찮으세요?
+qz: "잘 모르겠습니다."의 뜻은? || I'm not sure, I don't know
+qz: "way, method"를 한국어로? || 방법
+
+@ K3-G-02 | 칭찬과 격려 | Praise and Encouragement | 1 | 표현
+i: 잘했다고 말하고 힘을 주는 말입니다. 듣고 알아듣고, 동료에게도 쓸 수 있습니다. || Words for praising and encouraging. Understand them when you hear them and use them with coworkers.
+w: 칭찬 || praise, compliment || 잘했다고 하는 말
+e: 칭찬을 받았어요. || I was praised. || 받다
+e: 팀장님께 칭찬을 들어서 기분이 좋아요. || I'm happy because the team leader praised me. || 팀장님, 듣다, 기분
+e: 작은 일에도 칭찬해 주면 힘이 나요. || Being praised even for small things gives me energy. || 작다, 일, 힘이 나다=to feel energized
+w: 노력 || effort || 힘을 써서 애씀
+e: 더 노력하겠습니다. || I will try harder. || 더
+e: 노력한 만큼 결과가 나왔어요. || The result matched the effort I put in. || 만큼=as much as, 결과=result, 나오다
+e: 한국어를 잘하려고 매일 노력하고 있어요. || I work at my Korean every day to get better. || 한국어, 잘하다, 매일
+w: 실력 || skill, ability || 잘할 수 있는 힘
+e: 실력이 좋아요. || You're very good at it. || 좋다
+e: 한국어 실력이 많이 늘었어요. || My Korean has improved a lot. || 한국어, 많이, 늘다=to improve
+e: 실력을 키우려고 저녁에 컴퓨터 수업을 들어요. || I take a computer class in the evening to build my skills. || 키우다=to build up, 저녁, 수업, 듣다
+f: 잘하셨어요 || Well done (polite) || 칭찬할 때
+e: 발표 정말 잘하셨어요. || Your presentation was really good. || 발표, 정말
+e: 처음인데 아주 잘하셨어요. || You did very well for your first time. || 처음, 아주
+e: 어려운 일이었는데 끝까지 잘하셨어요. || It was a difficult job, but you saw it through well. || 어렵다, 일, 끝, 까지=until, by
+f: 고생 많으셨습니다 || You've worked very hard || 힘든 일을 끝낸 사람에게
+e: 팀장님, 고생 많으셨습니다. || You've worked very hard, Team Leader. || 팀장님
+e: 이번 일로 고생 많으셨습니다. || You've worked very hard on this project. || 이번=this (time), 일
+e: 늦게까지 준비하시느라 고생 많으셨습니다. || You worked hard preparing until so late. || 늦게, 까지=until, by, 준비하다
+f: 힘내세요 || Cheer up, hang in there || 힘을 줄 때
+e: 조금만 더 힘내세요. || Hang in there just a little longer. || 조금, 더
+e: 힘내세요! 잘될 거예요. || Cheer up! It will go well. || 잘되다=to go well
+e: 처음에는 다 어려워요. 힘내세요. || Everything is hard at first. Hang in there. || 처음, 다, 어렵다
+f: 아직 멀었습니다 || I still have a long way to go || 칭찬에 겸손하게 대답할 때
+e: 아니에요, 아직 멀었습니다. || Not at all, I still have a long way to go. || 아니다
+e: 감사합니다. 하지만 아직 멀었습니다. || Thank you, but I still have a long way to go. || 감사하다, 하지만
+e: 한국어는 아직 멀었습니다. 더 공부하겠습니다. || My Korean still has a long way to go. I'll study more. || 한국어, 더, 공부하다
+tp: 칭찬을 들으면 "감사합니다"라고 하거나 "아니에요, 아직 멀었습니다"라고 대답합니다. 한국에서는 겸손하게 받는 것을 좋게 봅니다. || When praised, say "감사합니다" or "아니에요, 아직 멀었습니다". Receiving praise modestly is well regarded in Korea.
+tp: "수고했어요", "잘했어요"는 윗사람이 아랫사람에게 하는 말입니다. 윗사람에게는 "수고하셨습니다", "고생 많으셨습니다"라고 하세요. || "수고했어요" and "잘했어요" are said by seniors to juniors. To a senior, say "수고하셨습니다" or "고생 많으셨습니다".
+tp: "덕분에"는 좋은 일에만 씁니다. 나쁜 일에는 "때문에"를 씁니다. || "덕분에" is only for good results. For bad results, use "때문에".
+pr: 덕분에 thanks to (good result) || 때문에 because of (often bad result)
+dl: 이 팀장 || 아이샤 씨, 오늘 발표 정말 잘했어요. || Aisha, your presentation today was really good. || 오늘, 발표, 정말
+dl: 아이샤 || 감사합니다. 아직 멀었습니다. || Thank you. I still have a long way to go. || 감사하다, 아직
+dl: 이 팀장 || 아니에요. 고객들도 좋아했어요. || No, really. The clients liked it too. || 고객, 좋아하다
+dl: 아이샤 || 팀장님이 도와주신 덕분입니다. 고생 많으셨습니다. || It's thanks to your help. You worked very hard too. || 팀장님, 도와주다, 덕분에
+sm: 칭찬은 "잘하셨어요", 격려는 "힘내세요"입니다. 칭찬을 들으면 "아직 멀었습니다"라고 겸손하게 대답합니다. || Praise with "잘하셨어요" and encourage with "힘내세요". When praised, answer modestly with "아직 멀었습니다".
+qz: "effort"를 한국어로? || 노력
+qz: 윗사람에게 맞는 말은? 고생 많으셨습니다 / 수고했어요 || 고생 많으셨습니다
+qz: "힘내세요."의 뜻은? || Cheer up, hang in there
+qz: 좋은 결과에 쓰는 말은? 덕분에 / 때문에 || 덕분에
+
+@ K3-G-03 | 오해와 화해 | Misunderstandings and Making Up | 2 | 낱말
+i: 동료와 사이가 나빠졌을 때와 다시 좋아질 때 쓰는 말입니다. || Words for when things go wrong with a coworker and when you make up.
+w: 오해 || misunderstanding || 뜻을 잘못 앎
+e: 오해하지 마세요. || Please don't misunderstand. || 하다
+e: 제 말을 오해한 것 같아요. || I think you misunderstood what I said. || 제, 말
+e: 문화가 달라서 오해가 생길 수 있어요. || Misunderstandings can happen because cultures are different. || 문화, 다르다, 생기다=to come up
+w: 사과하다 || to apologize || 잘못했다고 말하다
+e: 동료에게 사과했어요. || I apologized to my coworker. || 동료
+e: 제가 먼저 사과할게요. || I'll apologize first. || 제가, 먼저
+e: 늦게 사과하는 것보다 바로 사과하는 게 좋아요. || It's better to apologize right away than late. || 늦게, 보다=than, 바로, 좋다
+w: 화해하다 || to make up || 다시 사이좋게 지내다
+e: 우리 화해해요. || Let's make up. || 우리
+e: 어제 동료와 화해했어요. || I made up with my coworker yesterday. || 어제, 동료
+e: 커피를 마시면서 이야기하고 화해했어요. || We talked over coffee and made up. || 커피, 마시다, 이야기하다
+w: 의견 || opinion || 어떤 일에 대한 생각
+e: 제 의견은 조금 달라요. || My opinion is a little different. || 조금, 다르다
+e: 의견을 말해 보세요. || Please tell us your opinion. || 말하다
+e: 회의에서 의견이 달라도 싸우는 것은 아니에요. || Having different opinions in a meeting doesn't mean you're fighting. || 회의, 다르다, 싸우다=to fight
+w: 서운하다 || to feel hurt, to feel let down || 마음에 섭섭함이 있다
+e: 조금 서운했어요. || I felt a little hurt. || 조금
+e: 저만 빼고 점심을 먹어서 서운했어요. || I felt left out because they had lunch without me. || -만, 빼다, 점심
+e: 서운한 일이 있으면 쌓아 두지 말고 말하세요. || If something hurts your feelings, say so instead of keeping it inside. || 일, 쌓다=to build up, 말하다
+f: 제 뜻은 그게 아니었어요 || That's not what I meant || 오해를 풀 때
+e: 죄송해요. 제 뜻은 그게 아니었어요. || I'm sorry. That's not what I meant. || 죄송하다
+e: 제 뜻은 그게 아니었어요. 한국어가 서툴러서 그래요. || That's not what I meant. It's because my Korean isn't good. || 한국어, 서투르다=to be unskilled
+e: 기분 나쁘셨다면 죄송해요. 제 뜻은 그게 아니었어요. || I'm sorry if I upset you. That's not what I meant. || 기분, 나쁘다
+tp: 한국 회사에서는 "빨리빨리"라는 말을 자주 하고 말이 짧을 때가 있습니다. 화가 난 것이 아닐 때가 많습니다. || In Korean companies people often say "빨리빨리" and speak in short sentences. It usually doesn't mean they are angry.
+tp: 다른 의견을 말할 때는 "제 생각은 조금 다른데요"처럼 부드럽게 시작하면 좋습니다. || When you disagree, it helps to start softly: "제 생각은 조금 다른데요" (My thinking is a little different).
+tp: "사과"는 '잘못했다고 말함'과 과일 '사과' 두 가지 뜻이 있습니다. || "사과" means both "apology" and the fruit "apple".
+pr: 오해하다 to misunderstand || 이해하다 to understand
+dl: 존 || 민하 씨, 어제 회의에서 제가 한 말 때문에 기분 나빴어요? || Minha, were you upset about what I said in yesterday's meeting? || 어제, 회의, 말, 기분
+dl: 민하 || 조금 서운했어요. 제 의견을 안 좋아하는 것 같았어요. || I was a little hurt. It seemed like you didn't like my idea. || 서운하다, 의견
+dl: 존 || 죄송해요. 제 뜻은 그게 아니었어요. 좋은 의견이라고 생각했어요. || I'm sorry. That's not what I meant. I thought it was a good idea. || 죄송하다, 좋다, 생각하다
+dl: 민하 || 그랬군요. 제가 오해했네요. || I see. I misunderstood. || 오해하다=to misunderstand
+dl: 존 || 다음부터는 더 분명하게 말할게요. || I'll speak more clearly from now on. || 다음, 더, 분명하다=to be clear
+sm: 오해가 생기면 "제 뜻은 그게 아니었어요"라고 설명하고, 잘못했으면 먼저 사과하고 화해합니다. || When there is a misunderstanding, explain with "제 뜻은 그게 아니었어요". If you were wrong, apologize first and make up.
+qz: "misunderstanding"을 한국어로? || 오해
+qz: 다시 사이좋게 지내는 것은? 화해하다 / 오해하다 || 화해하다
+qz: "제 뜻은 그게 아니었어요."의 뜻은? || That's not what I meant
+qz: "opinion"을 한국어로? || 의견
+
+@ K3-G-04 | 괴롭힘·성희롱 대처 | Dealing with Harassment | 2 | 표현
+i: 회사에서 나쁜 일을 당했을 때 분명하게 거절하고 도움을 구하는 말입니다. || Words for clearly saying no and getting help if you are treated badly at work.
+w: 직장 내 괴롭힘 || workplace harassment || 회사에서 힘으로 남을 괴롭히는 일
+e: 직장 내 괴롭힘은 법으로 금지돼 있어요. || Workplace harassment is prohibited by law. || 법=law, 금지=prohibition
+e: 직장 내 괴롭힘을 당했어요. || I was harassed at work. || 당하다=to suffer, to experience
+e: 직장 내 괴롭힘은 회사에 신고할 수 있어요. || You can report workplace harassment to the company. || 회사, 신고하다
+w: 성희롱 || sexual harassment || 성적인 말이나 행동으로 불쾌하게 하는 일
+e: 성희롱은 범죄예요. || Sexual harassment is a crime. || 범죄=crime
+e: 그런 농담은 성희롱이에요. || That kind of joke is sexual harassment. || 그런=that kind of, 농담=joke
+e: 성희롱을 당하면 혼자 참지 마세요. || If you are sexually harassed, don't put up with it alone. || 당하다=to suffer, to experience, 혼자, 참다=to endure
+w: 폭언 || verbal abuse || 심하게 나쁜 말
+e: 폭언을 들었어요. || I was verbally abused. || 듣다
+e: 폭언은 하면 안 돼요. || Verbal abuse is not acceptable. || 하다
+e: 폭언을 들으면 날짜와 내용을 적어 두세요. || If you are verbally abused, write down the date and what was said. || 날짜, 내용=content, 적다=to write down
+w: 불쾌하다 || to be unpleasant, offensive || 기분이 나쁘다
+e: 그런 말은 불쾌합니다. || That kind of talk is offensive. || 그런=that kind of, 말
+e: 그 농담은 불쾌했어요. || That joke was offensive. || 농담=joke
+e: 불쾌하다고 분명하게 말하는 것이 좋아요. || It's best to say clearly that it makes you uncomfortable. || 분명하다=to be clear, 말하다, 좋다
+w: 증거 || evidence || 사실을 보여 주는 것
+e: 증거가 있어요. || I have evidence. || 있다
+e: 메시지를 증거로 저장했어요. || I saved the messages as evidence. || 메시지=message, 저장하다=to save
+e: 녹음이나 메시지는 중요한 증거가 돼요. || Recordings and messages are important evidence. || 녹음=recording, 중요하다, 되다
+f: 그만하세요 || Please stop || 분명하게 거절할 때
+e: 싫습니다. 그만하세요. || I don't like that. Please stop. || 싫다
+e: 그런 말은 그만하세요. || Please stop saying things like that. || 그런=that kind of, 말
+e: 불쾌합니다. 그만하세요. 계속하면 신고하겠습니다. || That's offensive. Please stop. If you continue, I'll report it. || 불쾌하다, 계속하다=to continue, 신고하다
+f: 상담을 받고 싶습니다 || I'd like to talk to a counselor || 도움을 구할 때
+e: 이 일로 상담을 받고 싶습니다. || I'd like counseling about this matter. || 일
+e: 인사팀에서 상담을 받고 싶습니다. || I'd like to talk to someone in HR. || 인사팀
+e: 영어로 상담을 받고 싶습니다. 가능합니까? || I'd like counseling in English. Is that possible? || 영어, 가능하다=to be possible
+tp: 직장 내 괴롭힘과 성희롱은 한국 법으로 금지돼 있습니다. 당한 사람의 잘못이 아닙니다. 혼자 참지 말고 믿을 수 있는 사람에게 말하세요. || Workplace harassment and sexual harassment are prohibited by Korean law. It is not the victim's fault. Don't suffer alone; tell someone you trust.
+tp: 도움을 받는 곳: 고용노동부 상담 전화 1350, 외국인종합안내센터 1345(여러 나라 말), 위급하면 경찰 112. 번호는 바뀔 수 있으니 확인하세요. || Where to get help: Ministry of Employment and Labor helpline 1350, Immigration Contact Center 1345 (many languages), and police 112 in an emergency. Numbers can change, so check them.
+tp: 언제, 어디에서, 누가, 무슨 말이나 행동을 했는지 적어 두면 증거가 됩니다. || Notes on when, where, who and what was said or done become evidence.
+dl: 마리아 || 과장님, 그런 농담은 불쾌합니다. 그만하세요. || Manager, that kind of joke is offensive. Please stop. || 과장님, 농담=joke, 불쾌하다
+dl: 과장 || 그냥 농담인데요. || It's just a joke. || 그냥, 농담=joke
+dl: 마리아 || 저는 불쾌합니다. 계속하시면 인사팀에 말하겠습니다. || I find it offensive. If you continue, I will tell HR. || 계속하다=to continue, 인사팀
+dl: 과장 || 미안합니다. 다시는 안 그러겠습니다. || I'm sorry. It won't happen again. || 미안하다, 다시
+sm: 불쾌한 일은 "그만하세요"라고 분명히 말하고, 증거를 남기고, 인사팀이나 1350에 상담합니다. || Say "그만하세요" clearly, keep evidence, and get help from HR or the 1350 helpline.
+qz: "evidence"를 한국어로? || 증거
+qz: 분명하게 거절하는 말은? 그만하세요 / 괜찮아요 || 그만하세요
+qz: 노동 문제를 상담하는 전화는? 1350 / 119 || 1350
+qz: "그런 말은 불쾌합니다."의 뜻은? || That kind of talk is offensive.
+
+@ K3-H-01 | 지시 알아듣기 | Understanding Instructions | 1 | 낱말
+i: 회사에서 가장 자주 듣는 지시입니다. 먼저 듣고 알아듣는 것이 목표입니다. || The instructions you hear most often at work. The first goal is to understand them when you hear them.
+w: 급하다 || to be urgent || 빨리 해야 하다
+e: 이 일이 급해요. || This job is urgent. || 일
+e: 급한 일부터 하세요. || Do the urgent work first. || 부터=from
+e: 급하지 않으니까 천천히 해도 돼요. || It's not urgent, so you can take your time. || 천천히
+w: 오늘 안에 || within today || 오늘이 끝나기 전에
+e: 오늘 안에 끝내세요. || Finish it today. || 끝내다=to finish
+e: 오늘 안에 보내 드리겠습니다. || I'll send it to you today. || 보내다
+e: 오늘 안에 답장이 없으면 전화해 보세요. || If there's no reply by the end of today, try calling. || 답장, 없다, 전화하다
+w: 정리하다 || to organize, to tidy up || 보기 좋게 모으다
+e: 자료를 정리해 주세요. || Please organize the materials. || 자료=materials, data
+e: 회의 내용을 정리했습니다. || I summarized the meeting. || 회의, 내용=content
+e: 고객 이름을 표로 정리해 주세요. || Please put the clients' names into a table. || 고객, 이름, 표=table, chart
+w: 준비하다 || to prepare || 미리 갖추다
+e: 회의 자료를 준비하세요. || Prepare the materials for the meeting. || 회의, 자료=materials, data
+e: 발표를 준비하고 있습니다. || I'm preparing the presentation. || 발표
+e: 손님이 오시니까 회의실을 준비해 주세요. || Guests are coming, so please get the meeting room ready. || 손님, 회의실=meeting room
+w: 알아보다 || to look into, to find out || 모르는 것을 찾아 알다
+e: 가격을 알아보세요. || Find out the price. || 가격
+e: 제가 알아보겠습니다. || I'll look into it. || 제가
+e: 비행기 시간을 알아보고 알려 주세요. || Find out the flight times and let me know. || 비행기, 시간, 알리다=to let know
+w: 보내다 || to send || 다른 곳으로 가게 하다
+e: 메일로 보내 주세요. || Please send it by email. || 메일=email
+e: 파일을 보냈습니다. || I sent the file. || 파일=file
+e: 고객에게 보내기 전에 저한테 먼저 보여 주세요. || Show it to me first before you send it to the client. || 고객, 전=before, 먼저, 보이다
+f: 네, 알겠습니다 || Yes, I understand || 지시에 대답할 때
+e: 네, 알겠습니다. 바로 하겠습니다. || Yes, I understand. I'll do it right away. || 바로
+e: 네, 알겠습니다. 오늘 안에 끝내겠습니다. || Yes, I understand. I'll finish it today. || 오늘, 끝내다=to finish
+e: 네, 알겠습니다. 다 하면 말씀드리겠습니다. || Yes, I understand. I'll let you know when it's done. || 다, 말씀드리다=to tell (humble)
+tp: 지시는 "-(으)세요", "-아/어 주세요"로 끝납니다. 대답은 "네, 알겠습니다"입니다. "네"만 하면 조금 가볍게 들립니다. || Instructions end in "-(으)세요" or "-아/어 주세요". Answer with "네, 알겠습니다". Just "네" sounds a little too casual.
+tp: 대답할 때 들은 말을 짧게 다시 말하면 실수가 줄어듭니다. "네, 오늘 안에 메일로 보내겠습니다." || Repeating the key points when you answer cuts down on mistakes: "네, 오늘 안에 메일로 보내겠습니다." (Yes, I'll send it by email today.)
+pr: 급하다 urgent || 천천히 해도 되다 no hurry
+dl: 김 과장 || 비샬 씨, 이 자료를 표로 정리해 주세요. || Bishal, please put this data into a table. || 자료=materials, data, 표=table, chart, 정리하다
+dl: 비샬 || 네, 알겠습니다. 언제까지 하면 될까요? || Yes, I understand. When do you need it by? || 언제, 까지=until, by
+dl: 김 과장 || 급해요. 오늘 안에 메일로 보내 주세요. || It's urgent. Please email it to me today. || 급하다, 오늘, 메일=email
+dl: 비샬 || 네, 오늘 안에 보내 드리겠습니다. || Yes, I'll send it to you today. || 보내다
+sm: 지시를 들으면 "네, 알겠습니다"라고 대답하고, 급한 일인지와 언제까지인지 확인합니다. || When you get an instruction, answer "네, 알겠습니다" and check how urgent it is and when it is due.
+qz: "to be urgent"를 한국어로? || 급하다
+qz: "오늘 안에 끝내세요."의 뜻은? || Finish it today.
+qz: 지시에 맞는 대답은? 네, 알겠습니다 / 잘 먹었습니다 || 네, 알겠습니다
+qz: 모르는 것을 찾아 아는 것은? 알아보다 / 보내다 || 알아보다
+
+@ K3-H-02 | 다시 묻고 확인하기 | Checking What You Heard | 2 | 표현
+i: 지시를 들은 뒤에 맞게 알아들었는지 확인하는 말입니다. || How to check that you understood an instruction correctly.
+w: 확인하다 || to check, to confirm || 맞는지 알아보다
+e: 날짜를 확인했어요. || I checked the date. || 날짜
+e: 한 번 더 확인해 주세요. || Please check once more. || 번, 더
+e: 보내기 전에 받는 사람 주소를 확인하세요. || Check the recipient's address before you send it. || 보내다, 전=before, 받다, 주소
+w: 메모하다 || to take a note || 잊지 않게 짧게 적다
+e: 중요한 것은 메모하세요. || Write down what's important. || 중요하다
+e: 전화번호를 메모했어요. || I wrote down the phone number. || 전화번호
+e: 지시를 들을 때는 휴대폰이나 수첩에 메모해요. || When I get instructions, I write them down on my phone or in a notebook. || 지시=instruction, 휴대폰, 수첩=notebook
+w: 이해하다 || to understand || 뜻을 알다
+e: 이해했어요. || I understand. || 하다
+e: 잘 이해가 안 돼요. || I don't quite understand. || 잘, 안
+e: 이해하지 못한 것은 꼭 다시 물어보세요. || Always ask again about anything you didn't understand. || 못, 꼭, 다시, 물어보다
+f: 다시 한번 말씀해 주시겠어요? || Could you say that again? || 못 들었을 때
+e: 죄송하지만 다시 한번 말씀해 주시겠어요? || I'm sorry, but could you say that again? || 죄송하다
+e: 잘 못 들었습니다. 다시 한번 말씀해 주시겠어요? || I didn't catch that. Could you say it again? || 못, 듣다
+e: 마지막 부분을 다시 한번 말씀해 주시겠어요? || Could you repeat the last part? || 마지막=last, 부분=part
+f: 천천히 말씀해 주시겠어요? || Could you speak slowly? || 말이 빠를 때
+e: 조금만 천천히 말씀해 주시겠어요? || Could you speak a little more slowly? || 조금
+e: 한국어가 아직 서툴러서요. 천천히 말씀해 주시겠어요? || My Korean isn't good yet. Could you speak slowly? || 한국어, 아직, 서투르다=to be unskilled
+e: 숫자는 천천히 말씀해 주시겠어요? || Could you say the numbers slowly? || 숫자
+f: 언제까지 하면 될까요? || When do you need it by? || 끝내는 때를 물을 때
+e: 이 일은 언제까지 하면 될까요? || When do you need this done by? || 일
+e: 보고서는 언제까지 하면 될까요? || When do you need the report by? || 보고서=report
+e: 급한 일인가요? 언제까지 하면 될까요? || Is it urgent? When do you need it by? || 급하다=to be urgent, 일
+f: 이렇게 하면 될까요? || Is this the right way? || 맞는지 물을 때
+e: 팀장님, 이렇게 하면 될까요? || Team Leader, is this the right way to do it? || 팀장님
+e: 표를 이렇게 하면 될까요? || Is this how the table should look? || 표=table, chart
+e: 먼저 조금 해 봤습니다. 이렇게 하면 될까요? || I did a little first. Is this the right way? || 먼저, 조금
+tp: 못 알아들었을 때 "네?"나 "뭐라고요?"는 예의 없게 들립니다. "다시 한번 말씀해 주시겠어요?"라고 하세요. || When you don't catch something, "네?" or "뭐라고요?" sounds rude. Say "다시 한번 말씀해 주시겠어요?".
+tp: 날짜, 시간, 숫자는 꼭 다시 말해서 확인합니다. "금요일 오후 세 시까지, 열 부 맞습니까?" || Always repeat dates, times and numbers to confirm: "금요일 오후 세 시까지, 열 부 맞습니까?" (By 3 p.m. Friday, ten copies, is that right?)
+pr: 이해했습니다 I understand || 이해가 안 됩니다 I don't understand
+dl: 이 팀장 || 라히마 씨, 이 보고서를 고쳐서 내일 오전까지 주세요. || Rahima, please revise this report and give it to me by tomorrow morning. || 보고서=report, 고치다=to fix, to correct, 내일, 오전
+dl: 라히마 || 죄송하지만 조금만 천천히 말씀해 주시겠어요? || I'm sorry, could you speak a little more slowly? || 죄송하다, 조금, 천천히
+dl: 이 팀장 || 아, 미안해요. 이 보고서를 고쳐서, 내일 오전까지 주세요. || Oh, sorry. Revise this report, and give it to me by tomorrow morning. || 미안하다, 내일, 오전
+dl: 라히마 || 네, 내일 오전까지 고쳐서 드리겠습니다. 숫자만 고치면 될까요? || Yes, I'll revise it and give it to you by tomorrow morning. Should I just correct the numbers? || 드리다, 숫자, -만
+dl: 이 팀장 || 네, 2쪽 표의 숫자만요. || Yes, just the numbers in the table on page 2. || 쪽=page, 표=table, chart
+sm: 못 들으면 "다시 한번 말씀해 주시겠어요?", 때를 모르면 "언제까지 하면 될까요?"라고 묻고 메모합니다. || If you miss something, ask "다시 한번 말씀해 주시겠어요?". If you don't know the deadline, ask "언제까지 하면 될까요?" and take notes.
+qz: "Could you speak slowly?"를 한국어로? || 천천히 말씀해 주시겠어요?
+qz: "언제까지 하면 될까요?"의 뜻은? || When do you need it by?
+qz: 잊지 않게 짧게 적는 것은? 메모하다 / 사과하다 || 메모하다
+qz: 못 들었을 때 공손한 말은? 다시 한번 말씀해 주시겠어요? / 뭐라고요? || 다시 한번 말씀해 주시겠어요?
+
+@ K3-H-03 | 보고하기 | Reporting | 2 | 표현
+i: 일이 어떻게 되었는지 윗사람에게 알리는 말입니다. || How to tell your boss how the work is going.
+w: 보고하다 || to report || 윗사람에게 일을 알리다
+e: 팀장님께 보고했어요. || I reported to the team leader. || 팀장님
+e: 일이 끝나면 보고하세요. || Report when the work is done. || 일, 끝나다
+e: 문제가 생기면 작은 것도 바로 보고하세요. || If a problem comes up, report it right away, even a small one. || 문제, 생기다=to come up, 작다, 바로
+w: 결과 || result || 일이 끝난 뒤의 상태
+e: 결과가 나왔어요. || The results are in. || 나오다
+e: 회의 결과를 알려 주세요. || Please tell me the outcome of the meeting. || 회의, 알리다=to let know
+e: 결과부터 말하고 까닭은 그다음에 말하세요. || Give the result first, then the reason. || 부터=from, 까닭=reason, 그다음=next
+w: 문제 || problem || 풀어야 하는 어려운 일
+e: 문제가 생겼습니다. || A problem has come up. || 생기다=to come up
+e: 문제를 해결했습니다. || I solved the problem. || 해결하다=to solve
+e: 문제를 숨기면 나중에 더 커져요. || If you hide a problem, it gets bigger later. || 숨기다=to hide, 나중=later, 더, 커지다=to get bigger
+w: 진행 상황 || progress, status || 일이 되어 가는 모습
+e: 진행 상황이 어때요? || How is it going? || 어떻다
+e: 진행 상황을 말씀드리겠습니다. || Let me tell you how things are going. || 말씀드리다=to tell (humble)
+e: 금요일마다 진행 상황을 메일로 보내요. || I email a progress update every Friday. || 금요일, -마다=each, 메일=email, 보내다
+f: 다 했습니다 || I've finished || 일을 끝냈을 때
+e: 팀장님, 다 했습니다. || Team Leader, I've finished. || 팀장님
+e: 번역 다 했습니다. 확인 부탁드립니다. || I've finished the translation. Please check it. || 번역=translation, 확인
+e: 말씀하신 일 다 했습니다. 다음은 무엇을 할까요? || I've finished what you asked. What shall I do next? || 말씀하다=to say (honorific), 다음, 무엇
+f: 아직 안 끝났습니다 || It's not finished yet || 일이 남았을 때
+e: 죄송합니다. 아직 안 끝났습니다. || I'm sorry. It's not finished yet. || 죄송하다
+e: 아직 안 끝났습니다. 한 시간쯤 더 걸립니다. || It's not finished yet. It will take about another hour. || 시간, 쯤, 더, 걸리다=to take (time)
+e: 자료가 늦게 와서 아직 안 끝났습니다. || The materials arrived late, so it's not finished yet. || 자료=materials, data, 늦게
+f: 문제가 생겼습니다 || A problem has come up || 나쁜 일을 알릴 때
+e: 과장님, 문제가 생겼습니다. || Manager, a problem has come up. || 과장님
+e: 문제가 생겼습니다. 파일이 안 열립니다. || There's a problem. The file won't open. || 파일=file, 열리다=to open
+e: 문제가 생겼습니다. 고객이 날짜를 바꾸고 싶어 합니다. || There's a problem. The client wants to change the date. || 고객, 날짜, 바꾸다
+tp: 일이 끝나면 시키지 않아도 "다 했습니다"라고 알립니다. 그리고 "다음은 무엇을 할까요?"라고 묻습니다. || When you finish, say "다 했습니다" without being asked, then ask "다음은 무엇을 할까요?" (What shall I do next?).
+tp: 나쁜 일일수록 빨리 보고합니다. 늦어질 것 같으면 마감 전에 미리 말하세요. || The worse the news, the faster you should report it. If you'll be late, say so before the deadline.
+tp: 보고는 결과를 먼저, 까닭은 그다음에 말합니다. || In a report, give the result first and the reason after.
+pr: 다 했습니다 finished || 아직 안 끝났습니다 not finished yet
+dl: 니코스 || 과장님, 번역 다 했습니다. 확인 부탁드립니다. || Manager, I've finished the translation. Please check it. || 번역=translation, 확인
+dl: 김 과장 || 벌써요? 수고했어요. 계약서는요? || Already? Good work. What about the contract? || 벌써, 계약서=contract
+dl: 니코스 || 계약서는 아직 안 끝났습니다. 그리고 문제가 하나 생겼습니다. || The contract isn't finished yet. And a problem has come up. || 아직, 문제, 하나
+dl: 김 과장 || 무슨 문제예요? || What's the problem? || 무슨
+dl: 니코스 || 고객이 보낸 파일이 안 열립니다. 다시 보내 달라고 했습니다. || The file the client sent won't open. I've asked them to send it again. || 고객, 파일=file, 다시, 보내다
+sm: 끝나면 "다 했습니다", 남았으면 "아직 안 끝났습니다", 나쁜 일은 "문제가 생겼습니다"라고 바로 보고합니다. || Say "다 했습니다" when done, "아직 안 끝났습니다" when not, and report bad news right away with "문제가 생겼습니다".
+qz: "result"를 한국어로? || 결과
+qz: "아직 안 끝났습니다."의 뜻은? || It's not finished yet
+qz: 나쁜 일을 알릴 때 하는 말은? 문제가 생겼습니다 / 다 했습니다 || 문제가 생겼습니다
+qz: 일이 되어 가는 모습은? 진행 상황 / 지원 동기 || 진행 상황
+
+@ K3-H-05 | 실수와 사과 | Mistakes and Apologies | 2 | 표현
+i: 일하다가 잘못했을 때 알리고 사과하는 말입니다. || How to report a mistake at work and apologize.
+w: 실수 || mistake || 조심하지 않아서 잘못함
+e: 제가 실수했습니다. || I made a mistake. || 제가
+e: 실수해도 괜찮아요. || It's okay to make mistakes. || 괜찮다
+e: 같은 실수를 두 번 하지 않도록 메모했어요. || I made a note so that I don't make the same mistake twice. || 같다, 번, 메모하다=to take a note
+w: 잘못 || wrongly; fault || 틀리게, 또는 틀린 일
+e: 숫자를 잘못 썼습니다. || I wrote the number wrong. || 숫자, 쓰다=to write
+e: 제 잘못입니다. || It's my fault. || 제
+e: 메일을 다른 사람에게 잘못 보냈습니다. || I sent the email to the wrong person. || 메일=email, 다르다, 사람, 보내다
+w: 고치다 || to fix, to correct || 틀린 것을 바르게 하다
+e: 바로 고치겠습니다. || I'll fix it right away. || 바로
+e: 틀린 곳을 고쳤습니다. || I corrected the errors. || 틀리다=to be wrong, 곳
+e: 고친 파일을 다시 보내 드리겠습니다. || I'll send you the corrected file again. || 파일=file, 다시, 보내다
+w: 놓치다 || to miss (not notice or catch) || 해야 할 것을 못 하고 지나가다
+e: 그 메일을 놓쳤습니다. || I missed that email. || 메일=email
+e: 마감을 놓쳤습니다. || I missed the deadline. || 마감=deadline
+e: 중요한 내용을 놓치지 않으려고 회의 내용을 적어요. || I take notes in meetings so I don't miss anything important. || 중요하다, 내용=content, 회의, 적다=to write down
+f: 죄송합니다 || I'm sorry (formal) || 사과할 때
+e: 정말 죄송합니다. || I'm really sorry. || 정말
+e: 늦어서 죄송합니다. || I'm sorry I'm late. || 늦다
+e: 죄송합니다. 제가 날짜를 잘못 봤습니다. || I'm sorry. I got the date wrong. || 제가, 날짜, 보다
+f: 다시 하겠습니다 || I'll do it again || 고치겠다고 할 때
+e: 처음부터 다시 하겠습니다. || I'll do it again from the beginning. || 처음, 부터=from
+e: 틀린 부분만 다시 하겠습니다. || I'll redo only the part that's wrong. || 틀리다=to be wrong, 부분=part, -만
+e: 오늘 안에 다시 해서 드리겠습니다. || I'll redo it and give it to you today. || 오늘, 드리다
+f: 앞으로 주의하겠습니다 || I'll be more careful from now on || 다짐할 때
+e: 죄송합니다. 앞으로 주의하겠습니다. || I'm sorry. I'll be more careful from now on. || 죄송하다
+e: 앞으로는 두 번 확인하고 더 주의하겠습니다. || From now on I'll check twice and be more careful. || 번, 확인하다, 더
+e: 같은 실수를 하지 않도록 앞으로 주의하겠습니다. || I'll be careful not to make the same mistake again. || 같다, 실수
+tp: 사과는 "무슨 일이 있었는지 + 죄송합니다 + 어떻게 고치겠습니다" 차례로 합니다. || Apologize in this order: what happened + "죄송합니다" + how you will fix it.
+tp: 변명부터 하지 않습니다. "그런데…", "왜냐하면…"으로 시작하면 나쁘게 들립니다. || Don't start with excuses. Starting with "그런데…" or "왜냐하면…" sounds bad.
+tp: 회사에서는 "미안해요"보다 "죄송합니다"를 씁니다. || At work, use "죄송합니다" rather than "미안해요".
+pr: 미안해요 sorry (friends) || 죄송합니다 sorry (formal, at work)
+dl: 톰 || 과장님, 죄송합니다. 제가 실수했습니다. || Manager, I'm sorry. I made a mistake. || 과장님, 실수
+dl: 김 과장 || 무슨 일이에요? || What happened? || 무슨, 일
+dl: 톰 || 고객에게 보낸 메일에 가격을 잘못 썼습니다. || I wrote the wrong price in the email to the client. || 고객, 메일=email, 가격, 잘못=wrongly
+dl: 김 과장 || 그럼 바로 고쳐서 다시 보내세요. || Then fix it and send it again right away. || 바로, 고치다=to fix, to correct, 다시
+dl: 톰 || 네, 지금 다시 보내겠습니다. 앞으로 주의하겠습니다. || Yes, I'll resend it now. I'll be more careful from now on. || 지금, 앞으로
+sm: 실수하면 숨기지 말고 "죄송합니다. 제가 실수했습니다"라고 말하고, "바로 고치겠습니다", "앞으로 주의하겠습니다"라고 합니다. || When you make a mistake, don't hide it. Say "죄송합니다. 제가 실수했습니다", then "바로 고치겠습니다" and "앞으로 주의하겠습니다".
+qz: "mistake"를 한국어로? || 실수
+qz: 회사에서 사과할 때 쓰는 말은? 죄송합니다 / 미안해 || 죄송합니다
+qz: "바로 고치겠습니다."의 뜻은? || I'll fix it right away.
+qz: "앞으로 주의하겠습니다."의 뜻은? || I'll be more careful from now on

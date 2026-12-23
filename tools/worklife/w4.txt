@@ -1,0 +1,259 @@
+@ K3-Q-02 | 전화 받기 | Answering the Phone | 2 | 표현
+i: 회사에 걸려 온 한국어 전화를 받을 때 쓰는 말입니다. || What to say when you answer a phone call in Korean at work.
+w: 성함 || name (honorific) || '이름'의 높임말
+e: 성함이 어떻게 되세요? || May I have your name? || 어떻게
+e: 성함과 연락처를 남겨 주세요. || Please leave your name and contact number. || 연락처, 남기다=to leave behind
+e: 죄송하지만 성함을 한 번 더 말씀해 주시겠어요? || I'm sorry, could you tell me your name once more? || 죄송하다, 번, 더, 말씀하다=to say (honorific)
+w: 통화 중 || on the phone, line busy || 전화하고 있음
+e: 지금 통화 중이세요. || They're on another call right now. || 지금
+e: 계속 통화 중이에요. || The line is still busy. || 계속
+e: 과장님이 통화 중이셔서 메모를 남겼습니다. || The manager was on a call, so I left a note. || 과장님, 메모=note, 남기다=to leave behind
+w: 전하다 || to pass on (a message) || 말을 다른 사람에게 알리다
+e: 말씀 전해 드리겠습니다. || I'll pass on your message. || 말씀
+e: 전화 왔었다고 전해 주세요. || Please tell them that I called. || 전화, 오다
+e: 팀장님께 회의 시간이 바뀌었다고 전했습니다. || I told the team leader that the meeting time had changed. || 팀장님, 회의, 시간, 바뀌다
+f: 네, 한국무역입니다 || Hello, this is Hanguk Trading || 회사 전화를 받을 때
+e: 네, 한국무역입니다. || Hello, this is Hanguk Trading. || 네
+e: 네, 한국무역 영업팀입니다. || Hello, Hanguk Trading sales team. || 영업팀
+e: 네, 한국무역 샘입니다. 무엇을 도와드릴까요? || Hello, this is Sam at Hanguk Trading. How can I help you? || 무엇, 도와드리다=to help (humble)
+f: 잠시만 기다려 주세요 || One moment, please || 기다리게 할 때
+e: 네, 잠시만 기다려 주세요. || Yes, one moment, please. || 네
+e: 잠시만 기다려 주세요. 바꿔 드리겠습니다. || One moment, please. I'll put you through. || 바꾸다
+e: 확인해 보겠습니다. 잠시만 기다려 주세요. || Let me check. One moment, please. || 확인하다
+f: 지금 자리에 안 계십니다 || They're not at their desk right now || 찾는 사람이 없을 때
+e: 죄송하지만 지금 자리에 안 계십니다. || I'm sorry, they're not at their desk right now. || 죄송하다
+e: 김 과장님은 지금 자리에 안 계십니다. || Manager Kim isn't at their desk right now. || 과장님
+e: 회의 중이라서 지금 자리에 안 계십니다. || They're in a meeting, so they're not at their desk right now. || 회의, 중=in the middle of
+f: 메모 남겨 드릴까요? || Shall I take a message? || 말을 전해 주겠다고 할 때
+e: 지금 안 계신데 메모 남겨 드릴까요? || They're not here right now. Shall I take a message? || 지금, 계시다
+e: 한 시간 후에 오십니다. 메모 남겨 드릴까요? || They'll be back in an hour. Shall I take a message? || 시간, 후=after, 오다
+e: 메모 남겨 드릴까요, 아니면 다시 전화하시겠어요? || Shall I take a message, or would you like to call back? || 아니면=or, 다시, 전화하다
+tp: 회사 전화는 "여보세요"가 아니라 "네, (회사 이름)입니다"로 받습니다. || At work, answer the phone with "네, (company name)입니다" rather than "여보세요".
+tp: 윗사람이 없을 때는 "없어요"가 아니라 "안 계십니다"라고 합니다. "있다"의 높임말이 "계시다"입니다. || When a senior person is out, say "안 계십니다", not "없어요". "계시다" is the honorific form of "있다".
+tp: 메모에는 누가, 무슨 일로, 전화번호를 적습니다. 이름이나 숫자는 "○○ 맞으십니까?"라고 다시 확인하세요. || In a message, write who called, what about, and the phone number. Confirm names and numbers with "○○ 맞으십니까?".
+pr: 있어요 is here || 계세요 is here (honorific)
+dl: 딜노자 || 네, 한국무역입니다. || Hello, this is Hanguk Trading. || 네
+dl: 손님 || 김 과장님 계세요? || Is Manager Kim there? || 과장님, 계시다
+dl: 딜노자 || 죄송하지만 지금 자리에 안 계십니다. 메모 남겨 드릴까요? || I'm sorry, they're not at their desk right now. Shall I take a message? || 지금, 자리, 메모=note
+dl: 손님 || 네, 한라상사 최민수가 전화했다고 전해 주세요. || Yes, please tell them Choi Minsu from Halla Corporation called. || 전화하다, 전하다
+dl: 딜노자 || 한라상사 최민수 님, 맞으십니까? 말씀 전해 드리겠습니다. || Mr. Choi Minsu from Halla Corporation, is that right? I'll pass on your message. || 맞다, 말씀
+sm: 전화는 "네, (회사)입니다"로 받고, 사람이 없으면 "지금 자리에 안 계십니다. 메모 남겨 드릴까요?"라고 합니다. || Answer with "네, (company)입니다". If the person is out, say "지금 자리에 안 계십니다. 메모 남겨 드릴까요?".
+qz: '이름'의 높임말은? || 성함
+qz: "잠시만 기다려 주세요."의 뜻은? || One moment, please
+qz: 윗사람이 없을 때 맞는 말은? 안 계십니다 / 없어요 || 안 계십니다
+qz: "Shall I take a message?"를 한국어로? || 메모 남겨 드릴까요?
+
+@ K3-Q-03 | 메신저와 이메일 | Messenger and Email | 2 | 낱말
+i: 회사에서 메신저와 이메일로 연락할 때 쓰는 말입니다. || Words for getting in touch by messenger and email at work.
+w: 메일 || email || 인터넷으로 보내는 편지
+e: 메일을 보냈습니다. || I sent an email. || 보내다
+e: 메일 확인하셨어요? || Did you see the email? || 확인하다
+e: 중요한 내용은 메신저보다 메일로 보내는 게 좋아요. || Important things are better sent by email than by messenger. || 중요하다, 내용=content, 메신저=messenger, 보다=than
+w: 첨부하다 || to attach || 메일에 파일을 붙이다
+e: 파일을 첨부했습니다. || I attached the file. || 파일=file
+e: 사진을 첨부해서 보내 주세요. || Please send it with the photo attached. || 사진, 보내다
+e: 파일을 첨부하는 것을 깜빡해서 다시 보냈습니다. || I forgot to attach the file, so I sent it again. || 깜빡하다=to forget for a moment, 다시
+w: 답장 || reply || 받은 글에 보내는 답
+e: 답장을 기다리겠습니다. || I'll wait for your reply. || 기다리다
+e: 답장이 늦어서 죄송합니다. || I'm sorry for the late reply. || 늦다, 죄송하다
+e: 메일을 받으면 하루 안에 답장을 보내요. || When I get an email, I reply within a day. || 받다, 하루, 안=within
+w: 전달하다 || to forward, to pass on || 받은 것을 다른 사람에게 보내다
+e: 메일을 전달했습니다. || I forwarded the email. || 메일
+e: 이 메일을 팀장님께 전달해 주세요. || Please forward this email to the team leader. || 팀장님
+e: 고객의 부탁을 담당자에게 전달했습니다. || I passed the client's request on to the person in charge. || 고객, 부탁, 담당자
+w: 단체방 || group chat || 여러 사람이 함께 쓰는 대화방
+e: 단체방에 올렸습니다. || I posted it in the group chat. || 올리다=to post
+e: 회사 단체방에 공지가 있어요. || There's a notice in the company group chat. || 회사, 공지=notice
+e: 퇴근한 뒤에는 단체방 알림을 꺼 둬요. || I turn off group chat notifications after work. || 퇴근하다, 뒤, 알림=notification, 끄다
+w: 참조 || CC (carbon copy) || 메일을 함께 받는 사람
+e: 팀장님을 참조로 넣으세요. || Put the team leader in CC. || 팀장님, 넣다
+e: 참조에 제 이름도 넣어 주세요. || Please CC me too. || 이름, 넣다
+e: 고객에게 메일을 보낼 때는 과장님을 참조로 넣어요. || When I email a client, I CC the manager. || 고객, 보내다, 과장님
+f: 확인 부탁드립니다 || Please check (it) || 봐 달라고 할 때
+e: 첨부 파일 확인 부탁드립니다. || Please check the attached file. || 첨부 파일=attached file
+e: 일정 확인 부탁드립니다. || Please check the schedule. || 일정
+e: 보고서를 보내 드립니다. 확인 부탁드립니다. || I'm sending you the report. Please check it. || 보고서=report, 보내다
+tp: 업무 메일은 "인사, 용건, 부탁, 끝인사" 차례로 짧게 씁니다. "안녕하세요, 과장님. 보고서를 보내 드립니다. 확인 부탁드립니다. 감사합니다. 샘 드림" || Write work emails briefly in this order: greeting, purpose, request, closing. "안녕하세요, 과장님. 보고서를 보내 드립니다. 확인 부탁드립니다. 감사합니다. 샘 드림"
+tp: 메시지를 읽었으면 "네, 확인했습니다"라고 꼭 답합니다. 읽고 답이 없으면 실례로 봅니다. || When you've read a message, always answer "네, 확인했습니다". Reading without replying is considered rude.
+tp: 메일 끝의 "○○ 드림"은 '○○가 보냅니다'라는 공손한 말입니다. || "○○ 드림" at the end of an email is a polite way of saying "from ○○".
+pr: 받는 사람 To || 참조 CC
+dl: 김 과장 || 톰 씨, 어제 제가 보낸 메일 받았어요? || Tom, did you get the email I sent yesterday? || 어제, 메일, 받다
+dl: 톰 || 네, 받았습니다. 그런데 첨부 파일이 없었습니다. || Yes, I did. But there was no attachment. || 그런데, 첨부 파일=attached file
+dl: 김 과장 || 아, 그래요? 지금 다시 보낼게요. || Oh, really? I'll send it again now. || 지금, 다시
+dl: 톰 || 감사합니다. 받으면 바로 답장드리겠습니다. || Thank you. I'll reply as soon as I get it. || 받다, 바로, 답장
+sm: 메일에 파일을 첨부하고 "확인 부탁드립니다"라고 씁니다. 받으면 답장을 보내고, 필요한 사람에게 전달합니다. || Attach files to an email and write "확인 부탁드립니다". Reply when you receive one, and forward it to those who need it.
+qz: "to attach"를 한국어로? || 첨부하다
+qz: 받은 메일에 보내는 답은? 답장 / 참조 || 답장
+qz: "확인 부탁드립니다."의 뜻은? || Please check (it)
+qz: 여러 사람이 함께 쓰는 대화방은? || 단체방
+
+@ K3-Q-04 | 일정과 회의 | Schedules and Meetings | 2 | 낱말
+i: 회의와 약속, 출장 같은 일정을 잡고 바꿀 때 쓰는 말입니다. || Words for setting and changing meetings, appointments and business trips.
+w: 일정 || schedule || 정해 놓은 할 일과 때
+e: 내일 일정이 어떻게 돼요? || What's your schedule tomorrow? || 내일, 어떻게
+e: 일정이 바뀌었습니다. || The schedule has changed. || 바뀌다
+e: 다음 주 일정을 표로 만들어서 보냈습니다. || I made a table of next week's schedule and sent it. || 다음 주, 표=table, chart, 만들다, 보내다
+w: 회의 || meeting || 모여서 의논하는 일
+e: 세 시에 회의가 있습니다. || There's a meeting at three. || 시
+e: 회의가 길어졌어요. || The meeting ran long. || 길어지다=to get longer
+e: 월요일 아침마다 팀 회의를 해요. || We have a team meeting every Monday morning. || 월요일, 아침, -마다=each, 팀=team
+w: 미루다 || to postpone || 정한 때를 뒤로 옮기다
+e: 회의를 내일로 미뤘어요. || I postponed the meeting to tomorrow. || 내일
+e: 약속을 한 시간 미룰 수 있을까요? || Could we push the appointment back an hour? || 약속, 시간
+e: 할 일을 자꾸 미루면 나중에 힘들어요. || If you keep putting work off, it's hard later. || 자꾸=repeatedly, 나중=later, 힘들다
+w: 취소하다 || to cancel || 하기로 한 것을 없애다
+e: 회의가 취소됐어요. || The meeting was canceled. || 회의
+e: 예약을 취소했습니다. || I canceled the reservation. || 예약
+e: 갑자기 취소하면 미안하니까 미리 말해요. || It's rude to cancel suddenly, so I tell people in advance. || 갑자기, 미안하다, 미리, 말하다
+w: 출장 || business trip || 일 때문에 다른 곳에 감
+e: 다음 주에 출장을 가요. || I'm going on a business trip next week. || 다음 주
+e: 부장님은 부산 출장 중이세요. || The department head is on a business trip to Busan. || 부장님, 부산=Busan, 중=in the middle of
+e: 출장에서 쓴 돈은 영수증을 모아서 내요. || For money spent on a business trip, I collect the receipts and hand them in. || 쓰다=to use, 돈, 영수증, 모으다=to save up
+w: 회의록 || meeting minutes || 회의 내용을 적은 글
+e: 회의록을 썼어요. || I wrote the minutes. || 쓰다=to write
+e: 회의록을 단체방에 올렸습니다. || I posted the minutes in the group chat. || 단체방, 올리다=to post
+e: 신입 사원이 회의록을 쓰는 회사가 많아요. || In many companies, new employees write the minutes. || 신입 사원, 회사, 많다
+f: 시간 괜찮으십니까? || Is the time all right for you? || 때가 맞는지 물을 때
+e: 내일 오후 두 시, 시간 괜찮으십니까? || Is two o'clock tomorrow afternoon all right for you? || 내일, 오후
+e: 금요일 오전에 시간 괜찮으십니까? || Are you free on Friday morning? || 금요일, 오전
+e: 회의를 삼십 분 미루고 싶은데 시간 괜찮으십니까? || I'd like to push the meeting back thirty minutes. Is that all right? || 회의, 분, 미루다
+tp: 일정은 "날짜, 요일, 시간, 장소" 차례로 말합니다. "15일 금요일 오후 두 시, 3층 회의실입니다." || Give schedules in the order date, day, time, place: "15일 금요일 오후 두 시, 3층 회의실입니다."
+tp: 회의에는 5분쯤 먼저 가고, 늦을 것 같으면 미리 알립니다. 한국 회사는 약속 시간을 엄격하게 지킵니다. || Go to meetings about five minutes early, and let people know in advance if you'll be late. Korean companies are strict about time.
+tp: "회의 중"은 지금 회의하고 있다는 뜻입니다. 통화 중, 출장 중, 휴가 중처럼 씁니다. || "회의 중" means "in a meeting right now". It works the same way in 통화 중 (on a call), 출장 중 (on a business trip) and 휴가 중 (on vacation).
+pr: 미루다 to postpone || 취소하다 to cancel
+dl: 이 팀장 || 마리아 씨, 내일 일정이 어떻게 돼요? || Maria, what's the schedule tomorrow? || 내일, 일정
+dl: 마리아 || 오전 열 시에 팀 회의가 있고, 오후 두 시에 고객 회의가 있습니다. || There's a team meeting at 10 a.m. and a client meeting at 2 p.m. || 오전, 팀=team, 회의, 오후, 고객
+dl: 이 팀장 || 고객 회의는 세 시로 미뤄 주세요. || Please push the client meeting back to three. || 미루다
+dl: 마리아 || 네, 고객에게 시간이 괜찮은지 물어보겠습니다. || Yes, I'll ask the client if that time is all right. || 시간, 괜찮다, 물어보다
+dl: 이 팀장 || 그리고 회의록도 부탁해요. || And please take the minutes too. || 회의록, 부탁하다
+sm: 일정은 날짜, 시간, 장소 차례로 말합니다. 회의를 미루거나 취소할 때는 미리 알립니다. || Give a schedule as date, time, place. Let people know in advance when you postpone or cancel a meeting.
+qz: "business trip"을 한국어로? || 출장
+qz: 정한 때를 뒤로 옮기는 것은? 미루다 / 취소하다 || 미루다
+qz: 회의 내용을 적은 글은? || 회의록
+qz: "일정이 바뀌었습니다."의 뜻은? || The schedule has changed.
+
+@ K3-Q-05 | 서류와 결재 | Documents and Approval | 2 | 낱말
+i: 회사에서 다루는 서류의 이름과, 윗사람의 허락을 받는 일에 대한 말입니다. || Names of work documents and words about getting approval from your boss.
+w: 보고서 || report || 일의 내용과 결과를 적은 글
+e: 보고서를 썼습니다. || I wrote the report. || 쓰다=to write
+e: 보고서를 내일까지 내세요. || Hand in the report by tomorrow. || 내일, 까지=until, by, 내다=to hand in
+e: 보고서는 짧고 분명하게 쓰는 것이 좋아요. || It's best to write reports short and clear. || 짧다, 분명하다=to be clear, 좋다
+w: 견적서 || quotation, estimate || 값이 얼마인지 미리 적은 서류
+e: 견적서를 받았습니다. || I received the quotation. || 받다
+e: 견적서를 보내 주시겠습니까? || Could you send me a quotation? || 보내다
+e: 세 회사에서 견적서를 받아서 값을 견주었습니다. || I got quotations from three companies and compared the prices. || 회사, 값=price, 견주다=to compare
+w: 결재 || approval (by a superior) || 윗사람이 서류를 보고 허락함
+e: 결재를 받았습니다. || I got approval. || 받다
+e: 팀장님 결재가 필요해요. || We need the team leader's approval. || 팀장님, 필요하다
+e: 결재가 나면 바로 주문하겠습니다. || I'll place the order as soon as it's approved. || 나다=to come out, 바로, 주문하다
+w: 제출하다 || to submit || 서류를 내다
+e: 서류를 제출했습니다. || I submitted the documents. || 서류
+e: 금요일까지 제출하세요. || Submit it by Friday. || 금요일, 까지=until, by
+e: 출장 보고서는 다녀와서 일주일 안에 제출해요. || Trip reports are submitted within a week of returning. || 출장, 다녀오다=to go and come back, 일주일, 안=within
+w: 작성하다 || to write up, to fill out || 서류나 글을 만들다
+e: 신청서를 작성했습니다. || I filled out the application form. || 신청서
+e: 회의록을 작성해 주세요. || Please write up the minutes. || 회의록
+e: 계약서를 한국어와 영어로 작성했습니다. || We drew up the contract in Korean and English. || 계약서=contract, 한국어, 영어
+w: 양식 || form, template || 정해진 서류 모양
+e: 양식이 어디에 있어요? || Where is the form? || 어디
+e: 이 양식에 맞춰 써 주세요. || Please write it using this template. || 맞추다=to fit, to match, 쓰다=to write
+e: 보고서 양식은 회사 공유 폴더에 있어요. || The report template is in the company's shared folder. || 보고서, 공유 폴더=shared folder
+tp: "-서"는 글로 쓴 서류라는 뜻입니다. 보고서, 견적서, 계약서, 신청서, 이력서. || "-서" means a written document: 보고서, 견적서, 계약서, 신청서, 이력서.
+tp: "결재"는 윗사람이 서류를 허락하는 것이고 "결제"는 돈을 내는 것입니다. 소리는 거의 같고 뜻이 다릅니다. || "결재" is a superior approving a document; "결제" is paying money. They sound almost the same but mean different things.
+tp: 회사 돈을 쓰면 영수증을 꼭 받으세요. 영수증이 없으면 돈을 돌려받지 못할 수 있습니다. || Always get a receipt when you spend company money. Without one, you may not be reimbursed.
+pr: 결재 approval || 결제 payment
+pr: 작성하다 to write up || 제출하다 to submit
+dl: 김 과장 || 비샬 씨, 견적서 왔어요? || Bishal, has the quotation arrived? || 견적서
+dl: 비샬 || 네, 두 회사에서 받았습니다. 지금 보고서를 작성하고 있습니다. || Yes, I got them from two companies. I'm writing the report now. || 회사, 받다, 보고서, 작성하다
+dl: 김 과장 || 다 쓰면 팀장님 결재를 받으세요. || When you've finished, get the team leader's approval. || 다, 쓰다=to write, 팀장님, 결재
+dl: 비샬 || 네, 오늘 안에 제출하겠습니다. 양식은 지난번 것을 쓰면 될까요? || Yes, I'll submit it today. May I use the same template as last time? || 오늘, 제출하다, 양식, 지난번=last time
+dl: 김 과장 || 네, 그걸로 하세요. || Yes, use that one. || 그것
+sm: 서류는 양식에 맞춰 작성해서 제출하고, 윗사람의 결재를 받습니다. || Write documents using the template, submit them, and get your boss's approval.
+qz: "report"를 한국어로? || 보고서
+qz: 윗사람이 서류를 허락하는 것은? 결재 / 결제 || 결재
+qz: "서류를 제출했습니다."의 뜻은? || I submitted the documents.
+qz: 정해진 서류 모양은? 양식 / 견적서 || 양식
+
+@ K3-Q-06 | 회의에서 말하기 | Speaking in Meetings | 2 | 표현
+i: 회의에서 의견을 말하고 묻는 말입니다. 짧게라도 말해 보세요. || Phrases for giving opinions and asking questions in meetings. Try to say something, even if it's short.
+w: 안건 || agenda item || 회의에서 이야기할 일
+e: 오늘 안건은 두 가지입니다. || There are two items on today's agenda. || 오늘, 가지=kinds
+e: 첫 번째 안건부터 이야기합시다. || Let's start with the first item. || 첫 번째=first, 부터=from, 이야기하다
+e: 회의 전에 안건을 메일로 받았어요. || I got the agenda by email before the meeting. || 회의, 전=before, 메일=email, 받다
+w: 찬성하다 || to agree, to be in favor || 좋다고 뜻을 같이하다
+e: 저는 찬성합니다. || I agree. || 저
+e: 모두 찬성했어요. || Everyone was in favor. || 모두
+e: 그 의견에 찬성하지만 돈이 걱정입니다. || I agree with that idea, but I'm worried about the cost. || 의견, 돈, 걱정
+w: 반대하다 || to disagree, to oppose || 좋지 않다고 맞서다
+e: 저는 반대합니다. || I disagree. || 저
+e: 반대하는 사람이 없어요. || No one is against it. || 사람, 없다
+e: 반대할 때는 까닭을 같이 말하세요. || When you disagree, give your reason too. || 때, 까닭=reason, 같이, 말하다
+w: 결정하다 || to decide || 어떻게 할지 정하다
+e: 날짜를 결정했어요. || We decided on the date. || 날짜
+e: 아직 결정하지 못했어요. || We haven't been able to decide yet. || 아직, 못
+e: 오늘 결정한 것을 회의록에 써 주세요. || Please put what we decided today in the minutes. || 오늘, 회의록, 쓰다=to write
+f: 제 생각에는 || In my opinion || 의견을 말하기 시작할 때
+e: 제 생각에는 이 방법이 더 좋습니다. || In my opinion, this way is better. || 방법, 더, 좋다
+e: 제 생각에는 시간이 더 필요합니다. || I think we need more time. || 시간, 필요하다
+e: 제 생각에는 고객에게 먼저 물어보는 것이 좋겠습니다. || I think it would be better to ask the client first. || 고객, 먼저, 물어보다
+f: 질문이 있습니다 || I have a question || 물어보고 싶을 때
+e: 저, 질문이 있습니다. || Excuse me, I have a question. || 저
+e: 질문이 하나 있습니다. 말씀드려도 될까요? || I have one question. May I ask it? || 하나, 말씀드리다=to tell (humble)
+e: 질문이 있습니다. 마감은 언제입니까? || I have a question. When is the deadline? || 마감=deadline, 언제
+f: 한 가지 말씀드려도 될까요? || May I say one thing? || 말할 차례를 얻을 때
+e: 죄송하지만 한 가지 말씀드려도 될까요? || Excuse me, may I say one thing? || 죄송하다
+e: 그 일에 대해 한 가지 말씀드려도 될까요? || May I say one thing about that? || 일, 에 대해=about
+e: 끝나기 전에 한 가지 말씀드려도 될까요? || May I say one thing before we finish? || 끝나다, 전=before
+tp: 다른 의견은 "좋은 의견입니다. 그런데 제 생각은 조금 다릅니다"처럼 먼저 받아 주고 말하면 부드럽습니다. || A different opinion sounds softer if you first acknowledge the other one: "좋은 의견입니다. 그런데 제 생각은 조금 다릅니다."
+tp: 회의에서 아무 말도 안 하면 의견이 없는 사람으로 보일 수 있습니다. "저도 찬성합니다"처럼 짧게라도 말해 보세요. || If you say nothing in a meeting, people may think you have no opinion. Try saying even something short like "저도 찬성합니다".
+pr: 찬성하다 to agree || 반대하다 to disagree
+dl: 이 팀장 || 다음 안건은 행사 날짜입니다. 의견 있어요? || The next item is the date of the event. Any opinions? || 다음, 안건, 행사, 날짜, 의견
+dl: 아이샤 || 한 가지 말씀드려도 될까요? || May I say one thing? || 가지=kinds, 말씀드리다=to tell (humble)
+dl: 이 팀장 || 네, 말해 보세요. || Yes, go ahead. || 말하다
+dl: 아이샤 || 제 생각에는 시험 기간을 피하는 것이 좋겠습니다. 학생들이 많이 오니까요. || I think we should avoid the exam period, since many students come. || 시험 기간, 피하다=to avoid, 학생, 많이
+dl: 이 팀장 || 좋은 의견이에요. 그럼 5월 둘째 주로 결정합시다. || Good point. Then let's decide on the second week of May. || 의견, 그럼, 둘째=second, 주=week, 결정하다
+sm: 의견은 "제 생각에는"으로 시작하고, 물을 때는 "질문이 있습니다"라고 합니다. 찬성과 반대는 까닭과 함께 말합니다. || Start an opinion with "제 생각에는" and a question with "질문이 있습니다". Give a reason when you agree or disagree.
+qz: "to decide"를 한국어로? || 결정하다
+qz: "찬성하다"의 반대말은? || 반대하다
+qz: "제 생각에는"의 뜻은? || In my opinion
+qz: 회의에서 이야기할 일은? 안건 / 양식 || 안건
+
+@ K3-O-01 | 안전 표지와 대피 | Safety Signs and Evacuation | 1 | 낱말
+i: 건물에 붙어 있는 안전 표지와 불이 났을 때 쓰는 말입니다. 읽고 바로 뜻을 알아야 합니다. || Safety signs in buildings and words for when there is a fire. You should understand them at a glance.
+w: 비상구 || emergency exit || 위급할 때 나가는 문
+e: 비상구가 어디예요? || Where is the emergency exit? || 어디
+e: 비상구는 복도 끝에 있어요. || The emergency exit is at the end of the hallway. || 복도=hallway, 끝
+e: 비상구 앞에 물건을 두면 안 돼요. || You must not leave things in front of the emergency exit. || 앞, 물건, 두다=to put, to leave
+w: 소화기 || fire extinguisher || 불을 끄는 기구
+e: 소화기가 어디에 있어요? || Where is the fire extinguisher? || 어디
+e: 소화기 쓰는 법을 배웠어요. || I learned how to use a fire extinguisher. || 쓰다=to use, 법=way, method, 배우다
+e: 층마다 소화기가 있는 곳을 알아 두세요. || Know where the fire extinguisher is on each floor. || 층, -마다=each, 곳, 알다
+w: 대피하다 || to evacuate || 위험한 곳에서 안전한 곳으로 피하다
+e: 빨리 대피하세요. || Evacuate quickly. || 빨리
+e: 계단으로 대피했어요. || We evacuated by the stairs. || 계단
+e: 불이 나면 엘리베이터를 타지 말고 계단으로 대피하세요. || In a fire, don't take the elevator. Evacuate by the stairs. || 불이 나다, 엘리베이터, 타다, 계단
+w: 출입 금지 || no entry || 들어가면 안 됨
+e: 여기는 출입 금지예요. || This is a no-entry area. || 여기
+e: 관계자 외 출입 금지 || Authorized personnel only || 관계자=person concerned, 외=except
+e: 공사 중이라서 3층은 출입 금지예요. || The third floor is closed because of construction. || 공사=construction, 중=in the middle of, 층
+w: 금연 || no smoking || 담배를 피우면 안 됨
+e: 이 건물은 금연이에요. || This is a no-smoking building. || 건물
+e: 금연 구역 || No-smoking area || 구역=area
+e: 금연 건물이라서 담배는 밖의 흡연 구역에서 피워요. || It's a no-smoking building, so people smoke in the smoking area outside. || 담배, 밖, 흡연 구역=smoking area, 피우다=to smoke
+w: 주의 || caution || 조심함
+e: 미끄럼 주의 || Caution: slippery floor || 미끄럼=slipping
+e: 계단에서는 주의하세요. || Be careful on the stairs. || 계단
+e: '머리 조심' 표지가 있는 곳에서는 주의해서 걸어요. || Walk carefully where there's a "watch your head" sign. || 머리, 조심=care, 표지=sign, 걷다
+tp: 표지의 색으로도 뜻을 압니다. 빨간색은 "금지", 노란색은 "주의·경고", 파란색은 "꼭 하라는 지시", 초록색은 "안내(비상구, 구급함)"입니다. || Colors carry meaning too: red is "prohibited", yellow is "caution/warning", blue is "you must do this", and green is "information (exit, first aid)".
+tp: "~ 금지"는 하면 안 된다, "~ 주의"는 조심하라는 뜻입니다. 촬영 금지, 주차 금지, 감전 주의. || "~ 금지" means it is not allowed, and "~ 주의" means be careful: 촬영 금지 (no photos), 주차 금지 (no parking), 감전 주의 (danger: electric shock).
+tp: 불이 나면 "불이야!"라고 크게 알리고 119에 전화합니다. 젖은 수건으로 코와 입을 막고 낮은 자세로 나갑니다. || In a fire, shout "불이야!" and call 119. Cover your nose and mouth with a wet towel and stay low as you leave.
+pr: 금지 not allowed || 주의 be careful
+dl: 안내 방송 || 화재가 발생했습니다. 직원 여러분은 비상구로 대피해 주십시오. || A fire has broken out. All staff, please evacuate through the emergency exits. || 화재=fire, 발생하다=to occur, 직원, 여러분=everyone, 비상구
+dl: 존 || 민하 씨, 비상구가 어디예요? || Minha, where is the emergency exit? || 비상구, 어디
+dl: 민하 || 복도 끝이에요. 엘리베이터는 타면 안 돼요. || At the end of the hallway. We can't take the elevator. || 복도=hallway, 끝, 엘리베이터, 타다
+dl: 존 || 알겠어요. 계단으로 갑시다. || OK. Let's take the stairs. || 계단, 가다
+sm: 불이 나면 엘리베이터를 타지 않고 비상구와 계단으로 대피합니다. "금지"는 하면 안 되는 것, "주의"는 조심할 것입니다. || In a fire, don't use the elevator; evacuate through the emergency exit and stairs. "금지" means not allowed and "주의" means be careful.
+qz: "emergency exit"를 한국어로? || 비상구
+qz: 불을 끄는 기구는? 소화기 / 복사기 || 소화기
+qz: 불이 나면 어디로 대피해요? 계단 / 엘리베이터 || 계단
+qz: "출입 금지"의 뜻은? || no entry
