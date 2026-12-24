@@ -212,3 +212,4 @@ Jey set this path from the lessons you have studied. Tap the underlined words to
 Studied (over 1 minute, or ticked) | 已学（超过 1 分钟或已打勾） | Đã học (hơn 1 phút hoặc đã đánh dấu) | လေ့လာပြီး (၁ မိနစ်ကျော် သို့မဟုတ် ခြစ်ထား) | O‘rganilgan (1 daqiqadan ko‘p yoki belgilangan) | পড়া হয়েছে (১ মিনিটের বেশি বা টিক দেওয়া) | पढिएको (१ मिनेटभन्दा बढी वा टिक लगाएको) | Үзсэн (1 минутаас дээш эсвэл тэмдэглэсэн) | पढ़ा हुआ (1 मिनट से ज़्यादा या टिक किया) | ຮຽນແລ້ວ (ເກີນ 1 ນາທີ ຫຼື ໝາຍແລ້ວ)
 Lesson you were on | 上次学习的课 | Bài đang học | လက်ရှိ သင်ခန်းစာ | Oxirgi ochilgan dars | যে পাঠে ছিলেন | हेरिरहेको पाठ | Сүүлд үзэж байсан хичээл | जिस पाठ पर थे | ບົດທີ່ກຳລັງຮຽນ
 {n} / {t} lessons | {n} / {t} 课 | {n} / {t} bài | {n} / {t} သင်ခန်းစာ | {n} / {t} dars | {n} / {t}টি পাঠ | {n} / {t} पाठ | {n} / {t} хичээл | {n} / {t} पाठ | {n} / {t} ບົດ
+Known | 已会 | Đã biết | သိပြီး | Bilaman | জানা | थाहा छ | Мэддэг | आता है | ຮູ້ແລ້ວ

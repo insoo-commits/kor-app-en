@@ -12,6 +12,9 @@ function rvKnown(r){ return rvKeys(r).some(k => (S.star || {})[k]); }
 /* v1.171.1 (RYU 2026-12-17, = SW v1.202.1): ★ (click or V) changes the button, the row and the counts in place — no redraw, so 묶음/연속 keeps its playing
    line and shade, and with "Hide known words" a ★ row stays (faded) until the next redraw / next visit (RYU "곧바로 사라지지 않도록") */
 var RVSUMF = null;
+/* v1.215.0 (RYU 2026-12-24 "종합정리 뒤에 몇 개의 단어 중 몇 개가 별표 처리되었는지 숫자로", = SW v1.236.0): "★ known/all" of a group review, from the ★ list and the word counts in META.rvn (no area data needed) */
+function rvLv(code){ const [k, n] = rvTag(code).slice(2).split("/").map(Number); return !k ? "r0" : k < n ? "r1" : "r2"; }   // r2 every word ★ = green, r1 some = orange, r0 none = purple (RYU)
+function rvTag(code){ const N = (META.rvn || {})[code] || 0, sb = subOf(code), W = new Set(); for (const k in S.star || {}){ const c = k.split("::")[0]; if (byCode.has(c) && subOf(c) === sb) W.add(k.slice(c.length + 2)); } return "★ " + Math.min(W.size, N) + "/" + N; }
 function rvStar(r, btn){ const on = rvKnown(r); S.star = S.star || {}; rvKeys(r).forEach((k, i) => { if (on) delete S.star[k]; else S.star[k] = [r[0], r[1], r[2], r[4][i]]; }); save(); drawMine();
   if (!btn){ render(); return; }
   btn.classList.toggle("on", !on); btn.textContent = on ? "☆" : "★"; btn.setAttribute("aria-pressed", on ? "false" : "true"); const rr = btn.closest(".rr"); if (rr) rr.classList.toggle("known", !on);

@@ -298,3 +298,15 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
 #guide .gpq.here{animation:gphere .7s ease-in-out .35s 2}
 @keyframes gphere{50%{transform:scale(1.28);box-shadow:0 0 0 7px color-mix(in srgb,var(--lc) 34%,transparent)}}
 @media (prefers-reduced-motion:reduce){#guide .gpq.here{animation:none}}
+
+/* v1.215.0 RYU 2026-12-24 (= SpeakWorld v1.236.0): group review = ★ known / all words (no ✓), here and in the Other lessons list */
+#guide .gpq.rv{width:auto;min-width:28px;padding:0 7px;display:inline-flex;align-items:center;gap:5px}
+#guide .gpq.rv small{font-size:11.5px;font-weight:700;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+#app #bsel #bselList .ddrn{flex:none;font-size:.86em;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+/* box colour (RYU 2026-12-24): every word ★ = green, some = orange, none = purple */
+#guide,#bselList{--r2:#1E9E57;--r1:#C2600A;--r0:#93306F}html[data-theme=dark] :is(#guide,#bselList){--r2:#5FD08F;--r1:#F0A04B;--r0:#DE8BC2}
+#guide .r2{--rc:var(--r2)}#guide .r1{--rc:var(--r1)}#guide .r0{--rc:var(--r0)}
+#guide .gpq.rv{border-style:solid;border-color:color-mix(in srgb,var(--rc) 60%,transparent);background:color-mix(in srgb,var(--rc) 13%,var(--sheet));color:var(--rc)}
+#guide .gpq.rv.cur{border-color:var(--gac)}#guide .gpq.rv:hover{background:var(--hvb);border-color:var(--hve);color:var(--hvt)}
+#guide .rvk .lg{border-color:color-mix(in srgb,var(--rc) 60%,transparent);background:color-mix(in srgb,var(--rc) 13%,var(--sheet))}#guide .rvk .lg+.lg,#guide .rvk .lg:not(:first-child){margin-left:6px}
+html body #app#app#app #bselList .ddrn.r2{color:var(--r2)!important}html body #app#app#app #bselList .ddrn.r1{color:var(--r1)!important}html body #app#app#app #bselList .ddrn.r0{color:var(--r0)!important}
