@@ -151,7 +151,7 @@ side, direction	ທາງ, ດ້ານ
 to be good at	ເກັ່ງ, ເຮັດໄດ້ດີ
 Words for answering and for when you didn't understand. These are the most needed words when you start somewhere new.	ຄຳຕອບ ແລະ ຄຳເວົ້າເວລາຟັງບໍ່ເຂົ້າໃຈ. ເປັນຄຳທີ່ຈຳເປັນທີ່ສຸດເມື່ອເລີ່ມເຮັດວຽກ.
 yes	ເຈົ້າ (ຄຳຕອບຮັບ)
-Yes, that's right.	ລູກຄ້າ
+Yes, that's right.	ແມ່ນ, ຖືກແລ້ວ.
 to be right, to be correct	ຖືກ, ແມ່ນ
 Yes, I understand.	ເຈົ້າ, ເຂົ້າໃຈແລ້ວ.
 Yes, I'm going now.	ເຈົ້າ, ໄປດຽວນີ້.
@@ -235,7 +235,7 @@ It hurts	ເຈັບ
 I have a headache.	ເຈັບຫົວ.
 head	ຫົວ
 I have a stomachache.	ເຈັບທ້ອງ.
-stomach, belly	ເຮືອ
+stomach, belly	ທ້ອງ
 Where does it hurt?	ເຈັບບ່ອນໃດ?
 where (subject)	ບ່ອນໃດ
 It's hard, I'm worn out	ເໜື່ອຍ, ຍາກ
@@ -279,7 +279,7 @@ this (thing)	ອັນນີ້
 This one, please.	ເອົາອັນນີ້.
 This is good.	ອັນນີ້ດີ.
 This is mine.	ອັນນີ້ແມ່ນຂອງຂ້ອຍ.
-Sam, where are you going?	ລຸ້ນພີ່
+Sam, where are you going?	ແຊມ, ໄປໃສ?
 market	ຕະຫຼາດ
 fruit	ໝາກໄມ້
 Words for family members. The words for older brother and sister change depending on whether the speaker is a man or a woman.	ຄຳເອີ້ນຄົນໃນຄອບຄົວ. ຄຳເອີ້ນອ້າຍເອື້ອຍຈະຕ່າງກັນຕາມເພດຂອງຜູ້ເວົ້າ.
@@ -290,7 +290,7 @@ I called my father.	ໂທຫາພໍ່.
 to (a person, polite)	ໃຫ້, ກັບ (ຄົນ, ສຸພາບ)
 to call (on the phone)	ໂທ
 It was my father's birthday, so I made a video call.	ວັນເກີດພໍ່ ເລີຍໂທວິດີໂອ.
-video	ສູງກວ່າສູນອົງສາ
+video	ວິດີໂອ
 phone call	ໂທລະສັບ
 mother	ແມ່
 I miss my mother.	ຄິດຮອດແມ່.
@@ -437,7 +437,7 @@ My older sister has long hair.	ເອື້ອຍຜົມຍາວ.
 My hair is long, so I tie it up.	ຜົມຍາວເລີຍມັດໄວ້.
 to tie	ມັດ
 to cook	ແຕ່ງກິນ
-to look (a certain way)	ມີ, ເກີດຂຶ້ນ
+to look (a certain way)	ມີໜ້າຕາ (ແບບໃດໜຶ່ງ)
 big	ໃຫຍ່
 kind	ໃຈດີ
 The shop owner is kind.	ເຈົ້າຂອງຮ້ານໃຈດີ.
@@ -491,7 +491,7 @@ She is a warm person.	ເປັນຄົນອ່ອນໂຍນ.
 impatient, in a hurry	ໃຈຮ້ອນ, ຮີບຮ້ອນ
 He is impatient.	ເປັນຄົນໃຈຮ້ອນ.
 Don't rush.	ຢ່າຮີບຮ້ອນ.
-What is Sam like?	ອາຈານ
+What is Sam like?	ແຊມເປັນແນວໃດ?
 how, what like	ເປັນແນວໃດ
 very	ຫຼາຍ
 Words about friends, neighbors and making friends.	ຄຳສັບກ່ຽວກັບໝູ່, ເພື່ອນບ້ານ ແລະ ການຄົບຫາ.
@@ -526,7 +526,7 @@ Let me briefly introduce myself.	ຂໍແນະນຳໂຕເອງສັ້�
 close (friends)	ສະໜິດ
 We are very close.	ພວກເຮົາສະໜິດກັນຫຼາຍ.
 I have a close friend in Korea.	ມີໝູ່ສະໜິດຢູ່ເກົາຫຼີ.
-one (1)	ວຽກ
+one (1)	ໜຶ່ງ (1)
 1st floor	ຊັ້ນ 1
 floor	ຊັ້ນ
 Exit 1	ທາງອອກເບີໜຶ່ງ
@@ -655,8 +655,8 @@ twenty-two (things)	ຊາວສອງອັນ
 I'm twenty years old.	ອາຍຸຊາວປີ.
 We have to move twenty boxes.	ຕ້ອງຍ້າຍແກັດຊາວແກັດ.
 to move (something)	ຍ້າຍ
-How many would you like?	ພະນັກງານ
-Three, please.	ຂ້ອຍ
+How many would you like?	ເອົາຈັກອັນ?
+Three, please.	ຂໍສາມອັນແດ່.
 How to say dates and days of the week. Korean goes from big to small: year, month, day.	ວິທີບອກວັນທີ ແລະ ວັນໃນອາທິດ. ພາສາເກົາຫຼີເວົ້າຈາກໃຫຍ່ຫານ້ອຍ: ປີ, ເດືອນ, ວັນທີ.
 Say dates in the order year, month, day.	ວັນທີເວົ້າຕາມລຳດັບ ປີ, ເດືອນ, ວັນທີ.
 year	ປີ
@@ -667,7 +667,7 @@ period	ໄລຍະເວລາ
 November	ເດືອນ 11
 What month is it?	ເດືອນຫຍັງ?
 I go on vacation in December.	ເດືອນສິບສອງໄປພັກ.
-day (date)	ວຽກ
+day (date)	ວັນທີ
 the 13th	ວັນທີ 13
 Today is the 20th.	ມື້ນີ້ວັນທີຊາວ.
 scholarship	ທຶນການສຶກສາ
@@ -692,7 +692,7 @@ Let's meet on Thursday.	ພົບກັນວັນພະຫັດ.
 Please finish it by Thursday.	ໃຫ້ແລ້ວພາຍໃນວັນພະຫັດ.
 to finish (something)	ເຮັດໃຫ້ແລ້ວ
 Please hand in the documents by Thursday.	ສົ່ງເອກະສານກ່ອນວັນພະຫັດ.
-to hand in, to submit	ຈ່າຍ
+to hand in, to submit	ສົ່ງ (ວຽກ, ເອກະສານ)
 Friday	ວັນສຸກ
 Let's meet on Friday evening.	ພົບກັນແລງວັນສຸກ.
 night	ກາງຄືນ
@@ -855,8 +855,8 @@ Do you have change?	ມີເງິນຍ່ອຍບໍ?
 Here is your change.	ນີ້ເງິນທອນ.
 Please check your change.	ກວດເງິນທອນເບິ່ງ.
 to check	ກວດ, ຢືນຢັນ
-It's 3,500 won.	ພະນັກງານ
-Your change is 1,500 won.	ພະນັກງານ
+It's 3,500 won.	ສາມພັນຫ້າຮ້ອຍວອນ.
+Your change is 1,500 won.	ເງິນທອນ ໜຶ່ງພັນຫ້າຮ້ອຍວອນ.
 Names of foods you often see at Korean restaurants and cafeterias.	ຊື່ອາຫານທີ່ພົບເລື້ອຍຢູ່ຮ້ານອາຫານເກົາຫຼີ ແລະ ໂຮງອາຫານບໍລິສັດ.
 A Korean meal is made of rice, soup and side dishes.	ຄາບເຂົ້າເກົາຫຼີປະກອບດ້ວຍເຂົ້າ, ແກງ ແລະ ກັບເຂົ້າ.
 Korean rice is not sticky rice, and you eat it with a spoon. Use chopsticks to pick up side dishes.	ເຂົ້າເກົາຫຼີບໍ່ແມ່ນເຂົ້າໜຽວ ແລະ ກິນດ້ວຍບ່ວງ. ໄມ້ຖູ່ໃຊ້ຄີບກັບເຂົ້າ.
@@ -900,7 +900,7 @@ self-service	ບໍລິການຕົນເອງ
 to take (away)	ເອົາໄປ
 I ate gimbap for lunch.	ຕອນທ່ຽງກິນກິມບັບ.
 Two rolls of gimbap, please.	ຂໍກິມບັບ 2 ກ້ອນ.
-roll (counter for gimbap)	ແຖວ
+roll (counter for gimbap)	ກ້ອນ (ຄຳນັບກິມບັບ)
 I pack gimbap when I go on a picnic.	ຕອນໄປປິກນິກ ຫໍ່ກິມບັບ.
 to pack, to wrap	ຫຸ້ມຫໍ່
 samgyeopsal (grilled pork belly)	ຊຳກຽບຊານ (ໝູສາມຊັ້ນປີ້ງ)
@@ -966,9 +966,9 @@ soju (Korean liquor)	ໂຊຈູ (ເຫຼົ້າເກົາຫຼີ)
 Soju is strong.	ໂຊຈູແຮງ.
 strong (drink)	ແຮງ, ເຂັ້ມ
 I can't drink soju.	ຂ້ອຍດື່ມໂຊຈູບໍ່ໄດ້.
-What would you like?	ພະນັກງານ
+What would you like?	ຮັບຫຍັງດີ?
 iced	ເຢັນ (ໃສ່ນ້ຳກ້ອນ)
-For here?	ພະນັກງານ
+For here?	ກິນຢູ່ນີ້ບໍ?
 to eat, to drink (polite)	ກິນ (ສຸພາບ)
 Words for calling the staff and ordering food at a Korean restaurant.	ຄຳເວົ້າທີ່ໃຊ້ເອີ້ນພະນັກງານ ແລະ ສັ່ງອາຫານຢູ່ຮ້ານອາຫານເກົາຫຼີ.
 order	ການສັ່ງ (ອາຫານ)
@@ -987,7 +987,7 @@ to be left over	ເຫຼືອ
 menu	ເມນູ
 Please show me the menu.	ຂໍເບິ່ງເມນູແດ່.
 This restaurant has a lot of dishes.	ຮ້ານນີ້ມີເມນູຫຼາຍ.
-restaurant, place	ເຮືອນ
+restaurant, place	ຮ້ານ
 more	ຕື່ມ, ອີກ
 Would you like more water?	ເອົານ້ຳຕື່ມບໍ່?
 Could I have more side dishes?	ຂໍເຄື່ອງຂ້າງຕື່ມໄດ້ບໍ?
@@ -999,18 +999,18 @@ noodles	ເສັ້ນ
 One more bowl of rice, please.	ຂໍເຂົ້າອີກ 1 ຖ້ວຍ.
 Please put your dishes at the return counter.	ວາງຖ້ວຍໄວ້ບ່ອນສົ່ງຄືນ.
 Excuse me (to call staff)	ຄຳເອີ້ນພະນັກງານ (ຄ້າຍກັບ "ຂໍໂທດເດີ")
-Excuse me, I'd like to order.	ລູກຄ້າ
+Excuse me, I'd like to order.	ຂໍໂທດ, ຂໍສັ່ງອາຫານແດ່.
 Excuse me, the menu, please.	ຂໍໂທດເດີ, ຂໍເມນູແດ່.
 Excuse me, a wet towel, please.	ຂໍໂທດ, ຂໍຜ້າເຊັດມືແດ່.
 wet towel	ຜ້າເຊັດມື
 please give me	ຂໍ…ແດ່
 One small plate, please.	ຂໍຈານແບ່ງອັນໜຶ່ງ.
 small plate (for sharing)	ຈານແບ່ງ
-Welcome. How many people?	ພະນັກງານ
-Two people.	ລູກຄ້າ
-Yes, what would you like?	ພະນັກງານ
-Yes, certainly.	ພະນັກງານ
-And some more water, please.	ລູກຄ້າ
+Welcome. How many people?	ຍິນດີຕ້ອນຮັບ. ມາຈັກທ່ານ?
+Two people.	ສອງຄົນ.
+Yes, what would you like?	ເຈົ້າ, ຮັບຫຍັງດີ?
+Yes, certainly.	ເຈົ້າ, ເຂົ້າໃຈແລ້ວ.
+And some more water, please.	ແລະ ຂໍນ້ຳຕື່ມອີກໜ້ອຍໜຶ່ງແດ່.
 Words for the taste and temperature of food.	ຄຳສັບບອກລົດຊາດ ແລະ ຄວາມຮ້ອນເຢັນຂອງອາຫານ.
 The coffee is sweet.	ກາເຟຫວານ.
 The watermelon is sweet.	ໝາກໂມຫວານ.
@@ -1024,7 +1024,7 @@ The kimchi is sour.	ກິມຈິສົ້ມ.
 The milk went bad, so it tastes sour.	ນົມບູດ ລົດຊາດສົ້ມ.
 to go bad, to spoil	ເສຍ, ບູດ
 taste	ລົດຊາດ
-bitter	ຂຽນ
+bitter	ຂົມ
 The medicine is bitter.	ຢາຂົມ.
 medicine	ຢາ
 The coffee is too bitter.	ກາເຟຂົມໂພດ.
@@ -1068,7 +1068,7 @@ At Korean restaurants, you don't pay at the table. You pay at the counter when y
 There is no tipping in Korea. Tax is included in the price.	ຢູ່ເກົາຫຼີບໍ່ມີການໃຫ້ທິບ. ລາຄາລວມພາສີແລ້ວ.
 card	ບັດ
 Can I pay by card?	ຈ່າຍດ້ວຍບັດໄດ້ບໍ?
-I'll pay by card.	ລູກຄ້າ
+I'll pay by card.	ຂ້ອຍຈະຈ່າຍດ້ວຍບັດ.
 Can I pay with a transportation card too?	ບັດໂດຍສານຈ່າຍເງິນໄດ້ບໍ?
 transportation card	ບັດໂດຍສານ
 cash	ເງິນສົດ
@@ -1078,7 +1078,7 @@ Is there a discount if I pay in cash?	ຈ່າຍເງິນສົດຫຼຸ
 receipt	ໃບຮັບເງິນ
 A receipt, please.	ຂໍໃບບິນແດ່.
 I don't need a receipt.	ບໍ່ເອົາໃບຮັບເງິນ.
-to hand in	ຈ່າຍ
+to hand in	ສົ່ງ (ວຽກ)
 separate bills	ຈ່າຍແຍກກັນ
 Shall we pay separately?	ຈ່າຍແຍກກັນບໍ?
 to pay, to check out	ຈ່າຍເງິນ, ຄິດເງິນ
@@ -1092,10 +1092,10 @@ I'll pay by card, please.	ຄິດເງິນດ້ວຍບັດແດ່.
 How much is it?	ລາຄາເທົ່າໃດ?
 How much is one?	ອັນລະເທົ່າໃດ?
 How much is it for the two of us?	ສອງຄົນລວມກັນເທົ່າໃດ?
-The bill, please. How much is it in total?	ລູກຄ້າ
-It's 24,000 won.	ພະນັກງານ
+The bill, please. How much is it in total?	ຄິດເງິນແດ່. ທັງໝົດເທົ່າໃດ?
+It's 24,000 won.	ສອງໝື່ນສີ່ພັນວອນ.
 twenty thousand	ສອງໝື່ນ
-Would you like a receipt?	ພະນັກງານ
+Would you like a receipt?	ຮັບໃບບິນບໍ?
 Words for ordering food to your home or dormitory.	ຄຳເວົ້າທີ່ໃຊ້ເວລາສັ່ງອາຫານມາສົ່ງທີ່ເຮືອນ ຫຼື ຫໍພັກ.
 Addresses go from the biggest place: city, district, neighborhood, building name, room number.	ທີ່ຢູ່ເວົ້າຈາກບ່ອນໃຫຍ່ກ່ອນ: ນະຄອນ, ເຂດ, ບ້ານ, ຊື່ອາຄານ, ເລກຫ້ອງ.
 delivery	ການສົ່ງ (ເຖິງບ່ອນ)
@@ -1130,9 +1130,9 @@ chicken	ໄກ່
 One fried chicken, please.	ຂໍໄກ່ທອດໜຶ່ງໂຕແດ່.
 Four of us shared one chicken.	ສີ່ຄົນແບ່ງໄກ່ທອດໂຕໜຶ່ງກິນ.
 Hello (on the phone)	ຮາໂຫຼ (ທາງໂທລະສັບ)
-Yes, what is your address?	ພະນັກງານ
+Yes, what is your address?	ເຈົ້າ, ທີ່ຢູ່ແມ່ນຫຍັງ?
 (counter for animals)	ໂຕ (ຄຳນັບສັດ)
-Okay, it takes about 30 minutes.	ພະນັກງານ
+Okay, it takes about 30 minutes.	ເຈົ້າ, ໃຊ້ເວລາປະມານສາມສິບນາທີ.
 about	ປະມານ
 to take (time)	ໃຊ້ເວລາ
 Names of meat, fish and other protein foods we often eat.	ຊື່ຊີ້ນ, ປາ ແລະ ວັດຖຸດິບໂປຣຕີນທີ່ກິນເລື້ອຍ.
@@ -1189,7 +1189,7 @@ I put sugar in my coffee.	ໃສ່ນ້ຳຕານໃນກາເຟ.
 No sugar in my coffee, please.	ກາເຟບໍ່ໃສ່ນ້ຳຕານແດ່.
 soy sauce	ສະອິ໊ວ (ຊີອິ໊ວ)
 Dip it in soy sauce.	ຈ້ຳສະອິ໊ວກິນເດີ.
-to dip	ຖ່າຍ (ຮູບ)
+to dip	ຈ້ຳ
 I add a little soy sauce.	ໃສ່ສະອິ໊ວໜ້ອຍໜຶ່ງ.
 Please go and buy a bottle of soy sauce.	ໄປຊື້ສະອິ໊ວມາຕຸກໜຶ່ງ.
 gochujang (Korean red pepper paste)	ໂຄຊູຈັງ (ແຈ່ວໝາກເຜັດເກົາຫຼີ)
@@ -1288,9 +1288,9 @@ Please show me that one.	ຂໍເບິ່ງອັນນັ້ນແດ່.
 Please show me other colors too.	ຂໍເບິ່ງສີອື່ນນຳ.
 color	ສີ
 Please show me the cheapest one.	ຂໍເບິ່ງອັນທີ່ຖືກທີ່ສຸດແດ່.
-Welcome. What are you looking for?	ພະນັກງານ
+Welcome. What are you looking for?	ຍິນດີຕ້ອນຮັບ. ຊອກຫາຫຍັງ?
 tissue, toilet paper	ເຈ້ຍອະນາໄມ
-Yes, they are over there.	ພະນັກງານ
+Yes, they are over there.	ເຈົ້າ, ຢູ່ທາງພຸ້ນ.
 Words for talking about prices and asking for a discount.	ຄຳເວົ້າບອກວ່າລາຄາເປັນແນວໃດ ແລະ ຕໍ່ລາຄາ.
 price	ລາຄາ
 What is the price?	ລາຄາເທົ່າໃດ?
@@ -1319,8 +1319,8 @@ Please give me a discount	ຫຼຸດໃຫ້ແດ່
 Please take a little off.	ຫຼຸດໃຫ້ໜ້ອຍໜຶ່ງແດ່.
 I'm buying a lot, so please give me a discount.	ຊື້ຫຼາຍ ຫຼຸດໃຫ້ແດ່.
 I'll buy two. Please give me a small discount.	ຈະຊື້ສອງອັນ. ຫຼຸດໃຫ້ແດ່.
-Five for 10,000 won.	ພະນັກງານ
-Then I'll give you one more.	ພະນັກງານ
+Five for 10,000 won.	ຫ້າອັນໜຶ່ງໝື່ນວອນ.
+Then I'll give you one more.	ຄັນຊັ້ນຂ້ອຍແຖມໃຫ້ອີກອັນໜຶ່ງ.
 then, in that case	ຄັນຊັ້ນ
 Names of clothes, shoes and things you wear.	ຊື່ເຄື່ອງນຸ່ງ, ເກີບ ແລະ ສິ່ງທີ່ໃສ່ຕິດໂຕ.
 In Korean homes and some restaurants, you take off your shoes before you go in.	ເຮືອນເກົາຫຼີ ແລະ ບາງຮ້ານອາຫານ ຕ້ອງຖອດເກີບກ່ອນເຂົ້າ.
@@ -1333,7 +1333,7 @@ The shoes are small.	ເກີບນ້ອຍ.
 small	ນ້ອຍ
 Please take off your shoes.	ຖອດເກີບເດີ.
 to take off	ຖອດ
-inside	ບໍ່
+inside	ຂ້າງໃນ
 socks	ຖົງຕີນ
 I put on socks.	ໃສ່ຖົງຕີນ.
 to wear (shoes)	ໃສ່ (ເກີບ
@@ -1356,7 +1356,7 @@ You stand for a long time, so comfortable sneakers are good.	ຢືນດົນ 
 for a long time	ດົນ
 hat, cap	ໝວກ
 I wear a hat.	ໃສ່ໝວກ.
-to wear (a hat, mask, glasses)	ຂຽນ
+to wear (a hat, mask, glasses)	ໃສ່ (ໝວກ, ຜ້າອັດປາກ, ແວ່ນຕາ)
 The hat looks good on you.	ໝວກເຂົ້າກັນດີ.
 to suit, to look good on	ເໝາະ
 The sun is strong, so wear a hat.	ແດດແຮງ ໃສ່ໝວກແດ່.
@@ -1424,12 +1424,12 @@ I bought a black bag.	ຊື້ກະເປົາສີດຳ.
 I wear black pants.	ໃສ່ໂສ້ງສີດຳ.
 People wear black clothes to a funeral.	ໄປງານສົບນຸ່ງເຄື່ອງສີດຳ.
 funeral	ງານສົບ
-Do you have this T-shirt in other colors?	ລູກຄ້າ
-We have white and gray.	ພະນັກງານ
-White, please.	ລູກຄ້າ
+Do you have this T-shirt in other colors?	ເສື້ອຍືດໂຕນີ້ມີສີອື່ນບໍ?
+We have white and gray.	ມີສີຂາວ ແລະ ສີຂີ້ເຖົ່າ.
+White, please.	ຂໍສີຂາວແດ່.
 Words for saying if clothes or shoes fit, and for trying them on.	ຄຳເວົ້າບອກວ່າເຄື່ອງນຸ່ງ ຫຼື ເກີບພໍດີບໍ ແລະ ເວລາລອງໃສ່.
 Korean shoe sizes are in millimeters. 260 is 26 centimeters.	ຂະໜາດເກີບເກົາຫຼີເປັນມີລີແມັດ. 260 ແມ່ນ 26 ຊັງຕີແມັດ.
-to fit	ຖືກ, ແມ່ນ
+to fit	ພໍດີ
 It fits perfectly.	ພໍດີເລີຍ.
 exactly, perfectly	ພໍດີ
 The size doesn't fit.	ຂະໜາດບໍ່ພໍດີ.
@@ -1439,7 +1439,7 @@ gloves	ຖົງມື
 Do you have a bigger one?	ມີອັນໃຫຍ່ກວ່ານີ້ບໍ?
 These clothes are big for me.	ເຄື່ອງໂຕນີ້ໃຫຍ່ສຳລັບຂ້ອຍ.
 sleeve	ແຂນເສື້ອ
-to roll up	ຍ່າງ
+to roll up	ພັບຂຶ້ນ (ແຂນເສື້ອ)
 Please give me a smaller one.	ຂໍອັນນ້ອຍກວ່ານີ້ແດ່.
 It's small, so I want to exchange it.	ນ້ອຍ ຢາກປ່ຽນ.
 to exchange	ປ່ຽນ (ສິນຄ້າ)
@@ -1457,9 +1457,9 @@ fitting room	ຫ້ອງລອງເຄື່ອງ
 to try on (shoes)	ລອງໃສ່ (ເກີບ)
 May I try on these sneakers?	ລອງໃສ່ເກີບຜ້າໃບຄູ່ນີ້ໄດ້ບໍ?
 I tried them on, and they are small.	ລອງໃສ່ແລ້ວນ້ອຍ.
-May I try on these pants?	ລູກຄ້າ
-Yes, you can try them on over there.	ພະນັກງານ
-They're a little big. Do you have a smaller size?	ລູກຄ້າ
+May I try on these pants?	ລອງນຸ່ງໂສ້ງໂຕນີ້ໄດ້ບໍ?
+Yes, you can try them on over there.	ເຈົ້າ, ລອງຢູ່ທາງພຸ້ນໄດ້.
+They're a little big. Do you have a smaller size?	ໃຫຍ່ໜ້ອຍໜຶ່ງ. ມີຂະໜາດນ້ອຍກວ່ານີ້ບໍ?
 Names of fruits and vegetables you often buy at the market and supermarket.	ຊື່ໝາກໄມ້ ແລະ ຜັກທີ່ຊື້ເລື້ອຍຢູ່ຕະຫຼາດ ແລະ ມາດ.
 In Korea, tropical fruits like mangoes and papayas are expensive.	ຢູ່ເກົາຫຼີ ໝາກໄມ້ເຂດຮ້ອນ ເຊັ່ນ ໝາກມ່ວງ, ໝາກຫຸ່ງ ລາຄາແພງ.
 strawberry	ສະຕໍເບີຣີ
@@ -1479,7 +1479,7 @@ bag (plastic)	ຖົງ
 The watermelon is big.	ໝາກໂມໜ່ວຍໃຫຍ່.
 I eat watermelon in summer.	ລະດູຮ້ອນກິນໝາກໂມ.
 Do you sell half a watermelon too?	ຂາຍໝາກໂມເຄິ່ງໜ່ວຍບໍ?
-(counter for a whole watermelon)	ຖັງ
+(counter for a whole watermelon)	ໜ່ວຍ (ຄຳນັບໝາກໂມທັງໜ່ວຍ)
 napa cabbage	ຜັກກາດຂາວ
 Napa cabbage is expensive.	ຜັກກາດຂາວແພງ.
 I make kimchi with napa cabbage.	ເຮັດກິມຈິດ້ວຍຜັກກາດຂາວ.
@@ -1502,7 +1502,7 @@ Tears come when I cut onions.	ຫັ່ນຫົວຜັກບົ່ວແລ�
 tears	ນ້ຳຕາ
 to come out (tears)	ເກີດ, ອອກ
 I'll go buy some onions and garlic.	ຈະໄປຊື້ຫົວຜັກບົ່ວກັບກະທຽມມາ.
-Three for 5,000 won.	ພະນັກງານ
+Three for 5,000 won.	ສາມອັນຫ້າພັນວອນ.
 Words for exchanging something you bought or getting your money back.	ຄຳເວົ້າເວລາປ່ຽນເຄື່ອງທີ່ຊື້ແລ້ວ ຫຼື ຂໍເງິນຄືນ.
 To exchange or get a refund, take the receipt with you.	ຖ້າຈະປ່ຽນ ຫຼື ຄືນເງິນ ໃຫ້ເອົາໃບຮັບເງິນໄປນຳ.
 You need a receipt for an exchange or refund. Usually you must go within 7 days.	ການປ່ຽນ ແລະ ຄືນເງິນຕ້ອງມີໃບຮັບເງິນ. ປົກກະຕິຕ້ອງໄປພາຍໃນ 7 ວັນ.
@@ -1511,13 +1511,13 @@ Please give me a refund.	ຄືນເງິນໃຫ້ແດ່.
 to refund	ຄືນເງິນ
 You can get a refund within one week.	ຄືນເງິນໄດ້ພາຍໃນອາທິດໜຶ່ງ.
 one week	ໜຶ່ງອາທິດ
-Do you have the receipt?	ພະນັກງານ
+Do you have the receipt?	ມີໃບບິນບໍ?
 I brought the receipt.	ເອົາໃບຮັບເງິນມາແລ້ວ.
 Without a receipt, you can't exchange it.	ບໍ່ມີໃບຮັບເງິນ ປ່ຽນບໍ່ໄດ້.
 exchange (of goods)	ການປ່ຽນ (ສິນຄ້າ)
 breakdown, out of order	ເພ
 It's broken.	ເພແລ້ວ.
-(a machine) breaks down	ເກີດ, ອອກ
+(a machine) breaks down	(ເຄື່ອງ) ເພ
 The electric fan is broken.	ພັດລົມເພ.
 electric fan	ພັດລົມ
 It broke just three days after I bought it.	ຊື້ມາໄດ້ສາມມື້ກໍເພແລ້ວ.
@@ -1535,8 +1535,8 @@ Please change it to another color.	ປ່ຽນເປັນສີອື່ນໃ
 Can I change it to a bigger size?	ປ່ຽນເປັນໄຊໃຫຍ່ໄດ້ບໍ?
 If you bring the receipt, we'll exchange it for you.	ເອົາໃບຮັບເງິນມາ ຈະປ່ຽນໃຫ້.
 to have, to bring	ຖື, ເອົາ
-I bought these shoes yesterday, but they're small, so I want to exchange them.	ລູກຄ້າ
-Yes, here it is.	ລູກຄ້າ
+I bought these shoes yesterday, but they're small, so I want to exchange them.	ເກີບຄູ່ນີ້ຊື້ມື້ວານ ແຕ່ນ້ອຍ ຈຶ່ງຢາກປ່ຽນ.
+Yes, here it is.	ເຈົ້າ, ຢູ່ນີ້.
 Names of transportation and the verbs for getting on and off.	ຊື່ພາຫະນະ ແລະ ຄຳກຳມະຂຶ້ນລົງລົດ.
 In Korea, foreigners need a Korean license to drive a motorbike or a car.	ຢູ່ເກົາຫຼີ ຄົນຕ່າງປະເທດຈະຂັບລົດຈັກ ຫຼື ລົດໃຫຍ່ ຕ້ອງມີໃບຂັບຂີ່ເກົາຫຼີ.
 subway	ລົດໄຟໃຕ້ດິນ
@@ -1568,7 +1568,7 @@ Get on here.	ຂຶ້ນຢູ່ນີ້.
 I took the wrong bus.	ຂຶ້ນລົດເມຜິດ.
 wrong, by mistake	ຜິດ
 Tap your card when you get on the bus.	ເວລາຂຶ້ນລົດເມ ແຕະບັດ.
-to tap (a card)	ຖ່າຍ (ຮູບ)
+to tap (a card)	ແຕະ (ບັດ)
 to get off	ລົງ
 I get off at the next station.	ລົງສະຖານີຕໍ່ໄປ.
 next	ຕໍ່ໄປ, ເທື່ອໜ້າ
@@ -1683,7 +1683,7 @@ airport	ສະໜາມບິນ
 How do I get to the immigration office?	ໄປຫ້ອງການກວດຄົນເຂົ້າເມືອງແນວໃດ?
 to excuse oneself	ຂໍອະນຸຍາດ
 Go straight and turn right at the intersection.	ໄປຊື່ໆ ແລ້ວຢູ່ສີ່ແຍກໃຫ້ລ້ຽວຂວາ.
-Thank you.	ລູກຄ້າ
+Thank you.	ຂອບໃຈ.
 to thank	ຂອບໃຈ
 Words for taking buses and the subway.	ຄຳສັບທີ່ໃຊ້ເວລາຂຶ້ນລົດເມ ແລະ ລົດໄຟໃຕ້ດິນ.
 On buses and the subway, tap your card both when you get on and when you get off. You must tap when you get off to pay less when you transfer.	ລົດເມ ແລະ ລົດໄຟໃຕ້ດິນ ຕ້ອງແຕະບັດທັງຕອນຂຶ້ນ ແລະ ຕອນລົງ. ຕ້ອງແຕະຕອນລົງ ຈຶ່ງຈ່າຍໜ້ອຍລົງເວລາປ່ຽນລົດ.
@@ -1745,7 +1745,7 @@ I went to the hospital.	ໄປໂຮງໝໍແລ້ວ.
 What time does the hospital open?	ໂຮງໝໍເປີດຈັກໂມງ?
 Is there a hospital that foreigners can go to?	ມີໂຮງໝໍທີ່ຄົນຕ່າງປະເທດໄປໄດ້ບໍ?
 I take out money at the bank.	ຖອນເງິນຢູ່ທະນາຄານ.
-to withdraw (money)	ຊອກຫາ
+to withdraw (money)	ຖອນ (ເງິນ)
 The bank closes at four.	ທະນາຄານປິດສີ່ໂມງ.
 bankbook, bank account	ປຶ້ມບັນຊີ
 I arrived at the airport.	ມາຮອດສະໜາມບິນແລ້ວ.
@@ -1979,7 +1979,7 @@ maintenance fee	ຄ່າບຳລຸງຮັກສາ (ຄ່າສ່ວນ�
 The maintenance fee is 50,000 won.	ຄ່າບຳລຸງຮັກສາ 50,000 ວອນ.
 Is the internet included in the maintenance fee?	ຄ່າສ່ວນກາງລວມອິນເຕີເນັດນຳບໍ?
 internet	ອິນເຕີເນັດ
-to be included	ເຂົ້າໄປ
+to be included	ລວມຢູ່ນຳ
 In winter, the maintenance fee is high.	ລະດູໜາວ ຄ່າບຳລຸງຮັກສາສູງ.
 The deposit is 3,000,000 won and the monthly rent is 350,000 won.	ເງິນມັດຈຳ 3,000,000 ວອນ, ຄ່າເຊົ່າເດືອນລະ 350,000 ວອນ.
 Names of things you use every day. These are the first things to buy when you arrive in Korea.	ຊື່ເຄື່ອງໃຊ້ປະຈຳວັນ. ເປັນສິ່ງທີ່ຕ້ອງຊື້ກ່ອນໝູ່ເມື່ອໄປຮອດເກົາຫຼີ.
@@ -2001,7 +2001,7 @@ I bought shampoo and conditioner together.	ຊື້ແຊມພູກັບຄ�
 toothpaste	ຢາຖູແຂ້ວ
 I bought toothpaste.	ຊື້ຢາຖູແຂ້ວແລ້ວ.
 Use only a little toothpaste.	ໃຊ້ຢາຖູແຂ້ວໜ້ອຍດຽວ.
-to use	ຂຽນ
+to use	ໃຊ້
 Toothpaste and toothbrushes are cheap at Daiso.	ຢາຖູແຂ້ວກັບແປງຖູແຂ້ວ ຮ້ານດາອິໂຊຖືກ.
 toothbrush	ແປງຖູແຂ້ວ
 I changed my toothbrush.	ປ່ຽນແປງຖູແຂ້ວແລ້ວ.
@@ -2026,7 +2026,7 @@ I bought detergent.	ຊື້ສະບູຝຸ່ນແລ້ວ.
 Put in only a little detergent.	ໃສ່ສະບູຝຸ່ນໜ້ອຍດຽວ.
 The detergent in the laundry room has run out.	ສະບູຝຸ່ນໃນຫ້ອງຊັກເຄື່ອງໝົດແລ້ວ.
 Names of parts of the body. You need them when you are sick or hurt.	ຊື່ສ່ວນຕ່າງໆຂອງຮ່າງກາຍ. ຈຳເປັນເວລາເຈັບປ່ວຍ ແລະ ບາດເຈັບ.
-head, hair	ຫົວ
+head, hair	ຫົວ, ຜົມ
 I wash my hair.	ສະຜົມ.
 to wash (hair)	ຫຼັບ (ຕາ)
 I hit my head.	ຫົວຕຳ.
@@ -2086,7 +2086,7 @@ foot	ຕີນ
 My feet are big.	ຕີນໃຫຍ່.
 My foot hurts.	ເຈັບຕີນ.
 Something heavy fell on my foot.	ຂອງໜັກຕົກໃສ່ຕີນ.
-to fall	ລົງ
+to fall	ຕົກ
 Expressions for saying how you feel sick.	ສຳນວນບອກອາການເຈັບປ່ວຍ.
 to hurt, to be sick	ເຈັບ
 I've been sick since yesterday.	ເຈັບແຕ່ມື້ວານ.
@@ -2109,7 +2109,7 @@ I had an upset stomach, so I ate rice porridge.	ທ້ອງເສຍ ເລີ�
 to have a runny nose	ນ້ຳມູກໄຫຼ
 I have a runny nose.	ນ້ຳມູກໄຫຼ.
 I caught a cold, so I have a runny nose.	ເປັນຫວັດຈຶ່ງມີນ້ຳມູກ.
-to catch (an illness)	ໃຊ້ເວລາ
+to catch (an illness)	ເປັນ (ພະຍາດ)
 If you have a runny nose, wear a mask.	ນ້ຳມູກໄຫຼ ໃຫ້ໃສ່ຜ້າອັດປາກ.
 cough	ໄອ
 I cough a lot.	ໄອຫຼາຍ.
@@ -2123,13 +2123,13 @@ to throw up	ຮາກ
 I think I'm going to throw up.	ຄືຈະຮາກ.
 I ate bad food and threw up.	ກິນອາຫານບູດ ແລ້ວຮາກ.
 face	ໜ້າ
-to have (a fever)	ເກີດ, ອອກ
+to have (a fever)	ເປັນ (ໄຂ້)
 Words you hear when you check in and see a doctor at a hospital.	ຄຳສັບທີ່ໄດ້ຍິນເວລາລົງທະບຽນ ແລະ ກວດພະຍາດຢູ່ໂຮງໝໍ.
 At the hospital, the order is: check in, see the doctor, pay.	ຢູ່ໂຮງໝໍເຮັດຕາມລຳດັບ ລົງທະບຽນ, ກວດ, ຈ່າຍເງິນ.
 When you go to the hospital, take your alien registration card and health insurance card.	ເວລາໄປໂຮງໝໍ ໃຫ້ເອົາບັດລົງທະບຽນຄົນຕ່າງປະເທດ ແລະ ບັດປະກັນສຸຂະພາບໄປນຳ.
 injection, shot	ການສັກຢາ
 I got a shot.	ສັກຢາແລ້ວ.
-to get (a shot)	ຖືກ, ແມ່ນ
+to get (a shot)	ສັກ (ຢາ)
 I'm scared of shots.	ຢ້ານສັກຢາ.
 scary, to be scared	ຢ້ານ
 I got a flu shot.	ສັກຢາກັນໄຂ້ຫວັດໃຫຍ່ແລ້ວ.
@@ -2175,8 +2175,8 @@ I pay for health insurance.	ຈ່າຍຄ່າປະກັນສຸຂະພ�
 insurance fee	ຄ່າປະກັນໄພ
 If you have health insurance, hospital bills are cheap.	ມີປະກັນສຸຂະພາບ ຄ່າໂຮງໝໍຖືກ.
 hospital bill	ຄ່າປິ່ນປົວ
-What brings you here?	ພະຍາບານ
-Please write your name here and wait.	ພະຍາບານ
+What brings you here?	ມາຍ້ອນເລື່ອງຫຍັງ?
+Please write your name here and wait.	ກະລຸນາຂຽນຊື່ໃສ່ນີ້ ແລ້ວລໍຖ້າ.
 Words for buying medicine at a pharmacy and hearing how to take it.	ຄຳເວົ້າທີ່ໃຊ້ເວລາຊື້ຢາ ແລະ ຟັງວິທີກິນຢາຢູ່ຮ້ານຂາຍຢາ.
 For medicine, listen carefully for "how many times a day, after meals".	ເລື່ອງຢາຕ້ອງຟັງ "ມື້ລະຈັກເທື່ອ, ຫຼັງອາຫານ" ໃຫ້ດີ.
 You must give the prescription from the hospital to the pharmacy to get your medicine. You can buy cold medicine, headache medicine and digestive medicine without a prescription.	ຕ້ອງເອົາໃບສັ່ງຢາຈາກໂຮງໝໍໃຫ້ຮ້ານຂາຍຢາ ຈຶ່ງຈະໄດ້ຢາ. ຢາແກ້ຫວັດ, ຢາແກ້ປວດຫົວ, ຢາຊ່ວຍຍ່ອຍ ຊື້ໄດ້ໂດຍບໍ່ຕ້ອງມີໃບສັ່ງ.
@@ -2250,9 +2250,9 @@ I burned my hand, so I cooled it with cold water.	ມືຖືກລວກ ເ�
 cold water	ນ້ຳເຢັນ
 to cool	ເຮັດໃຫ້ເຢັນ
 If you get burned, keep it in cold water for a long time.	ຖືກລວກ ໃຫ້ແຊ່ນ້ຳເຢັນດົນໆ.
-to put against, to hold (to)	ຄັນ
+to put against, to hold (to)	ແນບໃສ່
 boss, shop owner	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Hold your hand up high. Let's go to the hospital now.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Hold your hand up high. Let's go to the hospital now.	ຍົກມືຂຶ້ນສູງໆ. ໄປໂຮງໝໍດຽວນີ້ເລີຍ.
 to lift, to raise	ຖື, ຍົກ
 Words for opening a bank account and taking out money at the bank.	ຄຳສັບທີ່ໃຊ້ເວລາເປີດບັນຊີ ແລະ ຖອນເງິນຢູ່ທະນາຄານ.
 To open a bank account, take your ID to the bank.	ຖ້າຈະເປີດບັນຊີ ໃຫ້ຖືບັດປະຈຳຕົວໄປທະນາຄານ.
@@ -2291,7 +2291,7 @@ alien registration card	ບັດລົງທະບຽນຄົນຕ່າງ�
 I got my alien registration card.	ໄດ້ຮັບບັດລົງທະບຽນຄົນຕ່າງປະເທດແລ້ວ.
 Please show me your alien registration card.	ສະແດງບັດລົງທະບຽນຄົນຕ່າງປະເທດແດ່.
 You need an alien registration card to open a bank account.	ເປີດບັນຊີ ຕ້ອງໃຊ້ບັດລົງທະບຽນຄົນຕ່າງປະເທດ.
-Please give me your ID. And sign here.	ພະນັກງານ
+Please give me your ID. And sign here.	ຂໍບັດປະຈຳຕົວແດ່. ແລະ ເຊັນຊື່ຢູ່ນີ້.
 Words for sending money home and changing money.	ຄຳສັບທີ່ໃຊ້ເວລາສົ່ງເງິນກັບບ້ານ ແລະ ແລກປ່ຽນເງິນ.
 When you send money, always ask about the fee and the exchange rate.	ເວລາສົ່ງເງິນໃຫ້ຖາມຄ່າທຳນຽມ ແລະ ອັດຕາແລກປ່ຽນສະເໝີ.
 To send money, you need the receiver's name, bank name and account number.	ເວລາສົ່ງເງິນ ຕ້ອງມີຊື່ຜູ້ຮັບ, ຊື່ທະນາຄານ ແລະ ເລກບັນຊີ.
@@ -2326,7 +2326,7 @@ The withdrawal fee is higher at night.	ກາງຄືນຄ່າທຳນຽ�
 Where are you sending it?	ສົ່ງໄປໃສ?
 I sent money to my parents.	ສົ່ງເງິນໃຫ້ພໍ່ແມ່ແລ້ວ.
 Write the receiver's name correctly before you send it.	ຂຽນຊື່ຜູ້ຮັບໃຫ້ຖືກຕ້ອງແລ້ວສົ່ງ.
-How much are you sending?	ພະນັກງານ
+How much are you sending?	ຈະສົ່ງເງິນເທົ່າໃດ?
 five hundred thousand	ຫ້າແສນ
 Words for sending and receiving things.	ຄຳສັບທີ່ໃຊ້ເວລາສົ່ງ ແລະ ຮັບເຄື່ອງ.
 When you send a package, check the address, what's inside, and the weight.	ເວລາສົ່ງພັດສະດຸ ໃຫ້ກວດທີ່ຢູ່, ສິ່ງຂອງຂ້າງໃນ ແລະ ນ້ຳໜັກ.
@@ -2339,7 +2339,7 @@ driver	ໂຊເຟີ
 parcel, package	ຫໍ່ພັດສະດຸ
 The package arrived.	ພັດສະດຸມາຮອດແລ້ວ.
 What is in the package?	ໃນຫໍ່ພັດສະດຸມີຫຍັງ?
-to contain, to be in	ຟັງ
+to contain, to be in	ມີຢູ່ໃນ
 letter	ຈົດໝາຍ
 I wrote a letter.	ຂຽນຈົດໝາຍແລ້ວ.
 I'm sending a letter to my mother.	ສົ່ງຈົດໝາຍໃຫ້ແມ່.
@@ -2358,8 +2358,8 @@ The post office opens at nine.	ໄປສະນີເປີດເກົ້າໂ�
 International parcels from the post office are the cheapest.	ພັດສະດຸສາກົນຂອງໄປສະນີຖືກທີ່ສຸດ.
 What is the address?	ທີ່ຢູ່ແມ່ນຫຍັງ?
 Write the receiver's address.	ຂຽນທີ່ຢູ່ຜູ້ຮັບ.
-What's inside?	ພະນັກງານ
-It takes about ten days.	ພະນັກງານ
+What's inside?	ຢູ່ຂ້າງໃນມີຫຍັງ?
+It takes about ten days.	ໃຊ້ເວລາປະມານສິບມື້.
 ten days	ສິບມື້
 Words you need for using a cell phone and paying the bill.	ຄຳສັບທີ່ຈຳເປັນເວລາໃຊ້ໂທລະສັບມືຖື ແລະ ຈ່າຍຄ່າບໍລິການ.
 I bought a cell phone.	ຊື້ໂທລະສັບມືຖືແລ້ວ.
@@ -2379,7 +2379,7 @@ Please tell me your phone number.	ບອກເບີໂທລະສັບແດ�
 Please write down an emergency contact number.	ຂຽນເບີໂທຕິດຕໍ່ສຸກເສີນໃຫ້ແດ່.
 emergency	ສຸກເສີນ
 contact number	ເບີຕິດຕໍ່
-to write down	ໜ້ອຍ
+to write down	ຈົດ
 Wi-Fi	ວາຍຟາຍ
 What is the Wi-Fi password?	ລະຫັດວາຍຟາຍແມ່ນຫຍັງ?
 The Wi-Fi isn't working.	ວາຍຟາຍໃຊ້ບໍ່ໄດ້.
@@ -2432,13 +2432,13 @@ please put ... on (the phone)	ຂໍສາຍ…ແດ່
 Can I speak to someone who speaks Korean well, please?	ຂໍສາຍຄົນທີ່ເວົ້າພາສາເກົາຫຼີເກັ່ງແດ່.
 just a moment	ບຶດດຽວ
 Just a moment. I'll put them on.	ລໍຖ້າບຶດໜຶ່ງ. ຊິຕໍ່ສາຍໃຫ້.
-to pass (the phone) to someone	ປ່ຽນ
+to pass (the phone) to someone	ໂອນສາຍ (ໂທລະສັບ) ໃຫ້
 Just a moment, I'll get a pen.	ຖ້າບຶດໜຶ່ງ, ຈະໄປເອົາບິກ.
 pen	ປາກກາ
 Just a moment, I'll write down the number.	ຖ້າບຶດໜຶ່ງ, ຈະຈົດເບີ.
-Yes, how can I help you?	ຜູ້ຊ່ວຍສອນ
+Yes, how can I help you?	ເຈົ້າ, ມີຫຍັງໃຫ້ຊ່ວຍ?
 what (kind of)	…ຫຍັງ
-He's on another call now. Just a moment.	ຜູ້ຊ່ວຍສອນ
+He's on another call now. Just a moment.	ດຽວນີ້ກຳລັງລົມໂທລະສັບຢູ່. ລໍຖ້າບຶດໜຶ່ງ.
 Words for talking about the weather. Koreans often talk about the weather, like a greeting.	ຄຳສັບບອກສະພາບອາກາດ. ຄົນເກົາຫຼີມັກເວົ້າເລື່ອງອາກາດຄືກັບຄຳທັກທາຍ.
 What will the weather be like tomorrow?	ມື້ອື່ນອາກາດເປັນແນວໃດ?
 I check the weather app to see if it will rain tomorrow.	ເບິ່ງວ່າມື້ອື່ນຝົນຕົກບໍດ້ວຍແອັບອາກາດ.
@@ -2494,7 +2494,7 @@ The autumn leaves are pretty.	ລະດູໃບໄມ້ຫຼົ່ນໃບ�
 autumn leaves	ໃບໄມ້ປ່ຽນສີ
 midterm exam	ການສອບເສັງກາງພາກ
 Winter is long.	ລະດູໜາວຍາວ.
-snow	ຕາ
+snow	ຫິມະ
 Get your winter clothes ready early.	ກະກຽມເສື້ອຜ້າລະດູໜາວໄວ້ກ່ອນ.
 in advance	ລ່ວງໜ້າ
 rainy season	ຊ່ວງຝົນຕົກຊຸກ
@@ -2503,7 +2503,7 @@ to begin	ເລີ່ມ
 It rains a lot in the rainy season.	ຊ່ວງຝົນຕົກຊຸກຝົນຕົກຫຼາຍ.
 In the rainy season, laundry doesn't dry well.	ຊ່ວງຝົນຊຸກ ເຄື່ອງຕາກບໍ່ຄ່ອຍແຫ້ງ.
 The leaves have changed color.	ໃບໄມ້ປ່ຽນສີແລ້ວ.
-(leaves) to change color	ຖື, ຍົກ
+(leaves) to change color	(ໃບໄມ້) ປ່ຽນສີ
 In autumn, I go to see the autumn leaves.	ລະດູໃບໄມ້ຫຼົ່ນໄປຊົມໃບໄມ້ປ່ຽນສີ.
 to look around, to see the sights	ທ່ຽວຊົມ
 sightseeing	ການທ່ຽວຊົມ
@@ -2538,7 +2538,7 @@ It's humid, so it feels hot.	ຄວາມຊຸ່ມສູງ ເລີຍຮ�
 When it's humid, mold grows.	ຄວາມຊຸ່ມສູງ ຈະເກີດເຊື້ອລາ.
 It will be minus 5 degrees tomorrow.	ມື້ອື່ນ -5 ອົງສາ.
 When it drops below zero, water freezes.	ຖ້າຕ່ຳກວ່າສູນອົງສາ ນ້ຳຈະກາຍເປັນນ້ຳກ້ອນ.
-to drop, to fall	ໝົດ
+to drop, to fall	ຕົກ, ຫຼົ່ນ
 When it's below zero, the roads freeze.	ອາກາດຕ່ຳກວ່າສູນ ທາງເປັນນ້ຳກ້ອນ.
 of	ຂອງ
 It's 3 degrees during the day.	ຕອນກາງເວັນ 3 ອົງສາ.
@@ -2550,7 +2550,7 @@ song	ເພງ
 She sings well.	ຮ້ອງເພງເກັ່ງ.
 I sing at a karaoke room.	ຮ້ອງເພງຢູ່ຄາລາໂອເກະ.
 karaoke room	ຄາຣາໂອເກະ
-to sing	ເອີ້ນ
+to sing	ຮ້ອງເພງ
 (student) club	ຊົມລົມ
 hobby	ວຽກອະດິເລກ
 What is your hobby?	ວຽກອະດິເລກແມ່ນຫຍັງ?
@@ -2835,8 +2835,8 @@ Thank you, I enjoyed the meal (said after eating)	ອີ່ມແລ້ວ ຂ�
 Thank you for the meal, Mom.	ແມ່, ອີ່ມແລ້ວ ຂອບໃຈ.
 Thank you for the meal. It was delicious.	ຂອບໃຈສຳລັບອາຫານ. ແຊບຫຼາຍ.
 Thank you for the meal. Next time, it's my treat.	ອີ່ມແລ້ວ ຂອບໃຈ. ເທື່ອໜ້າຂ້ອຍລ້ຽງ.
-Come on, eat a lot.	ອາຈານ
-Sam, have a drink.	ອາຈານ
+Come on, eat a lot.	ເອົ້າ, ກິນຫຼາຍໆເດີ.
+Sam, have a drink.	ແຊມ, ຮັບຈອກໜຶ່ງແດ່.
 With senior people, bow your head to greet, give things with both hands, and use polite speech.	ກັບຜູ້ໃຫຍ່ໃຫ້ກົ້ມຫົວທັກທາຍ, ຍື່ນດ້ວຍສອງມື ແລະ ໃຊ້ຄຳສຸພາບ.
 When you give or take something, use both hands, or give it with your right hand while your left hand touches your right arm.	ເວລາຍື່ນ ຫຼື ຮັບສິ່ງຂອງ ໃຫ້ໃຊ້ສອງມື ຫຼື ຍື່ນດ້ວຍມືຂວາ ໂດຍເອົາມືຊ້າຍແຕະແຂນຂວາ.
 to bow deeply (to the floor)	ກົ້ມຂາບ
@@ -2857,7 +2857,7 @@ polite speech, honorifics	ຄຳສຸພາບ, ຄຳຍົກຍ້ອງ
 Use polite speech with older people.	ກັບຜູ້ໃຫຍ່ໃຊ້ຄຳສຸພາບ.
 Use polite speech with people you meet for the first time.	ກັບຄົນທີ່ພົບເທື່ອທຳອິດ ໃຊ້ຄຳສຸພາບ.
 When you meet an older person, greet them first.	ພົບຜູ້ໃຫຍ່ໃຫ້ທັກທາຍກ່ອນ.
-Thank you. Sam, you are very polite.	ອາຈານ
+Thank you. Sam, you are very polite.	ຂອບໃຈ. ແຊມມີມາລະຍາດດີແທ້.
 During the holidays, there is a lot of traffic and shops close. Buy food in advance.	ຊ່ວງບຸນລົດຕິດຫຼາຍ ແລະ ຮ້ານຄ້າປິດ. ຄວນຊື້ຂອງກິນໄວ້ລ່ວງໜ້າ.
 We eat tteokguk on New Year's Day.	ວັນປີໃໝ່ກິນຕ໋ອກກຸກ.
 tteokguk (rice cake soup)	ຕ໋ອກກຸກ (ແກງແປ້ງເຂົ້າ)
@@ -2878,7 +2878,7 @@ Where is your hometown?	ບ້ານເກີດຢູ່ໃສ?
 When I come back from my hometown, I'll bring you a gift.	ກັບບ້ານມາ ຈະຊື້ຂອງຝາກມາໃຫ້.
 ancestral memorial service	ພິທີໄຫວ້ບັນພະບຸລຸດ
 We hold the memorial service in the morning.	ຕອນເຊົ້າເຮັດພິທີໄຫວ້ບັນພະບຸລຸດ.
-to hold (a ceremony)	ຢູ່, ໃຊ້ຊີວິດ
+to hold (a ceremony)	ຈັດ (ພິທີ)
 We hold the memorial service at Chuseok too.	ບຸນຊູຊອກກໍໄຫວ້ບັນພະບຸລຸດ.
 We made the food for the memorial service together.	ເຮັດອາຫານໄຫວ້ບັນພະບຸລຸດນຳກັນ.
 New Year's bow	ການກົ້ມຂາບອວຍພອນປີໃໝ່
@@ -2923,7 +2923,7 @@ Don't jaywalk.	ຢ່າຂ້າມທາງຜິດກົດ.
 Jaywalking is dangerous.	ຂ້າມທາງຜິດກົດອັນຕະລາຍ.
 If you jaywalk, you pay a fine.	ຂ້າມທາງຜິດກົດ ເສຍຄ່າປັບໃໝ.
 smoking	ການສູບຢາ
-tooth	ສອງ (2)
+tooth	ແຂ້ວ
 to be sick, to hurt	ເຈັບ
 to brush, to wipe	ເຊັດ
 Mother is coming.	ແມ່ມາ.
@@ -2941,17 +2941,17 @@ It is raining.	ຝົນຕົກ.
 (rain) to fall	ມາ
 It rains often.	ຝົນຕົກເລື້ອຍໆ.
 It is raining. Do you have an umbrella?	ຝົນຕົກ. ມີຄັນຮົ່ມບໍ?
-Yes, here you are.	ຂ້ອຍ
+Yes, here you are.	ເຈົ້າ, ນີ້ເດ້.
 Juice too, please.	ຂໍນ້ຳໝາກໄມ້ນຳແດ່.
-dog	ໜ່ວຍ, ອັນ (ຄຳນັບ)
+dog	ໝາ
 The dog is coming.	ໝາມາ.
 The dog is big.	ໝາໂຕໃຫຍ່.
 Beware of the dog.	ລະວັງໝາ.
-bird	ໃໝ່
+bird	ນົກ
 The bird is singing.	ນົກຮ້ອງເພງ.
 A bird is coming.	ນົກມາ.
 I bought new clothes.	ຊື້ເສື້ອໃໝ່ແລ້ວ.
-stomach; boat; pear	ເຮືອ
+stomach; boat; pear	ທ້ອງ; ເຮືອ; ໝາກສາລີ່
 My stomach hurts.	ເຈັບທ້ອງ.
 I am hungry.	ຫິວເຂົ້າ.
 My stomach hurts, so I take medicine.	ເຈັບທ້ອງ ເລີຍກິນຢາ.
@@ -2966,7 +2966,7 @@ I buy crabs.	ຊື້ປູ.
 I buy crabs at the market.	ຊື້ປູຢູ່ຕະຫຼາດ.
 at, in (place of action); from	ຢູ່ (ບ່ອນ), ຈາກ
 Is it a dog?	ແມ່ນໝາບໍ?
-Yes, it is a dog.	ຂ້ອຍ
+Yes, it is a dog.	ແມ່ນ, ແມ່ນໝາ.
 If you add one more stroke to a basic vowel, a [y] sound (as in "yes") comes in front.	ຖ້າຕື່ມຂີດໜຶ່ງຂີດໃສ່ສະຫຼະພື້ນຖານ ຈະມີສຽງ [y] (ຢ) ນຳໜ້າ.
 I play baseball.	ຫຼິ້ນເບສບອນ.
 I watch baseball.	ເບິ່ງເບສບອນ.
@@ -2991,7 +2991,7 @@ fridge	ຕູ້ເຢັນ
 yes (polite)	ເຈົ້າ, ໂດຍ (ຄຳຕອບຮັບແບບສຸພາບ)
 Yes, I will come at nine o'clock tomorrow.	ເຈົ້າ, ມື້ອື່ນຈະມາເກົ້າໂມງ.
 Is it milk?	ແມ່ນນົມບໍ?
-Yes, it is milk.	ຂ້ອຍ
+Yes, it is milk.	ແມ່ນ, ແມ່ນນົມ.
 Do not read the two vowels separately. Say them together in one sound.	ຢ່າອ່ານສະຫຼະສອງຕົວແຍກກັນ ໃຫ້ອອກສຽງຕໍ່ກັນເທື່ອດຽວ.
 snack, cookie	ເຂົ້າໜົມ
 Snacks, please.	ຂໍເຂົ້າໜົມແດ່.
@@ -3015,7 +3015,7 @@ to tell, to let know	ແຈ້ງ, ບອກ
 to give (to do for someone)	ໃຫ້
 Why are you going?	ເປັນຫຍັງຈຶ່ງໄປ?
 Why are you late?	ເປັນຫຍັງມາຊ້າ?
-I buy apples.	ຂ້ອຍ
+I buy apples.	ຂ້ອຍຊື້ໝາກແອັບເປິນ.
 There are many international students at our school.	ມະຫາວິທະຍາໄລເຮົາມີນັກສຶກສາຕ່າງປະເທດຫຼາຍ.
 The ears are big.	ຫູໃຫຍ່.
 My ear hurts, so I go to the hospital.	ເຈັບຫູ ເລີຍໄປໂຮງໝໍ.
@@ -3034,7 +3034,7 @@ The chair is big.	ຕັ່ງໃຫຍ່.
 I sit on the chair.	ນັ່ງຕັ່ງ.
 There is no chair. Please give me one.	ບໍ່ມີຕັ່ງ. ຂໍໜ່ວຍໜຶ່ງ.
 Are you a doctor?	ແມ່ນທ່ານໝໍບໍ?
-No, I am an international student.	ຂ້ອຍ
+No, I am an international student.	ບໍ່ແມ່ນ, ຂ້ອຍເປັນນັກຮຽນຕ່າງປະເທດ.
 to grill, to roast	ປີ້ງ, ຈີ່
 Meat is expensive.	ຊີ້ນລາຄາແພງ.
 Two servings of meat, please.	ຂໍຊີ້ນສອງທີ່.
@@ -3051,10 +3051,10 @@ I hurt my leg.	ຂາບາດເຈັບ.
 our country, my country	ປະເທດຂອງພວກເຮົາ
 Where are you from?	ເປັນຄົນປະເທດໃດ?
 The weather in my country is hot.	ປະເທດຂອງພວກເຮົາອາກາດຮ້ອນ.
-head; hair	ຫົວ
+head; hair	ຫົວ; ຜົມ
 My hair is long.	ຜົມຍາວ.
 I have a headache. Do you have medicine?	ເຈັບຫົວ. ມີຢາບໍ?
-It is my older sister.	ຂ້ອຍ
+It is my older sister.	ແມ່ນເອື້ອຍຂອງຂ້ອຍ.
 pants	ໂສ້ງ
 The pants are big.	ໂສ້ງໃຫຍ່.
 I buy pants.	ຊື້ໂສ້ງ.
@@ -3077,7 +3077,7 @@ One apple, please.	ຂໍໝາກແອັບເປິ້ນໜຶ່ງໜ່�
 one, two, three	ໜຶ່ງ, ສອງ, ສາມ
 One more of this, please.	ຂໍອັນນີ້ອີກອັນໜຶ່ງ.
 Do you take the bus?	ຂີ່ລົດເມບໍ?
-Yes, I take the bus.	ຂ້ອຍ
+Yes, I take the bus.	ແມ່ນ, ຂ້ອຍຂີ່ລົດເມ.
 The nose is big.	ດັງໃຫຍ່.
 My nose hurts.	ເຈັບດັງ.
 I caught a cold, and my nose is blocked.	ເປັນຫວັດ ດັງຕັນ.
@@ -3126,7 +3126,7 @@ The soup is too salty.	ແກງເຄັມໂພດ.
 too (much)	ໂພດ
 It is a little salty. Some water, please.	ເຄັມໜ້ອຍໜຶ່ງ. ຂໍນ້ຳແດ່.
 Are these pants cheap?	ໂສ້ງໂຕນີ້ລາຄາຖືກບໍ?
-Yes, they are cheap. Please come again.	ຂ້ອຍ
+Yes, they are cheap. Please come again.	ແມ່ນ, ຖືກ. ມາອີກເດີ.
 mom	ແມ່
 Mom is coming.	ແມ່ມາ.
 Mom, I'm hungry.	ແມ່, ຫິວເຂົ້າ.
@@ -3148,8 +3148,8 @@ I love you.	ຮັກເດີ.
 mother's love	ຄວາມຮັກຂອງແມ່
 I love my family.	ຮັກຄອບຄົວ.
 I study.	ຮຽນ.
-I'm going to the library to study.	ຂ້ອຍ
-eye; snow	ຕາ
+I'm going to the library to study.	ຂ້ອຍໄປຫໍສະໝຸດເພື່ອຮຽນ.
+eye; snow	ຕາ; ຫິມະ
 The eyes are big.	ຕາໃຫຍ່.
 It is snowing.	ຫິມະຕົກ.
 It snowed a lot, so the road is slippery.	ຫິມະຕົກຫຼາຍ ທາງມື່ນ.
@@ -3162,11 +3162,11 @@ On the weekend, I go to the mountains with my friends.	ທ້າຍອາທິ�
 I have no money.	ບໍ່ມີເງິນ.
 I earn money.	ຫາເງິນ.
 to earn (money)	ຫາ (ເງິນ)
-to take out (money)	ຊອກຫາ
+to take out (money)	ຖອນ (ເງິນ)
 Water, please.	ຂໍນ້ຳແດ່.
 I drink water.	ດື່ມນ້ຳ.
 One bottle of water, please.	ຂໍນ້ຳຕຸກໜຶ່ງ.
-work; one (number)	ວຽກ
+work; one (number)	ວຽກ; ໜຶ່ງ
 I have a lot of work.	ວຽກຫຼາຍ.
 Today's work ends at five o'clock.	ວຽກມື້ນີ້ເລີກຫ້າໂມງ.
 Hangul (Korean alphabet)	ຕົວອັກສອນເກົາຫຼີ
@@ -3174,7 +3174,7 @@ I learn Hangul.	ຮຽນຕົວອັກສອນເກົາຫຼີ.
 Hangul is easy.	ຕົວອັກສອນເກົາຫຼີງ່າຍ.
 I write my name in Hangul.	ຂຽນຊື່ເປັນຕົວອັກສອນເກົາຫຼີ.
 Do you have water?	ມີນ້ຳບໍ?
-Yes, I have water.	ຂ້ອຍ
+Yes, I have water.	ແມ່ນ, ມີນ້ຳ.
 I read a book.	ອ່ານປຶ້ມ.
 There are many books.	ປຶ້ມຫຼາຍ.
 I bought a Korean book.	ຊື້ປຶ້ມພາສາເກົາຫຼີແລ້ວ.
@@ -3192,7 +3192,7 @@ I give flowers to my mother.	ມອບດອກໄມ້ໃຫ້ແມ່.
 I work during the day.	ເຮັດວຽກຕອນກາງເວັນ.
 The days are long.	ກາງເວັນຍາວ.
 It is hot during the day, so drink a lot of water.	ກາງເວັນຮ້ອນ ດື່ມນ້ຳຫຼາຍໆ.
-Yes, I ate at home.	ຂ້ອຍ
+Yes, I ate at home.	ແມ່ນ, ກິນຢູ່ເຮືອນແລ້ວ.
 A double final consonant: alone, only one sounds; before a vowel, both sound.	ຕົວສະກົດຄູ່ ຖ້າຢູ່ດ່ຽວອອກສຽງຕົວດຽວ, ຖ້າຢູ່ໜ້າສະຫຼະອອກສຽງທັງສອງ.
 The chicken is big.	ໄກ່ໂຕໃຫຍ່.
 I eat chicken.	ກິນຊີ້ນໄກ່.
@@ -3211,7 +3211,7 @@ I have no time.	ບໍ່ມີເວລາ.
 There are no seats now.	ຕອນນີ້ບໍ່ມີບ່ອນນັ່ງ.
 The price is low.	ລາຄາຖືກ.
 Please give me a discount.	ຫຼຸດລາຄາໃຫ້ແດ່.
-Thank you. There are a lot of people.	ຂ້ອຍ
+Thank you. There are a lot of people.	ຂອບໃຈ. ຄົນຫຼາຍເນາະ.
 In Hangul, consonants and vowels are written together in one square block. One block is one syllable.	ອັກສອນເກົາຫຼີຂຽນພະຍັນຊະນະ ແລະ ສະຫຼະລວມກັນໃນຊ່ອງສີ່ຫຼ່ຽມດຽວ. ໜຶ່ງຊ່ອງແມ່ນໜຶ່ງພະຍາງ.
 bear	ໝີ
 The bear is big.	ໝີໂຕໃຫຍ່.
@@ -3229,7 +3229,7 @@ Please open the door.	ເປີດປະຕູແດ່.
 I close the door.	ປິດປະຕູ.
 Please lock the door when you go out.	ເວລາອອກໄປ ລັອກປະຕູແດ່.
 I am going to the hospital tomorrow.	ມື້ອື່ນໄປໂຮງໝໍ.
-Yes.	ຂ້ອຍ
+Yes.	ເຈົ້າ.
 I can speak a little Korean.	ເວົ້າພາສາເກົາຫຼີໄດ້ໜ້ອຍໜຶ່ງ.
 I listen to music.	ຟັງດົນຕີ.
 to listen, to hear	ຟັງ
@@ -3260,7 +3260,7 @@ Is there a student discount?	ມີສ່ວນຫຼຸດນັກຮຽນບ
 Professor, I have a question.	ອາຈານ, ມີຄຳຖາມ.
 question	ຄຳຖາມ
 Thank you for waiting.	ຂອບໃຈທີ່ລໍຖ້າ.
-I am Sam. I am American.	ຂ້ອຍ
+I am Sam. I am American.	ຂ້ອຍແມ່ນແຊມ. ຂ້ອຍເປັນຄົນອາເມລິກາ.
 to be glad (to meet)	ຍິນດີ (ທີ່ໄດ້ພົບ)
 oyster; cave	ຫອຍນາງລົມ; ຖ້ຳ
 I eat oysters.	ກິນຫອຍນາງລົມ.
@@ -3291,7 +3291,7 @@ The string is long.	ເຊືອກຍາວ.
 My shoelace came untied.	ເຊືອກເກີບຫຼຸດ.
 Is this oysters or honey?	ອັນນີ້ແມ່ນຫອຍນາງລົມ ຫຼື ນ້ຳເຜິ້ງ?
 oyster	ຫອຍນາງລົມ
-It is honey. It is sweet.	ຂ້ອຍ
+It is honey. It is sweet.	ແມ່ນນ້ຳເຜິ້ງ. ຫວານ.
 moon; month	ເດືອນ
 The moon is bright.	ດວງຈັນແຈ້ງ.
 bright	ແຈ້ງ, ສະຫວ່າງ
@@ -3310,8 +3310,8 @@ The rice cake is delicious.	ເຂົ້າໜົມຕ໊ອກແຊບ.
 We eat rice cakes on holidays.	ກິນຕ໊ອກໃນວັນບຸນ.
 It is raining again.	ຝົນຕົກອີກ.
 It broke down again.	ເພ (ຂັດຂ້ອງ) ອີກແລ້ວ.
-Are you an only daughter?	ໄປໃສ?
-No, there are two daughters in my family.	ຂ້ອຍ
+Are you an only daughter?	ເປັນລູກສາວຄົນດຽວບໍ?
+No, there are two daughters in my family.	ບໍ່ແມ່ນ, ເຮືອນຂ້ອຍມີລູກສາວສອງຄົນ.
 fire; light	ໄຟ
 I turn on the light.	ເປີດໄຟ.
 to turn on (a light, a machine)	ເປີດ (ໄຟ, ເຄື່ອງ)
@@ -3339,10 +3339,10 @@ The flowers are blooming.	ດອກໄມ້ບານ.
 Many flowers have bloomed.	ດອກໄມ້ບານຫຼາຍ.
 In spring, cherry blossoms bloom.	ລະດູໃບໄມ້ປົ່ງ ດອກຊາກຸຣະບານ.
 Are you eating bread?	ກິນເຂົ້າຈີ່ບໍ?
-No, I am eating a meal in my room.	ຂ້ອຍ
+No, I am eating a meal in my room.	ບໍ່, ຂ້ອຍກິນເຂົ້າຢູ່ໃນຫ້ອງ.
 I go to bed early.	ນອນແຕ່ຫົວຄ່ຳ.
 I was tired, so I went to bed early.	ເມື່ອຍ ເລີຍນອນໄວ.
-cold; to kick	ເຕັມ
+cold; to kick	ເຢັນ; ເຕະ
 I kick the ball.	ເຕະບານ.
 ball	ບານ
 The wind is cold. Put on a jacket.	ລົມໜາວ. ໃສ່ເສື້ອແດ່.
@@ -3369,7 +3369,7 @@ I steam dumplings and eat them.	ໜຶ້ງໝັນດູກິນ.
 dumpling	ໝັກຈຽນ
 How is the soup?	ແກງເປັນແນວໃດ?
 how (is it)	ເປັນແນວໃດ
-It is a little salty. And it is cold.	ຂ້ອຍ
+It is a little salty. And it is cold.	ເຄັມໜ້ອຍໜຶ່ງ. ແລະ ເຢັນ.
 I buy fruit.	ຊື້ໝາກໄມ້.
 The market is cheap.	ຕະຫຼາດລາຄາຖືກ.
 The market is cheaper than the supermarket.	ຕະຫຼາດຖືກກວ່າຊຸບເປີມາເກັດ.
@@ -3386,7 +3386,7 @@ What time do you open?	ເປີດຈັກໂມງ?
 to open (for business)	ເປີດ
 telephone, phone call	ໂທລະສັບ
 Did you buy rice?	ຊື້ເຂົ້າສານແລ້ວບໍ?
-Yes, it was cheap.	ຂ້ອຍ
+Yes, it was cheap.	ແມ່ນ, ຖືກ.
 If you read Korean words from romanization (eo, o), it is easy to make mistakes. Read them in Hangul.	ຖ້າອ່ານຈາກຕົວໂຣມັນ (eo, o) ຈະຜິດງ່າຍ. ໃຫ້ອ່ານຈາກຕົວອັກສອນເກົາຫຼີ.
 there	ບ່ອນນັ້ນ
 It is there.	ຢູ່ບ່ອນນັ້ນ.
@@ -3406,7 +3406,7 @@ If your nose bleeds, lower your head.	ຖ້າເລືອດດັງໄຫຼ
 to happen, to come out	ເກີດ, ອອກ
 sound, noise	ສຽງ
 The sound is loud.	ສຽງດັງ.
-loud (sound)	ໃຫຍ່
+loud (sound)	ດັງ (ສຽງ)
 What is that sound?	ສຽງຫຍັງ?
 Please turn the sound down.	ກະລຸນາຫຼຸດສຽງລົງແດ່.
 to reduce, to turn down	ຫຼຸດລົງ
@@ -3444,7 +3444,7 @@ I was lucky and found a job.	ໂຊກດີ ໄດ້ວຽກເຮັດແ�
 job	ວຽກ
 What floor is it?	ຊັ້ນໃດ?
 People often get these letters wrong in dictation. Learn the spelling of each word.	ເປັນຕົວທີ່ຂຽນຜິດເລື້ອຍເວລາຂຽນຕາມຄຳບອກ. ໃຫ້ຈື່ຕົວຂຽນເປັນຄຳໆ.
-dog; piece (counter)	ໜ່ວຍ, ອັນ (ຄຳນັບ)
+dog; piece (counter)	ໝາ; ອັນ (ຄຳນັບ)
 two apples	ໝາກແອັບເປິ້ນ 2 ໜ່ວຍ
 The dog is barking.	ໝາເຫົ່າ.
 to bark	ເຫົ່າ
@@ -3458,7 +3458,7 @@ yes; four	ເຈົ້າ (ຄຳຕອບຮັບ); ສີ່
 There are four people.	ສີ່ຄົນ.
 person (counter)	ຄົນ (ຄຳນັບຄົນ)
 to be right	ຖືກ, ແມ່ນ
-bird; new	ໃໝ່
+bird; new	ນົກ; ໃໝ່
 new clothes	ເສື້ອຜ້າໃໝ່
 The bird is flying.	ນົກບິນ.
 to fly	ບິນ
@@ -3478,8 +3478,8 @@ What time does the meeting start?	ປະຊຸມເລີ່ມຈັກໂມ�
 my name	ຊື່ຂອງຂ້ອຍ
 my house	ເຮືອນຂອງຂ້ອຍ
 My dream is to open a shop.	ຄວາມຝັນຂອງຂ້ອຍແມ່ນເປີດຮ້ານ.
-Why aren't you going to the library?	ໄປໃສ?
-There is no group meeting today.	ຂ້ອຍ
+Why aren't you going to the library?	ເປັນຫຍັງບໍ່ໄປຫໍສະໝຸດ?
+There is no group meeting today.	ມື້ນີ້ບໍ່ມີປະຊຸມກຸ່ມ.
 half; class	ເຄິ່ງ
 half past one	ໜຶ່ງໂມງເຄິ່ງ
 our class	ຫ້ອງຮຽນຂອງພວກເຮົາ
@@ -3503,7 +3503,7 @@ river	ແມ່ນ້ຳ
 The river is wide.	ແມ່ນ້ຳກວ້າງ.
 I ride a bike along the Han River.	ຂີ່ລົດຖີບຢູ່ແມ່ນ້ຳຮັນ.
 What floor is the room on?	ຫ້ອງຢູ່ຊັ້ນໃດ?
-It is the 3rd floor.	ຂ້ອຍ
+It is the 3rd floor.	ແມ່ນຊັ້ນສາມ.
 one month	ໜຶ່ງເດືອນ
 The moon has risen.	ດວງຈັນຂຶ້ນແລ້ວ.
 to rise (the moon, the sun)	ຂຶ້ນ (ດວງເດືອນ, ຕາເວັນ)
@@ -3523,7 +3523,7 @@ can do	ເຮັດໄດ້
 I can do it by myself.	ເຮັດຜູ້ດຽວໄດ້.
 I can speak Korean.	ເວົ້າພາສາເກົາຫຼີໄດ້.
 Can you do this work?	ວຽກນີ້ເຮັດໄດ້ບໍ?
-Yes, I can. I will do it quickly.	ຂ້ອຍ
+Yes, I can. I will do it quickly.	ເຈົ້າ, ເຮັດໄດ້. ຂ້ອຍຈະເຮັດໄວໆ.
 I put on clothes.	ໃສ່ເສື້ອຜ້າ.
 The clothes are pretty.	ເສື້ອຜ້າງາມ.
 The clothes are small. Please change them for a bigger size.	ເສື້ອນ້ອຍ. ປ່ຽນເປັນໂຕໃຫຍ່ໃຫ້ແດ່.
@@ -3543,7 +3543,7 @@ There is a pharmacy nearby.	ມີຮ້ານຂາຍຢາຢູ່ໃກ້�
 It tastes good.	ລົດຊາດດີ.
 What flavor is it?	ລົດຊາດແນວໃດ?
 How are these clothes?	ເສື້ອໂຕນີ້ເປັນແນວໃດ?
-It is pretty because it has flowers on it.	ຂ້ອຍ
+It is pretty because it has flowers on it.	ງາມ ເພາະມີດອກໄມ້.
 do (formal)	ເຮັດ (ແບບທາງການ)
 I will contact you again tomorrow.	ມື້ອື່ນຈະຕິດຕໍ່ຄືນ.
 am, is, are (formal)	ແມ່ນ (ແບບທາງການ)
@@ -3561,7 +3561,7 @@ first time	ທຳອິດ
 one hundred thousand	ໜຶ່ງແສນ
 It is 100,000 won.	ໜຶ່ງແສນວອນ.
 What country are you from?	ເປັນຄົນປະເທດໃດ?
-I am from Singapore.	ຂ້ອຍ
+I am from Singapore.	ຂ້ອຍເປັນຄົນສິງກະໂປ.
 Let's meet in front of the school.	ພົບກັນຢູ່ໜ້າໂຮງຮຽນ.
 I work at a restaurant.	ເຮັດວຽກຢູ່ຮ້ານອາຫານ.
 I eat at a restaurant.	ກິນເຂົ້າຢູ່ຮ້ານອາຫານ.
@@ -3579,7 +3579,7 @@ Where is the entrance?	ທາງເຂົ້າຢູ່ໃສ?
 Let's meet at the entrance.	ພົບກັນຢູ່ທາງເຂົ້າ.
 Come out of subway exit number 1.	ອອກທາງເຂົ້າເບີໜຶ່ງຂອງລົດໄຟໃຕ້ດິນ.
 Where is the restaurant?	ຮ້ານອາຫານຢູ່ໃສ?
-It is at the school entrance.	ຂ້ອຍ
+It is at the school entrance.	ຢູ່ທາງເຂົ້າໂຮງຮຽນ.
 The weather is good.	ອາກາດດີ.
 I feel good.	ອາລົມດີ.
 feeling, mood	ອາລົມ, ຄວາມຮູ້ສຶກ
@@ -3596,7 +3596,7 @@ this year	ປີນີ້
 university	ມະຫາວິທະຍາໄລ
 I can't speak Korean well.	ເວົ້າພາສາເກົາຫຼີບໍ່ເກັ່ງ.
 I can't drive.	ຂັບລົດບໍ່ເປັນ.
-Thank you. I feel good.	ຂ້ອຍ
+Thank you. I feel good.	ຂອບໃຈ. ຂ້ອຍດີໃຈ.
 Is this time OK? Yes, that's good.	ເວລານີ້ໄດ້ບໍ? ເຈົ້າ, ໄດ້.
 to be OK, to be fine	ບໍ່ເປັນຫຍັງ, ໃຊ້ໄດ້
 Please eat a lot.	ເຊີນຮັບປະທານຫຼາຍໆ.
@@ -3618,7 +3618,7 @@ put (it)	ວາງ
 Please put it here.	ວາງໄວ້ບ່ອນນີ້.
 Please put your bags over there.	ວາງເຄື່ອງໄວ້ທາງພຸ້ນ.
 bags, luggage	ເຄື່ອງ, ສຳພາລະ
-No, it's OK.	ຂ້ອຍ
+No, it's OK.	ບໍ່, ບໍ່ເປັນຫຍັງ.
 Let's go together.	ໄປນຳກັນເທາະ.
 (not) necessarily, go out of your way to	ໂດຍບໍ່ຈຳເປັນ, ຝືນ
 You don't have to come.	ບໍ່ຈຳເປັນຕ້ອງມາກໍໄດ້.
@@ -3633,10 +3633,10 @@ I watch the sunrise.	ເບິ່ງຕາເວັນຂຶ້ນ.
 The sunrise is beautiful.	ຕາເວັນຂຶ້ນງາມ.
 On New Year's Day, I go to see the sunrise.	ວັນປີໃໝ່ໄປເບິ່ງຕາເວັນຂຶ້ນ.
 There is no end.	ບໍ່ມີທີ່ສິ້ນສຸດ.
-to come (to an end)	ເກີດ, ອອກ
+to come (to an end)	ສິ້ນສຸດ
 I will contact you when the work is finished.	ວຽກແລ້ວຈະຕິດຕໍ່ໄປ.
 Let's have lunch together.	ກິນເຂົ້າທ່ຽງນຳກັນເທາະ.
-Good. Let's go together.	ຂ້ອຍ
+Good. Let's go together.	ດີ. ໄປນຳກັນ.
 Please contact me.	ຕິດຕໍ່ມາແດ່.
 There is no news.	ບໍ່ມີການຕິດຕໍ່.
 Please contact me when you arrive.	ຮອດແລ້ວຕິດຕໍ່ມາແດ່.
@@ -3654,7 +3654,7 @@ Transportation is convenient.	ການເດີນທາງສະດວກ.
 traffic, transportation	ການຈະລາຈອນ
 The subway is convenient.	ລົດໄຟໃຕ້ດິນສະດວກ.
 It is convenient to have a transportation card.	ມີບັດຄ່າໂດຍສານແລ້ວສະດວກ.
-Yes, I will contact you.	ຂ້ອຍ
+Yes, I will contact you.	ເຈົ້າ, ຂ້ອຍຈະຕິດຕໍ່ໄປ.
 If the end goes up, it is a question; if it goes down, it is an answer.	ຂຶ້ນສຽງທ້າຍເປັນຄຳຖາມ, ລົງສຽງທ້າຍເປັນຄຳຕອບ.
 Korean has no tones. Even if the pitch of a word is different, the meaning does not change.	ພາສາເກົາຫຼີບໍ່ມີວັນນະຍຸດ. ເຖິງສຽງສູງຕ່ຳຂອງຄຳຈະຕ່າງກັນ ຄວາມໝາຍກໍບໍ່ປ່ຽນ.
 Are you going?	ໄປບໍ?
@@ -3675,7 +3675,7 @@ Yes, I am a student.	ເຈົ້າ, ຂ້ອຍເປັນນັກຮຽນ
 Do you have it?	ມີບໍ?
 Do you have time?	ມີເວລາບໍ?
 Do you have a small size?	ມີໄຊນ້ອຍບໍ?
-Yes, I ate.	ຂ້ອຍ
+Yes, I ate.	ແມ່ນ, ກິນແລ້ວ.
 Where are you going now?	ດຽວນີ້ໄປໃສ?
 Where are you going on the weekend?	ທ້າຍອາທິດໄປໃສ?
 What are you doing today?	ມື້ນີ້ເຮັດຫຍັງ?
@@ -3689,7 +3689,7 @@ this person (polite)	ທ່ານນີ້
 Who is in charge?	ຜູ້ຮັບຜິດຊອບແມ່ນໃຜ?
 How much is one apple?	ໝາກແອັບເປິ້ນໜ່ວຍລະເທົ່າໃດ?
 How much is the taxi fare?	ຄ່າແທັກຊີເທົ່າໃດ?
-I am going to a restaurant.	ຂ້ອຍ
+I am going to a restaurant.	ຂ້ອຍໄປຮ້ານອາຫານ.
 When are you coming back?	ກັບມາຍາມໃດ?
 Soft and long is a request; short and cut off is an order.	ລາກສຽງນຸ້ມເປັນການຂໍຮ້ອງ, ຕັດສັ້ນເປັນຄຳສັ່ງ.
 If the end is soft and long, it is a request. If it is short and strong, it is an order.	ຖ້າລາກສຽງທ້າຍນຸ້ມໆເປັນການຂໍຮ້ອງ, ຖ້າຕັດສັ້ນ ແລະ ແຮງເປັນຄຳສັ່ງ.
@@ -3715,7 +3715,7 @@ Hurry, the bus is coming!	ໄວໆ, ລົດເມມາແລ້ວ!
 Hurry, the door is closing!	ໄວໆ, ປະຕູຈະປິດແລ້ວ!
 Just a moment. Please help me with this.	ຖ້າບຶດໜຶ່ງ. ຊ່ວຍອັນນີ້ແດ່.
 a moment	ບຶດໜຶ່ງ
-Yes, what should I do?	ຂ້ອຍ
+Yes, what should I do?	ເຈົ້າ, ໃຫ້ຂ້ອຍເຮັດຫຍັງ?
 Listen again to the confusing pairs of sounds you have learned and choose.	ຟັງ ແລະ ເລືອກຄູ່ສຽງທີ່ສັບສົນທີ່ຮຽນມາອີກເທື່ອໜຶ່ງ.
 Learn confusing sounds by listening and speaking in pairs.	ສຽງທີ່ສັບສົນ ໃຫ້ຝຶກຟັງ ແລະ ເວົ້າເປັນຄູ່.
 Almost every place where spelling and sound differ can be explained by four rules: linking, nasal sounds, tense sounds, and strong (aspirated) sounds.	ບ່ອນທີ່ຕົວຂຽນກັບສຽງຕ່າງກັນ ເກືອບທັງໝົດອະທິບາຍໄດ້ດ້ວຍ 4 ກົດ: ການເລື່ອນສຽງ, ສຽງດັງ (ນາສິກ), ສຽງແຂງ ແລະ ສຽງລົມແຮງ.
@@ -3729,11 +3729,11 @@ I open the door.	ເປີດປະຕູ.
 The door is broken.	ປະຕູເພ.
 I wash the rice.	ລ້າງເຂົ້າສານ.
 We are out of rice.	ເຂົ້າສານໝົດແລ້ວ.
-to fall; to run out	ຕົກ
+to fall; to run out	ຕົກ; ໝົດ
 I am twenty years old.	ອາຍຸຊາວປີ.
 I gained weight after coming to Korea.	ມາເກົາຫຼີແລ້ວຕຸ້ຍຂຶ້ນ.
 Did you turn off the light?	ປິດໄຟແລ້ວບໍ?
-Yes, I closed the door too.	ຂ້ອຍ
+Yes, I closed the door too.	ເຈົ້າ, ປິດປະຕູແລ້ວຄືກັນ.
 This is water.	ອັນນີ້ແມ່ນນ້ຳ.
 here, this place	ບ່ອນນີ້
 (I) am a student	ເປັນນັກຮຽນ
@@ -3760,7 +3760,7 @@ Yesterday I bought fruit at the market.	ມື້ວານນີ້ຂ້ອຍ�
 at, in (place of action), from	ຢູ່ (ບ່ອນ), ຈາກ
 I have a big bag.	ມີກະເປົາໃຫຍ່.
 I don't drink coffee.	ຂ້ອຍບໍ່ດື່ມກາເຟ.
-Sam, what are you doing now?	ອາຈານ
+Sam, what are you doing now?	ແຊມ, ດຽວນີ້ເຮັດຫຍັງຢູ່?
 where (place of action)	ຢູ່ໃສ
 Raise your voice at the end to make a question; question words come before the verb.	ຂຶ້ນສຽງທ້າຍຈະເປັນຄຳຖາມ ແລະ ຄຳຖາມຢູ່ໜ້າຄຳກຳມະ.
 Have you eaten?	ຮັບປະທານອາຫານແລ້ວບໍ?
@@ -3778,8 +3778,8 @@ to fall (rain)	ມາ
 to hurt, sick	ເຈັບ
 Who did it? I did.	ໃຜເຮັດ? ຂ້ອຍເຮັດ.
 who (the one who…)	ໃຜ (ເປັນຜູ້…)
-Who did this assignment?	ອາຈານ
-Well done. Which part was difficult?	ອາຈານ
+Who did this assignment?	ໃຜເຮັດວຽກມອບໝາຍນີ້?
+Well done. Which part was difficult?	ເຮັດໄດ້ດີຫຼາຍ. ບ່ອນໃດຍາກ?
 to do well, to be good at	ເກັ່ງ, ເຮັດໄດ້ດີ
 which part, where	ບ່ອນໃດ
 part	ສ່ວນ
@@ -3800,16 +3800,16 @@ Add it after a noun. The final consonant does not matter.	ຕື່ມຫຼັ�
 Just water, please.	ຂໍແຕ່ນ້ຳ.
 Only I didn't know.	ມີແຕ່ຂ້ອຍທີ່ບໍ່ຮູ້.
 Please wait just a moment.	ກະລຸນາລໍຖ້າອີກໜ້ອຍດຽວ.
-What can I get you?	ພະນັກງານ
-Won't you have a meal?	ພະນັກງານ
+What can I get you?	ຮັບຫຍັງດີ?
+Won't you have a meal?	ບໍ່ຮັບອາຫານບໍ?
 This is my friend's bag.	ອັນນີ້ແມ່ນກະເປົາຂອງໝູ່.
 's, of	ຂອງ
 Whose is this?	ອັນນີ້ຂອງໃຜ?
 to be (somewhere) (polite)	ຢູ່ (ຄຳສຸພາບ)
 I, me (casual)	ຂ້ອຍ
 my (casual)	ຂອງຂ້ອຍ
-Whose towel is this?	ໝູ່ຮ່ວມຫ້ອງ
-Then what about this cup?	ໝູ່ຮ່ວມຫ້ອງ
+Whose towel is this?	ຜ້າເຊັດໂຕຜືນນີ້ແມ່ນຂອງໃຜ?
+Then what about this cup?	ແລ້ວຈອກໜ່ວຍນີ້ເດ?
 Add it after times, days of the week, dates, months and years. The final consonant does not matter.	ຕື່ມຫຼັງໂມງ, ວັນ, ວັນທີ, ເດືອນ, ປີ. ບໍ່ກ່ຽວກັບຕົວສະກົດ.
 I get up at 7 o'clock.	ຕື່ນນອນຕອນ 7 ໂມງ.
 I meet a friend on Saturday.	ພົບໝູ່ໃນວັນເສົາ.
@@ -3820,8 +3820,8 @@ I'm going to Korea next year.	ປີໜ້າຈະໄປເກົາຫຼີ.
 I'm at home now.	ດຽວນີ້ຢູ່ເຮືອນ.
 My passport is in the bag.	ໃນກະເປົາມີໜັງສືຜ່ານແດນ.
 on the desk, top of the desk	ເທິງໂຕະ
-Sam, where are you now?	ຜູ້ຊ່ວຍສອນ
-Please come to the department office.	ຜູ້ຊ່ວຍສອນ
+Sam, where are you now?	ແຊມ, ດຽວນີ້ຢູ່ໃສ?
+Please come to the department office.	ມາຫ້ອງການພາກວິຊາແດ່.
 You must not smoke here.	ຫ້າມສູບຢາຢູ່ບ່ອນນີ້.
 the right side	ເບື້ອງຂວາ
 I eat with chopsticks.	ກິນດ້ວຍໄມ້ຖູ່.
@@ -3834,18 +3834,18 @@ It's a bit far. Take the bus.	ໄກໜ້ອຍໜຶ່ງ. ໄປດ້ວຍ
 I call my friend.	ໂທຫາໝູ່.
 I sent money to my mother.	ສົ່ງເງິນໃຫ້ແມ່.
 Please give it to me.	ເອົາໃຫ້ຂ້ອຍ.
-Please give these documents to the department head.	ຜູ້ຊ່ວຍສອນ
+Please give these documents to the department head.	ເອົາເອກະສານນີ້ໃຫ້ຫົວໜ້າພາກວິຊາແດ່.
 document, papers	ເອກະສານ
-No, I'll give them to Aisha myself.	ຜູ້ຊ່ວຍສອນ
+No, I'll give them to Aisha myself.	ບໍ່ຕ້ອງ, ຂ້ອຍຈະເອົາໃຫ້ໄອຊາເອງ.
 Please do it by tomorrow.	ເຮັດໃຫ້ແລ້ວພາຍໃນມື້ອື່ນ.
 Since when have you learned Korean?	ຮຽນພາສາເກົາຫຼີຕັ້ງແຕ່ເມື່ອໃດ?
 9 o'clock	9 ໂມງ
 6 o'clock	6 ໂມງ
 there (over there)	ບ່ອນນັ້ນ
 lunch break	ເວລາພັກທ່ຽງ
-From 12 to 1.	ລຸ້ນພີ່
+From 12 to 1.	ແຕ່ສິບສອງໂມງຮອດໜຶ່ງໂມງ.
 student cafeteria	ໂຮງອາຫານນັກສຶກສາ
-No, it takes 2 minutes from here to the student cafeteria.	ລຸ້ນພີ່
+No, it takes 2 minutes from here to the student cafeteria.	ບໍ່, ຈາກນີ້ໄປໂຮງອາຫານນັກສຶກສາໃຊ້ເວລາສອງນາທີ.
 I eat rice and kimchi.	ກິນເຂົ້າ ແລະ ກິມຈິ.
 I go with my friend.	ໄປນຳໝູ່.
 notebook	ປຶ້ມຂຽນ
@@ -3877,9 +3877,9 @@ We get along like family.	ພວກເຮົາຢູ່ນຳກັນຄືຄ
 to live, to get along	ຢູ່, ໃຊ້ຊີວິດ
 Please make it like this one.	ເຮັດໃຫ້ຄືອັນນີ້ແດ່.
 Today is as hot as summer.	ມື້ນີ້ຮ້ອນຄືລະດູຮ້ອນ.
-Sam, try making coffee like me.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Sam, try making coffee like me.	ແຊມ, ລອງເຮັດກາເຟຄືຂ້ອຍເບິ່ງ.
 to be like this	ແບບນີ້
-Yes, you're good at it. You do it like someone who has worked here a long time.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Yes, you're good at it. You do it like someone who has worked here a long time.	ແມ່ນ, ເກັ່ງແທ້. ເຮັດຄືຄົນທີ່ເຮັດວຽກມາດົນແລ້ວ.
 topic marker	ຄຳຊ່ວຍບອກຫົວເລື່ອງ
 Today, I'm busy.	ມື້ນີ້ (ນັ້ນ) ຫຍຸ້ງ.
 subject marker	ຄຳຊ່ວຍບອກປະທານ
@@ -3897,8 +3897,8 @@ I can't eat pork.	ສ່ວນຂ້ອຍ ກິນຊີ້ນໝູບໍ່�
 who (is the one who…)	ໃຜ (ເປັນຜູ້…)
 Who came?	ໃຜມາ?
 Who took my umbrella?	ໃຜເອົາຄັນຮົ່ມຂ້ອຍໄປ?
-Who is Sam?	ອາຈານ
-Which country are you from, Sam?	ອາຈານ
+Who is Sam?	ໃຜແມ່ນແຊມ?
+Which country are you from, Sam?	ແຊມມາຈາກປະເທດໃດ?
 at, from	ຢູ່ (ບ່ອນ), ຈາກ
 from	ຢູ່ (ບ່ອນ), ຈາກ
 at, in (where something is)	ຢູ່ (ບ່ອນທີ່ຢູ່)
@@ -3950,7 +3950,7 @@ to (a place, an organization)	ຫາ (ສະຖານທີ່, ອົງກອ�
 I called the hospital.	ໂທຫາໂຮງໝໍ.
 department	ພາກວິຊາ
 application form	ໃບຄຳຮ້ອງ
-to submit	ຈ່າຍ
+to submit	ສົ່ງ (ເອກະສານ)
 to leave with	ຝາກ, ມອບໃຫ້
 toward	ໄປທາງ
 Please go to the right.	ໄປທາງຂວາ.
@@ -3974,10 +3974,10 @@ with this one	ເອົາອັນນີ້
 I'll take this one.	ຂ້ອຍເອົາອັນນີ້.
 For my phone plan, I'll take this one.	ແພັກເກັດໂທລະສັບ ເອົາອັນນີ້.
 mobile phone	ໂທລະສັບມືຖື
-Take the subway. Go out through Exit 2 and go left.	ພະນັກງານ
+Take the subway. Go out through Exit 2 and go left.	ໄປລົດໄຟໃຕ້ດິນ. ອອກທາງອອກເບີສອງ ແລ້ວໄປທາງຊ້າຍ.
 left side	ເບື້ອງຊ້າຍ
 how much, how long	ເທົ່າໃດ (ລາຄາ)
-You'll get to City Hall in twenty minutes.	ພະນັກງານ
+You'll get to City Hall in twenty minutes.	ຊາວນາທີກໍຮອດສາລາວ່າການນະຄອນ.
 I bought coffee and bread.	ຊື້ກາເຟ ແລະ ເຂົ້າຈີ່.
 with	ແລະ, ກັບ
 dinner	ຕອນແລງ
@@ -4012,7 +4012,7 @@ to be warm	ອຸ່ນ
 to wear	ນຸ່ງ
 Sorry I'm late	ຂໍໂທດທີ່ມາຊ້າ
 Sorry I'm late. I missed the bus.	ຂໍໂທດທີ່ມາຊ້າ. ຂຶ້ນລົດເມບໍ່ທັນ.
-to miss	ຄິດຮອດ
+to miss	ພາດ; ຄິດຮອດ
 Sorry for the late reply.	ຂໍໂທດທີ່ຕອບຊ້າ.
 reply	ການຕອບກັບ
 Sorry I'm late. I didn't hear my alarm.	ຂໍໂທດທີ່ມາຊ້າ. ບໍ່ໄດ້ຍິນໂມງປຸກ.
@@ -4024,8 +4024,8 @@ The floor is slippery, so be careful.	ພື້ນມື່ນ ລະວັງ�
 It snowed and the road is slippery, so be careful.	ຫິມະຕົກ ທາງມື່ນ ລະວັງເດີ.
 I just mopped, so it's slippery. Be careful.	ຫາກໍຖູພື້ນ ມັນມື່ນ ລະວັງເດີ.
 just now	ຫາກໍ
-All right. From next time, please come early.	ອາຈານ
-It's raining and the floor is slippery, so be careful.	ອາຈານ
+All right. From next time, please come early.	ເຂົ້າໃຈແລ້ວ. ເທື່ອໜ້າມາໄວໆເດີ.
+It's raining and the floor is slippery, so be careful.	ຝົນຕົກ ພື້ນມື່ນ ລະວັງເດີ.
 to be slippery	ມື່ນ
 and, and then	ແລະ
 I wash my hands and then eat.	ລ້າງມືແລ້ວກິນເຂົ້າ.
@@ -4076,8 +4076,8 @@ interpreting	ການແປພາສາ (ປາກເປົ່າ)
 Yes? What is it?	ແລ້ວເດ?, ແມ່ນແລ້ວ ມີຫຍັງບໍ?
 words (honorific)	ຄຳເວົ້າ (ສຸພາບ)
 to have	ມີ, ຢູ່
-Yes, what is it?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-There's a quiz tomorrow, but it's the hospital, so go.	ອາຈານ
+Yes, what is it?	ເຈົ້າ, ແມ່ນຫຍັງ?
+There's a quiz tomorrow, but it's the hospital, so go.	ມື້ອື່ນມີສອບເສັງ ແຕ່ເປັນເລື່ອງໂຮງໝໍ ໄປໄດ້.
 exam, quiz	ການສອບເສັງ
 I'll do it (promise)	ຈະເຮັດ (ສັນຍາ)
 I'll do it.	ຂ້ອຍຈະເຮັດເອງ.
@@ -4101,8 +4101,8 @@ I will do my best.	ຈະຕັ້ງໃຈເຮັດ.
 I will check again.	ຈະກວດຄືນໃໝ່.
 Next time, I will contact you in advance.	ເທື່ອໜ້າ ຈະຕິດຕໍ່ລ່ວງໜ້າ.
 from, starting	ຕັ້ງແຕ່
-Who will take these books to the department office?	ອາຈານ
-Thanks. What are you going to do this afternoon?	ອາຈານ
+Who will take these books to the department office?	ໃຜຈະຍ້າຍປຶ້ມເຫຼົ່ານີ້ໄປຫ້ອງການພາກວິຊາ?
+Thanks. What are you going to do this afternoon?	ຂອບໃຈ. ຕອນບ່າຍຈະເຮັດຫຍັງ?
 thankful	ຂອບໃຈ
 I don't drink alcohol.	ຂ້ອຍບໍ່ດື່ມເຫຼົ້າ.
 I'm not busy today.	ມື້ນີ້ບໍ່ຫຍຸ້ງ.
@@ -4148,9 +4148,9 @@ please don't	ຢ່າເຮັດ
 Please don't smoke here.	ຢ່າສູບຢາຢູ່ບ່ອນນີ້.
 Don't worry.	ຢ່າກັງວົນ.
 Please don't cook in the dormitory.	ຢ່າແຕ່ງອາຫານໃນຫໍພັກ.
-Welcome. Please sit over here.	ພະນັກງານ
-Thank you. Could I have the menu, please?	ລູກຄ້າ
-Please recommend a dish that isn't spicy.	ລູກຄ້າ
+Welcome. Please sit over here.	ຍິນດີຕ້ອນຮັບ. ເຊີນນັ່ງທາງນີ້.
+Thank you. Could I have the menu, please?	ຂອບໃຈ. ຂໍເມນູແດ່.
+Please recommend a dish that isn't spicy.	ແນະນຳອາຫານທີ່ບໍ່ເຜັດໃຫ້ແດ່.
 to recommend	ແນະນຳ
 Please sit down	ເຊີນນັ່ງ
 -ji maseyo	-ຈີ ມາເສໂຢ
@@ -4183,7 +4183,7 @@ If you don't know, please ask.	ຖ້າບໍ່ຮູ້ໃຫ້ຖາມ.
 to be wrong	ຜິດ
 when, at the time	ເວລາ, ຕອນ
 apron	ຜ້າກັນເປື້ອນ
-to wear (accessories)	ເຮັດ
+to wear (accessories)	ໃສ່ (ເຄື່ອງປະດັບ)
 I got a phone call while I was eating.	ມີໂທລະສັບມາຕອນກິນເຂົ້າ.
 When you go to the bank, take your residence card.	ເວລາໄປທະນາຄານ ເອົາບັດລົງທະບຽນໄປ.
 if you're sick	ຖ້າເຈັບ
@@ -4202,12 +4202,12 @@ when I was young	ຕອນຍັງນ້ອຍ
 When I was young, I lived in the countryside.	ຕອນຍັງນ້ອຍຢູ່ບ້ານນອກ.
 countryside	ບ້ານນອກ
 When I was young, I liked soccer.	ຕອນຍັງນ້ອຍ ມັກເຕະບານ.
-When you clean the coffee machine, always turn off the power.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+When you clean the coffee machine, always turn off the power.	ເວລາອະນາໄມເຄື່ອງເຮັດກາເຟ ຕ້ອງປິດໄຟກ່ອນທຸກເທື່ອ.
 always, surely	ແນ່ນອນ, ຕ້ອງ
 power	ສະວິດໄຟ
 strange, unusual	ແປກ, ຜິດປົກກະຕິ
 to be seen	ເຫັນ
-Then don't touch it. Call me right away.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Then don't touch it. Call me right away.	ຄັນຊັ້ນຢ່າຈັບ ແລ້ວເອີ້ນຂ້ອຍທັນທີ.
 -(eu)myeon an doeda	-(ອື)ມີຍອນ ອັນ ເດວດາ
 You must not touch it	ຈັບບໍ່ໄດ້
 This is the polite ending used most in daily life. You can use it for what you are doing now, what you always do, and what you will do soon.	ເປັນທ້າຍປະໂຫຍກສຸພາບທີ່ໃຊ້ຫຼາຍທີ່ສຸດໃນຊີວິດປະຈຳວັນ. ເວົ້າໄດ້ທັງສິ່ງທີ່ກຳລັງເຮັດ, ສິ່ງທີ່ເຮັດເປັນປະຈຳ ແລະ ສິ່ງທີ່ຈະເຮັດໃນໄວໆນີ້.
@@ -4220,30 +4220,30 @@ Do you have any questions?	ມີຄຳຖາມບໍ?
 I look forward to working with you. / Please treat me well.	ຝາກເນື້ອຝາກຕົວດ້ວຍ.
 to ask a favor (polite)	ຂໍຮ້ອງ (ສຸພາບ)
 Thank you	ຂອບໃຈ
-Sam, is life in Korea OK for you?	ອາຈານ
+Sam, is life in Korea OK for you?	ແຊມ, ຊີວິດຢູ່ເກົາຫຼີພໍໄປໄດ້ບໍ?
 to be fine, to be OK	ບໍ່ເປັນຫຍັງ, ໃຊ້ໄດ້
-If you have any difficulties, please tell me.	ອາຈານ
+If you have any difficulties, please tell me.	ຖ້າມີຫຍັງຍາກ ໃຫ້ບອກເດີ.
 Used to speak or ask politely about what the listener or a respected person does.	ໃຊ້ເວລາເວົ້າ ຫຼື ຖາມເຖິງການກະທຳຂອງຜູ້ຟັງ ຫຼື ຜູ້ທີ່ຍົກຍ້ອງ ຢ່າງສຸພາບ.
 Do you have time now?	ດຽວນີ້ມີເວລາບໍ?
 to have a meal (polite)	ກິນເຂົ້າ (ສຸພາບ)
 fine, OK	ບໍ່ເປັນຫຍັງ, ໃຊ້ໄດ້
-I'm going to the department office. What are you doing, Sam?	ອາຈານ
+I'm going to the department office. What are you doing, Sam?	ຂ້ອຍໄປຫ້ອງການພາກວິຊາ. ແຊມເດ ເຮັດຫຍັງ?
 to eat (polite)	ກິນ (ສຸພາບ)
-Yes, I have.	ອາຈານ
+Yes, I have.	ເຈົ້າ, ກິນແລ້ວ.
 This marks respect for the subject of the sentence. Add it to the actions of older people, bosses, customers and people you meet for the first time.	ເປັນເຄື່ອງໝາຍຍົກຍ້ອງປະທານຂອງປະໂຫຍກ. ຕື່ມໃສ່ການກະທຳຂອງຜູ້ໃຫຍ່, ລູກຄ້າ ແລະ ຄົນທີ່ພົບເທື່ອທຳອິດ.
 A customer is waiting.	ລູກຄ້າລໍຖ້າຢູ່.
 Are your parents well?	ພໍ່ແມ່ແຂງແຮງດີບໍ?
 parents (respectful)	ພໍ່ແມ່
-Is Professor Lim Hyunjung in?	ລູກຄ້າ
+Is Professor Lim Hyunjung in?	ອາຈານອິມຮຽນຈອງຢູ່ບໍ?
 after, later	ຫຼັງ
-Then I will wait.	ລູກຄ້າ
+Then I will wait.	ຄັນຊັ້ນຂ້ອຍຈະລໍຖ້າ.
 this way, this side	ທາງນີ້
 My mother is cooking.	ແມ່ແຕ່ງກິນ.
 to say, to speak (respectful)	ກ່າວ
 My grandmother is sick.	ແມ່ຕູ້ບໍ່ສະບາຍ.
 to be sick (respectful)	ບໍ່ສະບາຍ (ສຸພາບ)
 snack	ເຂົ້າໜົມ
-The head of the department prepared them himself.	ຜູ້ຊ່ວຍສອນ
+The head of the department prepared them himself.	ຫົວໜ້າພາກວິຊາກຽມເອງເລີຍ.
 in person, directly	ດ້ວຍຕົນເອງ
 to be so, like that	ແບບນັ້ນ
 to pass on (a message)	ບອກຕໍ່
@@ -4267,11 +4267,11 @@ to speak, to tell (polite)	ເວົ້າ (ສຸພາບ)
 to take notes	ຈົດໄວ້
 sick (honorific)	ບໍ່ສະບາຍ (ສຸພາບ)
 My mother is sick.	ແມ່ບໍ່ສະບາຍ.
-Not yet. How about you, Sam?	ຜູ້ຊ່ວຍສອນ
+Not yet. How about you, Sam?	ຍັງບໍ່ທັນກິນ. ແຊມເດ?
 still, yet	ຍັງ
 also, too, even	ກໍ, ຄືກັນ
-No, she is sick today, so she didn't come in.	ຜູ້ຊ່ວຍສອນ
-to come in (to school)	ອອກມາ
+No, she is sick today, so she didn't come in.	ບໍ່, ມື້ນີ້ທ່ານບໍ່ສະບາຍ ຈຶ່ງບໍ່ໄດ້ມາ.
+to come in (to school)	ມາ (ໂຮງຮຽນ)
 These words make your own action toward an older or higher person humble, to show respect. The person you respect is the one who receives the action.	ຄຳທີ່ຖ່ອມການກະທຳຂອງເຮົາທີ່ເຮັດຕໍ່ຜູ້ໃຫຍ່ ເພື່ອຍົກຍ້ອງອີກຝ່າຍ. ຜູ້ທີ່ຖືກຍົກຍ້ອງແມ່ນຜູ້ຮັບການກະທຳ.
 to give (to an older or higher person)	ໃຫ້ (ສຸພາບ)
 I'll help you.	ຂ້ອຍຈະຊ່ວຍ.
@@ -4289,8 +4289,8 @@ I took the guest to the hotel.	ນຳສົ່ງແຂກໄປຮອດໂຮ�
 I live with my parents and take care of them.	ຢູ່ນຳ ແລະ ເບິ່ງແຍງພໍ່ແມ່.
 to tell, to report (humble)	ບອກ (ຖ່ອມຕົວ)
 I have something to tell you.	ມີເລື່ອງຈະຮຽນ.
-Yes, go ahead.	ອາຈານ
-Of course. Give the application form to me.	ມີໃບຢັ້ງຢືນແພດບໍ?
+Yes, go ahead.	ເຈົ້າ, ເວົ້າມາເລີຍ.
+Of course. Give the application form to me.	ໄດ້ແນ່ນອນ. ເອົາໃບຄຳຮ້ອງໃຫ້ຂ້ອຍ.
 to, from (a person)	ໃຫ້, ກັບ (ຄົນ)
 These are honorific nouns used when talking about things related to older or higher people.	ຄຳນາມຍົກຍ້ອງທີ່ໃຊ້ເວລາເວົ້າເຖິງສິ່ງທີ່ກ່ຽວກັບຜູ້ໃຫຍ່.
 name (honorific)	ຊື່ (ສຸພາບ)
@@ -4306,11 +4306,11 @@ Did you enjoy your meal?	ຮັບປະທານອາຫານແຊບບໍ?
 Excuse me, may I ask something?	ຂໍຖາມແດ່.
 I've heard a lot about you.	ໄດ້ຍິນເລື່ອງຂອງທ່ານຫຼາຍ.
 I understand what you said.	ເຂົ້າໃຈຄຳເວົ້າແລ້ວ.
-person (honorific)	ນາທີ
+person (honorific)	ທ່ານ (ຄົນ, ສຸພາບ)
 this person (honorific)	ທ່ານນີ້
 that person (honorific)	ທ່ານພຸ້ນ
 name (polite)	ຊື່ (ສຸພາບ)
-I'm Park Minha. I came to see Professor Sim Yeongguk.	ລູກຄ້າ
+I'm Park Minha. I came to see Professor Sim Yeongguk.	ຂ້ອຍຊື່ປາກມິນຮາ. ມາພົບອາຈານຊິມຢອງກຸກ.
 I (humble)	ຂ້ອຍ
 I want to go too.	ຂ້ອຍກໍຢາກໄປ.
 I (as subject)	ຂ້ອຍ (ເປັນຜູ້ເຮັດ)
@@ -4327,9 +4327,9 @@ I (casual)	ຂ້ອຍ
 I'm not going.	ຂ້ອຍບໍ່ໄປ.
 I don't know either.	ຂ້ອຍກໍບໍ່ຮູ້.
 I'm a bit tired today.	ມື້ນີ້ເມື່ອຍໜ້ອຍໜຶ່ງ.
-Who can do this presentation?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Who can do this presentation?	ໃຜນຳສະເໜີເລື່ອງນີ້ໄດ້?
 who (as subject)	ໃຜ (ເປັນຜູ້…)
-Can you do it alone?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Can you do it alone?	ເຮັດຄົນດຽວໄດ້ບໍ?
 I (topic)	ຂ້ອຍ (ນັ້ນ)
 hello (formal)	ສະບາຍດີ (ທາງການ)
 Hello, everyone.	ທຸກທ່ານ, ສະບາຍດີ.
@@ -4363,7 +4363,7 @@ Sorry. Did you wait long?	ຂໍໂທດ. ລໍຖ້າດົນບໍ?
 Sorry. I couldn't answer the phone.	ຂໍໂທດ. ບໍ່ໄດ້ຮັບໂທລະສັບ.
 to receive	ຮັບ
 Good morning, Professor.	ສະບາຍດີ ອາຈານ
-Oh, Sam. Hello. Is the class okay for you?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Oh, Sam. Hello. Is the class okay for you?	ໂອ້, ແຊມ. ສະບາຍດີ. ຮຽນພໍໄປໄດ້ບໍ?
 hi	ສະບາຍດີ
 Where are you going? (formal)	ໄປໃສ? (ທາງການ)
 Where are you going? I'll take you there.	ໄປໃສ? ຂ້ອຍຈະໄປສົ່ງ.
@@ -4382,7 +4382,7 @@ Are you okay?	ບໍ່ເປັນຫຍັງບໍ?
 Are you sick? Are you okay?	ເຈັບບ່ອນໃດບໍ? ບໍ່ເປັນຫຍັງບໍ?
 Did you fall? Are you okay?	ລົ້ມບໍ? ບໍ່ເປັນຫຍັງບໍ?
 You don't look well. Are you okay?	ໜ້າຕາບໍ່ດີ. ບໍ່ເປັນຫຍັງບໍ?
-To the department office. Did you have lunch?	ລຸ້ນພີ່
+To the department office. Did you have lunch?	ໄປຫ້ອງການພາກວິຊາ. ກິນເຂົ້າທ່ຽງແລ້ວບໍ?
 Requests and instructions also have three speech styles. The more polite a request is, the longer it gets.	ຄຳຂໍຮ້ອງ ຫຼື ຄຳສັ່ງກໍມີສາມລະດັບ. ຄຳຂໍຮ້ອງຍິ່ງສຸພາບຍິ່ງຍາວ.
 please give (formal)	ກະລຸນາ…ໃຫ້ (ທາງການ)
 Please give me a receipt.	ກະລຸນາເອົາໃບຮັບເງິນໃຫ້.
@@ -4408,8 +4408,8 @@ Wait until I get there.	ລໍຖ້າຈົນຂ້ອຍໄປຮອດ.
 I'll come out soon. Wait a bit.	ຈະອອກໄປດຽວນີ້. ລໍຖ້າບຶດໜຶ່ງ.
 soon, quickly	ບຶດດຽວ
 to look, to see	ເບິ່ງ
-Sure, let me see.	ມີໃບຢັ້ງຢືນແພດບໍ?
-There's no signature here. Sign it and bring it back.	ມີໃບຢັ້ງຢືນແພດບໍ?
+Sure, let me see.	ໄດ້, ເອົາມາເບິ່ງ.
+There's no signature here. Sign it and bring it back.	ບ່ອນນີ້ບໍ່ມີລາຍເຊັນ. ເຊັນແລ້ວເອົາມາໃໝ່.
 understood (formal)	ຮັບຊາບ (ທາງການ)
 Yes, understood.	ເຈົ້າ, ຮັບຊາບ.
 Understood. I'll do it right away.	ຮັບຊາບ. ຈະເຮັດທັນທີ.
@@ -4435,11 +4435,11 @@ No. I'm not the one who did it.	ບໍ່ແມ່ນ. ບໍ່ແມ່ນຂ�
 that's right (formal)	ແມ່ນແລ້ວ (ທາງການ)
 content, details	ເນື້ອໃນ
 right, correct	ຖືກ, ແມ່ນ
-Sam!	ທ້າວຄຳເປັນແນວໃດ?
-Take this coffee to table 3 and give it to the customer. Got it?	ທ້າວຄຳເປັນແນວໃດ?
-table	ປີ້
+Sam!	ແຊມ!
+Take this coffee to table 3 and give it to the customer. Got it?	ເອົາກາເຟນີ້ໄປໃຫ້ລູກຄ້າຢູ່ໂຕະເບີສາມ. ເຂົ້າໃຈບໍ?
+table	ຕາຕະລາງ; ໂຕະ
 to take (something) away	ເອົາໄປ
-Table 3.	ທ້າວຄຳເປັນແນວໃດ?
+Table 3.	ໂຕະເບີສາມ.
 thank you for your hard work (formal)	ຂອບໃຈທີ່ເຮັດວຽກໜັກ (ທາງການ)
 Thank you for your hard work today too.	ມື້ນີ້ກໍຂອບໃຈທີ່ເມື່ອຍ.
 Everyone, thank you for your hard work.	ທຸກຄົນ, ຂອບໃຈທີ່ເຮັດວຽກໜັກ.
@@ -4459,10 +4459,10 @@ I'm younger, so please speak casually to me.	ຂ້ອຍອາຍຸນ້ອ�
 young	ນ້ອຍ (ອາຍຸ)
 Please feel free to speak casually.	ເວົ້າກັນເອງຕາມສະບາຍ.
 You're older than me, so please speak casually.	ອາຍຸຫຼາຍກວ່າຂ້ອຍ ເວົ້າກັນເອງໄດ້.
-Okay, good work. See you tomorrow.	ຜູ້ຊ່ວຍສອນ
+Okay, good work. See you tomorrow.	ເຈົ້າ, ເຮັດໄດ້ດີຫຼາຍ. ພົບກັນມື້ອື່ນ.
 I came to Korea last year.	ມາເກົາຫຼີປີກາຍ.
-Sam, why didn't you come to class yesterday?	ອາຈານ
-Did you go to the hospital?	ອາຈານ
+Sam, why didn't you come to class yesterday?	ແຊມ, ມື້ວານເປັນຫຍັງບໍ່ມາຮຽນ?
+Did you go to the hospital?	ໄປໂຮງໝໍແລ້ວບໍ?
 I will rest tomorrow.	ມື້ອື່ນຈະພັກ.
 What will you do on the weekend?	ທ້າຍອາທິດຈະເຮັດຫຍັງ?
 I'm going to my hometown next year.	ປີໜ້າຈະກັບບ້ານເກີດ.
@@ -4470,12 +4470,12 @@ It will probably rain tomorrow.	ມື້ອື່ນຝົນຄົງຈະຕ
 to come back	ກັບມາ
 These days I'm learning Korean.	ໄລຍະນີ້ກຳລັງຮຽນພາສາເກົາຫຼີ.
 materials, slides	ເອກະສານ, ຂໍ້ມູນ
-What about Aisha?	ອາຈານ
+What about Aisha?	ໄອຊາເດ?
 It will rain tomorrow.	ມື້ອື່ນຝົນຕົກ.
 Wow, that looks delicious!	ໂອ້, ໜ້າຈະແຊບ!
 Thank you for the food. (said before eating)	ຈະຮັບປະທານແລ້ວ (ຄຳເວົ້າກ່ອນກິນ).
-This assignment has to be handed in by today.	ອາຈານ
-It must be hard to do it alone. Do it with Aisha.	ອາຈານ
+This assignment has to be handed in by today.	ວຽກມອບໝາຍນີ້ຕ້ອງສົ່ງພາຍໃນມື້ນີ້.
+It must be hard to do it alone. Do it with Aisha.	ເຮັດຄົນດຽວຄືຊິຍາກ. ເຮັດນຳກັນກັບໄອຊາເດີ.
 Try eating this.	ລອງກິນອັນນີ້ເບິ່ງ.
 I have eaten kimchi.	ເຄີຍກິນກິມຈິ.
 I'll try doing it.	ຂ້ອຍຈະລອງເຮັດເບິ່ງ.
@@ -4483,9 +4483,9 @@ I'll try doing it.	ຂ້ອຍຈະລອງເຮັດເບິ່ງ.
 time (an experience before)	ເຄີຍ (…ມາກ່ອນ)
 Have you ever been to Korea?	ເຄີຍໄປເກົາຫຼີບໍ?
 I have never seen snow.	ບໍ່ເຄີຍເຫັນຫິມະ.
-Have you ever worked at a cafe?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Have you ever worked at a cafe?	ເຄີຍເຮັດວຽກຢູ່ຮ້ານກາເຟບໍ?
 for (a period of time), during	ໃນລະຫວ່າງ, ເປັນເວລາ
-Have you ever worked at a cafe in Korea?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Have you ever worked at a cafe in Korea?	ເຄີຍເຮັດວຽກຢູ່ຮ້ານກາເຟໃນເກົາຫຼີບໍ?
 I'm not going today.	ມື້ນີ້ບໍ່ໄປ.
 alcohol, drinks	ເຫຼົ້າ
 This isn't spicy.	ອັນນີ້ບໍ່ເຜັດ.
@@ -4493,9 +4493,9 @@ The weather is not good.	ອາກາດບໍ່ດີ.
 not (to not do)	ບໍ່
 It's not that far.	ບໍ່ໄກປານນັ້ນ.
 It wasn't cold yesterday.	ມື້ວານນີ້ບໍ່ໜາວ.
-Is the new textbook difficult?	ອາຈານ
+Is the new textbook difficult?	ປຶ້ມຮຽນໃໝ່ຍາກບໍ?
 textbook	ປຶ້ມຮຽນ
-Isn't there too much homework?	ອາຈານ
+Isn't there too much homework?	ວຽກບ້ານບໍ່ຫຼາຍບໍ?
 I can't drink alcohol.	ດື່ມເຫຼົ້າບໍ່ໄດ້.
 I was sick yesterday, so I couldn't go.	ມື້ວານນີ້ບໍ່ສະບາຍຈຶ່ງໄປບໍ່ໄດ້.
 I'm not good at Korean yet.	ຍັງເວົ້າພາສາເກົາຫຼີບໍ່ເກັ່ງ.
@@ -4504,19 +4504,19 @@ to drive	ຂັບລົດ
 last night	ມື້ຄືນ
 I didn't get the message.	ບໍ່ໄດ້ຮັບການຕິດຕໍ່.
 contact, message	ການຕິດຕໍ່
-Sam, did you finish writing the report?	ອາຈານ
+Sam, did you finish writing the report?	ແຊມ, ຂຽນບົດລາຍງານແລ້ວບໍ?
 I can drive.	ຂັບລົດເປັນ.
 I can read Hangeul.	ອ່ານຕົວໜັງສືເກົາຫຼີໄດ້.
 Hangeul (the Korean alphabet)	ຕົວອັກສອນເກົາຫຼີ
 I can't meet you today.	ມື້ນີ້ພົບກັນບໍ່ໄດ້.
 Can I use a card here?	ຢູ່ນີ້ໃຊ້ບັດໄດ້ບໍ?
-Can you speak Korean?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Can you work on weekends too?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Can you speak Korean?	ເວົ້າພາສາເກົາຫຼີໄດ້ບໍ?
+Can you work on weekends too?	ເຮັດວຽກທ້າຍອາທິດໄດ້ບໍ?
 I miss my family.	ຄິດຮອດຄອບຄົວ.
 I don't want to do anything today.	ມື້ນີ້ບໍ່ຢາກເຮັດຫຍັງເລີຍ.
 anything (not … anything)	ຫຍັງ (ບໍ່…ຫຍັງເລີຍ)
-Sam, what do you want to do after graduation?	ອາຈານ
-Which country do you want to work in?	ອາຈານ
+Sam, what do you want to do after graduation?	ແຊມ, ຮຽນຈົບແລ້ວຢາກເຮັດຫຍັງ?
+Which country do you want to work in?	ຢາກເຮັດວຽກຢູ່ປະເທດໃດ?
 Used to say casually what you will do, or to ask what the listener wants to do. It is used between people who are close.	ໃຊ້ບອກສິ່ງທີ່ຕົນເອງຈະເຮັດແບບເບົາໆ ຫຼື ຖາມວ່າຜູ້ຟັງຢາກເຮັດຫຍັງ. ໃຊ້ກັບຄົນສະໜິດ.
 What do you want to drink?	ຈະດື່ມຫຍັງ?
 Do you want to go together?	ໄປນຳກັນບໍ?
@@ -4525,8 +4525,8 @@ I'll be going now. (I'm leaving first.)	ຂ້ອຍໄປກ່ອນເດີ.
 first, before (others)	ກ່ອນ
 I'll call you later.	ອີກຈັກໜ້ອຍຈະໂທຫາ.
 Thank you for the food. (said when someone treats you)	ຈະກິນໃຫ້ແຊບ (ຂອບໃຈທີ່ລ້ຽງ).
-Who will take this box to the department office?	ຜູ້ຊ່ວຍສອນ
-Thanks. It's heavy, so be careful.	ຜູ້ຊ່ວຍສອນ
+Who will take this box to the department office?	ໃຜຈະເອົາແກັດນີ້ໄປຫ້ອງການພາກວິຊາ?
+Thanks. It's heavy, so be careful.	ຂອບໃຈ. ມັນໜັກ ລະວັງເດີ.
 Shall we have lunch together?	ກິນເຂົ້າທ່ຽງນຳກັນບໍ?
 Shall I close the window?	ໃຫ້ປິດປ່ອງຢ້ຽມບໍ?
 Shall I help you?	ໃຫ້ຂ້ອຍຊ່ວຍບໍ?
@@ -4534,9 +4534,9 @@ to help (polite)	ຊ່ວຍ (ສຸພາບ)
 Let's take a 10-minute break.	ພັກ 10 ນາທີກັນເທາະ.
 OK, let's start.	ເອົາລະ, ເລີ່ມກັນເທາະ.
 Let's go eat.	ໄປກິນເຂົ້າກັນ.
-Everyone, let's finish today's practice here.	ລຸ້ນພີ່
+Everyone, let's finish today's practice here.	ທຸກຄົນ, ມື້ນີ້ຝຶກຊ້ອມພໍສ່ຳນີ້.
 everyone (polite)	ທຸກທ່ານ
-Let's tidy up and go have dinner together.	ລຸ້ນພີ່
+Let's tidy up and go have dinner together.	ເກັບມ້ຽນແລ້ວ ໄປກິນເຂົ້າແລງນຳກັນ.
 to tidy up, to organize	ຈັດ, ເກັບມ້ຽນ
 I plan to go to Korea next year.	ປີໜ້າຕັ້ງໃຈຈະໄປເກົາຫຼີ.
 I plan to rest at home on the weekend.	ທ້າຍອາທິດວ່າຈະພັກຢູ່ເຮືອນ.
@@ -4558,20 +4558,20 @@ waist, lower back	ແອວ
 continuously, keep (doing)	ຕໍ່ເນື່ອງ, ຕະຫຼອດ
 Goodbye. (said to the person leaving)	ໂຊກດີ (ເຊີນໄປດີ).
 well, in peace	ໂດຍສະບາຍ
-Please write your name here. And please wait a moment.	ພະນັກງານ
+Please write your name here. And please wait a moment.	ກະລຸນາຂຽນຊື່ໃສ່ນີ້. ແລ້ວລໍຖ້າບຶດໜຶ່ງ.
 Please say it again.	ເວົ້າອີກເທື່ອໜຶ່ງແດ່.
 Please write it here.	ຂຽນໃສ່ບ່ອນນີ້ໃຫ້ແດ່.
 Please teach me this.	ສອນອັນນີ້ໃຫ້ແດ່.
 Please wait	ລໍຖ້າແດ່
 to show	ໃຫ້ເບິ່ງ
-Write this word in your notebook three times.	ອາຈານ
+Write this word in your notebook three times.	ຂຽນຄຳນີ້ໃສ່ປຶ້ມຂຽນສາມເທື່ອ.
 time(s)	ເທື່ອ
-You can write it like this.	ອາຈານ
+You can write it like this.	ຂຽນແບບນີ້ກໍໄດ້.
 Please exit through the emergency exit.	ກະລຸນາອອກທາງປະຕູສຸກເສີນ.
 emergency exit	ທາງອອກສຸກເສີນ
-to wear (a hat)	ຂຽນ
-Please be quiet inside the library.	ເມື່ອເຂົ້າບ່ອນເຮັດວຽກ ກະລຸນາໃສ່ໝວກນິລະໄພ.
-Do not bring food into the reading room.	ເມື່ອເຂົ້າບ່ອນເຮັດວຽກ ກະລຸນາໃສ່ໝວກນິລະໄພ.
+to wear (a hat)	ໃສ່ (ໝວກ)
+Please be quiet inside the library.	ກະລຸນາມິດງຽບຢູ່ໃນຫໍສະໝຸດ.
+Do not bring food into the reading room.	ຢ່າເອົາອາຫານເຂົ້າໄປໃນຫ້ອງອ່ານ.
 reading room	ຫ້ອງອ່ານ
 to not do (stop)	ຢ່າ (ຫ້າມ)
 Don't run. The floor is slippery.	ຢ່າແລ່ນ. ພື້ນມື່ນ.
@@ -4579,37 +4579,37 @@ Please don't take pictures.	ຢ່າຖ່າຍຮູບ.
 photo, picture	ຮູບຖ່າຍ
 Please don't open the door.	ຢ່າເປີດປະຕູ.
 Don't turn it on yet.	ຢ່າຟ້າວເປີດເຄື່ອງ.
-No, don't turn it on yet. It's being repaired.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Move that box. It's heavy, so don't lift it alone.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+No, don't turn it on yet. It's being repaired.	ບໍ່, ຢ່າຟ້າວເປີດ. ກຳລັງສ້ອມແປງຢູ່.
+Move that box. It's heavy, so don't lift it alone.	ຍ້າຍແກັດນັ້ນແດ່. ມັນໜັກ ຢ່າຍົກຄົນດຽວ.
 to lift, to hold	ຖື, ຍົກ
 You must not go in without permission.	ຫ້າມເຂົ້າໂດຍບໍ່ໄດ້ຮັບອະນຸຍາດ.
 permission	ການອະນຸຍາດ
 without	ໂດຍບໍ່ມີ
 You must not be late.	ຫ້າມມາຊ້າ.
 to be late (for work/class)	ມາຊ້າ
-No, you must not wear earphones. You can't hear the customers.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+No, you must not wear earphones. You can't hear the customers.	ບໍ່, ໃສ່ຫູຟັງບໍ່ໄດ້. ຈະບໍ່ໄດ້ຍິນລູກຄ້າເວົ້າ.
 earphones	ຫູຟັງ
 to put on, wear (gloves, a ring)	ໃສ່ (ຖົງມື, ແຫວນ)
-It's okay during break time.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+It's okay during break time.	ເວລາພັກແມ່ນໄດ້ຢູ່.
 May I go first?	ໄປກ່ອນໄດ້ບໍ?
 May I sit here?	ນັ່ງບ່ອນນີ້ໄດ້ບໍ?
 May I go to the restroom?	ໄປຫ້ອງນ້ຳໄດ້ບໍ?
 You may eat now. (polite)	ດຽວນີ້ຮັບປະທານໄດ້ແລ້ວ.
-Why? Is something wrong?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Yes, you may go at five o'clock.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Why? Is something wrong?	ເປັນຫຍັງ? ມີເລື່ອງຫຍັງບໍ?
+Yes, you may go at five o'clock.	ເຈົ້າ, ໄປຕອນຫ້າໂມງໄດ້.
 by, until	ຈົນເຖິງ, ຮອດ
-to hand in, submit	ຈ່າຍ
+to hand in, submit	ສົ່ງ (ວຽກ, ເອກະສານ)
 I have to get up early tomorrow.	ມື້ອື່ນຕ້ອງຕື່ນເຊົ້າ.
 You have to take the medicine three times a day.	ຕ້ອງກິນຢາມື້ລະ 3 ເທື່ອ.
 You must carry your residence card with you.	ຕ້ອງພົກບັດລົງທະບຽນຄົນຕ່າງປະເທດຕິດຕົວ.
 residence card (alien registration card)	ບັດລົງທະບຽນຄົນຕ່າງປະເທດ
 to have, to hold	ຖື, ເອົາ
-to carry (with you)	ໄປມາ (ເປັນປະຈຳ)
+to carry (with you)	ຖືໄປນຳ
 to put on (gloves)	ໃສ່ (ຖົງມື, ແຫວນ)
-Sam, when you do the practice class, you must wear an apron.	ອາຈານ
+Sam, when you do the practice class, you must wear an apron.	ແຊມ, ເວລາຝຶກປະຕິບັດ ຕ້ອງໃສ່ຜ້າກັນເປື້ອນ.
 surely, be sure to	ແນ່ນອນ, ຕ້ອງ
 hat	ໝວກ
-Yes, we are making food, so you have to wear a hat too.	ອາຈານ
+Yes, we are making food, so you have to wear a hat too.	ແມ່ນ, ເພາະເຮົາເຮັດອາຫານ ຕ້ອງໃສ່ໝວກນຳ.
 You just need to press this button.	ກົດປຸ່ມນີ້ກໍໄດ້ແລ້ວ.
 You only need to write your name here.	ຂຽນແຕ່ຊື່ໃສ່ບ່ອນນີ້ກໍພໍ.
 By what time should I come?	ມາກ່ອນຈັກໂມງກໍໄດ້?
@@ -4622,8 +4622,8 @@ I left early so as not to be late.	ອອກເດີນທາງແຕ່ເຊ
 to leave, depart	ອອກເດີນທາງ
 I will be careful from now on.	ຕໍ່ໄປຈະລະມັດລະວັງ.
 to be careful, pay attention	ລະວັງ
-Sam, you were late again today.	ອາຈານ
-From the next class, please come ten minutes early.	ອາຈານ
+Sam, you were late again today.	ແຊມ, ມື້ນີ້ມາຊ້າອີກແລ້ວ.
+From the next class, please come ten minutes early.	ຕັ້ງແຕ່ຊົ່ວໂມງຮຽນໜ້າ ໃຫ້ມາກ່ອນເວລາສິບນາທີ.
 This restaurant is cheap and tasty.	ຮ້ານອາຫານນີ້ຖືກ ແລະ ແຊບ.
 cheap (in price)	ຖືກ (ລາຄາ)
 The room is big and clean.	ຫ້ອງໃຫຍ່ ແລະ ສະອາດ.
@@ -4631,8 +4631,8 @@ younger sibling	ນ້ອງ
 How is the new dormitory?	ຫໍພັກໃໝ່ເປັນແນວໃດ?
 spacious, wide	ກວ້າງ
 What did you do after dinner?	ກິນເຂົ້າແລງແລ້ວເຮັດຫຍັງ?
-What do you do when work is finished?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-And then?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+What do you do when work is finished?	ເມື່ອວຽກແລ້ວ ຕ້ອງເຮັດແນວໃດ?
+And then?	ແລ້ວແນວໃດອີກ?
 to tidy up, to put away	ຈັດ, ເກັບມ້ຽນ
 Used when the first action and the next action are linked. You do the next action in the place of the first action, or in that state.	ໃຊ້ເມື່ອການກະທຳທຳອິດ ແລະ ການກະທຳຕໍ່ໄປເຊື່ອມຕໍ່ກັນ. ເຮັດສິ່ງຕໍ່ໄປຢູ່ບ່ອນນັ້ນ ຫຼື ໃນສະພາບນັ້ນ.
 I went to the market and bought apples.	ໄປຕະຫຼາດແລ້ວຊື້ໝາກແອັບເປີ້ນ.
@@ -4643,9 +4643,9 @@ come (here) and	ມາແລ້ວ
 I wash my hands before eating.	ລ້າງມືກ່ອນກິນເຂົ້າ.
 I learned Korean before I came to Korea.	ຮຽນພາສາເກົາຫຼີກ່ອນມາເກົາຫຼີ.
 Take this medicine before meals.	ຢານີ້ກິນກ່ອນອາຫານ.
-What do you have to do before the exam starts?	ຜູ້ຊ່ວຍສອນ
+What do you have to do before the exam starts?	ກ່ອນເລີ່ມສອບເສັງ ຕ້ອງເຮັດຫຍັງ?
 on, top	ເທິງ
-Right. And before the exam ends?	ຜູ້ຊ່ວຍສອນ
+Right. And before the exam ends?	ຖືກແລ້ວ. ແລ້ວກ່ອນສອບເສັງຈົບເດ?
 to be right, correct	ຖືກ, ແມ່ນ
 to check, confirm	ກວດ, ຢືນຢັນ
 Take the medicine after you eat.	ກິນເຂົ້າແລ້ວ ຈຶ່ງກິນຢາ.
@@ -4663,8 +4663,8 @@ Did anything happen while I was away?	ລະຫວ່າງທີ່ຂ້ອຍ
 vacation, leave	ການລາພັກ
 for 3 years	ເປັນເວລາ 3 ປີ
 3 years	3 ປີ
-Please wait here while the professor is in a meeting.	ຜູ້ຊ່ວຍສອນ
-It's for one hour.	ຜູ້ຊ່ວຍສອນ
+Please wait here while the professor is in a meeting.	ລໍຖ້າຢູ່ນີ້ ໃນເວລາທີ່ອາຈານປະຊຸມ.
+It's for one hour.	ໃຊ້ເວລາໜຶ່ງຊົ່ວໂມງ.
 Kimchi is spicy, but it's tasty.	ກິມຈິເຜັດແຕ່ແຊບ.
 hard, diligently	ຢ່າງຕັ້ງໃຈ
 I took medicine, but it still hurts.	ກິນຢາແລ້ວແຕ່ຍັງເຈັບຢູ່.
@@ -4675,7 +4675,7 @@ It's raining. Do you have an umbrella?	ຝົນຕົກຢູ່ ມີຄັ�
 I worked hard, but it didn't go well.	ຕັ້ງໃຈເຮັດແລ້ວແຕ່ບໍ່ໄດ້ດີ.
 did	ເຮັດແລ້ວ
 words (polite form)	ຄຳເວົ້າ (ສຸພາບ)
-to miss, skip (a class)	ຖືກຫັກອອກ
+to miss, skip (a class)	ຂາດ (ຮຽນ)
 What day is it?	ວັນຫຍັງ?
 day of the week	ວັນ (ໃນອາທິດ)
 On weekends I rest or meet friends.	ທ້າຍອາທິດພັກ ຫຼື ພົບໝູ່.
@@ -4687,16 +4687,16 @@ dictionary	ວັດຈະນານຸກົມ
 I couldn't go because I was sick.	ຍ້ອນບໍ່ສະບາຍຈຶ່ງໄປບໍ່ໄດ້.
 I was late because of the traffic.	ຍ້ອນລົດຕິດຈຶ່ງມາຊ້າ.
 to be blocked (traffic jam)	ຕິດ (ການຈະລາຈອນ)
-Sam, why are you late?	ອາຈານ
-From next time, please come earlier.	ອາຈານ
+Sam, why are you late?	ແຊມ, ເປັນຫຍັງມາຊ້າ?
+From next time, please come earlier.	ເທື່ອໜ້າມາໄວກວ່ານີ້ເດີ.
 to cause (trouble, worry)	ສ້າງ (ຄວາມລຳບາກ)
 It's dangerous, so be careful.	ອັນຕະລາຍ ລະວັງເດີ.
 It's hot, so don't touch it.	ຮ້ອນ ຢ່າຈັບ.
 It's raining, so take an umbrella with you.	ຝົນຕົກ ເອົາຄັນຮົ່ມໄປນຳ.
 finished	ແລ້ວ
-This pot is hot, so be sure to wear gloves.	ອາຈານ
+This pot is hot, so be sure to wear gloves.	ໝໍ້ນີ້ຮ້ອນ ຕ້ອງໃສ່ຖົງມືເດີ.
 pot	ໝໍ້
-Yes, oil splashes, so wear an apron too.	ອາຈານ
+Yes, oil splashes, so wear an apron too.	ແມ່ນ, ນ້ຳມັນກະເດັນ ໃສ່ຜ້າກັນເປື້ອນນຳເດີ.
 The second part cannot be an order or a suggestion.	ສ່ວນຫຼັງໃຊ້ຄຳສັ່ງ ຫຼື ຄຳຊວນບໍ່ໄດ້.
 to come, (rain) to fall	ມາ
 festival	ງານບຸນ
@@ -4705,19 +4705,19 @@ to be many, a lot	ຫຼາຍ
 I went to the hospital because of a cold.	ຍ້ອນເປັນຫວັດຈຶ່ງໄປໂຮງໝໍ.
 to break down	ເພ
 was late	ຊ້າແລ້ວ
-Sam, why did you hand in the assignment late?	ອາຈານ
+Sam, why did you hand in the assignment late?	ແຊມ, ເປັນຫຍັງສົ່ງວຽກມອບໝາຍຊ້າ?
 because, reason	ຍ້ອນ, ເພາະ
-Is it okay now?	ອາຈານ
+Is it okay now?	ດຽວນີ້ດີແລ້ວບໍ?
 to repair	ສ້ອມແປງ
 no problem	ບໍ່ມີບັນຫາ
 If you don't know, ask.	ຖ້າບໍ່ຮູ້ໃຫ້ຖາມ.
 If you have time, let's go together.	ຖ້າມີເວລາໄປນຳກັນ.
 If it hurts, don't put up with it. Tell us.	ຖ້າເຈັບຢ່າອົດ ໃຫ້ບອກ.
 to put up with, hold back	ອົດທົນ, ອົດ
-What do you do if there is a fire in the dorm?	ລຸ້ນພີ່
+What do you do if there is a fire in the dorm?	ຖ້າໄຟໄໝ້ຫໍພັກ ຕ້ອງເຮັດແນວໃດ?
 in, at	ຢູ່ (ບ່ອນ), ຈາກ
 fire	ໄຟ
-Right. If the stairs are dark, turn on your phone's light.	ລຸ້ນພີ່
+Right. If the stairs are dark, turn on your phone's light.	ຖືກແລ້ວ. ຖ້າຂັ້ນໄດມືດ ໃຫ້ເປີດໄຟໂທລະສັບ.
 To go to Korea, you have to take a test.	ຖ້າຈະໄປເກົາຫຼີຕ້ອງສອບເສັງ.
 To open a bank account, you need your residence card.	ຖ້າຈະເປີດບັນຊີຕ້ອງມີບັດລົງທະບຽນຄົນຕ່າງປະເທດ.
 to be needed, necessary	ຈຳເປັນ, ຕ້ອງການ
@@ -4726,8 +4726,8 @@ city hall	ຫ້ອງວ່າການນະຄອນ
 If you want to be good at Korean, practice every day.	ຖ້າຢາກເກັ່ງພາສາເກົາຫຼີໃຫ້ຝຶກທຸກມື້.
 to practice	ຝຶກ
 stay (in a country)	ການພັກເຊົາ
-You have to apply at the immigration office.	ພະນັກງານ
-You need your passport, residence card and certificate of enrollment.	ພະນັກງານ
+You have to apply at the immigration office.	ຕ້ອງຍື່ນຂໍຢູ່ຫ້ອງການກວດຄົນເຂົ້າເມືອງ.
+You need your passport, residence card and certificate of enrollment.	ຕ້ອງມີພາສປອດ, ບັດລົງທະບຽນຄົນຕ່າງປະເທດ ແລະ ໃບຢັ້ງຢືນການເປັນນັກສຶກສາ.
 certificate of enrollment	ໃບຢັ້ງຢືນກຳລັງຮຽນ
 I'm going to eat lunch.	ໄປກິນເຂົ້າທ່ຽງ.
 Come over and visit on the weekend.	ທ້າຍອາທິດມາທ່ຽວເດີ.
@@ -4740,9 +4740,9 @@ I came to open a bank account.	ມາເພື່ອເປີດບັນຊີ.
 I'm saving money to send to my family.	ທ້ອນເງິນເພື່ອສົ່ງໃຫ້ຄອບຄົວ.
 I went to bed early so I could get up early.	ນອນໄວເພື່ອຈະຕື່ນເຊົ້າ.
 to make, open (an account)	ເຮັດ, ສ້າງ
-How can I help you? (Why did you come?)	ພະນັກງານ
+How can I help you? (Why did you come?)	ມີຫຍັງໃຫ້ຊ່ວຍ? (ມາຍ້ອນເລື່ອງຫຍັງ?)
 tuition (fee)	ຄ່າຮຽນ
-Please give me your bankbook and ID card.	ພະນັກງານ
+Please give me your bankbook and ID card.	ຂໍປຶ້ມບັນຊີກັບບັດປະຈຳຕົວແດ່.
 I'm leaving early today. I have plans, you see.	ມື້ນີ້ກັບໄວ. ເພາະມີນັດ.
 I won't eat. I ate a little while ago, you see.	ຂ້ອຍບໍ່ກິນດອກ. ເພາະກິນມາແລ້ວ.
 a little while ago	ເມື່ອກີ້
@@ -4753,12 +4753,12 @@ I've been well, thanks to you.	ຍ້ອນທ່ານ ຂ້ອຍຈຶ່ງ
 Thanks to practicing hard, I passed the test.	ຍ້ອນຕັ້ງໃຈຝຶກຈຶ່ງສອບເສັງຜ່ານ.
 to pass (a test)	ສອບຜ່ານ
 to teach (for someone)	ສອນໃຫ້
-Sam, you got 100 points on this exam. Well done.	ອາຈານ
+Sam, you got 100 points on this exam. Well done.	ແຊມ, ສອບເສັງເທື່ອນີ້ໄດ້ໜຶ່ງຮ້ອຍຄະແນນ. ເກັ່ງຫຼາຍ.
 point, score	ຄະແນນ
 to receive, get	ຮັບ
 to do well	ເກັ່ງ, ເຮັດໄດ້ດີ
 thanks to (a good result)	ຍ້ອນ (ຜົນດີ)
-Keep working hard from now on too.	ອາຈານ
+Keep working hard from now on too.	ຕໍ່ໄປກໍໃຫ້ພະຍາຍາມຄືເກົ່າເດີ.
 What is the work you are doing now?	ວຽກທີ່ເຮັດຢູ່ດຽວນີ້ແມ່ນຫຍັງ?
 The place where I live is Jeonju.	ບ່ອນທີ່ຂ້ອຍຢູ່ແມ່ນຈອນຈູ.
 If there is something you don't know, ask.	ຖ້າມີສິ່ງທີ່ບໍ່ຮູ້ໃຫ້ຖາມ.
@@ -4768,14 +4768,14 @@ Please bring the big box.	ເອົາກ່ອງໃຫຍ່ມາ.
 Who is the person you met yesterday?	ຄົນທີ່ພົບມື້ວານນີ້ແມ່ນໃຜ?
 I like spicy food.	ມັກອາຫານເຜັດ.
 The shoes I bought last week are small.	ເກີບທີ່ຊື້ອາທິດແລ້ວນ້ອຍ.
-Sam, where are the books you borrowed yesterday?	ຜູ້ຊ່ວຍສອນ
-Did you put the small ones in too?	ຜູ້ຊ່ວຍສອນ
+Sam, where are the books you borrowed yesterday?	ແຊມ, ປຶ້ມທີ່ຢືມມື້ວານຢູ່ໃສ?
+Did you put the small ones in too?	ໃສ່ອັນນ້ອຍໄປນຳແລ້ວບໍ?
 I have a lot of work to do tomorrow.	ມື້ອື່ນມີວຽກທີ່ຈະເຮັດຫຼາຍ.
 Is there anything to eat?	ມີຂອງກິນບໍ?
 I have no time to rest.	ບໍ່ມີເວລາພັກ.
 I have something to tell you. (humble)	ມີເລື່ອງຈະລາຍງານ.
-I'll tell you the work to do today.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-This morning there are 50 cups to wash.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+I'll tell you the work to do today.	ຂ້ອຍຈະບອກວຽກທີ່ຕ້ອງເຮັດມື້ນີ້.
+This morning there are 50 cups to wash.	ຕອນເຊົ້າມີຈອກທີ່ຕ້ອງລ້າງຫ້າສິບໜ່ວຍ.
 (counter for things) item, piece	ໜ່ວຍ, ອັນ (ຄຳນັບ)
 I like cooking.	ຂ້ອຍມັກແຕ່ງກິນ.
 Learning Korean is fun.	ການຮຽນພາສາເກົາຫຼີມ່ວນ.
@@ -4791,47 +4791,47 @@ to tell apart	ແຍກແຍະ
 Wipe it clean.	ເຊັດໃຫ້ສະອາດ.
 Please speak loudly.	ເວົ້າດັງໆແດ່.
 safe	ປອດໄພ
-big, loud	ໃຫຍ່
-Sam, please wipe this table cleaner.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Good. And don't stack the cups high.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+big, loud	ໃຫຍ່, ດັງ
+Sam, please wipe this table cleaner.	ແຊມ, ເຊັດໂຕະນີ້ໃຫ້ສະອາດກວ່ານີ້ແດ່.
+Good. And don't stack the cups high.	ດີຫຼາຍ. ແລະ ຢ່າຊ້ອນຈອກສູງ.
 to stack, pile up	ວາງຊ້ອນກັນ
 When you are sick, you have to rest.	ເວລາເຈັບຕ້ອງພັກ.
 When I first came to Korea, it was very cold.	ຕອນມາເກົາຫຼີເທື່ອທຳອິດໜາວຫຼາຍ.
 Call me when you have time.	ເວລາວ່າງໂທມາເດີ.
 came	ມາແລ້ວ
-What should I do when I lift something heavy?	ລຸ້ນພີ່
+What should I do when I lift something heavy?	ເວລາຍົກຂອງໜັກ ຕ້ອງເຮັດແນວໃດ?
 to straighten	ຢຽດ
 knee	ຫົວເຂົ່າ
 to bend	ງໍ
-Right. When it's hard to lift alone, be sure to ask for help.	ລຸ້ນພີ່
+Right. When it's hard to lift alone, be sure to ask for help.	ຖືກແລ້ວ. ເວລາຍົກຄົນດຽວຍາກ ໃຫ້ຂໍຄົນຊ່ວຍເດີ.
 It is not used for things you already knew.	ບໍ່ໃຊ້ກັບສິ່ງທີ່ເຮົາຮູ້ຢູ່ແລ້ວ.
 You speak Korean well!	ເວົ້າພາສາເກົາຫຼີເກັ່ງເນາະ.
 The weather is nice today!	ມື້ນີ້ອາກາດດີເນາະ.
 It's already five o'clock!	ຫ້າໂມງແລ້ວເນາະ.
 already	…ແລ້ວ (ແປກໃຈ)
 The food is really tasty!	ອາຫານແຊບແທ້ເນາະ.
-Sam, you've already finished it all! You're fast!	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Your Korean has improved a lot too!	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Sam, you've already finished it all! You're fast!	ແຊມ, ເຮັດແລ້ວໝົດແລ້ວຫວາ. ມືໄວແທ້.
+Your Korean has improved a lot too!	ພາສາເກົາຫຼີກໍເກັ່ງຂຶ້ນຫຼາຍ.
 to improve, increase	ເກັ່ງຂຶ້ນ, ດີຂຶ້ນ
 It's cold today, isn't it?	ມື້ນີ້ໜາວແມ່ນບໍ່?
-Sam, this is your first Korean winter, right?	ອາຈານ
-It's very cold, isn't it?	ອາຈານ
+Sam, this is your first Korean winter, right?	ແຊມ, ນີ້ແມ່ນລະດູໜາວທຳອິດຢູ່ເກົາຫຼີແມ່ນບໍ?
+It's very cold, isn't it?	ໜາວຫຼາຍເນາະ?
 It seems to be raining outside.	ຄືວ່າຂ້າງນອກຝົນຕົກຢູ່.
 printer	ເຄື່ອງພິມ
 I think I've caught a cold.	ຄືວ່າເປັນຫວັດແລ້ວ.
 to seem, be like	ຄືກັນ
 (a sound) to come out, be made	ເກີດ, ອອກ
-Really? Since when?	ຜູ້ຊ່ວຍສອນ
-Turn it off for now. It seems the paper is stuck.	ຜູ້ຊ່ວຍສອນ
+Really? Since when?	ແທ້ບໍ? ຕັ້ງແຕ່ເມື່ອໃດ?
+Turn it off for now. It seems the paper is stuck.	ປິດເຄື່ອງໄວ້ກ່ອນ. ຄືເຈ້ຍຈະຕິດຢູ່.
 for now, first	ກ່ອນອື່ນ
-to get stuck, jam	ໃຊ້ເວລາ
+to get stuck, jam	ຕິດ, ຄ້າງ
 I'm sorry. I think I'll be about ten minutes late.	ຂໍໂທດ. ຄົງຈະຊ້າປະມານ 10 ນາທີ.
 It looks like it's going to rain.	ຝົນຄົງຈະຕົກ.
 I think it will be finished today.	ຄົງຈະແລ້ວພາຍໃນມື້ນີ້.
 I don't think I can go tomorrow.	ມື້ອື່ນຄົງຈະໄປບໍ່ໄດ້.
-How late do you think you'll be?	ອາຈານ
+How late do you think you'll be?	ຄືຈະມາຊ້າປານໃດ?
 how (much, long)	ປານໃດ
-Okay. Come safely.	ອາຈານ
+Okay. Come safely.	ເຂົ້າໃຈແລ້ວ. ມາດີໆເດີ.
 You look tired today.	ມື້ນີ້ເບິ່ງຄືເມື່ອຍ.
 You look like you're in a good mood.	ເບິ່ງຄືອາລົມດີ.
 That box looks heavy.	ກ່ອງນັ້ນເບິ່ງຄືໜັກ.
@@ -4847,8 +4847,8 @@ So you've already finished it all!	ເຮັດແລ້ວໝົດແລ້ວ
 Oh, I see.	ອ໋, ເປັນແນວນັ້ນເອງ.
 You really speak Korean well!	ເວົ້າພາສາເກົາຫຼີເກັ່ງແທ້ນໍ.
 to be so, be like that	ແບບນັ້ນ
-Sam, what work did you do in the USA?	ອາຈານ
-Oh, I see. So that's why you know hotel work well.	ອາຈານ
+Sam, what work did you do in the USA?	ແຊມເຮັດວຽກຫຍັງຢູ່ອາເມລິກາ?
+Oh, I see. So that's why you know hotel work well.	ໂອ້, ແມ່ນຫວາ. ຍ້ອນແນວນັ້ນຈຶ່ງຮູ້ວຽກໂຮງແຮມດີ.
 so, that's why	ດັ່ງນັ້ນ
 to rest, to be off	ພັກຜ່ອນ
 The doctor said it's okay.	ທ່ານໝໍບອກວ່າບໍ່ເປັນຫຍັງ.
@@ -4892,8 +4892,8 @@ materials	ເອກະສານ, ຂໍ້ມູນ
 Write your name down here.	ຂຽນຊື່ໄວ້ບ່ອນນີ້.
 to leave (a place) empty	ເຮັດໃຫ້ຫວ່າງ
 to keep, leave	ໄວ້
-Sam, did you get the chairs ready for tomorrow morning?	ຜູ້ຊ່ວຍສອນ
-Well done. When you leave, close the windows.	ຜູ້ຊ່ວຍສອນ
+Sam, did you get the chairs ready for tomorrow morning?	ແຊມ, ກຽມຕັ່ງທີ່ຈະໃຊ້ມື້ອື່ນເຊົ້າໄວ້ແລ້ວບໍ?
+Well done. When you leave, close the windows.	ດີຫຼາຍ. ເວລາອອກໄປ ໃຫ້ປິດປ່ອງຢ້ຽມໄວ້.
 to go out, leave	ອອກໄປ
 The door is open.	ປະຕູເປີດຢູ່.
 to be opened	ເປີດ
@@ -4904,13 +4904,13 @@ It says "No entry" here.	ບ່ອນນີ້ຂຽນໄວ້ວ່າ "ຫ�
 entry (going in and out)	ການເຂົ້າອອກ
 ban, prohibition	ການຫ້າມ
 to be written	ຖືກຂຽນ
-Sam, did you check before leaving?	ຜູ້ຊ່ວຍສອນ
+Sam, did you check before leaving?	ແຊມ, ກວດເບິ່ງກ່ອນອອກໄປແລ້ວບໍ?
 all	ທັງໝົດ
 to go off, be turned off	ດັບ
-And the windows?	ຜູ້ຊ່ວຍສອນ
+And the windows?	ປ່ອງຢ້ຽມເດ?
 I had a headache, so I took medicine.	ເຈັບຫົວຈຶ່ງກິນຢາ.
 Please turn off the light.	ປິດໄຟໃຫ້ແດ່.
-to write, use	ຂຽນ
+to write, use	ຂຽນ, ໃຊ້
 pain-relief patch	ແຜ່ນແປະແກ້ປວດ
 Make it like this.	ເຮັດແບບນີ້.
 I don't know a single person.	ບໍ່ມີຄົນຮູ້ຈັກຈັກຄົນ.
@@ -4930,30 +4930,30 @@ to load (onto)	ຂົນຂຶ້ນ
 listen	ຟັງ
 to hang, to make (a phone call)	ແຂວນ, ໂທ (ໂທລະສັບ)
 to load	ຂົນຂຶ້ນ
-Sam, did you hear what I said?	ລຸ້ນພີ່
+Sam, did you hear what I said?	ແຊມ, ໄດ້ຍິນທີ່ຂ້ອຍເວົ້າດີບໍ?
 words, what (someone) says	ຄຳເວົ້າ
 to listen, hear	ຟັງ
-Load these boxes onto that truck. And ask if there's anything you don't know.	ລຸ້ນພີ່
+Load these boxes onto that truck. And ask if there's anything you don't know.	ເອົາແກັດເຫຼົ່ານີ້ຂຶ້ນລົດບັນທຸກຄັນນັ້ນ. ບໍ່ຮູ້ຫຍັງກໍໃຫ້ຖາມ.
 I don't really know.	ຂ້ອຍບໍ່ຄ່ອຍຮູ້.
 culture	ວັດທະນະທຳ
 Please press this button.	ກົດປຸ່ມນີ້ໃຫ້ແດ່.
-to call, full (stomach)	ເອີ້ນ
+to call, full (stomach)	ເອີ້ນ; ອີ່ມ (ທ້ອງ)
 My cold is all better.	ຫວັດຫາຍດີແລ້ວ.
 to get better (from an illness)	ເຊົາ, ດີຂຶ້ນ (ພະຍາດ)
 My ankle is very swollen.	ຂໍ້ຕີນບວມຫຼາຍ.
 I plan to build a house in my hometown.	ຕັ້ງໃຈຈະປຸກເຮືອນຢູ່ບ້ານເກີດ.
 to build (a house)	ສ້າງ, ປຸກ (ເຮືອນ)
 Pour in water and stir well.	ຖອກນ້ຳແລ້ວຄົນໃຫ້ດີ.
-to pour (water)	ບວມ
+to pour (water)	ຖອກ (ນ້ຳ)
 to get better, heal	ດີຂຶ້ນ, ຫາຍ
-to swell, pour	ບວມ
+to swell, pour	ບວມ; ຖອກ
 to build	ສ້າງ, ປຸກ (ເຮືອນ)
 to stir	ຄົນ
 to heal	ຫາຍ
-What's bothering you? (Where does it hurt?)	ທ່ານໝໍ
+What's bothering you? (Where does it hurt?)	ບໍ່ສະບາຍບ່ອນໃດ? (ເຈັບບ່ອນໃດ?)
 uncomfortable	ບໍ່ສະດວກ
 wrist	ຂໍ້ມື
-The bone is fine. If you rest for about a week, it will get better.	ທ່ານໝໍ
+The bone is fine. If you rest for about a week, it will get better.	ກະດູກບໍ່ເປັນຫຍັງ. ພັກປະມານໜຶ່ງອາທິດກໍຊິດີຂຶ້ນ.
 Your face is red.	ໜ້າແດງ.
 Press the blue button.	ກົດປຸ່ມສີຟ້າ.
 How are things these days?	ໄລຍະນີ້ເປັນແນວໃດ?
@@ -4967,8 +4967,8 @@ Remember patterns with the same meaning as a group, and choose the speech style 
 Remember the patterns in groups by meaning: orders, prohibition, permission, obligation, reason, condition, wishes, guessing. In the table below, each row has patterns with the same or similar meaning.	ຈື່ຮູບປະໂຫຍກເປັນກຸ່ມຕາມຄວາມໝາຍ: ຄຳສັ່ງ, ການຫ້າມ, ການອະນຸຍາດ, ພັນທະ, ເຫດຜົນ, ເງື່ອນໄຂ, ຄວາມປາຖະໜາ, ການຄາດຄະເນ. ໃນຕາຕະລາງລຸ່ມນີ້ ແຕ່ລະແຖວແມ່ນຮູບປະໂຫຍກທີ່ຄວາມໝາຍຄືກັນ ຫຼື ໃກ້ຄຽງກັນ.
 Don't touch it. You must not touch it.	ຢ່າຈັບ. ຫ້າມຈັບ.
 It's dangerous, so please be careful.	ອັນຕະລາຍ ກະລຸນາລະວັງ.
-Sam, can you come early tomorrow?	ອາຈານ
-You have to come by seven. You must not be late.	ອາຈານ
+Sam, can you come early tomorrow?	ແຊມ, ມື້ອື່ນມາໄວໄດ້ບໍ?
+You have to come by seven. You must not be late.	ຕ້ອງມາຮອດກ່ອນເຈັດໂມງ. ຫ້າມມາຊ້າ.
 This box is big.	ກ່ອງນີ້ໃຫຍ່.
 The shoes are too small.	ເກີບນ້ອຍ.
 Your voice is quiet. Please speak loudly.	ສຽງນ້ອຍ. ເວົ້າດັງໆແດ່.
@@ -4987,10 +4987,10 @@ These pants are long.	ໂສ້ງໂຕນີ້ຍາວ.
 The line is too long.	ແຖວຍາວໂພດ.
 line (of people)	ແຖວ
 The line at the bank was long, so I waited for an hour.	ແຖວທະນາຄານຍາວ ລໍຖ້າໜຶ່ງຊົ່ວໂມງ.
-rope, line	ແຖວ
+rope, line	ເຊືອກ, ແຖວ
 The break is short.	ເວລາພັກສັ້ນ.
 I cut my hair short.	ຕັດຜົມສັ້ນ.
-hair, head	ຫົວ
+hair, head	ຜົມ, ຫົວ
 Lunch break is short, so I have to eat quickly.	ເວລາພັກທ່ຽງສັ້ນ ຕ້ອງກິນໄວ.
 That building is tall.	ຕຶກນັ້ນສູງ.
 The shelf is high, so I need a ladder.	ຊັ້ນວາງສູງ ຕ້ອງໃຊ້ຂັ້ນໄດ.
@@ -5007,8 +5007,8 @@ sports field	ເດີ່ນກິລາ
 The new dorm rooms are spacious, so it's nice.	ຫໍພັກໃໝ່ຫ້ອງກວ້າງ ດີ.
 The road is narrow.	ທາງແຄບ.
 The dorm room is small.	ຫ້ອງຫໍພັກແຄບ.
-Sam, please bring the big box.	ຜູ້ຊ່ວຍສອນ
-Yes, there are a lot of books, so we need a bigger one.	ຜູ້ຊ່ວຍສອນ
+Sam, please bring the big box.	ແຊມ, ເອົາແກັດໃຫຍ່ມາແດ່.
+Yes, there are a lot of books, so we need a bigger one.	ແມ່ນ, ປຶ້ມຫຼາຍ ຕ້ອງການໜ່ວຍໃຫຍ່ກວ່ານີ້.
 big ↔ small	ໃຫຍ່
 many ↔ few	ຫຼາຍ
 long ↔ short	ຍາວ
@@ -5037,9 +5037,9 @@ cold (weather)	ໜາວ
 Thin gloves tear quickly.	ຖົງມືບາງ ຂາດໄວ.
 to tear, to rip	ຈີກ, ຂາດ
 jacket (padded jumper)	ເສື້ອກັນໜາວ (ແຈັກເກັດ)
-It's 120,000 won. It's thick and light.	ພະນັກງານ
+It's 120,000 won. It's thick and light.	ໜຶ່ງແສນສອງໝື່ນວອນ. ໜາ ແລະ ເບົາ.
 cheap (price)	ຖືກ (ລາຄາ)
-This one is 80,000 won, but it's a little thin.	ພະນັກງານ
+This one is 80,000 won, but it's a little thin.	ອັນນີ້ແປດໝື່ນວອນ ແຕ່ບາງໜ້ອຍໜຶ່ງ.
 eighty thousand	ແປດໝື່ນ
 expensive ↔ cheap	ແພງ
 heavy ↔ light	ໜັກ
@@ -5060,7 +5060,7 @@ Warm water, please.	ຂໍນ້ຳອຸ່ນແດ່.
 The weather is warm today.	ມື້ນີ້ອາກາດອຸ່ນ.
 If you catch a cold, drink warm water often.	ເປັນຫວັດ ດື່ມນ້ຳອຸ່ນເລື້ອຍໆ.
 a cold (illness)	ໄຂ້ຫວັດ
-to catch (a cold)	ໃຊ້ເວລາ
+to catch (a cold)	ເປັນ (ຫວັດ)
 A glass of cool water, please.	ຂໍນ້ຳເຢັນຈອກໜຶ່ງ.
 glass, cup	ຈອກ
 hot ↔ cold	ຮ້ອນ ↔ ໜາວ
@@ -5130,10 +5130,10 @@ Please be quiet in the library.	ຢູ່ຫ້ອງສະໝຸດ ໃຫ້�
 Please be quiet after 10 p.m.	ຫຼັງສິບໂມງກາງຄືນ ກະລຸນາງຽບໆ.
 noisy, loud	ສຽງດັງ
 It was noisy outside, so I couldn't sleep.	ຂ້າງນອກສຽງດັງ ນອນບໍ່ຫຼັບ.
-Sam, the table is a bit dirty. Please wipe it clean.	ທ້າວຄຳເປັນແນວໃດ?
+Sam, the table is a bit dirty. Please wipe it clean.	ແຊມ, ໂຕະເປື້ອນໜ້ອຍໜຶ່ງ. ເຊັດໃຫ້ສະອາດແດ່.
 to wipe	ເຊັດ
 a little later	ອີກຈັກໜ້ອຍ
-Yes, do it when you're free.	ທ້າວຄຳເປັນແນວໃດ?
+Yes, do it when you're free.	ເຈົ້າ, ເຮັດຕອນຫວ່າງກໍໄດ້.
 clean ↔ dirty	ສະອາດ
 fast ↔ slow	ໄວ
 busy ↔ free	ຫຍຸ້ງ
@@ -5263,11 +5263,11 @@ switch	ສະວິດ
 I posted a photo in the group chat.	ລົງຮູບໃນກຸ່ມແຊັດແລ້ວ.
 group chat	ກຸ່ມແຊັດ
 I posted my vacation photos in the group chat.	ສົ່ງຮູບພັກຜ່ອນໃສ່ກຸ່ມແຊັດແລ້ວ.
-to lower, to turn down	ລົງ
+to lower, to turn down	ຫຼຸດລົງ, ເຮັດໃຫ້ຕ່ຳລົງ
 Lower the temperature.	ຫຼຸດອຸນຫະພູມລົງ.
 Please turn the sound down a little.	ຫຼຸດສຽງລົງແດ່.
 Don't set the air conditioner temperature too low.	ຢ່າຫຼຸດອຸນຫະພູມແອຕ່ຳເກີນ.
-What do you need to check before leaving the lecture room?	ຜູ້ຊ່ວຍສອນ
+What do you need to check before leaving the lecture room?	ກ່ອນອອກຈາກຫ້ອງຮຽນ ຕ້ອງກວດຫຍັງ?
 open ↔ close	ເປີດ ↔ ປິດ
 put in ↔ take out	ໃສ່ ↔ ເອົາອອກ
 lock ↔ unlock	ລັອກ ↔ ປົດ
@@ -5275,7 +5275,7 @@ raise ↔ lower	ຍົກຂຶ້ນ ↔ ເອົາລົງ
 I loaded the moving boxes into the car.	ຂົນເຄື່ອງຍ້າຍເຮືອນຂຶ້ນລົດແລ້ວ.
 things for moving house	ເຄື່ອງຍ້າຍເຮືອນ
 All the moving things can go in a small truck.	ເຄື່ອງຍ້າຍບ້ານ ໃສ່ລົດບັນທຸກນ້ອຍໄດ້ໝົດ.
-to unload	ລົງ
+to unload	ເອົາລົງ (ເຄື່ອງ)
 Unload the things from the truck.	ຂົນເຄື່ອງລົງຈາກລົດບັນທຸກ.
 load, luggage, things	ເຄື່ອງ, ສຳພາລະ
 Unload the boxes carefully.	ເອົາກ່ອງລົງລະມັດລະວັງ.
@@ -5347,13 +5347,13 @@ I forgot my password.	ລືມລະຫັດຜ່ານ.
 I left my umbrella on the bus.	ລືມຄັນຮົ່ມໄວ້ໃນລົດເມ.
 I left my alien registration card in my room.	ລືມບັດລົງທະບຽນໄວ້ໃນຫ້ອງ.
 to leave, to put	ໄວ້
-Sam, you must wear indoor shoes when you go into the practice room.	ຜູ້ຊ່ວຍສອນ
+Sam, you must wear indoor shoes when you go into the practice room.	ແຊມ, ເວລາເຂົ້າຫ້ອງປະຕິບັດ ຕ້ອງໃສ່ເກີບໃນເຮືອນ.
 to wear (shoes, socks)	ໃສ່ (ເກີບ
-Put on your uniform and your cap too. Be sure to remember.	ຜູ້ຊ່ວຍສອນ
+Put on your uniform and your cap too. Be sure to remember.	ໃສ່ຊຸດເຄື່ອງແບບ ແລະ ໝວກນຳ. ຈື່ໄວ້ເດີ.
 put on ↔ take off	ນຸ່ງ
 sit ↔ stand	ນັ່ງ
 sleep ↔ get up	ນອນ
-laugh ↔ cry	ຫົວ
+laugh ↔ cry	ຫົວ ↔ ຮ້ອງໄຫ້
 remember ↔ forget	ຈື່ ↔ ລືມ
 There is a convenience store in front of my house.	ໜ້າເຮືອນມີຮ້ານສະດວກຊື້.
 Put it on the desk.	ວາງໄວ້ເທິງໂຕະ.
@@ -5378,9 +5378,9 @@ Write your name here.	ຂຽນຊື່ໃສ່ບ່ອນນີ້.
 Where is this?	ບ່ອນນີ້ແມ່ນໃສ?
 Just sign here.	ເຊັນບ່ອນນີ້ກໍໄດ້ແລ້ວ.
 There is a bank over there.	ຢູ່ພຸ້ນມີທະນາຄານ.
-It's behind this building. It's to the right of the parking lot.	ລຸ້ນພີ່
+It's behind this building. It's to the right of the parking lot.	ຢູ່ຫຼັງຕຶກນີ້. ຢູ່ທາງຂວາຂອງບ່ອນຈອດລົດ.
 behind	ທາງຫຼັງ
-In the library, on the desk next to the door.	ລຸ້ນພີ່
+In the library, on the desk next to the door.	ຢູ່ໃນຫໍສະໝຸດ, ເທິງໂຕະຂ້າງປະຕູ.
 Learn words for time in pairs.	ຮຽນຄຳບອກເວລາເປັນຄູ່.
 I went to the hospital yesterday.	ມື້ວານນີ້ໄປໂຮງໝໍ.
 The weather was cold yesterday.	ມື້ວານອາກາດໜາວ.
@@ -5431,8 +5431,8 @@ Please eat slowly.	ກິນຊ້າໆ.
 Walk slowly on snowy roads.	ທາງມີຫິມະ ຍ່າງຊ້າໆ.
 snowy road	ທາງຫິມະ
 boss (of a shop)	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Okay. Can you come a little early tomorrow?	ທ້າວຄຳເປັນແນວໃດ?
-Thanks. Take care on your way.	ທ້າວຄຳເປັນແນວໃດ?
+Okay. Can you come a little early tomorrow?	ໄດ້. ມື້ອື່ນມາໄວໜ້ອຍໜຶ່ງໄດ້ບໍ?
+Thanks. Take care on your way.	ຂອບໃຈ. ໄປຊ້າໆ ລະວັງເດີ.
 first ↔ later	ກ່ອນ
 first ↔ last	ທຳອິດ
 early ↔ late	ແຕ່ເຊົ້າ
@@ -5457,9 +5457,9 @@ interview	ການສຳພາດ
 pair	ຄູ່
 A pair of gloves, please.	ຂໍຖົງມື 1 ຄູ່.
 Three pairs of socks are 5,000 won.	ຖົງຕີນ 3 ຄູ່ 5,000 ວອນ.
-Sam, bring 20 boxes and 100 sheets of paper from the department office.	ຜູ້ຊ່ວຍສອນ
+Sam, bring 20 boxes and 100 sheets of paper from the department office.	ແຊມ, ໄປເອົາແກັດຊາວໜ່ວຍກັບເຈ້ຍໜຶ່ງຮ້ອຍແຜ່ນຈາກຫ້ອງການພາກວິຊາມາແດ່.
 sheet	ແຜ່ນ
-Three. And bring two books too.	ຜູ້ຊ່ວຍສອນ
+Three. And bring two books too.	ສາມອັນ. ແລະ ເອົາປຶ້ມມາສອງຫົວນຳ.
 item, piece	ອັນ, ໜ່ວຍ
 volume (book)	ຫົວ
 set of clothes	ໂຕ, ຊຸດ
@@ -5467,7 +5467,7 @@ counter for people	ຄົນ (ຄຳນັບຄົນ)
 There are three students.	ມີນັກຮຽນ 3 ຄົນ.
 Our team has five people.	ທີມພວກເຮົາມີ 5 ຄົນ.
 Three people share our dorm room.	ຫ້ອງຫໍພັກພວກເຮົາ ຢູ່ສາມຄົນ.
-counter for people (polite)	ນາທີ
+counter for people (polite)	ທ່ານ (ຄຳນັບຄົນແບບສຸພາບ)
 How many people are in your party?	ມາຈັກທ່ານ?
 Two guests have come.	ມີແຂກມາ 2 ທ່ານ.
 Come in one at a time.	ເຂົ້າມາເທື່ອລະຄົນ.
@@ -5478,12 +5478,12 @@ I bought two chickens.	ຊື້ໄກ່ 2 ໂຕ.
 How many cows are there?	ມີງົວຈັກໂຕ?
 zoo	ສວນສັດ
 monkey	ລີງ
-Four. One more will come a little later.	ລູກຄ້າ
-Then five in total. Please come this way.	ພະນັກງານ
-Is a whole chicken in samgyetang?	ລູກຄ້າ
-to go in (be an ingredient)	ເຂົ້າໄປ
-Yes, a whole chicken goes in.	ພະນັກງານ
-person (polite)	ນາທີ
+Four. One more will come a little later.	ສີ່ຄົນ. ອີກບຶດໜຶ່ງຈະມາຕື່ມອີກຄົນໜຶ່ງ.
+Then five in total. Please come this way.	ຄັນຊັ້ນທັງໝົດຫ້າທ່ານ. ເຊີນທາງນີ້.
+Is a whole chicken in samgyetang?	ໃນຊຳເກທັງມີໄກ່ໝົດໂຕບໍ?
+to go in (be an ingredient)	ໃສ່ຢູ່ໃນ (ເປັນສ່ວນປະກອບ)
+Yes, a whole chicken goes in.	ເຈົ້າ, ໃສ່ໄກ່ໝົດໂຕ.
+person (polite)	ທ່ານ (ຄົນ, ສຸພາບ)
 At Korean BBQ restaurants, you usually have to order at least two servings.	ຢູ່ຮ້ານປີ້ງຊີ້ນ ສ່ວນຫຼາຍຕ້ອງສັ່ງແຕ່ 2 ທີ່ຂຶ້ນໄປ.
 A bottle of water, please.	ຂໍນ້ຳ 1 ແກ້ວ.
 Two more bottles of beer, please.	ຂໍເບຍອີກ 2 ແກ້ວ.
@@ -5509,14 +5509,14 @@ A piece of cake, please.	ຂໍເຄັກ 1 ປ່ຽງ.
 I ate two slices of pizza.	ກິນພິດຊ່າ 2 ປ່ຽງ.
 pizza	ພິຊຊ່າ
 Have a piece of watermelon.	ກິນໝາກໂມຕ່ອນໜຶ່ງແດ່.
-Are you ready to order?	ພະນັກງານ
-And drinks?	ພະນັກງານ
+Are you ready to order?	ຈະສັ່ງເລີຍບໍ?
+And drinks?	ເຄື່ອງດື່ມເດ?
 cola	ໂຄລາ
 serving, portion	ທີ່, ຊຸດ
 A tray of eggs is 30 eggs.	ໄຂ່ 1 ແຜງແມ່ນ 30 ໜ່ວຍ.
 box, case	ກ່ອງ
 I bought a box of ramyeon.	ຊື້ລາມຽນ 1 ແກັດ.
-to pack	ຖືກ (ລາຄາ)
+to pack	ຫໍ່, ຈັດ (ກະເປົາ)
 How many go in one box?	ກ່ອງໜຶ່ງໃສ່ໄດ້ຈັກອັນ?
 bag (plastic bag)	ຖົງ
 I bought two bags of snacks.	ຊື້ຂະໜົມ 2 ຖົງ.
@@ -5527,7 +5527,7 @@ bundle	ມັດ
 Tie them in bundles of ten.	ມັດເປັນມັດລະ 10 ອັນ.
 A bunch of green onions, please.	ຂໍຜັກບົ່ວ 1 ມັດ.
 ballpoint pen	ປາກກາລູກລື່ນ
-roll, line (counter for gimbap)	ແຖວ
+roll, line (counter for gimbap)	ກ້ອນ, ແຖວ (ຄຳນັບກິມບັບ)
 gimbap (rice roll in seaweed)	ກິມບັບ (ເຂົ້າຫໍ່ສາຫຼ່າຍ)
 Stand in one line.	ເຂົ້າແຖວເປັນແຖວດຽວ.
 I ate a roll of gimbap for lunch.	ກິນກິມບັບກ້ອນໜຶ່ງເປັນເຂົ້າທ່ຽງ.
@@ -5538,8 +5538,8 @@ A tray of eggs lasts me a week.	ໄຂ່ແຜງໜຶ່ງ ກິນໄດ�
 can, tub, container	ຖັງ
 I got a tub of kimchi.	ໄດ້ຮັບກິມຈິ 1 ຖັງ.
 Please bring one more container of water.	ເອົານ້ຳມາອີກຖັງໜຶ່ງແດ່.
-Put five of these snacks in each bag.	ລຸ້ນພີ່
-Fifty bags. Put ten bags in each box.	ລຸ້ນພີ່
+Put five of these snacks in each bag.	ເອົາເຂົ້າໜົມນີ້ໃສ່ຖົງລະຫ້າອັນ.
+Fifty bags. Put ten bags in each box.	ຫ້າສິບຖົງ. ໃສ່ແກັດລະສິບຖົງ.
 fifty	ຫ້າສິບ
 line, roll	ແຖວ, ກ້ອນ
 can, tub	ຖັງ, ກະປ໋ອງ
@@ -5565,8 +5565,8 @@ The second room on the right is my room.	ຫ້ອງທີສອງທາງຂ
 The department office is on the 3rd floor.	ຫ້ອງການພາກວິຊາຢູ່ຊັ້ນ 3.
 How many floors does this building have?	ຕຶກນີ້ມີຈັກຊັ້ນ?
 The elevator broke down, so I walked up to the 7th floor.	ລິຟເພ ຍ່າງຂຶ້ນຊັ້ນເຈັດ.
-Cut this paper into 30-centimeter pieces.	ຜູ້ຊ່ວຍສອນ
-Twenty. Check the length twice for each.	ຜູ້ຊ່ວຍສອນ
+Cut this paper into 30-centimeter pieces.	ຕັດເຈ້ຍນີ້ເປັນຕ່ອນລະສາມສິບຊັງຕີແມັດ.
+Twenty. Check the length twice for each.	ຊາວອັນ. ກວດຄວາມຍາວອັນລະສອງເທື່ອ.
 one (item)	1 ອັນ
 Do you deliver even if I buy just one?	ຊື້ອັນດຽວ ສົ່ງໃຫ້ບໍ?
 two people	2 ຄົນ
@@ -5588,11 +5588,11 @@ My younger brother is 20 years old.	ນ້ອງອາຍຸ 20 ປີ.
 I came to Korea at 20.	ມາເກົາຫຼີຕອນອາຍຸຊາວປີ.
 I first came to Korea when I was 20.	ມາເກົາຫຼີເທື່ອທຳອິດຕອນອາຍຸຊາວປີ.
 How many are in the box?	ໃນກ່ອງມີຈັກອັນ?
-to be in, to be contained	ຖື, ຍົກ
+to be in, to be contained	ມີຢູ່ໃນ
 How many are left?	ເຫຼືອຈັກອັນ?
 to be left, to remain	ເຫຼືອ
 pear (Korean pear)	ໝາກສາລີ
-How many bags do you need?	ພະນັກງານ
+How many bags do you need?	ຕ້ອງການຖົງຈັກໃບ?
 Let's meet at 1:30.	ພົບກັນ 1 ໂມງ 30.
 Lunch break is until 1:30.	ພັກທ່ຽງຮອດໜຶ່ງໂມງສາມສິບນາທີ.
 My hospital appointment is at 1:30.	ນັດໂຮງໝໍໜຶ່ງໂມງສາມສິບນາທີ.
@@ -5623,11 +5623,11 @@ November 13	ວັນທີ 13 ເດືອນ 11
 Today is November 13.	ມື້ນີ້ແມ່ນວັນທີ 13 ເດືອນ 11.
 Let's meet on November 13.	ພົບກັນວັນທີສິບສາມເດືອນສິບເອັດ.
 Come and pick up your alien registration card on November 13.	ມາຮັບບັດລົງທະບຽນວັນທີສິບສາມເດືອນສິບເອັດ.
-to pick up, to find	ຊອກຫາ
+to pick up, to find	ໄປຮັບ, ຊອກຫາ
 Happy birthday!	ສຸກສັນວັນເກີດ!
-What is your date of birth?	ພະນັກງານ
+What is your date of birth?	ວັນເດືອນປີເກີດແມ່ນວັນໃດ?
 date of birth	ວັນເດືອນປີເກີດ
-Then you are 26 now.	ພະນັກງານ
+Then you are 26 now.	ຄັນຊັ້ນດຽວນີ້ອາຍຸຊາວຫົກປີ.
 15,000 won	15,000 ວອນ
 This is 15,000 won.	ອັນນີ້ 15,000 ວອນ.
 Lunch was 15,000 won.	ຄ່າອາຫານທ່ຽງໜຶ່ງໝື່ນຫ້າພັນວອນ.
@@ -5640,9 +5640,9 @@ Korean cell phone numbers start with 010.	ເບີມືຖືເກົາຫ�
 Please say the numbers after 010 slowly.	ບອກຕົວເລກຫຼັງ 010 ຊ້າໆແດ່.
 I changed my phone number.	ປ່ຽນເບີໂທແລ້ວ.
 How much is it in total?	ທັງໝົດເທົ່າໃດ?
-How much would you like to send?	ພະນັກງານ
+How much would you like to send?	ຈະສົ່ງເງິນເທົ່າໃດ?
 one million	ໜຶ່ງລ້ານ
-The fee is 5,000 won. Please write the receiver's phone number.	ພະນັກງານ
+The fee is 5,000 won. Please write the receiver's phone number.	ຄ່າທຳນຽມຫ້າພັນວອນ. ກະລຸນາຂຽນເບີໂທຜູ້ຮັບ.
 ten thousand	ໝື່ນ
 hundred thousand	ແສນ
 ten million	ສິບລ້ານ
@@ -5697,10 +5697,10 @@ We get three days off for Seollal.	ປີໃໝ່ເກົາຫຼີ ພັ�
 three years	3 ປີ
 I lived in Korea for three years.	ຢູ່ເກົາຫຼີສາມປີ.
 to get a job	ໄດ້ວຽກ, ເຂົ້າເຮັດວຽກ
-Sam, how long has it been since you came to Korea?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Sam, how long has it been since you came to Korea?	ແຊມມາຢູ່ເກົາຫຼີດົນປານໃດແລ້ວ?
 how long, how much	ປານໃດ
 month(s)	ເດືອນ
-How long is left until graduation?	ມີໃບຢັ້ງຢືນແພດບໍ?
+How long is left until graduation?	ຍັງອີກດົນປານໃດຈຶ່ງຮຽນຈົບ?
 graduation	ການຈົບການສຶກສາ
 My older brother helped me a lot.	ອ້າຍຊ່ວຍຫຼາຍ.
 Let's go together, oppa.	ອ້າຍ, ໄປນຳກັນ.
@@ -5732,8 +5732,8 @@ this way, here	ມາທາງນີ້
 honorific title (after a name or job title)	ທ່ານ (ຕໍ່ທ້າຍຊື່ ຫຼື ຕຳແໜ່ງ)
 Please wait a moment, ma'am/sir.	ທ່ານລູກຄ້າ, ກະລຸນາລໍຖ້າບຶດໜຶ່ງ.
 customer (bank, service center)	ທ່ານລູກຄ້າ (ທະນາຄານ
-Sam, this is Professor Im Hyeonjeong, who just joined us.	ຜູ້ຊ່ວຍສອນ
-Nice to meet you, Sam. Let's have a good semester.	ມີໃບຢັ້ງຢືນແພດບໍ?
+Sam, this is Professor Im Hyeonjeong, who just joined us.	ແຊມ, ທ່ານນີ້ແມ່ນອາຈານອິມຮຽນຈອງທີ່ມາໃໝ່.
+Nice to meet you, Sam. Let's have a good semester.	ຍິນດີທີ່ໄດ້ຮູ້ຈັກ, ແຊມ. ຝາກເນື້ອຝາກຕົວນຳເດີ.
 to ask a favor	ຂໍຮ້ອງ
 shop owner	ທ່ານເຈົ້າຂອງບໍລິສັດ
 Excuse me (owner), how much is this?	ເຈົ້າຂອງຮ້ານ, ອັນນີ້ເທົ່າໃດ?
@@ -5766,10 +5766,10 @@ Excuse me, does this bus go to City Hall?	ຂໍໂທດເດີ, ລົດເ
 excuse me, over here (to call staff)	ທາງນີ້ເດີ (ເອີ້ນພະນັກງານ)
 Excuse me, some water, please.	ທາງນີ້ເດີ, ຂໍນ້ຳແດ່.
 Excuse me, I'd like to pay.	ທາງນີ້ເດີ, ຈະຈ່າຍເງິນ.
-Yes, what can I get you?	ພະນັກງານ
+Yes, what can I get you?	ເຈົ້າ, ທ່ານລູກຄ້າ. ຮັບຫຍັງດີ?
 auntie	ນ້າ, ປ້າ
 doenjang jjigae (soybean paste stew)	ແກງເຕົ້າເຈ້ຍວ
-Okay, I'll bring it right away.	ພະນັກງານ
+Okay, I'll bring it right away.	ເຈົ້າ, ຊິເອົາມາໃຫ້ດຽວນີ້.
 to bring (polite)	ເອົາມາໃຫ້ (ສຸພາບ)
 excuse me	ຂໍໂທດເດີ
 to open (someone does it)	ເປີດ
@@ -5800,8 +5800,8 @@ to go off, to go out (light, machine)	ດັບ
 Suddenly the lights went out.	ໄຟດັບກະທັນຫັນ.
 The battery ran out, so my phone turned off.	ແບັດໝົດ ໂທລະສັບດັບ.
 battery	ແບັດເຕີຣີ
-Did you open it with the key?	ຜູ້ຊ່ວຍສອນ
-Really? Are the lights on inside?	ຜູ້ຊ່ວຍສອນ
+Did you open it with the key?	ໄຂດ້ວຍກະແຈແລ້ວບໍ?
+Really? Are the lights on inside?	ແທ້ບໍ? ໄຟຢູ່ຂ້າງໃນເປີດຢູ່ບໍ?
 to be on (light)	(ໄຟ
 open the door ↔ the door opens	ເປີດປະຕູ ↔ ປະຕູເປີດ
 close the door ↔ the door closes	ປິດປະຕູ ↔ ປະຕູປິດ
@@ -5828,7 +5828,7 @@ The call was cut off.	ສາຍໂທຫຼຸດ.
 The internet went down, so I can't make the call.	ອິນເຕີເນັດຂາດ ໂທບໍ່ໄດ້.
 I dropped my phone.	ເຮັດໂທລະສັບຕົກ.
 I dropped my phone in the toilet.	ເຮັດໂທລະສັບຕົກໃສ່ຊັກໂຄກ.
-to fall, to drop	ໝົດ
+to fall, to drop	ຕົກ, ຫຼົ່ນ
 A box fell.	ກ່ອງຕົກ.
 The leaves are falling.	ໃບໄມ້ຫຼົ່ນ.
 leaf	ໃບໄມ້
@@ -5838,8 +5838,8 @@ Please fix my room's door handle.	ສ້ອມມືຈັບປະຕູຫ້�
 The washing machine broke down.	ເຄື່ອງຊັກຜ້າເພແລ້ວ.
 The dorm boiler broke down.	ເຄື່ອງເຮັດຄວາມຮ້ອນຫໍພັກເພ.
 boiler (heating)	ເຄື່ອງເຮັດຄວາມຮ້ອນ
-Did you get hurt anywhere?	ທ້າວຄຳເປັນແນວໃດ?
-Okay. Thanks for telling me right away. Be careful next time.	ທ້າວຄຳເປັນແນວໃດ?
+Did you get hurt anywhere?	ບໍ່ເຈັບບ່ອນໃດບໍ?
+Okay. Thanks for telling me right away. Be careful next time.	ເຂົ້າໃຈແລ້ວ. ຂອບໃຈທີ່ບອກທັນທີ. ເທື່ອໜ້າລະວັງເດີ.
 break (something) ↔ break (by itself)	ເຮັດແຕກ ↔ ແຕກ
 cut ↔ be cut off	ຕັດ ↔ ຂາດ
 drop ↔ fall	ເຮັດຕົກ
@@ -5870,10 +5870,10 @@ The date has been decided.	ວັນຖືກກຳນົດແລ້ວ.
 MT (department retreat)	ການໄປທ່ຽວຄ້າງຄືນຂອງກຸ່ມ
 When your date for going home is decided, let me know.	ກຳນົດວັນກັບປະເທດແລ້ວ ບອກແດ່.
 going back to one's country	ການກັບປະເທດ
-Usually at six, but the time changed today. We finish at eight.	ຜູ້ຊ່ວຍສອນ
+Usually at six, but the time changed today. We finish at eight.	ປົກກະຕິແມ່ນຫົກໂມງ ແຕ່ມື້ນີ້ປ່ຽນເວລາ. ເລີກແປດໂມງ.
 originally, usually	ແຕ່ເດີມ
 by when	ຮອດເມື່ອໃດ
-Finish by Friday.	ຜູ້ຊ່ວຍສອນ
+Finish by Friday.	ເຮັດໃຫ້ແລ້ວພາຍໃນວັນສຸກ.
 start (something) ↔ (something) starts	ເລີ່ມ
 finish (something) ↔ (something) ends	ເຮັດໃຫ້ແລ້ວ
 change (something) ↔ be changed	ປ່ຽນ
@@ -5891,7 +5891,7 @@ I'll go to the pharmacy and come back.	ໄປຮ້ານຂາຍຢາແລ�
 to go and come back (spoken)	ໄປແລ້ວກັບມາ (ພາສາເວົ້າ)
 I'll go to the bank and come back.	ຈະໄປທະນາຄານແລ້ວກັບມາ.
 I'll go to the convenience store. Do you want me to buy anything?	ໄປຮ້ານສະດວກຊື້ກ່ອນເດີ. ຊື້ຫຍັງມາບໍ?
-to attend	ໄປມາ (ເປັນປະຈຳ)
+to attend	ເຂົ້າຮ່ວມ, ໄປ (ເປັນປະຈຳ)
 soon, in a moment	ບຶດດຽວ
 When you give something to or receive something from someone above you, use both hands.	ເວລາມອບ ຫຼື ຮັບສິ່ງຂອງຈາກຜູ້ໃຫຍ່ໃຫ້ໃຊ້ສອງມື.
 from (an organization)	ຢູ່ (ບ່ອນ), ຈາກ
@@ -5906,9 +5906,9 @@ to give back	ສົ່ງຄືນ
 I paid back the money I borrowed.	ສົ່ງເງິນທີ່ຢືມຄືນແລ້ວ.
 I'll give the umbrella back tomorrow.	ມື້ອື່ນຈະສົ່ງຄັນຮົ່ມຄືນ.
 When you go back to your country, they return the dormitory deposit.	ເວລາກັບປະເທດ ຈະຄືນເງິນມັດຈຳຫໍພັກໃຫ້.
-Yes, I got it. Did you send it to the TA too?	ອາຈານ
+Yes, I got it. Did you send it to the TA too?	ເຈົ້າ, ໄດ້ຮັບແລ້ວ. ສົ່ງໃຫ້ຜູ້ຊ່ວຍສອນນຳແລ້ວບໍ?
 too	ໂພດ
-All right. I'll let you know your score next week.	ອາຈານ
+All right. I'll let you know your score next week.	ເຂົ້າໃຈແລ້ວ. ອາທິດໜ້າຂ້ອຍຈະບອກຄະແນນ.
 score	ຄະແນນ
 I know that restaurant.	ຂ້ອຍຮູ້ຈັກຮ້ານອາຫານນັ້ນ.
 Do you know the phone number?	ຮູ້ເບີໂທບໍ?
@@ -5935,8 +5935,8 @@ to let someone know	ບອກໃຫ້ຮູ້
 Please tell me the address.	ບອກທີ່ຢູ່ໃຫ້ແດ່.
 Please tell me the phone number.	ບອກເບີໂທແດ່.
 Please tell me the Wi-Fi password.	ບອກລະຫັດວາຍຟາຍໃຫ້ແດ່.
-Do you know how to use this printer?	ຜູ້ຊ່ວຍສອນ
-Put your student ID here and press this button. Do you understand?	ຜູ້ຊ່ວຍສອນ
+Do you know how to use this printer?	ຮູ້ວິທີໃຊ້ເຄື່ອງພິມນີ້ບໍ?
+Put your student ID here and press this button. Do you understand?	ເອົາບັດນັກສຶກສາແຕະໃສ່ນີ້ ແລ້ວກົດປຸ່ມນີ້. ເຂົ້າໃຈບໍ?
 sorry (polite)	ຂໍໂທດ (ສຸພາບ)
 I did my homework.	ເຮັດວຽກບ້ານແລ້ວ.
 On my day off, I do laundry and clean.	ມື້ພັກ ຊັກເຄື່ອງ ແລະ ທຳຄວາມສະອາດ.
@@ -5960,8 +5960,8 @@ no thanks, that's enough	ພໍແລ້ວ, ບໍ່ຕ້ອງ
 No thanks. I'm fine.	ພໍແລ້ວ. ບໍ່ເປັນຫຍັງ.
 That's enough. You don't need to give me more.	ພໍແລ້ວ. ບໍ່ຕ້ອງໃຫ້ອີກ.
 No thanks. I don't need a bag.	ບໍ່ຕ້ອງ. ບໍ່ເອົາຖົງ.
-Good work. Then let's start.	ອາຈານ
-Yes, you may. Come back quickly.	ອາຈານ
+Good work. Then let's start.	ເຮັດໄດ້ດີ. ຄັນຊັ້ນເລີ່ມກັນເລີຍ.
+Yes, you may. Come back quickly.	ເຈົ້າ, ໄດ້. ໄປແລ້ວກັບມາໄວໆ.
 No, you can't	ບໍ່ໄດ້
 TV	ໂທລະທັດ
 Please look here.	ເບິ່ງທາງນີ້ແດ່.
@@ -5984,8 +5984,8 @@ Give it a try.	ລອງເຮັດເບິ່ງ.
 Can I try it on?	ລອງນຸ່ງໄດ້ບໍ?
 to wear, to put on (clothes)	ນຸ່ງ
 It's my first time, but I'll give it a try.	ເທື່ອທຳອິດ ແຕ່ຈະລອງເຮັດເບິ່ງ.
-Please show me your residence card.	ພະນັກງານ
-Please look at this screen. Is your name correct?	ພະນັກງານ
+Please show me your residence card.	ຂໍເບິ່ງບັດລົງທະບຽນຄົນຕ່າງປະເທດແດ່.
+Please look at this screen. Is your name correct?	ກະລຸນາເບິ່ງໜ້າຈໍນີ້. ຊື່ຖືກບໍ?
 to be correct, right	ຖືກ, ແມ່ນ
 I have a younger brother.	ຂ້ອຍມີນ້ອງ.
 Do you have time tomorrow? Let's eat together.	ມື້ອື່ນມີເວລາບໍ? ໄປກິນເຂົ້ານຳກັນ.
@@ -5998,10 +5998,10 @@ small change	ເງິນທອນ
 Is the owner in?	ທ່ານປະທານບໍລິສັດຢູ່ບໍ?
 to have (honorific)	ມີ (ຄຳຍົກຍ້ອງ)
 Do you have any other questions?	ມີຄຳຖາມອື່ນບໍ?
-No, he's not here now. He's in the lecture room.	ຜູ້ຊ່ວຍສອນ
+No, he's not here now. He's in the lecture room.	ບໍ່, ດຽວນີ້ບໍ່ຢູ່. ທ່ານຢູ່ຫ້ອງຮຽນ.
 to not be (somewhere)	ບໍ່ມີ
 by any chance	ບາງທີ, ຖ້າຫາກ
-Yes, I do. Just a moment.	ຜູ້ຊ່ວຍສອນ
+Yes, I do. Just a moment.	ເຈົ້າ, ມີຢູ່. ລໍຖ້າບຶດໜຶ່ງ.
 I don't have money	ບໍ່ມີເງິນ
 I listen to the radio.	ຟັງວິທະຍຸ.
 radio	ວິທະຍຸ
@@ -6015,15 +6015,15 @@ Excuse me, may I ask you something?	ຂໍຖາມແດ່.
 words (polite)	ຄຳເວົ້າ (ສຸພາບ)
 A stranger asked about my visa.	ຄົນທີ່ບໍ່ຮູ້ຈັກ ຖາມເລື່ອງວີຊາຂ້ອຍ.
 Please ask the bus driver.	ຖາມຄົນຂັບລົດເມເບິ່ງ.
-loud, big	ໃຫຍ່
+loud, big	ດັງ, ໃຫຍ່
 When your name is called, answer.	ເອີ້ນຊື່ແລ້ວ ໃຫ້ຂານຮັບ.
 If you don't know, say that you don't know.	ບໍ່ຮູ້ ຕອບວ່າບໍ່ຮູ້.
 I didn't hear, I didn't catch it	ບໍ່ໄດ້ຍິນ, ຟັງບໍ່ທັນ
 Sorry. I didn't catch that.	ຂໍໂທດ. ຟັງບໍ່ທັນ.
 It was noisy, so I didn't hear it.	ສຽງດັງ ເລີຍບໍ່ໄດ້ຍິນ.
 I didn't hear the announcement. Please say it again.	ບໍ່ໄດ້ຍິນປະກາດ. ບອກອີກເທື່ອແດ່.
-Sam, can you hear me?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Come over here and listen. If there's anything you don't know, ask.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Sam, can you hear me?	ແຊມ, ໄດ້ຍິນຂ້ອຍເວົ້າບໍ?
+Come over here and listen. If there's anything you don't know, ask.	ມາຟັງຢູ່ທາງນີ້. ຖ້າມີຫຍັງບໍ່ຮູ້ ໃຫ້ຖາມ.
 to ask (polite)	ຖາມ (ຄຳສຸພາບ)
 I put my bag on the chair.	ວາງກະເປົາເທິງຕັ່ງ.
 Please put it down on the floor.	ວາງລົງພື້ນ.
@@ -6049,14 +6049,14 @@ I put the cup on the desk.	ວາງຈອກໄວ້ເທິງໂຕະ.
 Put wet shoes on top of the shoe cabinet.	ເກີບປຽກ ວາງໄວ້ເທິງຕູ້ເກີບ.
 wet	ປຽກ
 to clear away, to tidy	ເກັບກວາດ
-to take (an exam)	ເບິ່ງ
+to take (an exam)	ສອບເສັງ
 top	ເທິງ
 After a meal, I clear the table.	ກິນແລ້ວ ເກັບໂຕະ.
 (dining) table	ໂຕະກິນເຂົ້າ
 After eating, please clear the table.	ກິນແລ້ວ ເກັບໂຕະອາຫານແດ່.
 to put, to keep	ໄວ້
-Put them in the blue box and put it up on the shelf.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-No, always keep the apron in its own place.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Put them in the blue box and put it up on the shelf.	ເອົາໃສ່ແກັດສີຟ້າ ແລ້ວວາງໄວ້ເທິງຊັ້ນວາງ.
+No, always keep the apron in its own place.	ບໍ່, ຜ້າກັນເປື້ອນຕ້ອງເກັບໄວ້ບ່ອນເກົ່າສະເໝີ.
 its own place	ບ່ອນເດີມ
 Write your address here.	ຂຽນທີ່ຢູ່ໃສ່ບ່ອນນີ້.
 Please write it in Hangeul.	ຂຽນເປັນຕົວໜັງສືເກົາຫຼີໃຫ້ແດ່.
@@ -6080,8 +6080,8 @@ to use (formal)	ນຳໃຊ້ (ທາງການ)
 Please do not use this door.	ກະລຸນາຢ່າໃຊ້ປະຕູນີ້.
 Can I use this computer?	ໃຊ້ຄອມນີ້ໄດ້ບໍ?
 Do not use the elevator in case of fire.	ເວລາໄຟໄໝ້ ຫ້າມໃຊ້ລິຟ.
-Write your name and phone number here.	ພະນັກງານ
-Yes, go ahead. And please wear a mask inside.	ພະນັກງານ
+Write your name and phone number here.	ກະລຸນາຂຽນຊື່ກັບເບີໂທໃສ່ນີ້.
+Yes, go ahead. And please wear a mask inside.	ເຈົ້າ, ໃຊ້ໄດ້. ແລະ ຢູ່ຂ້າງໃນ ກະລຸນາໃສ່ຜ້າອັດປາກ.
 The medicine is bitter	ຢາຂົມ
 Dress warmly.	ນຸ່ງເຄື່ອງໃຫ້ອຸ່ນ.
 On the day of your interview, wear clean clothes.	ມື້ສຳພາດ ນຸ່ງເຄື່ອງສະອາດ.
@@ -6089,7 +6089,7 @@ to wear, to put on (shoes, socks)	ໃສ່ (ເກີບ
 I put on sneakers.	ໃສ່ເກີບຜ້າໃບ.
 Put on socks.	ໃສ່ຖົງຕີນ.
 On rainy days, wear rain boots.	ມື້ຝົນຕົກ ໃສ່ເກີບບູດມາ.
-to wear, to put on (hat, glasses)	ຂຽນ
+to wear, to put on (hat, glasses)	ໃສ່ (ໝວກ, ແວ່ນຕາ)
 I put on a hat.	ໃສ່ໝວກ.
 I wear glasses.	ຂ້ອຍໃສ່ແວ່ນຕາ.
 glasses	ແວ່ນຕາ
@@ -6102,13 +6102,13 @@ to try on	ລອງນຸ່ງ
 Can I try on these clothes?	ລອງນຸ່ງເສື້ອນີ້ໄດ້ບໍ?
 I tried on a hanbok.	ລອງນຸ່ງຮັນບົກ.
 hanbok (traditional Korean clothes)	ຊຸດປະຈຳຊາດເກົາຫຼີ
-Sir/Ma'am, please try on these pants.	ພະນັກງານ
+Sir/Ma'am, please try on these pants.	ທ່ານລູກຄ້າ, ລອງນຸ່ງໂສ້ງໂຕນີ້ເບິ່ງແດ່.
 customer	ລູກຄ້າ
-Of course. Try on the hat too. It suits you well.	ພະນັກງານ
+Of course. Try on the hat too. It suits you well.	ໄດ້ແນ່ນອນ. ລອງໃສ່ໝວກນຳ. ເໝາະກັບເຈົ້າຫຼາຍ.
 to put on (gloves, rings)	ໃສ່ (ຖົງມື, ແຫວນ)
 I put on a ring.	ໃສ່ແຫວນ.
 Wear rubber gloves when you wash the dishes.	ເວລາລ້າງຖ້ວຍ ໃສ່ຖົງມືຢາງ.
-to wear (a watch, a belt)	ເຕັມ
+to wear (a watch, a belt)	ໃສ່ (ໂມງ, ສາຍແອວ)
 I put on my watch.	ໃສ່ໂມງ.
 watch, clock	ໂມງ
 Put on your belt.	ຄາດສາຍແອວ.
@@ -6129,11 +6129,11 @@ to carry (in your hand)	ຖື, ຍົກ
 I'm holding a bag.	ຖືກະເປົາຢູ່.
 I'll carry your heavy bags for you.	ຈະຖືເຄື່ອງໜັກໃຫ້.
 I'll carry your groceries for you.	ຂອງທີ່ຊື້ ຂ້ອຍຖືໃຫ້.
-Sam, did you put on your hygiene gloves?	ອາຈານ
-Take off that watch. You must not wear a watch when you cook.	ອາຈານ
+Sam, did you put on your hygiene gloves?	ແຊມ, ໃສ່ຖົງມືອະນາໄມແລ້ວບໍ?
+Take off that watch. You must not wear a watch when you cook.	ຖອດໂມງອອກ. ເວລາເຮັດອາຫານ ຫ້າມໃສ່ໂມງ.
 watch	ໂມງ
 to take off (a watch)	ຖອດ, ປົດ
-to wear (a watch)	ເຕັມ
+to wear (a watch)	ໃສ່ (ໂມງ)
 to be hot	ຮ້ອນ
 Take off your hat indoors.	ຢູ່ໃນຮົ່ມໃຫ້ຖອດໝວກ.
 indoors	ໃນອາຄານ
@@ -6153,7 +6153,7 @@ to button up, to lock	ລັອກ, ປິດ
 Button up.	ຕິດກະດຸມ.
 I locked the door.	ລັອກປະຕູແລ້ວ.
 The wind is cold, so button up your coat.	ລົມເຢັນ ຕິດກະດຸມເສື້ອນອກ.
-to zip up	ຍົກຂຶ້ນ
+to zip up	ຮູດຊິບຂຶ້ນ
 Zip it up.	ຮູດຊິບຂຶ້ນ.
 zipper	ຊິບ
 Zip up your pants.	ຮູດຊິບໂສ້ງຂຶ້ນ.
@@ -6163,9 +6163,9 @@ hanger	ບ່ອນແຂວນເສື້ອ
 I hung a calendar on the wall.	ແຂວນປະຕິທິນໃສ່ຝາ.
 calendar	ປະຕິທິນ
 to dry	ແຫ້ງ
-Yes, you may. Take off your gloves too.	ອາຈານ
+Yes, you may. Take off your gloves too.	ເຈົ້າ, ຖອດໄດ້. ຖອດຖົງມືນຳ.
 to take off, to remove	ເອົາອອກ, ບໍ່ໃສ່
-No, keep your shoes on.	ອາຈານ
+No, keep your shoes on.	ບໍ່, ໃສ່ເກີບໄວ້ຄືເກົ່າ.
 as it is	ຕາມເດີມ
 at, in	ຢູ່ (ບ່ອນ), ຈາກ
 always, must	ແນ່ນອນ, ຕ້ອງ
@@ -6183,9 +6183,9 @@ tie	ກາລະວັດ
 to hurt	ເຈັບ
 swimming pool	ສະລອຍນ້ຳ
 to wear (formal)	ສວມໃສ່
-We check your outfit before practice starts. Did you put on your chef's hat?	ອາຈານ
-to wear (on the head)	ຂຽນ
-What about gloves?	ອາຈານ
+We check your outfit before practice starts. Did you put on your chef's hat?	ກ່ອນເລີ່ມຝຶກປະຕິບັດ ຈະກວດການແຕ່ງກາຍ. ໃສ່ໝວກພໍ່ຄົວແລ້ວບໍ?
+to wear (on the head)	ໃສ່ (ເທິງຫົວ)
+What about gloves?	ຖົງມືເດ?
 to not have	ບໍ່ມີ
 gloves, earplugs	ຖົງມື, ທີ່ອັດຫູ
 The food at this restaurant is good.	ຮ້ານນີ້ອາຫານດີ.
@@ -6204,7 +6204,7 @@ I like the new dormitory.	ຖືກໃຈຫໍພັກໃໝ່.
 to be in a good mood	ອາລົມດີ
 I'm in a good mood today.	ມື້ນີ້ອາລົມດີ.
 I got praise, so I feel good.	ໄດ້ຮັບຄຳຊົມ ອາລົມດີ.
-to hear	ຟັງ
+to hear	ໄດ້ຍິນ
 especially	ໂດຍສະເພາະ
 glad, pleased	ດີໃຈ
 I'm glad I passed the exam.	ດີໃຈທີ່ເສັງຜ່ານ.
@@ -6309,8 +6309,8 @@ It's cold, so I don't want to get up in the morning.	ໜາວ ບໍ່ຢາ�
 I don't really like it.	ບໍ່ຄ່ອຍມັກປານໃດ.
 It's not great.	ບໍ່ຄ່ອຍດີ.
 This restaurant is expensive, but the food is not great.	ຮ້ານນີ້ແພງ ແຕ່ລົດຊາດບໍ່ປານໃດ.
-Sam, will you have a drink at the club gathering?	ລຸ້ນພີ່
-Really? Then have a soft drink.	ລຸ້ນພີ່
+Sam, will you have a drink at the club gathering?	ແຊມ, ຢູ່ງານພົບປະຊົມລົມ ຈະດື່ມເຫຼົ້າຈອກໜຶ່ງບໍ?
+Really? Then have a soft drink.	ແທ້ບໍ? ຄັນຊັ້ນດື່ມນ້ຳຫວານກໍໄດ້.
 Very good.	ດີຫຼາຍ.
 You did very well.	ເຮັດໄດ້ດີຫຼາຍ.
 This month's results are very good.	ຜົນງານເດືອນນີ້ດີຫຼາຍ.
@@ -6343,8 +6343,8 @@ little by little	ເທື່ອລະໜ້ອຍ
 My Korean is getting better little by little.	ພາສາເກົາຫຼີເກັ່ງຂຶ້ນເທື່ອລະໜ້ອຍ.
 to improve, to increase	ເກັ່ງຂຶ້ນ, ດີຂຶ້ນ
 Add the water little by little.	ໃສ່ນ້ຳເທື່ອລະໜ້ອຍ.
-Sam, you speak Korean well.	ມີໃບຢັ້ງຢືນແພດບໍ?
-Could you try reading this notice?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Sam, you speak Korean well.	ແຊມ, ເວົ້າພາສາເກົາຫຼີເກັ່ງແທ້.
+Could you try reading this notice?	ລອງອ່ານໃບແຈ້ງນີ້ເບິ່ງໄດ້ບໍ?
 Always be careful.	ລະວັງສະເໝີ.
 Always carry your residence card with you.	ພົກບັດລົງທະບຽນສະເໝີ.
 I usually get up at seven.	ປົກກະຕິຕື່ນ 7 ໂມງ.
@@ -6415,10 +6415,10 @@ restaurant, cafeteria	ຮ້ານອາຫານ
 It's already late.	ເວລາສາຍແລ້ວ.
 Time really flies.	ເວລາໄປໄວແທ້.
 Deliveries in Korea are really fast.	ພັດສະດຸເກົາຫຼີໄວແທ້.
-We'll have a lot of customers tomorrow, so come in thirty minutes early.	ທ້າວຄຳເປັນແນວໃດ?
+We'll have a lot of customers tomorrow, so come in thirty minutes early.	ມື້ອື່ນລູກຄ້າຈະຫຼາຍ ໃຫ້ມາໄວກວ່າເກົ່າສາມສິບນາທີ.
 a lot, many	ຫຼາຍ
-to come in (to work)	ອອກມາ
-And put these milk boxes in the fridge quickly. We open soon.	ທ້າວຄຳເປັນແນວໃດ?
+to come in (to work)	ມາ (ເຮັດວຽກ)
+And put these milk boxes in the fridge quickly. We open soon.	ແລະ ເອົາແກັດນົມເຫຼົ່ານີ້ໃສ່ຕູ້ເຢັນໄວໆ. ໃກ້ຈະເປີດຮ້ານແລ້ວ.
 again, over	ອີກ
 That's wrong. Do it again.	ຜິດ. ເຮັດໃໝ່.
 Please enter your password again.	ກະລຸນາໃສ່ລະຫັດອີກເທື່ອ.
@@ -6434,9 +6434,9 @@ or	ຫຼື
 Contact us by phone or text.	ຕິດຕໍ່ທາງໂທລະສັບ ຫຼື ຂໍ້ຄວາມ.
 Pay in cash or by card.	ຈ່າຍເງິນສົດ ຫຼື ບັດ.
 Please show your passport or residence card.	ສະແດງໜັງສືຜ່ານແດນ ຫຼື ບັດລົງທະບຽນ.
-The format of this report is wrong. Write it again.	ຜູ້ຊ່ວຍສອນ
+The format of this report is wrong. Write it again.	ບົດລາຍງານນີ້ຜິດຮູບແບບ. ຂຽນໃໝ່.
 report (paper)	ບົດລາຍງານ
-You can't get it wrong again. Check it one more time, too.	ຜູ້ຊ່ວຍສອນ
+You can't get it wrong again. Check it one more time, too.	ຢ່າໃຫ້ຜິດອີກ. ກວດເບິ່ງອີກເທື່ອໜຶ່ງນຳ.
 han beon deo	ຮັນ ບອນ ດໍ
 all, completely	ໝົດ, ແລ້ວ
 I ate all my food.	ກິນເຂົ້າໝົດແລ້ວ.
@@ -6461,8 +6461,8 @@ There isn't a single one.	ບໍ່ມີຈັກອັນ.
 It doesn't hurt at all.	ບໍ່ເຈັບຈັກໜ້ອຍ.
 I didn't understand anything in the class.	ເນື້ອໃນບົດຮຽນ ຟັງບໍ່ເຂົ້າໃຈຈັກອັນ.
 class, lesson	ຫ້ອງຮຽນ, ຊົ່ວໂມງຮຽນ
-Is everyone here?	ມີໃບຢັ້ງຢືນແພດບໍ?
-Is the group assignment all finished?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Is everyone here?	ມາຄົບທຸກຄົນແລ້ວບໍ?
+Is the group assignment all finished?	ວຽກກຸ່ມແລ້ວໝົດແລ້ວບໍ?
 I ate. And then I had coffee.	ກິນເຂົ້າແລ້ວ. ແລ້ວກໍດື່ມກາເຟ.
 I bought rice at the supermarket. And I bought chili peppers too.	ຊື້ເຂົ້າຢູ່ມາດ. ແລ້ວກໍຊື້ໝາກເຜັດນຳ.
 It rained. So I stayed home.	ຝົນຕົກ. ດັ່ງນັ້ນຈຶ່ງຢູ່ເຮືອນ.
@@ -6477,8 +6477,8 @@ and after that	ແລ້ວຈາກນັ້ນ
 I did my homework. After that, I went to bed.	ເຮັດວຽກບ້ານ. ແລ້ວຈາກນັ້ນກໍນອນ.
 I took a shower. After that, I ate.	ອາບນ້ຳ. ແລ້ວຈາກນັ້ນກິນເຂົ້າ.
 Work finished. After that, I took a shower.	ວຽກແລ້ວ. ແລ້ວຈາກນັ້ນ ອາບນ້ຳ.
-Sam, why did you leave early yesterday?	ມີໃບຢັ້ງຢືນແພດບໍ?
-Are you okay now?	ມີໃບຢັ້ງຢືນແພດບໍ?
+Sam, why did you leave early yesterday?	ແຊມ, ມື້ວານເປັນຫຍັງກັບໄວ?
+Are you okay now?	ດຽວນີ້ດີແລ້ວບໍ?
 deeply, soundly	ເຕັມທີ່
 also, besides	ອີກຢ່າງໜຶ່ງ
 but, however	ແຕ່
@@ -6517,10 +6517,10 @@ Can I go first? Yes, go ahead.	ໄປກ່ອນໄດ້ບໍ? ເຈົ້�
 I see.	ເປັນແນວນັ້ນເອງ
 I see. I didn't know.	ເປັນແນວນັ້ນເອງ. ບໍ່ຮູ້ເລີຍ.
 Oh, so that's how they do it in Korea. I see.	ໂອ້, ຢູ່ເກົາຫຼີເຮັດແບບນັ້ນເອງ. ເປັນແນວນັ້ນເອງ.
-Really? Then let's clean up and finish early today.	ທ້າວຄຳເປັນແນວໃດ?
+Really? Then let's clean up and finish early today.	ແທ້ບໍ? ຄັນຊັ້ນມື້ນີ້ອະນາໄມແລ້ວເລີກໄວໆ.
 usual, ordinary times	ປົກກະຕິ
 like, as	ຄືກັບ
-Of course. Come by eight.	ທ້າວຄຳເປັນແນວໃດ?
+Of course. Come by eight.	ໄດ້ແນ່ນອນ. ມາຮອດພາຍໃນແປດໂມງ.
 if so, in that case (formal)	ຖ້າເປັນແນວນັ້ນ (ທາງການ)
 so, therefore	ສະນັ້ນ
 We don't have time. So hurry up.	ບໍ່ມີເວລາ. ສະນັ້ນຟ້າວເຮັດ.
@@ -6538,14 +6538,14 @@ Exactly. / I know, right?	ນັ້ນແຫຼະ, ແມ່ນແທ້
 Exactly. I think so too.	ນັ້ນແຫຼະ. ຂ້ອຍກໍຄິດແນວນັ້ນ.
 It's so hot, isn't it? I know, right?	ອາກາດຮ້ອນໂພດເນາະ? ແມ່ນແທ້.
 I know. Prices have gone up so much these days.	ນັ້ນແຫຼະ. ໄລຍະນີ້ລາຄາສິນຄ້າຂຶ້ນຫຼາຍ.
-This blender's blade is sharp. So when you wash it, always turn off the power first.	ທ້າວຄຳເປັນແນວໃດ?
-blade	ມື້
+This blender's blade is sharp. So when you wash it, always turn off the power first.	ໃບມີດເຄື່ອງປັ່ນນີ້ຄົມ. ສະນັ້ນເວລາລ້າງ ຕ້ອງປິດໄຟກ່ອນສະເໝີ.
+blade	ໃບມີດ
 sharp	ຄົມ
-Because it can move suddenly.	ທ້າວຄຳເປັນແນວໃດ?
+Because it can move suddenly.	ເພາະວ່າມັນອາດເຄື່ອນໄຫວກະທັນຫັນ.
 so (for facts)	ດັ່ງນັ້ນ (ຄວາມຈິງ)
 because (formal)	ຍ້ອນວ່າ (ທາງການ)
 What's on the lunch menu today?	ເມນູເຂົ້າທ່ຽງມື້ນີ້ແມ່ນຫຍັງ?
-How can I help you?	ພະນັກງານ
+How can I help you?	ມີຫຍັງໃຫ້ຊ່ວຍບໍ?
 What documents do I need?	ເອກະສານທີ່ຕ້ອງການແມ່ນຫຍັງ?
 What does it mean?	ໝາຍຄວາມວ່າແນວໃດ?
 What do you do (for work)?	ເຮັດວຽກຫຍັງ?
@@ -6559,7 +6559,7 @@ Which bank has cheap fees for sending money abroad?	ທະນາຄານໃດ�
 Sorry, what?	ວ່າແນວໃດນໍ?
 Excuse me. What did you say?	ຂໍໂທດ. ທ່ານເວົ້າວ່າແນວໃດ?
 Sorry, what? Please say it again.	ວ່າແນວໃດນໍ? ເວົ້າອີກເທື່ອແດ່.
-What are you studying in Korea?	ມີໃບຢັ້ງຢືນແພດບໍ?
+What are you studying in Korea?	ຮຽນຫຍັງຢູ່ເກົາຫຼີ?
 how many (things)	ຈັກອັນ
 How many apples did you buy?	ຊື້ໝາກແອັບເປິ້ນຈັກໜ່ວຍ?
 How many do we have to make today?	ມື້ນີ້ຕ້ອງເຮັດຈັກອັນ?
@@ -6571,11 +6571,11 @@ How much is the dormitory fee per month?	ຄ່າຫໍພັກເດືອນ
 How long does it take from here?	ຈາກນີ້ໃຊ້ເວລາເທົ່າໃດ?
 How long have you been in Korea?	ຢູ່ເກົາຫຼີດົນປານໃດແລ້ວ?
 How long does a visa extension take?	ຕໍ່ວີຊາໃຊ້ເວລາປານໃດ?
-how many days	ວັນທີເທົ່າໃດ
+how many days	ຈັກມື້
 How many days are you off?	ພັກຈັກມື້?
 How many days were you in Korea?	ຢູ່ເກົາຫຼີຈັກມື້?
-It's 1,500 won. How many would you like?	ພະນັກງານ
-It takes about ten minutes on foot.	ພະນັກງານ
+It's 1,500 won. How many would you like?	ໜຶ່ງພັນຫ້າຮ້ອຍວອນ. ເອົາຈັກອັນ?
+It takes about ten minutes on foot.	ຍ່າງໄປປະມານສິບນາທີ.
 start of the semester	ການເປີດຮຽນ
 When does your employment contract end?	ສັນຍາແຮງງານໝົດເມື່ອໃດ?
 employment contract	ສັນຍາແຮງງານ
@@ -6595,8 +6595,8 @@ By when do I have to hand in the documents?	ຕ້ອງຍື່ນເອກະ
 Where did you like the most?	ບ່ອນໃດດີທີ່ສຸດ?
 Where does it hurt? Here?	ເຈັບບ່ອນໃດ? ບ່ອນນີ້ບໍ?
 to be (somewhere, polite)	ຢູ່ (ຄຳສຸພາບ)
-He's in class now. Who are you?	ຜູ້ຊ່ວຍສອນ
-It will end around three o'clock.	ຜູ້ຊ່ວຍສອນ
+He's in class now. Who are you?	ດຽວນີ້ທ່ານກຳລັງສອນຢູ່. ແມ່ນໃຜ?
+It will end around three o'clock.	ຄົງຈະແລ້ວປະມານສາມໂມງ.
 How do I sort the recycling?	ແຍກຂີ້ເຫຍື້ອເຮັດແນວໃດ?
 sorting recycling	ການແຍກຂີ້ເຫຍື້ອ
 How about this one?	ອັນນີ້ເປັນແນວໃດ?
@@ -6606,7 +6606,7 @@ How is it? (polite)	ເປັນແນວໃດ? (ຍົກຍ້ອງ)
 How are you feeling?	ສຸຂະພາບເປັນແນວໃດແດ່?
 How about this color?	ສີນີ້ເປັນແນວໃດ?
 How is your injured hand?	ມືທີ່ບາດເຈັບເປັນແນວໃດແດ່?
-Just fill out this application form. How about this account?	ພະນັກງານ
+Just fill out this application form. How about this account?	ຂຽນໃບຄຳຮ້ອງນີ້ກໍໄດ້ແລ້ວ. ບັນຊີນີ້ເປັນແນວໃດ?
 I have a lot of work today.	ມື້ນີ້ວຽກຫຼາຍ.
 What do you do for work?	ເຮັດວຽກຫຍັງ?
 When work is over, let's have dinner together.	ວຽກແລ້ວ ໄປກິນເຂົ້າແລງນຳກັນ.
@@ -6619,16 +6619,16 @@ job, occupation	ອາຊີບ
 What is your job?	ອາຊີບແມ່ນຫຍັງ?
 to have, to get	ມີ, ໄດ້
 Did you finish your homework?	ເຮັດວຽກບ້ານແລ້ວບໍ?
-From next week, Sam is on the weekend shift.	ທ້າວຄຳເປັນແນວໃດ?
+From next week, Sam is on the weekend shift.	ແຕ່ອາທິດໜ້າ ແຊມເຮັດວຽກທ້າຍອາທິດ.
 What are the working hours?	ເວລາເຮັດວຽກແມ່ນແນວໃດ?
-From 10 a.m. to 4 p.m. on Saturday. The work is the same.	ທ້າວຄຳເປັນແນວໃດ?
-from (a person, polite)	ໃຫ້, ກັບ (ຄົນ, ສຸພາບ)
-to spend, to use	ຂຽນ
+From 10 a.m. to 4 p.m. on Saturday. The work is the same.	ວັນເສົາ ແຕ່ສິບໂມງເຊົ້າຮອດສີ່ໂມງແລງ. ວຽກຄືເກົ່າ.
+from (a person, polite)	ຈາກ (ຄົນ, ສຸພາບ)
+to spend, to use	ໃຊ້, ໃຊ້ຈ່າຍ
 I got a scholarship.	ໄດ້ທຶນການສຶກສາແລ້ວ.
 grades	ຜົນການຮຽນ
-to be paid, to come out	ອອກມາ
+to be paid, to come out	(ເງິນ) ອອກ
 application	ການສະໝັກ
-day (of the month)	ວຽກ
+day (of the month)	ວັນທີ
 What is the hourly wage?	ຄ່າແຮງຕໍ່ຊົ່ວໂມງເທົ່າໃດ?
 The hourly wage is higher at night.	ກາງຄືນຄ່າແຮງຕໍ່ຊົ່ວໂມງສູງກວ່າ.
 A part-time job's hourly wage must not be lower than the minimum wage.	ຄ່າຈ້າງວຽກພິເສດ ຕ່ຳກວ່າຄ່າແຮງຂັ້ນຕ່ຳບໍ່ໄດ້.
@@ -6641,7 +6641,7 @@ to decrease	ຫຼຸດລົງ
 living expenses	ຄ່າຄອງຊີບ
 to save, to spare	ປະຢັດ
 last month	ເດືອນແລ້ວ
-I'll check. Let's look at your work records together.	ທ້າວຄຳເປັນແນວໃດ?
+I'll check. Let's look at your work records together.	ຂ້ອຍຈະກວດເບິ່ງ. ມາເບິ່ງບັນທຶກເວລາເຮັດວຽກນຳກັນ.
 record	ບັນທຶກ
 day off	ມື້ພັກ
 When is your next day off?	ມື້ພັກເທື່ອໜ້າແມ່ນເມື່ອໃດ?
@@ -6659,9 +6659,9 @@ On hot days, they give more break time.	ມື້ຮ້ອນ ໃຫ້ເວລ
 Take a short rest and then do it.	ພັກບຶດໜຶ່ງແລ້ວຄ່ອຍເຮັດ.
 I had a good rest on the weekend.	ທ້າຍອາທິດພັກຜ່ອນເຕັມທີ່.
 If you have a headache, take a short rest and then continue.	ເຈັບຫົວ ພັກບຶດໜຶ່ງແລ້ວຄ່ອຍເຮັດ.
-For how many days?	ທ້າວຄຳເປັນແນວໃດ?
+For how many days?	ຈັກມື້?
 five days	ຫ້າມື້
-Okay. Then I'll ask someone else for that week.	ທ້າວຄຳເປັນແນວໃດ?
+Okay. Then I'll ask someone else for that week.	ເຂົ້າໃຈແລ້ວ. ຄັນຊັ້ນອາທິດນັ້ນຂ້ອຍຈະຂໍໃຫ້ຄົນອື່ນເຮັດແທນ.
 day off (spoken)	ມື້ພັກ (ພາສາເວົ້າ)
 break time	ເວລາພັກ
 summer vacation	ພັກແລ້ງ
@@ -6682,8 +6682,8 @@ Visitors, please register on the first floor.	ຜູ້ມາຢ້ຽມຢາ�
 There are a lot of visitors today.	ມື້ນີ້ມີຜູ້ມາຢ້ຽມຢາມຫຼາຍ.
 I'd like to cancel my order.	ຢາກຍົກເລີກການສັ່ງ.
 Orders have piled up, so we're busy this week.	ອໍເດີຄ້າງ ອາທິດນີ້ຫຍຸ້ງ.
-Which one?	ທ້າວຄຳເປັນແນວໃດ?
-Thanks. Give him a cookie on the house.	ທ້າວຄຳເປັນແນວໃດ?
+Which one?	ແມ່ນທ່ານໃດ?
+Thanks. Give him a cookie on the house.	ຂອບໃຈ. ແຖມຄຸກກີ້ໃຫ້ລູກຄ້າອັນໜຶ່ງແດ່.
 something free, on the house	ຂອງແຖມ
 I'm a student at Jeonju University.	ຂ້ອຍເປັນນັກສຶກສາ ມະຫາວິທະຍາໄລຈອນຈູ.
 to attend, to go to (regularly)	ໄປມາ (ເປັນປະຈຳ)
@@ -6694,8 +6694,8 @@ What department are you in?	ຮຽນພາກວິຊາຫຍັງ?
 Where is the lecture room?	ຫ້ອງບັນຍາຍຢູ່ໃສ?
 room number	ເລກ (ຫ້ອງ)
 to hand out, to share	ແບ່ງ
-Which department are you in?	ຜູ້ຊ່ວຍສອນ
-Where on campus do you take your classes?	ຜູ້ຊ່ວຍສອນ
+Which department are you in?	ເປັນນັກສຶກສາພາກວິຊາໃດ?
+Where on campus do you take your classes?	ຮຽນຢູ່ບ່ອນໃດໃນວິທະຍາເຂດ?
 Native Korean words used in speech pair up with Chinese-origin words used in documents. They mean the same but differ in style.	ຄຳເກົາຫຼີແທ້ທີ່ໃຊ້ເວົ້າ ແລະ ຄຳຮາກຈີນທີ່ໃຊ້ໃນເອກະສານເປັນຄູ່ກັນ. ຄວາມໝາຍຄືກັນ ແຕ່ລະດັບຄຳຕ່າງກັນ.
 to fix, to correct	ສ້ອມແປງ
 I fixed my bike.	ສ້ອມລົດຖີບແລ້ວ.
@@ -6718,12 +6718,12 @@ to inspect, to check	ກວດກາ
 once more	ອີກເທື່ອໜຶ່ງ
 I had my car checked.	ກວດລົດແລ້ວ.
 If something is wrong, report it right away.	ຖ້າມີສິ່ງຜິດປົກກະຕິໃຫ້ລາຍງານທັນທີ.
-problem, something wrong	ຂຶ້ນໄປ
+problem, something wrong	ຄວາມຜິດປົກກະຕິ
 to happen	ເກີດ, ອອກ
 accident	ອຸບັດຕິເຫດ
 to come out (a sound)	ເກີດ, ອອກ
-Stop it right away. Let's check it.	ພະນັກງານ
-Yes, we'll have to replace it. Put up an "Under repair" sign.	ພະນັກງານ
+Stop it right away. Let's check it.	ຢຸດເຄື່ອງທັນທີ. ມາກວດເບິ່ງນຳກັນ.
+Yes, we'll have to replace it. Put up an "Under repair" sign.	ແມ່ນ, ຕ້ອງປ່ຽນແລ້ວ. ຕິດປ້າຍ "ກຳລັງສ້ອມແປງ" ໄວ້.
 to replace	ປ່ຽນ
 to put up, to attach	ຕິດ
 to replace, to exchange	ປ່ຽນ
@@ -6743,12 +6743,12 @@ deadline	ການປິດຮັບ
 The deadline is tomorrow.	ກຳນົດສົ່ງແມ່ນມື້ອື່ນ.
 The application deadline is Friday.	ປິດຮັບສະໝັກວັນສຸກ.
 The deadline for visa extension applications is next week.	ກຳນົດປິດຮັບຄຳຮ້ອງຕໍ່ວີຊາແມ່ນອາທິດໜ້າ.
-Is the cleaning done too?	ທ້າວຄຳເປັນແນວໃດ?
+Is the cleaning done too?	ອະນາໄມແລ້ວຄືກັນບໍ?
 to complete	ສຳເລັດ
-Good work today. You can go home now.	ທ້າວຄຳເປັນແນວໃດ?
+Good work today. You can go home now.	ເຮັດໄດ້ດີຫຼາຍ. ກັບເຮືອນໄດ້ແລ້ວ.
 security guard	ຍາມ
 man, sir	ລຸງ
-to go around	ໄປມາ (ເປັນປະຈຳ)
+to go around	ໝູນ, ອ້ອມ
 parcel delivery, package	ບໍລິການສົ່ງພັດສະດຸ
 to leave (something) with, to entrust	ຝາກ, ມອບໃຫ້
 Ask a staff member.	ຖາມພະນັກງານເບິ່ງ.
@@ -6783,7 +6783,7 @@ The doctor told me to get plenty of rest.	ທ່ານໝໍບອກໃຫ້�
 well, fully (rest)	ເຕັມທີ່
 The doctor told me not to lift anything heavy for a week.	ທ່ານໝໍບອກວ່າຢ່າຍົກຂອງໜັກອາທິດໜຶ່ງ.
 The nurse gave me a shot.	ພະຍາບານສັກຢາໃຫ້.
-to give (a shot)	ວາງ
+to give (a shot)	ສັກ (ຢາ) ໃຫ້
 The nurse called my name.	ພະຍາບານເອີ້ນຊື່.
 Ask the nurse what day you get your shot.	ຖາມພະຍາບານວ່າມື້ໃດສັກຢາ.
 cook, chef	ພໍ່ຄົວ
@@ -6801,9 +6801,9 @@ pharmacist	ເພສັດຊະກອນ
 Ask the pharmacist.	ຖາມເພສັດຊະກອນເບິ່ງ.
 The pharmacist told me how to take the medicine.	ເພສັດຊະກອນບອກວິທີກິນຢາ.
 Ask the pharmacist if you can take it with other medicine.	ຖາມເພສັດຊະກອນວ່າກິນກັບຢາອື່ນໄດ້ບໍ.
-Sam, please come in. The doctor is waiting for you.	ພະຍາບານ
+Sam, please come in. The doctor is waiting for you.	ແຊມ, ເຊີນເຂົ້າມາ. ທ່ານໝໍລໍຖ້າຢູ່.
 to not be good at	ເຮັດບໍ່ເກັ່ງ
-It's okay. An English interpreter will help you by phone.	ພະຍາບານ
+It's okay. An English interpreter will help you by phone.	ບໍ່ເປັນຫຍັງ. ນາຍແປພາສາອັງກິດຈະຊ່ວຍທາງໂທລະສັບ.
 English	ພາສາອັງກິດ
 phone	ໂທລະສັບ
 technician, engineer	ນາຍຊ່າງ
@@ -6814,7 +6814,7 @@ manager	ຜູ້ຄຸ້ມຄອງ
 Report to the manager.	ລາຍງານຜູ້ຄຸ້ມຄອງ.
 Get the key from the dorm manager.	ຮັບກະແຈຈາກຜູ້ຄຸ້ມຄອງຫໍພັກ.
 I will put you through to the person in charge.	ຈະໂອນສາຍໃຫ້ຜູ້ຮັບຜິດຊອບ.
-to transfer (a phone call)	ປ່ຽນ
+to transfer (a phone call)	ໂອນສາຍ (ໂທລະສັບ)
 Who is the person in charge?	ໃຜເປັນຜູ້ຮັບຜິດຊອບ?
 The person in charge is on vacation, so they told me to come next week.	ຜູ້ຮັບຜິດຊອບພັກ ໃຫ້ມາອາທິດໜ້າ.
 businessperson	ນັກທຸລະກິດ
@@ -6827,10 +6827,10 @@ For visa problems, talk to an expert.	ບັນຫາວີຊາ ປຶກສ�
 problem	ບັນຫາ
 to consult, to talk with	ປຶກສາ
 alien registration card (ID for foreigners)	ບັດລົງທະບຽນຄົນຕ່າງປະເທດ
-Yes, I'll put you through to the person in charge. Please wait a moment.	ພະນັກງານ
-Hello, I'm taking the call. Are you the applicant yourself?	ພະນັກງານ
-to take over (the phone)	ປ່ຽນ
-to give (homework)	ຈ່າຍ
+Yes, I'll put you through to the person in charge. Please wait a moment.	ເຈົ້າ, ຈະໂອນສາຍໃຫ້ຜູ້ຮັບຜິດຊອບ. ກະລຸນາລໍຖ້າບຶດໜຶ່ງ.
+Hello, I'm taking the call. Are you the applicant yourself?	ສະບາຍດີ, ຂ້ອຍຮັບສາຍຕໍ່ແລ້ວ. ທ່ານແມ່ນຜູ້ສະໝັກເອງບໍ?
+to take over (the phone)	ຮັບສາຍຕໍ່
+to give (homework)	ໃຫ້ (ວຽກບ້ານ)
 owner, boss (of a shop)	ທ່ານເຈົ້າຂອງບໍລິສັດ
 The boss is calling you.	ທ່ານເຈົ້າຂອງບໍລິສັດເອີ້ນ.
 hourly pay	ຄ່າຈ້າງຕໍ່ຊົ່ວໂມງ
@@ -6849,9 +6849,9 @@ My parents are healthy.	ພໍ່ແມ່ສຸຂະພາບແຂງແຮ�
 Thank you, driver.	ໂຊເຟີ, ຂອບໃຈ.
 Driver, please go to the airport.	ໂຊເຟີ, ໄປສະໜາມບິນແດ່.
 Driver, I'm getting off at the next stop.	ໂຊເຟີ, ຈະລົງປ້າຍໜ້າ.
-Sir/Madam, may I have your name?	ພະນັກງານ
+Sir/Madam, may I have your name?	ທ່ານລູກຄ້າ, ຊື່ຫຍັງ?
 customer (polite, at a bank)	ທ່ານລູກຄ້າ (ທະນາຄານ
-Sam, please go to window number 3.	ພະນັກງານ
+Sam, please go to window number 3.	ແຊມ, ກະລຸນາໄປປ່ອງເບີສາມ.
 owner, boss (polite)	ທ່ານເຈົ້າຂອງບໍລິສັດ
 I am a student in a Korean class.	ຂ້ອຍເປັນນັກຮຽນຫ້ອງພາສາເກົາຫຼີ.
 The students are waiting for the bus.	ນັກຮຽນລໍຖ້າລົດເມ.
@@ -6891,9 +6891,9 @@ changing room, locker room	ຫ້ອງລອງເຄື່ອງ
 The men's locker room is on the left.	ຫ້ອງປ່ຽນເຄື່ອງຜູ້ຊາຍຢູ່ເບື້ອງຊ້າຍ.
 man	ຜູ້ຊາຍ
 I lost the key to my locker in the locker room.	ເສຍກະແຈຕູ້ຫ້ອງປ່ຽນເຄື່ອງ.
-It's next to the office on the 2nd floor.	ພະນັກງານ
+It's next to the office on the 2nd floor.	ຢູ່ຂ້າງຫ້ອງການຊັ້ນ 2.
 break room	ຫ້ອງພັກຜ່ອນ
-No, the break room is in front of the restroom on the 1st floor.	ພະນັກງານ
+No, the break room is in front of the restroom on the 1st floor.	ບໍ່ແມ່ນ, ຫ້ອງພັກຜ່ອນຢູ່ໜ້າຫ້ອງນ້ຳຊັ້ນ 1.
 TOPIK (Korean language test)	ການສອບເສັງ TOPIK
 our	ພວກເຮົາ
 The market is crowded in the morning.	ຕະຫຼາດຕອນເຊົ້າຄົນຫຼາຍ.
@@ -6967,7 +6967,7 @@ Let's meet in front of city hall.	ພົບກັນໜ້າສາລາກາ�
 There is a festival at city hall.	ມີງານບຸນຢູ່ສາລາກາງ.
 City hall has a free event for foreigners.	ສາລາກາງມີງານຟຣີສຳລັບຄົນຕ່າງປະເທດ.
 I got a document issued at the district office.	ອອກເອກະສານຢູ່ຫ້ອງການປົກຄອງເຂດ.
-to get (a document) issued	ແກະອອກ
+to get (a document) issued	ຂໍອອກ (ເອກະສານ)
 I reported my move-in at the district office.	ແຈ້ງຍ້າຍເຂົ້າຢູ່ຫ້ອງການປົກຄອງເຂດແລ້ວ.
 report, registration	ການແຈ້ງຄວາມ
 If you move, report it to the district office or the community center.	ຍ້າຍບ້ານ ແຈ້ງຫ້ອງການເຂດ ຫຼື ສູນປະຊາຊົນ.
@@ -6980,12 +6980,12 @@ safety	ຄວາມປອດໄພ
 The fire station teaches how to use a fire extinguisher.	ສະຖານີດັບເພີງສອນວິທີໃຊ້ຖັງດັບເພີງ.
 transportation costs	ຄ່າເດີນທາງ
 Transportation costs a lot.	ຄ່າເດີນທາງໝົດຫຼາຍ.
-to cost (money)	ຖື, ຍົກ
+to cost (money)	ເສຍ (ເງິນ)
 food costs	ຄ່າອາຫານ
 How much are food costs for a month?	ຄ່າອາຫານເດືອນໜຶ່ງເທົ່າໃດ?
 I pack a lunch box to save on food costs.	ຫໍ່ເຂົ້າໄປເພື່ອປະຢັດຄ່າອາຫານ.
 lunch box	ເຂົ້າກ່ອງ
-to pack (food)	ຖືກ (ລາຄາ)
+to pack (food)	ຫໍ່ (ອາຫານ)
 to save	ຊ່ວຍ (ຊີວິດ)
 hospital bill, medical costs	ຄ່າປິ່ນປົວ
 I paid the hospital bill with insurance.	ຄ່າປິ່ນປົວຈ່າຍດ້ວຍປະກັນໄພ.
@@ -7000,8 +7000,8 @@ After living costs, I save the rest.	ຫັກຄ່າຄອງຊີບແລ�
 to take out, to subtract	ເອົາອອກ, ບໍ່ໃສ່
 If you order more than 20,000 won, delivery is free.	ສັ່ງເກີນສອງໝື່ນວອນ ບໍ່ເສຍຄ່າສົ່ງ.
 or more, over	ຂຶ້ນໄປ
-It is 200,000 won. You have to pay the first month in advance.	ພະນັກງານ
-No, breakfast and dinner are included in the dorm fee.	ພະນັກງານ
+It is 200,000 won. You have to pay the first month in advance.	ສອງແສນວອນ. ເດືອນທຳອິດຕ້ອງຈ່າຍລ່ວງໜ້າ.
+No, breakfast and dinner are included in the dorm fee.	ບໍ່ຕ້ອງ, ອາຫານເຊົ້າແລະແລງລວມຢູ່ໃນຄ່າຫໍພັກແລ້ວ.
 breakfast, morning	ຕອນເຊົ້າ
 insurance premium	ຄ່າປະກັນໄພ
 I pay my insurance every month.	ຈ່າຍຄ່າປະກັນໄພທຸກເດືອນ.
@@ -7032,7 +7032,7 @@ I received a scholarship.	ໄດ້ທຶນການສຶກສາແລ້ວ
 If your grades are good, you can get a scholarship.	ຖ້າຜົນການຮຽນດີ ຈະໄດ້ທຶນການສຶກສາ.
 I don't have cash. Can I use a card?	ບໍ່ມີເງິນສົດ. ໃຊ້ບັດໄດ້ບໍ?
 Many country markets only take cash.	ຕະຫຼາດຊົນນະບົດ ຫຼາຍບ່ອນຮັບແຕ່ເງິນສົດ.
-It's 5,000 won. Will you pay in cash?	ພະນັກງານ
+It's 5,000 won. Will you pay in cash?	ຫ້າພັນວອນ. ຈ່າຍເປັນເງິນສົດບໍ?
 Always carry your alien registration card. If you lose it, report it to immigration within 14 days and get a new one.	ບັດປະຈຳຕົວຄົນຕ່າງປະເທດຕ້ອງຖືຕິດຕົວສະເໝີ. ຖ້າເສຍໃຫ້ແຈ້ງກວດຄົນເຂົ້າເມືອງພາຍໃນ 14 ວັນ ແລະ ຂໍໃໝ່.
 My registration card has expired.	ບັດລົງທະບຽນໝົດອາຍຸແລ້ວ.
 If the address on your registration card changes, report it again.	ທີ່ຢູ່ໃນບັດລົງທະບຽນປ່ຽນ ແຈ້ງໃໝ່.
@@ -7047,16 +7047,16 @@ Do you have a driver's license?	ມີໃບຂັບຂີ່ບໍ?
 I want to get a driver's license.	ຢາກໄດ້ໃບຂັບຂີ່.
 to get (a license), to pass	ເກັບ
 license, certificate	ໃບປະກາດວິຊາຊີບ
-to get (a certificate)	ແກະອອກ
+to get (a certificate)	ໄດ້ຮັບ, ຂໍອອກ (ໃບຢັ້ງຢືນ)
 You get a discount with a student ID.	ຖ້າມີບັດນັກຮຽນຈະໄດ້ຫຼຸດລາຄາ.
 I made a student ID card.	ເຮັດບັດນັກຮຽນແລ້ວ.
 If you show your student ID, you get a discount at the museum.	ສະແດງບັດນັກຮຽນ ພິພິທະພັນຫຼຸດລາຄາ.
-You need an ID to open a bank account.	ພະນັກງານ
-Yes, it is. Please show me your passport too.	ພະນັກງານ
+You need an ID to open a bank account.	ຖ້າຢາກເປີດບັນຊີ ຕ້ອງມີບັດປະຈຳຕົວ.
+Yes, it is. Please show me your passport too.	ເຈົ້າ, ໄດ້. ຂໍເບິ່ງພາສປອດນຳແດ່.
 license, permit	ໃບຂັບຂີ່
 Take one copy of the contract.	ຮັບໜັງສືສັນຍາໄວ້ໜຶ່ງສະບັບ.
 copy (counter for documents)	ສະບັບ (ຄຳນັບເອກະສານ)
-to make (someone) do	ສັ່ງ (ອາຫານ)
+to make (someone) do	ສັ່ງໃຫ້ເຮັດ
 Please fill out the application form.	ຂຽນໃບຄຳຮ້ອງໃຫ້ແດ່.
 Where do I hand in the application form?	ຍື່ນໃບຄຳຮ້ອງຢູ່ໃສ?
 You can download the application form from the website.	ໃບຄຳຮ້ອງ ດາວໂຫຼດໄດ້ຈາກເວັບໄຊ.
@@ -7074,7 +7074,7 @@ Look at the bus timetable.	ເບິ່ງຕາຕະລາງເວລາລ�
 The weekend bus timetable is different from weekdays.	ຕາຕະລາງລົດເມທ້າຍອາທິດ ຕ່າງຈາກມື້ທຳມະດາ.
 number ticket (for waiting in line)	ບັດຄິວ
 Take a number ticket and wait.	ກົດບັດຄິວແລ້ວລໍຖ້າ.
-to take (a ticket)	ຖອນ
+to take (a ticket)	ກົດເອົາ (ບັດຄິວ)
 I lost my number ticket.	ເຮັດບັດຄິວເສຍ.
 When your ticket number appears on the screen, go to the window.	ເບີບັດຄິວຂຶ້ນໜ້າຈໍ ໄປປ່ອງບໍລິການ.
 There is no price tag.	ບໍ່ມີປ້າຍລາຄາ.
@@ -7086,8 +7086,8 @@ exam admission ticket	ບັດເຂົ້າຫ້ອງສອບເສັງ
 Be sure to bring your admission ticket on the test day.	ມື້ເສັງຕ້ອງເອົາບັດເຂົ້າຫ້ອງສອບເສັງມາ.
 The test place is on the admission ticket.	ບັດເຂົ້າຫ້ອງສອບເສັງມີບ່ອນສອບເສັງ.
 The address of the test center is on the admission ticket.	ບັດເຂົ້າຫ້ອງສອບເສັງມີທີ່ຢູ່ສະຖານທີ່ສອບເສັງ.
-Did you take a number ticket?	ພະນັກງານ
-While you wait, please fill out this application form.	ພະນັກງານ
+Did you take a number ticket?	ເອົາບັດຄິວແລ້ວບໍ?
+While you wait, please fill out this application form.	ໃນເວລາລໍຖ້າ ກະລຸນາຂຽນໃບຄຳຮ້ອງນີ້.
 tasty, delicious	ແຊບ
 department (at a university), major	ພາກວິຊາ
 I'm taking five courses this semester.	ພາກຮຽນນີ້ຮຽນ 5 ວິຊາ.
@@ -7115,8 +7115,8 @@ to be stuck on, to be posted	ຕິດ
 If you don't follow the safety rules, you can get hurt.	ບໍ່ປະຕິບັດຕາມກົດຄວາມປອດໄພ ອາດບາດເຈັບ.
 Go to a safe place.	ໄປບ່ອນທີ່ປອດໄພ.
 At night, it is safer to walk on bright streets.	ກາງຄືນ ໄປທາງທີ່ແຈ້ງປອດໄພກວ່າ.
-There is dorm safety training at 2 p.m. today. Everyone must attend.	ຜູ້ຊ່ວຍສອນ
-We'll learn how to get out when there is a fire. Be sure to read the safety rules too.	ຜູ້ຊ່ວຍສອນ
+There is dorm safety training at 2 p.m. today. Everyone must attend.	ມື້ນີ້ບ່າຍສອງໂມງ ມີອົບຮົມຄວາມປອດໄພຫໍພັກ. ທຸກຄົນຕ້ອງເຂົ້າຮ່ວມ.
+We'll learn how to get out when there is a fire. Be sure to read the safety rules too.	ຈະຮຽນວິທີອອກໄປເວລາໄຟໄໝ້. ອ່ານກົດຄວາມປອດໄພນຳເດີ.
 going to work	ການໄປເຮັດວຽກ
 to go to work	ເຂົ້າວຽກ
 The roads are jammed at rush hour.	ເວລາໄປວຽກລົດຕິດ.
@@ -7140,11 +7140,11 @@ I signed the work contract.	ເຊັນສັນຍາແຮງງານແລ�
 The working hours are too long.	ເວລາອອກແຮງງານຍາວໂພດ.
 The bus was late, so I was late.	ລົດເມຊ້າ ເລີຍມາຊ້າ.
 attendance	ການເຂົ້າຮຽນ
-fever	ສິບ
-Really? Be sure to go to the hospital. Can you come in tomorrow?	ທ້າວຄຳເປັນແນວໃດ?
+fever	ໄຂ້
+Really? Be sure to go to the hospital. Can you come in tomorrow?	ແທ້ບໍ? ຕ້ອງໄປໂຮງໝໍເດີ. ມື້ອື່ນຈະມາໄດ້ບໍ?
 to be so	ແບບນັ້ນ
-to come (to work)	ອອກມາ
-It's okay. Thanks for letting me know early.	ທ້າວຄຳເປັນແນວໃດ?
+to come (to work)	ມາ (ເຮັດວຽກ)
+It's okay. Thanks for letting me know early.	ບໍ່ເປັນຫຍັງ. ຂອບໃຈທີ່ບອກລ່ວງໜ້າ.
 Tell your friend the subway exit number.	ບອກເບີທາງອອກລົດໄຟໃຕ້ດິນໃຫ້ໝູ່.
 going in and out	ການເຂົ້າອອກ
 No entry.	ຫ້າມເຂົ້າອອກ.
@@ -7170,7 +7170,7 @@ leaving the hospital	ການອອກໂຮງໝໍ
 I'm leaving the hospital tomorrow.	ມື້ອື່ນອອກໂຮງໝໍ.
 Congratulations on leaving the hospital.	ຍິນດີທີ່ອອກໂຮງໝໍ.
 After leaving the hospital, you must rest for a week.	ອອກໂຮງໝໍແລ້ວ ຕ້ອງພັກອາທິດໜຶ່ງ.
-It's over there in front of the bank. For city hall, go out of Exit 2.	ພະນັກງານ
+It's over there in front of the bank. For city hall, go out of Exit 2.	ຢູ່ພຸ້ນ ໜ້າທະນາຄານ. ໄປສາລາວ່າການນະຄອນ ໃຫ້ອອກທາງອອກເບີສອງ.
 leaving the country	ການອອກນອກປະເທດ
 entering the country	ການເຂົ້າປະເທດ
 going into the hospital	ການເຂົ້ານອນໂຮງໝໍ
@@ -7200,7 +7200,7 @@ This restroom is closed (do not use).	ຫ້ອງນ້ຳນີ້ຫ້າມ
 to forbid	ຫ້າມ
 No outside food or drinks allowed.	ຫ້າມນຳອາຫານເຂົ້າ.
 use	ການໃຊ້
-The whole building is non-smoking. There is a smoking area outside.	ຜູ້ຊ່ວຍສອນ
+The whole building is non-smoking. There is a smoking area outside.	ໃນຕຶກຫ້າມສູບຢາທັງໝົດ. ຢູ່ຂ້າງນອກມີບ່ອນສູບຢາ.
 churip geumji	ຊູລີບ ກືມຈີ
 chwaryeong geumji	ຊວາລີຍອງ ກືມຈີ
 Learn where the fire extinguisher is and how to use it on your first day. Pull the pin, point it at the fire, and squeeze the handle.	ບ່ອນຕັ້ງ ແລະ ວິທີໃຊ້ຖັງດັບເພີງຕ້ອງຮູ້ຕັ້ງແຕ່ມື້ທຳອິດ. ດຶງສະລັກ, ຫັນໄປທາງໄຟ, ບີບດ້າມຈັບ.
@@ -7213,9 +7213,9 @@ The vacuum cleaner is noisy.	ເຄື່ອງດູດຝຸ່ນສຽງດ
 Empty the vacuum cleaner's dust bin often.	ເທຖັງຝຸ່ນເຄື່ອງດູດຝຸ່ນເລື້ອຍໆ.
 copy machine	ເຄື່ອງອັດເອກະສານ
 The copy machine is broken.	ເຄື່ອງອັດເອກະສານເພ.
-to break down (machine)	ເກີດ, ອອກ
+to break down (machine)	ເພ (ເຄື່ອງ)
 Paper is stuck in the copy machine.	ເຈ້ຍຕິດໃນເຄື່ອງອັດເອກະສານ.
-to be stuck	ໃຊ້ເວລາ
+to be stuck	ຕິດ, ຄ້າງ
 If paper gets stuck in the copy machine, don't pull it out by force.	ເຈ້ຍຕິດເຄື່ອງອັດເອກະສານ ຢ່າດຶງແຮງ.
 to get, to receive	ຮັບ
 The fire extinguisher is next to the door.	ຖັງດັບເພີງຢູ່ຂ້າງປະຕູ.
@@ -7260,7 +7260,7 @@ to share, to hand out	ແບ່ງ
 I have to save on food costs.	ຕ້ອງປະຢັດຄ່າອາຫານ.
 I spent a lot on food this month.	ເດືອນນີ້ຄ່າອາຫານຫຼາຍ.
 I spent too much on food this month.	ເດືອນນີ້ໃຊ້ຄ່າອາຫານຫຼາຍໂພດ.
-to hold (an event)	ເປີດ
+to hold (an event)	ຈັດ (ງານ)
 There is a meeting at ten.	10 ໂມງມີປະຊຸມ.
 We are in a meeting.	ກຳລັງປະຊຸມຢູ່.
 assignment, project	ວຽກມອບໝາຍ
@@ -7288,7 +7288,7 @@ What time do you get up?	ຕື່ນຈັກໂມງ?
 What time do you finish today?	ມື້ນີ້ເລີກຈັກໂມງ?
 The minimum hourly wage went up this year.	ປີນີ້ຄ່າແຮງຂັ້ນຕ່ຳຕໍ່ຊົ່ວໂມງຂຶ້ນ.
 I tried to calculate my hourly wage.	ລອງຄິດໄລ່ຄ່າແຮງຕໍ່ຊົ່ວໂມງ.
-to calculate	ຈ່າຍເງິນ, ຄິດເງິນ
+to calculate	ຄິດໄລ່
 How much is the minimum hourly wage this year?	ຄ່າແຮງຕໍ່ຊົ່ວໂມງຂັ້ນຕ່ຳປີນີ້ເທົ່າໃດ?
 Let's rest for a moment and then continue.	ພັກບຶດໜຶ່ງແລ້ວເຮັດຕໍ່.
 The train will arrive in a moment.	ອີກບຶດໜຶ່ງ ລົດໄຟຈະເຂົ້າມາ.
@@ -7311,7 +7311,7 @@ I'm learning Korean because of the Korean Wave.	ຮຽນພາສາເກົ�
 Hangeul (Korean letters)	ຕົວອັກສອນເກົາຫຼີ
 electricity	ໄຟຟ້າ
 The power went out.	ໄຟຟ້າດັບ.
-to go out (power)	ອອກໄປ
+to go out (power)	(ໄຟ) ດັບ
 electricity bill	ຄ່າໄຟຟ້າ
 The electricity bill is high in winter.	ລະດູໜາວ ຄ່າໄຟຂຶ້ນຫຼາຍ.
 You have a phone call.	ມີໂທລະສັບມາ.
@@ -7369,8 +7369,8 @@ to happen, to come up	ມີ, ເກີດຂຶ້ນ
 We're leaving now.	ອອກເດີນທາງດຽວນີ້.
 What time do you leave?	ອອກເດີນທາງຈັກໂມງ?
 If we leave now, we'll arrive at ten.	ອອກດຽວນີ້ ຈະຮອດສິບໂມງ.
-Maria, did you order the milk and cups?	ທ້າວຄຳເປັນແນວໃດ?
-When they arrive, check the quantity and contact me.	ທ້າວຄຳເປັນແນວໃດ?
+Maria, did you order the milk and cups?	ມາເຣຍ, ສັ່ງນົມກັບຈອກແລ້ວບໍ?
+When they arrive, check the quantity and contact me.	ເມື່ອມາຮອດ ໃຫ້ກວດຈຳນວນ ແລ້ວຕິດຕໍ່ຂ້ອຍ.
 quantity	ຈຳນວນ
 to report (polite)	ລາຍງານ (ຄຳສຸພາບ)
 The rainy season has started.	ລະດູຝົນເລີ່ມແລ້ວ.
@@ -7384,7 +7384,7 @@ The flight was canceled.	ຖ້ຽວບິນຖືກຍົກເລີກ.
 The flight was canceled because of a typhoon.	ຍ້ອນພາຍຸ ຖ້ຽວບິນຖືກຍົກເລີກ.
 The travel destination has been decided.	ບ່ອນທ່ຽວຖືກກຳນົດແລ້ວ.
 major	ວິຊາເອກ
-to make (a plan, a schedule)	ເຄັມ
+to make (a plan, a schedule)	ວາງ (ແຜນ, ຕາຕະລາງ)
 meeting, get-together	ການພົບປະ
 to be postponed	ຖືກເລື່ອນ
 The exam was postponed to next week.	ການສອບເສັງຖືກເລື່ອນໄປອາທິດໜ້າ.
@@ -7393,8 +7393,8 @@ I'd like to cancel my reservation.	ຢາກຍົກເລີກການຈອ
 reservation	ການຈອງ
 I canceled the appointment.	ຍົກເລີກນັດແລ້ວ.
 If you cancel your reservation, there is a fee.	ຍົກເລີກການຈອງ ມີຄ່າທຳນຽມ.
-Oh, that was postponed to tomorrow. They said the instructor can't come.	ຜູ້ຊ່ວຍສອນ
-It hasn't been decided yet. I'll tell you when it's decided.	ຜູ້ຊ່ວຍສອນ
+Oh, that was postponed to tomorrow. They said the instructor can't come.	ໂອ້, ອັນນັ້ນເລື່ອນໄປມື້ອື່ນແລ້ວ. ເຂົາບອກວ່າວິທະຍາກອນມາບໍ່ໄດ້.
+It hasn't been decided yet. I'll tell you when it's decided.	ຍັງບໍ່ທັນຕັດສິນໃຈ. ຕັດສິນແລ້ວຈະບອກ.
 to start ↔ to be started	ເລີ່ມ
 to prepare ↔ to be ready	ກະກຽມ
 to cancel ↔ to be canceled	ຍົກເລີກ
@@ -7425,7 +7425,7 @@ I sprained my ankle.	ຂໍ້ຕີນພິກ.
 I hurt my ankle on the stairs and went to the hospital.	ຂໍ້ຕີນບາດເຈັບຢູ່ຂັ້ນໄດ ເລີຍໄປໂຮງໝໍ.
 I hurt my finger.	ນິ້ວມືບາດເຈັບ.
 Don't point with your finger.	ຢ່າຊີ້ດ້ວຍນິ້ວມື.
-to get caught	ໃສ່ (ຖົງມື, ແຫວນ)
+to get caught	ຖືກໜີບ
 toe	ນິ້ວຕີນ
 My toe is swollen.	ນິ້ວຕີນບວມ.
 My shoes are small, so my toes hurt.	ເກີບນ້ອຍ ເຈັບນິ້ວຕີນ.
@@ -7435,9 +7435,9 @@ The movie was sad, so I cried.	ໜັງເສົ້າ ນ້ຳຕາໄຫຼ
 I thought of home and cried.	ຄິດຮອດບ້ານ ນ້ຳຕາໄຫຼ.
 thought	ຄວາມຄິດ
 runny nose	ນ້ຳມູກ
-to run (nose)	ເກີດ, ອອກ
+to run (nose)	(ນ້ຳມູກ) ໄຫຼ
 My nose keeps running.	ນ້ຳມູກໄຫຼຕະຫຼອດ.
-to wear (a mask)	ຂຽນ
+to wear (a mask)	ໃສ່ (ຜ້າອັດປາກ)
 fingernail	ເລັບມື
 I cut my fingernails.	ຕັດເລັບມື.
 to cut (nails)	ຫຼຸດ (ລາຄາ)
@@ -7457,7 +7457,7 @@ Two fried rice, please.	ຂໍເຂົ້າຂົ້ວສອງຈານ.
 rice	ເຂົ້າ
 water bottle	ຂວດນ້ຳ
 I carry a water bottle.	ຖືຂວດນ້ຳໄປນຳ.
-to carry (around)	ໄປມາ (ເປັນປະຈຳ)
+to carry (around)	ຖືໄປນຳ
 I filled the water bottle with water.	ຕື່ມນ້ຳໃສ່ຂວດນ້ຳ.
 In summer, fill your water bottle full and take it with you.	ລະດູຮ້ອນ ເຕີມນ້ຳໃສ່ຂວດນ້ຳໃຫ້ເຕັມໄປນຳ.
 rice bowl	ຖ້ວຍເຂົ້າ
@@ -7467,7 +7467,7 @@ In Korea, people don't lift their rice bowl while eating.	ຢູ່ເກົາ�
 Put in just a little red pepper powder.	ໃສ່ໝາກເຜັດປົ່ນໜ້ອຍດຽວ.
 Kimchi has a lot of red pepper powder in it.	ກິມຈິໃສ່ໝາກເຜັດປົ່ນຫຼາຍ.
 When you make kimchi, you put in a lot of red pepper powder.	ເຮັດກິມຈິ ໃສ່ໝາກເຜັດປົ່ນຫຼາຍ.
-Shall I put gochujang in the bibimbap?	ພະນັກງານ
+Shall I put gochujang in the bibimbap?	ໃສ່ໂຄຈູຈັງໃນບີບິມບັບບໍ?
 Go home and rest.	ເຂົ້າເຮືອນໄປພັກຜ່ອນ.
 Come outside.	ອອກມາຂ້າງນອກ.
 When does the movie come out?	ໜັງຈະອອກເມື່ອໃດ?
@@ -7487,8 +7487,8 @@ Come in.	ເຊີນເຂົ້າມາ.
 It's cold, so come inside.	ໜາວ ເຂົ້າມາຂ້າງໃນ.
 Take an umbrella.	ເອົາຄັນຮົ່ມໄປ.
 Take an umbrella. It will rain in the afternoon.	ເອົາຄັນຮົ່ມໄປນຳ. ຕອນບ່າຍຝົນຕົກ.
-Sam, go up to the department office on the 2nd floor and bring some markers.	ຜູ້ຊ່ວຍສອນ
-Five. When you come down, take the empty boxes and throw them away.	ຜູ້ຊ່ວຍສອນ
+Sam, go up to the department office on the 2nd floor and bring some markers.	ແຊມ, ຂຶ້ນໄປຫ້ອງການພາກວິຊາຊັ້ນສອງ ເອົາປາກກາເມຈິກມາແດ່.
+Five. When you come down, take the empty boxes and throw them away.	ຫ້າກ້ານ. ເວລາລົງມາ ເອົາແກັດເປົ່າໄປຖິ້ມນຳ.
 to be empty	ຫວ່າງ, ເປົ່າ
 soon, right away	ບຶດດຽວ
 In words that come from English, the sounds change to a Korean style.	ຄຳທີ່ມາຈາກພາສາອັງກິດສຽງຈະປ່ຽນເປັນແບບເກົາຫຼີ.
@@ -7530,9 +7530,9 @@ Tomorrow's schedule was posted in the team group chat.	ຕາຕະລາງມ�
 schedule	ຕາຕະລາງ
 sample	ຕົວຢ່າງ
 Check the sample.	ກວດຕົວຢ່າງ.
-Sam, tape up these boxes and move them to the storeroom.	ທ້າວຄຳເປັນແນວໃດ?
+Sam, tape up these boxes and move them to the storeroom.	ແຊມ, ເອົາເທັບຕິດແກັດເຫຼົ່ານີ້ ແລ້ວຍ້າຍໄປສາງແດ່.
 storeroom	ສາງ
-It's in the drawer next to the printer. Take a new uniform too.	ທ້າວຄຳເປັນແນວໃດ?
+It's in the drawer next to the printer. Take a new uniform too.	ຢູ່ໃນລິ້ນຊັກຂ້າງເຄື່ອງພິມ. ເອົາຊຸດເຄື່ອງແບບໃໝ່ໄປນຳຊຸດໜຶ່ງ.
 to take	ເອົາໄປ
 These words look like English, but they have meanings used only in Korea. Even if you know English, you need to learn their meanings.	ຄຳທີ່ເບິ່ງຄືພາສາອັງກິດ ແຕ່ມີຄວາມໝາຍທີ່ໃຊ້ສະເພາະໃນເກົາຫຼີ. ເຖິງຈະຮູ້ພາສາອັງກິດກໍຕ້ອງຮຽນຄວາມໝາຍຕ່າງຫາກ.
 Borrowed words that changed meaning in Korea must be learned separately.	ຄຳຕ່າງປະເທດທີ່ຄວາມໝາຍປ່ຽນໃນເກົາຫຼີຕ້ອງຮຽນຕ່າງຫາກ.
@@ -7557,8 +7557,8 @@ Side dishes are self-service. Get them over there.	ເຄື່ອງຄຽງ�
 part-time job (short form)	ວຽກບໍ່ເຕັມເວລາ (ຄຳຫຍໍ້)
 I got my part-time pay.	ໄດ້ຄ່າຈ້າງວຽກບໍ່ເຕັມເວລາແລ້ວ.
 I'm looking for a weekend part-time job.	ກຳລັງຊອກວຽກບໍ່ເຕັມເວລາທ້າຍອາທິດ.
-This steamed egg is on the house.	ພະນັກງານ
-Water is self-service. Please get it from the water dispenser over there.	ພະນັກງານ
+This steamed egg is on the house.	ທ່ານລູກຄ້າ, ໄຂ່ໜຶ້ງນີ້ແມ່ນແຖມໃຫ້.
+Water is self-service. Please get it from the water dispenser over there.	ນ້ຳບໍລິການຕົນເອງ. ເຊີນເອົາຢູ່ເຄື່ອງກົດນ້ຳທາງພຸ້ນ.
 a phone you carry in your hand	ໂທລະສັບມືຖື
 work you do for a short time	ວຽກບໍ່ເຕັມເວລາ
 words to cheer someone on	ສູ້ໆ
@@ -7590,8 +7590,8 @@ I'm okay. Don't worry.	ຂ້ອຍບໍ່ເປັນຫຍັງ. ຢ່າ�
 It's okay to do it slowly.	ເຮັດຊ້າໆກໍບໍ່ເປັນຫຍັງ.
 It's okay. Everyone makes mistakes at first.	ບໍ່ເປັນຫຍັງ. ເທື່ອທຳອິດໃຜກໍຜິດພາດ.
 to make a mistake	ເຮັດຜິດພາດ (ໂດຍບໍ່ຕັ້ງໃຈ)
-Sam, can you come in thirty minutes early tomorrow?	ທ້າວຄຳເປັນແນວໃດ?
-Really? Then come right after you finish at the hospital.	ທ້າວຄຳເປັນແນວໃດ?
+Sam, can you come in thirty minutes early tomorrow?	ແຊມ, ມື້ອື່ນມາໄວກວ່າເກົ່າສາມສິບນາທີໄດ້ບໍ?
+Really? Then come right after you finish at the hospital.	ແທ້ບໍ? ຄັນຊັ້ນກວດຢູ່ໂຮງໝໍແລ້ວ ໃຫ້ມາເລີຍ.
 Here are all the roots you learned in K9. Even if you have never seen a word, you can guess its meaning from its root.	ລວມຮາກຄຳທີ່ຮຽນໃນ K9 ໄວ້ບ່ອນດຽວ. ຄຳທີ່ບໍ່ເຄີຍເຫັນ ຖ້າເບິ່ງຮາກຄຳກໍເດົາຄວາມໝາຍໄດ້.
 If you look at the roots at the end and front of a word, you can guess the meaning of a new word.	ຖ້າເບິ່ງຮາກຄຳຢູ່ທ້າຍ ແລະ ໜ້າຄຳ ກໍເດົາຄວາມໝາຍຂອງຄຳທີ່ບໍ່ເຄີຍເຫັນໄດ້.
 Show your entry pass to the security guard.	ສະແດງບັດຜ່ານໃຫ້ຍາມເບິ່ງ.
@@ -7605,7 +7605,7 @@ There are many people in the waiting room.	ຫ້ອງລໍຖ້າຄົນ�
 Wait in the hospital waiting room until they call your name.	ລໍຖ້າຢູ່ຫ້ອງລໍຖ້າໂຮງໝໍຈົນກວ່າຈະເອີ້ນຊື່.
 repair cost	ຄ່າສ້ອມ
 How much will the repair cost?	ຄ່າສ້ອມອອກເທົ່າໃດ?
-to come to (a cost)	ອອກມາ
+to come to (a cost)	ເປັນເງິນ (ລາຄາ)
 If you break something in the dormitory, you have to pay for the repair.	ເຮັດເຄື່ອງຫໍພັກເພ ຕ້ອງຈ່າຍຄ່າສ້ອມ.
 I got a medical certificate from the hospital.	ໄດ້ຮັບໃບຢັ້ງຢືນແພດຈາກໂຮງໝໍ.
 to be sick	ເຈັບ
@@ -7628,7 +7628,7 @@ to be difficult	ຍາກ
 to be busy	ຫຍຸ້ງ
 deadline, closing	ການປິດຮັບ
 course	ວິຊາ
-to plan (a timetable)	ເຄັມ
+to plan (a timetable)	ຈັດ (ຕາຕະລາງ)
 e-mail	ອີເມວ
 to inform (honorific)	ບອກໃຫ້
 February	ເດືອນກຸມພາ
@@ -7652,7 +7652,7 @@ to be cool	ເຢັນສະບາຍ
 for (a time)	ໃນລະຫວ່າງ, ເປັນເວລາ
 to remain	ເຫຼືອ
 autumn	ລະດູໃບໄມ້ຫຼົ່ນ
-to be held	ເປີດ
+to be held	ຖືກຈັດຂຶ້ນ
 concert, show	ການສະແດງ
 be sure to	ແນ່ນອນ, ຕ້ອງ
 I (polite)	ຂ້ອຍ (ສຸພາບ)
@@ -7664,7 +7664,7 @@ to be discounted	ຫຼຸດລາຄາ
 to depart	ອອກເດີນທາງ
 event	ງານ
 I wait for the bus at the stop.	ລໍຖ້າລົດເມຢູ່ປ້າຍ.
-to run (go back and forth)	ໄປມາ (ເປັນປະຈຳ)
+to run (go back and forth)	ແລ່ນໄປມາ (ລົດ)
 fare	ຄ່າ (ບໍລິການ)
 free	ບໍ່ເສຍເງິນ
 student union	ອາຄານສະໂມສອນນັກສຶກສາ
@@ -7696,17 +7696,17 @@ meanwhile	ໃນໄລຍະນັ້ນ
 to recruit	ຮັບສະໝັກ
 participant	ຜູ້ເຂົ້າຮ່ວມ
 name tag	ປ້າຍຊື່
-to put on (a tag)	ຫວານ
+to put on (a tag)	ຕິດ (ປ້າຍ)
 skill, ability	ຄວາມສາມາດ
 to improve	ເກັ່ງຂຶ້ນ, ດີຂຶ້ນ
 to make (friends); to date	ຄົບຫາ
 a week	ໜຶ່ງອາທິດ
 each	ລະ
-anyone	ທຸກຄົນ
+anyone	ໃຜກໍຕາມ
 activity	ກິດຈະກຳ
 this month	ເດືອນນີ້
 skill	ຄວາມສາມາດ
-to build up	ວາງຊ້ອນກັນ
+to build up	ສ້າງສົມ
 My parents are coming to the graduation.	ພໍ່ແມ່ຈະມາງານຮັບປະລິນຍາ.
 We took many photos on graduation day.	ມື້ຮັບປະລິນຍາ ຖ່າຍຮູບຫຼາຍ.
 to borrow, to rent	ຢືມ
@@ -7735,7 +7735,7 @@ long time	ດົນ
 I saw a turtle in the sea.	ເຫັນເຕົ່າຢູ່ທະເລ.
 I didn't have an umbrella, so I got rained on.	ບໍ່ມີຄັນຮົ່ມ ເລີຍຖືກຝົນ.
 to get rained on	ຖືກຝົນ
-to use (umbrella)	ຂຽນ
+to use (umbrella)	ກາງ (ຄັນຮົ່ມ)
 candy	ເຂົ້າໜົມອົມ
 School was over, but it was raining.	ໂຮງຮຽນເລີກ ແຕ່ຝົນຕົກ.
 The rabbit didn't have an umbrella.	ກະຕ່າຍ ບໍ່ມີຄັນຮົ່ມ.
@@ -7743,7 +7743,7 @@ Just then, the turtle came up to him.	ຕອນນັ້ນ ເຕົ່າຍ�
 just then	ຕອນນັ້ນ
 to come near	ເຂົ້າມາໃກ້
 "Let's share my umbrella."	"ມາກາງຄັນຮົ່ມຂ້ອຍນຳກັນ."
-let's	ພໍ...ກໍ
+let's	...ກັນເທາະ
 The two walked slowly together.	ທັງສອງ ຍ່າງຊ້າໆໄປນຳກັນ.
 the two	ສອງ
 For the first time, the rabbit liked walking slowly.	ກະຕ່າຍ ມັກການຍ່າງຊ້າໆ ເປັນເທື່ອທຳອິດ.
@@ -7775,7 +7775,7 @@ Mom was waiting at the pond.	ແມ່ ລໍຖ້າຢູ່ທີ່ໜອ�
 to be doing	ກຳລັງ
 "Now I will stay close by your side."	"ຕໍ່ໄປ ຈະຢູ່ໃກ້ແມ່ສະເໝີ."
 side	ຂ້າງ
-closely	ແນ່ນອນ, ຕ້ອງ
+closely	ແໜ້ນໆ
 to stick	ຕິດ
 roof	ຫຼັງຄາ
 to make a sound	ມີສຽງ
@@ -7801,7 +7801,7 @@ Be careful when you cross the street.	ເວລາຂ້າມທາງ ລະ�
 street	ທາງ
 The dog keeps barking at night.	ກາງຄືນ ໝາເຫົ່າບໍ່ເຊົາ.
 keep, continuously	ຕໍ່ເນື່ອງ, ຕະຫຼອດ
-to fall (into)	ຖືກຫັກອອກ
+to fall (into)	ຕົກລົງໄປ
 My phone fell into the water.	ໂທລະສັບ ຕົກນ້ຳ.
 A puppy crossed a bridge with a big bone in its mouth.	ໝານ້ອຍ ຄາບກະດູກໃຫຍ່ ຂ້າມຂົວ.
 to hold in the mouth	ຄາບ
@@ -7813,7 +7813,7 @@ also	ກໍ, ຄືກັນ
 The bone fell into the water with a plop.	ກະດູກ ຕົກນ້ຳ ຈຸ່ມ.
 with a plop	ຈຸ່ມ (ສຽງຕົກນ້ຳ)
 The puppy in the water was its own reflection.	ໝາໃນນ້ຳ ແມ່ນເງົາຂອງຕົນເອງ.
-exactly	ທັນທີ
+exactly	ພໍດີ, ຢ່າງຖືກຕ້ອງ
 oneself	ຕົນເອງ
 appearance, image	ຮູບຮ່າງ, ເງົາ
 seed	ແກ່ນ
@@ -7844,7 +7844,7 @@ The rabbit brought strawberries, and the squirrel brought walnuts.	ກະຕ່�
 walnut	ໝາກວໍນັດ
 The cake looked a little strange.	ເຄັກ ໜ້າຕາແປກໆໜ້ອຍໜຶ່ງ.
 strange	ແປກ, ຜິດປົກກະຕິ
-to look (like)	ມີ, ເກີດຂຶ້ນ
+to look (like)	ມີໜ້າຕາ (ຄື)
 But everyone smiled and sang the song.	ເຖິງຢ່າງໃດ ທຸກຄົນກໍຍິ້ມ ແລະ ຮ້ອງເພງ.
 still, but	ເຖິງຢ່າງໃດ
 "Happy birthday!"	"ສຸກສັນວັນເກີດ!"
@@ -7857,7 +7857,7 @@ Lions eat meat.	ສິງໂຕ ກິນຊີ້ນ.
 mouse	ໜູ
 There's a mouse in the kitchen!	ມີໜູຢູ່ໃນເຮືອນຄົວ!
 The cat caught a mouse.	ແມວ ຈັບໜູ.
-to catch	ໃຊ້ເວລາ
+to catch	ເປັນ (ພະຍາດ); ຈັບ
 to hide	ລີ້
 under	ກ້ອງ
 A big lion lived in the forest.	ໃນປ່າ ມີສິງໂຕໃຫຍ່ໂຕໜຶ່ງ.
@@ -7954,7 +7954,7 @@ The tiger put on the mother's clothes and came to the children's house.	ເສ�
 The brother and sister ran up a tree and prayed to the sky.	ອ້າຍນ້ອງ ໜີຂຶ້ນຕົ້ນໄມ້ ແລ້ວອະທິຖານຕໍ່ຟ້າ.
 to pray	ອະທິຖານ
 A strong rope came down from the sky.	ມີເຊືອກແໜ້ນໆ ລົງມາຈາກຟ້າ.
-rope	ແຖວ
+rope	ເຊືອກ
 The brother became the moon, and the sister became the sun.	ອ້າຍກາຍເປັນພະຈັນ, ນ້ອງກາຍເປັນຕາເວັນ.
 In Korea there are several rabbit and turtle stories, like 'Byeoljujeon'.	ເກົາຫຼີ ມີນິທານກະຕ່າຍກັບເຕົ່າ ຫຼາຍເລື່ອງ.
 match, race	ການແຂ່ງຂັນ
@@ -8009,11 +8009,11 @@ scholar	ນັກປາດ
 snake	ງູ
 I'm really scared of snakes.	ຂ້ອຍຢ້ານງູແທ້ໆ.
 magpie	ນົກກາງເຂົາ
-to sing (bird)	ຮ້ອງໄຫ້
+to sing (bird)	(ນົກ) ຮ້ອງ
 to save, to rescue	ຊ່ວຍ (ຊີວິດ)
 firefighter	ພະນັກງານດັບເພີງ
 I rescued a puppy that fell into the water.	ຊ່ວຍໝານ້ອຍທີ່ຕົກນ້ຳ.
-to rescue	ຊອກຫາ (ຫ້ອງ, ວຽກ)
+to rescue	ຊ່ວຍຊີວິດ
 bell	ລະຄັງ
 temple	ວັດ
 A young scholar was on his way to Seoul to take the state exam.	ນັກປາດໜຸ່ມ ກຳລັງເດີນທາງໄປສອບເສັງທີ່ໂຊລ.
@@ -8065,19 +8065,19 @@ the Milky Way	ທາງຊ້າງເຜືອກ
 I saw the Milky Way in the countryside.	ເຫັນທາງຊ້າງເຜືອກ ຢູ່ບ້ານນອກ.
 star	ດາວ
 crow	ອີກາ
-to caw, cry	ຮ້ອງໄຫ້
+to caw, cry	ຮ້ອງ
 tears come	ນ້ຳຕາໄຫຼ
 glad	ດີໃຈ
 In the kingdom of heaven lived Gyeonu, who raised cows, and Jiknyeo, who wove cloth.	ເມືອງຟ້າ ມີກຽນອູ ຜູ້ລ້ຽງງົວ ແລະ ຈິກນີຍໍ ຜູ້ຕ່ຳຜ້າ.
 kingdom of heaven	ເມືອງຟ້າ
 cloth	ຜ້າ
-to weave	ເຄັມ
+to weave	ຕ່ຳ, ຖັກ
 The two got married and were so happy that they stopped working.	ທັງສອງແຕ່ງງານ ມີຄວາມສຸກຫຼາຍ ຈົນບໍ່ເຮັດວຽກ.
 The king got angry and made them live apart on both sides of the Milky Way.	ກະສັດໃຈຮ້າຍ ໃຫ້ທັງສອງແຍກຢູ່ສອງຝັ່ງທາງຊ້າງເຜືອກ.
 king	ກະສັດ
 to get angry	ໃຈຮ້າຍ
 both sides	ສອງຝັ່ງ
-to be apart	ໝົດ
+to be apart	ຢູ່ຫ່າງກັນ
 They could meet only once a year, on the 7th day of the 7th month.	ປີໜຶ່ງ ພົບກັນໄດ້ເທື່ອດຽວ ແມ່ນວັນທີເຈັດ ເດືອນເຈັດ.
 only, exactly	ພຽງ
 July 7th (7/7)	ວັນທີເຈັດ ເດືອນເຈັດ
@@ -8147,7 +8147,7 @@ It's a funny old story, so children love it.	ເປັນນິທານຕະ�
 daughter-in-law	ລູກໄພ້
 fart	ຕົດ
 to fart	ຕົດ
-loud	ໃຫຍ່
+loud	ດັງ
 to laugh	ຫົວ
 father-in-law	ພໍ່ຜົວ
 older sister (of a female)	ເອື້ອຍ (ຜູ້ຍິງເອີ້ນ)
@@ -8174,7 +8174,7 @@ tall, high	ສູງ
 It is a story about how you can survive danger if you think cleverly.	ນິທານບອກວ່າ ເວລາອັນຕະລາຍ ຖ້າໃຊ້ສະຫຼາດ ກໍລອດໄດ້.
 to be blue	ຟ້າ
 to be pretty	ງາມ
-illness	ຂວດ
+illness	ພະຍາດ
 to get better	ເຊົາ, ດີຂຶ້ນ
 liver	ຕັບ
 If you drink a lot of alcohol, your liver gets worse.	ຖ້າດື່ມເຫຼົ້າຫຼາຍ ຕັບຈະບໍ່ດີ.
@@ -8207,7 +8207,7 @@ Hello. I'm Kim Sujin.	ສະບາຍດີ. ຂ້ອຍຊື່ ກິມ ຊ
 How long has it been since you came to Korea?	ມາເກົາຫຼີ ດົນປານໃດແລ້ວ?
 since	ຕັ້ງແຕ່...ມາ
 to become (time passes)	ໄດ້ (ເວລາ)
-(time) to pass	ກາຍເປັນ
+(time) to pass	(ເວລາ) ຜ່ານໄປ
 You speak Korean really well.	ເວົ້າພາສາເກົາຫຼີເກັ່ງແທ້.
 Korean language	ພາສາເກົາຫຼີ
 not at all	ບໍ່ດອກ
@@ -8217,22 +8217,22 @@ tteokbokki	ຕ໋ອກໂປກີ (ແປ້ງເຂົ້າຜັດຊອ�
 to be OK	ບໍ່ເປັນຫຍັງ, ໃຊ້ໄດ້
 I drink a lot of water after exercising.	ຫຼັງອອກກຳລັງກາຍ ດື່ມນ້ຳຫຼາຍ.
 welcome	ຍິນດີຕ້ອນຮັບ
-Here is the menu. What would you like?	ພະນັກງານ
-One kimchi stew and one bibimbap, please.	ລູກຄ້າ
-The kimchi stew is a bit spicy. Is that OK?	ພະນັກງານ
-Yes, that's fine. Some water too, please.	ລູກຄ້າ
+Here is the menu. What would you like?	ນີ້ແມ່ນເມນູ. ຮັບຫຍັງດີ?
+One kimchi stew and one bibimbap, please.	ຂໍແກງກິມຈິໜຶ່ງກັບບີບິມບັບໜຶ່ງແດ່.
+The kimchi stew is a bit spicy. Is that OK?	ແກງກິມຈິເຜັດໜ້ອຍໜຶ່ງ ໄດ້ບໍ?
+Yes, that's fine. Some water too, please.	ເຈົ້າ, ໄດ້. ຂໍນ້ຳນຳແດ່.
 please give	ຂໍ…ແດ່
 cap, hat	ໝວກ
 It's cold today, so I wore a coat.	ມື້ນີ້ໜາວ ເລີຍໃສ່ເສື້ອກັນໜາວ.
 The pants are small, so they don't fit.	ໂສ້ງນ້ອຍ ເລີຍໃສ່ບໍ່ພໍດີ.
 Are you looking for something?	ຊອກຫາຫຍັງບໍ?
-Do you have this shirt in other colors?	ລູກຄ້າ
+Do you have this shirt in other colors?	ເສື້ອເຊີດໂຕນີ້ມີສີອື່ນບໍ?
 shirt	ເສື້ອເຊີດ
 We have white and blue.	ມີສີຂາວ ແລະ ສີຟ້າ.
-Can I try on the blue one?	ລູກຄ້າ
+Can I try on the blue one?	ລອງໃສ່ໂຕສີຟ້າໄດ້ບໍ?
 may I	...ໄດ້ບໍ
 Sure, the fitting room is over there.	ໄດ້, ຫ້ອງລອງເສື້ອ ຢູ່ທາງພຸ້ນ.
-It fits perfectly. I'll take this one. How much is it?	ລູກຄ້າ
+It fits perfectly. I'll take this one. How much is it?	ພໍດີເລີຍ. ຂ້ອຍເອົາໂຕນີ້. ເທົ່າໃດ?
 subway station	ສະຖານີລົດໄຟໃຕ້ດິນ
 My house is close to the subway station.	ເຮືອນຂ້ອຍ ໃກ້ສະຖານີລົດໄຟໃຕ້ດິນ.
 to be close	ໃກ້
@@ -8256,14 +8256,14 @@ I'm thirsty. Please give me some water.	ຫິວນ້ຳ. ຂໍນ້ຳແ�
 I caught a cold, so I'm coughing a lot.	ເປັນໄຂ້ຫວັດ ເລີຍໄອຫຼາຍ.
 continuously	ຕໍ່ເນື່ອງ, ຕະຫຼອດ
 The bank opens at 9 a.m.	ທະນາຄານ ເປີດເກົ້າໂມງເຊົ້າ.
-Hello, this is Hanbit Hospital.	ພະຍາບານ
+Hello, this is Hanbit Hospital.	ສະບາຍດີ, ໂຮງໝໍຮັນບິດ.
 it is (formal)	ແມ່ນ (ທາງການ)
 I'd like to make an appointment for tomorrow.	ຢາກນັດກວດພະຍາດມື້ອື່ນ.
 medical treatment	ການກວດພະຍາດ
 to make an appointment	ຈອງ
-What's wrong? (Where does it bother you?)	ພະຍາບານ
+What's wrong? (Where does it bother you?)	ເປັນຫຍັງ? (ບໍ່ສະບາຍບ່ອນໃດ?)
 I've had a sore throat and a cough for three days.	ເຈັບຄໍ ແລະ ໄອ ຕັ້ງແຕ່ສາມມື້ກ່ອນ.
-Is 10 a.m. tomorrow OK?	ພະຍາບານ
+Is 10 a.m. tomorrow OK?	ມື້ອື່ນເຊົ້າ ສິບໂມງ ໄດ້ບໍ?
 ten o'clock	ສິບໂມງ
 Yes, that's good. I just need to bring my residence card, right?	ໄດ້. ເອົາບັດລົງທະບຽນຄົນຕ່າງປະເທດໄປ ແມ່ນບໍ?
 residence card	ບັດລົງທະບຽນຄົນຕ່າງປະເທດ
@@ -8307,29 +8307,29 @@ one glass	ໜຶ່ງຈອກ
 to be big	ໃຫຍ່
 Seoul is a really big city.	ໂຊລ ເປັນເມືອງໃຫຍ່ແທ້.
 city	ເມືອງ
-One iced americano, please.	ລູກຄ້າ
+One iced americano, please.	ຂໍອາເມລິກາໂນເຢັນຈອກໜຶ່ງແດ່.
 americano	ອາເມຣິກາໂນ
-What size would you like?	ພະນັກງານ
+What size would you like?	ເອົາຂະໜາດໃດ?
 to do for you	...ໃຫ້ (ສຸພາບ)
-A large one, please. I'll drink it here.	ລູກຄ້າ
-That's 4,500 won. Please insert your card here.	ພະນັກງານ
+A large one, please. I'll drink it here.	ຂໍຈອກໃຫຍ່ແດ່. ຂ້ອຍຈະດື່ມຢູ່ນີ້.
+That's 4,500 won. Please insert your card here.	ສີ່ພັນຫ້າຮ້ອຍວອນ. ກະລຸນາສຽບບັດໃສ່ນີ້.
 won	ວອນ (ເງິນເກົາຫຼີ)
 to insert	ສຽບ
-OK. I just come when the buzzer rings, right?	ລູກຄ້າ
+OK. I just come when the buzzer rings, right?	ເຈົ້າ. ເຄື່ອງສັ່ນດັງແລ້ວມາເອົາແມ່ນບໍ?
 buzzer	ເຄື່ອງສັ່ນແຈ້ງເຕືອນ
 just need to	ກໍໄດ້
 don't	ຢ່າ
 The computer screen is too small.	ໜ້າຈໍຄອມພິວເຕີ ນ້ອຍໂພດ.
-stomach	ເຮືອ
+stomach	ທ້ອງ
 I have a lot of worries because of the exam.	ກັງວົນຫຼາຍ ຍ້ອນການສອບເສັງ.
-My phone screen suddenly won't turn on.	ລູກຄ້າ
-Have you dropped it or gotten it wet?	ພະນັກງານ
+My phone screen suddenly won't turn on.	ໜ້າຈໍໂທລະສັບເປີດບໍ່ຕິດກະທັນຫັນ.
+Have you dropped it or gotten it wet?	ເຄີຍເຮັດຕົກ ຫຼື ຕົກນ້ຳບໍ?
 to drop into	ເຮັດຕົກ (ໃສ່ນ້ຳ)
 to have ever	ເຄີຍ
-It got a bit of rain yesterday.	ລູກຄ້າ
-to get hit (by rain)	ຖືກ, ແມ່ນ
-It takes about three days to repair.	ພະນັກງານ
-The photos won't be deleted, right? That's my biggest worry.	ລູກຄ້າ
+It got a bit of rain yesterday.	ມື້ວານຖືກຝົນໜ້ອຍໜຶ່ງ.
+to get hit (by rain)	ຖືກ (ຝົນ)
+It takes about three days to repair.	ສ້ອມແປງໃຊ້ເວລາປະມານສາມມື້.
+The photos won't be deleted, right? That's my biggest worry.	ຮູບບໍ່ຖືກລຶບແມ່ນບໍ? ຂ້ອຍກັງວົນເລື່ອງນັ້ນທີ່ສຸດ.
 to be deleted	ຖືກລຶບ
 to be spacious	ກວ້າງ
 There are many good restaurants near the school.	ໃກ້ໂຮງຮຽນ ມີຮ້ານອາຫານແຊບໆຫຼາຍ.
@@ -8341,7 +8341,7 @@ gift	ຂອງຂວັນ
 toilet paper	ເຈ້ຍອະນາໄມ
 Minsu, I heard you're moving next week?	ມິນຊູ, ໄດ້ຍິນວ່າ ອາທິດໜ້າ ຈະຍ້າຍເຮືອນບໍ?
 I heard that	ໄດ້ຍິນວ່າ...ແມ່ນບໍ
-Yes, I'm moving to a one-room near school.	ແມ່ນ, ຍ້າຍໄປໃກ້ບໍລິສັດ.
+Yes, I'm moving to a one-room near school.	ແມ່ນ, ຂ້ອຍຍ້າຍໄປຫ້ອງດ່ຽວໃກ້ໂຮງຮຽນ.
 Do you have a lot of things? Shall I help?	ເຄື່ອງຫຼາຍບໍ? ໃຫ້ຊ່ວຍບໍ?
 Thanks. I have a lot of books, so I don't have enough boxes.	ຂອບໃຈ. ປຶ້ມຫຼາຍ ລັງບໍ່ພໍ.
 We have some empty boxes at home. I'll bring them to you.	ເຮືອນຂ້ອຍ ມີລັງເປົ່າຈັກໜ່ວຍ. ຈະເອົາໄປໃຫ້.
@@ -8354,7 +8354,7 @@ to ask a question	ຖາມ
 to raise a hand	ຍົກມື
 self-introduction	ແນະນຳຕົວ
 to be short	ສັ້ນ
-Hello, everyone. I'm Lee Jieun, your Korean professor.	ອາຈານ
+Hello, everyone. I'm Lee Jieun, your Korean professor.	ສະບາຍດີທຸກຄົນ. ຂ້ອຍແມ່ນອີຈີອຶນ, ອາຈານສອນພາສາເກົາຫຼີ.
 Classes start at 9 a.m. from Monday to Friday.	ຮຽນແຕ່ວັນຈັນ ຫາ ວັນສຸກ ເລີ່ມເກົ້າໂມງເຊົ້າ.
 Please don't be late.	ຢ່າມາຊ້າ.
 If there is anything you don't know, ask any time.	ຖ້າມີຫຍັງບໍ່ເຂົ້າໃຈ ຖາມໄດ້ທຸກເວລາ.
@@ -8362,15 +8362,15 @@ any time	ທຸກເວລາ
 There is a little homework every day.	ວຽກບ້ານ ມີທຸກມື້ໜ້ອຍໆ.
 Now, shall we introduce ourselves one by one?	ເອົາລະ, ຕອນນີ້ ມາແນະນຳຕົວເທື່ອລະຄົນ.
 one by one	ເທື່ອລະຄົນ
-page	ທາງ, ດ້ານ
+page	ໜ້າ (ປຶ້ມ)
 This book has 300 pages.	ປຶ້ມຫົວນີ້ ມີສາມຮ້ອຍໜ້າ.
-to open (a book)	ຢຽດ
-to open (spread)	ຢຽດ
+to open (a book)	ເປີດ (ປຶ້ມ)
+to open (spread)	ກາງອອກ
 to repeat after	ເວົ້າຕາມ
 I practice Korean pronunciation every day.	ຝຶກອອກສຽງພາສາເກົາຫຼີ ທຸກມື້.
 to be tired	ເມື່ອຍ
 I rest at home on Sundays.	ວັນອາທິດ ພັກຢູ່ເຮືອນ.
-Open your book to page 20.	ອາຈານ
+Open your book to page 20.	ເປີດປຶ້ມໜ້າ 20.
 First, listen carefully to the conversation.	ກ່ອນອື່ນ ຟັງບົດສົນທະນາໃຫ້ດີ.
 conversation	ບົດສົນທະນາ
 Listen once more and repeat.	ຟັງອີກເທື່ອໜຶ່ງ ແລ້ວເວົ້າຕາມ.
@@ -8386,7 +8386,7 @@ score, grade	ຄະແນນ
 than expected	ກວ່າທີ່ຄິດ
 to be low	ຕ່ຳ
 to have to	ຕ້ອງ
-I'll tell you today's homework.	ອາຈານ
+I'll tell you today's homework.	ຂ້ອຍຈະບອກວຽກບ້ານມື້ນີ້.
 Do pages 30 to 32 in the workbook.	ເຮັດປຶ້ມແບບຝຶກຫັດ ໜ້າສາມສິບ ຫາ ສາມສິບສອງ.
 workbook	ປຶ້ມແບບຝຶກຫັດ
 And write five sentences about 'My Day'.	ແລະ ຂຽນຫ້າປະໂຫຍກ ກ່ຽວກັບ 'ມື້ໜຶ່ງຂອງຂ້ອຍ'.
@@ -8404,7 +8404,7 @@ Please lend me a pencil.	ຂໍຢືມສໍດຳແດ່.
 eraser	ຢາງລຶບ
 I erased the wrong letter with an eraser.	ລຶບຕົວອັກສອນທີ່ຜິດ ດ້ວຍຢາງລຶບ.
 to erase	ລຶບ
-There is a midterm exam next Wednesday.	ອາຈານ
+There is a midterm exam next Wednesday.	ວັນພຸດອາທິດໜ້າມີສອບເສັງກາງພາກ.
 We will have listening, reading, writing and speaking tests.	ສອບ ຟັງ, ອ່ານ, ຂຽນ ແລະ ເວົ້າ.
 writing	ການຂຽນ
 speaking	ການເວົ້າ
@@ -8420,12 +8420,12 @@ I got a medical certificate at the hospital.	ໄດ້ຮັບໃບຢັ້�
 (rest) well, deeply	ເຕັມທີ່
 I slept well last night.	ຄືນວານ ນອນຫຼັບສະບາຍ.
 deeply	ເຕັມທີ່
-Professor, it's me, Maria.	ນັກຮຽນ
-Yes, Maria. What's the matter?	ອາຈານ
-I have a fever, so I don't think I can go to school today.	ນັກຮຽນ
-I'm about to go now. Do I need to hand in a medical certificate?	ນັກຮຽນ
+Professor, it's me, Maria.	ອາຈານ, ຂ້ອຍມາເຣຍເອງ.
+Yes, Maria. What's the matter?	ເຈົ້າ, ມາເຣຍ. ມີເລື່ອງຫຍັງ?
+I have a fever, so I don't think I can go to school today.	ຂ້ອຍເປັນໄຂ້ ມື້ນີ້ຄືຈະໄປໂຮງຮຽນບໍ່ໄດ້.
+I'm about to go now. Do I need to hand in a medical certificate?	ກຳລັງຈະໄປດຽວນີ້. ຕ້ອງສົ່ງໃບຢັ້ງຢືນແພດບໍ?
 to be about to	ກຳລັງຈະ
-Yes, bring it tomorrow. Get some good rest.	ອາຈານ
+Yes, bring it tomorrow. Get some good rest.	ເຈົ້າ, ເອົາມາມື້ອື່ນ. ພັກຜ່ອນໃຫ້ເຕັມທີ່.
 well, deeply	ເຕັມທີ່
 (counter for books)	ຫົວ (ປຶ້ມ)
 to return	ສົ່ງຄືນ
@@ -8441,13 +8441,13 @@ You must not eat food in the reading room.	ໃນຫ້ອງອ່ານ ຫ້
 must not	ຫ້າມ
 You need a student ID card to go in.	ຕ້ອງມີບັດນັກຮຽນ ຈຶ່ງເຂົ້າໄດ້.
 only if	ຕ້ອງ...ຈຶ່ງ
-to join	ເຂົ້າໄປ
+to join	ເຂົ້າຮ່ວມ, ສະໝັກ
 What shall we eat for dinner?	ຕອນແລງ ກິນຫຍັງດີ?
 interest	ຄວາມສົນໃຈ
-Hello. We are the taekwondo club.	ລຸ້ນພີ່
+Hello. We are the taekwondo club.	ສະບາຍດີ. ພວກເຮົາແມ່ນຊົມລົມເທຄວັນໂດ.
 we	ພວກເຮົາ
 We practice twice a week, on Tuesday and Thursday evenings.	ອາທິດໜຶ່ງ ຝຶກສອງເທື່ອ, ຕອນແລງວັນອັງຄານ ແລະ ວັນພະຫັດ.
-times	ເທື່ອ
+times	ເທົ່າ; ເທື່ອ
 Beginners are welcome too.	ຄົນທີ່ຫາກໍເລີ່ມຮຽນ ກໍໄດ້.
 We have many international friends, too.	ມີໝູ່ຕ່າງປະເທດຫຼາຍ.
 In the summer vacation, we travel to the beach together.	ພັກແລ້ງ ໄປທ່ຽວທະເລນຳກັນ.
@@ -8458,10 +8458,10 @@ to decide	ກຳນົດ
 to take (photos)	ຖ່າຍ (ຮູບ)
 Who is the person in this photo?	ຄົນໃນຮູບນີ້ ແມ່ນໃຜ?
 Have you decided on the topic for next week's presentation?	ຫົວຂໍ້ນຳສະເໜີອາທິດໜ້າ ເລືອກແລ້ວບໍ?
-Yes, I'm going to talk about Nepali food.	ແລ້ວ, ຈະເວົ້າກ່ຽວກັບອາຫານລາວ.
+Yes, I'm going to talk about Nepali food.	ແມ່ນ, ຂ້ອຍຈະເວົ້າກ່ຽວກັບອາຫານເນປານ.
 to plan to	ຈະ, ຕັ້ງໃຈ
 Nice. Will you show some photos too?	ດີເນາະ. ຈະເອົາຮູບໃຫ້ເບິ່ງນຳບໍ?
-Yes, I've prepared photos of momo and dal bhat.	ແລ້ວ, ຈະເວົ້າກ່ຽວກັບອາຫານລາວ.
+Yes, I've prepared photos of momo and dal bhat.	ແມ່ນ, ຂ້ອຍກຽມຮູບໂມໂມ ແລະ ດານບັດໄວ້ແລ້ວ.
 How long is the presentation?	ນຳສະເໜີຈັກນາທີ?
 how many minutes	ຈັກນາທີ
 Ten minutes. I'm going to practice tonight.	ສິບນາທີ. ຄືນນີ້ ຈະຝຶກ.
@@ -8471,7 +8471,7 @@ Winter vacation at Korean universities is usually about two months.	ພັກລ
 to take a class	ຮຽນ (ວິຊາ)
 The dorm room is a bit small.	ຫ້ອງຫໍພັກ ນ້ອຍໜ້ອຍໜຶ່ງ.
 cafeteria	ຮ້ານອາຫານ
-to spend (time)	ສົ່ງ
+to spend (time)	ໃຊ້ (ເວລາ)
 to be fun	ມ່ວນ
 Attention, students.	ຂໍແຈ້ງໃຫ້ນັກຮຽນທຸກຄົນຊາບ.
 Classes this semester end next Friday.	ຊົ່ວໂມງຮຽນພາກນີ້ ຈະຈົບວັນສຸກອາທິດໜ້າ.
@@ -8488,8 +8488,8 @@ Our group has five people.	ກຸ່ມຂອງພວກເຮົາ ມີຫ�
 I did the homework with my group friends.	ເຮັດວຽກບ້ານກັບໝູ່ໃນກຸ່ມ.
 plan	ແຜນການ
 to travel	ເດີນທາງ
-matter	ວຽກ
-Today you will work in groups of four.	ອາຈານ
+matter	ເລື່ອງ
+Today you will work in groups of four.	ມື້ນີ້ຈະເຮັດກິດຈະກຳເປັນກຸ່ມ ກຸ່ມລະສີ່ຄົນ.
 to do an activity	ເຮັດກິດຈະກຳ
 Each group, make a travel plan for Korea.	ແຕ່ລະກຸ່ມ ລອງວາງແຜນທ່ຽວເກົາຫຼີ.
 to make a plan	ວາງແຜນ
@@ -8511,7 +8511,7 @@ This stop is City Hall, City Hall Station.	ສະຖານີນີ້ ແມ່
 The doors will open on the right.	ປະຕູລົງ ຢູ່ເບື້ອງຂວາ.
 Passengers transferring to Line 1, please get off at this station.	ຜູ້ໂດຍສານທີ່ຈະປ່ຽນໄປສາຍ 1 ກະລຸນາລົງສະຖານີນີ້.
 There is a wide gap between the train and the platform.	ຊ່ອງວ່າງລະຫວ່າງລົດ ແລະ ຊານຊາລາ ກວ້າງ.
-gap	ລະຫວ່າງ
+gap	ຊ່ອງຫວ່າງ
 to be wide	ກວ້າງ
 Please watch your step when you get off.	ເວລາລົງ ກະລຸນາລະວັງຕີນ.
 one's step	ໃຕ້ຕີນ
@@ -8529,7 +8529,7 @@ The next stop is Namdaemun Market.	ບ່ອນຈອດຕໍ່ໄປ ແມ�
 If you are getting off, please press the bell in advance.	ຜູ້ທີ່ຈະລົງ ກະລຸນາກົດກະດິ່ງລ່ວງໜ້າ.
 Please stand up after the bus has completely stopped.	ລຸກຂຶ້ນຫຼັງຈາກລົດຢຸດສະນິດແລ້ວ.
 completely	ສະນິດ, ໝົດ
-to stand up	ຕື່ນ (ນອນ)
+to stand up	ລຸກຂຶ້ນ
 Please give the priority seats to elderly people and pregnant women.	ບ່ອນນັ່ງພິເສດ ກະລຸນາສະລະໃຫ້ຜູ້ສູງອາຍຸ ແລະ ແມ່ຍິງຖືພາ.
 priority seat	ບ່ອນນັ່ງສຳລັບຜູ້ສູງອາຍຸ
 elderly person	ຜູ້ສູງອາຍຸ
@@ -8560,7 +8560,7 @@ product, item	ສິນຄ້າ
 store	ຮ້ານ
 item	ສິ່ງຂອງ
 Dear customers, thank you for visiting our store again today.	ລູກຄ້າທຸກທ່ານ ຂອບໃຈທີ່ມາຮ້ານເຮົາມື້ນີ້.
-to visit	ຊອກຫາ
+to visit	ໄປຢາມ
 For the next 30 minutes, there is a special discount in the fruit section.	ແຕ່ນີ້ໄປ ສາມສິບນາທີ ພະແນກໝາກໄມ້ ມີສ່ວນຫຼຸດພິເສດ.
 section	ພະແນກ, ມຸມ
 special	ພິເສດ
@@ -8573,7 +8573,7 @@ to be enjoyable	ມ່ວນ
 shopping	ການຊື້ເຄື່ອງ
 In Korean apartments, you put out recycling only on set days.	ອາພາດເມັນເກົາຫຼີ ຖິ້ມຂີ້ເຫຍື້ອລີໄຊເຄິນ ສະເພາະວັນທີ່ກຳນົດ.
 management office	ສຳນັກງານຄຸ້ມຄອງອາຄານ
-to pick up	ຊອກຫາ
+to pick up	ໄປຮັບ
 recycling	ການນຳມາໃຊ້ໃໝ່
 plastic	ພລາສຕິກ
 to recycle	ນຳມາໃຊ້ໃໝ່
@@ -8714,7 +8714,7 @@ Traffic in downtown Seoul is very heavy right now.	ຕອນນີ້ ໃນເ�
 Especially around Gangnam Station, only one lane is open because of an accident.	ໂດຍສະເພາະ ອ້ອມສະຖານີກັງນຳ ຍ້ອນອຸບັດຕິເຫດ ໄປໄດ້ແຕ່ເລນດຽວ.
 area around	ອ້ອມແອ້ມ
 lane	ເລນລົດ
-to go, to pass	ໄປມາ (ເປັນປະຈຳ)
+to go, to pass	ຜ່ານໄປມາ
 The highways are fairly clear.	ທາງດ່ວນ ຂ້ອນຂ້າງສະດວກ.
 fairly	ຂ້ອນຂ້າງ
 smooth, clear	ສະດວກ, ຄ່ອງ
@@ -8725,7 +8725,7 @@ to cook (by boiling)	ຕົ້ມ
 tea	ລົດ
 I ate two eggs in the morning.	ຕອນເຊົ້າ ກິນໄຂ່ສອງໜ່ວຍ.
 Today I'll show you how to cook delicious ramyeon.	ມື້ນີ້ ຈະບອກວິທີຕົ້ມມີ່ໃຫ້ແຊບ.
-way, how to	ກົດໝາຍ
+way, how to	ວິທີ
 to tell, to show	ບອກໃຫ້
 First, put 550 ml of water in a pot and boil it.	ກ່ອນອື່ນ ໃສ່ນ້ຳ 550 ມິນລີລິດ ໃສ່ໝໍ້ ແລ້ວຕົ້ມ.
 When the water boils, add the noodles and the soup powder.	ນ້ຳຟົດແລ້ວ ໃສ່ເສັ້ນ ແລະ ຊອງປຸງລົດ.
@@ -8826,7 +8826,7 @@ holiday (several days)	ວັນພັກຕິດຕໍ່ກັນ
 This holiday is three days long.	ວັນພັກຍາວເທື່ອນີ້ ມີສາມມື້.
 crowded, complicated	ແອອັດ, ຊັບຊ້ອນ
 crowded	ແອອັດ
-complicated	ແອອັດ
+complicated	ສັບສົນ
 toll	ຄ່າຜ່ານທາງ
 The Lunar New Year holiday starts tomorrow.	ວັນພັກບຸນປີໃໝ່ເກົາຫຼີ ເລີ່ມແຕ່ມື້ອື່ນ.
 Many cars are heading to people's hometowns, so the highways will be crowded.	ລົດກັບບ້ານເກີດຫຼາຍ ທາງດ່ວນຈະແອອັດ.
@@ -8883,7 +8883,7 @@ You can ride for free for the first week.	ອາທິດທຳອິດ ຂີ�
 to become easier	ສະດວກຂຶ້ນ
 contest	ການແຂ່ງຂັນ
 contest, tournament	ການແຂ່ງຂັນ
-to take part in	ອອກໄປ
+to take part in	ເຂົ້າຮ່ວມ
 singing	ເພງ
 first place	ທີໜຶ່ງ
 grand prize	ລາງວັນໃຫຍ່
@@ -8946,7 +8946,7 @@ This book is good for beginner students.	ປຶ້ມນີ້ ດີສຳລ�
 intermediate level	ຂັ້ນກາງ
 class (group)	ເຄິ່ງ
 The city library is opening a free Korean class for foreigners.	ຫ້ອງສະໝຸດເມືອງ ເປີດຫ້ອງຮຽນພາສາເກົາຫຼີຟຣີ ສຳລັບຄົນຕ່າງປະເທດ.
-for	ໃນລະຫວ່າງ, ເປັນເວລາ
+for	ເພື່ອ; ເປັນເວລາ
 Classes are every Saturday from 10 a.m. to 12.	ຮຽນທຸກວັນເສົາ ແຕ່ສິບໂມງ ເຖິງສິບສອງໂມງ.
 every week	ທຸກອາທິດ
 There are beginner and intermediate classes.	ມີຫ້ອງຂັ້ນຕົ້ນ ແລະ ຂັ້ນກາງ.
@@ -8993,7 +8993,7 @@ my, our	ພວກເຮົາ
 Don't walk alone at night.	ຢ່າຍ່າງຄົນດຽວຕອນກາງຄືນ.
 Gangnam Style is a song by PSY released in 2012.	Gangnam Style ແມ່ນເພງຂອງ PSY ອອກປີ 2012.
 It became famous around the world for its horse-riding dance.	ດັງທົ່ວໂລກ ດ້ວຍທ່າເຕັ້ນຄືຂີ່ມ້າ.
-horse	ຄຳເວົ້າ
+horse	ມ້າ
 to seem like	ຄືກັບ
 to become famous	ດັງຂຶ້ນ
 Gangnam is the area south of the Han River in Seoul.	ກັງນຳ ແມ່ນເຂດທາງໃຕ້ຂອງແມ່ນ້ຳຮັນ ໃນໂຊລ.
@@ -9025,7 +9025,7 @@ strength, energy	ກຳລັງ, ແຮງ
 bright, cheerful	ແຈ້ງ, ສະຫວ່າງ
 fan	ແຟນເພງ
 Dynamite is a song BTS released in 2020.	Dynamite ແມ່ນເພງຂອງ BTS ອອກປີ 2020.
-to release	ຈ່າຍ
+to release	ອອກ (ຜົນງານ)
 The lyrics are all in English, but it is a song by Korean singers.	ເນື້ອເພງເປັນພາສາອັງກິດໝົດ ແຕ່ເປັນເພງຂອງນັກຮ້ອງເກົາຫຼີ.
 It is a bright song made to give people strength during hard times.	ເພງສົດໃສ ທີ່ເຮັດເພື່ອໃຫ້ກຳລັງໃຈຄົນ ໃນຊ່ວງເວລາລຳບາກ.
 period, time	ຊ່ວງເວລາ
@@ -9038,7 +9038,7 @@ It says we can meet again when winter is over and spring comes.	ບອກວ່�
 In Korea, many people listen to this song in winter.	ໃນເກົາຫຼີ ຄົນຟັງເພງນີ້ຫຼາຍ ໃນລະດູໜາວ.
 gun	ປືນ
 There's a strange sound coming from outside.	ມີສຽງແປກໆ ຢູ່ຂ້າງນອກ.
-to turn up	ລ້ຽງ
+to turn up	ເພີ່ມ (ສຽງ)
 to imitate	ຮຽນແບບ
 shape	ຮູບຮ່າງ
 This bread is star-shaped.	ເຂົ້າຈີ່ນີ້ ເປັນຮູບດາວ.
@@ -9089,9 +9089,9 @@ NewJeans is very popular with teens and people in their twenties.	NewJeans ນ�
 teens	ໄວລຸ້ນ (10-19 ປີ)
 twenties	ອາຍຸ 20-29 ປີ
 arrow	ລູກສອນ
-to hit	ຖືກ, ແມ່ນ
+to hit	ຕີ
 sign	ປ້າຍ
-to treat (slang)	ຍິງ
+to treat (slang)	ລ້ຽງ (ຄຳສະແລງ)
 soft, gentle	ອ່ອນໂຍນ
 This bread is very soft.	ເຂົ້າຈີ່ນີ້ ອ່ອນນຸ້ມຫຼາຍ.
 soft	ອ່ອນໂຍນ
@@ -9180,18 +9180,18 @@ I want to extend my visa.	ຢາກຕໍ່ວີຊາ.
 You need a certificate of enrollment for an extension.	ເວລາຕໍ່ອາຍຸ ຕ້ອງໃຊ້ໃບຢັ້ງຢືນກຳລັງຮຽນ.
 Please issue me a certificate of enrollment.	ຂໍໃບຢັ້ງຢືນກຳລັງຮຽນແດ່.
 The bank asked for a certificate of enrollment.	ທະນາຄານຂໍໃບຢັ້ງຢືນກຳລັງຮຽນ.
-Please give me the application form, your passport and your certificate of enrollment.	ພະນັກງານ
-Buy a revenue stamp and attach it to the form.	ພະນັກງານ
+Please give me the application form, your passport and your certificate of enrollment.	ຂໍໃບຄຳຮ້ອງ, ພາສປອດ ແລະ ໃບຢັ້ງຢືນການເປັນນັກສຶກສາແດ່.
+Buy a revenue stamp and attach it to the form.	ຊື້ສະແຕມອາກອນ ແລ້ວຕິດໃສ່ໃບຄຳຮ້ອງ.
 permit	ການອະນຸຍາດ
 sorry, but	ຂໍໂທດ ແຕ່…
-OK. Until when is your period of stay?	ພະນັກງານ
-You need a certificate of enrollment, a transcript, your passport and your residence card.	ພະນັກງານ
-Yes, please come.	ພະນັກງານ
+OK. Until when is your period of stay?	ເຈົ້າ, ໄລຍະພັກເຊົາຮອດເມື່ອໃດ?
+You need a certificate of enrollment, a transcript, your passport and your residence card.	ຕ້ອງມີໃບຢັ້ງຢືນການເປັນນັກສຶກສາ, ໃບຄະແນນ, ພາສປອດ ແລະ ບັດລົງທະບຽນຄົນຕ່າງປະເທດ.
+Yes, please come.	ເຈົ້າ, ມາໄດ້ເລີຍ.
 data	ດາທາ
 to sign up	ຍື່ນຂໍ, ສະໝັກ
-Welcome. How can I help you?	ພະນັກງານ
-Do you have your residence card?	ພະນັກງານ
-This student plan is 30,000 won a month.	ພະນັກງານ
+Welcome. How can I help you?	ຍິນດີຕ້ອນຮັບ. ມີຫຍັງໃຫ້ຊ່ວຍບໍ?
+Do you have your residence card?	ມີບັດລົງທະບຽນຄົນຕ່າງປະເທດບໍ?
+This student plan is 30,000 won a month.	ແພັກເກດນັກສຶກສານີ້ ເດືອນລະສາມໝື່ນວອນ.
 With health insurance, hospital bills are cheaper.	ຖ້າມີປະກັນສຸຂະພາບ ຄ່າໂຮງໝໍຈະຖືກ.
 bill (payment notice)	ໃບແຈ້ງໜີ້
 bill	ໃບແຈ້ງໜີ້
@@ -9201,10 +9201,10 @@ change	ການປ່ຽນແປງ
 subject	ວິຊາ
 report (to the authorities)	ການແຈ້ງຄວາມ
 to copy	ອັດສຳເນົາ
-Report your change of address within 15 days.	ພະນັກງານ
-At the community service center or on HiKorea.	ພະນັກງານ
+Report your change of address within 15 days.	ໃຫ້ແຈ້ງປ່ຽນທີ່ຢູ່ພາຍໃນສິບຫ້າມື້.
+At the community service center or on HiKorea.	ເຮັດໄດ້ຢູ່ສູນບໍລິການຊຸມຊົນ ຫຼື ທາງ HiKorea.
 to take along	ເອົາໄປ
-Bring your residence card and lease contract.	ພະນັກງານ
+Bring your residence card and lease contract.	ເອົາບັດລົງທະບຽນຄົນຕ່າງປະເທດກັບສັນຍາເຊົ່າມາ.
 I lost my phone on the bus.	ເຮັດໂທລະສັບເສຍ ຢູ່ເທິງລົດເມ.
 to leave in someone's care	ຝາກ, ມອບໃຫ້
 I reported it to the police.	ແຈ້ງຕຳຫຼວດແລ້ວ.
@@ -9219,7 +9219,7 @@ I applied for the dormitory.	ສະໝັກຫໍພັກແລ້ວ.
 My roommate is Korean.	ໝູ່ຮ່ວມຫ້ອງເປັນຄົນເກົາຫຼີ.
 Korean person	ຄົນເກົາຫຼີ
 I get along well with my roommate.	ເຂົ້າກັບໝູ່ຮ່ວມຫ້ອງໄດ້ດີ.
-relationship	ລະຫວ່າງ
+relationship	ຄວາມສຳພັນ
 Thanks to my roommate, my Korean has improved.	ຍ້ອນໝູ່ຮ່ວມຫ້ອງ ພາສາເກົາຫຼີເກັ່ງຂຶ້ນ.
 dormitory supervisor	ຜູ້ດູແລຫໍພັກ
 If there's a problem, go to the supervisor's office.	ຖ້າມີບັນຫາ ໄປຫ້ອງຜູ້ດູແລຫໍພັກ.
@@ -9251,7 +9251,7 @@ overnight leave request	ການຂໍອະນຸຍາດນອນນອກ
 I requested overnight leave for the weekend.	ຂໍອະນຸຍາດນອນນອກທ້າຍອາທິດ.
 If you're staying out overnight, apply in advance.	ຖ້າຈະນອນນອກ ໃຫ້ຂໍອະນຸຍາດກ່ອນ.
 Oh, sorry. We'll be quiet.	ອ້າວ ຂໍໂທດ. ຈະມິດງຽບ.
-Good luck on your exam!	ເພື່ອນບ້ານ
+Good luck on your exam!	ຂໍໃຫ້ສອບເສັງໄດ້ດີເດີ!
 to take an exam	ສອບເສັງ
 These are words for finding a room and living off campus.	ຄຳທີ່ໃຊ້ເວລາເຊົ່າຫ້ອງຢູ່ນອກຫໍພັກ.
 When looking for a room, check the deposit, rent, maintenance fee and contract period.	ເວລາຊອກຫ້ອງເຊົ່າ ໃຫ້ກວດເງິນມັດຈຳ, ຄ່າເຊົ່າ, ຄ່າບໍລິການ ແລະ ໄລຍະສັນຍາ.
@@ -9273,26 +9273,26 @@ In winter, the maintenance bill is high because of heating.	ລະດູໜາ�
 I signed a one-year contract.	ເຮັດສັນຍາໜຶ່ງປີ.
 Be sure to see the room before signing.	ກ່ອນເຮັດສັນຍາ ຕ້ອງເບິ່ງຫ້ອງກ່ອນ.
 contract document	ໃບສັນຍາ
-It's a 2 million won deposit and 250,000 won a month.	ເຈົ້າຂອງ
+It's a 2 million won deposit and 250,000 won a month.	ເງິນມັດຈຳສອງລ້ານວອນ ຄ່າເຊົ່າເດືອນລະສອງແສນຫ້າໝື່ນວອນ.
 Yes, 50,000 won. Internet is included.	ມີ 50,000 ວອນ. ລວມອິນເຕີເນັດ.
 café	ຮ້ານກາເຟ
 toilet	ຫ້ອງນ້ຳ
-You can apply on inSTAR.	ພະນັກງານ
-Star Tower. Star Ville and Star Home use shared showers.	ພະນັກງານ
+You can apply on inSTAR.	ສະໝັກເຂົ້າຫໍພັກທາງ inSTAR ໄດ້.
+Star Tower. Star Ville and Star Home use shared showers.	ແມ່ນ Star Tower. Star Ville ກັບ Star Home ໃຊ້ຫ້ອງອາບນ້ຳລວມ.
 shared	ໃຊ້ຮ່ວມກັນ
-If you apply for a full year or a half year, you can stay during the vacation too.	ພະນັກງານ
+If you apply for a full year or a half year, you can stay during the vacation too.	ຖ້າສະໝັກເປັນປີ ຫຼື ເຄິ່ງປີ ຊ່ວງພັກຮຽນກໍຢູ່ໄດ້.
 I get on the bus.	ຂຶ້ນລົດເມ.
 main gate	ປະຕູໃຫຍ່
-Yes, it does. Tap your transportation card.	ໂຊເຟີ
-to tap	ຖ່າຍ (ຮູບ)
-If there's no traffic, not long. Listen for the announcement.	ໂຊເຟີ
-Thank you!	ລູກຄ້າ
+Yes, it does. Tap your transportation card.	ເຈົ້າ, ໄປ. ແຕະບັດໂດຍສານແດ່.
+to tap	ແຕະ
+If there's no traffic, not long. Listen for the announcement.	ຖ້າລົດບໍ່ຕິດ ບຶດດຽວກໍຮອດ. ຟັງປະກາດເດີ.
+Thank you!	ຂອບໃຈ!
 how long does it take?	ໃຊ້ເວລາເທົ່າໃດ?
 may I pay by card?	ຈ່າຍດ້ວຍບັດໄດ້ບໍ?
 May I pay by card?	ຈ່າຍດ້ວຍບັດໄດ້ບໍ?
-OK. Where in the Hanok Village?	ໂຊເຟີ
-About twenty minutes.	ໂຊເຟີ
-Sure, tap it here.	ໂຊເຟີ
+OK. Where in the Hanok Village?	ເຈົ້າ. ໄປບ່ອນໃດໃນບ້ານຮັນອົກ?
+About twenty minutes.	ໃຊ້ເວລາປະມານຊາວນາທີ.
+Sure, tap it here.	ເຈົ້າ, ແຕະໃສ່ນີ້.
 to be wide, big	ກວ້າງ
 to look around	ທ່ຽວຊົມ
 In spring, many flowers bloom on campus.	ລະດູໃບໄມ້ປົ່ງ ວິທະຍາເຂດມີດອກໄມ້ບານຫຼາຍ.
@@ -9320,10 +9320,10 @@ section, corner	ພະແນກ, ມຸມ
 copying, photocopy	ການສຳເນົາ, ການຖ່າຍເອກະສານ
 I want to copy this page.	ຢາກຖ່າຍເອກະສານໜ້ານີ້.
 Where is the copy machine?	ເຄື່ອງຖ່າຍເອກະສານຢູ່ໃສ?
-Your student ID, please. It's due back in two weeks.	ພະນັກງານ
+Your student ID, please. It's due back in two weeks.	ຂໍບັດນັກສຶກສາແດ່. ສົ່ງຄືນອີກສອງອາທິດ.
 return	ການສົ່ງຄືນ
 renewal	ການຕໍ່ (ເວລາ)
-Yes, if nobody has reserved it, you can renew it in the app.	ພະນັກງານ
+Yes, if nobody has reserved it, you can renew it in the app.	ເຈົ້າ, ຖ້າບໍ່ມີຄົນຈອງ ຕໍ່ເວລາໃນແອັບໄດ້.
 These are words for using your student ID card and other campus services.	ຄຳທີ່ໃຊ້ເວລາໃຊ້ບັດນັກສຶກສາ ແລະ ບໍລິການຕ່າງໆໃນມະຫາວິທະຍາໄລ.
 Always carry your student ID, and check notices often.	ພົກບັດນັກສຶກສາສະເໝີ ແລະ ກວດເບິ່ງແຈ້ງການເລື້ອຍໆ.
 I got my student ID card.	ເຮັດບັດນັກສຶກສາແລ້ວ.
@@ -9334,9 +9334,9 @@ Check the notice.	ກວດເບິ່ງແຈ້ງການ.
 A notice was posted on the school website.	ມີແຈ້ງການຂຶ້ນເວັບໄຊມະຫາວິທະຍາໄລ.
 to be important	ສຳຄັນ
 What's the school Wi-Fi password?	ລະຫັດໄວໄຟມະຫາວິທະຍາໄລແມ່ນຫຍັງ?
-Apply for a reissue. You need a photo and an ID.	ພະນັກງານ
-No, it takes a few days. Check the notice.	ພະນັກງານ
-a few days	ວັນທີເທົ່າໃດ
+Apply for a reissue. You need a photo and an ID.	ໃຫ້ສະໝັກອອກບັດໃໝ່. ຕ້ອງມີຮູບກັບບັດປະຈຳຕົວ.
+No, it takes a few days. Check the notice.	ບໍ່, ໃຊ້ເວລາສອງສາມມື້. ກະລຸນາເບິ່ງແຈ້ງການ.
+a few days	ສອງສາມມື້
 to excuse	ຂໍອະນຸຍາດ
 I eat lunch at the student cafeteria.	ກິນເຂົ້າສວາຍຢູ່ໂຮງອາຫານນັກສຶກສາ.
 menu board	ລາຍການອາຫານ
@@ -9354,8 +9354,8 @@ degree	ປະລິນຍາ
 I need to go to the hospital.	ຕ້ອງໄປໂຮງໝໍ.
 medical care	ການກວດພະຍາດ
 to join, sign up	ສະໝັກເປັນສະມາຊິກ
-Since when have you been sick?	ພະນັກງານ
-I'll give you some medicine. If you still have a fever tomorrow, go to a hospital.	ພະນັກງານ
+Since when have you been sick?	ເຈັບຕັ້ງແຕ່ເມື່ອໃດ?
+I'll give you some medicine. If you still have a fever tomorrow, go to a hospital.	ຂ້ອຍຈະໃຫ້ຢາ. ຖ້າມື້ອື່ນຍັງເປັນໄຂ້ ໃຫ້ໄປໂຮງໝໍ.
 Open your book.	ເປີດປຶ້ມ.
 from, at	ຢູ່ (ບ່ອນ), ຈາກ
 Write in your notebook.	ຂຽນໃສ່ປຶ້ມຂຽນ.
@@ -9387,7 +9387,7 @@ repeat after me	ເວົ້າຕາມ
 Listen carefully and repeat.	ຟັງດີໆແລ້ວເວົ້າຕາມ.
 I have a question	ມີຄຳຖາມ
 Oh, now I know how to do it.	ອໍ້, ດຽວນີ້ເຂົ້າໃຈແລ້ວວ່າເຮັດແນວໃດ.
-It's an empty box. Write a word here.	ອາຈານ
+It's an empty box. Write a word here.	ແມ່ນຊ່ອງຫວ່າງ. ຂຽນຄຳສັບໃສ່ນີ້.
 Korean class is fun.	ຫ້ອງຮຽນພາສາເກົາຫຼີມ່ວນ.
 to be well (greeting)	ສະບາຍດີ
 class (group of students)	ເຄິ່ງ
@@ -9401,10 +9401,10 @@ to memorize	ທ່ອງຈຳ
 What does this word mean?	ຄຳສັບນີ້ໝາຍຄວາມວ່າແນວໃດ?
 from, first	ຕັ້ງແຕ່
 Go into the classroom.	ເຂົ້າໄປໃນຫ້ອງຮຽນ.
-to upload	ຍົກຂຶ້ນ
+to upload	ອັບໂຫຼດ
 The test was difficult.	ການສອບເສັງຍາກ.
 I'm taking the TOPIK test next month.	ເດືອນໜ້າຈະສອບເສັງ TOPIK.
-to take (a test)	ເບິ່ງ
+to take (a test)	ສອບເສັງ
 application, registration	ການລົງທະບຽນ
 question, problem (on a test)	ບັນຫາ
 The questions are hard.	ຂໍ້ສອບຍາກ.
@@ -9430,10 +9430,10 @@ Don't lose your admission ticket.	ຢ່າເຮັດບັດເຂົ້າ�
 passing (a test)	ການສອບຜ່ານ
 I passed the test.	ສອບເສັງຜ່ານແລ້ວ.
 surely	ແນ່ນອນ, ຕ້ອງ
-The level test results are out. Dilnoza, you're in beginner class 2.	ອາຈານ
+The level test results are out. Dilnoza, you're in beginner class 2.	ຜົນສອບວັດລະດັບອອກແລ້ວ. ດິລໂນຊາຢູ່ຫ້ອງຂັ້ນຕົ້ນ 2.
 Hangeul	ຕົວອັກສອນເກົາຫຼີ
-Try it for the first week, and tell me if it's easy.	ອາຈານ
-Yes, you can change in the first week.	ອາຈານ
+Try it for the first week, and tell me if it's easy.	ລອງຮຽນອາທິດທຳອິດເບິ່ງ ຖ້າງ່າຍກໍບອກເດີ.
+Yes, you can change in the first week.	ເຈົ້າ, ອາທິດທຳອິດຍ້າຍຫ້ອງໄດ້.
 These are words for choosing and registering for courses each semester.	ຄຳທີ່ໃຊ້ເວລາເລືອກ ແລະ ລົງທະບຽນວິຊາທີ່ຈະຮຽນໃນແຕ່ລະພາກຮຽນ.
 Plan your timetable and register before the deadline. Also check the credits you need to graduate.	ຈັດຕາຕະລາງ ແລ້ວລົງທະບຽນວິຊາກ່ອນປິດຮັບ. ກວດໜ່ວຍກິດທີ່ຕ້ອງໃຊ້ໃນການຈົບນຳ.
 Popular classes fill up in minutes. Plan your timetable in advance and register right on time.	ວິຊາທີ່ຄົນມັກ ເຕັມພາຍໃນບໍ່ເທົ່າໃດນາທີ. ຈັດຕາຕະລາງໄວ້ກ່ອນ ແລະ ລົງທະບຽນຕົງເວລາ.
@@ -9451,7 +9451,7 @@ Major classes increase from second year.	ວິຊາເອກຈະຫຼາຍ
 general education (course)	ວິຊາພື້ນຖານທົ່ວໄປ
 I'm taking one more general education course.	ຮຽນວິຊາພື້ນຖານເພີ່ມອີກວິຊາໜຶ່ງ.
 I made my timetable.	ຈັດຕາຕະລາງຮຽນແລ້ວ.
-to put together	ເຄັມ
+to put together	ຈັດ, ປະກອບ
 My Monday timetable is full.	ຕາຕະລາງຮຽນວັນຈັນເຕັມແລ້ວ.
 When is the registration deadline?	ປິດຮັບສະໝັກມື້ໃດ?
 That class is already full.	ວິຊານັ້ນເຕັມແລ້ວ.
@@ -9487,19 +9487,19 @@ There's no class today.	ມື້ນີ້ງົດສອນ.
 The make-up class is on Saturday.	ສອນທົດແທນວັນເສົາ.
 Attendance is taken in the make-up class too.	ຊົ່ວໂມງສອນທົດແທນກໍເອີ້ນຊື່.
 I heard the make-up class will be online.	ເຂົາວ່າສອນທົດແທນທາງອອນລາຍ.
-Do you have a doctor's note?	ອາຈານ
-All right. Be sure to come to the make-up class next week.	ອາຈານ
+Do you have a doctor's note?	ມີໃບຢັ້ງຢືນແພດບໍ?
+All right. Be sure to come to the make-up class next week.	ໄດ້. ອາທິດໜ້າມີຮຽນຊົດເຊີຍ ຕ້ອງມາເດີ.
 academic advisor	ອາຈານທີ່ປຶກສາ
 retaking a course	ການລົງຮຽນຊ້ຳ
 I have to retake this course.	ວິຊານີ້ຕ້ອງລົງຮຽນຊ້ຳ.
-Is something wrong?	ອາຈານ
-I see. Submit the leave form and be sure to tell the International Office too.	ອາຈານ
-Your visa can change if you take leave, so be sure to ask first.	ອາຈານ
+Is something wrong?	ມີເລື່ອງຫຍັງບໍ?
+I see. Submit the leave form and be sure to tell the International Office too.	ເຂົ້າໃຈແລ້ວ. ສົ່ງໃບພັກການຮຽນ ແລະ ແຈ້ງຫ້ອງການສາກົນນຳເດີ.
+Your visa can change if you take leave, so be sure to ask first.	ຖ້າພັກການຮຽນ ວີຊາອາດຈະປ່ຽນ ສະນັ້ນຕ້ອງຖາມກ່ອນເດີ.
 to be few	ໜ້ອຍ
 to differ	ຕ່າງກັນ
-Don't worry. You can sign up for another course in the add/drop period.	ແມ່ນ, ຍ້າຍໄປໃກ້ບໍລິສັດ.
-On the registration site. Dropping is done on inSTAR.	ແມ່ນ, ຍ້າຍໄປໃກ້ບໍລິສັດ.
-No, you can't take a dropped course again. Think carefully before you drop.	ແມ່ນ, ຍ້າຍໄປໃກ້ບໍລິສັດ.
+Don't worry. You can sign up for another course in the add/drop period.	ຢ່າກັງວົນ. ໃນຊ່ວງປັບປ່ຽນວິຊາ ລົງທະບຽນວິຊາອື່ນໄດ້.
+On the registration site. Dropping is done on inSTAR.	ເຮັດຢູ່ເວັບລົງທະບຽນຮຽນ. ສ່ວນການຍົກເລີກເຮັດຢູ່ inSTAR.
+No, you can't take a dropped course again. Think carefully before you drop.	ບໍ່ໄດ້, ວິຊາທີ່ຍົກເລີກແລ້ວ ຮຽນຄືນບໍ່ໄດ້. ຄິດໃຫ້ດີກ່ອນຍົກເລີກ.
 If you don't understand, politely ask for another explanation.	ຖ້າຟັງບໍ່ເຂົ້າໃຈ ໃຫ້ຂໍໃຫ້ອະທິບາຍຄືນດ້ວຍຄຳສຸພາບ.
 Always get permission before recording a lecture or taking photos.	ກ່ອນອັດສຽງ ຫຼື ຖ່າຍຮູບການບັນຍາຍ ຕ້ອງຂໍອະນຸຍາດກ່ອນສະເໝີ.
 That's all for today	ມື້ນີ້ພໍເທົ່ານີ້
@@ -9523,9 +9523,9 @@ to understand (by hearing)	ຟັງເຂົ້າໃຈ
 May I record this?	ອັດສຽງໄດ້ບໍ?
 Professor, may I record the lecture?	ອາຈານ, ອັດສຽງການບັນຍາຍໄດ້ບໍ?
 May I record it? I want to listen when I review.	ອັດສຽງໄດ້ບໍ? ຈະເອົາໄວ້ຟັງຕອນທົບທວນ.
-Continuing from last class, open to page forty.	ອາຈານ
-Sure, I'll say it again slowly.	ອາຈານ
-Yes, but use it only for studying.	ອາຈານ
+Continuing from last class, open to page forty.	ຕໍ່ຈາກຊົ່ວໂມງກ່ອນ ໃຫ້ເປີດໜ້າສີ່ສິບ.
+Sure, I'll say it again slowly.	ເຈົ້າ, ຂ້ອຍຈະເວົ້າຊ້າໆອີກເທື່ອໜຶ່ງ.
+Yes, but use it only for studying.	ເຈົ້າ, ໃຊ້ສະເພາະເວລາຮຽນເດີ.
 I bought the textbook.	ຊື້ປຶ້ມຮຽນແລ້ວ.
 I got a used textbook from an older student.	ໄດ້ປຶ້ມຮຽນມືສອງຈາກລຸ້ນພີ່.
 lecture materials, slides	ເອກະສານການບັນຍາຍ
@@ -9567,7 +9567,7 @@ I'm not sure, I don't really know	ບໍ່ຄ່ອຍຮູ້
 Sorry, I'm not sure.	ຂໍໂທດ, ບໍ່ຄ່ອຍຮູ້.
 I'm not sure about that part.	ຕອນນັ້ນບໍ່ຄ່ອຍຮູ້.
 I'm not sure. I'll look it up by next class.	ບໍ່ຄ່ອຍຮູ້. ຈະຊອກຫາມາຊົ່ວໂມງໜ້າ.
-Everyone, what do you think about this issue?	ອາຈານ
+Everyone, what do you think about this issue?	ທຸກຄົນ, ຄິດແນວໃດກ່ຽວກັບບັນຫານີ້?
 issue	ບັນຫາ
 traditional holiday	ວັນບຸນ
 internship	ນັກສຶກງານ
@@ -9576,10 +9576,10 @@ talk	ນິທານ
 I did an internship during the vacation.	ຊ່ວງພັກ ໄປເປັນນັກສຶກງານ.
 for (a period)	ໃນລະຫວ່າງ, ເປັນເວລາ
 department assistant	ຜູ້ຊ່ວຍສອນ
-For the English track it's 110 credits.	ຜູ້ຊ່ວຍສອນ
-Yes, you must complete four Korean courses. You also need 6 credits of career guidance seminar.	ຜູ້ຊ່ວຍສອນ
+For the English track it's 110 credits.	ຫຼັກສູດພາສາອັງກິດແມ່ນ 110 ໜ່ວຍກິດ.
+Yes, you must complete four Korean courses. You also need 6 credits of career guidance seminar.	ແມ່ນ, ຕ້ອງຮຽນວິຊາພາສາເກົາຫຼີໃຫ້ຈົບສີ່ວິຊາ. ຕ້ອງຮຽນສຳມະນາແນະນຳອາຊີບ 6 ໜ່ວຍກິດນຳ.
 to go into	ເຂົ້າໄປ
-Yes, but you can take only up to 6 credits a semester.	ຜູ້ຊ່ວຍສອນ
+Yes, but you can take only up to 6 credits a semester.	ເຈົ້າ, ແຕ່ພາກຮຽນໜຶ່ງລົງໄດ້ສູງສຸດ 6 ໜ່ວຍກິດ.
 Submit assignments before the due date, list your references, and don't plagiarize.	ສົ່ງວຽກມອບໝາຍກ່ອນກຳນົດ ແລະ ບອກເອກະສານອ້າງອີງ ບໍ່ລອກຜົນງານ.
 When you use someone else's words, put them in quotation marks and say where they came from. Otherwise it's plagiarism.	ເວລາເອົາຂຽນຂອງຄົນອື່ນມາໃຊ້ ໃຫ້ໃສ່ເຄື່ອງໝາຍວົງຢືມ ແລະ ບອກແຫຼ່ງທີ່ມາ. ຖ້າບໍ່ດັ່ງນັ້ນແມ່ນການລອກຜົນງານ.
 There are a lot of assignments.	ວຽກມອບໝາຍຫຼາຍ.
@@ -9600,16 +9600,16 @@ Internet sources must also be in the references.	ຂໍ້ມູນຈາກອ�
 plagiarism	ການລອກຜົນງານ
 You must not plagiarize.	ລອກຜົນງານບໍ່ໄດ້.
 Plagiarism is a serious problem.	ການລອກຜົນງານເປັນບັນຫາໃຫຍ່.
-Submit it on the Cyber Campus by next Friday.	ອາຈານ
+Submit it on the Cyber Campus by next Friday.	ສົ່ງທາງ Cyber Campus ພາຍໃນວັນສຸກອາທິດໜ້າ.
 references	ເອກະສານອ້າງອີງ
-Yes, definitely. I also check for plagiarism.	ອາຈານ
+Yes, definitely. I also check for plagiarism.	ແມ່ນ, ຕ້ອງຂຽນ. ຂ້ອຍກວດການລອກຜົນງານນຳ.
 check	ການກວດ
 In group projects, divide the roles, match schedules and keep in touch.	ວຽກກຸ່ມຕ້ອງແບ່ງໜ້າທີ່, ນັດກຳນົດການ ແລະ ຕິດຕໍ່ກັນໃຫ້ດີ.
 If you don't reply during a group project, it's hard for the others. If you can't do something, say so early.	ໃນວຽກກຸ່ມ ຖ້າບໍ່ຕິດຕໍ່ ສະມາຊິກຄົນອື່ນຈະລຳບາກ. ຖ້າມີຫຍັງເຮັດບໍ່ໄດ້ ໃຫ້ບອກລ່ວງໜ້າ.
 group, team	ກຸ່ມ
 Our group has four people.	ກຸ່ມພວກເຮົາມີ 4 ຄົນ.
 The professor made the groups for us.	ອາຈານແບ່ງກຸ່ມໃຫ້.
-to organize	ເຄັມ
+to organize	ຈັດ (ແຜນ)
 group leader	ຫົວໜ້າກຸ່ມ
 (polite title)	ທ້າວ, ນາງ (ຕໍ່ທ້າຍຊື່)
 The group leader divided the roles.	ຫົວໜ້າກຸ່ມແບ່ງໜ້າທີ່.
@@ -9623,10 +9623,10 @@ We have a group meeting.	ປະຊຸມກຸ່ມ.
 We're meeting online this evening.	ຄືນນີ້ປະຊຸມທາງອອນລາຍ.
 I made a group chat for our team.	ສ້າງກຸ່ມແຊັດຂອງກຸ່ມແລ້ວ.
 I posted the materials in the group chat.	ສົ່ງເອກະສານໃສ່ກຸ່ມແຊັດ.
-to post	ຍົກຂຶ້ນ
+to post	ໂພສ
 Please reply quickly to messages in the group chat.	ຕອບຂໍ້ຄວາມໃນກຸ່ມແຊັດໄວໆເດີ.
 Let's match our schedules.	ນັດກຳນົດການໃຫ້ກົງກັນ.
-to match	ຖືກ, ແມ່ນ
+to match	ເຮັດໃຫ້ກົງກັນ
 How is your schedule next week?	ກຳນົດການອາທິດໜ້າເປັນແນວໃດ?
 Presentations are much easier if you start and finish with set expressions.	ຖ້າເລີ່ມ ແລະ ຈົບການນຳສະເໜີດ້ວຍສຳນວນທີ່ກຳນົດໄວ້ ຈະງ່າຍຂຶ້ນຫຼາຍ.
 Keep the text on your slides (PPT) short, and practise what you'll say separately.	ໃນສະໄລ້ ຂຽນສັ້ນໆ ແລະ ຝຶກເວົ້າເນື້ອໃນແຍກຕ່າງຫາກ.
@@ -9653,14 +9653,14 @@ Check the exam coverage and prepare in advance. Never cheat.	ກວດຂອບ�
 Cheating during an exam can mean an F in the course and disciplinary action.	ຖ້າໂກງໃນເວລາສອບເສັງ ຈະໄດ້ F ໃນວິຊານັ້ນ ແລະ ອາດຖືກລົງວິໄນ.
 Midterms are next week.	ອາທິດໜ້າສອບເສັງກາງພາກ.
 My midterm went well.	ສອບເສັງກາງພາກໄດ້ດີ.
-week (number)	ການຈອດລົດ
+week (number)	ອາທິດທີ
 Finals are over.	ສອບເສັງທ້າຍພາກແລ້ວ.
 The final exam covers a lot.	ຂອບເຂດສອບເສັງທ້າຍພາກກວ້າງ.
 When finals are over, it's vacation.	ສອບເສັງທ້າຍພາກແລ້ວກໍພັກ.
 exam coverage (what's on the exam)	ຂອບເຂດການສອບເສັງ
 How far does the exam cover?	ຂອບເຂດການສອບເສັງຮອດໃສ?
 The exam covers chapters one to seven.	ຂອບເຂດແມ່ນບົດ 1 ຮອດບົດ 7.
-chapter	ແຜ່ນ
+chapter	ບົດ
 essay-type (question)	ຂໍ້ສອບແບບອັດຕະໄນ
 Essay questions are hard.	ຂໍ້ສອບອັດຕະໄນຍາກ.
 This exam has only essay questions, no multiple choice.	ການສອບເສັງນີ້ ມີແຕ່ຂໍ້ອັດຕະໄນ ບໍ່ມີປາລະໄນ.
@@ -9710,7 +9710,7 @@ Sorry to bother you. Please check it.	ຂໍໂທດທີ່ລົບກວນ
 to ask a favor (honorific)	ຂໍຮ້ອງ (ສຸພາບ)
 Sorry to bother you, but could I ask you for a recommendation letter?	ຂໍໂທດທີ່ລົບກວນ ແຕ່ຂໍໃຫ້ຂຽນໜັງສືແນະນຳໄດ້ບໍ?
 recommendation letter	ໜັງສືແນະນຳ
-OK, come to my office tomorrow at two.	ອາຈານ
+OK, come to my office tomorrow at two.	ເຈົ້າ, ມື້ອື່ນສອງໂມງ ມາຫ້ອງອາຈານເດີ.
 to visit (polite)	ໄປພົບ (ຄຳສຸພາບ)
 These are words for visiting a professor for advice and asking for documents.	ຄຳທີ່ໃຊ້ເວລາໄປພົບປຶກສາອາຈານ ແລະ ຂໍເອກະສານ.
 Make appointments for meetings, and ask for recommendation letters well in advance.	ນັດພົບປຶກສາລ່ວງໜ້າ ແລະ ຂໍໜັງສືແນະນຳໃຫ້ມີເວລາພຽງພໍ.
@@ -9733,8 +9733,8 @@ A recommendation letter is needed for the scholarship application.	ສະໝັ�
 I'll visit you tomorrow.	ມື້ອື່ນຈະໄປພົບ.
 May I visit you in your office?	ໄປພົບທີ່ຫ້ອງອາຈານໄດ້ບໍ?
 I'd like to visit you once before the vacation.	ຢາກໄປພົບກ່ອນພັກເທື່ອໜຶ່ງ.
-Sure, when is the deadline?	ອາຈານ
-That's fine. Please send me your transcript too.	ອາຈານ
+Sure, when is the deadline?	ໄດ້, ໝົດກຳນົດເມື່ອໃດ?
+That's fine. Please send me your transcript too.	ບໍ່ເປັນຫຍັງ. ສົ່ງໃບຄະແນນມານຳແດ່.
 These are words for people who entered school before you and after you.	ຄຳເອີ້ນຄົນທີ່ເຂົ້າຮຽນກ່ອນ ແລະ ຫຼັງ ໃນມະຫາວິທະຍາໄລ.
 My seniors help me a lot.	ລຸ້ນພີ່ຊ່ວຍຫຼາຍ.
 A senior bought me a meal.	ລຸ້ນພີ່ລ້ຽງເຂົ້າ.
@@ -9753,9 +9753,9 @@ At first, I use polite speech with classmates too.	ທຳອິດ ໃຊ້ຄ�
 Once you get close, you use casual speech instead of polite speech.	ສະໜິດກັນແລ້ວ ໃຊ້ຄຳກັນເອງແທນຄຳສຸພາບ.
 senior	ລຸ້ນພີ່
 midterm	ການສອບເສັງກາງພາກ
-Yes, come in. What's up?	ອາຈານ
-Look here. You need more examples to get a higher score.	ອາຈານ
-example	ເຈົ້າ, ໂດຍ (ຄຳຕອບຮັບແບບສຸພາບ)
+Yes, come in. What's up?	ເຈົ້າ, ເຂົ້າມາ. ມີເລື່ອງຫຍັງ?
+Look here. You need more examples to get a higher score.	ເບິ່ງບ່ອນນີ້. ຕ້ອງຂຽນຕົວຢ່າງຕື່ມ ຄະແນນຈຶ່ງຈະສູງ.
+example	ຕົວຢ່າງ
 These words are about clubs, groups of students with the same hobbies.	ຄຳທີ່ກ່ຽວກັບຊົມລົມ ຄືກຸ່ມນັກສຶກສາທີ່ມີງານອະດິເລກດຽວກັນ.
 Join a club to make Korean friends at meetings and retreats.	ເຂົ້າຊົມລົມແລ້ວ ຈະໄດ້ໝູ່ເກົາຫຼີຈາກການພົບປະ ແລະ ທ່ຽວຄ້າງຄືນ.
 At the start of each semester, clubs recruit new members, often promoting in front of the student union building.	ຕົ້ນພາກຮຽນ ທຸກຊົມລົມຮັບສະມາຊິກໃໝ່. ມັກໂຄສະນາຢູ່ໜ້າອາຄານສະໂມສອນ.
@@ -9834,8 +9834,8 @@ Can I pay tuition in installments?	ຜ່ອນຈ່າຍຄ່າຮຽນໄ
 You must apply in advance to pay in installments.	ການຜ່ອນຈ່າຍຕ້ອງຂໍລ່ວງໜ້າ.
 Please tell me the account number.	ບອກເລກບັນຊີແດ່.
 Can I get a tuition refund?	ຂໍຄືນຄ່າຮຽນໄດ້ບໍ?
-It's on the bill. Until the 20th of this month.	ພະນັກງານ
-Yes, apply by this week.	ພະນັກງານ
+It's on the bill. Until the 20th of this month.	ຂຽນໄວ້ໃນໃບແຈ້ງຄ່າຮຽນ. ຮອດວັນທີ 20 ເດືອນນີ້.
+Yes, apply by this week.	ເຈົ້າ, ສະໝັກພາຍໃນອາທິດນີ້.
 I was selected as a scholarship student.	ຖືກຄັດເລືອກເປັນນັກສຶກສາທຶນ.
 Scholarship students must keep up their grades.	ນັກສຶກສາທຶນຕ້ອງຮັກສາຜົນການຮຽນ.
 condition, requirement	ເງື່ອນໄຂ
@@ -9870,14 +9870,14 @@ weekly holiday allowance	ຄ່າແຮງວັນພັກປະຈຳອາ�
 You can also get a weekly holiday allowance.	ໄດ້ຄ່າແຮງວັນພັກປະຈຳອາທິດນຳ.
 If you work 15 hours or more a week, you get a weekly holiday allowance.	ເຮັດວຽກ 15 ຊົ່ວໂມງຂຶ້ນໄປຕໍ່ອາທິດ ມີຄ່າແຮງວັນພັກ.
 boss, owner	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Are you an international student? Do you have a part-time work permit?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Minimum wage. Let's write the employment contract first.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-You need 12 or more credits last semester and a GPA of 3.0 or higher.	ພະນັກງານ
+Are you an international student? Do you have a part-time work permit?	ເປັນນັກສຶກສາຕ່າງປະເທດບໍ? ມີໃບອະນຸຍາດເຮັດວຽກເສີມບໍ?
+Minimum wage. Let's write the employment contract first.	ແມ່ນຄ່າແຮງຂັ້ນຕ່ຳ. ຂຽນສັນຍາແຮງງານກ່ອນເດີ.
+You need 12 or more credits last semester and a GPA of 3.0 or higher.	ພາກຮຽນແລ້ວ ຕ້ອງຮຽນ 12 ໜ່ວຍກິດຂຶ້ນໄປ ແລະ ຄະແນນສະເລ່ຍ 3.0 ຂຶ້ນໄປ.
 tuition and fees	ຄ່າຮຽນ
 to be active	ເຮັດກິດຈະກຳ
-You don't need to apply. The school picks students by their grades.	ພະນັກງານ
+You don't need to apply. The school picks students by their grades.	ບໍ່ຕ້ອງສະໝັກຕ່າງຫາກ. ໂຮງຮຽນຄັດເລືອກຕາມຄະແນນ.
 condition	ເງື່ອນໄຂ
-The tuition on next semester's bill goes down.	ພະນັກງານ
+The tuition on next semester's bill goes down.	ຄ່າຮຽນໃນໃບແຈ້ງພາກຮຽນໜ້າຈະຫຼຸດລົງ.
 These are words for preparing to graduate.	ຄຳທີ່ໃຊ້ເວລາກະກຽມຈົບການສຶກສາ.
 Check the graduation requirements early and prepare your thesis and credits.	ກວດເງື່ອນໄຂການຈົບລ່ວງໜ້າ ແລະ ກຽມບົດຈົບຊັ້ນ ແລະ ໜ່ວຍກິດ.
 I graduate next year.	ປີໜ້າຈະຈົບ.
@@ -9915,8 +9915,8 @@ I attached a photo to my résumé.	ຕິດຮູບໃສ່ຊີວະປະ
 job-seeking visa (D-10)	ວີຊາຊອກວຽກ
 After graduation, I changed to a job-seeking visa.	ຫຼັງຈົບ ປ່ຽນເປັນວີຊາຊອກວຽກ.
 A job-seeking visa lets you stay while you look for work.	ວີຊາຊອກວຽກ ແມ່ນວີຊາທີ່ຢູ່ໄດ້ໃນຂະນະຊອກວຽກ.
-Have you decided what to do after graduation?	ອາຈານ
-Ask the International Office about the job-seeking visa. An internship over the vacation would also help.	ອາຈານ
+Have you decided what to do after graduation?	ຕັດສິນໃຈແລ້ວບໍວ່າຮຽນຈົບແລ້ວຈະເຮັດຫຍັງ?
+Ask the International Office about the job-seeking visa. An internship over the vacation would also help.	ຖາມຫ້ອງການສາກົນເລື່ອງວີຊາຊອກວຽກ. ຝຶກງານຊ່ວງພັກຮຽນກໍຈະຊ່ວຍໄດ້.
 job-seeking visa	ວີຊາຊອກວຽກ
 When you say goodbye, give thanks and promise to stay in touch.	ເວລາແຍກກັນ ໃຫ້ກ່າວຂອບໃຈ ແລະ ສັນຍາວ່າຈະຕິດຕໍ່ກັນ.
 thank you for everything	ຂອບໃຈສຳລັບທີ່ຜ່ານມາ
@@ -9937,46 +9937,46 @@ let's meet again for sure	ພົບກັນໃໝ່ແນ່ນອນ
 Let's meet again for sure.	ພວກເຮົາພົບກັນໃໝ່ແນ່ນອນ.
 for sure	ແນ່ນອນ, ຕ້ອງ
 I'll come to Jeonju again. Let's meet again.	ຈະກັບມາຈອນຈູອີກ. ພົບກັນໃໝ່ແນ່ນອນ.
-You worked hard. Keep in touch after you go back to Greece.	ອາຈານ
+You worked hard. Keep in touch after you go back to Greece.	ພະຍາຍາມຫຼາຍແລ້ວ. ກັບໄປເກຣັກແລ້ວ ກໍຕິດຕໍ່ມາເດີ.
 hard work	ຄວາມເໜື່ອຍ
-You too, Nikos. Take care.	ອາຈານ
+You too, Nikos. Take care.	ນີໂກສກໍຮັກສາສຸຂະພາບເດີ.
 You must not work without permission.	ເຮັດວຽກໂດຍບໍ່ມີໃບອະນຸຍາດບໍ່ໄດ້.
 residence card (ARC)	ບັດລົງທະບຽນຄົນຕ່າງປະເທດ
 in person	ດ້ວຍຕົນເອງ
 to be dangerous, risky	ອັນຕະລາຍ
 to happen, arise	ມີ, ເກີດຂຶ້ນ
-Are you an international student? Do you have part-time work permission?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Good. Call me when you get permission.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Are you an international student? Do you have part-time work permission?	ເປັນນັກສຶກສາຕ່າງປະເທດບໍ? ມີໃບອະນຸຍາດເຮັດວຽກເສີມບໍ?
+Good. Call me when you get permission.	ດີ. ໄດ້ຮັບອະນຸຍາດແລ້ວ ໃຫ້ຕິດຕໍ່ມາ.
 vacation, school break	ພັກຮຽນ
 hour	ເວລາ
 to meet, fill	ເຮັດໃຫ້ເຕັມ
 My grades came out.	ຜົນການຮຽນອອກແລ້ວ.
 work contract	ໃບສັນຍາແຮງງານ
 international office	ຫ້ອງການພົວພັນຕ່າງປະເທດ
-OK. Did you bring your work contract?	ພະນັກງານ
-Good. After you get the form, apply on HiKorea.	ພະນັກງານ
-No, you have to get permission first.	ພະນັກງານ
+OK. Did you bring your work contract?	ເຈົ້າ. ເອົາສັນຍາແຮງງານມາແລ້ວບໍ?
+Good. After you get the form, apply on HiKorea.	ດີ. ໄດ້ໃບຢັ້ງຢືນແລ້ວ ໃຫ້ສະໝັກທາງ HiKorea.
+No, you have to get permission first.	ບໍ່ໄດ້, ຕ້ອງຮັບອະນຸຍາດກ່ອນ.
 to be stuck on	ຕິດ
 hiring, recruiting	ການຮັບສະໝັກ
 Staff wanted	ຮັບສະໝັກພະນັກງານ
 to apply (for a job)	ສະໝັກ
 months	ເດືອນ
 hiring	ການຮັບສະໝັກ
-Hello, this is the gimbap shop in Hyoja-dong.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Yes, we are. Are you Korean?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Yes, that's fine. Can you come for an interview tomorrow at four?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Hello, this is the gimbap shop in Hyoja-dong.	ສະບາຍດີ, ຮ້ານກິມບັບຢູ່ຮຽວຈາດົງ.
+Yes, we are. Are you Korean?	ເຈົ້າ, ກຳລັງຮັບຄົນ. ເປັນຄົນເກົາຫຼີບໍ?
+Yes, that's fine. Can you come for an interview tomorrow at four?	ເຈົ້າ, ບໍ່ເປັນຫຍັງ. ມື້ອື່ນສີ່ໂມງ ມາສຳພາດໄດ້ບໍ?
 I have an interview tomorrow.	ມື້ອື່ນມີສຳພາດ.
-Please introduce yourself.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Please introduce yourself.	ກະລຸນາແນະນຳຕົວແດ່.
 I practiced my self-introduction.	ຝຶກແນະນຳຕົວ.
-When can you start?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+When can you start?	ເລີ່ມເຮັດວຽກໄດ້ເມື່ອໃດ?
 I'll work hard	ຈະຕັ້ງໃຈເຮັດ
 I'll work hard.	ຈະຕັ້ງໃຈເຮັດ.
 to be poor at	ບໍ່ຄ່ອຍເກັ່ງ
-to choose, hire	ຖອນ
+to choose, hire	ຄັດເລືອກ, ຮັບ (ຄົນ)
 I look forward to working with you	ຝາກເນື້ອຝາກຕົວແດ່
 I look forward to working with you.	ຝາກເນື້ອຝາກຕົວດ້ວຍ.
 year (school)	ຊັ້ນປີ
-Have you worked before?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Have you worked before?	ເຄີຍເຮັດວຽກບໍ?
 work contract, employment contract	ໃບສັນຍາແຮງງານ
 to keep	ຖື, ເອົາ
 contract period	ໄລຍະສັນຍາ
@@ -9984,10 +9984,10 @@ workplace	ສະຖານທີ່ເຮັດວຽກ
 job duties	ເນື້ອໃນວຽກ
 to ring up	ຈ່າຍເງິນ, ຄິດເງິນ
 to arrange	ຈັດ, ເກັບມ້ຽນ
-John, this is the work contract. Please read it.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Yes, and the break is 30 minutes.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Right. Sign here. You keep one copy.	ທ່ານເຈົ້າຂອງບໍລິສັດ
-to come (to work), be paid	ອອກມາ
+John, this is the work contract. Please read it.	ຈອນ, ນີ້ແມ່ນສັນຍາແຮງງານ. ລອງອ່ານເບິ່ງ.
+Yes, and the break is 30 minutes.	ເຈົ້າ, ເວລາພັກແມ່ນສາມສິບນາທີ.
+Right. Sign here. You keep one copy.	ຖືກແລ້ວ. ເຊັນຊື່ຢູ່ນີ້. ຈອນເກັບໄວ້ໃບໜຶ່ງ.
+to come (to work), be paid	ມາ (ເຮັດວຽກ); (ເງິນ) ອອກ
 night (work)	ກາງຄືນ
 pay slip	ໃບແຈ້ງລາຍລະອຽດ
 payday	ມື້ເງິນເດືອນອອກ
@@ -9998,8 +9998,8 @@ I got my pay slip.	ໄດ້ຮັບໃບແຈ້ງເງິນເດືອ�
 to be shown	ອອກມາ
 tax	ພາສີ
 to be taken out	ຖືກຫັກອອກ
-The 10th of every month. Did you give me your account number?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-OK. I'll deposit it and give you a pay slip too.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+The 10th of every month. Did you give me your account number?	ວັນທີ 10 ຂອງທຸກເດືອນ. ບອກເລກບັນຊີແລ້ວບໍ?
+OK. I'll deposit it and give you a pay slip too.	ດີ. ຂ້ອຍຈະໂອນເງິນ ແລະ ໃຫ້ໃບແຈ້ງເງິນເດືອນນຳ.
 to refill	ເຮັດໃຫ້ເຕັມ
 goods	ສິ່ງຂອງ
 to sort	ຈັດ, ເກັບມ້ຽນ
@@ -10010,26 +10010,26 @@ shift change	ການປ່ຽນກະ
 parcel, delivery service	ບໍລິການສົ່ງພັດສະດຸ
 to accept, register	ຮັບ, ລົງທະບຽນ
 stock	ສິນຄ້າຄົງຄັງ
-Please ring this up.	ລູກຄ້າ
+Please ring this up.	ຄິດເງິນອັນນີ້ແດ່.
 to pay, ring up	ຈ່າຍເງິນ, ຄິດເງິນ
-No, it's fine. I'll pay by card.	ລູກຄ້າ
-Please throw it away.	ລູກຄ້າ
+No, it's fine. I'll pay by card.	ບໍ່ຕ້ອງ. ຂ້ອຍຈະຈ່າຍດ້ວຍບັດ.
+Please throw it away.	ຖິ້ມໃຫ້ແດ່.
 to say (polite)	ເວົ້າ (ສຸພາບ)
 promotion	ງານ
 because it's	ເພາະເປັນ
 flavor	ລົດຊາດ
-Excuse me, where is the milk?	ລູກຄ້າ
-Isn't there any chocolate milk?	ລູກຄ້າ
-Then I'll take this coffee.	ລູກຄ້າ
-to pull (a shot)	ຖອນ
+Excuse me, where is the milk?	ຂໍໂທດ, ນົມຢູ່ໃສ?
+Isn't there any chocolate milk?	ບໍ່ມີນົມຊັອກໂກແລັດບໍ?
+Then I'll take this coffee.	ຄັນຊັ້ນຂໍກາເຟນີ້ແດ່.
+to pull (a shot)	ສະກັດ (ກາເຟ)
 latte	ລາເຕ້
 only a little	ພຽງໜ້ອຍດຽວ
 May I take your order?	ຈະສັ່ງອາຫານເລີຍບໍ່?
 normal	ປົກກະຕິ
 to eat, drink (polite)	ກິນ (ສຸພາບ)
 Please wait a moment	ກະລຸນາລໍຖ້າບຶດໜຶ່ງ
-One latte, please.	ລູກຄ້າ
-Iced. To go.	ລູກຄ້າ
+One latte, please.	ຂໍລາເຕ້ຈອກໜຶ່ງແດ່.
+Iced. To go.	ເອົາແບບເຢັນ. ເອົາກັບບ້ານ.
 closing (time)	ການປິດຮັບ
 to be left	ເຫຼືອ
 washing dishes	ການລ້າງຖ້ວຍ
@@ -10047,8 +10047,8 @@ in a moment	ອີກບໍ່ດົນ
 Do you have a reservation?	ຈອງໄວ້ບໍ?
 Do you have a reservation? What's your name?	ຈອງໄວ້ບໍ? ຊື່ຫຍັງ?
 to clear	ເກັບກວາດ
-Three.	ລູກຄ້າ
-No.	ລູກຄ້າ
+Three.	ສາມຄົນ.
+No.	ບໍ່.
 What would you like, sir/madam?	ທ່ານ, ຮັບຫຍັງດີ?
 How many servings?	ຮັບຈັກທີ່?
 serving	ທີ່ (ປະລິມານອາຫານສຳລັບ 1 ຄົນ)
@@ -10063,53 +10063,53 @@ The bowl is hot, so be careful.	ຖ້ວຍຮ້ອນ ລະວັງເດ�
 Would you like more side dishes?	ຮັບເຄື່ອງຄຽງຕື່ມບໍ?
 More side dishes?	ຮັບເຄື່ອງຄຽງຕື່ມບໍ?
 self-serve	ບໍລິການຕົນເອງ
-Two bibimbap and one bean sprout soup, please.	ລູກຄ້າ
-Thanks. A bit more kimchi, please.	ລູກຄ້າ
+Two bibimbap and one bean sprout soup, please.	ຂໍບີບິມບັບສອງ ກັບເຂົ້າແກງຖົ່ວງອກໜຶ່ງແດ່.
+Thanks. A bit more kimchi, please.	ຂອບໃຈ. ຂໍກິມຈິຕື່ມໜ້ອຍໜຶ່ງແດ່.
 ingredients	ວັດຖຸດິບ
 to slice, cut	ຊອຍ
 I slice onions.	ຊອຍຫົວຜັກບົ່ວ.
 original place	ບ່ອນເດີມ
 cap	ໝວກ
-Vishal, please help in the kitchen today.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Vishal, please help in the kitchen today.	ວິຊານ, ມື້ນີ້ຊ່ວຍວຽກຫ້ອງຄົວແດ່.
 first, from	ຕັ້ງແຕ່
-Wash your hands and put on an apron. Then please slice some onions.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Wash your hands and put on an apron. Then please slice some onions.	ລ້າງມື ແລ້ວໃສ່ຜ້າກັນເປື້ອນ. ຈາກນັ້ນຊອຍຜັກບົ່ວໃຫຍ່ໃຫ້ແດ່.
 to slice	ຊອຍ
-Five. Be careful with the knife.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+Five. Be careful with the knife.	ຫ້າຫົວ. ລະວັງມີດເດີ.
 manufacturing	ອຸດສາຫະກຳການຜະລິດ
 factory	ໂຮງງານ
 type of business	ປະເພດທຸລະກິດ
 to be torn	ຈີກ, ຂາດ
-to come off	ໝົດ
+to come off	ຫຼຸດອອກ, ລຶບອອກ
 to lift	ຖື, ຍົກ
 safety shoes	ເກີບນິລະໄພ
 request	ການຂໍຮ້ອງ
-packing	ຫໍ່ກັບບ້ານ
+packing	ການຫຸ້ມຫໍ່
 spoon	ບ່ວງ
 including	ຈົນເຖິງ, ຮອດ
-digit	ບ່ອນນັ່ງ, ບ່ອນ
+digit	ຫຼັກ (ຕົວເລກ)
 Please wait just a little.	ລໍຖ້າໜ້ອຍໜຶ່ງ.
 private academy, hagwon	ໂຮງຮຽນພິເສດ
 instructor	ເວລາທຳຄວາມສະອາດເຄື່ອງຈັກ ຕ້ອງປິດສະວິດໄຟ.
-teaching	ແຜນທີ່
+teaching	ການແນະນຳສັ່ງສອນ
 instructor, teacher	ເວລາທຳຄວາມສະອາດເຄື່ອງຈັກ ຕ້ອງປິດສະວິດໄຟ.
 Well done	ເຮັດໄດ້ດີ
 Any questions?	ມີຄຳຖາມບໍ?
 to answer the phone	ຮັບໂທລະສັບ
 freshman	ນັກສຶກສາໃໝ່
-to wear (attach)	ຫວານ
+to wear (attach)	ຕິດ (ໃສ່ເສື້ອ)
 guidance, information	ການແຈ້ງ
-Yes, I pre-registered.	ລູກຄ້າ
-Thanks. Where is the event?	ລູກຄ້າ
+Yes, I pre-registered.	ເຈົ້າ, ລົງທະບຽນລ່ວງໜ້າແລ້ວ.
+Thanks. Where is the event?	ຂອບໃຈ. ງານຈັດຢູ່ໃສ?
 to break off	ຕັດ, ເຊົາ
 Please speak slowly	ເວົ້າຊ້າໆແດ່
 Could you say that again?	ກະລຸນາເວົ້າອີກເທື່ອໜຶ່ງໄດ້ບໍ່?
-This person doesn't speak Korean. Do you speak English?	ພະນັກງານ
-The event starts at two and the entrance is over there.	ພະນັກງານ
+This person doesn't speak Korean. Do you speak English?	ທ່ານນີ້ເວົ້າພາສາເກົາຫຼີບໍ່ໄດ້. ເວົ້າພາສາອັງກິດໄດ້ບໍ?
+The event starts at two and the entrance is over there.	ງານເລີ່ມສອງໂມງ ແລະ ທາງເຂົ້າຢູ່ທາງພຸ້ນ.
 I'll check	ຈະກວດເບິ່ງ
 goodbye	ລາກ່ອນ (ເວົ້າກັບຄົນທີ່ໄປ)
 carefully	ຢ່າງລະມັດລະວັງ
 Please come this way	ເຊີນທາງນີ້
-Do you have this T-shirt in a large size?	ລູກຄ້າ
+Do you have this T-shirt in a large size?	ເສື້ອຍືດໂຕນີ້ມີຂະໜາດໃຫຍ່ບໍ?
 I'd like a refund, please.	ຄືນເງິນໃຫ້ແດ່.
 exchange	ການປ່ຽນ (ສິນຄ້າ)
 to be possible	ເປັນໄປໄດ້
@@ -10117,30 +10117,30 @@ I'll change it right away	ຈະປ່ຽນໃຫ້ທັນທີ
 Sorry for the delay	ຂໍໂທດທີ່ມາຊ້າ
 Sorry for the delay.	ຂໍໂທດທີ່ມາຊ້າ.
 to become late	ຊ້າລົງ
-Excuse me, I ordered an iced latte, but I got a hot one.	ລູກຄ້າ
-Please hurry. I have class.	ລູກຄ້າ
-Until when are you open today?	ລູກຄ້າ
+Excuse me, I ordered an iced latte, but I got a hot one.	ຂໍໂທດ, ຂ້ອຍສັ່ງລາເຕ້ເຢັນ ແຕ່ໄດ້ແບບຮ້ອນ.
+Please hurry. I have class.	ເຮັດໄວໆແດ່. ຂ້ອຍມີຮຽນ.
+Until when are you open today?	ມື້ນີ້ເປີດຮອດຈັກໂມງ?
 to rest, be closed	ພັກຜ່ອນ
 to switch	ປ່ຽນ
 to be (polite)	ຢູ່ (ຄຳສຸພາບ)
-Vishal, can you answer the phone?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Can I order a cake?	ລູກຄ້າ
+Vishal, can you answer the phone?	ວິຊານ, ຊ່ວຍຮັບໂທລະສັບແດ່ໄດ້ບໍ?
+Can I order a cake?	ສັ່ງເຄັກໄດ້ບໍ?
 to inform (polite)	ບອກໃຫ້
 to feel unwell	ບໍ່ສະບາຍ
-When is it hard for you?	ທ່ານເຈົ້າຂອງບໍລິສັດ
-Then I'll ask Jinha to cover Wednesday.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+When is it hard for you?	ມື້ໃດບໍ່ສະດວກ?
+Then I'll ask Jinha to cover Wednesday.	ຄັນຊັ້ນວັນພຸດ ຂ້ອຍຈະລອງຂໍໃຫ້ຈິນຮາເຮັດແທນ.
 lower back	ແອວ
-to suffer	ນຸ່ງ
+to suffer	ໄດ້ຮັບ (ຄວາມເສຍຫາຍ)
 industrial accident insurance	ປະກັນອຸບັດຕິເຫດຈາກການເຮັດວຽກ
-to get (a document)	ແກະອອກ
-If it hurts a lot, go to the hospital. It can be handled as a work accident.	ທ່ານເຈົ້າຂອງບໍລິສັດ
+to get (a document)	ຂໍອອກ (ເອກະສານ)
+If it hurts a lot, go to the hospital. It can be handled as a work accident.	ຖ້າເຈັບຫຼາຍ ໃຫ້ໄປໂຮງໝໍ. ຈັດການເປັນອຸບັດຕິເຫດແຮງງານໄດ້.
 unpaid wages	ການຄ້າງຈ່າຍຄ່າຈ້າງ
 illegal	ຜິດກົດໝາຍ
 counseling, consultation	ການປຶກສາ
 to report (officially)	ແຈ້ງຄວາມ, ລາຍງານ
 Today is my last day.	ມື້ນີ້ເປັນມື້ສຸດທ້າຍ.
 Thank you for everything	ຂອບໃຈສຳລັບທີ່ຜ່ານມາ
-That's a pity. Can you help until I find someone?	ທ່ານເຈົ້າຂອງບໍລິສັດ
+That's a pity. Can you help until I find someone?	ເສຍດາຍເນາະ. ຊ່ວຍຈົນກວ່າຈະຫາຄົນໃໝ່ໄດ້ບໍ?
 to be a pity	ເສຍດາຍ
 When you meet, say "안녕하세요?"; when you part, say "안녕히 가세요" or "안녕히 계세요".	ເວລາພົບກັນ ເວົ້າວ່າ "안녕하세요?"; ເວລາຈາກກັນ ເວົ້າວ່າ "안녕히 가세요" ຫຼື "안녕히 계세요".
 "안녕하세요?" can be used in the morning, afternoon and evening. It is like "Hello".	"안녕하세요?" ໃຊ້ໄດ້ທັງຕອນເຊົ້າ, ຕອນບ່າຍ ແລະ ຕອນແລງ. ຄືກັບ "ສະບາຍດີ".
