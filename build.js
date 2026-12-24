@@ -8,7 +8,7 @@ const root = __dirname, src = path.join(root, "src");
 const bundles = process.argv[2] || path.join(root, "data");
 const M = require(path.join(src, "meta.js"));
 const STATS_PUBLIC = /^\s*statsPublic: true,/m.test(fs.readFileSync(path.join(src, "app-config.js"), "utf8"));   // core stats (2026-11-28): the switch is in app-config.js
-const VER = "2026-12-24 v1.214.0";
+const VER = "2026-12-24 v1.215.0";
 const read = f => fs.readFileSync(path.join(src, f), "utf8");
 fs.mkdirSync(path.join(root, "data"), {recursive: true});
 fs.mkdirSync(path.join(root, "preview"), {recursive: true});
@@ -64,14 +64,14 @@ for (const lg of fs.existsSync(idir) ? fs.readdirSync(idir).filter(d => fs.statS
 }
 const SUBPIC = fs.existsSync(path.join(__dirname, "data", "subpics.json")) ? fs.readFileSync(path.join(__dirname, "data", "subpics.json"), "utf8") : "{}";   // one picture per sub-group (tools/pics/subpics.py, RYU 2026-11-24)
 /* 종합정리 (tools/review.js, = SpeakWorld v1.152–v1.153, RYU 2026-12-11): a review lesson <sub>-99 at the end of every sub-group with words */
-const RV = require(path.join(root, "tools/review.js"));
+const RV = require(path.join(root, "tools/review.js")), RVN = {};   // RVN = words per 종합정리 (v1.215.0: ★ n/N shown without loading the area data)
 { const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), HS0 = M.hiddenSubs || [], HL = M.hiddenLessons || [];   // hidden = a whole sub (hiddenSubs) or one lesson (hiddenLessons, v1.180.2)
   const VIS = {}; for (const [a] of M.areas) VIS[a] = BY[a].filter(b => !(HS0.includes(so(b.code)) || HL.includes(b.code)));
   const P = RV.plan(VIS, M, so), put = (lists, dir, lg) => { const add = RV.lessons(P, Object.fromEntries(Object.keys(VIS).map(a => [a, lists[a].filter(b => !(HS0.includes(so(b.code)) || HL.includes(b.code)))])), M);
     for (const a in add){ lists[a].push(...add[a]); fs.writeFileSync(path.join(dir, a + ".json"), JSON.stringify(lists[a])); } return add; };
   const en = put(BY, path.join(root, "data"));
   for (const lg in LDATA) put(LDATA[lg], path.join(root, "data", lg), lg);
-  for (const a in en) for (const b of en[a]) idx.push([b.code, b.t, 1, "info", "Group review", 0, 0]);
+  for (const a in en) for (const b of en[a]){ idx.push([b.code, b.t, 1, "info", "Group review", 0, 0]); RVN[b.code] = b.rv.length; }
   console.log("종합정리: " + Object.values(en).flat().length + " groups, " + Object.values(en).flat().reduce((t, b) => t + b.rv.length, 0) + " words, related " + Object.values(en).flat().reduce((t, b) => t + b.rv.filter(r => r[6].length).length, 0));
   /* hidden sub-groups (meta.js hiddenSubs, RYU 2026-12-11 "9-02 일단 빼 놓자"): their lessons stay in the data (codes and progress kept), only the menu and lists leave them out */
   for (let i = idx.length - 1; i >= 0; i--) if ((HS0.includes(so(idx[i][0])) || HL.includes(idx[i][0]))) idx.splice(i, 1);
@@ -80,7 +80,7 @@ const RV = require(path.join(root, "tools/review.js"));
 { const SA = M.subAlias || {}, LSB = M.lessonSub || {}, so = c => LSB[c] || SA[c.slice(0, 4)] || c.slice(0, 4), G = new Map();
   for (const r of idx){ const k = so(r[0]); if (!G.has(k)) G.set(k, []); G.get(k).push(r); }
   idx.splice(0, idx.length, ...[].concat(...G.values())); }
-const mkMeta = langs => "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({linkTo: M.linkTo || {}, areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs, ver: VER, nWords: wordSet.size, nSents: sentSet.size}) + ";";
+const mkMeta = langs => "window.KO_PAL=" + JSON.stringify(Object.fromEntries(Object.keys(require("./src/palette.js").HUES).map(l => [l, require("./src/palette.js").main(l)]))) + ";\n" + "window.KO_SUBPIC=" + SUBPIC + ";\n" + "window.KO_META=" + JSON.stringify({linkTo: M.linkTo || {}, areas: M.areas, alias: M.alias || {}, hidden: M.hidden || [], seps: M.seps || [], subAlias: M.subAlias || {}, lessonSub: M.lessonSub || {}, subArea: M.subArea || {}, parts: M.parts || {}, subs: M.subs, idx, rel: REL, langs, ver: VER, nWords: wordSet.size, nSents: sentSet.size, rvn: RVN}) + ";";
 /* v1.180.3 (RYU 2026-12-18, 점검 6번 first-load weight): app.js carried every explanation language's words (KO_META.langs ≈ 390 KB) and the
    three phrase books (guide / side / game *-tx.js ≈ 310 KB) for all 9 languages, though a learner uses one. Now app.js keeps only a stub per
    language ({}, so the language lists still know it exists) and audio/index-<lang>.js — already loaded before app.js, one per language —
