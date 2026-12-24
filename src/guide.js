@@ -136,7 +136,7 @@ function auto(){ const seen = Object.keys(S.seen || {}).filter(c => !/^HP-/.test
 const isAuto = () => !(GD && GD.cust) && !!auto();
 const O = () => Object.assign({}, DEF, GD && GD.cust ? GD.o : (auto() || GD && GD.o || {}));
 const saveGD = (o, cust) => { GD = {o: Object.assign({}, DEF, o), cust: cust != null ? cust : !!(GD && GD.cust), at: Date.now()}; st.set(GK, GD); try { drawMine(); } catch (e) {} try { window.SIDEP && SIDEP.redraw(); } catch (e) {} };
-let GSUB = Math.min(3, Math.max(0, +st.get(LK + "gsub", 0) || 0)), WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
+let GSUB = Math.min(4, Math.max(0, +st.get(LK + "gsub", 0) || 0)), WZ = 0, WA = {}, POP = "", OPEN = new Set(innerWidth > 760 ? [0] : []);
 const GOq = () => location.hash === "#guide";
 const isNew = () => !Object.keys(S.seen || {}).length;
 let GCK = st.get(CK, {});
@@ -236,6 +236,7 @@ function status(){ const cur = S.code, pct = (a, b) => b ? Math.round(a * 100 / 
   return head + ps.map(x => `<div class="gcard gpm" id="gpm-${esc(x.a[0])}"><div class="ghd"><div class="tt row"><b class="gct ko">${no(x.a)} ${esc(x.a[1])}</b><span class="mgk">${esc(U("{n} / {t} lessons", {n: x.n, t: x.t}))}</span></div><span class="side">${pct(x.n, x.t)}%</span></div><div class="gbody">${x.ss.map(subRow).join("")}</div></div>`).join(""); }
 function view(){ const v = $("view"); if (!v || !GOq()) return; const o = O(); let h2;
   if (GSUB === 1) h2 = courses(); else if (GSUB === 2) h2 = howto() + HELPROW(); else if (GSUB === 3) h2 = status();
+  else if (GSUB === 4) h2 = window.JC_BOOK ? JC_BOOK.shelf() : "";   /* v1.214.0: 05 교재 PDF (src/book.js) */
   else if (WZ) h2 = wizard();
   else { const R = GE.plan(o), q = seqOf(R); h2 = welcome(o, R, q) + `<div class="gcols">${todayCard(o, q)}${pathCard(o, R, q)}</div>` + tipsCard(o) + HELPROW(); }
   v.innerHTML = `<div id="guide" class="g2v">${h2}</div>`; if (POP) placePop(); }
@@ -251,7 +252,7 @@ const _dg = drawGroups; drawGroups = function(){ _dg(); const g = $("groups"); i
   g.querySelectorAll(".group").forEach(b => { if (b.classList.contains("gdtab")) b.setAttribute("aria-pressed", String(on)); else if (on) b.setAttribute("aria-pressed", "false"); });
   if (on) showIn(g.querySelector(".gdtab")); };
 const _ds = drawSubs; drawSubs = function(){ if (!GOq()) return _ds();
-  $("subs").innerHTML = [["01", "내 공부 길"], ["02", "추천 코스"], ["03", "공부 요령"], ["04", "수강 현황"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gsub="${i}" aria-selected="${i === GSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
+  $("subs").innerHTML = [["01", "내 공부 길"], ["02", "추천 코스"], ["03", "공부 요령"], ["04", "수강 현황"], ["05", "교재 PDF"]].map((x, i) => `<button class="sub" role="tab" type="button" data-gsub="${i}" aria-selected="${i === GSUB}"><span class="code">${x[0]}</span><span class="name ko">${x[1]}</span></button>`).join("");
   const si = $("sinfo"); if (si) si.replaceChildren(); };
 const _sl = snapLater; snapLater = function(){ if (!GOq()) _sl(); };
 const _r = render; render = function(){ const on = GOq(); H.classList.toggle("gdon", on); 
@@ -324,7 +325,7 @@ window.GDSIDE = {on: () => false, k: () => (isNew() ? "n" : "o") + (GD ? GD.at :
       `<div class="sc gsd"><div class="hd">오늘은 이것부터</div><ol class="gtop">${nx.map((b, i) => `<li data-sgo="${esc(b)}"><span class="no">${i + 1}</span><span class="nm">${esc(bko(b))}</span></li>`).join("")}</ol></div>`; }};
 /* 기기 연결 (src/side.js mine / join): the choices and ticks of another device came in */
 window.GDSYNC = () => { GCK = st.get(CK, {}); GD = st.get(GK, null); if (GOq()) view(); try { drawMine(); } catch (e) {} try { SIDEP.redraw(); } catch (e) {} };
-window.JC_GUIDE = {open: () => open(0), next: () => { try { return seqOf(GE.plan(O())).find(b => !pSeen(b)) || ""; } catch (e) { return ""; } },   /* today card (today.js) = the first lesson of 오늘 할 일 here */
+window.JC_GUIDE = {open: () => open(0), book: () => open(4), redraw: () => view(), next: () => { try { return seqOf(GE.plan(O())).find(b => !pSeen(b)) || ""; } catch (e) { return ""; } },   /* today card (today.js) = the first lesson of 오늘 할 일 here */
    plan: o => GE.plan(Object.assign({}, DEF, o)), seq: o => seqOf(GE.plan(Object.assign({}, DEF, o)))};
 
 /* first time: open here (not when the address names a lesson) */

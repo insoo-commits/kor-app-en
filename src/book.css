@@ -1,0 +1,28 @@
+/* 교재 PDF (v1.214.0, src/book.js): the PDF button on the lesson head, its card, and the shelf in 학습안내 05 */
+.bkbtn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;height:32px;padding:0 13px;margin:0 8px 0 auto;border-radius:999px;font:600 14px/1 inherit;font-family:inherit;color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--sheet));border:1px solid color-mix(in srgb,var(--accent) 38%,transparent)}
+.bkbtn svg,.bkpop svg,.bks svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.bkbtn:hover{border-color:var(--accent)}.bkbtn:focus-visible,.bkpop button:focus-visible,.bks a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bkbtn[aria-expanded=true]{background:color-mix(in srgb,var(--accent) 18%,var(--sheet))}
+html body #app #controls>.bkbtn{order:3;margin:0 8px 0 auto}
+html body #app#app #lhead #controls#controls#controls>.bkbtn~#kbinfo#kbinfo{margin-left:0!important}
+/* phone: a tab on the right edge of the head card, under the Tips tab */
+html body #app#app#app #lhead.lh p.intro>.bkbtn.bkfl{float:right;clear:right;width:54px;height:30px;padding:0 0 0 2px;margin:3px -12px 4px 10px;border-radius:999px 0 0 999px;border-right:0}
+.bkbtn.bkfl .bkl{display:none}
+html.rvon .bkbtn{display:none}
+.bkpop{position:absolute;z-index:120;box-sizing:border-box;padding:8px;border-radius:14px;background:var(--sheet);color:var(--ink,inherit);border:1px solid var(--line2,var(--line));box-shadow:0 10px 34px rgba(0,30,60,.3);text-align:left;font-size:15px;line-height:1.4}
+.bkpop button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border-radius:10px}
+.bkpop button:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.bkpop .bkr+.bkr,.bkpop .bka{border-top:1px solid var(--line)}
+.bkt{flex:1;min-width:0}.bkt b{display:block;font-weight:700;font-size:16px;line-height:1.35}.bkt small{display:block;color:var(--muted);font-size:13px}
+.bkpop .bkd{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:50%;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);background:color-mix(in srgb,var(--accent) 8%,var(--sheet))}
+.bkpop .bka{color:var(--accent);font-weight:600;font-size:14px;padding:11px 12px 8px;border-radius:0 0 10px 10px}
+.bkpop .bkm{margin:4px 12px 6px;color:var(--muted);font-size:13.5px}
+#guide .bks{padding-bottom:20px}
+#guide .bkp{margin:2px 2px 14px;color:var(--muted);font-size:15px;line-height:1.5}
+#guide .bksa{margin-bottom:14px}
+#guide .bkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 26px}
+#guide .bkb{display:flex;align-items:center;gap:11px;padding:10px 2px;border-bottom:1px solid var(--line);color:var(--accent);text-decoration:none}
+#guide .bkb:hover .bkt b{color:var(--accent)}
+#guide .bkb>svg{width:20px;height:20px;margin-right:6px}
+#guide .bkb i{font-style:normal;font-weight:700;font-size:12.5px;font-variant-numeric:tabular-nums;border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);border-radius:20px;padding:3px 9px;flex:none}
+#guide .bkb .bkt{color:var(--ink,inherit)}#guide .bkb .bkt b{font-weight:600}
