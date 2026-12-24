@@ -4,3 +4,4 @@ audio/failed.json
 audio/*.part
 __pycache__/
 cf
+/book/
