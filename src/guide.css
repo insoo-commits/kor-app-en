@@ -299,7 +299,7 @@ html body #app#app#app#app#app#app#app#app#app#app .mine .mn-nx small.gdnx>span{
 @keyframes gphere{50%{transform:scale(1.28);box-shadow:0 0 0 7px color-mix(in srgb,var(--lc) 34%,transparent)}}
 @media (prefers-reduced-motion:reduce){#guide .gpq.here{animation:none}}
 
-/* v1.215.0 RYU 2026-12-24 (= SpeakWorld v1.236.0): group review = ✓ when studied + ★ known / all words, here and in the Other lessons list */
+/* v1.215.0 RYU 2026-12-24 (= SpeakWorld v1.236.0): group review = ★ known / all words (no ✓), here and in the Other lessons list */
 #guide .gpq.rv{width:auto;min-width:28px;padding:0 7px;display:inline-flex;align-items:center;gap:5px}
 #guide .gpq.rv small{font-size:11.5px;font-weight:700;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
 #app #bsel #bselList .ddrn{flex:none;font-size:.86em;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
