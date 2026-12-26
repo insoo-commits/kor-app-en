@@ -32,6 +32,7 @@
  * 게임 (app v1.179.0, RYU 2026-12-17): sheet "game" (GET ?game=1, see game_): one row per player per day per explanation language (RYU 2026-12-17, v1.179.1) = the first 오늘의 도전 score
  *   of that day (later tries are practice and are not sent). The app shows 나라별 대항 (average by explanation language) and the top 10 of today.
  * 우리 반 (app v1.192.0, RYU 2026-12-19): sheets "class", "classmem", "classlive" (GET ?cls=1, see cls_ at the end of this file).
+ * v1.216.1 (RYU 2026-12-26): GET ?mylog=1 (one device's own past lesson log, see myLog_), so the time per lesson includes earlier study.
  * After changing this file: Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy (the URL stays the same).
  */
 var EVENTS = 'events', SUMMARY = 'summary';
@@ -105,6 +106,7 @@ function doGet(e) {
   if (e && e.parameter && e.parameter.cls) { try { return json_(cls_(e.parameter)); } catch (err) { return json_({ok: false, err: 'server'}); } }   // app v1.192.0: 우리 반 (반 코드, 모둠 대항)
   if (e && e.parameter && e.parameter.game) { try { return json_(game_(e.parameter)); } catch (err) { return json_({ok: false}); } }   // app v1.179.0: 게임 오늘의 도전
   if (e && e.parameter && e.parameter.mytime) return json_(myTime_(e.parameter));   // app v1.137.0: this device's past study time
+  if (e && e.parameter && e.parameter.mylog) return json_(myLog_(e.parameter));   // app v1.216.1: this device's own past events, for the time per lesson
   if (!e || !e.parameter || !e.parameter.stats) return ContentService.createTextOutput('JeyCampus stats endpoint is working.');
   var el = LANGS.indexOf(e.parameter.el) >= 0 ? e.parameter.el : '';
   var cache = CacheService.getScriptCache(), key = 'stats' + (el ? ':' + el : ''), hit = cache.get(key);
@@ -141,6 +143,31 @@ function myTime_(p) {
   var out = {ok: true, sec: sec, d: d, n: k};
   cache.put(key, JSON.stringify(out), 600);
   return out;
+}
+
+/** GET ?mylog=1&id=<device id>&before=<ms> (app v1.216.1, RYU 2026-12-26 "기존에 공부한 시간을 모두 누적해줘"): which lesson ONE device had open and when,
+ *  from its own events (device time), so the app can add the time studied before v1.216.0 to each lesson. Asked once per device; only the device
+ *  that knows its random id can ask, and no other device's events go out.
+ *  Answer: {ok, c: [kind + lesson code], e: [seconds since the event before, index in c, ...]}. Kinds: l = lesson written after 60 s,
+ *  m = lesson written after 10 s (app before v1.172.0), q = quiz / topik (at its end), p = play / speak, o = open. Newest 6,000 events. */
+function myLog_(p) {
+  var id = clean_(p.id, 40), before = Number(p.before) || Date.now();
+  if (!id) return {ok: false};
+  var sh = sheet_(EVENTS), n = sh.getLastRow(), a = [];
+  if (n >= 2) sh.getRange(2, 1, n - 1, HEAD.length).getValues().forEach(function (r) {
+    if (String(r[2]) !== id || r[3] === 'tr') return;
+    var m = /^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)([+-])(\d\d):(\d\d)$/.exec(String(r[1])), t;
+    if (m) t = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) - (m[7] === '-' ? -1 : 1) * (+m[8] * 60 + +m[9]) * 60000;
+    else t = (r[0] instanceof Date ? r[0] : new Date(r[0])).getTime();
+    if (isNaN(t) || t >= before + 60000) return;
+    var v = /v(\d+)\.(\d+)/.exec(String(r[9] || '')), old = v && (+v[1]) * 1000 + (+v[2]) < 1172;
+    var k = r[3] === 'lesson' ? (old ? 'm' : 'l') : r[3] === 'quiz' || r[3] === 'topik' ? 'q' : r[3] === 'open' ? 'o' : 'p';
+    a.push([Math.round(t / 1000), k + (k === 'o' ? '' : String(r[4]))]);
+  });
+  a.sort(function (x, y) { return x[0] - y[0]; }); a = a.slice(-6000);
+  var c = [], at = {}, e = [], prev = 0;
+  a.forEach(function (x) { if (at[x[1]] == null) { at[x[1]] = c.length; c.push(x[1]); } e.push(x[0] - prev, at[x[1]]); prev = x[0]; });
+  return {ok: true, c: c, e: e};
 }
 
 /* ===== 기기 연결 (app v1.122.0, RYU 2026-12-09 시안 B: QR + 코드) =====
