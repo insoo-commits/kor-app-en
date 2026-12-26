@@ -109,10 +109,23 @@ function rkNext(){ const x = rkList("d"); if (!x || !x.me) return ""; const i = 
 let VS = store.get(VK, null); if (!VS || typeof VS.n !== "number") VS = {n: 0, at: 0};
 let lastIn = Date.now(), dirty = 0, on = false;
 const visit = () => { const n = Date.now(); if (n - (VS.at || 0) > AWAY) VS.n++; VS.at = n; store.set(VK, VS); }; visit();
-const save = () => { if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).sort(); while (ks.length > 60) delete T.d[ks.shift()];
+const save = () => { saveB(); if (!dirty) return; dirty = 0; const ks = Object.keys(T.d).sort(); while (ks.length > 60) delete T.d[ks.shift()];
   if (T.r){ const lo = Math.floor(Date.now() / 60e3) - 60 * 1440; T.r = T.r.filter(x => x[1] >= lo).slice(-3000); } store.set(TK, T); store.set(VK, VS); };
 ["pointerdown", "keydown", "wheel", "scroll", "touchstart"].forEach(t => addEventListener(t, () => { lastIn = Date.now(); }, {passive: true, capture: true}));
 document.addEventListener("visibilitychange", () => { if (document.hidden) save(); else { visit(); lastIn = Date.now(); } }); addEventListener("pagehide", save);
+/* v1.216.0 (RYU 2026-12-26 "묶음 설명 부분에 그 묶음을 총 몇 분 동안 공부했는지"): the same seconds, also per lesson, kept in kolearn-en-btime {code: s}.
+   Counted only while that lesson itself is on screen (not 학습안내, 게임마당, 번역, search or the 3-minute review). New seconds are added to what is
+   stored, so two open tabs do not overwrite each other. Linked devices' seconds (O.b, sync below) are added when shown. */
+const BK = "btime"; let BT = store.get(BK, null) || {}, BN = {};
+const onLesson = () => !["gdon", "gmon", "xlon", "qon", "tdrvon"].some(c => H.classList.contains(c));
+const saveB = () => { const ks = Object.keys(BN); if (!ks.length) return; BT = store.get(BK, null) || {}; ks.forEach(k => { BT[k] = (+BT[k] || 0) + BN[k]; }); BN = {}; store.set(BK, BT); };
+const bSec = c => (+BT[c] || 0) + (BN[c] || 0) + ((O.b && +O.b[c]) || 0);
+/* the line at the end of the lesson's description: "Time on this lesson 12 min 공부한 시간" (always there, so nothing moves when the first minute is reached) */
+const bTxt = c => { const s = bSec(c); return s < 60 ? tx("{m} min", {m: 0}) : fmt(s); };
+function drawB(){ const e = document.querySelector("#band .btm b"); if (!e) return; const v = bTxt(S.code); if (e.textContent !== v) e.textContent = v; }
+function putB(b){ document.querySelectorAll("#band .btm").forEach(x => x.remove()); const it = document.querySelector("#band p.intro"); if (!b || b.info || !it) return;
+  const e = document.createElement("span"); e.className = "btm notr"; e.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${SKI.clock}</svg><span>${esc(tx("Time on this lesson"))} <b>${esc(bTxt(S.code))}</b> <span class="ko">공부한 시간</span></span>`; it.append(e); }
+if (typeof lhPost === "function"){ const _l = lhPost; lhPost = function(b){ _l(b); try { putB(b); } catch (e) {} }; }
 const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
 const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tk("h"))}</em> ${m}<em>${esc(tk("min"))}</em>` : `${m}<em>${esc(tk("min"))}</em>`; };
 /* v1.169.0 (= SW v1.192.x, RYU 2026-12-16 "100시간 단위로"): total-time goals 10 → 50 → 100 → 200 → … → 1천, then +500 (1,500 → 2천 …); ring = total / next goal, dots at reached goals (RYU 2026-12-16 "200시간 목표이면 50%가 넘어야") */
@@ -195,7 +208,7 @@ const CK2 = (() => { const HOME = {en: [["뉴욕","us","America/New_York","미�
       const h = col(t, ho, "고향", dots) + col(SEOUL, so, gap(so, ho));
       if (c.dataset.v !== h){ c.dataset.v = h; c.innerHTML = h; c.setAttribute("aria-label", [ho && `고향 ${t[0]} ${ho.hour}:${ho.minute}`, so && `서울 ${so.hour}:${so.minute}`].filter(Boolean).join(", ")); } }}; })();
 function tick(only){ const d = new Date(), h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
-  if (!only){ const a = active(); if (a){ const k = day(); T.d[k] = (T.d[k] || 0) + 1; T.t++; dirty++;
+  if (!only){ const a = active(); if (a){ const k = day(); T.d[k] = (T.d[k] || 0) + 1; T.t++; dirty++; if (onLesson()){ BN[S.code] = (BN[S.code] || 0) + 1; drawB(); }
       /* active minutes as ranges T.r [[from, to]] (minute numbers), so linked devices open at the same time count once */
       const mi = Math.floor(Date.now() / 60e3), rr = T.r || (T.r = []), l = rr[rr.length - 1]; if (l && mi - l[1] <= 1 && mi >= l[0]) l[1] = mi; else rr.push([mi, mi]); if (dirty >= 15) save(); }
     if (a !== on){ on = a; if (R){ R.classList.toggle("on", a); L.classList.toggle("on", a); } } }
@@ -221,7 +234,7 @@ let pw = -1, rT = []; const vwNow = () => (window.visualViewport && visualViewpo
 place(); pos(); addEventListener("resize", later); addEventListener("orientationchange", later); if (window.visualViewport) visualViewport.addEventListener("resize", later); mq.addEventListener && mq.addEventListener("change", place); mqT.addEventListener && mqT.addEventListener("change", later);
 new MutationObserver(place).observe(H, {attributes: true, attributeFilter: ["class"]});
 let s5 = 0; setInterval(() => { tick(); if (s5++ % 5 === 0) draw(); }, 1000); draw();
-const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []}), days: () => allDays()};   // v1.192.0: days = study seconds per day incl. linked devices (우리 반)
+const SIDEP = window.SIDEP = {time: () => T, visits: () => VS, redraw: () => { key = ""; draw(); }, others: o => { O = o || {t: 0, n: 0, d: {}}; key = ""; draw(); drawB(); }, lesson: bSec, btime: () => { saveB(); return BT; }, rec: () => ({t: T.t, d: T.d, n: VS.n, r: T.r || []}), days: () => allDays()};   // v1.192.0: days = study seconds per day incl. linked devices (우리 반)
 
 /* ===== 기기 연결 (connect devices): one learner's PC, tablet and phone share one record (SpeakWorld v1.122.0–v1.124.0, 시안 B: QR + code).
    A device makes a record code (e.g. sagwa-gorae-482: two Korean words in Latin letters, so every keyboard can type it) under
@@ -283,23 +296,26 @@ function fillStar(){ const need = new Set(); for (const k in S.star || {}){ cons
   need.forEach(ar => loadArea(ar).then(() => { let ch = 0; for (const k in S.star || {}){ const a = S.star[k]; if (!Array.isArray(a) || a[2] || areaOf(a[3]) !== ar) continue; const b = bundle(a[3]);
       const w = b && [].concat(b.w || [], b.f || []).find(x => x[0] === a[0]); if (w){ a[1] = w[1] || ""; a[2] = w[2] || ""; ch = 1; } } if (ch){ save0(); try { drawMine(); } catch (e) {} } }).catch(() => {})); }
 function unSeen(d){ if (d.seen) return d.seen; const o = {}; for (const v in d.sn || {}) String(d.sn[v]).split(" ").forEach(k => { if (k) o[k] = v; }); return o; }
+/* v1.216.0: seconds per lesson, packed by group: {"K2-A": "01:3c 02:1a"} (base 36), about 6 letters a lesson */
+const packB = () => { const o = {}, B = SIDEP.btime(); for (const c in B){ const s = Math.round(+B[c]), sb = c.slice(0, c.lastIndexOf("-")); if (!(s > 0) || !byCode.has(c)) continue; const x = c.slice(sb.length + 1) + ":" + s.toString(36); o[sb] = o[sb] ? o[sb] + " " + x : x; } return o; };
+const addB = (to, bt) => { for (const sb in bt || {}) String(bt[sb]).split(" ").forEach(x => { const i = x.indexOf(":"), c = sb + "-" + x.slice(0, i), s = parseInt(x.slice(i + 1), 36); if (i > 0 && s > 0 && byCode.has(c)) to[c] = (to[c] || 0) + s; }); };
 function mine(){ stamp(); const r = SIDEP.rec();
   /* v1.188.0 (= SpeakWorld v1.216.0, RYU 2026-12-19): Code.gs refuses a row over 45,000 characters and the post is no-cors, so a big record
      silently stopped reaching the other devices. Minute ranges only for the last 8 days (older overlap stays in "syov"), removed ★ only for
      60 days, and if still too big: fewer ranges, then no removed ★ — study time (t, td) always goes. */
   const lo = Math.floor(Date.now() / 60e3) - 8 * 1440, rs = (r.r || []).filter(x => x[1] >= lo), old = Date.now() - 60 * 864e5, st = {}; for (const k in SS) if (SS[k] > 0 || -SS[k] > old) st[k] = SS[k];
-  const ps = packStar(st), o = {v: 2, sn: packSeen(), days: S.days || [], sr: ps.sr, sw: ps.sw, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, r: rs.slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})};   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  const ps = packStar(st), o = {v: 2, sn: packSeen(), days: S.days || [], sr: ps.sr, sw: ps.sw, t: Math.round(r.t || 0), td: r.d || {}, n: r.n || 0, bt: packB(), r: rs.slice(-1200), pos: PS, set: SET, gd: store.get("guide", null), gk: store.get("guideck", {}), gt: store.get("guidet", {})};   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
   const big = () => JSON.stringify(o).length > 42000;
-  if (big()) o.sw = {}; if (big()) o.r = rs.slice(-400); if (big()) o.r = rs.slice(-100); if (big()){ const p = {}; for (const k in st) if (st[k] > 0) p[k] = st[k]; o.sr = packStar(p).sr; } if (big()) o.gt = {}; if (big()) o.r = []; return o; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
+  if (big()) o.sw = {}; if (big()) o.r = rs.slice(-400); if (big()) o.r = rs.slice(-100); if (big()){ const p = {}; for (const k in st) if (st[k] > 0) p[k] = st[k]; o.sr = packStar(p).sr; } if (big()) o.gt = {}; if (big()) o.bt = {}; if (big()) o.r = []; return o; }   /* 학습안내 choices + path ticks travel too (= SW v1.157.13) */
 /* join other devices' rows into this one; O = their own time / days / visits */
-function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
+function join(recs){ let ch = 0, sc = 0; const O2 = {t: 0, n: 0, d: {}, b: {}}, dd = new Set(S.days || []); S.seen = S.seen || {}; S.star = S.star || {};
   (recs || []).forEach(x => { if (!x || x.id === G.id || !x.d) return; const d = x.d;
     const sn = unSeen(d), us = unStar(d);
     for (const k in sn){ const v = String(sn[k]); if (!byCode.has(k) || !/^\d{4}-\d\d-\d\d$/.test(v)) continue; if (!S.seen[k] || v < S.seen[k]){ S.seen[k] = v; ch = 1; } }
     (d.days || []).forEach(v => { if (/^\d{4}-\d\d-\d\d$/.test(v) && !dd.has(v)){ dd.add(v); ch = 1; } });
     for (const k in us.star){ const v = +us.star[k]; if (v && Math.abs(v) > Math.abs(SS[k] || 0)){
         if (v > 0){ const w = us.sd[k]; if (!Array.isArray(w)) continue; S.star[k] = w; } else delete S.star[k]; SS[k] = v; sc = 1; } }
-    O2.t += Math.max(0, +d.t || 0); O2.n += Math.max(0, +d.n || 0); for (const k in d.td || {}) if (/^\d{4}-\d\d-\d\d$/.test(k)) O2.d[k] = (O2.d[k] || 0) + Math.max(0, +d.td[k] || 0); });
+    addB(O2.b, d.bt); O2.t += Math.max(0, +d.t || 0); O2.n += Math.max(0, +d.n || 0); for (const k in d.td || {}) if (/^\d{4}-\d\d-\d\d$/.test(k)) O2.d[k] = (O2.d[k] || 0) + Math.max(0, +d.td[k] || 0); });
   /* a minute that 2+ devices were studying in counts once; overlap per day is kept in kolearn-en-syov (it stays off after the ranges age out) */
   { const OV = Object.assign(store.get("syov", {}), overlap(recs, O2.d)); store.set("syov", OV); let tot = 0; for (const k in OV){ tot += OV[k]; if (O2.d[k]) O2.d[k] = Math.max(0, O2.d[k] - OV[k]); } O2.t = Math.max(0, O2.t - tot); }
   /* 학습안내 (= SW v1.157.13): the newer choices win; each tick / untick carries its time (kolearn-en-guidet), the newer one wins per lesson */

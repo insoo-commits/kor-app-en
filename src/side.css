@@ -248,3 +248,9 @@ html body .sidep.sidep.sidep .sk-ring .in b.tmr{font-size:27px;white-space:nowra
 /* RYU 2026-12-17 "2,3등이 없을 때 단상은 아래 정렬": the global .empty {padding:20px 0} lifted the empty 2nd/3rd stands */
 .sidep .sk-pod .pd.empty{padding:0;color:inherit;text-align:center}
 .stpod .pd.empty{padding:0!important}
+/* v1.216.0: study time of this lesson, last line of the description */
+#band p.intro>.btm{display:block;margin-top:6px;line-height:1.4;color:var(--muted)}
+html body #app#app#app#app#app#app#app#app#app#app#app#app#app#app #band p.intro>.btm,html body #app#app#app#app#app#app#app#app#app#app#app#app#app#app #band p.intro>.btm *{font-size:inherit!important}
+@media (max-width:600px){#band .btm .ko{display:none}}   /* one line on phones */
+#band .btm svg{display:inline-block;width:1.1em;height:1.1em;margin-right:5px;vertical-align:-.17em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#band .btm b{font-weight:700;color:var(--ink,inherit);white-space:nowrap}#band .btm .ko{white-space:nowrap}
