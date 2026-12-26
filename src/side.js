@@ -126,6 +126,29 @@ function drawB(){ const e = document.querySelector("#band .btm b"); if (!e) retu
 function putB(b){ document.querySelectorAll("#band .btm").forEach(x => x.remove()); const it = document.querySelector("#band p.intro"); if (!b || b.info || !it) return;
   const e = document.createElement("span"); e.className = "btm notr"; e.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${SKI.clock}</svg><span>${esc(tx("Time on this lesson"))} <b>${esc(bTxt(S.code))}</b> <span class="ko">공부한 시간</span></span>`; it.append(e); }
 if (typeof lhPost === "function"){ const _l = lhPost; lhPost = function(b){ _l(b); try { putB(b); } catch (e) {} }; }
+/* v1.216.1 (RYU 2026-12-26 "기존에 공부한 시간을 모두 누적해줘"): the time studied before lessons were timed (v1.216.0), added once per device.
+   The stats sheet has this device's own events (which lesson, when: Code.gs ?mylog); this device has its active minutes (T.r, since T.since).
+   After T.since: every active minute goes to the lesson that was open then, and a day never gets more than that day's measured time.
+   Before T.since: as Code.gs myTime_ (events under 10 min apart = one sitting, + 2 min at its end), each stretch to the lesson open then.
+   Not added: a stretch that ended in a 게임마당 game, and time with no lesson known. kolearn-en-btpast {at, old: seconds then, td: that day's
+   time then, ok}: what was already timed is not added twice (the bigger of the two counts). Until the sheet's script answers, it asks again at the next start. */
+const PK = "btpast"; let BP = store.get(PK, null); if (!BP || !BP.at){ BP = {at: Date.now(), old: Object.assign({}, BT), td: T.d[day()] || 0}; store.set(PK, BP); }
+function pastB(o, at, td0){ const to = (META.linkTo || {}), out = {}, C = (o.c || []).map(x => { const k = x[0], c = to[x.slice(1)] || x.slice(1); return {k, c: byCode.has(c) ? c : ""}; }), E = [];
+  let t = 0; for (let i = 0; i + 1 < (o.e || []).length; i += 2){ t += +o.e[i] || 0; const x = C[o.e[i + 1]]; if (!x) continue;
+    E.push({t: (t - (x.k === "l" ? 60 : x.k === "m" ? 10 : 0)) * 1000, c: x.c, g: x.k === "q" && !x.c}); }   // a lesson is written 60 s (before v1.172.0: 10 s) after it opened
+  E.sort((a, b) => a.t - b.t); const EV = E.filter(x => x.t < at); if (!EV.length) return out;
+  const add = (c, sec) => { if (c && sec > 0) out[c] = (out[c] || 0) + sec; };
+  let cur = (EV.find(x => x.c) || {}).c || ""; EV.forEach((x, i) => { if (x.c) cur = x.c; const n = EV[i + 1]; x.on = n && n.g ? "" : cur; });   // x.on = the lesson from this event to the next
+  EV.forEach((x, i) => { if (x.t >= T.since) return; const n = EV[i + 1], g = n ? n.t - x.t : Infinity; add(x.on || (g > 6e5 ? cur : ""), (Math.min(x.t + (g > 6e5 ? 12e4 : g), T.since) - x.t) / 1000); });
+  const days = {}; let j = 0; (T.r || []).slice().sort((a, b) => a[0] - b[0]).forEach(w => { for (let m = w[0]; m <= w[1]; m++){ const ms = m * 60e3 + 30e3; if (ms < T.since || ms >= at) continue;
+      while (j + 1 < EV.length && EV[j + 1].t <= ms) j++; const k = MINE.day(new Date(ms)), D = days[k] || (days[k] = {n: 0, b: {}}); D.n++; const c = EV[j].on; if (c) D.b[c] = (D.b[c] || 0) + 1; } });
+  const atD = MINE.day(new Date(at)); for (const k in days){ const D = days[k], lim = k === atD ? td0 : (T.d[k] || 0), f = Math.min(60, lim / D.n); for (const c in D.b) add(c, D.b[c] * f); }
+  return out; }
+function pastLes(){ if (BP.ok || !STATS_URL || !navigator.onLine || local()) return; const id = ST.meta().id; if (!id) return;
+  fetch(STATS_URL + "?mylog=1&id=" + encodeURIComponent(id) + "&before=" + BP.at, {cache: "no-store"}).then(r => r.json()).then(o => { if (!o || !o.ok || !Array.isArray(o.e) || BP.ok) return;
+    const b = pastB(o, BP.at, BP.td || 0), od = BP.old || {}; for (const c in b){ const x = Math.round(b[c] - (+od[c] || 0)); if (x > 0) BN[c] = (BN[c] || 0) + x; }
+    BP = {at: BP.at, ok: 1}; store.set(PK, BP); saveB(); drawB(); }).catch(() => {}); }
+setTimeout(pastLes, 12000);   // after the events still waiting on this device were sent
 const active = () => { if (document.hidden || H.classList.contains("introon") || H.classList.contains("introwait")) return false; const n = Date.now(); return n - lastIn < IDLE || (playing() && n - lastIn < PLAYMAX); };
 const hm = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return h ? `${h}<em>${esc(tk("h"))}</em> ${m}<em>${esc(tk("min"))}</em>` : `${m}<em>${esc(tk("min"))}</em>`; };
 /* v1.169.0 (= SW v1.192.x, RYU 2026-12-16 "100시간 단위로"): total-time goals 10 → 50 → 100 → 200 → … → 1천, then +500 (1,500 → 2천 …); ring = total / next goal, dots at reached goals (RYU 2026-12-16 "200시간 목표이면 50%가 넘어야") */
